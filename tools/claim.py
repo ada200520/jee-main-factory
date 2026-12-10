@@ -4,7 +4,7 @@
     PY tools/claim.py list                                 who has what
 A claim is the file claims/<slug>.json, committed and pushed at once. If the push loses a race, the claim is undone,
 the newest claims are pulled and the next free chapters are taken. Without a git remote the claim stays local."""
-import json, socket, subprocess, sys, time
+import json, re, socket, subprocess, sys, time
 from pathlib import Path
 
 PACK = Path(__file__).resolve().parents[1]
@@ -13,6 +13,14 @@ QUEUE = json.loads((PACK / "QUEUE.json").read_text())
 
 def git(*a):
     return subprocess.run(["git", *a], cwd=PACK, capture_output=True, text=True)
+
+
+def ident(who):
+    """git identity for this command when the computer has none set (a fresh machine would refuse to commit)."""
+    if git("config", "user.email").stdout.strip():
+        return []
+    w = re.sub(r"[^A-Za-z0-9_-]", "", who) or "helper"
+    return ["-c", f"user.name={w}", "-c", f"user.email={w}@users.noreply.github.com"]
 
 
 def taken(slug):
@@ -33,7 +41,7 @@ def main():
     (PACK / "claims").mkdir(exist_ok=True)
     for attempt in range(6):
         if remote:
-            git("pull", "--rebase", "--autostash")
+            git(*ident(who), "pull", "--rebase", "--autostash")
         free = [r for r in QUEUE if not taken(r["slug"])]
         if "--from-bottom" in sys.argv:
             free = free[::-1]
@@ -47,7 +55,12 @@ def main():
             p.write_text(json.dumps({"slug": r["slug"], "who": who, "when": time.strftime("%Y-%m-%d %H:%M")}) + "\n")
             files.append(str(p.relative_to(PACK)))
         git("add", *files)
-        git("commit", "-m", f"claim ({who}): " + ", ".join(r["slug"] for r in pick), "--", *files)
+        c = git(*ident(who), "commit", "-m", f"claim ({who}): " + ", ".join(r["slug"] for r in pick), "--", *files)
+        if c.returncode != 0:
+            git("restore", "--staged", *files)
+            for f in files:
+                (PACK / f).unlink(missing_ok=True)
+            sys.exit("git commit failed, nothing claimed: " + (c.stdout + c.stderr).strip()[-300:])
         if not remote or git("push").returncode == 0:
             print("CLAIMED by", who + ":", ", ".join(r["slug"] for r in pick), "" if remote else "(local only: no git remote)")
             return

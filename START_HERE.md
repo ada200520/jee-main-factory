@@ -58,7 +58,8 @@ Run from the pack folder:
     python3 tools/setup.py
 
 It creates `.venv`, installs the Python packages and a headless Chromium (pictures, PDFs), and runs a self-test of every
-tool. It must end with `SETUP OK`. If it fails, fix the cause (usually: use Python 3.12) and run it again; never work
+tool. It must end with `SETUP OK`. On Windows the command is `py -3 tools/setup.py` or `python tools/setup.py`. If Python
+(3.10 or newer; 3.12 is the tested one) or git is missing, install it yourself (winget, brew, apt or uv) and go on. If it fails, fix the cause (usually: use Python 3.12) and run it again; never work
 without a passing self-test. From now on PY means `.venv/bin/python` (Windows: `.venv\Scripts\python.exe`).
 
 ## 4. Take chapters

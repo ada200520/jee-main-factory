@@ -31,6 +31,12 @@ def git(*a):
     return subprocess.run(["git", *a], cwd=PACK, capture_output=True, text=True)
 
 
+def ident():
+    if git("config", "user.email").stdout.strip():
+        return []
+    return ["-c", "user.name=helper", "-c", "user.email=helper@users.noreply.github.com"]
+
+
 def main():
     slug = sys.argv[1]
     if slug not in QUEUE:
@@ -94,9 +100,9 @@ def main():
     pushed = False
     if git("remote").stdout.strip():
         git("add", "--", *paths)
-        git("commit", "-m", f"deliver {slug}: {len(qs)} questions", "--", *paths)
-        for _ in range(4):
-            git("pull", "--rebase", "--autostash")
+        c = git(*ident(), "commit", "-m", f"deliver {slug}: {len(qs)} questions", "--", *paths)
+        for _ in range(4 if c.returncode == 0 else 0):
+            git(*ident(), "pull", "--rebase", "--autostash")
             if git("push").returncode == 0:
                 pushed = True
                 break
