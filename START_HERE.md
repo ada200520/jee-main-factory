@@ -65,10 +65,11 @@ without a passing self-test. From now on PY means `.venv/bin/python` (Windows: `
 Your NAME is the one given in the request that sent you here (for example FRIEND). Then:
 
     PY tools/status.py                       # where every chapter stands, who has it
-    PY tools/claim.py take 4 --who NAME      # take the next 4 free chapters (pushed at once, so nobody else takes them)
+    PY tools/claim.py take 8 --who NAME      # take the next 8 free chapters (pushed at once, so nobody else takes them)
 
-If `status.py` already shows chapters claimed by NAME that are not delivered, do NOT claim more yet: finish those first.
-Whenever a chapter is delivered, claim one more, so that 4 are always in work until the queue is empty.
+Eight in hand keeps all 4 agents busy to the end of a run (4 chapters alone leave agents idle while the last ones finish).
+If `status.py` already shows 4 or more chapters claimed by NAME that are not delivered, do not claim more yet. When fewer
+than 4 are left undelivered, claim 8 more and start the next run, until the queue is empty.
 
 ## 5. Run the pipeline
 The stages for one chapter are in `analysis/STAGES.md` (read its top part now):

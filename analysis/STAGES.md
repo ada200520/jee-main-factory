@@ -11,6 +11,7 @@ Read this top part, then ONLY the section of your stage.
 - Every agent: no helper agents; append to `analysis/<SLUG>_notes.md` after EVERY step (done, files, the exact next step);
   if the notes or the files show earlier work, continue from there and redo nothing; if a tool call returns a usage-limit
   error, write the notes and stop.
+- SOLVE and STRICT agents write ONLY their OUTPUT file (no notes) and open only what the solver brief allows.
 - DOUBLE (map v2): a type whose `test_count` is 2 in `type_maps/<SLUG>/types.json` is asked TWICE, in two different
   variants (its `variants` field; never the same deciding step twice); for the N rule count T = types in scope + types
   with test_count 2 (owner, 9 Dec 2026: "you can ask 1-2 times if a topic is important or variety is there").
