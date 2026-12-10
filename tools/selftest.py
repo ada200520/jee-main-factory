@@ -24,7 +24,7 @@ def big(p):
 
 
 def t_imports():
-    import sympy, numpy, scipy, matplotlib, PIL, rdkit, playwright, jsonschema  # noqa: F401
+    import sympy, numpy, scipy, matplotlib, PIL, rdkit, jsonschema  # noqa: F401
 
 
 def t_chrome():
@@ -92,9 +92,14 @@ def t_maps():
                 assert (PACK / t["anchor_img"]).exists(), t["anchor_img"]
 
 
+QUICK = "--quick" in sys.argv   # set-up's fast check: everything except the Chromium-based tools (Chromium installs in the background)
+CHROME_TESTS = {"chromium", "circuit picture", "KaTeX check"}
 for name, fn in (("python packages", t_imports), ("chromium", t_chrome), ("circuit picture", t_circuit), ("organic structure picture", t_chem),
                  ("geometry picture", t_geo), ("graph (matplotlib)", t_mpl), ("questions file schema", t_schema), ("KaTeX check", t_katex),
                  ("past-question bank", t_bank), ("type maps + anchor pictures", t_maps)):
+    if QUICK and name in CHROME_TESTS:
+        print("later", name, "(Chromium still installing in the background; the full self-test runs before the first FINALIZE)", flush=True)
+        continue
     step(name, fn)
 print("SELFTEST OK" if not bad else "SELFTEST FAILED: " + ", ".join(bad))
 sys.exit(1 if bad else 0)

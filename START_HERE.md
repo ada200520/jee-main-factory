@@ -57,10 +57,13 @@ Run from the pack folder:
 
     python3 tools/setup.py
 
-It creates `.venv`, installs the Python packages and a headless Chromium (pictures, PDFs), and runs a self-test of every
-tool. It must end with `SETUP OK`. On Windows the command is `py -3 tools/setup.py` or `python tools/setup.py`. If Python
-(3.10 or newer; 3.12 is the tested one) or git is missing, install it yourself (winget, brew, apt or uv) and go on. If it fails, fix the cause (usually: use Python 3.12) and run it again; never work
-without a passing self-test. From now on PY means `.venv/bin/python` (Windows: `.venv\Scripts\python.exe`).
+It takes about 2-3 minutes: it makes `.venv` with Python 3.12 using the fast installer `uv`, installs ready-made
+packages, starts Chromium's download in the background (needed only at FINALIZE) and runs a quick self-test. It ends
+with `SETUP OK`: then go straight to section 4 and start the workflow; do not wait for anything else. On Windows the
+command is `py -3 tools/setup.py` or `python tools/setup.py`. If git is missing, install it (winget, brew, apt) and run
+again. SPEED RULE: never spend more than 10 minutes on set-up. If one thing fails, fix only that one thing; never
+reinstall everything. Before the FIRST FINALIZE stage run `PY tools/selftest.py` (the full test, Chromium included) and
+fix what it says. From now on PY means `.venv/bin/python` (Windows: `.venv\Scripts\python.exe`).
 
 ## 4. Take chapters
 Your NAME is the one given in the request that sent you here (for example FRIEND). Then:
