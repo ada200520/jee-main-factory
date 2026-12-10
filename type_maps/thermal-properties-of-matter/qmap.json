@@ -1,0 +1,472 @@
+{
+"Q001": {
+"id": "jee-hostserver001-4nuBvzWOAdZ8p2PV",
+"year": "2002",
+"skill": "Change of state: melting, boiling, evaporation and sublimation"
+},
+"Q002": {
+"id": "jee-hostserver001-cxAlORaaQyDPNfje",
+"year": "2002",
+"skill": "Stefan\u2013Boltzmann law: power radiated by a hot body"
+},
+"Q003": {
+"id": "jee-hostserver001-p9pw0pPuGDcwMcYi",
+"year": "2002",
+"skill": "Specific heat, heat capacity and water equivalent"
+},
+"Q004": {
+"id": "jee-hostserver001-E0PASQmkx7bIhneV",
+"year": "2004",
+"skill": "Thermal resistance: rods and slabs in series and parallel"
+},
+"Q005": {
+"id": "jee-hostserver001-EZB4fpmf7oBd1OMJ",
+"year": "2004",
+"skill": "Sun, stars and planets: luminosity, solar constant and energy balance"
+},
+"Q006": {
+"id": "jee-hostserver001-PdZBrJ3r2oWdvvgs",
+"year": "2004",
+"skill": "Specific heat, heat capacity and water equivalent"
+},
+"Q007": {
+"id": "jee-hostserver001-qC1cqhv8VOtI3UJZ",
+"year": "2007",
+"skill": "Thermal resistance: rods and slabs in series and parallel"
+},
+"Q008": {
+"id": "jee-hostserver001-CZBbHg7fWexeDiVe",
+"year": "2014",
+"skill": "Thermal resistance: rods and slabs in series and parallel"
+},
+"Q009": {
+"id": "jee-hostserver001-cE2dTyqEJkwu2BREMOFsV",
+"year": "2016",
+"skill": "Pendulum clock and temperature: time gained or lost"
+},
+"Q010": {
+"id": "jee-hostserver001-OQw0DGU5ITOsOm5I",
+"year": "2017",
+"skill": "Area and volume expansion of solids"
+},
+"Q011": {
+"id": "jee-hostserver001-PBqFAIUbQh46dmcET2nsP",
+"year": "2017",
+"skill": "Mixing without change of state: principle of calorimetry"
+},
+"Q012": {
+"id": "jee-hostserver001-PkfQ4yGV8oKsws68z31oe",
+"year": "2017",
+"skill": "Thermal stress in a rod held between rigid supports"
+},
+"Q013": {
+"id": "jee-hostserver001-jCMGKOq1PZGleFvceyXci",
+"year": "2017",
+"skill": "Thermal stress in a rod held between rigid supports"
+},
+"Q014": {
+"id": "jee-hostserver001-m8buGfkTMHHXb97h",
+"year": "2017",
+"skill": "Mixing without change of state: principle of calorimetry"
+},
+"Q015": {
+"id": "jee-hostserver001-3WjYxzZgrMlBhhRb9OnF4",
+"year": "2019",
+"skill": "Reading on a new linear scale and thermometer fixed points"
+},
+"Q016": {
+"id": "jee-hostserver001-9scdtfJGNx08W7qOuJB4F",
+"year": "2019",
+"skill": "Latent heat calculations: Q = mL"
+},
+"Q017": {
+"id": "jee-hostserver001-D3NcFbtZorNToyDMnYLtC",
+"year": "2019",
+"skill": "Thermal stress in a rod held between rigid supports"
+},
+"Q018": {
+"id": "jee-hostserver001-DwfLvMCr0LpNvhouT8gC1",
+"year": "2019",
+"skill": "Mixing without change of state: principle of calorimetry"
+},
+"Q019": {
+"id": "jee-hostserver001-EAZwNsvKvmhHFGOaaB3rsa0w2w9jx3pfzz9",
+"year": "2019",
+"skill": "Mixing with ice or steam: final state of the mixture"
+},
+"Q020": {
+"id": "jee-hostserver001-IePFxWpif4iMvXIYdhYDr",
+"year": "2019",
+"skill": "Thermal resistance: rods and slabs in series and parallel"
+},
+"Q021": {
+"id": "jee-hostserver001-Y9S8VSVchZtYzf6AAnCqc",
+"year": "2019",
+"skill": "Mixing without change of state: principle of calorimetry"
+},
+"Q022": {
+"id": "jee-hostserver001-bfUiMaYwBtFrFmZZ3KdBX",
+"year": "2019",
+"skill": "Mixing without change of state: principle of calorimetry"
+},
+"Q023": {
+"id": "jee-hostserver001-mc6HbLgr5N2zZ8U0vN3rsa0w2w9jx7ibh2q",
+"year": "2019",
+"skill": "Thermal stress in a rod held between rigid supports"
+},
+"Q024": {
+"id": "jee-hostserver001-pukagGVR02XHr15lnwERI",
+"year": "2019",
+"skill": "Specific heat, heat capacity and water equivalent"
+},
+"Q025": {
+"id": "jee-hostserver001-wwRshZJkaDInCamqZP3rsa0w2w9jx6rc23k",
+"year": "2019",
+"skill": "Latent heat calculations: Q = mL"
+},
+"Q026": {
+"id": "jee-hostserver001-xixUBcsElOF06DLf7WOnG",
+"year": "2019",
+"skill": "Linear expansion of solids: \u0394L = \u03b1L\u0394T"
+},
+"Q027": {
+"id": "jee-hostserver001-xxbIhbYH4jJG4sIDBboVo",
+"year": "2019",
+"skill": "Mixing with ice or steam: final state of the mixture"
+},
+"Q028": {
+"id": "pyq-jm-2019-01-09-s1-phy-17",
+"year": "2019",
+"skill": "Thermal resistance: rods and slabs in series and parallel"
+},
+"Q029": {
+"id": "jee-hostserver001-JZcpM9fe01VEwHAglwjgy2xukfdquq1c",
+"year": "2020",
+"skill": "Specific heat, heat capacity and water equivalent"
+},
+"Q030": {
+"id": "jee-hostserver001-ZFeFZkrk542zaNIPSejgy2xukf250xxc",
+"year": "2020",
+"skill": "Real and apparent expansion of liquids; anomalous expansion of water"
+},
+"Q031": {
+"id": "jee-hostserver001-bHoL65jKiqMDEXNs897k9k2k5feclgs",
+"year": "2020",
+"skill": "Mixing with ice or steam: final state of the mixture"
+},
+"Q032": {
+"id": "jee-hostserver001-yyC60k4DnxkwfO9w1xjgy2xukexrvjsd",
+"year": "2020",
+"skill": "Area and volume expansion of solids"
+},
+"Q033": {
+"id": "pyq-jm-2020-09-03-s2-phy-11",
+"year": "2020",
+"skill": "Newton's law of cooling: time and temperature calculations"
+},
+"Q034": {
+"id": "pyq-jm-2020-09-03-s2-phy-20",
+"year": "2020",
+"skill": "Mixing with ice or steam: final state of the mixture"
+},
+"Q035": {
+"id": "pyq-jm-2020-09-04-s1-q07",
+"year": "2020",
+"skill": "Mixing with ice or steam: final state of the mixture"
+},
+"Q036": {
+"id": "pyq-jm-2020-09-05-s2-phy-06",
+"year": "2020",
+"skill": "Bimetallic strip and two rods with constant difference in length"
+},
+"Q037": {
+"id": "pyq-jm-2020-09-06-s2-q08",
+"year": "2020",
+"skill": "Thermal resistance: rods and slabs in series and parallel"
+},
+"Q038": {
+"id": "jee-hostserver001-1krulsom1",
+"year": "2021",
+"skill": "Heating curves: temperature versus heat or time"
+},
+"Q039": {
+"id": "jee-hostserver001-1ktbmyhe5",
+"year": "2021",
+"skill": "Mixing without change of state: principle of calorimetry"
+},
+"Q040": {
+"id": "jee-hostserver001-1ktjnr4zg",
+"year": "2021",
+"skill": "Radial and non-uniform conduction by integration"
+},
+"Q041": {
+"id": "jee-hostserver001-1ktmwlb23",
+"year": "2021",
+"skill": "Thermal stress in a rod held between rigid supports"
+},
+"Q042": {
+"id": "jee-hostserver001-6fCurmHX8XxbNl9yVO1kmipketj",
+"year": "2021",
+"skill": "Bimetallic strip and two rods with constant difference in length"
+},
+"Q043": {
+"id": "jee-hostserver001-E9NkG1T0M7tTbjjWl01kmj1h6nh",
+"year": "2021",
+"skill": "Thermal resistance: rods and slabs in series and parallel"
+},
+"Q044": {
+"id": "jee-hostserver001-GwI0nGXTjxK9X8rSfc1kltitszl",
+"year": "2021",
+"skill": "Thermal resistance: rods and slabs in series and parallel"
+},
+"Q045": {
+"id": "jee-hostserver001-nOINpzjUPZIIlg9XAV1klrhg8al",
+"year": "2021",
+"skill": "Area and volume expansion of solids"
+},
+"Q046": {
+"id": "pyq-jm-2021-07-22-s2-q23",
+"year": "2021",
+"skill": "Newton's law of cooling: time and temperature calculations"
+},
+"Q047": {
+"id": "pyq-jm-2021-07-22-s2-q25",
+"year": "2021",
+"skill": "Thermal stress in a rod held between rigid supports"
+},
+"Q048": {
+"id": "pyq-jm-2021-07-27-s1-phy-A04",
+"year": "2021",
+"skill": "Newton's law of cooling: time and temperature calculations"
+},
+"Q049": {
+"id": "pyq-jm-2021-08-27-s1-q30",
+"year": "2021",
+"skill": "Thermal resistance: rods and slabs in series and parallel"
+},
+"Q050": {
+"id": "pyq-jm-2021-08-27-s2-q07",
+"year": "2021",
+"skill": "Specific heat, heat capacity and water equivalent"
+},
+"Q051": {
+"id": "jee-hostserver001-1l54ukkoa",
+"year": "2022",
+"skill": "Linear expansion of solids: \u0394L = \u03b1L\u0394T"
+},
+"Q052": {
+"id": "jee-hostserver001-1l56utt40",
+"year": "2022",
+"skill": "Latent heat calculations: Q = mL"
+},
+"Q053": {
+"id": "jee-hostserver001-1l58ii9b3",
+"year": "2022",
+"skill": "Specific heat, heat capacity and water equivalent"
+},
+"Q054": {
+"id": "jee-hostserver001-1l59m1icq",
+"year": "2022",
+"skill": "Area and volume expansion of solids"
+},
+"Q055": {
+"id": "jee-hostserver001-1l5bc1d28",
+"year": "2022",
+"skill": "Specific heat, heat capacity and water equivalent"
+},
+"Q056": {
+"id": "jee-hostserver001-1l5w2ab6v",
+"year": "2022",
+"skill": "Gas thermometers and absolute zero"
+},
+"Q057": {
+"id": "jee-hostserver001-1l6dzyev1",
+"year": "2022",
+"skill": "Bimetallic strip and two rods with constant difference in length"
+},
+"Q058": {
+"id": "jee-hostserver001-1l6f5k912",
+"year": "2022",
+"skill": "Mixing with ice or steam: final state of the mixture"
+},
+"Q059": {
+"id": "jee-hostserver001-1l6i1373g",
+"year": "2022",
+"skill": "Steady-state conduction through one rod or slab: H = KA\u0394T/L"
+},
+"Q060": {
+"id": "jee-hostserver001-1l6jhh8jx",
+"year": "2022",
+"skill": "Newton's law of cooling: time and temperature calculations"
+},
+"Q061": {
+"id": "pyq-jm-2022-06-24-s1-phy-20",
+"year": "2022",
+"skill": "Thermal resistance: rods and slabs in series and parallel"
+},
+"Q062": {
+"id": "pyq-jm-2022-06-25-s1-phy-24",
+"year": "2022",
+"skill": "Latent heat calculations: Q = mL"
+},
+"Q063": {
+"id": "pyq-jm-2022-06-25-s2-phy-05",
+"year": "2022",
+"skill": "Mixing with ice or steam: final state of the mixture"
+},
+"Q064": {
+"id": "pyq-jm-2022-06-29-s1-phy-23",
+"year": "2022",
+"skill": "Thermal resistance: rods and slabs in series and parallel"
+},
+"Q065": {
+"id": "jee-hostserver001-1lds9yjwc",
+"year": "2023",
+"skill": "Latent heat calculations: Q = mL"
+},
+"Q066": {
+"id": "jee-hostserver001-1ldspkn0n",
+"year": "2023",
+"skill": "Gas thermometers and absolute zero"
+},
+"Q067": {
+"id": "jee-hostserver001-1lguxgj70",
+"year": "2023",
+"skill": "Reading on a new linear scale and thermometer fixed points"
+},
+"Q068": {
+"id": "jee-hostserver001-1lgyran38",
+"year": "2023",
+"skill": "Thermal stress in a rod held between rigid supports"
+},
+"Q069": {
+"id": "jee-hostserver001-ldo7fkbb",
+"year": "2023",
+"skill": "Specific heat, heat capacity and water equivalent"
+},
+"Q070": {
+"id": "jee-hostserver001-ldqw3hus",
+"year": "2023",
+"skill": "Reading on a new linear scale and thermometer fixed points"
+},
+"Q071": {
+"id": "pyq-jm-2023-04-06-s2-q38",
+"year": "2023",
+"skill": "Newton's law of cooling: time and temperature calculations"
+},
+"Q072": {
+"id": "pyq-jm-2023-04-13-s2-q53",
+"year": "2023",
+"skill": "Thermal resistance: rods and slabs in series and parallel"
+},
+"Q073": {
+"id": "jee-hostserver001-lv0vxt1h",
+"year": "2024",
+"skill": "Reading on a new linear scale and thermometer fixed points"
+},
+"Q074": {
+"id": "jee-hostserver001-lv0vy00d",
+"year": "2024",
+"skill": "Temperature scales: Celsius, Fahrenheit and Kelvin conversions"
+},
+"Q075": {
+"id": "jee-hostserver001-lvb2957z",
+"year": "2024",
+"skill": "Specific heat, heat capacity and water equivalent"
+},
+"Q076": {
+"id": "pyq-jm-2024-01-30-s2-phy-04",
+"year": "2024",
+"skill": "Heating curves: temperature versus heat or time"
+},
+"Q077": {
+"id": "jee-hostserver001-m6qii9iz",
+"year": "2025",
+"skill": "Steady-state conduction through one rod or slab: H = KA\u0394T/L"
+},
+"Q078": {
+"id": "jee-hostserver001-m6qipm83",
+"year": "2025",
+"skill": "Newton's law of cooling: time and temperature calculations"
+},
+"Q079": {
+"id": "jee-hostserver001-m6v42bbd",
+"year": "2025",
+"skill": "Newton's law of cooling: time and temperature calculations"
+},
+"Q080": {
+"id": "jee-hostserver001-m9dnlc35",
+"year": "2025",
+"skill": "Specific heat, heat capacity and water equivalent"
+},
+"Q081": {
+"id": "jee-hostserver001-m9e5j908",
+"year": "2025",
+"skill": "Stefan\u2013Boltzmann law: power radiated by a hot body"
+},
+"Q082": {
+"id": "jee-hostserver001-m9fnut77",
+"year": "2025",
+"skill": "Area and volume expansion of solids"
+},
+"Q083": {
+"id": "jee2025-jee_main_2025_2201_s1_q27",
+"year": "2025",
+"skill": "Heating curves: temperature versus heat or time"
+},
+"Q084": {
+"id": "jee2025-jee_main_2025_2201_s1_q50",
+"year": "2025",
+"skill": "Thermal resistance: rods and slabs in series and parallel"
+},
+"Q085": {
+"id": "jee2025-jee_main_2025_2301_s1_q27",
+"year": "2025",
+"skill": "Latent heat calculations: Q = mL"
+},
+"Q086": {
+"id": "pyq-jm-2025-01-24-s2-q44",
+"year": "2025",
+"skill": "Temperature scales: Celsius, Fahrenheit and Kelvin conversions"
+},
+"Q087": {
+"id": "pyq-jm-2026-01-21-s1-q27",
+"year": "2026",
+"skill": "Bimetallic strip and two rods with constant difference in length"
+},
+"Q088": {
+"id": "pyq-jm-2026-01-21-s1-q35",
+"year": "2026",
+"skill": "Specific heat, heat capacity and water equivalent"
+},
+"Q089": {
+"id": "pyq-jm-2026-01-22-s1-q37",
+"year": "2026",
+"skill": "Thermal resistance: rods and slabs in series and parallel"
+},
+"Q090": {
+"id": "pyq-jm-2026-01-24-s1-q35",
+"year": "2026",
+"skill": "Thermal stress in a rod held between rigid supports"
+},
+"Q091": {
+"id": "pyq-jm-2026-01-28-s1-q38",
+"year": "2026",
+"skill": "Heating curves: temperature versus heat or time"
+},
+"Q092": {
+"id": "pyq-jm-2026-01-28-s1-q44",
+"year": "2026",
+"skill": "Mixing with ice or steam: final state of the mixture"
+},
+"Q093": {
+"id": "pyq-jm-2026-04-04-s2-q34",
+"year": "2026",
+"skill": "Linear expansion of solids: \u0394L = \u03b1L\u0394T"
+},
+"Q094": {
+"id": "pyq-jm-2026-04-05-s2-q47",
+"year": "2026",
+"skill": "Latent heat calculations: Q = mL"
+}
+}

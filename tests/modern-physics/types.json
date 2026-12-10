@@ -1,0 +1,1058 @@
+{
+ "chapter": "Modern Physics",
+ "source": "Bhokal JEE Main Physics: Dual Nature, Atoms, Nuclei",
+ "types": [
+  {
+   "id": "AT03",
+   "name": "Bohr orbit scaling: radius and speed with n and Z",
+   "deciding_idea": "r proportional to n^2/Z, v proportional to Z/n",
+   "trap": "r proportional to n, or Z^2",
+   "n_all": 13,
+   "n_2019_26": 13,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 5,
+    "2024": 2,
+    "2025": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 9.077,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU05",
+   "name": "Energy released from binding energies",
+   "deciding_idea": "Q = BE(products) - BE(reactants) (BE per nucleon x A)",
+   "trap": "subtracting the per-nucleon values directly",
+   "n_all": 12,
+   "n_2019_26": 11,
+   "years": {
+    "2003": 1,
+    "2021": 1,
+    "2022": 2,
+    "2023": 1,
+    "2024": 2,
+    "2025": 1,
+    "2026": 4
+   },
+   "last": 2026,
+   "importance": 8.945,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN10",
+   "name": "Photoelectric observations: intensity vs frequency",
+   "deciding_idea": "intensity sets the photocurrent / saturation current; frequency sets K_max and V_0; no time lag",
+   "trap": "thinking intensity changes V_0",
+   "n_all": 16,
+   "n_2019_26": 15,
+   "years": {
+    "2005": 1,
+    "2020": 1,
+    "2021": 2,
+    "2022": 1,
+    "2023": 4,
+    "2024": 4,
+    "2025": 3
+   },
+   "last": 2025,
+   "importance": 8.944,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN07",
+   "name": "Two wavelengths or frequencies on one metal: phi stays fixed",
+   "deciding_idea": "write Einstein for both lights and eliminate; K_max is not proportional to photon energy (doubling nu more than doubles K_max)",
+   "trap": "taking V_0 proportional to 1/lambda (forgetting phi)",
+   "n_all": 18,
+   "n_2019_26": 16,
+   "years": {
+    "2016": 2,
+    "2019": 1,
+    "2020": 3,
+    "2021": 4,
+    "2022": 3,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 8.402,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN14",
+   "name": "de Broglie lambda = h/sqrt(2mK): change of energy",
+   "deciding_idea": "lambda is proportional to 1/sqrt(K); a change in lambda fixes the new K",
+   "trap": "taking lambda proportional to 1/K",
+   "n_all": 14,
+   "n_2019_26": 13,
+   "years": {
+    "2005": 1,
+    "2019": 1,
+    "2020": 2,
+    "2021": 3,
+    "2022": 1,
+    "2023": 2,
+    "2025": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 7.66,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN05",
+   "name": "Einstein equation: K_max, V_0, v_max from one wavelength",
+   "deciding_idea": "K_max = hc/lambda - phi = eV_0",
+   "trap": "using lambda_0 for lambda, or eV and J mixed",
+   "n_all": 11,
+   "n_2019_26": 9,
+   "years": {
+    "2006": 1,
+    "2009": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 3,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 6.401,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT10",
+   "name": "Spectral series: Rydberg ratios",
+   "deciding_idea": "1/lambda = R Z^2 (1/n1^2 - 1/n2^2); ratios of lines within and between series",
+   "trap": "wrong lower level of a series",
+   "n_all": 15,
+   "n_2019_26": 14,
+   "years": {
+    "2018": 1,
+    "2019": 3,
+    "2021": 4,
+    "2022": 3,
+    "2023": 2,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 6.25,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN15",
+   "name": "Comparing particles at the same K (or speed)",
+   "deciding_idea": "same K: lambda proportional to 1/sqrt(m); same speed: 1/m",
+   "trap": "using the same-V rule (charge) where it does not apply",
+   "n_all": 12,
+   "n_2019_26": 12,
+   "years": {
+    "2020": 1,
+    "2021": 3,
+    "2022": 2,
+    "2023": 3,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 6.13,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU01",
+   "name": "Nuclear radius R = R_0 A^(1/3)",
+   "deciding_idea": "R proportional to A^(1/3)",
+   "trap": "R proportional to A",
+   "n_all": 9,
+   "n_2019_26": 9,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 2,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 6.041,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT11",
+   "name": "Series limit vs first line",
+   "deciding_idea": "shortest lambda = series limit (n2 -> infinity); longest = first line (n2 = n1 + 1)",
+   "trap": "swapping shortest and longest",
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2023": 1,
+    "2024": 3,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 5.932,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU04",
+   "name": "Mass defect and binding energy per nucleon from masses",
+   "deciding_idea": "Delta m = Z m_p + N m_n - M; BE/A",
+   "trap": "using A m_p, or forgetting /A",
+   "n_all": 11,
+   "n_2019_26": 8,
+   "years": {
+    "2004": 1,
+    "2010": 1,
+    "2017": 1,
+    "2020": 1,
+    "2023": 2,
+    "2024": 3,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 5.876,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN04",
+   "name": "Work function, threshold frequency, cut-off wavelength",
+   "deciding_idea": "phi = h nu_0 = hc/lambda_0; emission only if lambda < lambda_0",
+   "trap": "thinking intensity can make up for long wavelength",
+   "n_all": 8,
+   "n_2019_26": 7,
+   "years": {
+    "2004": 1,
+    "2023": 2,
+    "2024": 2,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.561,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT05",
+   "name": "Angular momentum quantisation",
+   "deciding_idea": "L = nh/(2pi): find n from the energy, then L (or E from L)",
+   "trap": "using n of the initial level",
+   "n_all": 9,
+   "n_2019_26": 8,
+   "years": {
+    "2017": 1,
+    "2022": 3,
+    "2023": 1,
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.405,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN02",
+   "name": "Photon flux from source power",
+   "deciding_idea": "photons per second n = P lambda/(hc); at equal power n is proportional to lambda",
+   "trap": "taking n proportional to frequency",
+   "n_all": 9,
+   "n_2019_26": 7,
+   "years": {
+    "2010": 1,
+    "2017": 1,
+    "2020": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.876,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT09",
+   "name": "Energy levels, transitions, ionisation and excitation from a level",
+   "deciding_idea": "energy needed or emitted = difference of levels E_n = -13.6 Z^2/n^2 (ionisation = n -> infinity)",
+   "trap": "using the ground-state value, adding level energies",
+   "n_all": 16,
+   "n_2019_26": 10,
+   "years": {
+    "2002": 1,
+    "2003": 2,
+    "2009": 1,
+    "2013": 1,
+    "2016": 1,
+    "2019": 3,
+    "2020": 1,
+    "2021": 2,
+    "2022": 1,
+    "2023": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 4.67,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT13",
+   "name": "Hydrogen-like ions: energy proportional to Z^2",
+   "deciding_idea": "E_n = -13.6 Z^2/n^2: find Z or n from given energy or frequency",
+   "trap": "Z instead of Z^2",
+   "n_all": 13,
+   "n_2019_26": 10,
+   "years": {
+    "2011": 1,
+    "2014": 1,
+    "2018": 1,
+    "2019": 2,
+    "2020": 1,
+    "2021": 2,
+    "2022": 1,
+    "2023": 3,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 4.194,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN11",
+   "name": "V_0 (or K_max) vs frequency graph",
+   "deciding_idea": "slope h/e is the same for every metal; intercept on nu axis = nu_0; h from two points",
+   "trap": "different slopes for different metals",
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2004": 1,
+    "2019": 1,
+    "2023": 2,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.771,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU12",
+   "name": "Radioactive decay law and half-life",
+   "deciding_idea": "N = N_0 (1/2)^(t/T); fraction left and time for a fraction",
+   "trap": "decayed vs remaining fraction",
+   "n_all": 10,
+   "n_2019_26": 10,
+   "years": {
+    "2020": 1,
+    "2021": 5,
+    "2022": 3,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 3.641,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT07",
+   "name": "Orbital period, frequency, current, magnetic moment, field at nucleus",
+   "deciding_idea": "T proportional to n^3/Z^2; I proportional to Z^2/n^3; mu proportional to n; B proportional to Z^3/n^5",
+   "trap": "wrong power of n",
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2017": 1,
+    "2020": 1,
+    "2021": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.614,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU07",
+   "name": "Energy or power from a macroscopic amount",
+   "deciding_idea": "number of nuclei = (mass/molar mass) N_A, times energy per event (or per pair)",
+   "trap": "per nucleus vs per reaction confusion",
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2017": 1,
+    "2020": 1,
+    "2023": 1,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.438,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN03",
+   "name": "Radiation force and pressure",
+   "deciding_idea": "F = P/c when absorbed, 2P/c when perfectly reflected; pressure = I/c or 2I/c",
+   "trap": "forgetting the factor 2 for reflection",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2023": 1,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.152,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT01a",
+   "name": "Alpha scattering: distance of closest approach",
+   "deciding_idea": "K = k(2e)(Ze)/r_0, so r_0 proportional to Z/K",
+   "trap": "forgetting the alpha charge 2e",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.14,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU10",
+   "name": "Counting alpha and beta decays",
+   "deciding_idea": "alpha changes A by 4; A fixes the alphas, then Z fixes the betas",
+   "trap": "betas counted from A",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2022": 2,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.119,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN08",
+   "name": "Speed ratio of photoelectrons",
+   "deciding_idea": "v_max is proportional to sqrt(K_max) = sqrt(E - phi), not to sqrt(E)",
+   "trap": "ratio of photon energies used for speeds",
+   "n_all": 11,
+   "n_2019_26": 8,
+   "years": {
+    "2003": 1,
+    "2016": 1,
+    "2017": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 2,
+    "2022": 3,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 3.116,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU09a",
+   "name": "Conservation of A and Z in nuclear reactions",
+   "deciding_idea": "mass number and charge balance identify the missing particle or fragment",
+   "trap": "balancing only A",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2024": 3,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.92,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN16",
+   "name": "Comparing particles accelerated by the same V",
+   "deciding_idea": "K = qV, so lambda proportional to 1/sqrt(mq): the charge enters",
+   "trap": "forgetting the charge of alpha (2e)",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 1,
+    "2021": 3,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.852,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN18",
+   "name": "Photon versus material particle",
+   "deciding_idea": "photon E = pc, particle K = p^2/2m; same E gives lambda_e/lambda_ph = sqrt(E/2mc^2)",
+   "trap": "using p = E/c for the electron",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2020": 1,
+    "2021": 2,
+    "2022": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.737,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT15",
+   "name": "Excitation by electron impact vs by photon",
+   "deciding_idea": "an electron can give any part of its energy (excites every level up to its energy); a photon must match a level gap exactly",
+   "trap": "treating the electron like a photon",
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2023": 1,
+    "2024": 3
+   },
+   "last": 2024,
+   "importance": 2.642,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN21a",
+   "name": "Charged particle in an electric field: lambda changes with time",
+   "deciding_idea": "v(t) changes (eE/m) so lambda(t) = h/(m v(t))",
+   "trap": "thinking lambda stays fixed",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.512,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT02",
+   "name": "Rutherford model, its limits, Bohr postulates (concepts)",
+   "deciding_idea": "tiny massive nucleus (few rebound); classical orbit should radiate; Bohr: stationary orbits, L = nh/2pi, photon = level difference",
+   "trap": "mixing Rutherford and Bohr statements",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 2,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.459,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN17",
+   "name": "Equal de Broglie wavelengths",
+   "deciding_idea": "equal lambda means equal momentum; K = p^2/2m is proportional to 1/m",
+   "trap": "equal lambda read as equal K or equal speed",
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 2,
+    "2023": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.447,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU13",
+   "name": "Activity A = lambda N",
+   "deciding_idea": "activity proportional to number left; N from activity and half-life",
+   "trap": "activity treated as constant",
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2019": 1,
+    "2021": 3,
+    "2022": 3
+   },
+   "last": 2022,
+   "importance": 2.422,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN22",
+   "name": "Wave or particle nature: which phenomenon shows which",
+   "deciding_idea": "interference, diffraction, polarisation = wave; photoelectric, Compton = particle; Davisson-Germer = electron waves",
+   "trap": "calling photoelectric effect a wave effect",
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2002": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.382,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN13",
+   "name": "Photoelectrons in a magnetic field",
+   "deciding_idea": "r = mv/(eB) = sqrt(2mK)/(eB) gives K_max, then phi",
+   "trap": "using r = mv/B without e, or K = (eBr)^2/m",
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2020": 1,
+    "2021": 2,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.327,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU03",
+   "name": "Mass-energy equivalence",
+   "deciding_idea": "E = mc^2; 1 u = 931.5 MeV",
+   "trap": "using c instead of c^2",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.28,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU09b",
+   "name": "Binding-energy curve and nuclear force (concepts)",
+   "deciding_idea": "BE/A nearly constant for A 30-170 (short-range, saturated force); fission of heavy and fusion of light release energy",
+   "trap": "calling nuclear force long-range",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2023": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.152,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN06",
+   "name": "Light given as a wave expression with several frequencies",
+   "deciding_idea": "the highest frequency component (nu = omega/2pi) sets K_max",
+   "trap": "using omega as nu, or the lower frequency",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 2,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.079,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT08a",
+   "name": "Bohr quantisation in another potential",
+   "deciding_idea": "force balance with the given U(r) + mvr = nh/2pi gives r proportional to n^x",
+   "trap": "using Coulomb results",
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2003": 1,
+    "2019": 1,
+    "2021": 1,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.055,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU06",
+   "name": "Q-value from masses",
+   "deciding_idea": "Q = (mass in - mass out) c^2",
+   "trap": "sign reversed",
+   "n_all": 6,
+   "n_2019_26": 4,
+   "years": {
+    "2005": 1,
+    "2006": 1,
+    "2020": 1,
+    "2022": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.972,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT17",
+   "name": "Recoil of the atom on photon emission",
+   "deciding_idea": "p_atom = E/c, v = E/(Mc); photon energy slightly less than the level gap",
+   "trap": "ignoring recoil or using sqrt(2E/M)",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 2,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.935,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU08",
+   "name": "Momentum sharing in a decay at rest",
+   "deciding_idea": "fragments share momentum equally: K proportional to 1/m; K_alpha = Q (A-4)/A",
+   "trap": "giving all Q to the alpha",
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2010": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.918,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU16",
+   "name": "Two radioactive substances compared over time",
+   "deciding_idea": "N_1/N_2 = (N_01/N_02) e^{-(lambda_1 - lambda_2) t}; equal activity at a time",
+   "trap": "comparing with one half-life",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2021": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.865,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN19",
+   "name": "de Broglie and momentum conservation",
+   "deciding_idea": "momentum conserved: break-up at rest gives equal and opposite p, equal lambda; collisions add p as vectors (1/lambda)",
+   "trap": "lambda proportional to 1/mass of fragments",
+   "n_all": 7,
+   "n_2019_26": 5,
+   "years": {
+    "2017": 1,
+    "2018": 1,
+    "2019": 2,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.721,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT04",
+   "name": "K, U and E in a Bohr orbit",
+   "deciding_idea": "K = -E, U = 2E, K/U = -1/2",
+   "trap": "K/U = 2 or sign errors",
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2008": 1,
+    "2022": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.708,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT01b",
+   "name": "Alpha scattering: impact parameter",
+   "deciding_idea": "b proportional to cot(theta/2)",
+   "trap": "using cot(theta) or tan",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.66,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU14",
+   "name": "Mean life vs half-life",
+   "deciding_idea": "tau = T/ln 2 = 1/lambda",
+   "trap": "tau = T or T ln 2 upside down",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.577,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT12",
+   "name": "Number of spectral lines from a sample",
+   "deciding_idea": "a sample excited to n gives n(n-1)/2 lines",
+   "trap": "n - 1 lines or n lines",
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2012": 1,
+    "2021": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.524,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN23",
+   "name": "X-ray cut-off wavelength (Duane-Hunt)",
+   "deciding_idea": "all of eV goes to one photon: lambda_min = hc/(eV), independent of the target",
+   "trap": "thinking the target metal changes lambda_min",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 3,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.495,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN01",
+   "name": "Photon energy and momentum",
+   "deciding_idea": "E = hc/lambda, p = h/lambda = E/c; energy bookkeeping of absorbed and emitted photons",
+   "trap": "using p = mv or mixing nm and m",
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2007": 1,
+    "2021": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.494,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN20",
+   "name": "Thermal de Broglie wavelength",
+   "deciding_idea": "lambda = h/sqrt(3mkT) for rms speed: proportional to 1/sqrt(mT)",
+   "trap": "using kT/2 or 1/T instead of 1/sqrt(T)",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2021": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.43,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU11",
+   "name": "Beta decay processes",
+   "deciding_idea": "beta-minus: n -> p + e- + antineutrino; beta-plus: p -> n + e+ + neutrino",
+   "trap": "wrong neutrino type or a free proton decaying",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU17",
+   "name": "Successive decay P -> Q -> R",
+   "deciding_idea": "Q rises, peaks, then falls; R rises to N_0; P falls exponentially",
+   "trap": "Q growing without limit",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU15",
+   "name": "Two decay modes in parallel",
+   "deciding_idea": "lambda = lambda_1 + lambda_2, so 1/T = 1/T_1 + 1/T_2",
+   "trap": "adding half-lives",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2021": 2,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.327,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN21b",
+   "name": "Charged particle in a magnetic field: lambda constant",
+   "deciding_idea": "magnetic force does no work, speed constant, lambda unchanged",
+   "trap": "thinking lambda changes with the bending",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT18",
+   "name": "Electron capture: photon energy = K + binding energy",
+   "deciding_idea": "free electron captured into level n emits K + 13.6 Z^2/n^2",
+   "trap": "emitting only K or only 13.6",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT19",
+   "name": "Minimum energy for a given series to appear",
+   "deciding_idea": "a series ending on level k appears only if atoms reach n >= k+1: E_min = E(k+1) - E(1)",
+   "trap": "raising the atom only to the lower level k of the series",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true
+  },
+  {
+   "id": "NU02",
+   "name": "Nuclear density independent of A",
+   "deciding_idea": "mass proportional to A, volume proportional to A, density same for all nuclei",
+   "trap": "density proportional to A",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.619,
+   "asked_2019_26": true
+  },
+  {
+   "id": "DN12",
+   "name": "Photocurrent from intensity and efficiency",
+   "deciding_idea": "i = eta e (P/h nu); only light above threshold ejects electrons",
+   "trap": "counting below-threshold light",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.472,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT06",
+   "name": "de Broglie waves in a Bohr orbit",
+   "deciding_idea": "2 pi r_n = n lambda: the orbit holds n wavelengths",
+   "trap": "using lambda = 2 pi r",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2018": 1,
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.377,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT08b",
+   "name": "Heavier orbiting particle (muonic atom)",
+   "deciding_idea": "r proportional to 1/m, E proportional to m",
+   "trap": "r proportional to m",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true
+  },
+  {
+   "id": "AT16",
+   "name": "Inelastic collision excitation with momentum conservation",
+   "deciding_idea": "minimum K to excite = Delta E (1 + m/M) because momentum must be kept",
+   "trap": "K_min = Delta E",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true
+  }
+ ],
+ "unclassified": 0
+}

@@ -1,0 +1,11 @@
+# Thermodynamics (Physics) draft notes
+- 35 types, all 115 train questions placed once, none unplaced, none out of scope.
+- Held-out 2026: 13/14 placed (92.9%). Q122 unplaced: closed cycle whose curved path is given by an equation, work by integrating P dV (parabola). Suggest widening TX26 or adding a type.
+- Unsure: TX26 (circle/ellipse/triangle area) may need to be "any closed-loop area incl. integrals".
+- Unsure: TX27 is coarse (5 questions, different leg mixes); may split into isothermal-loop work vs leg-by-leg Q/W values.
+- Unsure: TX14 (molar heat capacity of a process, incl. real gas Q094) mixes 3 questions that may be 2 ideas; Q013 sits here though its subtopic is Polytropic (held by TX24/25).
+- TX02/TX03 are small (2 questions each); TX03 holds Q100 (isobaric/isochoric subtopic) which is really a gas-law reading idea.
+- TX09 merges dU from nCvdT and U=3PV+4 (identify f); kept as one idea, test_count 2.
+- Q058 (kinetic) and Q128-style statements (zeroth law, intensive/extensive) are one-offs; kept in TX04 and TX01.
+- Entropy, enthalpy and zeroth law appear only in statement questions; no entropy-change type was needed.
+- Pictures: only where the real paper draws one (graphs, cycles, T-S diagram); most numericals no.

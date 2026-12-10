@@ -1,0 +1,2204 @@
+{
+ "chapter": "Sets and Relations",
+ "subject": "Mathematics",
+ "slug": "sets-and-relations",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "All 12 held-out 2026 questions fit (Q108 fits SR28 once renamed to free-pair counting). Splits: SR05 (no-two-consecutive), SR10 (sums of 4,6,9 representability), SR12 (double counting Q017). Added SR34 Cartesian product (syllabus, no Bhokal question). Train moves: Q042 to SR10a (coprime sum = residue classes), Q015 to SR16 (2^(mn)), Q088 to SR17 (SR19 now = chain only), Q086/Q034/Q085 to SR27 (f(a)=f(b) equivalence and classes; Q086/Q106 are duplicates). Levels fixed (SR20 1-2, SR24/SR27 1-3, several to 2-4 with named hard forms). Bhokal duplicates (Q089/Q107, Q092/Q100, Q058/Q103, Q087/Q105) inflate counts. Unsure: SR02 joins two single-question number-theory ideas; teacher could split. Antisymmetric/partial order not in types (out of syllabus).",
+ "held_out_fit": "12/12 = 100% (Q108 reflexive+symmetric count is a close cousin of SR28, slightly stretched)",
+ "n_types": 37,
+ "n_questions_placed": 119,
+ "warnings": [],
+ "types": [
+  {
+   "id": "SR01",
+   "name": "Solve the defining equation or inequality to find the elements of a set",
+   "deciding_idea": "Solve the trig, modulus or exponential condition over the stated domain (Z, N, R, 1..100) to list or count the members, or to compare two such sets.",
+   "trap": "Removing a modulus without splitting the cases (x<-4, -4<=x<0, x>=0), or keeping a root that lies outside its own case or the stated domain.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Sets and their representation",
+   "subtopic": "Roster form, set-builder form and elements of a described set",
+   "variants": [
+    "two trig-equation sets P and Q: decide P = Q or P subset Q",
+    "integers n with |n^2-10n+19| < 6 (two quadratic inequalities)",
+    "n in 1..100 with 11^n > 10^n + 9^n (divide by 11^n, decreasing function)",
+    "hard: number of real x with (|x|-3)|x+4| = 6 (three cases, reject roots outside each case)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2016": 1,
+    "2021": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.275,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ITWzRryGcqebgm3ACxWNT",
+    "jee-hostserver001-ElJhwaKkT1JdIO9sfl1kmhw02h6",
+    "pyq-jm-2021-07-22-s2-q88",
+    "jee-hostserver001-1lgxwachw"
+   ],
+   "bhokal_topic": "Sets and their representation",
+   "bhokal_subtopic": "Roster form, set-builder form and elements of a described set",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgxwachw",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgxwachw",
+    "hard": "jee-hostserver001-ElJhwaKkT1JdIO9sfl1kmhw02h6"
+   }
+  },
+  {
+   "id": "SR02",
+   "name": "Count the elements of a set given by a remainder or gcd condition",
+   "deciding_idea": "Work modulo a number: remainders of powers repeat in a cycle (3^n mod 7 has period 6), and coprime pairs m<n are counted denominator by denominator (Euler phi).",
+   "trap": "Using the modulus 7 instead of the cycle length 6 for the exponent; counting 2/4 and 1/2 as different fractions.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Sets and their representation",
+   "subtopic": "Roster form, set-builder form and elements of a described set",
+   "variants": [
+    "fractions m/n in lowest terms with m < n <= 10 (sum of phi(n))",
+    "hard: n in 10..100 with 3^n - 3 a multiple of 7 (cycle of remainders)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lgnzb2hr",
+    "jee2025-jee_main_2025_2201_s1_q18"
+   ],
+   "bhokal_topic": "Sets and their representation",
+   "bhokal_subtopic": "Roster form, set-builder form and elements of a described set",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lgnzb2hr",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2201_s1_q18",
+    "hard": "jee-hostserver001-lgnzb2hr"
+   }
+  },
+  {
+   "id": "SR03",
+   "name": "Number of subsets with a simple condition (2^n and complement)",
+   "deciding_idea": "Count all 2^n subsets, then remove the family that breaks the condition (all-odd subsets, subsets missing B, subsets with fewer than k elements).",
+   "trap": "Forgetting to remove the empty set, or subtracting the wrong excluded family.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Subsets and power set",
+   "subtopic": "Subsets, proper subsets and the number of subsets 2^n",
+   "variants": [
+    "subsets of A x B with at least 3 elements (n(A x B) = 8)",
+    "non-empty subsets of 1..100 with even product = 2^100 - 2^50",
+    "subsets C of A with C meeting B = 2^7 - 2^4",
+    "sets X with A subset X subset B: 2^(n(B)-n(A))"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2015": 1,
+    "2019": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.705,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-l91h0jo8",
+    "jee-hostserver001-WCJJppkqk0JTLAItniIrv",
+    "jee-hostserver001-1l6hzials"
+   ],
+   "bhokal_topic": "Subsets and power set",
+   "bhokal_subtopic": "Subsets, proper subsets and the number of subsets 2^n",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6hzials",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6hzials"
+   }
+  },
+  {
+   "id": "SR04",
+   "name": "Equation on the number of subsets 2^m - 2^n",
+   "deciding_idea": "Total subsets are 2^m and 2^n; factor 2^n(2^(m-n)-1) to find m and n",
+   "trap": "Trying values instead of factorising 2^n(2^(m-n) - 1): 112 = 2^4 x 7 gives n = 4, m = 7.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Subsets and power set",
+   "subtopic": "Subsets, proper subsets and the number of subsets 2^n",
+   "variants": [
+    "2^m - 2^n = 112",
+    "2^m - 2^n = 56"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.902,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3iz5nbJtSww5lL4Sg9jgy2xukfxgtuou",
+    "jee-hostserver001-jaoe38c1lscn4dk2"
+   ],
+   "bhokal_topic": "Subsets and power set",
+   "bhokal_subtopic": "Subsets, proper subsets and the number of subsets 2^n",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lscn4dk2",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lscn4dk2"
+   }
+  },
+  {
+   "id": "SR05a",
+   "name": "Subsets whose element sum meets a condition",
+   "deciding_idea": "Sort the elements by remainder (mod 3) or by role, count the subsets whose sum fits by cases, and use the complement for 'either-or' membership rules.",
+   "trap": "Multiplying choices as if the sum condition were independent across elements; forgetting the empty set is excluded.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Subsets and power set",
+   "subtopic": "Subsets, proper subsets and the number of subsets 2^n",
+   "variants": [
+    "non-empty subsets of {1,2,3,5,7,10,11} with sum a multiple of 3",
+    "hard: B (either 1 not in T or 2 in T) union C (sum prime): count C outside B by listing"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6f35cin",
+    "jee-hostserver001-1ldv2tpr1"
+   ],
+   "bhokal_topic": "Subsets and power set",
+   "bhokal_subtopic": "Subsets, proper subsets and the number of subsets 2^n",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldv2tpr1",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ldv2tpr1"
+   }
+  },
+  {
+   "id": "SR05b",
+   "name": "Subsets with no two consecutive numbers",
+   "deciding_idea": "Count by the recurrence a(n) = a(n-1) + a(n-2) (n is in or out) or by the gap method C(n-k+1, k) for k-element subsets.",
+   "trap": "Dropping the empty set when the question counts it; starting the recurrence with wrong initial values.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Subsets and power set",
+   "subtopic": "Subsets, proper subsets and the number of subsets 2^n",
+   "variants": [
+    "n(S_5): subsets of {1..5} with no two consecutive (13)",
+    "k-element subsets of {1..n} with no two consecutive"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m9e5j7ge"
+   ],
+   "bhokal_topic": "Subsets and power set",
+   "bhokal_subtopic": "Subsets, proper subsets and the number of subsets 2^n",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9e5j7ge",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9e5j7ge"
+   }
+  },
+  {
+   "id": "SR06",
+   "name": "Algebra of sets: decide which set statement must hold",
+   "deciding_idea": "Use the set laws (distributive, De Morgan, absorption) to prove a statement, and a small concrete counterexample to break one.",
+   "trap": "A n B = A n C alone does not give B = C (cancellation needs the union condition too); one counterexample with tiny sets settles a 'not true' option.",
+   "level": "2-4",
+   "shape": "statements",
+   "topic": "Operations on sets",
+   "subtopic": "Algebra of sets: laws and simplifying set expressions",
+   "variants": [
+    "A n B = A n C and A u B = A u C imply B = C",
+    "simplify a set expression with De Morgan's laws",
+    "hard: given empty != A n B subset C, pick the statement that need not hold"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2009": 1,
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.232,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ljalzt2e",
+    "jee-hostserver001-O7qOj5q59aigrfqtMA3rsa0w2w9jxae4toq"
+   ],
+   "bhokal_topic": "Operations on sets",
+   "bhokal_subtopic": "Algebra of sets: laws and simplifying set expressions",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-O7qOj5q59aigrfqtMA3rsa0w2w9jxae4toq",
+   "anchor_level": "hard",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-O7qOj5q59aigrfqtMA3rsa0w2w9jxae4toq"
+   }
+  },
+  {
+   "id": "SR07",
+   "name": "Disjoint ordered pairs of subsets",
+   "deciding_idea": "Each element has 3 choices (in Y only, Z only, neither) so count 3^n",
+   "trap": "Using 2^n x 2^n",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Operations on sets",
+   "subtopic": "Disjoint sets and partitions of a set into groups",
+   "variants": [
+    "ordered pairs (Y,Z) with Y∩Z empty"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2012": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.294,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-WSabZw5gL3VAFWgcOz1qpqahkk8e9ppyl",
+    "pyq-jm-2026-01-24-s2-q25"
+   ],
+   "bhokal_topic": "Operations on sets",
+   "bhokal_subtopic": "Disjoint sets and partitions of a set into groups",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s2-q25",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/sets-and-relations/anchor_imgs/pyq-jm-2026-01-24-s2-q25.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s2-q25"
+   }
+  },
+  {
+   "id": "SR08",
+   "name": "Operations on sets of real numbers written as intervals",
+   "deciding_idea": "Solve each modulus, quadratic or discriminant condition into intervals, then take union, intersection, difference or complement on the number line.",
+   "trap": "Open versus closed ends at the boundary; A - B taken as B - A; complement taken in R when the question restricts to Z.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Operations on sets",
+   "subtopic": "Intervals and regions: operations on sets of real numbers and points in the plane",
+   "variants": [
+    "A - B, A n B, A u B for modulus sets such as |x^2-10| <= 6 and |x-2| > 1",
+    "parameter set from 'both roots real' compared with an interval",
+    "hard: (A n B n C) complement intersected with Z, then number of its subsets"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 2,
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.102,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0lH3KaKfqfK9WMpOSp7k9k2k5kheoi8",
+    "jee-hostserver001-B2HRGK7dEczQF7C94Njgy2xukf0qgrp2",
+    "jee-hostserver001-1ktep0ng3",
+    "pyq-jm-2026-01-21-s2-q05"
+   ],
+   "bhokal_topic": "Operations on sets",
+   "bhokal_subtopic": "Intervals and regions: operations on sets of real numbers and points in the plane",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: A - B, A n B, A u B for modulus sets such as |x^2-10| <= 6 and |x-2| > 1; parameter set from 'both roots real' compared with an interval; hard: (A n B n C) complement intersected with Z, then number of its subsets",
+   "anchor": "pyq-jm-2026-01-21-s2-q05",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/sets-and-relations/anchor_imgs/pyq-jm-2026-01-21-s2-q05.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s2-q05",
+    "hard": "jee-hostserver001-1ktep0ng3"
+   }
+  },
+  {
+   "id": "SR09",
+   "name": "Sets of points in the plane: inclusion and intersection of regions",
+   "deciding_idea": "Read each condition as a region (rectangle from |x-a|<1, diamond |x|+|y|<=3, strip |x+y|>=3, ellipse, circle) and test corners or intersection points to decide A subset B or to list A n B.",
+   "trap": "Checking only the centre: a rectangle's corner can lie outside the ellipse; |x+y| >= 3 is a pair of half-planes, not |x|+|y| >= 3.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Operations on sets",
+   "subtopic": "Intervals and regions: operations on sets of real numbers and points in the plane",
+   "variants": [
+    "rectangle versus ellipse: which contains which",
+    "strip n diamond restricted to the axes, sum of |x+y|",
+    "hard: points of circle n ellipse, lattice points in a disc, then the number of one-one functions between them"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2018": 1,
+    "2025": 4
+   },
+   "last": 2025,
+   "importance": 4.168,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-DFFepIdax5IrxuOX",
+    "jee-hostserver001-m6t9xss4",
+    "jee-hostserver001-m9dul8v0",
+    "jee-hostserver001-m9ghxlif",
+    "jee2025-jee_main_2025_2301_s2_q15"
+   ],
+   "bhokal_topic": "Operations on sets",
+   "bhokal_subtopic": "Intervals and regions: operations on sets of real numbers and points in the plane",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: rectangle versus ellipse: which contains which; strip n diamond restricted to the axes, sum of |x+y|; hard: points of circle n ellipse, lattice points in a disc, then the number of one-one functions between them",
+   "anchor": "jee-hostserver001-m6t9xss4",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2301_s2_q15",
+    "medium": "jee-hostserver001-m6t9xss4",
+    "hard": "jee-hostserver001-m9ghxlif"
+   }
+  },
+  {
+   "id": "SR10a",
+   "name": "Sum of the elements of a set built from residue classes (APs) by union, intersection, difference",
+   "deciding_idea": "Each set is a residue class (an AP); an intersection is an AP with the LCM as difference, a union or difference follows inclusion-exclusion, and 'coprime to N' means removing multiples of N's primes; then sum by the AP formula.",
+   "trap": "Wrong first common term or last term in the range; forgetting to add back the multiples of both primes.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Operations on sets",
+   "subtopic": "Union, intersection, difference and symmetric difference of given sets",
+   "variants": [
+    "sum of A n (B - C) with B = 3k+1, C = even, A = n <= 100",
+    "3-digit numbers in 9k+2 or 9k+l with a given sum: find l",
+    "sum of numbers in 1..100 coprime to 24",
+    "hard: sum of even numbers up to 200 coprime to 45"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 2,
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 1.475,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krygqgjj",
+    "jee-hostserver001-iQP8FXc5rG0uqHHQlB1klrjjed5",
+    "jee-hostserver001-1l58apr54",
+    "jee-hostserver001-1l5bb3057"
+   ],
+   "bhokal_topic": "Operations on sets",
+   "bhokal_subtopic": "Union, intersection, difference and symmetric difference of given sets",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: sum of A n (B - C) with B = 3k+1, C = even, A = n <= 100; 3-digit numbers in 9k+2 or 9k+l with a given sum: find l; sum of numbers in 1..100 coprime to 24; hard: sum of even numbers up to 200 coprime to 45",
+   "anchor": "jee-hostserver001-1l58apr54",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l5bb3057",
+    "hard": "jee-hostserver001-1l58apr54"
+   }
+  },
+  {
+   "id": "SR10b",
+   "name": "Numbers expressible as sums of given elements",
+   "deciding_idea": "List which numbers are sums (with repetition) of the given elements; once as many consecutive numbers as the smallest element are reachable, every larger number is reachable, so only a few numbers are missing.",
+   "trap": "Assuming every number above the largest element is reachable (11 is not a sum of 4, 6, 9).",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Operations on sets",
+   "subtopic": "Union, intersection, difference and symmetric difference of given sets",
+   "variants": [
+    "hard: S = {4,6,9}, T = {9..1000}: sum of T - A"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6p3rlat"
+   ],
+   "bhokal_topic": "Operations on sets",
+   "bhokal_subtopic": "Union, intersection, difference and symmetric difference of given sets",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6p3rlat",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l6p3rlat"
+   }
+  },
+  {
+   "id": "SR11",
+   "name": "Two-set counting n(A u B), 'neither' and percentages",
+   "deciding_idea": "n(A u B) = n(A) + n(B) - n(A n B); 'neither' = total minus n(A u B); multiples of two numbers overlap in multiples of their LCM.",
+   "trap": "Multiples of both 3 and 4 are multiples of 12; 'A but not B' is n(A) - n(A n B), not n(A) - n(B).",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Venn diagrams and counting elements",
+   "subtopic": "Two-set counting: n(A union B) word problems",
+   "variants": [
+    "n in [100, 700] that are multiples of neither 3 nor 4",
+    "smallest subset of 1..50 containing the multiples of 2 and of 7 = n(A u B)",
+    "two newspapers with percentages of each region reading adverts"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.112,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-bm95iHHu7AMPxaoEUQ18hoxe66ijvwvu5os",
+    "jee-hostserver001-mW5EIn2EI2rmTjurp27k9k2k5foidxf",
+    "jee-hostserver001-lvc57bbi"
+   ],
+   "bhokal_topic": "Venn diagrams and counting elements",
+   "bhokal_subtopic": "Two-set counting: n(A union B) word problems",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lvc57bbi",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lvc57bbi"
+   }
+  },
+  {
+   "id": "SR12a",
+   "name": "Three-set inclusion-exclusion with 'exactly' and 'none' counts",
+   "deciding_idea": "Use n(A u B u C) = sum n(A) - sum n(A n B) + n(A n B n C); exactly two = sum n(A n B) - 3 n(A n B n C).",
+   "trap": "Mixing 'exactly two' with 'at least two'; forgetting the 'none' group in the total.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Venn diagrams and counting elements",
+   "subtopic": "Three-set counting by inclusion-exclusion",
+   "variants": [
+    "students 1..140 by divisibility by 2, 3, 5: how many opted none",
+    "medals 48, 25, 18 to 60 men, 5 got all three: how many got exactly two"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.722,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-l7sKsDq2kn1zBOJ3jUvQF",
+    "jee-hostserver001-1lguwarzq"
+   ],
+   "bhokal_topic": "Venn diagrams and counting elements",
+   "bhokal_subtopic": "Three-set counting by inclusion-exclusion",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lguwarzq",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lguwarzq"
+   }
+  },
+  {
+   "id": "SR12b",
+   "name": "Double counting element-set memberships",
+   "deciding_idea": "Count (element, set) memberships two ways: the sum of the set sizes equals n(T) times the number of sets each element lies in.",
+   "trap": "Dividing the wrong way (50 x 10 / 20 gives n(T) = 25, then 5n / 6 = 25).",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Venn diagrams and counting elements",
+   "subtopic": "Three-set counting by inclusion-exclusion",
+   "variants": [
+    "50 sets X_i of 10 elements, each element in exactly 20 of them; sets Y_i of 5, each element in 6: find n"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1p4U7IKhG25B9jE6nSjgy2xukfakf6tf"
+   ],
+   "bhokal_topic": "Venn diagrams and counting elements",
+   "bhokal_subtopic": "Three-set counting by inclusion-exclusion",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1p4U7IKhG25B9jE6nSjgy2xukfakf6tf",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1p4U7IKhG25B9jE6nSjgy2xukfakf6tf"
+   }
+  },
+  {
+   "id": "SR13",
+   "name": "Least and greatest overlap of two groups",
+   "deciding_idea": "Bound the overlap: n(A) + n(B) - n(U) <= n(A n B) <= min(n(A), n(B)); with ranges on each group, push every count to its extreme to get the range.",
+   "trap": "Giving one exact value when only a range is fixed; forgetting the lower bound n(A)+n(B)-100.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Venn diagrams and counting elements",
+   "subtopic": "Least and greatest possible overlap and range of counts",
+   "variants": [
+    "63% read A, 76% read B: a possible value of x",
+    "73% coffee, 65% tea: the value x cannot take",
+    "hard: 89% and 98%, the set K cannot belong to",
+    "hard: three subjects with at-least / at-most ranges and given pairwise overlaps: range of 'all three'"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 2,
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.492,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-A6axaqgESreYfYvDBFjgy2xukfg6ejul",
+    "jee-hostserver001-D2PrxSbbi6MwpADcmujgy2xukf8zgpnm",
+    "jee-hostserver001-1ktbcom3g",
+    "jee-hostserver001-lv0vxdqq"
+   ],
+   "bhokal_topic": "Venn diagrams and counting elements",
+   "bhokal_subtopic": "Least and greatest possible overlap and range of counts",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: 63% read A, 76% read B: a possible value of x; 73% coffee, 65% tea: the value x cannot take; hard: 89% and 98%, the set K cannot belong to; hard: three subjects with at-least / at-most ranges and given pairwise overlaps: range of 'all three'",
+   "anchor": "jee-hostserver001-lv0vxdqq",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-A6axaqgESreYfYvDBFjgy2xukfg6ejul",
+    "hard": "jee-hostserver001-lv0vxdqq"
+   }
+  },
+  {
+   "id": "SR14",
+   "name": "Reading a Venn diagram",
+   "deciding_idea": "Read shaded regions and relate region counts to totals from a figure",
+   "trap": "Mixing region counts with set totals",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Venn diagrams and counting elements",
+   "subtopic": "Venn diagrams: drawing, reading and shading regions",
+   "variants": [
+    "three games, nobody plays all three"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the four answer options are Venn diagrams of three sets; the student picks the one matching the statement"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-XyHNmjyUgZXbsPIFQb1kmjb97ia"
+   ],
+   "bhokal_topic": "Venn diagrams and counting elements",
+   "bhokal_subtopic": "Venn diagrams: drawing, reading and shading regions",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-XyHNmjyUgZXbsPIFQb1kmjb97ia",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/sets-and-relations/anchor_imgs/jee-hostserver001-XyHNmjyUgZXbsPIFQb1kmjb97ia-stem.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-XyHNmjyUgZXbsPIFQb1kmjb97ia"
+   }
+  },
+  {
+   "id": "SR15",
+   "name": "Relation from A to B: domain, range and inverse",
+   "deciding_idea": "Write the pairs, then read domain/range/inverse directly",
+   "trap": "Taking domain from the wrong coordinate",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Cartesian product and relations",
+   "subtopic": "Relation from A to B: elements, domain, range and inverse",
+   "variants": [
+    "domain of R inverse for x^2 + 3y^2 <= 8 on integers (read the y-values)",
+    "range of R from log y = x log(2/5): sum of the infinite GP of y-values"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-02-s1-q51",
+    "jee-hostserver001-m6qh2n9o"
+   ],
+   "bhokal_topic": "Cartesian product and relations",
+   "bhokal_subtopic": "Relation from A to B: elements, domain, range and inverse",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6qh2n9o",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2020-09-02-s1-q51",
+    "medium": "jee-hostserver001-m6qh2n9o"
+   }
+  },
+  {
+   "id": "SR16",
+   "name": "Number of relations from A to B = subsets of A x B = 2^(mn)",
+   "deciding_idea": "Find n(A) and n(B) first (lattice points, solving an equation or inequality), then every subset of A x B is a relation, so there are 2^(n(A) n(B)).",
+   "trap": "Using 2^m x 2^n or m x n; miscounting the lattice points that fix n(A) and n(B).",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Cartesian product and relations",
+   "subtopic": "Number of relations from A to B, with or without given pairs",
+   "variants": [
+    "lattice points of A n B and A n C for three discs, relations from one to the other = 2^p",
+    "A from 2^((x+2)(x^2-5x+6)) = 1 and B from -3 < 2x-1 < 9: number of subsets of A x B"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.537,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-27-s2-q61",
+    "jee-hostserver001-qjItDZ6yIHBa8CspKAyI4"
+   ],
+   "bhokal_topic": "Cartesian product and relations",
+   "bhokal_subtopic": "Number of relations from A to B, with or without given pairs",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-08-27-s2-q61",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/sets-and-relations/anchor_imgs/pyq-jm-2021-08-27-s2-q61.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-08-27-s2-q61"
+   }
+  },
+  {
+   "id": "SR17",
+   "name": "Count the pairs of a relation given by a rule (casework on one coordinate)",
+   "deciding_idea": "Fix one coordinate, count the partners allowed by the rule, and add over all cases; for a difference R1 - R2 count R1 and remove the shared pairs.",
+   "trap": "Missing a = b pairs or n = 0 (p^0 = 1) cases, or boundary values of the range.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Cartesian product and relations",
+   "subtopic": "Counting the elements of a relation defined by a rule",
+   "variants": [
+    "(p, p^n) with p prime, R1 - R2 on 1..50",
+    "b = pq with primes p, q >= 3 on 1..60",
+    "divisibility relations R1 - R2 on 1..20",
+    "2(a-b)^2 + 3(a-b) in {0..4}; lattice points with 4x^2 + y^2 < 52",
+    "max{x, y} in {3, 4}",
+    "hard: x prime divides y in primes and their products (2^9 per prime)",
+    "hard: 6^m + 9^n multiple of 5 (cycles of remainders) on a 50 x 50 grid"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2022": 2,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 6.471,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l567giit",
+    "jee-hostserver001-1l6p0j53w",
+    "jee-hostserver001-1lh23u6jh",
+    "jee-hostserver001-lsaqc1qh",
+    "jee-hostserver001-m9dmjlge",
+    "pyq-jm-2026-01-21-s1-q22",
+    "pyq-jm-2026-01-22-s2-q12",
+    "jee-hostserver001-m6ulvp9j"
+   ],
+   "bhokal_topic": "Cartesian product and relations",
+   "bhokal_subtopic": "Counting the elements of a relation defined by a rule",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 0,
+    "medium": 6,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-22-s2-q12",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/sets-and-relations/anchor_imgs/pyq-jm-2026-01-22-s2-q12.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s2-q12",
+    "hard": "pyq-jm-2026-01-21-s1-q22"
+   }
+  },
+  {
+   "id": "SR18",
+   "name": "Count the elements of a relation on A x B (pairs of pairs)",
+   "deciding_idea": "Each element is a pair of pairs; when the condition splits into independent conditions on the coordinates multiply the counts, otherwise list the values of each side and match them.",
+   "trap": "Counting pairs (a, b) instead of pairs of pairs; adding instead of multiplying independent counts.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Cartesian product and relations",
+   "subtopic": "Counting the elements of a relation defined by a rule",
+   "variants": [
+    "a1 <= b2 and b1 <= a2 (independent: multiply)",
+    "a1 divides b2 and a2 divides b1; x divides z and y <= w",
+    "2a + 3b = 4c + 5d: list values of each side and match",
+    "hard: a1 + a2 = b1 + b2 or a1 + b2 divides a2 + b1 (full listing)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2023": 3,
+    "2024": 1,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 5.926,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgsumb17",
+    "jee-hostserver001-1lgvqdfo3",
+    "jee-hostserver001-lgnzfh40",
+    "jee-hostserver001-luy9cl8m",
+    "pyq-jm-2026-01-24-s1-q06",
+    "pyq-jm-2026-04-02-s2-q21",
+    "pyq-jm-2026-04-05-s2-q21"
+   ],
+   "bhokal_topic": "Cartesian product and relations",
+   "bhokal_subtopic": "Counting the elements of a relation defined by a rule",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 5,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-24-s1-q06",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/sets-and-relations/anchor_imgs/pyq-jm-2026-01-24-s1-q06.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s1-q06",
+    "hard": "pyq-jm-2026-04-05-s2-q21"
+   }
+  },
+  {
+   "id": "SR19",
+   "name": "Longest chain of linked pairs in a relation",
+   "deciding_idea": "Follow the rule backwards from the smallest possible element (a = 2b + 1: 1, 3, 7, 15, ...) until the next value leaves the set; the number of links is the chain length.",
+   "trap": "Counting elements instead of links (pairs), or starting from a value that is not the smallest end of the chain.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Cartesian product and relations",
+   "subtopic": "Counting the elements of a relation defined by a rule",
+   "variants": [
+    "a = 2b + 1 on 1..100: largest k for a chain of k pairs",
+    "a = 3b on 1..100 (same method)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m9e5j1eu"
+   ],
+   "bhokal_topic": "Cartesian product and relations",
+   "bhokal_subtopic": "Counting the elements of a relation defined by a rule",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9e5j1eu",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-m9e5j1eu"
+   }
+  },
+  {
+   "id": "SR20",
+   "name": "Reflexive, symmetric, transitive for a relation listed as pairs",
+   "deciding_idea": "Check each property directly against the listed pairs: every (a,a), every reverse, every chain (a,b),(b,c).",
+   "trap": "A chain (a,b),(b,a) forces (a,a) for transitivity; x + y = 7 has no (a,a) pairs, so it is symmetric only.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Properties of relations",
+   "subtopic": "Reflexive, symmetric and transitive: relation listed as pairs",
+   "variants": [
+    "relation of 5 pairs on {1,2,3,4}",
+    "reflexive and transitive only on {3,6,9,12}",
+    "x + y = 7 on {1..7}",
+    "two listed relations R1, R2 on {a,b,c}"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 1,
+   "years": {
+    "2004": 1,
+    "2005": 1,
+    "2018": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.696,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ljafxwvp",
+    "jee-hostserver001-ljaeehms",
+    "jee-hostserver001-CJSlXy9fvMO64kYVWmKoJ",
+    "jee-hostserver001-1lgyld2f2"
+   ],
+   "bhokal_topic": "Properties of relations",
+   "bhokal_subtopic": "Reflexive, symmetric and transitive: relation listed as pairs",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgyld2f2",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgyld2f2"
+   }
+  },
+  {
+   "id": "SR21",
+   "name": "Properties of a relation on numbers given by a formula or inequality: prove or break each property",
+   "deciding_idea": "Test reflexive (a R a), symmetric (swap) and transitive (chain) one at a time; one numerical counterexample breaks a property, and factorising the rule shows exactly which pairs satisfy it.",
+   "trap": "|a - b| <= 13 is reflexive and symmetric but not transitive (1 R 14, 14 R 27, not 1 R 27); ab >= 0 fails transitivity through 0.",
+   "level": "2-4",
+   "shape": "statements",
+   "topic": "Properties of relations",
+   "subtopic": "Properties of a relation on numbers given by a formula",
+   "variants": [
+    "two relations compared: |a-b| <= 13 vs |a-b| != 13; ab >= 0 vs a >= b; a^2+b^2 = 1 vs a+d = b+c",
+    "factorisable rule x^3 - 3x^2y - xy^2 + 3y^3 = 0 on N",
+    "gcd(a,b) = 1 and 2a != b on Z",
+    "S: y = x + 1 on (0,2) vs T: x - y an integer",
+    "hard: four modulus relations such as 0 < |x| - |y| <= 1, pick the false claim"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2008": 1,
+    "2021": 2,
+    "2022": 2,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.645,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jRE7pdboFFzdk15T",
+    "jee-hostserver001-1krxllilh",
+    "jee-hostserver001-1ktipm2vd",
+    "jee-hostserver001-1l55h1x3k",
+    "pyq-jm-2022-07-27-s1-mat-01",
+    "jee-hostserver001-1ldyavo47",
+    "jee-hostserver001-lsam6kw5"
+   ],
+   "bhokal_topic": "Properties of relations",
+   "bhokal_subtopic": "Properties of a relation on numbers given by a formula",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 5,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-lsam6kw5",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lsam6kw5",
+    "hard": "jee-hostserver001-1ktipm2vd"
+   }
+  },
+  {
+   "id": "SR22",
+   "name": "Relation by divisibility of a linear form: reduce to a congruence",
+   "deciding_idea": "Rewrite 'pa + qb is a multiple of m' as a congruence a = kb (mod m); it is an equivalence relation exactly when it reduces to a = b (mod m).",
+   "trap": "Only alpha mod 7 matters: 3x + alpha y is a multiple of 7 for all x = y exactly when alpha = 4 (mod 7), so alpha = 7k + 4.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Properties of relations",
+   "subtopic": "Properties of a relation on numbers given by a formula",
+   "variants": [
+    "2a + 3b multiple of 5 reduces to a = b (mod 5)",
+    "hard: for which alpha is 3x + alpha y a multiple of 7 an equivalence relation"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6m5n24e",
+    "jee-hostserver001-1ldselj5c"
+   ],
+   "bhokal_topic": "Properties of relations",
+   "bhokal_subtopic": "Properties of a relation on numbers given by a formula",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldselj5c",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldselj5c",
+    "hard": "jee-hostserver001-1l6m5n24e"
+   }
+  },
+  {
+   "id": "SR23",
+   "name": "Rational and irrational conditions",
+   "deciding_idea": "Use closure of rationals/irrationals under addition to decide the properties",
+   "trap": "Assuming irrational + irrational is irrational",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Properties of relations",
+   "subtopic": "Properties of a relation on numbers given by a formula",
+   "variants": [
+    "a^2+b^2 rational vs a^2+b^2 irrational?",
+    "3a-3b+sqrt7 irrational",
+    "hard form: extra idea / trap"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.774,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Ped5VSnU29ThaR3uOOjgy2xukf3yias0",
+    "jee-hostserver001-1ldomayox"
+   ],
+   "bhokal_topic": "Properties of relations",
+   "bhokal_subtopic": "Properties of a relation on numbers given by a formula",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldomayox",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ldomayox"
+   }
+  },
+  {
+   "id": "SR24",
+   "name": "Relations on words, matrices and functions: test each property in words",
+   "deciding_idea": "Translate the rule for the objects and test each property: 'common letter' fails transitivity, matrix similarity is an equivalence, f(0) = g(1) and f(1) = g(0) is symmetric but neither reflexive nor transitive.",
+   "trap": "Assuming f R f because the rule looks symmetric: f R f needs f(0) = f(1).",
+   "level": "1-3",
+   "shape": "statements",
+   "topic": "Properties of relations",
+   "subtopic": "Properties of relations on ordered pairs, functions and geometric objects",
+   "variants": [
+    "words having at least one letter in common",
+    "similar matrices PAP^-1 = B",
+    "f(0) = g(1) and f(1) = g(0) on functions Z -> Z"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2006": 1,
+    "2021": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.339,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ljadq9q3",
+    "jee-hostserver001-UWZpD3f8zFp3ctRl2Z1kmm3f6jr",
+    "jee-hostserver001-m9dunod0",
+    "jee2025-jee_main_2025_02apr_s1_q07"
+   ],
+   "bhokal_topic": "Properties of relations",
+   "bhokal_subtopic": "Properties of relations on ordered pairs, functions and geometric objects",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9dunod0",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-UWZpD3f8zFp3ctRl2Z1kmm3f6jr",
+    "medium": "jee-hostserver001-m9dunod0"
+   }
+  },
+  {
+   "id": "SR25",
+   "name": "Relations on subsets of a set (power set)",
+   "deciding_idea": "Translate each rule about subsets (A n B != empty; symmetric difference empty means A = B; cardinality conditions) and test the properties, using the empty set as the first counterexample.",
+   "trap": "A n B != empty is not reflexive because the empty set meets nothing; (A n B^c) u (B n A^c) = empty means A = B, an equivalence.",
+   "level": "2-4",
+   "shape": "statements",
+   "topic": "Properties of relations",
+   "subtopic": "Properties of relations on ordered pairs, functions and geometric objects",
+   "variants": [
+    "A n B != empty on the power set of 1..10",
+    "hard: R1 by empty symmetric difference and R2 by A u B^c = B u A^c on P(S)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.152,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldo4r397",
+    "jee-hostserver001-lsbkh6se"
+   ],
+   "bhokal_topic": "Properties of relations",
+   "bhokal_subtopic": "Properties of relations on ordered pairs, functions and geometric objects",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsbkh6se",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsbkh6se",
+    "hard": "jee-hostserver001-1ldo4r397"
+   }
+  },
+  {
+   "id": "SR26",
+   "name": "Relations on pairs of numbers (N x N, Z x Z, A x B)",
+   "deciding_idea": "Simplify the rule first (divide ad(b-c) = bc(a-d) by abcd, use parity or remainders mod 5), then test each property with small pairs; for an 'or' rule look for a chain that breaks transitivity.",
+   "trap": "Believing an 'or' rule (x1 <= x2 or y1 <= y2) is transitive; missing that ad - bc divisible by 5 fails transitivity through pairs with a zero.",
+   "level": "3-4",
+   "shape": "statements",
+   "topic": "Properties of relations",
+   "subtopic": "Properties of relations on ordered pairs, functions and geometric objects",
+   "variants": [
+    "ad(b-c) = bc(a-d) on N x N",
+    "ad - bc divisible by 5 on Z x Z",
+    "x1 <= x2 or y1 <= y2 on N x N",
+    "3ad - 7bc even on A x B (parity of the elements)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2023": 1,
+    "2024": 3
+   },
+   "last": 2024,
+   "importance": 2.432,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldprx4f6",
+    "jee-hostserver001-jaoe38c1lseymk2g",
+    "jee-hostserver001-lv3vefnm",
+    "pyq-jm-2024-04-04-s2-mat-04"
+   ],
+   "bhokal_topic": "Properties of relations",
+   "bhokal_subtopic": "Properties of relations on ordered pairs, functions and geometric objects",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: ad(b-c) = bc(a-d) on N x N; ad - bc divisible by 5 on Z x Z; x1 <= x2 or y1 <= y2 on N x N; 3ad - 7bc even on A x B (parity of the elements)",
+   "anchor": "jee-hostserver001-jaoe38c1lseymk2g",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-jaoe38c1lseymk2g"
+   }
+  },
+  {
+   "id": "SR27",
+   "name": "Rule of the form f(a) = f(b): equivalence relation and its classes",
+   "deciding_idea": "Rewrite the rule as 'same value of one quantity' (same parity, same ratio a/b, same y-coordinate, same distance from the origin, same remainder mod n, same tan^2 x); such a relation is an equivalence and each class is the set sharing that value.",
+   "trap": "The class of (1,-1) under 'same distance from origin' is the whole circle x^2 + y^2 = 2; |x - y| multiple of 3 on {0..9} has 4^2 + 3^2 + 3^2 = 34 pairs, not 36.",
+   "level": "1-3",
+   "shape": "statements",
+   "topic": "Properties of relations",
+   "subtopic": "Equivalence relations, equivalence classes and congruence modulo n",
+   "variants": [
+    "x + y even on Z",
+    "ad = bc on A x A: number of pairs equivalent to (4,3)",
+    "relation from a partition A1..Ak",
+    "b1 = b2 on R x R: the class is a horizontal line",
+    "|x - y| multiple of 3: n(R) = sum of squares of class sizes",
+    "sec^2 x - tan^2 y = 1 on [0, pi/2) reduces to x = y"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 9,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2025": 5,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 7.315,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Cy64jNuK5iXgalKmT51kmiwrnp6",
+    "jee-hostserver001-1l54578k2",
+    "jee-hostserver001-m6w9o8yy",
+    "jee2025-jee_main_2025_2301_s2_q20",
+    "jee2025-jee_main_2025_2801_s1_q15",
+    "pyq-jm-2026-01-23-s2-q07",
+    "jee-hostserver001-m6t9xslh",
+    "jee-hostserver001-cS4oUt1tfL1cKkH1tC1klughovj",
+    "jee-hostserver001-m6qhz0hl"
+   ],
+   "bhokal_topic": "Properties of relations",
+   "bhokal_subtopic": "Equivalence relations, equivalence classes and congruence modulo n",
+   "topic_source": "model",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 4,
+    "medium": 5,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-m6w9o8yy",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6w9o8yy",
+    "medium": "pyq-jm-2026-01-23-s2-q07"
+   }
+  },
+  {
+   "id": "SR28",
+   "name": "Counting relations with a property by free pairs (reflexive, symmetric, both)",
+   "deciding_idea": "Of the n^2 pairs, diagonal pairs are forced or free and off-diagonal pairs are free singly or in symmetric couples: reflexive 2^(n^2-n), symmetric 2^(n(n+1)/2), reflexive and symmetric 2^(n(n-1)/2); subtract for 'not' conditions.",
+   "trap": "Symmetric but not reflexive = 2^(n(n+1)/2) - 2^(n(n-1)/2), not 2^(n(n+1)/2) - 1; using 2^(n^2).",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Properties of relations",
+   "subtopic": "Counting relations with given properties",
+   "variants": [
+    "symmetric but not reflexive on {1,2,3,4} (960)",
+    "reflexive and symmetric on {a,b,c,d} (64)",
+    "reflexive relations on n elements"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.89,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lsg59rbo",
+    "pyq-jm-2026-01-21-s1-q06"
+   ],
+   "bhokal_topic": "Properties of relations",
+   "bhokal_subtopic": "Counting relations with given properties",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s1-q06",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/sets-and-relations/anchor_imgs/pyq-jm-2026-01-21-s1-q06.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s1-q06"
+   }
+  },
+  {
+   "id": "SR29",
+   "name": "Counting reflexive and transitive but not symmetric relations containing given pairs",
+   "deciding_idea": "Start from the diagonal plus the given pairs, add the pairs transitivity forces, then try each remaining pair and keep only transitive results that are not symmetric.",
+   "trap": "Adding (2,1) and (3,2) back makes the relation symmetric; forgetting that (1,2),(2,3) force (1,3).",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Properties of relations",
+   "subtopic": "Counting relations with given properties",
+   "variants": [
+    "containing (1,2) and (2,3) on {1,2,3}",
+    "hard: at most 6 elements, containing (1,2), on {1,2,3}"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2023": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgrgm8hz",
+    "jee-hostserver001-m9e5j7co",
+    "jee2025-jee_main_2025_2201_s2_q23"
+   ],
+   "bhokal_topic": "Properties of relations",
+   "bhokal_subtopic": "Counting relations with given properties",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9e5j7co",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-m9e5j7co"
+   }
+  },
+  {
+   "id": "SR30",
+   "name": "Counting equivalence relations",
+   "deciding_idea": "Equivalence relations on a set match its partitions one to one; count the partitions (5 for 3 elements, 15 for 4).",
+   "trap": "Every equivalence relation contains the diagonal, so 'non-empty' removes nothing.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Properties of relations",
+   "subtopic": "Equivalence relations, equivalence classes and congruence modulo n",
+   "variants": [
+    "equivalence relations on {1,2,3}",
+    "equivalence relations on {1,2,3} containing (1,2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2201_s1_q03"
+   ],
+   "bhokal_topic": "Properties of relations",
+   "bhokal_subtopic": "Equivalence relations, equivalence classes and congruence modulo n",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2201_s1_q03",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/sets-and-relations/anchor_imgs/jee2025-jee_main_2025_2201_s1_q03.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2201_s1_q03"
+   }
+  },
+  {
+   "id": "SR31",
+   "name": "Smallest equivalence (or symmetric-transitive) relation containing given pairs",
+   "deciding_idea": "Join the linked elements into classes; the equivalence relation has the sum of k^2 pairs over class sizes k, then subtract the pairs already present.",
+   "trap": "Symmetric plus transitive forces (a,a) for every element that appears in a pair, even when reflexive is not asked; forgetting the singleton class's (4,4).",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Properties of relations",
+   "subtopic": "Fewest pairs to add to reach a property or equivalence relation",
+   "variants": [
+    "minimum pairs to add to {(a,b),(b,c),(b,d)} to get an equivalence",
+    "number of elements of the smallest equivalence containing (1,2),(1,3)",
+    "symmetric and transitive only, from {(a,b),(b,c)}"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2023": 2,
+    "2024": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.304,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldr6q8ea",
+    "jee-hostserver001-1ldwxc9aj",
+    "jee-hostserver001-jaoe38c1lse5zdng",
+    "jee-hostserver001-jaoe38c1lsfkhne6",
+    "jee2025-jee_main_2025_2301_s1_q07"
+   ],
+   "bhokal_topic": "Properties of relations",
+   "bhokal_subtopic": "Fewest pairs to add to reach a property or equivalence relation",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 5,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "jee2025-jee_main_2025_2301_s1_q07",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/sets-and-relations/anchor_imgs/jee2025-jee_main_2025_2301_s1_q07.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2301_s1_q07"
+   }
+  },
+  {
+   "id": "SR32",
+   "name": "List a relation from its rule on a small set, then count the pairs missing for reflexive or symmetric",
+   "deciding_idea": "Tabulate R pair by pair from the rule; reflexive needs the missing diagonal pairs, symmetric needs the reverse of each non-diagonal pair whose partner is absent.",
+   "trap": "Counting a pair whose reverse is already in R as missing; skipping negative elements or 0 of A when listing.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Properties of relations",
+   "subtopic": "Fewest pairs to add to reach a property or equivalence relation",
+   "variants": [
+    "4x <= 5y or 2x <= 3y: size of R plus additions for symmetric",
+    "0 <= x^2 + 2y <= 4 or 2x + y <= 2: l + m (+ n) for reflexive and symmetric",
+    "y = max{x, 1} or 2x - y in {0, 1}",
+    "b = |a| or b^2 = a + 1; x - y odd positive or x - y = 2"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2023": 2,
+    "2024": 1,
+    "2025": 3,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 7.164,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgoxyjgf",
+    "jee-hostserver001-1lh00d5h8",
+    "pyq-jm-2024-04-06-s2-mat-02",
+    "jee-hostserver001-m9fnuqnh",
+    "jee-hostserver001-m9fnusbs",
+    "jee-hostserver001-m9gxgco1",
+    "pyq-jm-2026-01-21-s2-q01",
+    "pyq-jm-2026-01-23-s1-q16"
+   ],
+   "bhokal_topic": "Properties of relations",
+   "bhokal_subtopic": "Fewest pairs to add to reach a property or equivalence relation",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 0,
+    "medium": 8,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-21-s2-q01",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/sets-and-relations/anchor_imgs/pyq-jm-2026-01-21-s2-q01.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s2-q01"
+   }
+  },
+  {
+   "id": "SR33",
+   "name": "Linear rule on a large set: parametrise the pairs, then symmetric closure",
+   "deciding_idea": "Solve the linear equation in integers inside the range (2x = 3y gives (3k, 2k), k <= 33), then every pair with x != y needs its reverse added.",
+   "trap": "Counting a fixed pair x = y (e.g. (3,3) for 4y = 5x - 3) as needing a reverse; wrong upper limit for k.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Properties of relations",
+   "subtopic": "Fewest pairs to add to reach a property or equivalence relation",
+   "variants": [
+    "2x - 3y = 2 and -5x + 4y = 0 on 1..20: M + N",
+    "4y = 5x - 3 on 1..16",
+    "hard: 2x = 3y on 1..100, size of the smallest symmetric R1 containing R"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.53,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lsd55mch",
+    "jee-hostserver001-lvc57b2n",
+    "pyq-jm-2026-01-22-s1-q09"
+   ],
+   "bhokal_topic": "Properties of relations",
+   "bhokal_subtopic": "Fewest pairs to add to reach a property or equivalence relation",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s1-q09",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/sets-and-relations/anchor_imgs/pyq-jm-2026-01-22-s1-q09.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s1-q09",
+    "hard": "jee-hostserver001-jaoe38c1lsd55mch"
+   }
+  },
+  {
+   "id": "SR34",
+   "name": "Cartesian product: number of elements and identities",
+   "deciding_idea": "n(A x B) = n(A) n(B), and products distribute over set operations: (A x B) n (C x D) = (A n C) x (B n D), A x (B u C) = (A x B) u (A x C).",
+   "trap": "(A x B) n (B x A) has n(A n B)^2 elements, not n(A) n(B); A x B != B x A unless A = B or one is empty.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Cartesian product and relations",
+   "subtopic": "Cartesian product of sets",
+   "variants": [
+    "n((A x B) n (B x A)) from given A and B",
+    "find A from A x A with 9 elements, two of them given",
+    "which product identity is true"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (NTA unit 1 relations; NCERT Class 11 ch 2 Cartesian product); n(A x B) underlies Q007, Q015",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 109,
+  "real_mix": {
+   "easy": 9,
+   "medium": 62,
+   "hard": 28
+  },
+  "real_pic_share": 1,
+  "anchor_mix": {
+   "easy": 11,
+   "medium": 61,
+   "hard": 28
+  },
+  "n_anchors": 36,
+  "types_in_scope": 37,
+  "types_test_count_2": 11,
+  "questions_if_all_asked": 48,
+  "types_picture_yes": 1,
+  "types_picture_depends": 0
+ }
+}

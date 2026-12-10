@@ -1,0 +1,792 @@
+{
+"Q001": {
+"id": "jee-hostserver001-v8p9syKOxJlo7k47",
+"year": "2002",
+"skill": "Area of regions with modulus in both x and y and symmetry"
+},
+"Q002": {
+"id": "jee-hostserver001-o1c9eAEZCudbpToS",
+"year": "2003",
+"skill": "Area with modulus functions in y"
+},
+"Q003": {
+"id": "jee-hostserver001-0zJaHFqpedZaI9Xm",
+"year": "2004",
+"skill": "Area with modulus functions in y"
+},
+"Q004": {
+"id": "jee-hostserver001-TRI2HT1xJbgKZHyz",
+"year": "2005",
+"skill": "Curve found from an area condition (area function and its derivative)"
+},
+"Q005": {
+"id": "jee-hostserver001-cZPz7mFQ5ox2xoIa",
+"year": "2005",
+"skill": "Area under or between exponential, logarithmic and trigonometric curves"
+},
+"Q006": {
+"id": "jee-hostserver001-OJxelJmkjNf7amKn",
+"year": "2007",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q007": {
+"id": "jee-hostserver001-pMzAZwRFlpht8r8n",
+"year": "2008",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q008": {
+"id": "jee-hostserver001-IFwRcsOuCCngSl5t",
+"year": "2009",
+"skill": "Area bounded by a tangent or normal to a curve"
+},
+"Q009": {
+"id": "jee-hostserver001-AX7qp2uZbAWLtltG",
+"year": "2010",
+"skill": "Area under or between exponential, logarithmic and trigonometric curves"
+},
+"Q010": {
+"id": "jee-hostserver001-6sHxXhoKXtc1O9cA",
+"year": "2011",
+"skill": "Area under or between exponential, logarithmic and trigonometric curves"
+},
+"Q011": {
+"id": "jee-hostserver001-SVlnixqVTARTxEc5",
+"year": "2012",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q012": {
+"id": "jee-hostserver001-2vnQTfUpqrB6aQZg",
+"year": "2013",
+"skill": "Area between a parabola and a straight line"
+},
+"Q013": {
+"id": "jee-hostserver001-DI501ESEKnVjEWBw",
+"year": "2014",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q014": {
+"id": "jee-hostserver001-XTxcDJGWpMyOANNI",
+"year": "2015",
+"skill": "Area between a parabola and a straight line"
+},
+"Q015": {
+"id": "jee-hostserver001-UNVOXbPQzfaJPPXv",
+"year": "2016",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q016": {
+"id": "jee-hostserver001-pgV7X2hCYOLs7nkDCGAqG",
+"year": "2016",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q017": {
+"id": "jee-hostserver001-FEfb6CgsB2oAvcfP",
+"year": "2017",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q018": {
+"id": "jee-hostserver001-d3UyzVS5F5KKpkXlftdxY",
+"year": "2017",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q019": {
+"id": "jee-hostserver001-55bGpDRnxxSxO83e",
+"year": "2018",
+"skill": "Area under or between exponential, logarithmic and trigonometric curves"
+},
+"Q020": {
+"id": "jee-hostserver001-8L5Ej5Etn8PQ5O4I0IQ6b",
+"year": "2018",
+"skill": "Finding an unknown constant from a given area"
+},
+"Q021": {
+"id": "jee-hostserver001-ThczWi1ecPYlB5lQwPItg",
+"year": "2018",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q022": {
+"id": "jee-hostserver001-1YN4VE8zviTQTiOCB718hoxe66ijvwoz4p3",
+"year": "2019",
+"skill": "Area between a parabola and a straight line"
+},
+"Q023": {
+"id": "jee-hostserver001-1dTbUwB1nv6yAQrJbYghx",
+"year": "2019",
+"skill": "Area between a parabola and a straight line"
+},
+"Q024": {
+"id": "jee-hostserver001-6Oe5Nkd1BXdoY6FgrjK1p",
+"year": "2019",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q025": {
+"id": "jee-hostserver001-I1nmB5bUtKNBoasg383rsa0w2w9jx25emr2",
+"year": "2019",
+"skill": "Area under or between exponential, logarithmic and trigonometric curves"
+},
+"Q026": {
+"id": "jee-hostserver001-K7S3uSiqOCZZI0fYX9H7G",
+"year": "2019",
+"skill": "Area with modulus functions in y"
+},
+"Q027": {
+"id": "jee-hostserver001-TsupCJrGClDjxoGzUl18hoxe66ijvww5mu1",
+"year": "2019",
+"skill": "Area between a parabola and a straight line"
+},
+"Q028": {
+"id": "jee-hostserver001-VgYeNczCUuvuSa2x6S3rsa0w2w9jx61y3q1",
+"year": "2019",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q029": {
+"id": "jee-hostserver001-bauLwyzOpatnYqvKltGUV",
+"year": "2019",
+"skill": "Finding an unknown constant from a given area"
+},
+"Q030": {
+"id": "jee-hostserver001-jYiGJS0vOPirByaUJpCZg",
+"year": "2019",
+"skill": "Area between a parabola and a straight line"
+},
+"Q031": {
+"id": "jee-hostserver001-mdpcBn9fdbD5jQ5ut30AV",
+"year": "2019",
+"skill": "Area bounded by a tangent or normal to a curve"
+},
+"Q032": {
+"id": "jee-hostserver001-olQ2CuKJqbEOapJsuh3rsa0w2w9jxaoline",
+"year": "2019",
+"skill": "Finding an unknown constant from a given area"
+},
+"Q033": {
+"id": "jee-hostserver001-uQTkAboyY20GxQ1XzsGfr",
+"year": "2019",
+"skill": "Area bounded by a tangent or normal to a curve"
+},
+"Q034": {
+"id": "jee-hostserver001-7aBmgaMUOgZkTjOAaljgy2xukfuuu3jm",
+"year": "2020",
+"skill": "Area of regions with modulus in both x and y and symmetry"
+},
+"Q035": {
+"id": "jee-hostserver001-97vagoGtOJjPTsqqEL7k9k2k5gryhb0",
+"year": "2020",
+"skill": "Dividing an area by a line or curve into a given ratio or equal parts"
+},
+"Q036": {
+"id": "jee-hostserver001-P3CagPVm1jMSVgFFUg7k9k2k5kgx0xy",
+"year": "2020",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q037": {
+"id": "jee-hostserver001-TjLSpk6Qv1h0WchkY2jgy2xukfqfasd9",
+"year": "2020",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q038": {
+"id": "jee-hostserver001-d6xFyNgEj2CmZ6SHmgjgy2xukewn1vf0",
+"year": "2020",
+"skill": "Area of regions with modulus in both x and y and symmetry"
+},
+"Q039": {
+"id": "jee-hostserver001-ev69psbeho98LVk3LE7k9k2k5fjbh1k",
+"year": "2020",
+"skill": "Area between a parabola and a straight line"
+},
+"Q040": {
+"id": "jee-hostserver001-mrazloIgO7RLHAf87O7k9k2k5e2xp0r",
+"year": "2020",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q041": {
+"id": "jee-hostserver001-oliGjHCWAC079qXRzK7k9k2k5higv7o",
+"year": "2020",
+"skill": "Area between a parabola and a straight line"
+},
+"Q042": {
+"id": "jee-hostserver001-vVmxpIPbu31oaPTkNFjgy2xukezery5f",
+"year": "2020",
+"skill": "Dividing an area by a line or curve into a given ratio or equal parts"
+},
+"Q043": {
+"id": "jee-hostserver001-vc73pE7QbP2xsKjFnTjgy2xukg395b9n",
+"year": "2020",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q044": {
+"id": "jee-hostserver001-1krvzemnw",
+"year": "2021",
+"skill": "Area between a parabola and a straight line"
+},
+"Q045": {
+"id": "jee-hostserver001-1krxjjxgo",
+"year": "2021",
+"skill": "Area between a parabola and a straight line"
+},
+"Q046": {
+"id": "jee-hostserver001-1ktbilndb",
+"year": "2021",
+"skill": "Area between a parabola and a straight line"
+},
+"Q047": {
+"id": "jee-hostserver001-1ktd2yfdk",
+"year": "2021",
+"skill": "Area under a curve and the x-axis between given ordinates"
+},
+"Q048": {
+"id": "jee-hostserver001-1ktg2vo7y",
+"year": "2021",
+"skill": "Area bounded by a tangent or normal to a curve"
+},
+"Q049": {
+"id": "jee-hostserver001-1ktkeocfd",
+"year": "2021",
+"skill": "Dividing an area by a line or curve into a given ratio or equal parts"
+},
+"Q050": {
+"id": "jee-hostserver001-1kto652vo",
+"year": "2021",
+"skill": "Area under or between exponential, logarithmic and trigonometric curves"
+},
+"Q051": {
+"id": "jee-hostserver001-aqpkRU5oUGyE2Sx1Fh1kmm2mc49",
+"year": "2021",
+"skill": "Area under a curve and the x-axis between given ordinates"
+},
+"Q052": {
+"id": "jee-hostserver001-cffEOVLEI7ehYNp5lZ1kmko9iza",
+"year": "2021",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q053": {
+"id": "jee-hostserver001-xq9dux4OasWkcREEcJ1klrggz5j",
+"year": "2021",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q054": {
+"id": "jee-hostserver001-yPCA6PkvYr7HYrsAwf1klrmdwhc",
+"year": "2021",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q055": {
+"id": "pyq-jm-2021-02-26-s2-mat-A07",
+"year": "2021",
+"skill": "Area under or between exponential, logarithmic and trigonometric curves"
+},
+"Q056": {
+"id": "pyq-jm-2021-07-22-s2-q83",
+"year": "2021",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q057": {
+"id": "pyq-jm-2021-07-27-s1-mat-A01",
+"year": "2021",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q058": {
+"id": "jee-hostserver001-1l544ulfw",
+"year": "2022",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q059": {
+"id": "jee-hostserver001-1l55hj2ov",
+"year": "2022",
+"skill": "Area with modulus functions in y"
+},
+"Q060": {
+"id": "jee-hostserver001-1l566hjjl",
+"year": "2022",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q061": {
+"id": "jee-hostserver001-1l56u5mze",
+"year": "2022",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q062": {
+"id": "jee-hostserver001-1l589ntbl",
+"year": "2022",
+"skill": "Area with modulus functions in y"
+},
+"Q063": {
+"id": "jee-hostserver001-1l58f80fj",
+"year": "2022",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q064": {
+"id": "jee-hostserver001-1l59ju9ac",
+"year": "2022",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q065": {
+"id": "jee-hostserver001-1l5w1a9en",
+"year": "2022",
+"skill": "Finding an unknown constant from a given area"
+},
+"Q066": {
+"id": "jee-hostserver001-1l6dvcsqp",
+"year": "2022",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q067": {
+"id": "jee-hostserver001-1l6dwd0i9",
+"year": "2022",
+"skill": "Area between a parabola and a straight line"
+},
+"Q068": {
+"id": "jee-hostserver001-1l6f3sq57",
+"year": "2022",
+"skill": "Area bounded by a tangent or normal to a curve"
+},
+"Q069": {
+"id": "jee-hostserver001-1l6ggjssj",
+"year": "2022",
+"skill": "Finding an unknown constant from a given area"
+},
+"Q070": {
+"id": "jee-hostserver001-1l6hzgs0d",
+"year": "2022",
+"skill": "Area with modulus functions in y"
+},
+"Q071": {
+"id": "jee-hostserver001-1l6jbsxxf",
+"year": "2022",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q072": {
+"id": "jee-hostserver001-1l6kjv7su",
+"year": "2022",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q073": {
+"id": "jee-hostserver001-1l6p2kie8",
+"year": "2022",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q074": {
+"id": "pyq-jm-2022-06-24-s1-mat-29",
+"year": "2022",
+"skill": "Dividing an area by a line or curve into a given ratio or equal parts"
+},
+"Q075": {
+"id": "pyq-jm-2022-06-24-s2-mat-26",
+"year": "2022",
+"skill": "Area between a parabola and a straight line"
+},
+"Q076": {
+"id": "pyq-jm-2022-06-29-s2-mat-25",
+"year": "2022",
+"skill": "Area of standard figures by integration (circle, ellipse, triangle, parabola segment)"
+},
+"Q077": {
+"id": "pyq-jm-2022-07-27-s2-mat-10",
+"year": "2022",
+"skill": "Curve found from an area condition (area function and its derivative)"
+},
+"Q078": {
+"id": "pyq-jm-2022-07-28-s2-mat-10",
+"year": "2022",
+"skill": "Area under or between exponential, logarithmic and trigonometric curves"
+},
+"Q079": {
+"id": "jee-hostserver001-1ldoocgjv",
+"year": "2023",
+"skill": "Area with modulus functions in y"
+},
+"Q080": {
+"id": "jee-hostserver001-1ldptrjv7",
+"year": "2023",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q081": {
+"id": "jee-hostserver001-1ldr7y2pf",
+"year": "2023",
+"skill": "Area between a parabola and a straight line"
+},
+"Q082": {
+"id": "jee-hostserver001-1ldsf7k2m",
+"year": "2023",
+"skill": "Area with modulus functions in y"
+},
+"Q083": {
+"id": "jee-hostserver001-1ldsv2h4c",
+"year": "2023",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q084": {
+"id": "jee-hostserver001-1ldsvuk9z",
+"year": "2023",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q085": {
+"id": "jee-hostserver001-1ldsvyln7",
+"year": "2023",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q086": {
+"id": "jee-hostserver001-1ldv36uu9",
+"year": "2023",
+"skill": "Finding an unknown constant from a given area"
+},
+"Q087": {
+"id": "jee-hostserver001-1ldwxskv5",
+"year": "2023",
+"skill": "Area between a parabola and a straight line"
+},
+"Q088": {
+"id": "jee-hostserver001-1ldyb9d7r",
+"year": "2023",
+"skill": "Area between a parabola and a straight line"
+},
+"Q089": {
+"id": "jee-hostserver001-1lgoxjwx4",
+"year": "2023",
+"skill": "Area with modulus functions in y"
+},
+"Q090": {
+"id": "jee-hostserver001-1lgpxipld",
+"year": "2023",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q091": {
+"id": "jee-hostserver001-1lgrgc23k",
+"year": "2023",
+"skill": "Area bounded by a tangent or normal to a curve"
+},
+"Q092": {
+"id": "jee-hostserver001-1lguvhkpl",
+"year": "2023",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q093": {
+"id": "jee-hostserver001-1lgvqkz5x",
+"year": "2023",
+"skill": "Area with modulus functions in y"
+},
+"Q094": {
+"id": "jee-hostserver001-1lgxw9wy2",
+"year": "2023",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q095": {
+"id": "jee-hostserver001-1lgyom5cr",
+"year": "2023",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q096": {
+"id": "jee-hostserver001-1lgzyidm2",
+"year": "2023",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q097": {
+"id": "jee-hostserver001-1lh23quiq",
+"year": "2023",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q098": {
+"id": "jee-hostserver001-1lh2xt7m5",
+"year": "2023",
+"skill": "Area with modulus functions in y"
+},
+"Q099": {
+"id": "jee-hostserver001-ldqwiizg",
+"year": "2023",
+"skill": "Area under a curve and the x-axis between given ordinates"
+},
+"Q100": {
+"id": "jee-hostserver001-lgnz10hf",
+"year": "2023",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q101": {
+"id": "pyq-jm-2023-04-11-s2-q25",
+"year": "2023",
+"skill": "Area bounded by a tangent or normal to a curve"
+},
+"Q102": {
+"id": "jee-hostserver001-1lsg57scj",
+"year": "2024",
+"skill": "Area between a parabola and a straight line"
+},
+"Q103": {
+"id": "jee-hostserver001-1lsgb2phy",
+"year": "2024",
+"skill": "Area between a parabola and a straight line"
+},
+"Q104": {
+"id": "jee-hostserver001-jaoe38c1lscojzx5",
+"year": "2024",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q105": {
+"id": "jee-hostserver001-jaoe38c1lsd4h6fi",
+"year": "2024",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q106": {
+"id": "jee-hostserver001-jaoe38c1lse5f37p",
+"year": "2024",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q107": {
+"id": "jee-hostserver001-jaoe38c1lsf0hs1k",
+"year": "2024",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q108": {
+"id": "jee-hostserver001-jaoe38c1lsfl0gg5",
+"year": "2024",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q109": {
+"id": "jee-hostserver001-lsan0p30",
+"year": "2024",
+"skill": "Area between a parabola and a straight line"
+},
+"Q110": {
+"id": "jee-hostserver001-lsblh7jy",
+"year": "2024",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q111": {
+"id": "jee-hostserver001-luxweb0r",
+"year": "2024",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q112": {
+"id": "jee-hostserver001-luy6z4gc",
+"year": "2024",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q113": {
+"id": "jee-hostserver001-lv0vxbvp",
+"year": "2024",
+"skill": "Area under or between exponential, logarithmic and trigonometric curves"
+},
+"Q114": {
+"id": "jee-hostserver001-lv2er3kw",
+"year": "2024",
+"skill": "Area between a parabola and a straight line"
+},
+"Q115": {
+"id": "jee-hostserver001-lv3ve4fr",
+"year": "2024",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q116": {
+"id": "jee-hostserver001-lv5gs18q",
+"year": "2024",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q117": {
+"id": "jee-hostserver001-lv7v3qu3",
+"year": "2024",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q118": {
+"id": "jee-hostserver001-lv9s20di",
+"year": "2024",
+"skill": "Area with modulus functions in y"
+},
+"Q119": {
+"id": "jee-hostserver001-lvb294kx",
+"year": "2024",
+"skill": "Finding an unknown constant from a given area"
+},
+"Q120": {
+"id": "jee-hostserver001-lvc57b84",
+"year": "2024",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q121": {
+"id": "pyq-jm-2024-02-01-s2-q27",
+"year": "2024",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q122": {
+"id": "jee-hostserver001-m6qhunl7",
+"year": "2025",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q123": {
+"id": "jee-hostserver001-m6qvbck4",
+"year": "2025",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q124": {
+"id": "jee-hostserver001-m6rhys7x",
+"year": "2025",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q125": {
+"id": "jee-hostserver001-m6rp6a4c",
+"year": "2025",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q126": {
+"id": "jee-hostserver001-m6srmtsp",
+"year": "2025",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q127": {
+"id": "jee-hostserver001-m6ulvj5e",
+"year": "2025",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q128": {
+"id": "jee-hostserver001-m6w9o8uw",
+"year": "2025",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q129": {
+"id": "jee-hostserver001-m9dqv4qg",
+"year": "2025",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q130": {
+"id": "jee-hostserver001-m9dunrsb",
+"year": "2025",
+"skill": "Area with modulus functions in y"
+},
+"Q131": {
+"id": "jee-hostserver001-m9e5j6z6",
+"year": "2025",
+"skill": "Area between a parabola and a straight line"
+},
+"Q132": {
+"id": "jee-hostserver001-m9fnur2t",
+"year": "2025",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q133": {
+"id": "jee-hostserver001-m9ghxloj",
+"year": "2025",
+"skill": "Area involving an unknown function, its inverse or its properties"
+},
+"Q134": {
+"id": "jee-hostserver001-m9ghxm4n",
+"year": "2025",
+"skill": "Area with modulus functions in y"
+},
+"Q135": {
+"id": "jee-hostserver001-m9gxgbr9",
+"year": "2025",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q136": {
+"id": "jee2025-jee_main_2025_02apr_s1_q22",
+"year": "2025",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q137": {
+"id": "jee2025-jee_main_2025_2201_s1_q09",
+"year": "2025",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q138": {
+"id": "jee2025-jee_main_2025_2201_s1_q23",
+"year": "2025",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q139": {
+"id": "jee2025-jee_main_2025_2301_s1_q22",
+"year": "2025",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q140": {
+"id": "jee2025-jee_main_2025_2301_s2_q01",
+"year": "2025",
+"skill": "Area under or between exponential, logarithmic and trigonometric curves"
+},
+"Q141": {
+"id": "jee2025-jee_main_2025_2901_s2_q17",
+"year": "2025",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q142": {
+"id": "pyq-jm-2025-01-24-s2-q03",
+"year": "2025",
+"skill": "Area under or between exponential, logarithmic and trigonometric curves"
+},
+"Q143": {
+"id": "pyq-jm-2026-01-21-s1-q11",
+"year": "2026",
+"skill": "Area of regions with modulus in both x and y and symmetry"
+},
+"Q144": {
+"id": "pyq-jm-2026-01-21-s2-q09",
+"year": "2026",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q145": {
+"id": "pyq-jm-2026-01-22-s1-q12",
+"year": "2026",
+"skill": "Dividing an area by a line or curve into a given ratio or equal parts"
+},
+"Q146": {
+"id": "pyq-jm-2026-01-22-s2-q07",
+"year": "2026",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q147": {
+"id": "pyq-jm-2026-01-23-s1-q21",
+"year": "2026",
+"skill": "Area and integral with max, min, greatest integer and piecewise functions"
+},
+"Q148": {
+"id": "pyq-jm-2026-01-23-s2-q08",
+"year": "2026",
+"skill": "Area between a circle or ellipse and a line or parabola"
+},
+"Q149": {
+"id": "pyq-jm-2026-01-24-s1-q05",
+"year": "2026",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q150": {
+"id": "pyq-jm-2026-01-24-s2-q13",
+"year": "2026",
+"skill": "Area with modulus functions in y"
+},
+"Q151": {
+"id": "pyq-jm-2026-01-28-s1-q14",
+"year": "2026",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q152": {
+"id": "pyq-jm-2026-01-28-s2-q01",
+"year": "2026",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q153": {
+"id": "pyq-jm-2026-04-02-s2-q24",
+"year": "2026",
+"skill": "Area between a parabola and a straight line"
+},
+"Q154": {
+"id": "pyq-jm-2026-04-04-s1-q18",
+"year": "2026",
+"skill": "Area of regions with modulus in both x and y and symmetry"
+},
+"Q155": {
+"id": "pyq-jm-2026-04-04-s2-q18",
+"year": "2026",
+"skill": "Area between two parabolas or other power curves"
+},
+"Q156": {
+"id": "pyq-jm-2026-04-05-s2-q24",
+"year": "2026",
+"skill": "Area involving an unknown function, its inverse or its properties"
+},
+"Q157": {
+"id": "pyq-jm-2026-04-06-s1-q19",
+"year": "2026",
+"skill": "Regions bounded by three or more curves or given by inequalities"
+},
+"Q158": {
+"id": "pyq-jm-2026-04-06-s1-q20",
+"year": "2026",
+"skill": "Area under or between exponential, logarithmic and trigonometric curves"
+}
+}

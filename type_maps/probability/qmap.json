@@ -1,0 +1,947 @@
+{
+"Q001": {
+"id": "jee-hostserver001-Inc63WUwWyWr1GZE",
+"year": "2002",
+"skill": "Addition theorem for two events: union, complement, neither, exactly one"
+},
+"Q002": {
+"id": "jee-hostserver001-q6vgte5MQsjwFa1v",
+"year": "2002",
+"skill": "Independent attempts: at least one success and system reliability"
+},
+"Q003": {
+"id": "jee-hostserver001-gj3cfkAKO4sn1XEq",
+"year": "2003",
+"skill": "Drawing cards, balls and tickets together using combinations"
+},
+"Q004": {
+"id": "jee-hostserver001-9sHWR6rtY5FcXa4Y",
+"year": "2004",
+"skill": "Independent attempts: at least one success and system reliability"
+},
+"Q005": {
+"id": "jee-hostserver001-4KumFwAAvt6eWfbO",
+"year": "2005",
+"skill": "Distributing objects: birthdays, balls into boxes, letters into envelopes"
+},
+"Q006": {
+"id": "jee-hostserver001-kJkLQp3LNsJbLPI9",
+"year": "2005",
+"skill": "Independent events: testing independence and its properties"
+},
+"Q007": {
+"id": "jee-hostserver001-ZjpgMVecKoOHSSxa",
+"year": "2006",
+"skill": "Binomial probability P(X = r) in Bernoulli trials"
+},
+"Q008": {
+"id": "jee-hostserver001-5g0YZMGZ3okC9vsb",
+"year": "2008",
+"skill": "Addition theorem for two events: union, complement, neither, exactly one"
+},
+"Q009": {
+"id": "jee-hostserver001-UnpNoXVqt1E3GNHO",
+"year": "2009",
+"skill": "Conditional probability by reducing the sample space"
+},
+"Q010": {
+"id": "jee-hostserver001-8pKDwjndu91hVdqw",
+"year": "2010",
+"skill": "Drawing cards, balls and tickets together using combinations"
+},
+"Q011": {
+"id": "jee-hostserver001-29tfdggsNkdMWL3J",
+"year": "2011",
+"skill": "Conditional probability from given probabilities of events"
+},
+"Q012": {
+"id": "jee-hostserver001-DAR08l7NWYHC4QVf",
+"year": "2012",
+"skill": "Conditional probability by reducing the sample space"
+},
+"Q013": {
+"id": "jee-hostserver001-IEceFTmzpblWyxmi",
+"year": "2016",
+"skill": "Independent events: testing independence and its properties"
+},
+"Q014": {
+"id": "jee-hostserver001-PTFEW83CW5cQQ7CvoX4Zl",
+"year": "2016",
+"skill": "Conditional probability from given probabilities of events"
+},
+"Q015": {
+"id": "jee-hostserver001-CvljnrLZQyp22oGR",
+"year": "2017",
+"skill": "Three events: inclusion-exclusion and Venn regions"
+},
+"Q016": {
+"id": "jee-hostserver001-GzgdjCK46V8fjwqTu9deK",
+"year": "2017",
+"skill": "Independent events: testing independence and its properties"
+},
+"Q017": {
+"id": "jee-hostserver001-K13pUy0l2sZ1pymP",
+"year": "2017",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q018": {
+"id": "jee-hostserver001-QRIX9P2KGdebyvwez5VFA",
+"year": "2017",
+"skill": "Coins, a single die and families with children: favourable over total"
+},
+"Q019": {
+"id": "jee-hostserver001-hb12DaeYWQTsDI7quf0Na",
+"year": "2017",
+"skill": "Drawing cards, balls and tickets together using combinations"
+},
+"Q020": {
+"id": "jee-hostserver001-yaHW5wRBHJjSQGuLekwWw",
+"year": "2017",
+"skill": "Independent attempts: at least one success and system reliability"
+},
+"Q021": {
+"id": "jee-hostserver001-NAV5RgX2pFLPU0hYcWpBO",
+"year": "2018",
+"skill": "Drawing cards, balls and tickets together using combinations"
+},
+"Q022": {
+"id": "jee-hostserver001-NlmoqFBur2q2cMiy",
+"year": "2018",
+"skill": "Total probability: bags, urns, machines and transition tables"
+},
+"Q023": {
+"id": "jee-hostserver001-QpF3mzdVaPsLYadpaz830",
+"year": "2018",
+"skill": "Turn-taking games and infinite series of independent trials"
+},
+"Q024": {
+"id": "jee-hostserver001-pKPACm03fi1d3b1OacMOk",
+"year": "2018",
+"skill": "Conditional probability from given probabilities of events"
+},
+"Q025": {
+"id": "jee-hostserver001-ys2abeQH99za49tLBzsHL",
+"year": "2018",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q026": {
+"id": "jee-hostserver001-0lS1ulEsuyoAXjx4Pr3rsa0w2w9jwxkwc5u",
+"year": "2019",
+"skill": "Conditional probability by reducing the sample space"
+},
+"Q027": {
+"id": "jee-hostserver001-8U4m3K6A2fQNMMmrULIuQ",
+"year": "2019",
+"skill": "Conditional probability by reducing the sample space"
+},
+"Q028": {
+"id": "jee-hostserver001-9n3LPHYPclxu3TKzKw3rsa0w2w9jx22oarv",
+"year": "2019",
+"skill": "Mean, variance and parameters of a binomial distribution"
+},
+"Q029": {
+"id": "jee-hostserver001-FtUibW67JlXKrCLOmU18hoxe66ijvwpbb2e",
+"year": "2019",
+"skill": "Independent attempts: at least one success and system reliability"
+},
+"Q030": {
+"id": "jee-hostserver001-YsZBablbi4cftZyZiVjNo",
+"year": "2019",
+"skill": "Total probability: bags, urns, machines and transition tables"
+},
+"Q031": {
+"id": "jee-hostserver001-ZjWD3HbNe8roavEsKs3rsa0w2w9jx6gohcx",
+"year": "2019",
+"skill": "Drawing cards, balls and tickets together using combinations"
+},
+"Q032": {
+"id": "jee-hostserver001-bvonEScgOPynV9McufeFA",
+"year": "2019",
+"skill": "Total probability: bags, urns, machines and transition tables"
+},
+"Q033": {
+"id": "jee-hostserver001-dGx2Muc10197ojWmZcE9D",
+"year": "2019",
+"skill": "Addition theorem for two events: union, complement, neither, exactly one"
+},
+"Q034": {
+"id": "jee-hostserver001-e5HmDrCrJDgX09wpKD5Po",
+"year": "2019",
+"skill": "Multiplication theorem: successive draws with and without replacement"
+},
+"Q035": {
+"id": "jee-hostserver001-m2nwnLqVyIMJTL11MZrgl",
+"year": "2019",
+"skill": "Mean, variance and parameters of a binomial distribution"
+},
+"Q036": {
+"id": "jee-hostserver001-miWACwbOxOgzdWPOMnhck",
+"year": "2019",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q037": {
+"id": "jee-hostserver001-zrFBvUWrqtdjgdeYy5zha",
+"year": "2019",
+"skill": "Conditional probability from given probabilities of events"
+},
+"Q038": {
+"id": "jee-hostserver001-1YfQyWb3UUUTNEknDmjgy2xukezeh1np",
+"year": "2020",
+"skill": "Conditional probability from given probabilities of events"
+},
+"Q039": {
+"id": "jee-hostserver001-2gXd4NRSYBvLj2D1oajgy2xukfuvqwpi",
+"year": "2020",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q040": {
+"id": "jee-hostserver001-F1meBFGPVyGyNy1nKL7k9k2k5kh288t",
+"year": "2020",
+"skill": "Building and checking a probability distribution table"
+},
+"Q041": {
+"id": "jee-hostserver001-FxEzwiF0BbebQgJ2yf7k9k2k5e2z1s8",
+"year": "2020",
+"skill": "Mean (expectation) of a discrete random variable"
+},
+"Q042": {
+"id": "jee-hostserver001-QkHi8fNAnBXDglkK9K7k9k2k5hjz0pp",
+"year": "2020",
+"skill": "Addition theorem for two events: union, complement, neither, exactly one"
+},
+"Q043": {
+"id": "jee-hostserver001-TlVWYzrt0ahn22L9h7jgy2xukf901fr4",
+"year": "2020",
+"skill": "Independent attempts: at least one success and system reliability"
+},
+"Q044": {
+"id": "jee-hostserver001-WIVZ5wahzNzL3rDRF2jgy2xukfajvp4w",
+"year": "2020",
+"skill": "Turn-taking games and infinite series of independent trials"
+},
+"Q045": {
+"id": "jee-hostserver001-bsMRfGHLGyb32Fe3n2jgy2xukezlxh5x",
+"year": "2020",
+"skill": "Conditional probability by reducing the sample space"
+},
+"Q046": {
+"id": "jee-hostserver001-ddcEu6sJsoUFV2yTjBjgy2xukewmw2ol",
+"year": "2020",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q047": {
+"id": "jee-hostserver001-lNy86hckKMSF39JnDJ7k9k2k5ip6e44",
+"year": "2020",
+"skill": "Binomial probability P(X = r) in Bernoulli trials"
+},
+"Q048": {
+"id": "jee-hostserver001-wcFmUM2A9VVSs7CPqj7k9k2k5gz74fk",
+"year": "2020",
+"skill": "Independent events: testing independence and its properties"
+},
+"Q049": {
+"id": "jee-hostserver001-1krpzjgtr",
+"year": "2021",
+"skill": "Random arrangements of letters, objects and persons in a row"
+},
+"Q050": {
+"id": "jee-hostserver001-1krpzo9s2",
+"year": "2021",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q051": {
+"id": "jee-hostserver001-1krrr6wf1",
+"year": "2021",
+"skill": "Three events: inclusion-exclusion and Venn regions"
+},
+"Q052": {
+"id": "jee-hostserver001-1krtcgdaz",
+"year": "2021",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q053": {
+"id": "jee-hostserver001-1krw0yts1",
+"year": "2021",
+"skill": "Distributing objects: birthdays, balls into boxes, letters into envelopes"
+},
+"Q054": {
+"id": "jee-hostserver001-1krzncxyp",
+"year": "2021",
+"skill": "Mean (expectation) of a discrete random variable"
+},
+"Q055": {
+"id": "jee-hostserver001-1krzrj7ab",
+"year": "2021",
+"skill": "Mean, variance and parameters of a binomial distribution"
+},
+"Q056": {
+"id": "jee-hostserver001-1ks0ai6ce",
+"year": "2021",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q057": {
+"id": "jee-hostserver001-1ktbbtchx",
+"year": "2021",
+"skill": "Independent events: testing independence and its properties"
+},
+"Q058": {
+"id": "jee-hostserver001-1ktd01kjf",
+"year": "2021",
+"skill": "Geometric distribution: trials until the first success"
+},
+"Q059": {
+"id": "jee-hostserver001-1ktd0dr87",
+"year": "2021",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q060": {
+"id": "jee-hostserver001-1ktend64o",
+"year": "2021",
+"skill": "Two dice: sum, product, difference and comparison of faces"
+},
+"Q061": {
+"id": "jee-hostserver001-1ktit2n77",
+"year": "2021",
+"skill": "Independent attempts: at least one success and system reliability"
+},
+"Q062": {
+"id": "jee-hostserver001-1ktk4uzqz",
+"year": "2021",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q063": {
+"id": "jee-hostserver001-BKJKsH0G7if3cZd50d1klt7nltg",
+"year": "2021",
+"skill": "Forming numbers from digits: divisibility and digit conditions"
+},
+"Q064": {
+"id": "jee-hostserver001-GJ1zE8RkCmDVd30zIh1kluxtvqr",
+"year": "2021",
+"skill": "Forming numbers from digits: divisibility and digit conditions"
+},
+"Q065": {
+"id": "jee-hostserver001-Hlrmx8ls5tFwjNNkM61klrk41dk",
+"year": "2021",
+"skill": "Independent events: testing independence and its properties"
+},
+"Q066": {
+"id": "jee-hostserver001-JvSQmAt1Odx2wCs08v1klrlyrob",
+"year": "2021",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q067": {
+"id": "jee-hostserver001-RTeG7N1NMdtZ3ITnFI1klt88cer",
+"year": "2021",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q068": {
+"id": "jee-hostserver001-UBXmKU6xOGiAcbU8No1kmiyynw3",
+"year": "2021",
+"skill": "Forming numbers from digits: divisibility and digit conditions"
+},
+"Q069": {
+"id": "jee-hostserver001-aXHQRXYYpHINc0geBR1kls3ppy8",
+"year": "2021",
+"skill": "Independent attempts: at least one success and system reliability"
+},
+"Q070": {
+"id": "jee-hostserver001-lNV17llKqZw6mSaHaj1kmhz6wk9",
+"year": "2021",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q071": {
+"id": "jee-hostserver001-sgzSQk4kJbYhlNtQ1e1kmjazetr",
+"year": "2021",
+"skill": "Three or more dice and unusual dice: counting outcomes with a given sum"
+},
+"Q072": {
+"id": "jee-hostserver001-yV5PXKqTuDnpvTD1Mr1kls5afdp",
+"year": "2021",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q073": {
+"id": "pyq-jm-2021-02-26-s1-mat-17",
+"year": "2021",
+"skill": "Comparing binomial probabilities: terms in A.P., most likely number of successes"
+},
+"Q074": {
+"id": "pyq-jm-2021-03-17-s1-q88",
+"year": "2021",
+"skill": "Independent events: testing independence and its properties"
+},
+"Q075": {
+"id": "pyq-jm-2021-03-18-s2-q65",
+"year": "2021",
+"skill": "Binomial probability P(X = r) in Bernoulli trials"
+},
+"Q076": {
+"id": "pyq-jm-2021-07-27-s2-mat-15",
+"year": "2021",
+"skill": "Binomial probability P(X = r) in Bernoulli trials"
+},
+"Q077": {
+"id": "pyq-jm-2021-08-27-s2-q88",
+"year": "2021",
+"skill": "Conditional probability by reducing the sample space"
+},
+"Q078": {
+"id": "pyq-jm-2021-09-01-s2-q77",
+"year": "2021",
+"skill": "Drawing cards, balls and tickets together using combinations"
+},
+"Q079": {
+"id": "pyq-jm-2021-09-01-s2-q88",
+"year": "2021",
+"skill": "Variance and standard deviation of a random variable"
+},
+"Q080": {
+"id": "jee-hostserver001-1l54tbhne",
+"year": "2022",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q081": {
+"id": "jee-hostserver001-1l55iov0n",
+"year": "2022",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q082": {
+"id": "jee-hostserver001-1l56744uu",
+"year": "2022",
+"skill": "Forming numbers from digits: divisibility and digit conditions"
+},
+"Q083": {
+"id": "jee-hostserver001-1l56rh8nv",
+"year": "2022",
+"skill": "Geometrical probability with lengths, areas and random points"
+},
+"Q084": {
+"id": "jee-hostserver001-1l56uaobr",
+"year": "2022",
+"skill": "Axioms of probability and assigning probabilities to outcomes"
+},
+"Q085": {
+"id": "jee-hostserver001-1l57onrrd",
+"year": "2022",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q086": {
+"id": "jee-hostserver001-1l58h8xsg",
+"year": "2022",
+"skill": "Forming numbers from digits: divisibility and digit conditions"
+},
+"Q087": {
+"id": "jee-hostserver001-1l59kq3cf",
+"year": "2022",
+"skill": "Three or more dice and unusual dice: counting outcomes with a given sum"
+},
+"Q088": {
+"id": "jee-hostserver001-1l5aie7xz",
+"year": "2022",
+"skill": "Conditional probability from given probabilities of events"
+},
+"Q089": {
+"id": "jee-hostserver001-1l5babc18",
+"year": "2022",
+"skill": "Conditional probability by reducing the sample space"
+},
+"Q090": {
+"id": "jee-hostserver001-1l5c0v06l",
+"year": "2022",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q091": {
+"id": "jee-hostserver001-1l6dwn5ao",
+"year": "2022",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q092": {
+"id": "jee-hostserver001-1l6f12wqy",
+"year": "2022",
+"skill": "Conditional probability from given probabilities of events"
+},
+"Q093": {
+"id": "jee-hostserver001-1l6givpji",
+"year": "2022",
+"skill": "Range of an unknown so that given probabilities are valid"
+},
+"Q094": {
+"id": "jee-hostserver001-1l6jc7ci7",
+"year": "2022",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q095": {
+"id": "jee-hostserver001-1l6m5ors7",
+"year": "2022",
+"skill": "Conditional probability by reducing the sample space"
+},
+"Q096": {
+"id": "jee-hostserver001-1l6no0j1z",
+"year": "2022",
+"skill": "Conditional probability from given probabilities of events"
+},
+"Q097": {
+"id": "jee-hostserver001-1l6npi0xr",
+"year": "2022",
+"skill": "Variance and standard deviation of a random variable"
+},
+"Q098": {
+"id": "jee-hostserver001-1l6p2wf0h",
+"year": "2022",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q099": {
+"id": "jee-hostserver001-1l6rev2p3",
+"year": "2022",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q100": {
+"id": "pyq-jm-2022-06-24-s1-mat-17",
+"year": "2022",
+"skill": "Comparing binomial probabilities: terms in A.P., most likely number of successes"
+},
+"Q101": {
+"id": "pyq-jm-2022-06-24-s2-mat-28",
+"year": "2022",
+"skill": "Binomial probability P(X = r) in Bernoulli trials"
+},
+"Q102": {
+"id": "pyq-jm-2022-06-26-s1-mat-17",
+"year": "2022",
+"skill": "Binomial probability P(X = r) in Bernoulli trials"
+},
+"Q103": {
+"id": "pyq-jm-2022-06-27-s1-mat-17",
+"year": "2022",
+"skill": "Mean, variance and parameters of a binomial distribution"
+},
+"Q104": {
+"id": "pyq-jm-2022-06-29-s1-mat-A01",
+"year": "2022",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q105": {
+"id": "pyq-jm-2022-07-25-s1-mat-16",
+"year": "2022",
+"skill": "Mean, variance and parameters of a binomial distribution"
+},
+"Q106": {
+"id": "pyq-jm-2022-07-26-s1-mat-16",
+"year": "2022",
+"skill": "Mean, variance and parameters of a binomial distribution"
+},
+"Q107": {
+"id": "pyq-jm-2022-07-26-s2-mat-18",
+"year": "2022",
+"skill": "Mean, variance and parameters of a binomial distribution"
+},
+"Q108": {
+"id": "pyq-jm-2022-07-27-s2-mat-16",
+"year": "2022",
+"skill": "Mean, variance and parameters of a binomial distribution"
+},
+"Q109": {
+"id": "pyq-jm-2022-07-27-s2-mat-17",
+"year": "2022",
+"skill": "Axioms of probability and assigning probabilities to outcomes"
+},
+"Q110": {
+"id": "jee-hostserver001-1ldo6jbm8",
+"year": "2023",
+"skill": "Types of events and algebra of events"
+},
+"Q111": {
+"id": "jee-hostserver001-1ldprftih",
+"year": "2023",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q112": {
+"id": "jee-hostserver001-1ldr7mspf",
+"year": "2023",
+"skill": "Three or more dice and unusual dice: counting outcomes with a given sum"
+},
+"Q113": {
+"id": "jee-hostserver001-1ldsuemqy",
+"year": "2023",
+"skill": "Distributing objects: birthdays, balls into boxes, letters into envelopes"
+},
+"Q114": {
+"id": "jee-hostserver001-1ldu4fpco",
+"year": "2023",
+"skill": "Two dice: sum, product, difference and comparison of faces"
+},
+"Q115": {
+"id": "jee-hostserver001-1ldu5z45j",
+"year": "2023",
+"skill": "Bayes' theorem in testing, screening and reliability of statements"
+},
+"Q116": {
+"id": "jee-hostserver001-1ldv1kqtg",
+"year": "2023",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q117": {
+"id": "jee-hostserver001-1ldyaqkkl",
+"year": "2023",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q118": {
+"id": "jee-hostserver001-1ldyb4hyp",
+"year": "2023",
+"skill": "Axioms of probability and assigning probabilities to outcomes"
+},
+"Q119": {
+"id": "jee-hostserver001-1lgpxw3jh",
+"year": "2023",
+"skill": "Mean (expectation) of a discrete random variable"
+},
+"Q120": {
+"id": "jee-hostserver001-1lgre62ht",
+"year": "2023",
+"skill": "Variance and standard deviation of a random variable"
+},
+"Q121": {
+"id": "jee-hostserver001-1lgrgkm6x",
+"year": "2023",
+"skill": "Geometric distribution: trials until the first success"
+},
+"Q122": {
+"id": "jee-hostserver001-1lgsw8nze",
+"year": "2023",
+"skill": "Geometric distribution: trials until the first success"
+},
+"Q123": {
+"id": "jee-hostserver001-1lgxt6jpu",
+"year": "2023",
+"skill": "Two dice: sum, product, difference and comparison of faces"
+},
+"Q124": {
+"id": "jee-hostserver001-1lgyl9ba2",
+"year": "2023",
+"skill": "Building and checking a probability distribution table"
+},
+"Q125": {
+"id": "jee-hostserver001-1lgzyazug",
+"year": "2023",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q126": {
+"id": "jee-hostserver001-1lh2ygb1d",
+"year": "2023",
+"skill": "Three or more dice and unusual dice: counting outcomes with a given sum"
+},
+"Q127": {
+"id": "jee-hostserver001-ldoatpci",
+"year": "2023",
+"skill": "Geometrical probability with lengths, areas and random points"
+},
+"Q128": {
+"id": "jee-hostserver001-lgnxp7gc",
+"year": "2023",
+"skill": "Total probability: bags, urns, machines and transition tables"
+},
+"Q129": {
+"id": "pyq-jm-2023-04-11-s1-q17",
+"year": "2023",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q130": {
+"id": "pyq-jm-2023-04-13-s2-q19",
+"year": "2023",
+"skill": "Mean, variance and parameters of a binomial distribution"
+},
+"Q131": {
+"id": "jee-hostserver001-1lsg4n319",
+"year": "2024",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q132": {
+"id": "jee-hostserver001-1lsgadxd6",
+"year": "2024",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q133": {
+"id": "jee-hostserver001-1lsgb3d4o",
+"year": "2024",
+"skill": "Three events: inclusion-exclusion and Venn regions"
+},
+"Q134": {
+"id": "jee-hostserver001-jaoe38c1lscn159w",
+"year": "2024",
+"skill": "Multiplication theorem: successive draws with and without replacement"
+},
+"Q135": {
+"id": "jee-hostserver001-jaoe38c1lsd3atnw",
+"year": "2024",
+"skill": "Binomial probability P(X = r) in Bernoulli trials"
+},
+"Q136": {
+"id": "jee-hostserver001-jaoe38c1lse553je",
+"year": "2024",
+"skill": "Variance and standard deviation of a random variable"
+},
+"Q137": {
+"id": "jee-hostserver001-jaoe38c1lse58eei",
+"year": "2024",
+"skill": "Multiplication theorem: successive draws with and without replacement"
+},
+"Q138": {
+"id": "jee-hostserver001-jaoe38c1lseygjua",
+"year": "2024",
+"skill": "Turn-taking games and infinite series of independent trials"
+},
+"Q139": {
+"id": "jee-hostserver001-jaoe38c1lsfkotb7",
+"year": "2024",
+"skill": "Three events: inclusion-exclusion and Venn regions"
+},
+"Q140": {
+"id": "jee-hostserver001-lsamdflq",
+"year": "2024",
+"skill": "Addition theorem for two events: union, complement, neither, exactly one"
+},
+"Q141": {
+"id": "jee-hostserver001-lsblkyym",
+"year": "2024",
+"skill": "Geometric distribution: trials until the first success"
+},
+"Q142": {
+"id": "jee-hostserver001-luxwcbol",
+"year": "2024",
+"skill": "Three or more dice and unusual dice: counting outcomes with a given sum"
+},
+"Q143": {
+"id": "jee-hostserver001-luy9clq6",
+"year": "2024",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q144": {
+"id": "jee-hostserver001-lv0vxct6",
+"year": "2024",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q145": {
+"id": "jee-hostserver001-lv2er9nl",
+"year": "2024",
+"skill": "Binomial probability P(X = r) in Bernoulli trials"
+},
+"Q146": {
+"id": "jee-hostserver001-lv2ergyt",
+"year": "2024",
+"skill": "Variance and standard deviation of a random variable"
+},
+"Q147": {
+"id": "jee-hostserver001-lv3ve61j",
+"year": "2024",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q148": {
+"id": "jee-hostserver001-lv5gs180",
+"year": "2024",
+"skill": "Mean (expectation) of a discrete random variable"
+},
+"Q149": {
+"id": "jee-hostserver001-lv7v3quo",
+"year": "2024",
+"skill": "Variance and standard deviation of a random variable"
+},
+"Q150": {
+"id": "jee-hostserver001-lv7v4fz3",
+"year": "2024",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q151": {
+"id": "jee-hostserver001-lv9s209z",
+"year": "2024",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q152": {
+"id": "jee-hostserver001-lvb294g8",
+"year": "2024",
+"skill": "Distributing objects: birthdays, balls into boxes, letters into envelopes"
+},
+"Q153": {
+"id": "jee-hostserver001-lvb2954k",
+"year": "2024",
+"skill": "Variance and standard deviation of a random variable"
+},
+"Q154": {
+"id": "jee-hostserver001-lvc586ak",
+"year": "2024",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q155": {
+"id": "pyq-jm-2024-04-05-s2-mat-21",
+"year": "2024",
+"skill": "Variance and standard deviation of a random variable"
+},
+"Q156": {
+"id": "pyq-jm-2024-04-08-s1-mat-10",
+"year": "2024",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q157": {
+"id": "jee-hostserver001-m6ri1a07",
+"year": "2025",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q158": {
+"id": "jee-hostserver001-m6rib8zy",
+"year": "2025",
+"skill": "Random arrangements of letters, objects and persons in a row"
+},
+"Q159": {
+"id": "jee-hostserver001-m6srn26y",
+"year": "2025",
+"skill": "Three or more dice and unusual dice: counting outcomes with a given sum"
+},
+"Q160": {
+"id": "jee-hostserver001-m6w9nlhy",
+"year": "2025",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q161": {
+"id": "jee-hostserver001-m6w9o4pz",
+"year": "2025",
+"skill": "Variance and standard deviation of a random variable"
+},
+"Q162": {
+"id": "jee-hostserver001-m9dmnfmy",
+"year": "2025",
+"skill": "Conditional probability from given probabilities of events"
+},
+"Q163": {
+"id": "jee-hostserver001-m9dp2a0d",
+"year": "2025",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q164": {
+"id": "jee-hostserver001-m9dw6pfo",
+"year": "2025",
+"skill": "Mean (expectation) of a discrete random variable"
+},
+"Q165": {
+"id": "jee-hostserver001-m9e5j22y",
+"year": "2025",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q166": {
+"id": "jee-hostserver001-m9fnuszk",
+"year": "2025",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q167": {
+"id": "jee-hostserver001-m9ghxlpj",
+"year": "2025",
+"skill": "Drawing cards, balls and tickets together using combinations"
+},
+"Q168": {
+"id": "jee-hostserver001-m9ghxlr4",
+"year": "2025",
+"skill": "Variance and standard deviation of a random variable"
+},
+"Q169": {
+"id": "jee-hostserver001-m9gxgeou",
+"year": "2025",
+"skill": "Building and checking a probability distribution table"
+},
+"Q170": {
+"id": "jee2025-jee_main_2025_2201_s1_q06",
+"year": "2025",
+"skill": "Variance and standard deviation of a random variable"
+},
+"Q171": {
+"id": "jee2025-jee_main_2025_2201_s1_q14",
+"year": "2025",
+"skill": "Conditional probability by reducing the sample space"
+},
+"Q172": {
+"id": "jee2025-jee_main_2025_2201_s2_q15",
+"year": "2025",
+"skill": "Conditional probability from given probabilities of events"
+},
+"Q173": {
+"id": "jee2025-jee_main_2025_2801_s1_q08",
+"year": "2025",
+"skill": "Variance and standard deviation of a random variable"
+},
+"Q174": {
+"id": "jee2025-jee_main_2025_2901_s2_q11",
+"year": "2025",
+"skill": "Total probability: bags, urns, machines and transition tables"
+},
+"Q175": {
+"id": "pyq-jm-2025-01-24-s2-q17",
+"year": "2025",
+"skill": "Algebraic conditions on randomly chosen coefficients, matrices and functions"
+},
+"Q176": {
+"id": "pyq-jm-2025-04-02-s1-mat-25",
+"year": "2025",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q177": {
+"id": "pyq-jm-2026-01-21-s2-q16",
+"year": "2026",
+"skill": "Variance and standard deviation of a random variable"
+},
+"Q178": {
+"id": "pyq-jm-2026-01-22-s1-q01",
+"year": "2026",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q179": {
+"id": "pyq-jm-2026-01-22-s1-q02",
+"year": "2026",
+"skill": "Building and checking a probability distribution table"
+},
+"Q180": {
+"id": "pyq-jm-2026-01-23-s1-q24",
+"year": "2026",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q181": {
+"id": "pyq-jm-2026-01-23-s2-q09",
+"year": "2026",
+"skill": "Total probability: bags, urns, machines and transition tables"
+},
+"Q182": {
+"id": "pyq-jm-2026-01-24-s1-q15",
+"year": "2026",
+"skill": "Binomial probability P(X = r) in Bernoulli trials"
+},
+"Q183": {
+"id": "pyq-jm-2026-01-28-s1-q06",
+"year": "2026",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q184": {
+"id": "pyq-jm-2026-04-02-s2-q08",
+"year": "2026",
+"skill": "Coins, a single die and families with children: favourable over total"
+},
+"Q185": {
+"id": "pyq-jm-2026-04-04-s1-q21",
+"year": "2026",
+"skill": "Coins, a single die and families with children: favourable over total"
+},
+"Q186": {
+"id": "pyq-jm-2026-04-04-s2-q21",
+"year": "2026",
+"skill": "Choosing numbers or subsets at random from a set"
+},
+"Q187": {
+"id": "pyq-jm-2026-04-05-s1-q07",
+"year": "2026",
+"skill": "Bayes' theorem: finding the cause from the observed outcome"
+},
+"Q188": {
+"id": "pyq-jm-2026-04-05-s2-q08",
+"year": "2026",
+"skill": "Total probability: bags, urns, machines and transition tables"
+},
+"Q189": {
+"id": "pyq-jm-2026-04-06-s1-q10",
+"year": "2026",
+"skill": "Total probability: bags, urns, machines and transition tables"
+}
+}

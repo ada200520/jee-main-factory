@@ -1,0 +1,15 @@
+# Notes: Electrostatic Potential and Capacitance (draft by Sonnet 5.5)
+- 44 types (EP01-EP44), est_types hint was 27. Went finer because the "certainly" split test fails in many places and a 40-question chapter test with "no type twice" needs about 40+ types. Reviewer may merge.
+- All 162 train questions placed: 160 in types, 2 out_of_scope (Q062 divergence of D, Q068 dimensional-formula matching), 0 unplaced.
+- Held-out: 23/26 placed (88%). Unplaced Q167, Q184, Q185 = ONE missing type: field-potential relation for a position-dependent field (E = -dV/dx, V = -integral E.dr, work = q integral E.dr). Bhokal's tag for Q155 says this but Q155 is a uniform-field problem, so train had no true example. Add EP45 (level 2-3).
+- Trust least / reviewer should check:
+  - EP38 (16 q, charge sharing): one type because "find charge / find V / energy loss" pass the certainly test; split by asked quantity if more types are wanted.
+  - EP32 (11 q, slab of partial thickness) is large and mixes forward and inverse (find K). Q107, Q162, Q178 are figure-blind guesses (thickness-wise assumed; if side by side they belong to EP33).
+  - EP36/EP37 wording is too narrow: both should read "battery connected / isolated" for dielectric insertion AND plate movement. Q033 (train, isolated pull) sits in EP37; held-out Q181 (battery connected, plates pulled) was placed in EP36 on the same core idea.
+  - EP06 mixes a level-1 concept (Q129) with a level-3 build (Q150); EP07 mixes ring/arc with rod integration; EP08 mixes point-value and PD-between-shells.
+  - EP13/EP14 (Gauss's law) are Electric Charges and Fields ideas filed in this chapter by Bhokal; keep only if the owner's chapter test wants them.
+  - EP43/EP44 (RC circuits): syllabus-borderline. NTA text does not name RC transients, but they were asked 2010-2024 (last Jan 2024; none in 2023, 2025, 2026). Kept in scope; reviewer decides.
+- Figures not visible to me (about 30 questions): EP41 vs EP42 for Q166/Q183/Q188, EP29 vs EP26 for Q182, Q034, Q125, Q158, EP27 figures (Q030, Q046, Q086, Q106) were placed from Bhokal tag plus options.
+- Combos placed under main idea: Q124 (EP36+EP37+EP38), Q173 (EP10 pairs + external-field energy qV), Q177 (multi-statement: EP19/EP26/EP22), Q168 (EP03 scalar V; E=0 by symmetry is another chapter), Q165 (EP12 plus gravitational PE), Q180 (EP16 force balance + E=V/d), Q187 (EP19 leaky dielectric, same as Q069).
+- Q051 says "connected in series" but the official reading is plain charge redistribution (answer X = 4): it is EP38.
+- PYQ weight: EP38 16, EP32 11, EP08/EP26/EP43 6 each; capacitor ideas are about 65% of the chapter, 2026 shows more potential/field items.

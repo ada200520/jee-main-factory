@@ -1,0 +1,55 @@
+Q01 OK  key D (expected D) types ['DN01']
+Q02 OK  key C (expected C) types ['DN03']
+Q03 OK  key C (expected C) types ['DN06']
+Q04 OK  conceptual key A (expected A) types ['DN10']
+Q05 OK  conceptual key B (expected B) types ['DN22']
+Q14 OK  conceptual key D (expected D) types ['AT02']
+Q24 OK  conceptual key A (expected A) types ['NU09b']
+Q25 OK  conceptual key A (expected A) types ['NU11']
+Q28 OK  conceptual key D (expected D) types ['NU17']
+Q06 OK  key C (expected C) types ['DN08']
+  Q7 second route r = mv/(eB) = 3.000 cm
+Q07 OK  key B (expected B) types ['DN05', 'DN13']
+Q08 OK  key C (expected C) types ['DN14']
+Q09 OK  key A (expected A) types ['DN15', 'DN16', 'DN17']
+Q10 OK  key B (expected B) types ['DN19']
+Q11 OK  key A (expected A) types ['DN20']
+Q12 OK  key B (expected B) types ['DN21a', 'DN21b']
+Q13 OK  key C (expected C) types ['AT01a', 'AT01b']
+  Q15 second route T1*n^3/Z^2 = 1.0217e-15 s
+Q15 OK  key B (expected B) types ['AT06', 'AT03', 'AT07']
+  Q16 n = 3.0011, K = -E = 6.040 eV
+Q16 OK  key A (expected A) types ['AT13', 'AT05', 'AT04']
+Q17 OK  key C (expected C) types ['AT08a']
+Q18 OK  key B (expected B) types ['AT08b']
+Q19 OK  key D (expected D) types ['AT11']
+  Q20 nearest gap to 12.4 eV: 0.311 eV
+Q20 OK  key B (expected B) types ['AT15', 'AT12']
+Q21 OK  key B (expected B) types ['AT09']
+Q27 OK  key D (expected D) types ['AT19']
+Q22 OK  key D (expected D) types ['AT18']
+Q23 OK  key C (expected C) types ['NU01', 'NU02']
+  Q26 second route N0 = N1 e^(t/tau) = 1.9994e+13, decayed 1.4994e+13
+Q26 OK  key C (expected C) types ['NU13', 'NU14', 'NU12']
+Q29 OK  integer 50 (computed 50.0000) slips [100, 150, 500]
+Q30 OK  integer 22 (computed 21.7000) slips [9, 59]
+  Q31 second route: Y threshold nu0 = 4.8485e+14 Hz, line through (nu0, 0) gives V0(8e14) = 1.300 V
+Q31 OK  integer 20 (computed 20.0000) slips [13, 21, 33]
+  Q32 SI route (CODATA constants) ratio = 10.0006
+Q32 OK  integer 10 (computed 10.0000) slips [7, 100]
+Q33 OK  integer 84 (computed 84.0000) slips [67, 90]
+Q34 OK  integer 51 (computed 51.0000) slips [10, 13, 20]
+Q35 OK  integer 41 (computed 40.7186) slips [33, 43]
+  Q36 second route (kg, J -> MeV) BE/A x100 = 707.00; distance from .5: 0.492
+Q36 OK  integer 7 (computed 7.0701) slips [6, 28]
+Q37 OK  integer 19 (computed 19.0464) slips [1, 18, 21]
+  Q38 distance of 100 K_alpha from a .5 boundary: 0.308
+  Q38 Q = 4.8783 MeV; K_alpha (A ratio) = 4.7919, (mass ratio) = 4.7919 MeV
+Q38 OK  integer 48 (computed 47.9192) slips [1, 49, 50]
+Q39 OK  integer 11 (computed 11.0000) slips [3, 7, 17]
+Q40 OK  integer 270 (computed 270.0000) slips [360, 413]
+robustness: 12/12 integer answers unchanged under alternative constants and 3 s.f. rounding (nearest, up, down) []
+types touched 60/61; duplicates []; missing []; unknown []
+levels {2: 12, 3: 20, 4: 8}; shapes {'single': 26, 'chain': 10, 'contrast': 4}; kinds {'mcq': 28, 'numerical': 12}; MCQ keys {'A': 6, 'B': 8, 'C': 8, 'D': 6}
+  note mp-ct-07: ideas 3 vs types 2
+TOTAL FAILS 0 []

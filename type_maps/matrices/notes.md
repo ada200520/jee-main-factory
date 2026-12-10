@@ -1,0 +1,11 @@
+# Matrices notes
+- 32 types, 149/149 train questions placed, nothing out of scope, nothing unplaced.
+- PROCESS BREACH: pyq_2026.txt was opened (first 330 chars/line) before draft_map.json was saved, by a mistaken print. Map was written from train only, no type added for 2026, but the 94.7% fit is optimistic. Reviewer: treat held-out fit as not clean.
+- Subtopic 'Solving a system by the matrix inverse method' (2026 Q154) is not in train; Q154 placed in M17 (AX=B) as M17+M12 combo.
+- Unplaced 2026: Q167 (homogeneous system with unknown function f(t)).
+- Unsure types: M22 (10 q, CH relation: inverse/tr-det/unknowns; maybe split inverse vs tr-det), M28 (collapse A^2=kA or kI: two ideas mixed), M27 (periodicity/recurrence: broad), M31 vs M29 (no-solution counting vs case-analysis overlap), M18 (action on vectors: spans 4 q with different goals).
+- M04/M05 counting are split on the idea (structure free-entries vs sum of squares).
+- All questions nofig: picture need = no for every type (chapter is symbolic).
+- Merged: Bhokal's 'Equality/add/scalar' kept as single-q type M01; single-q types M08, M15, M16, M20 are thin (1 train q each) but their subtopics are asked.
+- Level bands are computed from the real level tags (easy 1-2, medium 2-3, hard 3-4), so some bands are wide.
+- test_count 2 where 6+ questions in 2019-26 (or 5 distinct variants with 4+).

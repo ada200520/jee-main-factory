@@ -1,0 +1,842 @@
+{
+"Q001": {
+"id": "jee-hostserver001-Ame1VqiXGsSrDpFU",
+"year": "2002",
+"skill": "Properties of determinants and row-column operations"
+},
+"Q002": {
+"id": "jee-hostserver001-Dxj4NLInsOwXDlXB",
+"year": "2003",
+"skill": "Matrix multiplication: conformability and the product"
+},
+"Q003": {
+"id": "jee-hostserver001-58rNudkmSRYVl7JA",
+"year": "2005",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q004": {
+"id": "jee-hostserver001-1ciXKjNjBu8EWyS3",
+"year": "2006",
+"skill": "Algebraic laws of matrices: commuting matrices and identities"
+},
+"Q005": {
+"id": "jee-hostserver001-KZ9FgIlN2I2zF7L0",
+"year": "2008",
+"skill": "Homogeneous systems: trivial and non-trivial solutions"
+},
+"Q006": {
+"id": "jee-hostserver001-adqLo6ekAzwOBx7J",
+"year": "2008",
+"skill": "Idempotent, involutory and nilpotent matrices"
+},
+"Q007": {
+"id": "jee-hostserver001-vLYN6IboT26J7IDy",
+"year": "2010",
+"skill": "Counting matrices with restricted entries"
+},
+"Q008": {
+"id": "jee-hostserver001-NZE3QvqIskeDsv0i",
+"year": "2014",
+"skill": "Properties of the inverse and reversal law"
+},
+"Q009": {
+"id": "jee-hostserver001-3HijCKA6R6fQjXo8tvuQN",
+"year": "2016",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q010": {
+"id": "jee-hostserver001-QFyqBI1sBBGMrWsu",
+"year": "2016",
+"skill": "Properties of the adjoint"
+},
+"Q011": {
+"id": "jee-hostserver001-WdAPCKhiSFPJAR2URgL8E",
+"year": "2016",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q012": {
+"id": "jee-hostserver001-qS95ij4pasrt0BwY2C0oD",
+"year": "2016",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q013": {
+"id": "jee-hostserver001-2fwdocUS7iYG0xGqpGtLt",
+"year": "2017",
+"skill": "Equality, addition and scalar multiples of matrices"
+},
+"Q014": {
+"id": "jee-hostserver001-G13VIQ4UxGankd46IX9Mu",
+"year": "2018",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q015": {
+"id": "jee-hostserver001-cxX8lOt6W4Ubbzk1YTKQz",
+"year": "2018",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q016": {
+"id": "jee-hostserver001-eHnuQRvur8S3cbRr4ps0G",
+"year": "2018",
+"skill": "Matrix equations AX = B and XA = B"
+},
+"Q017": {
+"id": "jee-hostserver001-1dHMda3zohOtFwklZhLEe",
+"year": "2019",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q018": {
+"id": "jee-hostserver001-8OQG5ZHmm0j8UPp8rP3rsa0w2w9jxb4ij7c",
+"year": "2019",
+"skill": "Determinants with sequence, trigonometric or summed entries"
+},
+"Q019": {
+"id": "jee-hostserver001-Twer9dbwsJBwRwagoq2cN",
+"year": "2019",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q020": {
+"id": "jee-hostserver001-UJzvMeYq6IQdNHywI6sjl",
+"year": "2019",
+"skill": "Orthogonal matrices and the condition A^T A = I"
+},
+"Q021": {
+"id": "jee-hostserver001-rfc0afjOYGFlvHdYbD3rsa0w2w9jx6595rt",
+"year": "2019",
+"skill": "Splitting a square matrix into symmetric and skew-symmetric parts"
+},
+"Q022": {
+"id": "jee-hostserver001-ILoYUJvJqnt3fXMETijgy2xukfg6tviv",
+"year": "2020",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q023": {
+"id": "jee-hostserver001-Mq79PZTU58QxMIUvbvjgy2xukg0cuvx2",
+"year": "2020",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q024": {
+"id": "jee-hostserver001-W3T58kXuIKp6eHtE5Ejgy2xukf8zff62",
+"year": "2020",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q025": {
+"id": "jee-hostserver001-WRLXvWOxnX5Sxd5nGV7k9k2k5hjw6xo",
+"year": "2020",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q026": {
+"id": "jee-hostserver001-qXMCpQCnIQe4sYD3Q2jgy2xukf0ypwyy",
+"year": "2020",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q027": {
+"id": "jee-hostserver001-r4m8c8M3NQOXkfjMEDjgy2xukfagtbir",
+"year": "2020",
+"skill": "Determinant of products, multiples, powers and transposes"
+},
+"Q028": {
+"id": "jee-hostserver001-smoZSqPnEuRLubvtFV7k9k2k5k6n942",
+"year": "2020",
+"skill": "Homogeneous systems: trivial and non-trivial solutions"
+},
+"Q029": {
+"id": "pyq-jm-2020-09-02-s2-q54",
+"year": "2020",
+"skill": "Orthogonal matrices and the condition A^T A = I"
+},
+"Q030": {
+"id": "jee-hostserver001-0EINDVkT81wWvriaR41klrkbb9t",
+"year": "2021",
+"skill": "Symmetric and skew-symmetric matrices: identification and properties"
+},
+"Q031": {
+"id": "jee-hostserver001-1krptnjcb",
+"year": "2021",
+"skill": "Splitting a square matrix into symmetric and skew-symmetric parts"
+},
+"Q032": {
+"id": "jee-hostserver001-1kruapkyd",
+"year": "2021",
+"skill": "Counting matrices with restricted entries"
+},
+"Q033": {
+"id": "jee-hostserver001-1krw0ttza",
+"year": "2021",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q034": {
+"id": "jee-hostserver001-1krzn7q3c",
+"year": "2021",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q035": {
+"id": "jee-hostserver001-1ks088t6b",
+"year": "2021",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q036": {
+"id": "jee-hostserver001-1ks0bjb5g",
+"year": "2021",
+"skill": "Infinitely many solutions: finding the parameters"
+},
+"Q037": {
+"id": "jee-hostserver001-1ktbc2w2e",
+"year": "2021",
+"skill": "Homogeneous systems: trivial and non-trivial solutions"
+},
+"Q038": {
+"id": "jee-hostserver001-1ktbfkr1u",
+"year": "2021",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q039": {
+"id": "jee-hostserver001-1ktcy6d7j",
+"year": "2021",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q040": {
+"id": "jee-hostserver001-1kteid0ux",
+"year": "2021",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q041": {
+"id": "jee-hostserver001-1ktepe5b4",
+"year": "2021",
+"skill": "Infinitely many solutions: finding the parameters"
+},
+"Q042": {
+"id": "jee-hostserver001-1ktg0cvqr",
+"year": "2021",
+"skill": "Number of solutions of a parametric system: case analysis"
+},
+"Q043": {
+"id": "jee-hostserver001-1ktiqe5l2",
+"year": "2021",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q044": {
+"id": "jee-hostserver001-A4GUzTtASNdDS8C3KA1kmknd2bm",
+"year": "2021",
+"skill": "Properties of determinants and row-column operations"
+},
+"Q045": {
+"id": "jee-hostserver001-C0QoIvmtVpCzopvrR11klrhinn0",
+"year": "2021",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q046": {
+"id": "jee-hostserver001-LQSeGCs3mNm7ThykWi1klrju1ju",
+"year": "2021",
+"skill": "Counting matrices with restricted entries"
+},
+"Q047": {
+"id": "jee-hostserver001-YI4Yw7Wd7pYuECq7od1kmhzsuuy",
+"year": "2021",
+"skill": "Counting matrices with restricted entries"
+},
+"Q048": {
+"id": "jee-hostserver001-b29ZvX12aHiapPJUir1kmm46ruq",
+"year": "2021",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q049": {
+"id": "jee-hostserver001-cauxZPLYUekDhfcjXz1kmjb3sh3",
+"year": "2021",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q050": {
+"id": "jee-hostserver001-t8IVACMgbcUbnsFcWz1klt7w2kq",
+"year": "2021",
+"skill": "Properties of determinants and row-column operations"
+},
+"Q051": {
+"id": "pyq-jm-2021-02-24-s1-q83",
+"year": "2021",
+"skill": "Inverse of a matrix by the adjoint formula"
+},
+"Q052": {
+"id": "pyq-jm-2021-02-25-s1-mat-04",
+"year": "2021",
+"skill": "Inverse of a matrix by the adjoint formula"
+},
+"Q053": {
+"id": "pyq-jm-2021-02-26-s1-mat-11",
+"year": "2021",
+"skill": "Counting matrices with restricted entries"
+},
+"Q054": {
+"id": "pyq-jm-2021-02-26-s2-mat-06",
+"year": "2021",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q055": {
+"id": "pyq-jm-2021-03-16-s1-q86",
+"year": "2021",
+"skill": "Determinant of products, multiples, powers and transposes"
+},
+"Q056": {
+"id": "pyq-jm-2021-07-20-s1-mat-26",
+"year": "2021",
+"skill": "Determinants with sequence, trigonometric or summed entries"
+},
+"Q057": {
+"id": "pyq-jm-2021-07-20-s1-mat-30",
+"year": "2021",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q058": {
+"id": "pyq-jm-2021-07-22-s2-q64",
+"year": "2021",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q059": {
+"id": "pyq-jm-2021-07-22-s2-q77",
+"year": "2021",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q060": {
+"id": "pyq-jm-2021-07-27-s2-mat-03",
+"year": "2021",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q061": {
+"id": "pyq-jm-2021-08-31-s2-q81",
+"year": "2021",
+"skill": "Idempotent, involutory and nilpotent matrices"
+},
+"Q062": {
+"id": "jee-hostserver001-1l5452x4x",
+"year": "2022",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q063": {
+"id": "jee-hostserver001-1l54uepk6",
+"year": "2022",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q064": {
+"id": "jee-hostserver001-1l55j80fk",
+"year": "2022",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q065": {
+"id": "jee-hostserver001-1l587hfiu",
+"year": "2022",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q066": {
+"id": "jee-hostserver001-1l5aifh9z",
+"year": "2022",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q067": {
+"id": "jee-hostserver001-1l5bb0wm7",
+"year": "2022",
+"skill": "Idempotent, involutory and nilpotent matrices"
+},
+"Q068": {
+"id": "jee-hostserver001-1l5c0yfg6",
+"year": "2022",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q069": {
+"id": "jee-hostserver001-1l6dv2rsx",
+"year": "2022",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q070": {
+"id": "jee-hostserver001-1l6dwytee",
+"year": "2022",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q071": {
+"id": "jee-hostserver001-1l6f0ne7j",
+"year": "2022",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q072": {
+"id": "jee-hostserver001-1l6f3ahmk",
+"year": "2022",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q073": {
+"id": "jee-hostserver001-1l6hxkaiy",
+"year": "2022",
+"skill": "Matrix multiplication: conformability and the product"
+},
+"Q074": {
+"id": "jee-hostserver001-1l6jb5z9r",
+"year": "2022",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q075": {
+"id": "jee-hostserver001-1l6jekbdu",
+"year": "2022",
+"skill": "Counting matrices with restricted entries"
+},
+"Q076": {
+"id": "jee-hostserver001-1l6m6njhu",
+"year": "2022",
+"skill": "Algebraic laws of matrices: commuting matrices and identities"
+},
+"Q077": {
+"id": "jee-hostserver001-1l6nl9px1",
+"year": "2022",
+"skill": "Symmetric and skew-symmetric matrices: identification and properties"
+},
+"Q078": {
+"id": "jee-hostserver001-1l6p0ni83",
+"year": "2022",
+"skill": "Matrix multiplication: conformability and the product"
+},
+"Q079": {
+"id": "jee-hostserver001-1l6rdsrjt",
+"year": "2022",
+"skill": "Inverse by elementary row or column operations"
+},
+"Q080": {
+"id": "jee-hostserver001-1l6rfk48l",
+"year": "2022",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q081": {
+"id": "pyq-jm-2022-06-24-s1-mat-09",
+"year": "2022",
+"skill": "Properties of the adjoint"
+},
+"Q082": {
+"id": "pyq-jm-2022-06-25-s1-mat-05",
+"year": "2022",
+"skill": "Number of solutions of a parametric system: case analysis"
+},
+"Q083": {
+"id": "pyq-jm-2022-06-25-s2-mat-04",
+"year": "2022",
+"skill": "Number of solutions of a parametric system: case analysis"
+},
+"Q084": {
+"id": "pyq-jm-2022-06-26-s1-mat-03",
+"year": "2022",
+"skill": "Properties of the adjoint"
+},
+"Q085": {
+"id": "pyq-jm-2022-06-26-s2-mat-24",
+"year": "2022",
+"skill": "Idempotent, involutory and nilpotent matrices"
+},
+"Q086": {
+"id": "pyq-jm-2022-06-27-s1-mat-02",
+"year": "2022",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q087": {
+"id": "pyq-jm-2022-06-27-s2-mat-03",
+"year": "2022",
+"skill": "Homogeneous systems: trivial and non-trivial solutions"
+},
+"Q088": {
+"id": "pyq-jm-2022-06-27-s2-mat-04",
+"year": "2022",
+"skill": "Properties of the adjoint"
+},
+"Q089": {
+"id": "pyq-jm-2022-06-29-s2-mat-03",
+"year": "2022",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q090": {
+"id": "pyq-jm-2022-07-26-s1-mat-04",
+"year": "2022",
+"skill": "Determinant of products, multiples, powers and transposes"
+},
+"Q091": {
+"id": "pyq-jm-2022-07-27-s2-mat-04",
+"year": "2022",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q092": {
+"id": "pyq-jm-2022-07-28-s1-mat-14",
+"year": "2022",
+"skill": "Properties of the adjoint"
+},
+"Q093": {
+"id": "jee-hostserver001-1ldo5ix8v",
+"year": "2023",
+"skill": "Number of solutions of a parametric system: case analysis"
+},
+"Q094": {
+"id": "jee-hostserver001-1ldomfjmn",
+"year": "2023",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q095": {
+"id": "jee-hostserver001-1ldprqy0n",
+"year": "2023",
+"skill": "Number of solutions of a parametric system: case analysis"
+},
+"Q096": {
+"id": "jee-hostserver001-1ldpsteev",
+"year": "2023",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q097": {
+"id": "jee-hostserver001-1ldsgfp13",
+"year": "2023",
+"skill": "Symmetric and skew-symmetric matrices: identification and properties"
+},
+"Q098": {
+"id": "jee-hostserver001-1ldsuoc5l",
+"year": "2023",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q099": {
+"id": "jee-hostserver001-1ldswccvm",
+"year": "2023",
+"skill": "Number of solutions of a parametric system: case analysis"
+},
+"Q100": {
+"id": "jee-hostserver001-1ldv2dqa1",
+"year": "2023",
+"skill": "Number of solutions of a parametric system: case analysis"
+},
+"Q101": {
+"id": "jee-hostserver001-1ldv34755",
+"year": "2023",
+"skill": "Determinants with sequence, trigonometric or summed entries"
+},
+"Q102": {
+"id": "jee-hostserver001-1ldybe3tm",
+"year": "2023",
+"skill": "Algebraic laws of matrices: commuting matrices and identities"
+},
+"Q103": {
+"id": "jee-hostserver001-1lgpxsxhd",
+"year": "2023",
+"skill": "Number of solutions of a parametric system: case analysis"
+},
+"Q104": {
+"id": "jee-hostserver001-1lgq0m4hk",
+"year": "2023",
+"skill": "Counting matrices with restricted entries"
+},
+"Q105": {
+"id": "jee-hostserver001-1lgre7f3c",
+"year": "2023",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q106": {
+"id": "jee-hostserver001-1lgrghmb3",
+"year": "2023",
+"skill": "Determinants with sequence, trigonometric or summed entries"
+},
+"Q107": {
+"id": "jee-hostserver001-1lguucigm",
+"year": "2023",
+"skill": "Transpose of a matrix and its reversal law"
+},
+"Q108": {
+"id": "jee-hostserver001-1lguwckg8",
+"year": "2023",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q109": {
+"id": "jee-hostserver001-1lgvqob1i",
+"year": "2023",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q110": {
+"id": "jee-hostserver001-1lgxvxhlk",
+"year": "2023",
+"skill": "Number of solutions of a parametric system: case analysis"
+},
+"Q111": {
+"id": "jee-hostserver001-1lgylvto4",
+"year": "2023",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q112": {
+"id": "jee-hostserver001-1lgym2kp0",
+"year": "2023",
+"skill": "Homogeneous systems: trivial and non-trivial solutions"
+},
+"Q113": {
+"id": "jee-hostserver001-1lgzzvyiu",
+"year": "2023",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q114": {
+"id": "jee-hostserver001-1lh21bstu",
+"year": "2023",
+"skill": "Idempotent, involutory and nilpotent matrices"
+},
+"Q115": {
+"id": "jee-hostserver001-1lh2xzk3z",
+"year": "2023",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q116": {
+"id": "jee-hostserver001-1lh2yj42z",
+"year": "2023",
+"skill": "Number of solutions of a parametric system: case analysis"
+},
+"Q117": {
+"id": "jee-hostserver001-1lsg4izdm",
+"year": "2024",
+"skill": "Number of solutions of a parametric system: case analysis"
+},
+"Q118": {
+"id": "jee-hostserver001-jaoe38c1lsezyqu2",
+"year": "2024",
+"skill": "Orthogonal matrices and the condition A^T A = I"
+},
+"Q119": {
+"id": "jee-hostserver001-lsan7qev",
+"year": "2024",
+"skill": "Idempotent, involutory and nilpotent matrices"
+},
+"Q120": {
+"id": "jee-hostserver001-lsbku1aw",
+"year": "2024",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q121": {
+"id": "jee-hostserver001-lsblig15",
+"year": "2024",
+"skill": "Matrix equations AX = B and XA = B"
+},
+"Q122": {
+"id": "jee-hostserver001-luxwcbqo",
+"year": "2024",
+"skill": "Matrix equations AX = B and XA = B"
+},
+"Q123": {
+"id": "jee-hostserver001-luxwcxug",
+"year": "2024",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q124": {
+"id": "jee-hostserver001-lvc57b13",
+"year": "2024",
+"skill": "Determinants with sequence, trigonometric or summed entries"
+},
+"Q125": {
+"id": "pyq-jm-2024-01-30-s2-q14",
+"year": "2024",
+"skill": "Properties of the adjoint"
+},
+"Q126": {
+"id": "pyq-jm-2024-01-31-s2-q05",
+"year": "2024",
+"skill": "Number of solutions of a parametric system: case analysis"
+},
+"Q127": {
+"id": "pyq-jm-2024-04-05-s2-mat-18",
+"year": "2024",
+"skill": "Cofactor matrix and adjoint of a matrix"
+},
+"Q128": {
+"id": "pyq-jm-2024-04-06-s2-mat-29",
+"year": "2024",
+"skill": "Infinitely many solutions: finding the parameters"
+},
+"Q129": {
+"id": "jee-hostserver001-m6ripn3u",
+"year": "2025",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q130": {
+"id": "jee-hostserver001-m6rp6jsd",
+"year": "2025",
+"skill": "Infinitely many solutions: finding the parameters"
+},
+"Q131": {
+"id": "jee-hostserver001-m6srmtin",
+"year": "2025",
+"skill": "Infinitely many solutions: finding the parameters"
+},
+"Q132": {
+"id": "jee-hostserver001-m6t9xsok",
+"year": "2025",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q133": {
+"id": "jee-hostserver001-m6ulvprk",
+"year": "2025",
+"skill": "Infinitely many solutions: finding the parameters"
+},
+"Q134": {
+"id": "jee-hostserver001-m6w9nzvq",
+"year": "2025",
+"skill": "Counting matrices with restricted entries"
+},
+"Q135": {
+"id": "jee-hostserver001-m9dm2wvr",
+"year": "2025",
+"skill": "Matrix multiplication: conformability and the product"
+},
+"Q136": {
+"id": "jee-hostserver001-m9dmho9j",
+"year": "2025",
+"skill": "Properties of the adjoint"
+},
+"Q137": {
+"id": "jee-hostserver001-m9dunndi",
+"year": "2025",
+"skill": "Idempotent, involutory and nilpotent matrices"
+},
+"Q138": {
+"id": "jee-hostserver001-m9dunr5t",
+"year": "2025",
+"skill": "Properties of the adjoint"
+},
+"Q139": {
+"id": "jee-hostserver001-m9e5j148",
+"year": "2025",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q140": {
+"id": "jee-hostserver001-m9fnusgt",
+"year": "2025",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q141": {
+"id": "jee-hostserver001-m9ghxm42",
+"year": "2025",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q142": {
+"id": "jee2025-jee_main_2025_02apr_s1_q11",
+"year": "2025",
+"skill": "Idempotent, involutory and nilpotent matrices"
+},
+"Q143": {
+"id": "jee2025-jee_main_2025_2201_s2_q07",
+"year": "2025",
+"skill": "Properties of the adjoint"
+},
+"Q144": {
+"id": "jee2025-jee_main_2025_2301_s1_q10",
+"year": "2025",
+"skill": "Properties of the adjoint"
+},
+"Q145": {
+"id": "jee2025-jee_main_2025_2301_s2_q07",
+"year": "2025",
+"skill": "Matrix equations AX = B and XA = B"
+},
+"Q146": {
+"id": "jee2025-jee_main_2025_2401_s1_q23",
+"year": "2025",
+"skill": "Symmetric and skew-symmetric matrices: identification and properties"
+},
+"Q147": {
+"id": "jee2025-jee_main_2025_2801_s1_q22",
+"year": "2025",
+"skill": "Counting matrices with restricted entries"
+},
+"Q148": {
+"id": "jee2025-jee_main_2025_2901_s1_q25",
+"year": "2025",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q149": {
+"id": "jee2025-jee_main_2025_2901_s2_q04",
+"year": "2025",
+"skill": "Matrix multiplication: conformability and the product"
+},
+"Q150": {
+"id": "pyq-jm-2026-01-21-s2-q12",
+"year": "2026",
+"skill": "Powers of a matrix by pattern and sums of powers"
+},
+"Q151": {
+"id": "pyq-jm-2026-01-21-s2-q20",
+"year": "2026",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q152": {
+"id": "pyq-jm-2026-01-22-s1-q08",
+"year": "2026",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q153": {
+"id": "pyq-jm-2026-01-22-s1-q21",
+"year": "2026",
+"skill": "Properties of the adjoint"
+},
+"Q154": {
+"id": "pyq-jm-2026-01-22-s2-q09",
+"year": "2026",
+"skill": "Solving a system by the matrix inverse method"
+},
+"Q155": {
+"id": "pyq-jm-2026-01-23-s2-q01",
+"year": "2026",
+"skill": "Number of solutions of a parametric system: case analysis"
+},
+"Q156": {
+"id": "pyq-jm-2026-01-23-s2-q23",
+"year": "2026",
+"skill": "Orthogonal matrices and the condition A^T A = I"
+},
+"Q157": {
+"id": "pyq-jm-2026-01-24-s1-q21",
+"year": "2026",
+"skill": "Counting matrices with restricted entries"
+},
+"Q158": {
+"id": "pyq-jm-2026-01-28-s1-q17",
+"year": "2026",
+"skill": "Algebraic laws of matrices: commuting matrices and identities"
+},
+"Q159": {
+"id": "pyq-jm-2026-01-28-s2-q25",
+"year": "2026",
+"skill": "Idempotent, involutory and nilpotent matrices"
+},
+"Q160": {
+"id": "pyq-jm-2026-04-02-s1-q03",
+"year": "2026",
+"skill": "No solution (inconsistent systems): finding the parameters"
+},
+"Q161": {
+"id": "pyq-jm-2026-04-02-s1-q04",
+"year": "2026",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q162": {
+"id": "pyq-jm-2026-04-02-s2-q22",
+"year": "2026",
+"skill": "Matrix equations AX = B and XA = B"
+},
+"Q163": {
+"id": "pyq-jm-2026-04-04-s1-q05",
+"year": "2026",
+"skill": "Matrix polynomials and the Cayley-Hamilton relation"
+},
+"Q164": {
+"id": "pyq-jm-2026-04-04-s1-q06",
+"year": "2026",
+"skill": "Properties of the adjoint"
+},
+"Q165": {
+"id": "pyq-jm-2026-04-04-s2-q03",
+"year": "2026",
+"skill": "Infinitely many solutions: finding the parameters"
+},
+"Q166": {
+"id": "pyq-jm-2026-04-05-s1-q03",
+"year": "2026",
+"skill": "Properties of the adjoint"
+},
+"Q167": {
+"id": "pyq-jm-2026-04-05-s1-q04",
+"year": "2026",
+"skill": "Homogeneous systems: trivial and non-trivial solutions"
+},
+"Q168": {
+"id": "pyq-jm-2026-04-06-s1-q21",
+"year": "2026",
+"skill": "Properties of the adjoint"
+}
+}

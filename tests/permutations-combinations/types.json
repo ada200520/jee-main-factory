@@ -1,0 +1,879 @@
+{
+ "chapter": "Permutations and Combinations",
+ "source": "Bhokal JEE Main, 171 questions",
+ "types": [
+  {
+   "id": "PC22",
+   "name": "Selection from groups with \"at least\" conditions",
+   "deciding_idea": "list the exact-composition cases and add",
+   "usual_trap": "\"choose the minimum first, then any\" overcounts",
+   "asked": 14,
+   "by_year": {
+    "2010": 1,
+    "2019": 2,
+    "2020": 2,
+    "2021": 3,
+    "2022": 1,
+    "2023": 1,
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "importance": 6.407,
+   "level_range": "2-4",
+   "rank": 1
+  },
+  {
+   "id": "PC19",
+   "name": "Rank of a word, distinct letters (and word at a position)",
+   "deciding_idea": "count words beginning with each smaller letter, letter by letter",
+   "usual_trap": "starting at 0, or not adding 1",
+   "asked": 8,
+   "by_year": {
+    "2020": 1,
+    "2023": 4,
+    "2024": 1,
+    "2025": 2
+   },
+   "importance": 4.95,
+   "level_range": "3-4",
+   "rank": 2
+  },
+  {
+   "id": "PC05",
+   "name": "Divisible by 3 / 9: digit-sum selection",
+   "deciding_idea": "choose the digit sets whose sum is a multiple of 3, then arrange",
+   "usual_trap": "forgetting sets, or 0 in front",
+   "asked": 10,
+   "by_year": {
+    "2002": 1,
+    "2018": 1,
+    "2021": 1,
+    "2022": 2,
+    "2023": 3,
+    "2024": 1,
+    "2026": 1
+   },
+   "importance": 4.745,
+   "level_range": "3-4",
+   "rank": 3
+  },
+  {
+   "id": "PC25",
+   "name": "Triangles / lines from points with collinear points",
+   "deciding_idea": "C(n,3) minus C(k,3) on each line",
+   "usual_trap": "forgetting a collinear set or vertices of the figure",
+   "asked": 7,
+   "by_year": {
+    "2011": 1,
+    "2021": 2,
+    "2024": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "importance": 4.581,
+   "level_range": "2-4",
+   "rank": 4
+  },
+  {
+   "id": "PC01",
+   "name": "Stage-wise counting (multiplication / addition principle)",
+   "deciding_idea": "independent stages multiply, exclusive cases add",
+   "usual_trap": "adding where one should multiply, or forgetting a stage",
+   "asked": 9,
+   "by_year": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 2,
+    "2022": 3,
+    "2023": 1,
+    "2026": 1
+   },
+   "importance": 4.118,
+   "level_range": "2-4",
+   "rank": 5
+  },
+  {
+   "id": "PC21",
+   "name": "r letters from a word with repeats (select / arrange)",
+   "deciding_idea": "split by pattern (all different, one pair, two pairs, triple...)",
+   "usual_trap": "treating repeated letters as distinct",
+   "asked": 7,
+   "by_year": {
+    "2016": 1,
+    "2018": 1,
+    "2020": 1,
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "importance": 4.067,
+   "level_range": "4-4",
+   "rank": 6
+  },
+  {
+   "id": "PC28a",
+   "name": "nCr / nPr ratio or equation: solve for n, r",
+   "deciding_idea": "ratio of neighbours (n-r+1)/r, nCr = nC(n-r)",
+   "usual_trap": "using r! where (r+1)! is needed",
+   "asked": 6,
+   "by_year": {
+    "2020": 1,
+    "2021": 2,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "importance": 3.808,
+   "level_range": "3-4",
+   "rank": 7
+  },
+  {
+   "id": "PC24",
+   "name": "Selection then arrangement",
+   "deciding_idea": "choose with C, then arrange the chosen r! (or assign posts)",
+   "usual_trap": "arranging before choosing, or not arranging",
+   "asked": 5,
+   "by_year": {
+    "2009": 1,
+    "2023": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "importance": 3.785,
+   "level_range": "3-4",
+   "rank": 8
+  },
+  {
+   "id": "PC20",
+   "name": "Rank of a word with repeated letters",
+   "deciding_idea": "the same count but each block is divided by the factorials of repeats left",
+   "usual_trap": "forgetting to divide after a repeated letter is used",
+   "asked": 7,
+   "by_year": {
+    "2016": 1,
+    "2017": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 2,
+    "2026": 1
+   },
+   "importance": 3.509,
+   "level_range": "3-4",
+   "rank": 9
+  },
+  {
+   "id": "PC16",
+   "name": "Not all together (complement)",
+   "deciding_idea": "total minus all-together",
+   "usual_trap": "using gaps (that is \"no two together\")",
+   "asked": 5,
+   "by_year": {
+    "2020": 1,
+    "2021": 1,
+    "2023": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "importance": 3.352,
+   "level_range": "2-4",
+   "rank": 10
+  },
+  {
+   "id": "PC15",
+   "name": "Letters always together (glue) with repeated letters",
+   "deciding_idea": "glue the block, arrange units, arrange inside, divide repeats in each part",
+   "usual_trap": "dividing once by all repeats",
+   "asked": 5,
+   "by_year": {
+    "2020": 1,
+    "2023": 2,
+    "2025": 2
+   },
+   "importance": 3.286,
+   "level_range": "2-4",
+   "rank": 11
+  },
+  {
+   "id": "PC42",
+   "name": "Subsets with a condition (complement)",
+   "deciding_idea": "count subsets that fail (all odd...), subtract from 2^n, mind size limits",
+   "usual_trap": "forgetting empty / singleton sets",
+   "asked": 4,
+   "by_year": {
+    "2021": 1,
+    "2023": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "importance": 3.09,
+   "level_range": "3-4",
+   "rank": 12
+  },
+  {
+   "id": "PC03",
+   "name": "Numbers from digits in a range, no repetition",
+   "deciding_idea": "fix the leading digit(s) by the range, fill the rest by P(n,r)",
+   "usual_trap": "including the range end or a forbidden leading digit",
+   "asked": 10,
+   "by_year": {
+    "2002": 2,
+    "2015": 1,
+    "2018": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2023": 2,
+    "2025": 1
+   },
+   "importance": 3.087,
+   "level_range": "2-4",
+   "rank": 13
+  },
+  {
+   "id": "PC09",
+   "name": "Digit sum given with caps: stars and bars minus overflow",
+   "deciding_idea": "x1+..+xk = s with 0<=xi<=9 (lead >=1): stars and bars, subtract cases xi>=10",
+   "usual_trap": "forgetting the cap or the leading-digit shift",
+   "asked": 5,
+   "by_year": {
+    "2020": 1,
+    "2022": 1,
+    "2024": 2,
+    "2025": 1
+   },
+   "importance": 2.952,
+   "level_range": "3-4",
+   "rank": 14
+  },
+  {
+   "id": "PC29",
+   "name": "Identical objects to distinct people (stars and bars)",
+   "deciding_idea": "x1+..+xk = n, xi >= m: give m first, then C(n-km+k-1,k-1)",
+   "usual_trap": "C(n-1,k) or not giving the minimum first",
+   "asked": 4,
+   "by_year": {
+    "2004": 1,
+    "2022": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "importance": 2.307,
+   "level_range": "2-4",
+   "rank": 15
+  },
+  {
+   "id": "PC13",
+   "name": "Fixed order: arrangement = selection (a>b>c>d, alphabetical)",
+   "deciding_idea": "when order is forced, count only the choice of the set",
+   "usual_trap": "multiplying by r!",
+   "asked": 3,
+   "by_year": {
+    "2004": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "importance": 2.257,
+   "level_range": "2-4",
+   "rank": 16
+  },
+  {
+   "id": "PC40",
+   "name": "Highest power of a prime in n! (Legendre)",
+   "deciding_idea": "sum of [n/p^k]",
+   "usual_trap": "stopping at [n/p]",
+   "asked": 2,
+   "by_year": {
+    "2025": 1,
+    "2026": 1
+   },
+   "importance": 2.25,
+   "level_range": "2-2",
+   "rank": 17
+  },
+  {
+   "id": "PC14",
+   "name": "Arrangements of identical objects with position rules",
+   "deciding_idea": "fill restricted places first, each block as n!/(p!q!)",
+   "usual_trap": "dividing by repeats in the whole word instead of per block",
+   "asked": 3,
+   "by_year": {
+    "2023": 2,
+    "2025": 1
+   },
+   "importance": 2.024,
+   "level_range": "3-3",
+   "rank": 18
+  },
+  {
+   "id": "PC02",
+   "name": "Counting functions / matrices / tuples under a condition",
+   "deciding_idea": "each entry is a choice; a sum condition becomes cases of entry patterns",
+   "usual_trap": "treating constrained entries as free",
+   "asked": 4,
+   "by_year": {
+    "2022": 3,
+    "2024": 1
+   },
+   "importance": 1.869,
+   "level_range": "2-4",
+   "rank": 19
+  },
+  {
+   "id": "PC08",
+   "name": "Digit product / small-digit sum given: list digit multisets",
+   "deciding_idea": "factorise into allowed digit multisets, then n!/(a!b!..) each",
+   "usual_trap": "missing multisets that use 1s",
+   "asked": 3,
+   "by_year": {
+    "2021": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "importance": 1.737,
+   "level_range": "4-4",
+   "rank": 20
+  },
+  {
+   "id": "PC17",
+   "name": "No two together (gap method)",
+   "deciding_idea": "arrange the others, choose gaps for the restricted ones",
+   "usual_trap": "using the complement of \"all together\"",
+   "asked": 3,
+   "by_year": {
+    "2021": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "importance": 1.737,
+   "level_range": "3-3",
+   "rank": 21
+  },
+  {
+   "id": "PC37",
+   "name": "gcd condition counts",
+   "deciding_idea": "gcd(m,n)=d: write m=da, n=db with gcd(a,b)=1",
+   "usual_trap": "counting multiples of d only",
+   "asked": 3,
+   "by_year": {
+    "2021": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "importance": 1.737,
+   "level_range": "4-4",
+   "rank": 22
+  },
+  {
+   "id": "PC11",
+   "name": "Exactly one digit repeated exactly twice",
+   "deciding_idea": "choose the repeated digit, the others, then n!/2!",
+   "usual_trap": "not excluding a leading 0 or extra repeats",
+   "asked": 2,
+   "by_year": {
+    "2022": 1,
+    "2026": 1
+   },
+   "importance": 1.66,
+   "level_range": "3-4",
+   "rank": 23
+  },
+  {
+   "id": "PC10",
+   "name": "Every given digit used at least once (onto)",
+   "deciding_idea": "split by which digits repeat (pattern), count each as multiset arrangement",
+   "usual_trap": "counting only one repetition pattern",
+   "asked": 2,
+   "by_year": {
+    "2020": 1,
+    "2026": 1
+   },
+   "importance": 1.512,
+   "level_range": "3-4",
+   "rank": 24
+  },
+  {
+   "id": "PC26",
+   "name": "Polygon counts: diagonals, triangles, n from a count",
+   "deciding_idea": "nC2 - n diagonals, nC3 triangles, solve for n",
+   "usual_trap": "counting sides as diagonals",
+   "asked": 2,
+   "by_year": {
+    "2020": 1,
+    "2026": 1
+   },
+   "importance": 1.512,
+   "level_range": "2-3",
+   "rank": 25
+  },
+  {
+   "id": "PC28b",
+   "name": "Pascal rule / hockey-stick sums of nCr",
+   "deciding_idea": "nCr + nC(r+1) = (n+1)C(r+1); sum of kCr over k = (n+1)C(r+1)",
+   "usual_trap": "wrong lower or upper index",
+   "asked": 4,
+   "by_year": {
+    "2003": 1,
+    "2019": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "importance": 1.368,
+   "level_range": "2-4",
+   "rank": 26
+  },
+  {
+   "id": "PC30",
+   "name": "Stars and bars with a coefficient (a+b+2c = N)",
+   "deciding_idea": "fix the variable with the coefficient, add C(.,1) terms",
+   "usual_trap": "treating 2c as a free variable",
+   "asked": 1,
+   "by_year": {
+    "2026": 1
+   },
+   "importance": 1.25,
+   "level_range": "3-3",
+   "rank": 27
+  },
+  {
+   "id": "PC41",
+   "name": "Highest power of a composite in n!",
+   "deciding_idea": "write the base in primes; the scarcest prime power decides",
+   "usual_trap": "using the largest prime only",
+   "asked": 1,
+   "by_year": {
+    "2026": 1
+   },
+   "importance": 1.25,
+   "level_range": "3-3",
+   "rank": 28
+  },
+  {
+   "id": "PC43",
+   "name": "Last item fixed (series wins, last letter)",
+   "deciding_idea": "the winning game is last: arrange the others before it",
+   "usual_trap": "counting all arrangements of the games",
+   "asked": 1,
+   "by_year": {
+    "2026": 1
+   },
+   "importance": 1.25,
+   "level_range": "4-4",
+   "rank": 29
+  },
+  {
+   "id": "PCM2",
+   "name": "Matches / handshakes: pair count gives an equation",
+   "deciding_idea": "every pair once = C(n,2); between two groups = product; solve for n",
+   "usual_trap": "counting each game twice or once wrongly",
+   "asked": 3,
+   "by_year": {
+    "2019": 1,
+    "2021": 1,
+    "2023": 1
+   },
+   "importance": 1.049,
+   "level_range": "2-4",
+   "rank": 30
+  },
+  {
+   "id": "PCM5",
+   "name": "Serial number of a number when digits may repeat",
+   "deciding_idea": "each fixed prefix leaves k^(places left) numbers",
+   "usual_trap": "factorial blocks as in word rank; off by one",
+   "asked": 2,
+   "by_year": {
+    "2023": 2
+   },
+   "importance": 1.024,
+   "level_range": "3-3",
+   "rank": 31
+  },
+  {
+   "id": "PC12",
+   "name": "Parity / complement symmetry of digit sums",
+   "deciding_idea": "pairing: changing the last digit by 1 flips parity, so exactly half",
+   "usual_trap": "direct case counting",
+   "asked": 1,
+   "by_year": {
+    "2025": 1
+   },
+   "importance": 1.0,
+   "level_range": "3-3",
+   "rank": 32
+  },
+  {
+   "id": "PCM7",
+   "name": "Selection with no two consecutive",
+   "deciding_idea": "choose r from n with gaps: C(n-r+1, r)",
+   "usual_trap": "C(n,r) minus adjacent pairs once",
+   "asked": 1,
+   "by_year": {
+    "2025": 1
+   },
+   "importance": 1.0,
+   "level_range": "3-3",
+   "rank": 33
+  },
+  {
+   "id": "PC33",
+   "name": "Division into equal groups (labelled vs unlabelled)",
+   "deciding_idea": "n!/((m!)^k k!) for unlabelled, times k! when named",
+   "usual_trap": "forgetting k! or dividing by it wrongly",
+   "asked": 2,
+   "by_year": {
+    "2021": 1,
+    "2024": 1
+   },
+   "importance": 0.968,
+   "level_range": "3-4",
+   "rank": 34
+  },
+  {
+   "id": "PC06a",
+   "name": "Divisible by 4, 8 or 25: end-digit rule",
+   "deciding_idea": "the last two (three) digits decide; list the allowed endings, then fill the front",
+   "usual_trap": "using the digit-sum rule, or 0 in front",
+   "asked": 2,
+   "by_year": {
+    "2022": 1,
+    "2023": 1
+   },
+   "importance": 0.922,
+   "level_range": "3-3",
+   "rank": 35
+  },
+  {
+   "id": "PCM6",
+   "name": "Two block conditions: neither / either (inclusion-exclusion)",
+   "deciding_idea": "glue each block, add, subtract the overlap (both blocks)",
+   "usual_trap": "forgetting the overlap or that blocks can share letters",
+   "asked": 2,
+   "by_year": {
+    "2022": 1,
+    "2023": 1
+   },
+   "importance": 0.922,
+   "level_range": "3-3",
+   "rank": 36
+  },
+  {
+   "id": "PC04",
+   "name": "Even / divisible by 5 when 0 is among the digits",
+   "deciding_idea": "split on \"0 at the end\" vs \"other even digit at the end\" because 0 cannot lead",
+   "usual_trap": "one formula for all even endings (0 counted as a blocker twice)",
+   "asked": 2,
+   "by_year": {
+    "2021": 1,
+    "2023": 1
+   },
+   "importance": 0.84,
+   "level_range": "3-3",
+   "rank": 37
+  },
+  {
+   "id": "PC07",
+   "name": "Sum of all numbers formed",
+   "deciding_idea": "each digit appears equally often in each place: (sum of digits) x (count per place) x 111..1",
+   "usual_trap": "not dividing for repeated digits",
+   "asked": 2,
+   "by_year": {
+    "2021": 1,
+    "2023": 1
+   },
+   "importance": 0.84,
+   "level_range": "3-3",
+   "rank": 38
+  },
+  {
+   "id": "PC31",
+   "name": "Integer solutions with all values distinct",
+   "deciding_idea": "total minus \"two equal\" minus \"all equal\", then divide by 3! for sets or keep for triples",
+   "usual_trap": "not removing all-equal once",
+   "asked": 2,
+   "by_year": {
+    "2021": 1,
+    "2023": 1
+   },
+   "importance": 0.84,
+   "level_range": "3-4",
+   "rank": 39
+  },
+  {
+   "id": "PC38",
+   "name": "Divisors with a condition",
+   "deciding_idea": "from the prime exponents: choose exponents meeting the condition",
+   "usual_trap": "including 1 or forgetting the condition on one prime",
+   "asked": 2,
+   "by_year": {
+    "2021": 2
+   },
+   "importance": 0.655,
+   "level_range": "3-4",
+   "rank": 40
+  },
+  {
+   "id": "PC18",
+   "name": "Circular arrangements",
+   "deciding_idea": "fix one person, (n-1)!; with the gap rule the gaps are n (not n+1)",
+   "usual_trap": "using (n+1) gaps or n! on a circle",
+   "asked": 3,
+   "by_year": {
+    "2003": 1,
+    "2017": 1,
+    "2023": 1
+   },
+   "importance": 0.652,
+   "level_range": "3-4",
+   "rank": 41
+  },
+  {
+   "id": "PC27",
+   "name": "Triangles in an n-gon with no side of the polygon",
+   "deciding_idea": "circular gap selection: n(n-4)(n-5)/6",
+   "usual_trap": "subtracting only one-side triangles",
+   "asked": 1,
+   "by_year": {
+    "2024": 1
+   },
+   "importance": 0.64,
+   "level_range": "3-3",
+   "rank": 42
+  },
+  {
+   "id": "PC34",
+   "name": "Identical objects into identical boxes (partitions)",
+   "deciding_idea": "list partitions of n into at most k parts",
+   "usual_trap": "using stars and bars",
+   "asked": 1,
+   "by_year": {
+    "2024": 1
+   },
+   "importance": 0.64,
+   "level_range": "3-3",
+   "rank": 43
+  },
+  {
+   "id": "PC44",
+   "name": "Factorial identities / multinomial integers",
+   "deciding_idea": "(mn)!/(m!)^n is an integer (a multinomial)",
+   "usual_trap": "thinking it fails because of size",
+   "asked": 1,
+   "by_year": {
+    "2024": 1
+   },
+   "importance": 0.64,
+   "level_range": "4-4",
+   "rank": 44
+  },
+  {
+   "id": "PCM4",
+   "name": "Distinct objects into identical boxes",
+   "deciding_idea": "count as onto / size patterns, then divide by the box orders",
+   "usual_trap": "using k^n or stars and bars",
+   "asked": 1,
+   "by_year": {
+    "2024": 1
+   },
+   "importance": 0.64,
+   "level_range": "3-3",
+   "rank": 45
+  },
+  {
+   "id": "PCM8",
+   "name": "Intersection points of lines / circles",
+   "deciding_idea": "C(n,2) minus parallel pairs; a concurrent bunch gives one point",
+   "usual_trap": "counting a concurrent bunch as C(k,2) points",
+   "asked": 1,
+   "by_year": {
+    "2024": 1
+   },
+   "importance": 0.64,
+   "level_range": "3-3",
+   "rank": 46
+  },
+  {
+   "id": "PC06b",
+   "name": "Divisible by 11: odd-place and even-place sums",
+   "deciding_idea": "(sum in odd places) - (sum in even places) is a multiple of 11; split the digits into two sets",
+   "usual_trap": "forgetting the -11 case or the 0-in-front check",
+   "asked": 2,
+   "by_year": {
+    "2019": 1,
+    "2022": 1
+   },
+   "importance": 0.619,
+   "level_range": "3-4",
+   "rank": 47
+  },
+  {
+   "id": "PC23",
+   "name": "Particular objects included / excluded, or two who refuse together",
+   "deciding_idea": "fix the included ones / subtract the cases with both",
+   "usual_trap": "subtracting once too often",
+   "asked": 2,
+   "by_year": {
+    "2019": 1,
+    "2022": 1
+   },
+   "importance": 0.619,
+   "level_range": "3-3",
+   "rank": 48
+  },
+  {
+   "id": "PC36",
+   "name": "Inclusion-exclusion on divisibility",
+   "deciding_idea": "|A u B| = |A|+|B|-|A n B|, then remove a third condition",
+   "usual_trap": "forgetting the overlap",
+   "asked": 2,
+   "by_year": {
+    "2002": 1,
+    "2023": 1
+   },
+   "importance": 0.517,
+   "level_range": "2-3",
+   "rank": 49
+  },
+  {
+   "id": "PC32",
+   "name": "Distinct objects into distinct boxes with caps",
+   "deciding_idea": "list size patterns, multinomial for each, times the box orders",
+   "usual_trap": "dividing by box orders when boxes differ",
+   "asked": 1,
+   "by_year": {
+    "2023": 1
+   },
+   "importance": 0.512,
+   "level_range": "4-4",
+   "rank": 50
+  },
+  {
+   "id": "PC35",
+   "name": "Derangements",
+   "deciding_idea": "D_n = n!(1-1/1!+1/2!-..)",
+   "usual_trap": "n!-1 or (n-1)!",
+   "asked": 1,
+   "by_year": {
+    "2023": 1
+   },
+   "importance": 0.512,
+   "level_range": "2-2",
+   "rank": 51
+  },
+  {
+   "id": "PC45",
+   "name": "Pairs with a modular sum condition",
+   "deciding_idea": "for each a, count b in the residue class",
+   "usual_trap": "missing the second residue window",
+   "asked": 1,
+   "by_year": {
+    "2023": 1
+   },
+   "importance": 0.512,
+   "level_range": "4-4",
+   "rank": 52
+  },
+  {
+   "id": "PCM3",
+   "name": "Distinct objects to distinct people, nobody empty (onto)",
+   "deciding_idea": "inclusion-exclusion: k^n - C(k,1)(k-1)^n + ...",
+   "usual_trap": "giving one each first, then the rest freely",
+   "asked": 1,
+   "by_year": {
+    "2023": 1
+   },
+   "importance": 0.512,
+   "level_range": "3-3",
+   "rank": 53
+  },
+  {
+   "id": "PC28c",
+   "name": "Telescoping factorial sums",
+   "deciding_idea": "write the term as a difference, e.g. r.r! = (r+1)! - r!",
+   "usual_trap": "summing term by term, off-by-one at the ends",
+   "asked": 2,
+   "by_year": {
+    "2016": 1,
+    "2020": 1
+   },
+   "importance": 0.37,
+   "level_range": "3-4",
+   "rank": 54
+  },
+  {
+   "id": "PC39",
+   "name": "Ordered factorisations xyz = N",
+   "deciding_idea": "distribute each prime exponent among x,y,z by stars and bars, multiply",
+   "usual_trap": "counting unordered factorisations",
+   "asked": 1,
+   "by_year": {
+    "2021": 1
+   },
+   "importance": 0.328,
+   "level_range": "3-3",
+   "rank": 55
+  },
+  {
+   "id": "PC28d",
+   "name": "Greatest value of nCr",
+   "deciding_idea": "largest at r = n/2 (n even) or r = (n-1)/2, (n+1)/2 (n odd)",
+   "usual_trap": "taking r = n/2 for odd n",
+   "asked": 1,
+   "by_year": {
+    "2020": 1
+   },
+   "importance": 0.262,
+   "level_range": "3-3",
+   "rank": 56
+  },
+  {
+   "id": "PCM1",
+   "name": "Selection from identical objects (alone or with distinct ones)",
+   "deciding_idea": "each identical kind gives (p+1) choices of how many; distinct ones give 2 each",
+   "usual_trap": "C(n,r) on identical objects; forgetting the -1 for none",
+   "asked": 2,
+   "by_year": {
+    "2012": 1,
+    "2019": 1
+   },
+   "importance": 0.254,
+   "level_range": "2-3",
+   "rank": 57
+  },
+  {
+   "id": "PCM9",
+   "name": "Integer solutions of an inequality (slack variable)",
+   "deciding_idea": "x+y+z <= n becomes an equation with a slack w >= 0",
+   "usual_trap": "forgetting the slack or the strict sign",
+   "asked": 1,
+   "by_year": {
+    "2015": 1
+   },
+   "importance": 0.086,
+   "level_range": "3-3",
+   "rank": 58
+  },
+  {
+   "id": "PCM10",
+   "name": "Chessboard / grid counting (squares, rectangles)",
+   "deciding_idea": "rectangle = 2 vertical x 2 horizontal lines; squares of side k: (m-k+1)(n-k+1)",
+   "usual_trap": "counting rectangles as squares, or rows instead of lines",
+   "asked": 0,
+   "by_year": {},
+   "importance": 0,
+   "level_range": "n/a",
+   "rank": 59
+  },
+  {
+   "id": "PCM11",
+   "name": "Necklace / garland",
+   "deciding_idea": "(n-1)!/2: a flip gives the same necklace",
+   "usual_trap": "using (n-1)! as for a round table",
+   "asked": 0,
+   "by_year": {},
+   "importance": 0,
+   "level_range": "n/a",
+   "rank": 60
+  }
+ ]
+}

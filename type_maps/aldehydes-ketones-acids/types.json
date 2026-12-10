@@ -1,0 +1,2546 @@
+{
+ "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+ "subject": "Chemistry",
+ "slug": "aldehydes-ketones-acids",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Major fixes. Read solutions in Bhokal: Q051/Q059/Q139 are intramolecular aldol (to AKC17), Q089 is a cyanohydrin (AKC08), Q061/Q132 are acetal questions (AKC09), Q117/Q148 are alkyne hydration, Q013 is LiAlH4 on an acid, Q038 plain Cannizzaro, Q050 a Tollens puzzle, Q092 a CuI 1,4-addition. Split AKC03, AKC06 (Reimer-Tiemann, a phenol idea tagged here), AKC19, AKC30; added crossed aldol of two enolisable partners, Grignard+CO2 acid, Kolbe (syllabus). Out of scope: hydroformylation (2021) and CuI conjugate addition (2023), both one-off and outside NCERT; teacher may keep them. Unsure: AKC11 enamines (asked 2022, NCERT barely covers); Q084/Q048 survey several routes; acid-strength questions are mostly tagged GOC, so AKC26 looks rarer than it is.",
+ "held_out_fit": "18/20 = 90%",
+ "n_types": 42,
+ "n_questions_placed": 150,
+ "warnings": [],
+ "types": [
+  {
+   "id": "AKC01",
+   "name": "Naming and counting atoms/bonds in carbonyl compounds",
+   "deciding_idea": "Write the structure from the common/IUPAC name (mesityl oxide, vanillin, homologues) and count groups, sigma/pi bonds or atoms.",
+   "trap": "Mesityl oxide is 4-methylpent-3-en-2-one (an enone, so C=C counts); vanillin's pi electrons include the ring sextet plus C=O; aspirin has COOH but picric and ascorbic acid do not.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Structure, naming and physical properties",
+   "subtopic": "Structure, isomerism and naming of aldehydes, ketones and carboxylic acids",
+   "variants": [
+    "name to structure",
+    "count C-C sigma bonds",
+    "count pi electrons + O atoms",
+    "count -COOH groups"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 3,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.263,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-07HBNTV4FkzqfYabzM1kmj7v421",
+    "jee-hostserver001-3bSRRUX23xRXcF3yAy1kmkjqk7u",
+    "jee-hostserver001-Kb8TTVzKg6NPNtP2kA1kltcfnrc",
+    "jee-hostserver001-jaoe38c1lscrzydm",
+    "jee-hostserver001-lv2ers6s"
+   ],
+   "bhokal_topic": "Structure, naming and physical properties",
+   "bhokal_subtopic": "Structure, isomerism and naming of aldehydes, ketones and carboxylic acids",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 4,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: name to structure; count C-C sigma bonds; count pi electrons + O atoms; count -COOH groups",
+   "anchor": "jee-hostserver001-lv2ers6s",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lscrzydm",
+    "medium": "jee-hostserver001-lv2ers6s"
+   }
+  },
+  {
+   "id": "AKC02",
+   "name": "Boiling point, melting point and solubility of carbonyls and acids",
+   "deciding_idea": "Acids H-bond and dimerise (bp acid > alcohol > aldehyde/ketone > ether/alkane of similar mass); solubility falls with chain length; even-carbon acids melt higher than odd neighbours.",
+   "trap": "Ignoring even/odd carbon packing effect in melting point.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Structure, naming and physical properties",
+   "subtopic": "Boiling point, melting point and solubility of carbonyl compounds and acids",
+   "variants": [
+    "statement pair on mp even/odd alternation",
+    "bp order of acid, alcohol, ketone, ether of similar mass",
+    "solubility in water versus chain length"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5c6sbau"
+   ],
+   "bhokal_topic": "Structure, naming and physical properties",
+   "bhokal_subtopic": "Boiling point, melting point and solubility of carbonyl compounds and acids",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l5c6sbau",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l5c6sbau"
+   }
+  },
+  {
+   "id": "AKC03a",
+   "name": "Oxidising alcohols to carbonyls: which oxidant stops at the aldehyde",
+   "deciding_idea": "PCC, CrO3 in anhydrous medium or Cu at 573 K stop a 1 degree alcohol at the aldehyde (2 degree gives ketone); Jones, acidified dichromate in excess or KMnO4 go on to the acid.",
+   "trap": "Taking Jones/KMnO4 as an aldehyde route; forgetting 3 degree alcohols resist oxidation.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Preparation of aldehydes and ketones",
+   "subtopic": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydrat...",
+   "variants": [
+    "which reaction will not form acetaldehyde (medium)",
+    "which substrate-reagent-product combination is wrong (medium)",
+    "PCC on an unsaturated alcohol keeps C=C (easy)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "options drawn as reaction schemes"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-25-s1-che-15",
+    "pyq-jm-2022-07-25-s1-che-15"
+   ],
+   "bhokal_topic": "Preparation of aldehydes and ketones",
+   "bhokal_subtopic": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydration",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-07-25-s1-che-15",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2022-07-25-s1-che-15-option-a.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-07-25-s1-che-15"
+   }
+  },
+  {
+   "id": "AKC03b",
+   "name": "Hydration of alkynes (HgSO4/H2SO4): Markovnikov to a methyl ketone",
+   "deciding_idea": "Hg2+/H2SO4 adds water Markovnikov; the enol tautomerises, so only ethyne gives an aldehyde and every other terminal alkyne gives a methyl ketone.",
+   "trap": "Writing an aldehyde from propyne/but-1-yne; forgetting the enol-keto shift.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Preparation of aldehydes and ketones",
+   "subtopic": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydrat...",
+   "variants": [
+    "which carbonyl cannot come from alkyne hydration (medium)",
+    "alkyne alkylation then hydration: final product (medium)",
+    "alkyl halide to alkene to dibromide to alkyne to ketone, then identify or test it (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "alkyne or carbonyl options drawn"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.905,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s2-q44",
+    "pyq-jm-2021-08-27-s1-q42",
+    "pyq-jm-2026-04-06-s2-che-65",
+    "jee-hostserver001-m9dunpy5"
+   ],
+   "bhokal_topic": "Preparation of aldehydes and ketones",
+   "bhokal_subtopic": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydration",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-24-s2-q44",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2021-02-24-s2-q44-option-a.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-02-24-s2-q44",
+    "hard": "jee-hostserver001-m9dunpy5"
+   }
+  },
+  {
+   "id": "AKC03c",
+   "name": "Hydroformylation (oxo process) of alkenes",
+   "deciding_idea": "CO/H2 with a Rh/Co catalyst adds H and CHO across C=C, mainly to the terminal carbon (linear aldehyde, one carbon more).",
+   "trap": "Adding CHO to the inner carbon or forgetting the extra carbon.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Preparation of aldehydes and ketones",
+   "subtopic": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydrat...",
+   "variants": [
+    "but-1-ene + CO/H2 to pentanal"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 100,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Hydroformylation (oxo process) is not in NCERT or the NTA 2024+ syllabus; asked once (2021).",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-25-s2-q43"
+   ],
+   "bhokal_topic": "Preparation of aldehydes and ketones",
+   "bhokal_subtopic": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydration",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "AKC04",
+   "name": "Oxidative cleavage of C=C (ozonolysis or hot KMnO4): work back to the alkene",
+   "deciding_idea": "Each C=C is cut into two C=O (ozonolysis, Zn/H2O) or into COOH/ketone/CO2 (hot KMnO4); join the fragments back and use H2 uptake or formula to fix the number of rings and double bonds.",
+   "trap": "Missing that a terminal =CH2 gives HCHO (or CO2 with KMnO4) and that a ring C=C gives one chain with two carbonyls, not two molecules.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Preparation of aldehydes and ketones",
+   "subtopic": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydrat...",
+   "variants": [
+    "identify X from a fragment that gives silver mirror (medium)",
+    "H2 uptake plus fragments: count double bonds and fragments (hard)",
+    "bicyclic diene: hot KMnO4 products plus hydrogenation to decalin give A (hard, 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "candidate alkenes/dienes drawn as options; fragments sometimes drawn"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.987,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-16-s2-q43",
+    "jee-hostserver001-1l5w73iym",
+    "pyq-jm-2026-01-21-s1-q65"
+   ],
+   "bhokal_topic": "Preparation of aldehydes and ketones",
+   "bhokal_subtopic": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydration",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 67,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s1-q65",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2026-01-21-s1-q65-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-03-16-s2-q43",
+    "hard": "pyq-jm-2026-01-21-s1-q65"
+   }
+  },
+  {
+   "id": "AKC05",
+   "name": "Aldehyde from nitrile/acid derivative/acid (DIBAL, Stephen, Rosenmund)",
+   "deciding_idea": "Partial reduction stops at the aldehyde only with the right reagent (DIBAL-H, SnCl2/HCl, H2/Pd-BaSO4); LiAlH4 goes to alcohol/amine.",
+   "trap": "Choosing LiAlH4 or full reduction; poisoned catalyst missed.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Preparation of aldehydes and ketones",
+   "subtopic": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gatterm...",
+   "variants": [
+    "R-CN with DIBAL-H or SnCl2/HCl (Stephen) to RCHO (easy)",
+    "acyl chloride with H2/Pd-BaSO4 (Rosenmund) (easy)",
+    "ester or lactone with DIBAL-H at -78 C stops at aldehyde/lactol (hard)",
+    "nitrile hydrogenated first, ester then attacked: multi-step (hard)",
+    "match list of conversions with reagents (medium)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2019": 2,
+    "2021": 5,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 2.467,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-09-s1-che-13",
+    "pyq-jm-2019-01-11-s1-che-12",
+    "jee-hostserver001-fAKoq2g2nwk89EPqhM1klsb4m09",
+    "pyq-jm-2021-02-24-s1-q47",
+    "pyq-jm-2021-03-16-s1-q45",
+    "pyq-jm-2021-07-27-s2-che-A04",
+    "pyq-jm-2021-08-26-s2-q45",
+    "pyq-jm-2022-06-26-s2-che-15"
+   ],
+   "bhokal_topic": "Preparation of aldehydes and ketones",
+   "bhokal_subtopic": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 3,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 50,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-fAKoq2g2nwk89EPqhM1klsb4m09",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/jee-hostserver001-fAKoq2g2nwk89EPqhM1klsb4m09-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-06-26-s2-che-15",
+    "medium": "jee-hostserver001-fAKoq2g2nwk89EPqhM1klsb4m09",
+    "hard": "pyq-jm-2021-03-16-s1-q45"
+   }
+  },
+  {
+   "id": "AKC06a",
+   "name": "Arene to aldehyde/ketone by name reactions (Etard, Gattermann-Koch, CrO3/Ac2O, Friedel-Crafts acylation)",
+   "deciding_idea": "Know which reagent puts CHO on the ring (CO/HCl, AlCl3/CuCl), stops a ring CH3 at CHO (CrO2Cl2; CrO3/Ac2O; side-chain Cl2 then hydrolysis), or gives an aryl ketone (RCOCl/AlCl3), and match each with its name.",
+   "trap": "Mixing Etard with Gattermann-Koch; thinking Friedel-Crafts acylation gives CH2 (it gives the ketone) or that KMnO4 stops at CHO.",
+   "level": "1-3",
+   "shape": "match",
+   "topic": "Preparation of aldehydes and ketones",
+   "subtopic": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gatterm...",
+   "variants": [
+    "identify the name reaction (easy)",
+    "match list: reagent to name (easy)",
+    "toluene to benzaldehyde reagent (easy)",
+    "count correct reactions among several (medium)",
+    "Etard complex residue then NaHSO3 adduct (medium)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 62,
+    "what": "the arene-reagent-product scheme drawn in match lists"
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2020": 1,
+    "2022": 1,
+    "2024": 3,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.842,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-9zA5MqQEK36Q5vtUAfjgy2xukg3ed3ul",
+    "jee-hostserver001-1l58jpzbj",
+    "pyq-jm-2024-01-30-s1-che-13",
+    "pyq-jm-2024-01-31-s2-che-13",
+    "pyq-jm-2024-04-04-s1-che-22",
+    "jee2025-jee_main_2025_2401_s2_q54",
+    "pyq-jm-2025-01-22-s2-che-14",
+    "pyq-jm-2026-01-21-s2-q57"
+   ],
+   "bhokal_topic": "Preparation of aldehydes and ketones",
+   "bhokal_subtopic": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 6,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 62,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2025-01-22-s2-che-14",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2025-01-22-s2-che-14-stem.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2401_s2_q54",
+    "medium": "pyq-jm-2025-01-22-s2-che-14"
+   }
+  },
+  {
+   "id": "AKC06b",
+   "name": "Reimer-Tiemann reaction: phenol to salicylaldehyde",
+   "deciding_idea": "CHCl3 + aq. NaOH gives dichlorocarbene, which the phenoxide attacks at ortho; the dichloromethyl intermediate hydrolyses to salicylaldehyde.",
+   "trap": "Putting CHO para as major, or drawing the intermediate as CCl3 or as a free aldehyde.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Preparation of aldehydes and ketones",
+   "subtopic": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gatterm...",
+   "variants": [
+    "identify the intermediate (medium)",
+    "phenol (FeCl3 test) to B, B also from PCC on the alcohol (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "phenol, intermediate and salicylaldehyde structures drawn"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-22-s2-q45",
+    "pyq-jm-2022-06-25-s1-che-16"
+   ],
+   "bhokal_topic": "Preparation of aldehydes and ketones",
+   "bhokal_subtopic": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-25-s1-che-16",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2022-06-25-s1-che-16-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-25-s1-che-16"
+   }
+  },
+  {
+   "id": "AKC07",
+   "name": "Reactivity order in nucleophilic addition",
+   "deciding_idea": "Rank carbonyls by electrophilicity: fewer/smaller alkyl groups, EWG raise, resonance donors and bulk lower reactivity.",
+   "trap": "Aldehyde beats ketone, but an aryl aldehyde is slower than an aliphatic one (resonance); an ortho/para OMe slows, NO2 speeds addition.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "subtopic": "Nucleophilic addition: mechanism and reactivity order of aldehydes and ketones",
+   "variants": [
+    "order of aldehydes/ketones",
+    "order towards HCN with substituents",
+    "formaldehyde vs ketone statement"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 75,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 2,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.524,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-J5jOWF2pEgg7ZkxWJNjgy2xukf3lmbbq",
+    "jee-hostserver001-jlJFlPXAVOC4t0DeBojgy2xukevm16qw",
+    "jee-hostserver001-m6ulvdqn",
+    "jee2025-jee_main_2025_2301_s2_q58"
+   ],
+   "bhokal_topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "bhokal_subtopic": "Nucleophilic addition: mechanism and reactivity order of aldehydes and ketones",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 75,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6ulvdqn",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2301_s2_q58",
+    "medium": "jee-hostserver001-m6ulvdqn"
+   }
+  },
+  {
+   "id": "AKC08",
+   "name": "Cyanohydrin and bisulphite addition",
+   "deciding_idea": "CN- (from HCN with a trace of base) adds to C=O giving a cyanohydrin with one extra carbon, which hydrolyses to an alpha-hydroxy acid or reduces to an amino alcohol; NaHSO3 adds only to unhindered carbonyls.",
+   "trap": "Acid suppresses CN-; forgetting the extra carbon when the CN is hydrolysed (fructose + HCN then hydrolysis gives C7).",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "subtopic": "Addition of HCN, sodium bisulphite and alcohols: cyanohydrins, bisulphite adducts and acet...",
+   "variants": [
+    "bisulphite/HCN mechanism statements (easy)",
+    "cyanohydrin then hydrolysis: formula or product (medium)",
+    "acid to acyl chloride, Friedel-Crafts, then cyanohydrin (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 75,
+    "what": "the carbonyl and the reaction sequence drawn; options as structures"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 3,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.393,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-26-s2-q46",
+    "pyq-jm-2021-08-31-s1-q47",
+    "pyq-jm-2021-09-01-s2-q46",
+    "pyq-jm-2022-07-28-s2-che-19"
+   ],
+   "bhokal_topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "bhokal_subtopic": "Addition of HCN, sodium bisulphite and alcohols: cyanohydrins, bisulphite adducts and acetals",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 75,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-09-01-s2-q46",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2021-09-01-s2-q46.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-09-01-s2-q46",
+    "medium": "pyq-jm-2022-07-28-s2-che-19"
+   }
+  },
+  {
+   "id": "AKC09",
+   "name": "Acetals: formation, protection and unmasking by acid",
+   "deciding_idea": "Aldehydes/ketones with alcohol or glycol (dry HCl) give acetals, which are inert to base, Grignard, hydrides and Tollens; dilute acid releases the carbonyl again; a ketone is protected selectively over an ester.",
+   "trap": "Treating an acetal as an aldehyde: it gives no Tollens test until acid hydrolysis; a hemiacetal does reopen.",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "subtopic": "Addition of HCN, sodium bisulphite and alcohols: cyanohydrins, bisulphite adducts and acet...",
+   "variants": [
+    "best aldehyde/alcohol pair for acetal (easy)",
+    "ketal of ethyl acetoacetate with glycol (medium)",
+    "acetal survives a base step, then unmasked (hard)",
+    "structure puzzle: iodoform +, Tollens - until acid gives a Tollens + aldehyde (hard, 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 75,
+    "what": "the protected compound and sequence drawn"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2021": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.115,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Y4rUeNIEPtXtMeYCjysPe",
+    "pyq-jm-2021-03-17-s1-q47",
+    "pyq-jm-2026-01-21-s1-q69",
+    "pyq-jm-2021-07-25-s2-q45"
+   ],
+   "bhokal_topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "bhokal_subtopic": "Addition of HCN, sodium bisulphite and alcohols: cyanohydrins, bisulphite adducts and acetals",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 75,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s1-q69",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2026-01-21-s1-q69-option-a.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-Y4rUeNIEPtXtMeYCjysPe",
+    "medium": "pyq-jm-2021-03-17-s1-q47",
+    "hard": "pyq-jm-2026-01-21-s1-q69"
+   }
+  },
+  {
+   "id": "AKC10",
+   "name": "Oximes, hydrazones, semicarbazones, 2,4-DNP test",
+   "deciding_idea": "Carbonyl + H2N-Z (NH2OH, NH2NH2, 2,4-DNP, semicarbazide) gives C=N-Z with loss of water; only the NH2 not next to C=O in semicarbazide reacts.",
+   "trap": "Writing the semicarbazone through the amide-side NH2; thinking 2,4-DNP tests amines; miscounting N atoms.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "subtopic": "Reaction with ammonia derivatives: oximes, hydrazones, semicarbazones and imines",
+   "variants": [
+    "what 2,4-DNP identifies (easy)",
+    "count N atoms in a semicarbazone (easy)",
+    "which NH2 of semicarbazide condenses (medium, 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.218,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Cav9RjZYrYvXTKqtM51klus87ww",
+    "pyq-jm-2024-01-30-s1-che-27",
+    "pyq-jm-2026-04-05-s2-q66"
+   ],
+   "bhokal_topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "bhokal_subtopic": "Reaction with ammonia derivatives: oximes, hydrazones, semicarbazones and imines",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-01-30-s1-che-27",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2024-01-30-s1-che-27.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-30-s1-che-27",
+    "medium": "pyq-jm-2026-04-05-s2-q66"
+   }
+  },
+  {
+   "id": "AKC11",
+   "name": "Enamine formation with secondary amines",
+   "deciding_idea": "Secondary amines + ketone with alpha-H give enamines; no alpha-H, no enamine.",
+   "trap": "Expecting enamine from a ketone with no alpha-H (tBu).",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "subtopic": "Reaction with ammonia derivatives: oximes, hydrazones, semicarbazones and imines",
+   "variants": [
+    "cyclohexanone + dimethylamine",
+    "ketone that cannot give enamine"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2005": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.419,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lzFvSWBY3RV0kYkv",
+    "pyq-jm-2022-06-25-s2-che-19"
+   ],
+   "bhokal_topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "bhokal_subtopic": "Reaction with ammonia derivatives: oximes, hydrazones, semicarbazones and imines",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-25-s2-che-19",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2022-06-25-s2-che-19-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-06-25-s2-che-19"
+   }
+  },
+  {
+   "id": "AKC12",
+   "name": "Grignard on aldehyde/ketone: alcohol class and retrosynthesis",
+   "deciding_idea": "HCHO gives 1 degree, other aldehydes 2 degree, ketones 3 degree alcohol; choose reactants for a target alcohol.",
+   "trap": "Picking a combination giving the wrong alcohol class or wrong carbons.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "subtopic": "Grignard reagent with aldehydes, ketones, esters and nitriles",
+   "variants": [
+    "sequence from ethanol via RMgX + HCHO",
+    "which combination cannot make the alcohol",
+    "Grignard then dehydration, count sp2 carbons"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2007": 1,
+    "2019": 1,
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 1.043,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2007-04-29-chem-p606c1n037",
+    "pyq-jm-2019-01-12-s1-che-03",
+    "pyq-jm-2022-06-29-s2-che-29",
+    "pyq-jm-2022-07-26-s1-che-15"
+   ],
+   "bhokal_topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "bhokal_subtopic": "Grignard reagent with aldehydes, ketones, esters and nitriles",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-07-26-s1-che-15",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2022-07-26-s1-che-15-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-07-26-s1-che-15",
+    "medium": "pyq-jm-2022-06-29-s2-che-29"
+   }
+  },
+  {
+   "id": "AKC13",
+   "name": "Grignard with esters, nitriles and acid chlorides",
+   "deciding_idea": "An ester takes two RMgX to a 3 degree alcohol; a nitrile takes one and hydrolysis gives a ketone; an acyl chloride with R2Cd stops at the ketone.",
+   "trap": "Stopping an ester at the ketone, or taking a nitrile past the ketone (the imine salt is not attacked again).",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "subtopic": "Grignard reagent with aldehydes, ketones, esters and nitriles",
+   "variants": [
+    "nitrile + RMgX then H3O+ to ketone, then Clemmensen (medium)",
+    "ester with excess MeMgBr (medium)",
+    "ester and nitrile on one ring with excess MeMgBr (medium)",
+    "which route does not give acetophenone, incl. R2Cd and acyl chloride (medium)",
+    "two Grignard steps then count chiral centres (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 3,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.459,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-04-s1-q50",
+    "pyq-jm-2021-03-16-s2-q46",
+    "pyq-jm-2022-06-25-s2-che-16",
+    "pyq-jm-2022-06-25-s2-che-17",
+    "pyq-jm-2022-07-25-s2-che-16",
+    "pyq-jm-2024-04-09-s2-che-13"
+   ],
+   "bhokal_topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "bhokal_subtopic": "Grignard reagent with aldehydes, ketones, esters and nitriles",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 5,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2024-04-09-s2-che-13",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2024-04-09-s2-che-13-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-09-s2-che-13",
+    "hard": "pyq-jm-2020-09-04-s1-q50"
+   }
+  },
+  {
+   "id": "AKC14",
+   "name": "Acidic hydrogen destroys the Grignard reagent",
+   "deciding_idea": "Any O-H, terminal alkyne C-H or COOH group quenches RMgX first and consumes an extra equivalent.",
+   "trap": "Counting equivalents as if only the C=O reacts.",
+   "level": "2-4",
+   "shape": "statements",
+   "topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "subtopic": "Grignard reagent with aldehydes, ketones, esters and nitriles",
+   "variants": [
+    "aldehydes carrying acidic groups",
+    "terminal alkyne ester with MeMgBr statements"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.537,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-12-s2-che-08",
+    "jee-hostserver001-1ktfrnvnw"
+   ],
+   "bhokal_topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "bhokal_subtopic": "Grignard reagent with aldehydes, ketones, esters and nitriles",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktfrnvnw",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2019-01-12-s2-che-08",
+    "hard": "jee-hostserver001-1ktfrnvnw"
+   }
+  },
+  {
+   "id": "AKC15",
+   "name": "Hydride reductions: NaBH4 versus LiAlH4 selectivity",
+   "deciding_idea": "NaBH4 reduces aldehydes, ketones and imines but not C=C, esters, amides or acids; LiAlH4 also reduces esters/acids to alcohols and amides/nitriles to amines.",
+   "trap": "LiAlH4 turns an amide into an amine, not an alcohol; neither hydride touches an isolated C=C.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "subtopic": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner",
+   "variants": [
+    "NaBH4 on imine + C=C + ketone (easy)",
+    "LiAlH4 on amide + ketone + C=C (medium)",
+    "NaBH4 on one group, then base hydrolysis and cyclisation (hard, 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.972,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-10-s2-che-28",
+    "pyq-jm-2023-04-10-s2-q77",
+    "pyq-jm-2026-04-08-s2-che-67"
+   ],
+   "bhokal_topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "bhokal_subtopic": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2023-04-10-s2-q77",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2023-04-10-s2-q77-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2019-01-10-s2-che-28",
+    "medium": "pyq-jm-2023-04-10-s2-q77",
+    "hard": "pyq-jm-2026-04-08-s2-che-67"
+   }
+  },
+  {
+   "id": "AKC16",
+   "name": "Clemmensen versus Wolff-Kishner",
+   "deciding_idea": "C=O to CH2: Zn-Hg/HCl for acid-stable, N2H4/KOH for base-stable substrates; pick by what else is present.",
+   "trap": "Using the acidic method on an acid-sensitive substrate or the opposite.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "subtopic": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner",
+   "variants": [
+    "which compound Zn-Hg/HCl reduces to hydrocarbon (easy)",
+    "match reagents to Clemmensen, Wolff-Kishner, Tollens, Fehling (easy, 2026)",
+    "choose the reagent that keeps C=C/OH (medium)",
+    "both CHO and COCH3 reduced (easy)",
+    "Clemmensen then aromatisation with Cr2O3 (hard)",
+    "Wolff-Kishner assertion-reason on a base-sensitive group (medium)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 86,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 9,
+   "n_2019_26": 7,
+   "years": {
+    "2004": 1,
+    "2012": 1,
+    "2021": 2,
+    "2023": 1,
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.749,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0Bv6DPFm7zDrQND5",
+    "pyq-aieee-2012-04-29-chem-p641c1n028",
+    "pyq-jm-2021-02-24-s2-q46",
+    "pyq-jm-2021-02-26-s2-che-19",
+    "pyq-jm-2023-04-11-s2-q77",
+    "pyq-jm-2024-04-04-s1-che-16",
+    "pyq-jm-2024-04-05-s1-che-09",
+    "pyq-jm-2025-01-29-s1-che-16",
+    "pyq-jm-2026-01-22-s1-q52"
+   ],
+   "bhokal_topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "bhokal_subtopic": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 4,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 86,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2025-01-29-s1-che-16",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2025-01-29-s1-che-16-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-04-s1-che-16",
+    "medium": "pyq-jm-2025-01-29-s1-che-16",
+    "hard": "pyq-jm-2021-02-26-s2-che-19"
+   }
+  },
+  {
+   "id": "AKC17",
+   "name": "Intramolecular aldol: ring closure to a 5- or 6-membered enone",
+   "deciding_idea": "A diketone or keto-aldehyde closes by its enolate onto the other C=O; choose the alpha carbon that gives the strain-free 5- or 6-membered ring, then dehydrate to the conjugated enone.",
+   "trap": "Closing a 3-, 4- or 7-membered ring, or enolising a carbon with no alpha-H (quaternary).",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "subtopic": "Aldol and crossed aldol condensation of aldehydes and ketones",
+   "variants": [
+    "1,6-diketone or keto-aldehyde with base and heat (medium)",
+    "dialdehyde on a benzene ring (hard)",
+    "which compound is not an intramolecular aldol product (hard)",
+    "Friedel-Crafts with a keto-acid chloride, then ring closure, % oxygen (hard, 2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the open-chain dicarbonyl drawn; options are cyclic enones"
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2019": 2,
+    "2021": 2,
+    "2023": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.837,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-10-s2-che-04",
+    "pyq-jm-2019-01-12-s1-che-24",
+    "pyq-jm-2023-04-12-s1-q77",
+    "pyq-jm-2025-04-04-s1-che-12",
+    "pyq-jm-2026-01-23-s2-q72",
+    "pyq-jm-2021-02-26-s2-che-12",
+    "pyq-jm-2021-07-20-s2-che-04"
+   ],
+   "bhokal_topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "bhokal_subtopic": "Aldol and crossed aldol condensation of aldehydes and ketones",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 6
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-23-s2-q72",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2026-01-23-s2-q72-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2023-04-12-s1-q77",
+    "hard": "pyq-jm-2026-01-23-s2-q72"
+   }
+  },
+  {
+   "id": "AKC18",
+   "name": "Self aldol: alpha-H needed, dehydration to the conjugated enone",
+   "deciding_idea": "Only a carbonyl with alpha-H forms the enolate donor; the beta-hydroxy carbonyl dehydrates (base and heat, or acid) to the alpha,beta-unsaturated carbonyl.",
+   "trap": "Running aldol on a compound with no alpha-H (vanillin, benzaldehyde) or dehydrating a beta-hydroxy aldehyde whose alpha carbon has no H left.",
+   "level": "1-3",
+   "shape": "statements",
+   "topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "subtopic": "Aldol and crossed aldol condensation of aldehydes and ketones",
+   "variants": [
+    "alpha-H acidity statements (easy)",
+    "vanillin: phenol + Tollens yes, self aldol no (medium)",
+    "2-methylpropanal aldol product (medium)",
+    "acid dehydration of a beta-hydroxy ketone (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "the aldehyde/ketone drawn; options as structures"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.312,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-07-25-s2-che-14",
+    "jee-hostserver001-lv0vy3rc",
+    "jee2025-jee_main_2025_02apr_s1_q51",
+    "pyq-jm-2020-09-05-s2-che-12"
+   ],
+   "bhokal_topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "bhokal_subtopic": "Aldol and crossed aldol condensation of aldehydes and ketones",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv0vy3rc",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv0vy3rc",
+    "medium": "pyq-jm-2022-07-25-s2-che-14"
+   }
+  },
+  {
+   "id": "AKC19a",
+   "name": "Claisen-Schmidt: aromatic aldehyde + ketone to the conjugated enone",
+   "deciding_idea": "An aryl aldehyde (no alpha-H) is only the acceptor; each alpha-CH3/CH2 of the ketone condenses once, giving benzalacetone, dibenzalacetone or chalcone after dehydration.",
+   "trap": "Stopping at one condensation when 2 mol aldehyde are used; miscounting pi bonds or electrons (ring + C=C + C=O).",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "subtopic": "Aldol and crossed aldol condensation of aldehydes and ketones",
+   "variants": [
+    "pi bonds in dibenzalacetone (medium)",
+    "mass of benzaldehyde for a yield (medium)",
+    "make the aldehyde and ketone from benzene first, then count pi electrons in the chalcone (hard, 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.53,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lv40vbat",
+    "jee-hostserver001-lv9s2sii",
+    "pyq-jm-2026-04-08-s2-che-72"
+   ],
+   "bhokal_topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "bhokal_subtopic": "Aldol and crossed aldol condensation of aldehydes and ketones",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv40vbat",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv40vbat",
+    "hard": "pyq-jm-2026-04-08-s2-che-72"
+   }
+  },
+  {
+   "id": "AKC19b",
+   "name": "HCHO as acceptor: one addition per alpha-H, then crossed Cannizzaro",
+   "deciding_idea": "HCHO adds once for every alpha-H of the partner; when all alpha-H are used, excess HCHO reduces the remaining CHO to CH2OH by crossed Cannizzaro (pentaerythritol type).",
+   "trap": "Stopping after one HCHO addition or forgetting the final crossed Cannizzaro step.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "subtopic": "Aldol and crossed aldol condensation of aldehydes and ketones",
+   "variants": [
+    "erythritol/pentaerythritol: count aldol and Cannizzaro steps (medium)",
+    "isobutyraldehyde + HCHO, then cyanohydrin and lactone (hard)",
+    "propanal + excess HCHO, alkali (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "the product options drawn"
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2016": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.517,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-IvmZis08k2VEIDknzsqs4",
+    "pyq-jm-2022-06-28-s2-che-16",
+    "pyq-jm-2025-01-23-s1-che-20"
+   ],
+   "bhokal_topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "bhokal_subtopic": "Aldol and crossed aldol condensation of aldehydes and ketones",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-01-23-s1-che-20",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2025-01-23-s1-che-20-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2025-01-23-s1-che-20"
+   }
+  },
+  {
+   "id": "AKC20",
+   "name": "Cannizzaro on aldehydes without alpha-H",
+   "deciding_idea": "Conc. alkali converts two molecules into alcohol + acid salt; trichloroacetaldehyde/aryl aldehydes qualify.",
+   "trap": "Applying Cannizzaro to aldehydes with alpha-H.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "subtopic": "Cannizzaro reaction of aldehydes without alpha-hydrogen",
+   "variants": [
+    "which compound gives alcohol + acid with 50% NaOH (easy)",
+    "chloral or m-chlorobenzaldehyde products (easy)",
+    "substituted benzaldehyde: which product is not formed (medium)",
+    "C8H8O2 that gives single crossed aldol and Cannizzaro (medium, 2026)",
+    "label on the aldehyde H ends up in the alcohol (hydride transfer) (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2004": 1,
+    "2011": 1,
+    "2021": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.26,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-soNl2agtv6JUeFDS",
+    "pyq-aieee-2011-05-01-chem-p641c1n034",
+    "pyq-jm-2024-01-30-s2-che-04",
+    "pyq-jm-2026-01-22-s2-q56",
+    "jee-hostserver001-1ktjviluh"
+   ],
+   "bhokal_topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "bhokal_subtopic": "Cannizzaro reaction of aldehydes without alpha-hydrogen",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 67,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-01-30-s2-che-04",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2024-01-30-s2-che-04-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-30-s2-che-04",
+    "medium": "jee-hostserver001-1ktjviluh"
+   }
+  },
+  {
+   "id": "AKC21",
+   "name": "Crossed (with HCHO) and intramolecular Cannizzaro",
+   "deciding_idea": "With HCHO the HCHO is oxidised to formate and the other aldehyde reduced; a 1,2-dicarbonyl (glyoxal, phenylglyoxal) gives an alpha-hydroxy acid in one molecule.",
+   "trap": "Predicting two separate products for glyoxal/phenylglyoxal instead of the alpha-hydroxy acid; reducing HCHO in a crossed reaction.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "subtopic": "Cannizzaro reaction of aldehydes without alpha-hydrogen",
+   "variants": [
+    "phenylglyoxal with KOH",
+    "dialdehyde Cannizzaro: which product is not formed",
+    "identify A in crossed reaction"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.578,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-26-s2-che-A02",
+    "pyq-jm-2025-04-03-s2-che-19",
+    "pyq-jm-2026-04-02-s2-q66"
+   ],
+   "bhokal_topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "bhokal_subtopic": "Cannizzaro reaction of aldehydes without alpha-hydrogen",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-02-s2-q66",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2026-04-02-s2-q66-option-a.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-04-03-s2-che-19",
+    "hard": "pyq-jm-2026-04-02-s2-q66"
+   }
+  },
+  {
+   "id": "AKC22",
+   "name": "Ring substitution of benzaldehyde, acetophenone and benzoic acid",
+   "deciding_idea": "The acyl/carboxyl group is meta-directing and deactivating; substitution needs FeBr3, not on a deactivated product ring.",
+   "trap": "Writing ortho/para substitution; benzoic acid and aryl ketones do not undergo Friedel-Crafts.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "subtopic": "Electrophilic substitution in benzaldehyde, acetophenone and benzoic acid",
+   "variants": [
+    "Br2/FeBr3 on carbonyl aromatic",
+    "nitration product of benzoyl compound"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.59,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-04-s1-q43",
+    "pyq-jm-2021-08-26-s2-q44"
+   ],
+   "bhokal_topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "bhokal_subtopic": "Electrophilic substitution in benzaldehyde, acetophenone and benzoic acid",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-04-s1-q43",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2020-09-04-s1-q43-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-08-26-s2-q44",
+    "hard": "pyq-jm-2020-09-04-s1-q43"
+   }
+  },
+  {
+   "id": "AKC23",
+   "name": "Tollens, Fehling and Benedict tests: aldehyde versus ketone",
+   "deciding_idea": "Mild oxidants oxidise aldehydes (also HCOOH, alpha-hydroxy ketones, hemiacetals), not simple ketones or acetals; Fehling/Benedict fail with aromatic aldehydes; use the result to tell aldehyde from ketone in a structure puzzle.",
+   "trap": "Believing ketones, acetals or benzaldehyde (in Fehling) give the test; missing HCOOH as a reducer.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Oxidation, chemical tests and haloform reaction",
+   "subtopic": "Oxidation of aldehydes and ketones; Tollens', Fehling's and Benedict's tests",
+   "variants": [
+    "which compounds give silver mirror (easy)",
+    "electrons per CHO in Tollens (easy)",
+    "Tollens then NaBH4 on keto-aldehyde (medium)",
+    "gem-dichloride hydrolysis gives a carbonyl that is Tollens negative: identify (medium)",
+    "enol/hemiacetal/acetal set: which do not give the mirror (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 3,
+    "2022": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.283,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krq6aop8",
+    "jee-hostserver001-AnSbr7rr2nJNKomoGi1kmm1mrxa",
+    "pyq-jm-2022-07-26-s1-che-14",
+    "jee-hostserver001-luxwdeto",
+    "pyq-jm-2026-01-24-s1-q66",
+    "pyq-jm-2021-02-26-s1-che-A01"
+   ],
+   "bhokal_topic": "Oxidation, chemical tests and haloform reaction",
+   "bhokal_subtopic": "Oxidation of aldehydes and ketones; Tollens', Fehling's and Benedict's tests",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 2,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 50,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-24-s1-q66",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2026-01-24-s1-q66-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-luxwdeto",
+    "medium": "pyq-jm-2026-01-24-s1-q66",
+    "hard": "jee-hostserver001-1krq6aop8"
+   }
+  },
+  {
+   "id": "AKC24",
+   "name": "Which compounds give a positive iodoform test",
+   "deciding_idea": "Needs CH3CO- or CH3CH(OH)-; count the qualifying compounds, including those formed in situ.",
+   "trap": "Ethanol and acetaldehyde are the only 1 degree alcohol/aldehyde that give it; methanol, HCOOH, CH3COOH and 3-pentanone do not; a CH3CO next to an aryl CH2 still gives it.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Oxidation, chemical tests and haloform reaction",
+   "subtopic": "Haloform and iodoform reactions of methyl ketones and related compounds",
+   "variants": [
+    "count positive compounds",
+    "identify the product of fermentation then NaOI",
+    "compound after hydrolysis gives positive test",
+    "which cannot give the reaction"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 17,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2006": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 5.664,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2006-04-30-chem-p588c1n025",
+    "jee-hostserver001-1lh334lwn",
+    "pyq-jm-2024-04-09-s2-che-11",
+    "jee-hostserver001-m9fnus8e",
+    "jee2025-jee_main_2025_2801_s1_q67",
+    "pyq-jm-2026-01-23-s2-q66",
+    "pyq-jm-2026-01-23-s2-q68"
+   ],
+   "bhokal_topic": "Oxidation, chemical tests and haloform reaction",
+   "bhokal_subtopic": "Haloform and iodoform reactions of methyl ketones and related compounds",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 2,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 17,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-23-s2-q68",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2026-01-23-s2-q68.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-23-s2-q68",
+    "medium": "pyq-jm-2026-01-23-s2-q66"
+   }
+  },
+  {
+   "id": "AKC25",
+   "name": "Haloform reaction inside multi-step sequences",
+   "deciding_idea": "Methyl ketone + X2/NaOH gives carboxylate + CHX3 (one carbon lost); chain structure deduced backwards.",
+   "trap": "Not dropping the CH3 carbon; wrong starting compound.",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Oxidation, chemical tests and haloform reaction",
+   "subtopic": "Haloform and iodoform reactions of methyl ketones and related compounds",
+   "variants": [
+    "most suitable reagent for COCH3 to COOH (medium)",
+    "starting methyl ketone from the acid product (medium)",
+    "hydration then KIO: products (medium)",
+    "fermentation then NaOI: carbons in B (easy)",
+    "dihalide to alkyne to ketone then NaOI statements (hard, 2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 71,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2019": 1,
+    "2021": 3,
+    "2022": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.492,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-BHnOPHD2ez8uWd68rz6hy",
+    "pyq-jm-2021-08-26-s1-q45",
+    "pyq-jm-2021-08-27-s1-q44",
+    "pyq-jm-2021-09-01-s2-q44",
+    "pyq-jm-2024-04-04-s2-che-05",
+    "pyq-jm-2026-01-28-s1-q54",
+    "pyq-jm-2022-06-29-s1-che-30"
+   ],
+   "bhokal_topic": "Oxidation, chemical tests and haloform reaction",
+   "bhokal_subtopic": "Haloform and iodoform reactions of methyl ketones and related compounds",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 2,
+    "medium": 4,
+    "hard": 1
+   },
+   "pic_share": 71,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2024-04-04-s2-che-05",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2024-04-04-s2-che-05-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-08-26-s1-q45",
+    "medium": "pyq-jm-2024-04-04-s2-che-05",
+    "hard": "pyq-jm-2026-01-28-s1-q54"
+   }
+  },
+  {
+   "id": "AKC26",
+   "name": "Acid strength order of carboxylic acids",
+   "deciding_idea": "Electron-withdrawing groups (more, nearer, more electronegative) raise acid strength, donors lower it; HCOOH > CH3COOH, and ring substituents on benzoic acid act by induction/resonance.",
+   "trap": "Reversing F versus Cl, ignoring distance from COOH, or ranking acetic above formic/benzoic.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Carboxylic acids: preparation, acidity and reactions",
+   "subtopic": "Acidic strength of carboxylic acids",
+   "variants": [
+    "halo-acids by number, distance and electronegativity (easy)",
+    "substituted benzoic acids (medium)",
+    "identify the acids made in four reactions, then rank (hard, 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2006": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-nC22YhKf7hcC3dB2",
+    "pyq-jm-2026-01-28-s2-q56"
+   ],
+   "bhokal_topic": "Carboxylic acids: preparation, acidity and reactions",
+   "bhokal_subtopic": "Acidic strength of carboxylic acids",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s2-q56",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2026-01-28-s2-q56.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-28-s2-q56"
+   }
+  },
+  {
+   "id": "AKC27",
+   "name": "NaHCO3 test: acid versus phenol",
+   "deciding_idea": "Carboxylic acids liberate CO2 with NaHCO3; phenols and alcohols do not (pKa).",
+   "trap": "Picric acid and sulphonic acids DO liberate CO2; phenol and alcohols do not.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Carboxylic acids: preparation, acidity and reactions",
+   "subtopic": "Acidic strength of carboxylic acids",
+   "variants": [
+    "compounds that liberate CO2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Xq7Ozf7xq7zBduVTGI1kls8yopi",
+    "jee2025-jee_main_2025_2801_s1_q54"
+   ],
+   "bhokal_topic": "Carboxylic acids: preparation, acidity and reactions",
+   "bhokal_subtopic": "Acidic strength of carboxylic acids",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2801_s1_q54",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/jee2025-jee_main_2025_2801_s1_q54-stem.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2801_s1_q54",
+    "medium": "jee-hostserver001-Xq7Ozf7xq7zBduVTGI1kls8yopi"
+   }
+  },
+  {
+   "id": "AKC28",
+   "name": "Carboxylic acids by oxidation (alcohols, aldehydes, alkylbenzenes, ketones)",
+   "deciding_idea": "Hot KMnO4 oxidises any benzylic C-H side chain to COOH; primary alcohols/aldehydes also.",
+   "trap": "A side chain with no benzylic H (tert-butyl) is not oxidised; any longer side chain with benzylic H ends as one COOH.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Carboxylic acids: preparation, acidity and reactions",
+   "subtopic": "Preparation of carboxylic acids",
+   "variants": [
+    "reagent that turns a ring CH3 into COOH (easy)",
+    "count compounds giving benzoic acid with hot KMnO4 (medium)",
+    "ketone with strong oxidant cleaves C-C to a mixture of acids (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-16-s2-q45",
+    "jee2025-jee_main_2025_2801_s2_q68"
+   ],
+   "bhokal_topic": "Carboxylic acids: preparation, acidity and reactions",
+   "bhokal_subtopic": "Preparation of carboxylic acids",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-03-16-s2-q45",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2021-03-16-s2-q45-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-03-16-s2-q45",
+    "medium": "jee2025-jee_main_2025_2801_s2_q68"
+   }
+  },
+  {
+   "id": "AKC29",
+   "name": "Reduction of carboxylic acids: LiAlH4 and B2H6",
+   "deciding_idea": "LiAlH4 or B2H6 reduces COOH to CH2OH (NaBH4 cannot); B2H6 reduces COOH selectively over ester, ketone, amide and nitrile; an isolated C=C survives.",
+   "trap": "Using NaBH4 on an acid; reducing the C=C of acrylic acid; picking LiAlH4 where other groups must survive.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Carboxylic acids: preparation, acidity and reactions",
+   "subtopic": "Reduction, decarboxylation and halogenation of carboxylic acids",
+   "variants": [
+    "acrylic acid with LiAlH4 (easy)",
+    "acid reduced, then PCl5, then alc. KOH (easy)",
+    "selective reagent for COOH in presence of ketone/amide/nitrile (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2007": 1,
+    "2014": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.345,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2007-04-29-chem-p652c0n049",
+    "jee-hostserver001-Hrx14vBCggOUNvEhOc7k9k2k5h32w8z",
+    "jee-hostserver001-KSljIbOdOsUXiiao"
+   ],
+   "bhokal_topic": "Carboxylic acids: preparation, acidity and reactions",
+   "bhokal_subtopic": "Reduction, decarboxylation and halogenation of carboxylic acids",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-Hrx14vBCggOUNvEhOc7k9k2k5h32w8z",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/jee-hostserver001-Hrx14vBCggOUNvEhOc7k9k2k5h32w8z-stem.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-Hrx14vBCggOUNvEhOc7k9k2k5h32w8z"
+   }
+  },
+  {
+   "id": "AKC30a",
+   "name": "Decarboxylation with soda lime",
+   "deciding_idea": "RCOONa heated with NaOH/CaO loses CO2 and gives R-H with one carbon fewer.",
+   "trap": "Keeping the carbon count; expecting an alkene or an alcohol.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Carboxylic acids: preparation, acidity and reactions",
+   "subtopic": "Reduction, decarboxylation and halogenation of carboxylic acids",
+   "variants": [
+    "soda lime on a carboxylate (easy)",
+    "ethanol, Jones, KMnO4, soda lime: final product (medium)",
+    "soda lime product used to identify the acid (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-04-05-s2-che-12"
+   ],
+   "bhokal_topic": "Carboxylic acids: preparation, acidity and reactions",
+   "bhokal_subtopic": "Reduction, decarboxylation and halogenation of carboxylic acids",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-05-s2-che-12",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2024-04-05-s2-che-12.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-05-s2-che-12"
+   }
+  },
+  {
+   "id": "AKC30b",
+   "name": "Hell-Volhard-Zelinsky: alpha-halogenation of acids",
+   "deciding_idea": "X2 with red P halogenates the alpha carbon of an acid that has an alpha-H; the alpha-halo acid can then be substituted.",
+   "trap": "Halogenating the beta carbon or an acid with no alpha-H.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Carboxylic acids: preparation, acidity and reactions",
+   "subtopic": "Reduction, decarboxylation and halogenation of carboxylic acids",
+   "variants": [
+    "product of Br2/red P on a ring acid (easy)",
+    "glycine with Cl2/red P: chirality assertion (medium)",
+    "nitrile hydrolysis, then Cl2/red P: name the product (medium, 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "the acid and options drawn"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2023": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.402,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgsybj0x",
+    "pyq-jm-2024-04-08-s1-che-20",
+    "pyq-jm-2026-04-05-s2-q65"
+   ],
+   "bhokal_topic": "Carboxylic acids: preparation, acidity and reactions",
+   "bhokal_subtopic": "Reduction, decarboxylation and halogenation of carboxylic acids",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 67,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-08-s1-che-20",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2024-04-08-s1-che-20-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-08-s1-che-20",
+    "medium": "pyq-jm-2026-04-05-s2-q65"
+   }
+  },
+  {
+   "id": "AKC31",
+   "name": "Relative reactivity of acid derivatives",
+   "deciding_idea": "Acid chloride > anhydride > ester > amide; reactivity set by leaving group and resonance; applies to hydrolysis and LiAlH4.",
+   "trap": "Putting esters above anhydrides or ignoring EWG on the ring.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Carboxylic acid derivatives",
+   "subtopic": "Relative reactivity of acid derivatives: nucleophilic acyl substitution",
+   "variants": [
+    "order of hydrolysis rate",
+    "reactivity with LiAlH4",
+    "nucleophilic acyl substitution product A"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.049,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-12-s2-che-29",
+    "jee-hostserver001-1krrje03i",
+    "pyq-jm-2023-04-13-s1-q77",
+    "jee2025-jee_main_2025_02apr_s1_q68"
+   ],
+   "bhokal_topic": "Carboxylic acid derivatives",
+   "bhokal_subtopic": "Relative reactivity of acid derivatives: nucleophilic acyl substitution",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 4,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_02apr_s1_q68",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/jee2025-jee_main_2025_02apr_s1_q68-stem.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_02apr_s1_q68"
+   }
+  },
+  {
+   "id": "AKC32",
+   "name": "Esterification and hydrolysis of esters",
+   "deciding_idea": "Fischer esterification is reversible, acid-catalysed; ester hydrolysis in base is irreversible (saponification); identify unstable esters/products.",
+   "trap": "Expecting ester to hydrolyse with neutral NaCl solution.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Carboxylic acid derivatives",
+   "subtopic": "Esterification and hydrolysis of esters",
+   "variants": [
+    "acid + ethanol + H2SO4: fruity ester (easy)",
+    "ester with neutral NaCl: no change (easy)",
+    "which alcohol derivative is unstable in aqueous base (easy)",
+    "esterification of an amino acid with SOCl2/MeOH (medium)",
+    "ester hydrolysis then polymerisation (medium)",
+    "18O label: acyl-oxygen cleavage keeps the alcohol O in the ester (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2004": 1,
+    "2009": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.829,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-bHZL8mhIXIXBAi14",
+    "jee-hostserver001-06w76bwLAiXnjlNr",
+    "pyq-jm-2019-01-10-s2-che-17",
+    "pyq-jm-2020-09-05-s1-che-04",
+    "pyq-jm-2021-08-26-s1-q47"
+   ],
+   "bhokal_topic": "Carboxylic acid derivatives",
+   "bhokal_subtopic": "Esterification and hydrolysis of esters",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-05-s1-che-04",
+   "anchor_level": "easy",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2020-09-05-s1-che-04-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2020-09-05-s1-che-04",
+    "medium": "pyq-jm-2021-08-26-s1-q47"
+   }
+  },
+  {
+   "id": "AKC33",
+   "name": "Preparing acid chlorides, anhydrides and amides",
+   "deciding_idea": "SOCl2 gives acid chloride; chloride + nucleophile gives ester/amide/anhydride; interconversion goes downhill in reactivity.",
+   "trap": "Trying to make an acid chloride from an amide.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Carboxylic acid derivatives",
+   "subtopic": "Acid chlorides, anhydrides and amides: preparation and interconversion",
+   "variants": [
+    "acyl chloride + sodium ethoxide",
+    "sequence giving products A and B"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "structures of reactants/products drawn in the question and options"
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2011": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.675,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-CgZucUmryHXBzTLC",
+    "pyq-jm-2024-04-08-s1-che-04"
+   ],
+   "bhokal_topic": "Carboxylic acid derivatives",
+   "bhokal_subtopic": "Acid chlorides, anhydrides and amides: preparation and interconversion",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-08-s1-che-04",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2024-04-08-s1-che-04-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-08-s1-che-04"
+   }
+  },
+  {
+   "id": "AKC34",
+   "name": "Crossed aldol of two enolisable carbonyls: four products",
+   "deciding_idea": "When both partners have alpha-H, each can be donor and acceptor, giving two self and two crossed aldol products.",
+   "trap": "Saying a crossed aldol always gives four products (one partner may lack alpha-H) or missing one of the four.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "subtopic": "Aldol and crossed aldol condensation of aldehydes and ketones",
+   "variants": [
+    "ethanal + propanal: which product is not formed (hard when the two aldehydes are made first, 2026)",
+    "statement: crossed aldol always gives four products (medium, 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 2.5,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "2026 (two questions); classic ethanal + propanal type",
+   "question_ids": [
+    "pyq-jm-2026-01-23-s1-q70",
+    "pyq-jm-2026-01-24-s2-q63"
+   ],
+   "bhokal_topic": "Aldol condensation, Cannizzaro reaction and ring substitution",
+   "bhokal_subtopic": "Aldol and crossed aldol condensation of aldehydes and ketones",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s2-q63",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2026-01-24-s2-q63.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s2-q63",
+    "hard": "pyq-jm-2026-01-23-s1-q70"
+   }
+  },
+  {
+   "id": "AKC35",
+   "name": "1,2 versus 1,4 addition to alpha,beta-unsaturated ketones (CuI/cuprate)",
+   "deciding_idea": "RMgX with CuI (or R2CuLi) adds at the beta carbon (1,4); plain RMgX/RLi add at C=O (1,2).",
+   "trap": "Giving the 1,2 tertiary alcohol when CuI is present.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "subtopic": "Grignard reagent with aldehydes, ketones, esters and nitriles",
+   "variants": [
+    "3-methylcyclohex-2-enone + MeMgBr/CuI (hard)"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the enone and product options drawn"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Conjugate addition with CuI/cuprates is not in NCERT or the NTA syllabus (only Grignard 1,2-addition); asked once (2023).",
+   "evidence": "2023 April 6 shift 2",
+   "question_ids": [
+    "pyq-jm-2023-04-06-s2-q77"
+   ],
+   "bhokal_topic": "Nucleophilic addition and reduction of aldehydes and ketones",
+   "bhokal_subtopic": "Grignard reagent with aldehydes, ketones, esters and nitriles",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "AKC36",
+   "name": "Carboxylic acid with one extra carbon: RMgX + CO2 or RCN hydrolysis",
+   "deciding_idea": "R-X becomes R-COOH (one carbon more) through RMgX + dry ice then H3O+, or through R-CN hydrolysis; RMgX + water gives R-H.",
+   "trap": "Not adding the carbon; forgetting RMgX + H2O gives the alkane (used to find R).",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Carboxylic acids: preparation, acidity and reactions",
+   "subtopic": "Preparation of carboxylic acids",
+   "variants": [
+    "gas from RMgX + water fixes R, then mass of the acid from dry ice (medium, 2026)",
+    "R-X to R-CN to R-COOH: product (easy)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "2026 (Grignard + dry ice, mass of acid); NCERT preparation of acids",
+   "question_ids": [
+    "pyq-jm-2026-01-24-s2-q75"
+   ],
+   "bhokal_topic": "Carboxylic acids: preparation, acidity and reactions",
+   "bhokal_subtopic": "Preparation of carboxylic acids",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s2-q75",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/aldehydes-ketones-acids/anchor_imgs/pyq-jm-2026-01-24-s2-q75.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s2-q75"
+   }
+  },
+  {
+   "id": "AKC37",
+   "name": "Kolbe electrolysis of carboxylate salts",
+   "deciding_idea": "Electrolysis of RCOONa gives R-R (and CO2) at the anode and H2 with NaOH at the cathode; mixed salts give R-R, R-R' and R'-R'.",
+   "trap": "Writing R-H (that is soda lime) or putting CO2 at the cathode; making methane from sodium acetate.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Carboxylic acids: preparation, acidity and reactions",
+   "subtopic": "Reduction, decarboxylation and halogenation of carboxylic acids",
+   "variants": [
+    "product and gases from sodium propanoate (easy)",
+    "mixed salts: count alkanes formed (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus: NCERT decarboxylation of acids (Kolbe electrolysis); JEE questions on it are usually tagged Hydrocarbons",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 136,
+  "real_mix": {
+   "easy": 33,
+   "medium": 46,
+   "hard": 21
+  },
+  "real_pic_share": 66,
+  "anchor_mix": {
+   "easy": 33,
+   "medium": 46,
+   "hard": 21
+  },
+  "n_anchors": 39,
+  "types_in_scope": 40,
+  "types_test_count_2": 9,
+  "questions_if_all_asked": 49,
+  "types_picture_yes": 24,
+  "types_picture_depends": 6
+ }
+}

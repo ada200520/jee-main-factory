@@ -1,0 +1,3091 @@
+{
+ "chapter": "Continuity and Differentiability",
+ "subject": "Mathematics",
+ "slug": "continuity-differentiability",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Six splits (normal rule vs named exception in CD13, CD19, CD27; different ideas in CD06, CD25, CD38), CD15+CD16 merged, parametric second derivatives moved from CD34 to CD32, five misplaced questions moved (Q103, Q081, Q155, Q095, Q020). Added CD44 (Q180), CD45 (Q172), CD46 (determinant), CD47 (infinite expression, no Bhokal question). All pictures 'no' (0/166 real). Unsure: CD42 kept in scope (Rolle-type root counting still asked twice in 2024, explainable by turning points), teacher to confirm; CD06a Riemann sums may sit in Integrals. The limits chapter has its own map, so limit types here stay limited to what Bhokal tagged to this chapter.",
+ "held_out_fit": "13/14 = 93%",
+ "n_types": 52,
+ "n_questions_placed": 180,
+ "warnings": [],
+ "types": [
+  {
+   "id": "CD01",
+   "name": "Standard limits sin x/x, tan x/x, (1-cos x)/x^2",
+   "deciding_idea": "Reduce each factor to a standard limit, including after a substitution that makes the argument tend to 0",
+   "trap": "Leaving (1-cos x) unsquared, or forgetting the argument multiplier (3x vs 4x)",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Limits",
+   "subtopic": "Standard trigonometric limits: sin x/x, tan x/x and (1 - cos x)/x^2",
+   "variants": [
+    "level 2: product of sin, tan, 1-cos and log(1+x) pieces at x -> 0 (multipliers 3x, 4x, powers)",
+    "level 4: limit at x -> 1/a where the argument factors as (1-ax)(...), shift then standard limit"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.152,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2023-04-08-s1-q10",
+    "jee-hostserver001-lv9s20md"
+   ],
+   "bhokal_topic": "Limits",
+   "bhokal_subtopic": "Standard trigonometric limits: sin x/x, tan x/x and (1 - cos x)/x^2",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv9s20md",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2023-04-08-s1-q10",
+    "hard": "jee-hostserver001-lv9s20md"
+   }
+  },
+  {
+   "id": "CD02",
+   "name": "Trig limit by identity or shift of variable",
+   "deciding_idea": "Shift x to a+h or use an identity so the limit becomes a standard 0/0 form",
+   "trap": "Plugging in the point and calling 0/0 indeterminate with no re-expression",
+   "level": "2",
+   "shape": "single",
+   "topic": "Limits",
+   "subtopic": "Trigonometric and inverse trigonometric limits by identities and substitution",
+   "variants": [
+    "x to pi/4 via tan difference",
+    "sin/cos of (pi/6+h) combined"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2004": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.335,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0qO7zPDbm3sJgFcz",
+    "pyq-jm-2021-02-26-s1-mat-16"
+   ],
+   "bhokal_topic": "Limits",
+   "bhokal_subtopic": "Trigonometric and inverse trigonometric limits by identities and substitution",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-26-s1-mat-16",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/pyq-jm-2021-02-26-s1-mat-16.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-02-26-s1-mat-16"
+   }
+  },
+  {
+   "id": "CD03",
+   "name": "Algebraic limit by rationalising/factorising",
+   "deciding_idea": "Rationalise or use a=b-type substitution to cancel the vanishing factor",
+   "trap": "Applying a formula to roots of different order",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Limits",
+   "subtopic": "Algebraic limits by factorising and rationalising",
+   "variants": [
+    "cube-root difference ratio",
+    "cube/square-root mixed ratio (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2018": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.808,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-wztfeePIP7DfsJ4eiSWl3",
+    "jee-hostserver001-lv0vxdko"
+   ],
+   "bhokal_topic": "Limits",
+   "bhokal_subtopic": "Algebraic limits by factorising and rationalising",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv0vxdko",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-lv0vxdko"
+   }
+  },
+  {
+   "id": "CD04",
+   "name": "1-to-infinity form",
+   "deciding_idea": "Rewrite as e^{lim g(x)(f(x)-1)}",
+   "trap": "Treating 1^infinity as 1",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Limits",
+   "subtopic": "The 1-to-infinity form: limits of (1 + f(x))^g(x)",
+   "variants": [
+    "(1+sin x)^{cot x}",
+    "2-cos x sqrt(cos 2x) with x+2 over x^2 exponent (hardest, needs expansion)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.968,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krq1tmci",
+    "jee-hostserver001-lv3vec6m"
+   ],
+   "bhokal_topic": "Limits",
+   "bhokal_subtopic": "The 1-to-infinity form: limits of (1 + f(x))^g(x)",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv3vec6m",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-lv3vec6m"
+   }
+  },
+  {
+   "id": "CD05",
+   "name": "Limit at infinity with surds (including constants that make it finite)",
+   "deciding_idea": "Divide by the highest power or multiply by the conjugate; when constants must make the limit finite, first make the leading n (or x) terms cancel, then rationalise for the next constant",
+   "trap": "Dropping lower-order terms before the surds cancel, or solving for beta before alpha has killed the n term",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Limits",
+   "subtopic": "Limits at infinity of polynomials, rational functions and surds",
+   "variants": [
+    "level 2-3: sqrt(n^2 - n - 1) + n*alpha + beta -> 0: alpha = -1, then rationalise for beta",
+    "level 4: (sqrt(3x+1) +/- sqrt(3x-1))^6 and (x +/- sqrt(x^2-1))^6 sums times x^3: binomial pairs cancel the odd terms"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ldoa27ax",
+    "jee-hostserver001-1l6dv4a68"
+   ],
+   "bhokal_topic": "Limits",
+   "bhokal_subtopic": "Limits at infinity of polynomials, rational functions and surds",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ldoa27ax",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6dv4a68",
+    "hard": "jee-hostserver001-ldoa27ax"
+   }
+  },
+  {
+   "id": "CD06a",
+   "name": "Limit of a sum by a sum formula or as a definite integral",
+   "deciding_idea": "Write the term as (1/n) f(r/n) and turn the limit into the integral of f from 0 to 1 (or to the step's end), or use the leading term n^(k+1)/(k+1) of the sum of r^k",
+   "trap": "Wrong integration limits when the step is 5/n or r runs to kn; keeping lower-order terms of the power sum",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Limits",
+   "subtopic": "Limits of sums and sequences as n tends to infinity",
+   "variants": [
+    "level 2: statements on (2 + 4 + ... + 2n)/n^2 and (1^15 + ... + n^15)/n^16",
+    "level 3: (1/n)[f(0) + f(5/n) + ... + f(5(n-1)/n)] with a step other than 1/n",
+    "level 4: (1/n) sum of ((2j-1) + 8n)/((2j-1) + 4n), giving a log answer"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.167,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krrqx6yp",
+    "pyq-jm-2021-07-27-s1-mat-17",
+    "pyq-jm-2023-04-13-s1-q07"
+   ],
+   "bhokal_topic": "Limits",
+   "bhokal_subtopic": "Limits of sums and sequences as n tends to infinity",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2023-04-13-s1-q07",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/pyq-jm-2023-04-13-s1-q07.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2023-04-13-s1-q07",
+    "hard": "pyq-jm-2021-07-27-s1-mat-17"
+   }
+  },
+  {
+   "id": "CD06b",
+   "name": "Limit of a sum of greatest-integer terms by squeeze",
+   "deciding_idea": "Write [y] = y - {y} with 0 <= {y} < 1: the fractional parts add to less than n and vanish after dividing by the higher power, so the limit is that of the sum without brackets",
+   "trap": "Keeping the sum of fractional parts as if it mattered, or mishandling a negative r",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Limits",
+   "subtopic": "Limits of sums and sequences as n tends to infinity",
+   "variants": [
+    "level 3: ([r] + [2r] + ... + [nr])/n^2 = r/2",
+    "level 4: (1/n^3) sum of [k^2/3^x] = 1/(3*3^x), then sum f(j) over j as a geometric series (2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.578,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-latsm1x3m4CNbZCrVO1kmknb7se",
+    "pyq-jm-2026-01-21-s2-q23"
+   ],
+   "bhokal_topic": "Limits",
+   "bhokal_subtopic": "Limits of sums and sequences as n tends to infinity",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s2-q23",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/pyq-jm-2026-01-21-s2-q23.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-21-s2-q23"
+   }
+  },
+  {
+   "id": "CD07",
+   "name": "Limits with [x], {x}, |x|, sgn",
+   "deciding_idea": "Evaluate left and right limits separately, tracking the value of the integer/fractional part on each side",
+   "trap": "Using x-[x] as if it were continuous",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Limits",
+   "subtopic": "Limits involving greatest integer, fractional part, modulus and signum",
+   "variants": [
+    "{x} to 0+ vs 1-",
+    "iterated integer-valued function (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2023": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.792,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ldqw6aac",
+    "jee-hostserver001-lsamze84",
+    "jee-hostserver001-lsaq12m0"
+   ],
+   "bhokal_topic": "Limits",
+   "bhokal_subtopic": "Limits involving greatest integer, fractional part, modulus and signum",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsamze84",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-ldqw6aac",
+    "hard": "jee-hostserver001-lsamze84"
+   }
+  },
+  {
+   "id": "CD08",
+   "name": "Find constants from a finite limit (series expansion)",
+   "deciding_idea": "For the limit to be finite every lower-order term of the numerator must vanish: expand e^x, log(1+x), sin, cos, tan far enough (or force the numerator to be 0 at the point), solve for the constants, then read off the value",
+   "trap": "Matching only the leading coefficient, or stopping the expansion one order too early",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Limits",
+   "subtopic": "Finding constants or a function from a given limit",
+   "variants": [
+    "level 3: P(x)/sin(x-2) with P'' constant and P(2) = 0; or (sin 3x + alpha sin x - beta cos 3x)/x^3 continuous at 0",
+    "level 4: three unknowns in (alpha x e^x - beta log(1+x) + gamma x^2 e^-x)/(x sin^2 x) = 10; e^(ax) - cos(bx) - c x e^(-cx)/2 over 1 - cos 2x; a determinant F(x) whose expansion must start at x^3"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.217,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krrxiqlj",
+    "pyq-jm-2021-07-25-s2-q90",
+    "jee-hostserver001-1l5w0zq08",
+    "pyq-jm-2023-04-13-s2-q09",
+    "jee-hostserver001-lv7v3k5y"
+   ],
+   "bhokal_topic": "Limits",
+   "bhokal_subtopic": "Finding constants or a function from a given limit",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: level 3: P(x)/sin(x-2) with P'' constant and P(2) = 0; or (sin 3x + alpha sin x - beta cos 3x)/x^3 continuous at 0; level 4: three unknowns in (alpha x e^x - beta log(1+x) + gamma x^2 e^-x)/(x sin^2 x) = 10; e^(ax) - cos(bx) - c x e^(-cx)/2 over 1 - cos 2x; a determinant F(x) whose expansion must start at x^3",
+   "anchor": "jee-hostserver001-lv7v3k5y",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-lv7v3k5y"
+   }
+  },
+  {
+   "id": "CD09",
+   "name": "Continuity constants: plain pieces, match values at every break",
+   "deciding_idea": "At every break the left value, right value and f(a) must agree; the pieces are polynomials, |.|, [.] or exponentials that only need substituting, with the correct sign of the modulus and side value of [.]",
+   "trap": "Checking one break only, or taking [-x] as -[x] on the open side",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Continuity",
+   "subtopic": "Finding constants so a piecewise function is continuous",
+   "variants": [
+    "level 1: a|pi - x| + 1 vs b|x - pi| + 3 at x = 5",
+    "level 2: a + [-x] on (0,1) between sin x - e^x and 2x - b (two breaks)",
+    "level 3: |ax^2 + x + b| between sin pieces at x = -1 and x = 1",
+    "level 4: three pieces ae^x + be^-x, cx^2, ax^2 + 2cx plus a derivative condition f'(0) + f'(2) = e"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2016": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 1.235,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ktLYuFU6rv2nIELWJagcv",
+    "jee-hostserver001-TCbtDz0RxmdD0SVTI218hoxe66ijvwvjoqb",
+    "pyq-jm-2020-09-02-s1-q59",
+    "jee-hostserver001-0uHZpf1JbjDDpEOZKe1kluxgk8f",
+    "jee-hostserver001-1krpzg126"
+   ],
+   "bhokal_topic": "Continuity",
+   "bhokal_subtopic": "Finding constants so a piecewise function is continuous",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-0uHZpf1JbjDDpEOZKe1kluxgk8f",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-TCbtDz0RxmdD0SVTI218hoxe66ijvwvjoqb",
+    "medium": "jee-hostserver001-0uHZpf1JbjDDpEOZKe1kluxgk8f",
+    "hard": "pyq-jm-2020-09-02-s1-q59"
+   }
+  },
+  {
+   "id": "CD10",
+   "name": "Continuity constants: pieces need a 0/0 limit",
+   "deciding_idea": "Evaluate each side's 0/0 limit with standard trig, log, exponential or root limits (or a short expansion), then set left limit = f(a) = right limit and solve for the constants",
+   "trap": "Wrong expansion order in a 0/0 piece, or losing the sign of sqrt(1 - cos x) = sqrt2 |sin(x/2)| on the left side",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Continuity",
+   "subtopic": "Finding constants so a piecewise function is continuous",
+   "variants": [
+    "level 2: (1 - cos 2x)/x^2 vs beta sqrt(1 - cos x)/x around a value alpha",
+    "level 3: (1/x) log((1 + x/a)/(1 - x/b)) or (2/x) log((2 + k1 x)/(2 + k2 x)) against trig pieces",
+    "level 4: (sin(a+2)x + sin x)/x vs ((x + 3x^2)^(1/3) - x^(1/3))/x^(4/3); (72^x - 9^x - 8^x + 1)/(sqrt2 - sqrt(1 + cos x)); a greatest-integer side plus a series side (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 12,
+   "n_2019_26": 12,
+   "years": {
+    "2020": 1,
+    "2021": 4,
+    "2024": 4,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 7.633,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-zx9Jvq6OgUw6bi7xYi7k9k2k5itocz7",
+    "pyq-jm-2021-03-18-s2-q72",
+    "pyq-jm-2021-07-22-s2-q65",
+    "pyq-jm-2021-08-26-s1-q82",
+    "pyq-jm-2021-08-31-s1-q68",
+    "jee-hostserver001-lsaowab9",
+    "jee-hostserver001-lv0vxdd3",
+    "jee-hostserver001-lv2eqvf0",
+    "jee-hostserver001-lv3ve5z1",
+    "jee2025-jee_main_2025_2301_s1_q19",
+    "pyq-jm-2026-01-23-s2-q11",
+    "pyq-jm-2026-01-24-s2-q16"
+   ],
+   "bhokal_topic": "Continuity",
+   "bhokal_subtopic": "Finding constants so a piecewise function is continuous",
+   "topic_source": "model",
+   "n_real_19_26": 12,
+   "real_levels": {
+    "easy": 0,
+    "medium": 5,
+    "hard": 7
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 12 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-01-24-s2-q16",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/pyq-jm-2026-01-24-s2-q16.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-23-s2-q11",
+    "hard": "pyq-jm-2026-01-24-s2-q16"
+   }
+  },
+  {
+   "id": "CD11",
+   "name": "Continuity constants: power or 1-to-infinity pieces with modulus or [x]",
+   "deciding_idea": "Take each side limit separately: a modulus ratio becomes +1 or -1 by its sign on that side, x - [x] becomes x - a on the right, and an a^g(x) or 1-to-infinity piece needs the exponent's limit",
+   "trap": "Missing the sign change of the modulus ratio across the point, or treating 1^infinity as 1",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Continuity",
+   "subtopic": "Finding constants so a piecewise function is continuous",
+   "variants": [
+    "level 3: lambda|x^2 - 5x + 6| / mu(5x - x^2 - 6) on the left vs e^(tan(x-2)/(x-[x])) on the right",
+    "level 4: 2^(sin(x-3)/(x-[x])) with a modulus ratio; (8/7)^(tan 8x/tan 7x) and (1 + |cot x|)^(b|tan x|/a) at pi/2; linear g matched to ((1+x)/(2+x))^(1/x) then f'(1) = f(-1)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2024": 3
+   },
+   "last": 2024,
+   "importance": 2.248,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lse5crz0",
+    "jee-hostserver001-lsbkoryy",
+    "jee-hostserver001-luy9clcn",
+    "pyq-jm-2021-07-25-s1-q65"
+   ],
+   "bhokal_topic": "Continuity",
+   "bhokal_subtopic": "Finding constants so a piecewise function is continuous",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lse5crz0",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-jaoe38c1lse5crz0"
+   }
+  },
+  {
+   "id": "CD12",
+   "name": "Continuity of f+g, fg, f/g, f(g(x))",
+   "deciding_idea": "Combine discontinuities of components: a discontinuity can cancel or be created by the combination",
+   "trap": "Assuming sum of discontinuous functions is discontinuous",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Continuity",
+   "subtopic": "Continuity of sums, products, quotients and composites of functions",
+   "variants": [
+    "f+g with unknown parameter",
+    "composite with GIF (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 1.147,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-dTxhqnR9k40ZyMN5n31kmizqg2q",
+    "jee-hostserver001-1l55hacch",
+    "jee-hostserver001-1l59l625z"
+   ],
+   "bhokal_topic": "Continuity",
+   "bhokal_subtopic": "Continuity of sums, products, quotients and composites of functions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l55hacch",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l55hacch"
+   }
+  },
+  {
+   "id": "CD13a",
+   "name": "Count where a greatest-integer expression jumps",
+   "deciding_idea": "Find the x where the expression inside [ ] crosses an integer in the interval, and check every join of the pieces; each crossing is a discontinuity",
+   "trap": "Taking only integer x instead of the points where the inside becomes an integer, or counting a point where the inside only touches an integer without crossing (x^2 at 0)",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Continuity",
+   "subtopic": "Points of discontinuity of modulus, greatest integer, fractional part and signum functions",
+   "variants": [
+    "level 2: [x^2 - x - 1/2] on [2, 4]: count the integer crossings (2026)",
+    "level 3: three pieces with |.| and [.] such as |2x^2 - 3x - 7|, [4x^2 - 1], |x+1| + |x-2|: check inside points and joins",
+    "level 4: |x|[x^2] on (-2, 2), then sum a min function over the points (2026); a max{2x, 3[|x|]} piece mixed with sin({x})/{x}"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2022": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.529,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-yrQAhYb5CYLwaNHm7fLB7",
+    "jee-hostserver001-1l5b7z89d",
+    "jee-hostserver001-1l5c2bcte",
+    "pyq-jm-2026-01-22-s2-q04",
+    "pyq-jm-2026-04-02-s2-q25"
+   ],
+   "bhokal_topic": "Continuity",
+   "bhokal_subtopic": "Points of discontinuity of modulus, greatest integer, fractional part and signum functions",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s2-q04",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/pyq-jm-2026-01-22-s2-q04.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-02-s2-q25",
+    "hard": "pyq-jm-2026-01-22-s2-q04"
+   }
+  },
+  {
+   "id": "CD13b",
+   "name": "Jump cancelled: a zero factor or two opposite jumps",
+   "deciding_idea": "At a jump of [.] check whether it is multiplied by a factor that is 0 there, or whether two greatest-integer terms jump by the same amount with opposite signs; then the function is continuous there",
+   "trap": "Declaring every integer a discontinuity ([x - 1] cos((2x - 1)pi/2) is continuous everywhere)",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Continuity",
+   "subtopic": "Points of discontinuity of modulus, greatest integer, fractional part and signum functions",
+   "variants": [
+    "level 3: [x - 1] cos((2x - 1)pi/2): the cosine is 0 at every integer",
+    "level 4: 2x^2 + x + [x^2] - [x] on [-1, 2]: the jumps of [x^2] and [x] cancel at x = 1 but not at 0, sqrt2, sqrt3 or the end point -1"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.968,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s1-q69",
+    "jee-hostserver001-lv9s207h"
+   ],
+   "bhokal_topic": "Continuity",
+   "bhokal_subtopic": "Points of discontinuity of modulus, greatest integer, fractional part and signum functions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv9s207h",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-02-24-s1-q69",
+    "hard": "jee-hostserver001-lv9s207h"
+   }
+  },
+  {
+   "id": "CD14",
+   "name": "Continuity of a function defined by a limit",
+   "deciding_idea": "Evaluate the limit region by region (|x|<1, =1, >1) then check the continuity at the region boundaries",
+   "trap": "Skipping x=+-1 where x^n does not converge",
+   "level": "4",
+   "shape": "chain",
+   "topic": "Continuity",
+   "subtopic": "Continuity of functions defined by a limit or an infinite series",
+   "variants": [
+    "x^{2n} ratio limit with sin(x-1) (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6nlhfp1"
+   ],
+   "bhokal_topic": "Continuity",
+   "bhokal_subtopic": "Continuity of functions defined by a limit or an infinite series",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6nlhfp1",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l6nlhfp1"
+   }
+  },
+  {
+   "id": "CD15",
+   "name": "Check continuity, then left vs right derivative at a break",
+   "deciding_idea": "At the joining point first check left limit = right limit = f(a); then compare the left and right derivatives (from each piece, or from first principles for an integral-defined piece)",
+   "trap": "Concluding differentiable because the function is continuous, or using a piece's formula at a point where that piece does not apply",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Differentiability",
+   "subtopic": "Differentiability at a point: first principles, LHD and RHD",
+   "variants": [
+    "level 2: pi/4 + arctan x for |x| <= 1 joined to (|x| - 1)/2: continuous at x = 1 and -1, slopes differ",
+    "level 3: integral of (5 + |1 - t|) from 0 to x for x > 2 joined to 5x + 1: continuity and both one-sided derivatives at 2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.59,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-fskTSdIfHZmkcWjazCjgy2xukfak0lbu",
+    "pyq-jm-2021-07-25-s2-q72"
+   ],
+   "bhokal_topic": "Differentiability",
+   "bhokal_subtopic": "Relation between continuity and differentiability, and domain of f'",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-07-25-s2-q72",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/pyq-jm-2021-07-25-s2-q72.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-07-25-s2-q72"
+   }
+  },
+  {
+   "id": "CD17",
+   "name": "Special behaviour at 0: x^n sin(1/x), x|x|, e^{-1/x}",
+   "deciding_idea": "For x^n sin(1/x): continuous if n>0, differentiable if n>1, derivative continuous if n>2; for exp-type use the one-sided limits",
+   "trap": "Memorising a single n",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Differentiability",
+   "subtopic": "Special behaviour at zero: x^n sin(1/x), x|x| and exponentials of 1/x",
+   "variants": [
+    "x^2 sin(1/x) / x^3 sin(1/x) statements",
+    "x^5 sin(1/x)+5x^2 versus cos piece (hardest)",
+    "x e^{-(1/|x|+1/x)}"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2003": 1,
+    "2008": 1,
+    "2020": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.438,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-PmgTOqs8pMxk3diI",
+    "jee-hostserver001-01SDTRQZ8xp9Z4WJ",
+    "jee-hostserver001-k2z9XqI4UQVKoU9SK7jgy2xukfxgleez",
+    "jee-hostserver001-1ldybn6xt",
+    "jee-hostserver001-lvc57b43"
+   ],
+   "bhokal_topic": "Differentiability",
+   "bhokal_subtopic": "Special behaviour at zero: x^n sin(1/x), x|x| and exponentials of 1/x",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lvc57b43",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldybn6xt",
+    "hard": "jee-hostserver001-lvc57b43"
+   }
+  },
+  {
+   "id": "CD18",
+   "name": "Constants for a differentiable piecewise function",
+   "deciding_idea": "Match value and slope at each break (and second derivative if twice differentiable)",
+   "trap": "Matching values only",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Differentiability",
+   "subtopic": "Finding constants so a piecewise function is differentiable",
+   "variants": [
+    "sqrt(x+1) vs linear",
+    "arccos piece",
+    "1/|x| vs ax^2+b",
+    "twice differentiable pair"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 5,
+   "years": {
+    "2015": 1,
+    "2016": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.083,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-RtZ9MK0tEqbtwJlp",
+    "jee-hostserver001-hF8RmsEat5uIVIgrYz5HO",
+    "jee-hostserver001-Qnulz8PdgvmSS14jDPjgy2xukfg792co",
+    "jee-hostserver001-nOdMVjSHQppilEI1PC1kmlj3ysh",
+    "jee-hostserver001-1l589h9sz",
+    "jee-hostserver001-1lsgcplix",
+    "pyq-jm-2026-01-24-s1-q12"
+   ],
+   "bhokal_topic": "Differentiability",
+   "bhokal_subtopic": "Finding constants so a piecewise function is differentiable",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s1-q12",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/pyq-jm-2026-01-24-s1-q12.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s1-q12",
+    "hard": "jee-hostserver001-1l589h9sz"
+   }
+  },
+  {
+   "id": "CD19a",
+   "name": "Corner points of |f(x)| and f(|x|)",
+   "deciding_idea": "|f| has a corner at each sign-changing zero of f; f(|x|) mirrors the x >= 0 part and has a corner at 0 unless f'(0+) = 0; list these points (plus any jumps of a piecewise f) and count",
+   "trap": "Forgetting the corner of f(|x|) at x = 0, or missing that a jump in a piecewise f also breaks continuity of g",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Differentiability",
+   "subtopic": "Differentiability of |f(x)| and f(|x|): non-differentiable points",
+   "variants": [
+    "level 2: |2x^2 + 5|x| - 3|: corners at x = +-1/2 and at 0",
+    "level 3: e^(-|log x|) on (0, infinity): corner where log x = 0",
+    "level 4: g = |f(x)| + f(|x|) for a piecewise f: count discontinuities and corners together (2019, 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.74,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-iZbnjQ958X1XbdDcn9Kdv",
+    "jee-hostserver001-jaoe38c1lsd4ro0j",
+    "pyq-jm-2024-02-01-s2-q02",
+    "pyq-jm-2026-04-04-s2-q22"
+   ],
+   "bhokal_topic": "Differentiability",
+   "bhokal_subtopic": "Differentiability of |f(x)| and f(|x|): non-differentiable points",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsd4ro0j",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lsd4ro0j",
+    "hard": "pyq-jm-2026-04-04-s2-q22"
+   }
+  },
+  {
+   "id": "CD19b",
+   "name": "Corner cancelled: |x - a| times a factor that is 0 at a, or a double root",
+   "deciding_idea": "|x - a| h(x) is differentiable at a exactly when h(a) = 0; |f| is differentiable at a zero where f'(c) = 0 (double root); moduli that combine into |x - a| times 0 give no corner",
+   "trap": "Counting every zero inside a modulus as a corner",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Differentiability",
+   "subtopic": "Differentiability of |f(x)| and f(|x|): non-differentiable points",
+   "variants": [
+    "level 1: concept: g = |f| at a zero c is differentiable iff f'(c) = 0",
+    "level 2: |x^2 - 2x - 3| e^|9x^2 - 12x + 4|: the second modulus is (3x - 2)^2, no corner there",
+    "level 3: |x - pi|(e^|x| - 1) sin|x|: the zero factors cancel both suspected corners",
+    "level 4: |2x + 1| - 3|x + 2| + |x^2 + x - 2|: at x = -2 the terms combine to |x + 2|(|x - 1| - 3) = 0, no corner"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2018": 1,
+    "2019": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 1.033,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ppH8dXaEhhGCho4t",
+    "jee-hostserver001-OjgfQrxVeltiW0ZoZE3rsa0w2w9jwxut8on",
+    "jee-hostserver001-1ktipaq58",
+    "pyq-jm-2021-02-25-s1-mat-06"
+   ],
+   "bhokal_topic": "Differentiability",
+   "bhokal_subtopic": "Differentiability of |f(x)| and f(|x|): non-differentiable points",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktipaq58",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-OjgfQrxVeltiW0ZoZE3rsa0w2w9jwxut8on",
+    "medium": "jee-hostserver001-1ktipaq58",
+    "hard": "pyq-jm-2021-02-25-s1-mat-06"
+   }
+  },
+  {
+   "id": "CD20",
+   "name": "Max/min of given functions: count the corners",
+   "deciding_idea": "Sketch or compare the functions, find where the active branch switches, and test each switch point (and any outer-piece join) for a corner or a jump",
+   "trap": "Counting a switch point where the branches meet with equal slopes, or forgetting the joins of the outer pieces",
+   "level": "1-4",
+   "shape": "graph",
+   "topic": "Differentiability",
+   "subtopic": "Differentiability of max, min and composite piecewise functions",
+   "variants": [
+    "level 1: min{x+1, |x|+1} or max{x, x^2}: corners where the branches switch",
+    "level 2: min{sin x, cos x} on (-pi, pi)",
+    "level 3: min{|x|, 2 - x^2} with a [|x|] outer piece; min{1, 1 + x sin x} on [0, 2pi]",
+    "level 4: max{x, x^3, ..., x^21}; max{6x, 2 + 3x^2} + |x-1| cos|x^2 - 1/4| on (-pi, pi) (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 7,
+   "years": {
+    "2007": 1,
+    "2019": 2,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.683,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-O9Pfkq9XuIbELScm",
+    "jee-hostserver001-00UBMw9xgFLk3qTNH0S2d",
+    "jee-hostserver001-txkv94d31U1ZqKVvm4wJ2",
+    "jee-hostserver001-hI9jZChLQ9ZIKlSkxWjgy2xukg38e1e8",
+    "jee-hostserver001-G51JVSYGYUdeZKBExi1klt9xprc",
+    "jee-hostserver001-1l58f5paa",
+    "jee-hostserver001-m9ghxm38",
+    "pyq-jm-2026-04-04-s1-q25"
+   ],
+   "bhokal_topic": "Differentiability",
+   "bhokal_subtopic": "Differentiability of max, min and composite piecewise functions",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 7)",
+   "anchor": "jee-hostserver001-1l58f5paa",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-hI9jZChLQ9ZIKlSkxWjgy2xukg38e1e8",
+    "medium": "jee-hostserver001-1l58f5paa",
+    "hard": "pyq-jm-2026-04-04-s1-q25"
+   }
+  },
+  {
+   "id": "CD21",
+   "name": "Composite f(f(x)) / g(f(x)) differentiability",
+   "deciding_idea": "Find where the inner function hits the kink of the outer one and count the resulting points",
+   "trap": "Checking only the inner function's kinks",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Differentiability",
+   "subtopic": "Differentiability of max, min and composite piecewise functions",
+   "variants": [
+    "f(f(x)) of 15-|x-10|",
+    "f(f(x)) of |log2 - sin x|",
+    "composite of piecewise tent (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2016": 1,
+    "2019": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.972,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-dTkaSbOpd0NkpeiE",
+    "jee-hostserver001-E1UPnoGMUo46JcFfe7wpS",
+    "jee-hostserver001-1krubclxp",
+    "jee-hostserver001-VY62ViQI22I2zXz9wn1kmhxcjph"
+   ],
+   "bhokal_topic": "Differentiability",
+   "bhokal_subtopic": "Differentiability of max, min and composite piecewise functions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krubclxp",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-E1UPnoGMUo46JcFfe7wpS",
+    "hard": "jee-hostserver001-1krubclxp"
+   }
+  },
+  {
+   "id": "CD22",
+   "name": "Running max/min function g(x) = max (or min) of h(t) for t up to x",
+   "deciding_idea": "Build g piecewise: where h keeps rising (for max) g follows h, after a local maximum g stays flat at that value; then test the joins, including the join with the next given piece",
+   "trap": "Taking g = h everywhere, or missing the corner where g turns flat",
+   "level": "3-4",
+   "shape": "graph",
+   "topic": "Differentiability",
+   "subtopic": "Differentiability of max, min and composite piecewise functions",
+   "variants": [
+    "level 3: running min of x/2 + 2/x on (0,1] (it is decreasing, so g = h) joined to 3/2 + x: corner at x = 1",
+    "level 4: running max of t^3 - 6t^2 + 9t - 3 on [0,3] or of sin t on [0, pi] joined to another piece: count corners"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.295,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krrwrbii",
+    "jee-hostserver001-1krxlb5jm",
+    "pyq-jm-2024-01-27-s2-mat-02"
+   ],
+   "bhokal_topic": "Differentiability",
+   "bhokal_subtopic": "Differentiability of max, min and composite piecewise functions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krrwrbii",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-01-27-s2-mat-02",
+    "hard": "jee-hostserver001-1krrwrbii"
+   }
+  },
+  {
+   "id": "CD23",
+   "name": "Max/min with [x] or {x} pieces",
+   "deciding_idea": "Handle each integer interval separately: write the active branch in each and test at integer points",
+   "trap": "Missing differentiability failure at integers",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Differentiability",
+   "subtopic": "Differentiability of max, min and composite piecewise functions",
+   "variants": [
+    "min{x-[x], 1+[x]-x}",
+    "max{1+x+[x],2+x,x+2[x]} (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 2,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.167,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ks0dcadh",
+    "jee-hostserver001-1ktcxxctq",
+    "jee-hostserver001-lgnx6vt2",
+    "pyq-jm-2025-01-28-s1-mat-21"
+   ],
+   "bhokal_topic": "Differentiability",
+   "bhokal_subtopic": "Differentiability of max, min and composite piecewise functions",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ks0dcadh",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ks0dcadh",
+    "hard": "pyq-jm-2025-01-28-s1-mat-21"
+   }
+  },
+  {
+   "id": "CD24",
+   "name": "Differentiability of [x] and {x} based functions",
+   "deciding_idea": "Greatest integer pieces are flat between integers; a break matters only where the inner expression crosses an integer",
+   "trap": "Treating [x] as differentiable",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Differentiability",
+   "subtopic": "Differentiability of greatest integer and fractional part functions",
+   "variants": [
+    "[x]+|1-x| type",
+    "[4x^2-8x+5] with quadratic switch (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6dxbjjs",
+    "jee2025-jee_main_2025_2401_s2_q07"
+   ],
+   "bhokal_topic": "Differentiability",
+   "bhokal_subtopic": "Differentiability of greatest integer and fractional part functions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2401_s2_q07",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/jee2025-jee_main_2025_2401_s2_q07.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2401_s2_q07",
+    "hard": "jee-hostserver001-1l6dxbjjs"
+   }
+  },
+  {
+   "id": "CD25a",
+   "name": "Chain and product rule at a point from given values",
+   "deciding_idea": "Differentiate with the chain and product rules and substitute the given f(a), f'(a) (or standard derivatives) at the point",
+   "trap": "Dropping the inner derivative in f(f(f(x))) or h(e^x), or evaluating the inner function at the wrong point",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Derivatives of standard functions",
+   "subtopic": "Derivatives of standard functions with product, quotient and chain rules",
+   "variants": [
+    "level 1: derivative of f(f(f(x))) + (f(x))^2 at x = 1 from f(1), f'(1)",
+    "level 2: g(x) = h(e^x) e^h(x) at 0; a cubic from f(1), f'(1), f''(1)",
+    "level 3: (f o g)'(alpha) with g = arcsin(e^-x); comparing f' and g' for 2x + arctan x and log(x + sqrt(1 + x^2)) on [0, 3]"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 2,
+    "2023": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.211,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-HrO6IQwQJN5Eo4N4zJ3rsa0w2w9jx220fw8",
+    "jee-hostserver001-nJGKt5gcnsbeag2W6jFE6",
+    "jee-hostserver001-1ldon088o",
+    "jee-hostserver001-luy6z53a",
+    "jee-hostserver001-lvb294td"
+   ],
+   "bhokal_topic": "Derivatives of standard functions",
+   "bhokal_subtopic": "Derivatives of standard functions with product, quotient and chain rules",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-nJGKt5gcnsbeag2W6jFE6",
+   "anchor_level": "easy",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-nJGKt5gcnsbeag2W6jFE6",
+    "medium": "jee-hostserver001-luy6z53a"
+   }
+  },
+  {
+   "id": "CD25b",
+   "name": "Simplify first, then differentiate",
+   "deciding_idea": "Simplify the expression first (factor and cancel, use a trig identity with the right sign in the given interval, or note a factor that is 0 at the point) instead of applying the quotient rule to the raw form",
+   "trap": "Brute-force quotient rule that makes the algebra explode; missing the sign of sqrt(sin^2) in the given interval",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Derivatives of standard functions",
+   "subtopic": "Derivatives of standard functions with product, quotient and chain rules",
+   "variants": [
+    "level 2: f'(0) of a long product containing tan x: only the tan x term survives",
+    "level 3: sqrt of a trig combination on (3pi/4, pi): |sin| or |cot| sign before differentiating",
+    "level 4: (sqrt x + 1)(x^2 - sqrt x)/(x sqrt x + x + sqrt x) cancels to x - 1 plus a trig part; y'' + y' + y for a cosine ratio that simplifies"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2024": 3
+   },
+   "last": 2024,
+   "importance": 2.182,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-kPxln5RHIGisQJ1WD17k9k2k5e4fsyg",
+    "jee-hostserver001-jaoe38c1lsey8r3c",
+    "jee-hostserver001-lv9s204y",
+    "pyq-jm-2024-02-01-s2-q22"
+   ],
+   "bhokal_topic": "Derivatives of standard functions",
+   "bhokal_subtopic": "Derivatives of standard functions with product, quotient and chain rules",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv9s204y",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lsey8r3c",
+    "hard": "jee-hostserver001-lv9s204y"
+   }
+  },
+  {
+   "id": "CD26",
+   "name": "Derivative of exponential and log of variable base",
+   "deciding_idea": "Change of base then differentiate",
+   "trap": "Differentiating log_{cos x} as if base constant",
+   "level": "2",
+   "shape": "single",
+   "topic": "Derivatives of standard functions",
+   "subtopic": "Derivatives of exponential and logarithmic functions",
+   "variants": [
+    "log_{cos x} cosec x"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6hy9kbq"
+   ],
+   "bhokal_topic": "Derivatives of standard functions",
+   "bhokal_subtopic": "Derivatives of exponential and logarithmic functions",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6hy9kbq",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6hy9kbq"
+   }
+  },
+  {
+   "id": "CD27a",
+   "name": "Inverse-trig derivative by substitution (angle stays in the principal range)",
+   "deciding_idea": "Put x = tan t, sin t, cos t (or a^x = tan t) so the inverse-trig expression becomes a linear angle, check it stays in the principal range, then differentiate",
+   "trap": "Differentiating the raw expression; missing the log a factor when the substitution is a^x",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Derivatives of standard functions",
+   "subtopic": "Derivatives of inverse trigonometric functions by substitution",
+   "variants": [
+    "level 1: sec(arctan x) = sqrt(1 + x^2) at x = 1",
+    "level 2: arctan(6x sqrt x/(1 - 9x^3)) = 2 arctan(3x^(3/2))",
+    "level 3: arcsin(2*3^x/(1 + 9^x)) = 2 arctan(3^x); sin(arccos((1 - 4^x)/(1 + 4^x)))",
+    "level 4: sum of k arccos(3/5 cos kx - 4/5 sin kx) at 0; nested cos(2 arctan(sin(arccot sqrt((1-x)/x))))"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 3,
+   "years": {
+    "2013": 1,
+    "2017": 1,
+    "2018": 1,
+    "2020": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 1.274,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-cOntCBTD82jRclEC",
+    "jee-hostserver001-yy401t5DTBxS3W73",
+    "jee-hostserver001-WaMVJei76O03McRXFgNSd",
+    "jee-hostserver001-o7hlhlRCMBt3fIKQdBjgy2xukezff9hs",
+    "jee-hostserver001-1ktbc8v27",
+    "pyq-jm-2021-03-17-s1-q89"
+   ],
+   "bhokal_topic": "Derivatives of standard functions",
+   "bhokal_subtopic": "Derivatives of inverse trigonometric functions by substitution",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktbc8v27",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ktbc8v27"
+   }
+  },
+  {
+   "id": "CD27b",
+   "name": "Inverse-trig derivative when the angle leaves the principal range",
+   "deciding_idea": "In the given interval the reduced angle falls outside the principal range, so rewrite (arctan(tan t) = t - pi, |cos(x/2) - sin(x/2)| with its sign) before differentiating",
+   "trap": "Using arctan(tan t) = t outside (-pi/2, pi/2): the derivative comes out with the wrong sign or value",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Derivatives of standard functions",
+   "subtopic": "Derivatives of inverse trigonometric functions by substitution",
+   "variants": [
+    "level 3: arccot((sqrt(1 + sin x) + sqrt(1 - sin x))/(sqrt(1 + sin x) - sqrt(1 - sin x))) on (pi/2, pi): becomes pi/2 - x/2",
+    "level 4: arctan(sec x^3 - tan x^3) with pi/2 < x^3 < 3pi/2, then a relation in y'' and y"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-27-s2-q67",
+    "jee-hostserver001-1l5banuqb"
+   ],
+   "bhokal_topic": "Derivatives of standard functions",
+   "bhokal_subtopic": "Derivatives of inverse trigonometric functions by substitution",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l5banuqb",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l5banuqb"
+   }
+  },
+  {
+   "id": "CD28",
+   "name": "Derivative of an inverse function g'(x)",
+   "deciding_idea": "g'(y)=1/f'(g(y)); locate g(y) by solving f(x)=y",
+   "trap": "Not finding the point x0 with f(x0)=y",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Derivatives of standard functions",
+   "subtopic": "Derivative of an inverse function",
+   "variants": [
+    "g' from f'(x)=1/(1+x^5)",
+    "x^3+x-5",
+    "f(x)=x^5+2e^{x/4}"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2014": 1,
+    "2020": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.38,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-mgG2EkWdjrRPzc2r",
+    "jee-hostserver001-DdF7R8tTzx4Kv40prc7k9k2k5khz7tx",
+    "jee-hostserver001-1l5ai1at2",
+    "jee-hostserver001-lv0vxcdq"
+   ],
+   "bhokal_topic": "Derivatives of standard functions",
+   "bhokal_subtopic": "Derivative of an inverse function",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-DdF7R8tTzx4Kv40prc7k9k2k5khz7tx",
+   "anchor_level": "easy",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-DdF7R8tTzx4Kv40prc7k9k2k5khz7tx",
+    "medium": "jee-hostserver001-lv0vxcdq"
+   }
+  },
+  {
+   "id": "CD29",
+   "name": "Second derivative of the inverse d^2x/dy^2",
+   "deciding_idea": "d^2x/dy^2 = -y''/(y')^3",
+   "trap": "Writing 1/y''",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Derivatives of standard functions",
+   "subtopic": "Derivative of an inverse function",
+   "variants": [
+    "symbolic d^2x/dy^2",
+    "(x^x)^x at x=1 (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2011": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.445,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lmUN4HWdFdPr7roD",
+    "jee-hostserver001-1l56u56af"
+   ],
+   "bhokal_topic": "Derivatives of standard functions",
+   "bhokal_subtopic": "Derivative of an inverse function",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l56u56af",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l56u56af"
+   }
+  },
+  {
+   "id": "CD30",
+   "name": "Implicit differentiation",
+   "deciding_idea": "Differentiate both sides, solve for dy/dx and evaluate at the point after finding y",
+   "trap": "Missing the y'' chain terms or dx/dy vs dy/dx",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Implicit, logarithmic, parametric and related differentiation",
+   "subtopic": "Implicit differentiation",
+   "variants": [
+    "power-sum x^k+y^k=a^k",
+    "x^2x - 2x^x cot y - 1=0 (hard)",
+    "y sqrt(1-x^2)+... with k"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2009": 1,
+    "2019": 1,
+    "2020": 3,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.531,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lYKxaNHOCAaR6Yxj",
+    "jee-hostserver001-oMWsMZ2BcQMVesDBdN3ng",
+    "jee-hostserver001-Dv3KDCMR2csVxH0QHWjgy2xukf8zrqqn",
+    "jee-hostserver001-fd5wbl11yciwuHmLja7k9k2k5e29bcc",
+    "jee-hostserver001-jKg7va9mIxQ9FIreIH7k9k2k5fnompn",
+    "pyq-jm-2023-04-06-s1-q09"
+   ],
+   "bhokal_topic": "Implicit, logarithmic, parametric and related differentiation",
+   "bhokal_subtopic": "Implicit differentiation",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2023-04-06-s1-q09",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/pyq-jm-2023-04-06-s1-q09.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2023-04-06-s1-q09",
+    "hard": "jee-hostserver001-jKg7va9mIxQ9FIreIH7k9k2k5fnompn"
+   }
+  },
+  {
+   "id": "CD31",
+   "name": "Logarithmic differentiation",
+   "deciding_idea": "Take logs to bring the exponent down before differentiating",
+   "trap": "Using the power rule on variable exponent",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Implicit, logarithmic, parametric and related differentiation",
+   "subtopic": "Logarithmic differentiation",
+   "variants": [
+    "x^m y^n=(x+y)^{m+n}",
+    "y=x^x second derivative (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2006": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.524,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jmcGBPjprXE1bdtL",
+    "jee-hostserver001-1ldo5zk2p"
+   ],
+   "bhokal_topic": "Implicit, logarithmic, parametric and related differentiation",
+   "bhokal_subtopic": "Logarithmic differentiation",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldo5zk2p",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ldo5zk2p"
+   }
+  },
+  {
+   "id": "CD32",
+   "name": "Parametric differentiation: dy/dx and d2y/dx2",
+   "deciding_idea": "dy/dx = (dy/dt)/(dx/dt); for the second derivative differentiate dy/dx with respect to t and divide by dx/dt again",
+   "trap": "Taking d2y/dx2 = (d2y/dt2)/(d2x/dt2), or forgetting the second division by dx/dt",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Implicit, logarithmic, parametric and related differentiation",
+   "subtopic": "Parametric differentiation: dy/dx from x(t) and y(t)",
+   "variants": [
+    "level 2: tangent at angle pi/3 on x = 12(t + sin t cos t), y = 12(1 + sin t)^2: find y0",
+    "level 3: d2y/dx2 for x = 3 tan t, y = 3 sec t at t = pi/4",
+    "level 4: x = 2 sin(theta) - sin 2theta, y = 2 cos(theta) - cos 2theta at theta = pi; (1 + y'^2)/y'' for x, y with sqrt(sin 2t)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 1.291,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-25-s2-mat-14",
+    "jee-hostserver001-ghiwTEg0WvaIpfIxQkmJb",
+    "jee-hostserver001-JDlJzbuL7enwokKQJU7k9k2k5k6v2n8",
+    "pyq-jm-2022-07-28-s2-mat-08"
+   ],
+   "bhokal_topic": "Higher order derivatives",
+   "bhokal_subtopic": "Second derivative of explicit, implicit and parametric functions",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-25-s2-mat-14",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/pyq-jm-2022-06-25-s2-mat-14.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-25-s2-mat-14",
+    "hard": "pyq-jm-2022-07-28-s2-mat-08"
+   }
+  },
+  {
+   "id": "CD33",
+   "name": "Derivative with respect to another function",
+   "deciding_idea": "d f/d g = f'(x)/g'(x), simplifying each by inverse-trig substitution first",
+   "trap": "Forgetting to divide by g'",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Implicit, logarithmic, parametric and related differentiation",
+   "subtopic": "Derivative of one function with respect to another",
+   "variants": [
+    "tan^-1 of (sin-cos)/(sin+cos) wrt x/2",
+    "tan^-1((sqrt(1+x^2)-1)/x) wrt tan^-1(2x sqrt(1-x^2)/(1-2x^2)) (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.472,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-udGIdarrHkh9036m2n3rsa0w2w9jxb3mi6x",
+    "jee-hostserver001-s3JCuNr7c41ktbzUE9jgy2xukfqf5mcc"
+   ],
+   "bhokal_topic": "Implicit, logarithmic, parametric and related differentiation",
+   "bhokal_subtopic": "Derivative of one function with respect to another",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-udGIdarrHkh9036m2n3rsa0w2w9jxb3mi6x",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-udGIdarrHkh9036m2n3rsa0w2w9jxb3mi6x",
+    "hard": "jee-hostserver001-s3JCuNr7c41ktbzUE9jgy2xukfqf5mcc"
+   }
+  },
+  {
+   "id": "CD34",
+   "name": "Second derivative of an explicit or implicit function at a point",
+   "deciding_idea": "Differentiate twice (implicitly when y is not isolated), using y and y' at the point found in the first step",
+   "trap": "Dropping the (y')^2 or y'' chain terms in the second differentiation, or not finding y at the given x first",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Higher order derivatives",
+   "subtopic": "Second derivative of explicit, implicit and parametric functions",
+   "variants": [
+    "level 2: e^y + xy = e at x = 0: the pair (y', y''); y = log((1 - x^2)/(1 + x^2)) at 1/2",
+    "level 3: x^2 + y^2 + sin y = 4 at (-2, 0); log(x + y) = 4xy at x = 0",
+    "level 4: (x^2 + y^2 - 3) + (x^2 - y^2 - 1)^5 = 0 at (alpha, alpha): 3y' - y^3 y''; f f'' at 7pi/12 for a trig ratio after simplifying"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2018": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.529,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-C8sdKeF0ryQ9Msh5eBUCc",
+    "jee-hostserver001-Ne604P2uiWuSdG4XwJ3rsa0w2w9jx5deh3j",
+    "jee-hostserver001-xrX2b9GpaeqoQ7utJtjgy2xukf0qq2t5",
+    "jee-hostserver001-1ktbitz1b",
+    "jee-hostserver001-1l6klla1m",
+    "jee-hostserver001-1lgzxhecr",
+    "jee-hostserver001-jaoe38c1lsfkl66w"
+   ],
+   "bhokal_topic": "Higher order derivatives",
+   "bhokal_subtopic": "Second derivative of explicit, implicit and parametric functions",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: level 2: e^y + xy = e at x = 0: the pair (y', y''); y = log((1 - x^2)/(1 + x^2)) at 1/2; level 3: x^2 + y^2 + sin y = 4 at (-2, 0); log(x + y) = 4xy at x = 0; level 4: (x^2 + y^2 - 3) + (x^2 - y^2 - 1)^5 = 0 at (alpha, alpha): 3y' - y^3 y''; f f'' at 7pi/12 for a trig ratio after simplifying",
+   "anchor": "jee-hostserver001-1lgzxhecr",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lsfkl66w",
+    "hard": "jee-hostserver001-1lgzxhecr"
+   }
+  },
+  {
+   "id": "CD35",
+   "name": "Proving differential relations among y, y', y''",
+   "deciding_idea": "Differentiate the given relation to build (x^2-1)y''+x y'-n^2 y=0 style relations",
+   "trap": "Not clearing the root or log first (write y' sqrt(1 - x^2) = 3y, then differentiate again), so the target relation never appears; sign slip between (x^2 - 1) and (1 - x^2)",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Higher order derivatives",
+   "subtopic": "Proving differential relations among y, y' and y''",
+   "variants": [
+    "y=(x+sqrt(x^2-1))^15+...",
+    "y^{1/4}+y^{-1/4}=2x",
+    "cos^-1(y/2)=log(x/5)^5 (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2017": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.511,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-a7PCNBHZY1NukfT9vwNCx",
+    "pyq-jm-2021-08-27-s1-q84",
+    "jee-hostserver001-1l57o8xuz",
+    "jee-hostserver001-luxwdj6m"
+   ],
+   "bhokal_topic": "Higher order derivatives",
+   "bhokal_subtopic": "Proving differential relations among y, y' and y''",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-luxwdj6m",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-luxwdj6m"
+   }
+  },
+  {
+   "id": "CD36",
+   "name": "Cauchy-type functional equation f(x+y), f(xy), f(x/y): find f'",
+   "deciding_idea": "Differentiate from first principles using the equation (or put y = 0 and differentiate in y) to get f' in terms of f(x) and f'(0) or f'(1), then solve",
+   "trap": "Assuming f is linear",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Functional equations and derivative conditions",
+   "subtopic": "Functional equations f(x + y) = ... and their derivative",
+   "variants": [
+    "level 1-2: f(x+y) = f(x)f(y), f'(0) = 3 gives f' = 3f",
+    "level 2: 5f(x+y) = f(x)f(y) gives f = 5a^x, then a sum; f(x+y) = f(x) + f(y) - 1 gives a line",
+    "level 3: f(x+y) = f(x) + f(y) + xy^2 + x^2y with lim f(x)/x = 1; f((x+y)/3) = (f(x) + f(y))/3 (2026)",
+    "level 4: f(x/y) = f(x)/f(y) with f'(1) = 2024 gives x f' = 2024 f"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2002": 1,
+    "2020": 1,
+    "2021": 1,
+    "2023": 2,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.509,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3Ip6iYJnQvKQ2klv",
+    "jee-hostserver001-hojNfgyrlIYlVlbyLXjgy2xukf8zuozg",
+    "jee-hostserver001-Xf9fFqIdYJZD5on2nB1kmm49510",
+    "jee-hostserver001-1ldr770hb",
+    "jee-hostserver001-1ldswyfk5",
+    "jee-hostserver001-1lsg3xnzo",
+    "pyq-jm-2026-04-05-s1-q19"
+   ],
+   "bhokal_topic": "Functional equations and derivative conditions",
+   "bhokal_subtopic": "Functional equations f(x + y) = ... and their derivative",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: level 1-2: f(x+y) = f(x)f(y), f'(0) = 3 gives f' = 3f; level 2: 5f(x+y) = f(x)f(y) gives f = 5a^x, then a sum; f(x+y) = f(x) + f(y) - 1 gives a line; level 3: f(x+y) = f(x) + f(y) + xy^2 + x^2y with lim f(x)/x = 1; f((x+y)/3) = (f(x) + f(y))/3 (2026); level 4: f(x/y) = f(x)/f(y) with f'(1) = 2024 gives x f' = 2024 f",
+   "anchor": "jee-hostserver001-1ldr770hb",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-Xf9fFqIdYJZD5on2nB1kmm49510",
+    "medium": "jee-hostserver001-1ldr770hb",
+    "hard": "pyq-jm-2026-04-05-s1-q19"
+   }
+  },
+  {
+   "id": "CD37",
+   "name": "Non-standard functional equation: separate x and y by a substitution",
+   "deciding_idea": "Rearrange (swap x and y, combine into sin(x - y), sin(x + y), or put y = 0) so that f divided by a known function is the same for every argument, hence constant; or y = 0 gives a first-order differential equation",
+   "trap": "Choosing substitutions that give 0 = 0, or assuming f is exponential or linear without proof",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Functional equations and derivative conditions",
+   "subtopic": "Functional equations f(x + y) = ... and their derivative",
+   "variants": [
+    "level 3: f(x+y) = 2^x f(y) + 4^y f(x): swapping x and y gives f(x) = k(4^x - 2^x)",
+    "level 4: (sin x cos y)(f(2x+2y) - f(2x-2y)) = (cos x sin y)(f(2x+2y) + f(2x-2y)) gives f(u) = k sin(u/2); f(x+y) = f(x)f'(y) + f'(x)f(y) with y = 0 gives f = e^(x/2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 1,
+    "2025": 3
+   },
+   "last": 2025,
+   "importance": 3.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m9dunoaq",
+    "jee2025-jee_main_2025_02apr_s1_q05",
+    "jee2025-jee_main_2025_2201_s1_q08",
+    "jee-hostserver001-1l58gt0p9"
+   ],
+   "bhokal_topic": "Functional equations and derivative conditions",
+   "bhokal_subtopic": "Functional equations f(x + y) = ... and their derivative",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9dunoaq",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-m9dunoaq"
+   }
+  },
+  {
+   "id": "CD38a",
+   "name": "Derivative values f'(1), f''(2), f'''(3) in the rule are constants",
+   "deciding_idea": "Treat f'(a), f''(b), f'''(c) in the formula as unknown constants, differentiate the cubic and solve the linear equations they satisfy",
+   "trap": "Differentiating f'(1) as if it were a function of x",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Functional equations and derivative conditions",
+   "subtopic": "Finding a function from a relation involving f, f' and f(1/x)",
+   "variants": [
+    "level 3: f(x) = x^3 + x^2 f'(1) + x f''(2) + f'''(3): find f'(10) or f'(5) (2026)",
+    "level 4: two polynomials f, g each using the other's derivative values (f(4) - g(4)); an option set of relations among f(0), f(1), f(2), f(3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2023": 2,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.914,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldoofa8p",
+    "jee-hostserver001-1ldwx6r58",
+    "jee-hostserver001-lsble0m7",
+    "pyq-jm-2026-01-21-s2-q06"
+   ],
+   "bhokal_topic": "Functional equations and derivative conditions",
+   "bhokal_subtopic": "Finding a function from a relation involving f, f' and f(1/x)",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s2-q06",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/pyq-jm-2026-01-21-s2-q06.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-21-s2-q06"
+   }
+  },
+  {
+   "id": "CD38b",
+   "name": "Polynomial from a relation among f, f', f'' (compare degrees)",
+   "deciding_idea": "Compare degrees (n = (n - 1) + (n - 2) gives n = 3, or the right side fixes n) and leading coefficients, then match the remaining coefficients",
+   "trap": "Assuming the degree instead of deriving it, or ignoring a given value such as f(0) = 0",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Functional equations and derivative conditions",
+   "subtopic": "Finding a function from a relation involving f, f' and f(1/x)",
+   "variants": [
+    "level 3: f + f' + f'' = x^5 + 64: write f = x^5 + ..., match coefficients, then lim f(x)/(x - 1)",
+    "level 4: f(3x) = f'(x) f''(x) or f = f' f'' with f(0) = 0: degree 3, leading coefficient by matching, then values or an integral (2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2017": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.794,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-oPx9mrcOVu1a3ZqfY3d42",
+    "jee-hostserver001-1l5ai4x49",
+    "pyq-jm-2026-04-04-s1-q17"
+   ],
+   "bhokal_topic": "Functional equations and derivative conditions",
+   "bhokal_subtopic": "Finding a function from a relation involving f, f' and f(1/x)",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s1-q17",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/pyq-jm-2026-04-04-s1-q17.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-04-s1-q17"
+   }
+  },
+  {
+   "id": "CD39",
+   "name": "Functional equation with f(x) and f(1/x)",
+   "deciding_idea": "Replace x by 1/x to get a second equation and solve the pair",
+   "trap": "Differentiating before eliminating f(1/x)",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Functional equations and derivative conditions",
+   "subtopic": "Finding a function from a relation involving f, f' and f(1/x)",
+   "variants": [
+    "3f(x)+2f(1/x)=1/x-10",
+    "f(x)-6f(1/x)=35/(3x)-5/2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgq0jgd2",
+    "jee-hostserver001-m6ulvivi"
+   ],
+   "bhokal_topic": "Functional equations and derivative conditions",
+   "bhokal_subtopic": "Finding a function from a relation involving f, f' and f(1/x)",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgq0jgd2",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgq0jgd2",
+    "hard": "jee-hostserver001-m6ulvivi"
+   }
+  },
+  {
+   "id": "CD40",
+   "name": "Function defined by a limit/differential relation",
+   "deciding_idea": "Convert the limit definition into a differential equation (x^2 f'-2xf type) and solve it",
+   "trap": "Not recognising the derivative definition",
+   "level": "4",
+   "shape": "chain",
+   "topic": "Functional equations and derivative conditions",
+   "subtopic": "Finding a function from a relation involving f, f' and f(1/x)",
+   "variants": [
+    "lim (t^2 f(x)-x^2 f(t))/(t-x)=1",
+    "x^2 f'(x)=2xf(x)+..."
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.89,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lv7v3v83",
+    "jee-hostserver001-m6v42h6z",
+    "pyq-jm-2026-01-24-s2-q19"
+   ],
+   "bhokal_topic": "Functional equations and derivative conditions",
+   "bhokal_subtopic": "Finding a function from a relation involving f, f' and f(1/x)",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s2-q19",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/pyq-jm-2026-01-24-s2-q19.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-24-s2-q19"
+   }
+  },
+  {
+   "id": "CD41",
+   "name": "Rolle's theorem: conditions and value of c",
+   "deciding_idea": "Check continuity on [a,b], differentiability on (a,b) and f(a)=f(b), then solve f'(c)=0",
+   "trap": "Assuming Rolle fails because the f' at an inside point is undefined elsewhere",
+   "level": "2",
+   "shape": "statements",
+   "topic": "Mean value theorems",
+   "subtopic": "Rolle's theorem: conditions, value of c and roots of the derivative",
+   "variants": [
+    "|x-2|+|x-5| on [2,5] statements"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2012": 1
+   },
+   "last": 2012,
+   "importance": 0.044,
+   "asked_2019_26": false,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Rolle's theorem by name (conditions and value of c) was removed from the NTA JEE Main syllabus from 2024 (Unit 6 now ends at maxima and minima); last asked 2012",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-vgUhS2v8cEKHz8Ex"
+   ],
+   "bhokal_topic": "Mean value theorems",
+   "bhokal_subtopic": "Rolle's theorem: conditions, value of c and roots of the derivative",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "CD42",
+   "name": "Count roots of f' and f'' from equal values of f (Rolle-type)",
+   "deciding_idea": "Between two points where a differentiable f takes equal values there is a turning point with f' = 0; apply this on consecutive pairs to count roots of f', then again on those roots for f''",
+   "trap": "Counting overlapping roots twice, or forgetting roots supplied by symmetry (even functions) or by a product (f^3)'' form",
+   "level": "3-4",
+   "shape": "statements",
+   "topic": "Mean value theorems",
+   "subtopic": "Rolle's theorem: conditions, value of c and roots of the derivative",
+   "variants": [
+    "f(0)=f(1)=f'(0)=0 implies f''=0 somewhere",
+    "f(0)=0,f(1)=1,f(2)=2 implies f''(c)=0",
+    "even functions f,g with zeros (hardest)",
+    "five-point data, thrice differentiable"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.279,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-tmzgtioYKrhGyobz5kjgy2xukg38nmd4",
+    "jee-hostserver001-1ktk9w00p",
+    "jee-hostserver001-1l54ubqt9",
+    "jee-hostserver001-1lsg8vyuz",
+    "jee-hostserver001-lv2er9ry"
+   ],
+   "bhokal_topic": "Mean value theorems",
+   "bhokal_subtopic": "Rolle's theorem: conditions, value of c and roots of the derivative",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lsg8vyuz",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-tmzgtioYKrhGyobz5kjgy2xukg38nmd4",
+    "hard": "jee-hostserver001-1lsg8vyuz"
+   }
+  },
+  {
+   "id": "CD43",
+   "name": "Lagrange's mean value theorem",
+   "deciding_idea": "Apply f'(c)=(f(b)-f(a))/(b-a) to derive inequalities or existence of a point",
+   "trap": "Taking MVT on a function not differentiable throughout",
+   "level": "3",
+   "shape": "statements",
+   "topic": "Mean value theorems",
+   "subtopic": "Lagrange's mean value theorem: applicability, value of c and inequalities",
+   "variants": [
+    "continuous on [0,1], differentiable on (0,1) statement"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Lagrange's mean value theorem was removed from the NTA JEE Main syllabus from 2024; last asked 2020",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-hdTiOWFqbqx1gGwexE7k9k2k5hiwqze"
+   ],
+   "bhokal_topic": "Mean value theorems",
+   "bhokal_subtopic": "Lagrange's mean value theorem: applicability, value of c and inequalities",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "CD44",
+   "name": "Equal derivatives: the difference is linear",
+   "deciding_idea": "f'' = g'' means (f - g)'' = 0, so f - g = ax + b; fix a from the f', g' data and b from the f, g data",
+   "trap": "Taking f - g as a constant (dropping ax), or misreading f'(1) = 2g'(1) = 4 as one value",
+   "level": "2",
+   "shape": "chain",
+   "topic": "Functional equations and derivative conditions",
+   "subtopic": "Finding a function from a relation involving f, f' and f(1/x)",
+   "variants": [
+    "level 2: f'' = g'', f'(1) = 2g'(1) = 4, g(2) = 3f(2) = 9: find f(25) - g(25) (2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (Q180, held out)",
+   "question_ids": [
+    "pyq-jm-2026-04-05-s2-q20"
+   ],
+   "bhokal_topic": "Functional equations and derivative conditions",
+   "bhokal_subtopic": "Finding a function from a relation involving f, f' and f(1/x)",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-05-s2-q20",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/pyq-jm-2026-04-05-s2-q20.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-05-s2-q20"
+   }
+  },
+  {
+   "id": "CD45",
+   "name": "Limit by Maclaurin series (no unknowns)",
+   "deciding_idea": "Expand e^x, tan x, sin x, log(1+x), log(sec x + tan x) to the order of the denominator, cancel, and read the leading ratio (this also gives f(0) for a function made continuous at 0)",
+   "trap": "Stopping at too low an order so the x^3 terms are lost, or expanding e^(tan x - x) without noticing tan x - x is already order x^3",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Limits",
+   "subtopic": "Limits by series expansion of standard functions",
+   "variants": [
+    "level 3: (e^x - 1 - x)/x^2 or (x - sin x)/x^3 type single expansions",
+    "level 4: (e^x(e^(tan x - x) - 1) + log(sec x + tan x) - x)/(tan x - x): several expansions to order x^3 (2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (Q172, held out)",
+   "question_ids": [
+    "pyq-jm-2026-01-24-s1-q14"
+   ],
+   "bhokal_topic": "Limits",
+   "bhokal_subtopic": "Limits by series expansion of standard functions",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s1-q14",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/continuity-differentiability/anchor_imgs/pyq-jm-2026-01-24-s1-q14.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-24-s1-q14"
+   }
+  },
+  {
+   "id": "CD46",
+   "name": "Derivative of a determinant function",
+   "deciding_idea": "Differentiate the determinant one row at a time (sum of determinants) or expand it first, then evaluate at the point or inside a limit",
+   "trap": "Differentiating every row at once, or expanding wrongly so a term that is 0 at the point is kept",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Derivatives of standard functions",
+   "subtopic": "Derivatives of standard functions with product, quotient and chain rules",
+   "variants": [
+    "level 2: f'(0) for a 3x3 determinant of simple functions",
+    "level 4: lim f'(x)/x for a determinant with cos x, x, tan x rows (2018)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2018": 1
+   },
+   "last": 2018,
+   "importance": 0.168,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2018 (Q020, moved from CD25)",
+   "question_ids": [
+    "jee-hostserver001-DhiE82brjsITwGqGoJmYl"
+   ],
+   "bhokal_topic": "Derivatives of standard functions",
+   "bhokal_subtopic": "Derivatives of standard functions with product, quotient and chain rules",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-DhiE82brjsITwGqGoJmYl",
+   "anchor_level": "hard",
+   "anchor_year": "2018",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-DhiE82brjsITwGqGoJmYl"
+   }
+  },
+  {
+   "id": "CD47",
+   "name": "Derivative of a self-repeating (infinite) expression",
+   "deciding_idea": "Write the infinite expression in terms of itself (y = sqrt(x + y), x = e^(y + x), y = x^y) and differentiate that finite equation implicitly",
+   "trap": "Differentiating term by term, or forgetting that y also appears on the right side",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Implicit, logarithmic, parametric and related differentiation",
+   "subtopic": "Implicit differentiation",
+   "variants": [
+    "level 2: y = sqrt(sin x + sqrt(sin x + ...)): (2y - 1) y' = cos x",
+    "level 3: x = e^(y + e^(y + ...)) gives dy/dx = (1 - x)/x; y = x^(x^(...)) with logs"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "AIEEE 2004 (x = e^(y + e^(y + ...)), as recalled); standard NCERT Exemplar idea; not in Bhokal 2002-26",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 157,
+  "real_mix": {
+   "easy": 4,
+   "medium": 36,
+   "hard": 60
+  },
+  "real_pic_share": 0,
+  "anchor_mix": {
+   "easy": 4,
+   "medium": 35,
+   "hard": 61
+  },
+  "n_anchors": 49,
+  "types_in_scope": 50,
+  "types_test_count_2": 5,
+  "questions_if_all_asked": 55,
+  "types_picture_yes": 0,
+  "types_picture_depends": 0
+ }
+}

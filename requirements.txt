@@ -1,0 +1,8 @@
+sympy
+numpy
+scipy
+matplotlib
+pillow
+rdkit
+playwright
+jsonschema

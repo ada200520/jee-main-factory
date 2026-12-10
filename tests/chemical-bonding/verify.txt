@@ -1,0 +1,75 @@
+=== Q1 formal charge, N#N-O ===
+Q01 OK   FC terminal N, central N, O = (0.0, 1.0, -1.0); sum 0.0
+Q01 OK   A = V-L-S (all shared electrons) gives -3,-3,-2
+Q01 OK   D = V - lone pairs - bonds gives +1,+1,+2; B = sign reversed (0,-1,+1)
+=== Q2 odd-electron molecules (valence electron totals) ===
+Q02 OK   {'NO': 11, 'NO2': 17, 'ClO2': 19, 'N2O': 16, 'N2O4': 34, 'Cl2O': 20}: only set D all odd
+=== Q3 electrons around the centre ===
+Q03 OK   {'NCl3': 8, 'BCl3': 6, 'PCl5': 10, 'SCl2': 8}: only BCl3 < 8 (key B)
+=== Q4 expanded octet needs a period >= 3 centre ===
+Q04 OK   NF5 needs 10 electrons on a period-2 atom: cannot exist (key A). Second route: NCERT lists PF5, SF6 as expanded octets; N has no 2d orbitals.
+=== Q5 resonance + bond order/length ===
+Q05 OK   bond orders {'CO': 3, 'CO2': 2, 'HCOO-': 1.5, 'CO3^2-': 1.3333333333333333, 'CH3OH': 1} -> increasing length ['CO', 'CO2', 'HCOO-', 'CO3^2-', 'CH3OH'] (key A); real C-O pm: CO 113, CO2 116, HCOO- 125, CO3^2- 129, CH3OH 143
+Q05 OK   C = full reverse (bond-length rule failed); B swaps HCOO-/CO3^2- (resonance step); D swaps CO/CO2 (CO taken as double)
+=== Q6 Fajans only (anion size, cation size, cation charge) ===
+Q06 OK   truth (True, False, True) -> key A; B reverses the cation-charge side (II and III flip), C the anion side, D the oxidation-state point
+=== Q7 H2 potential energy curve ===
+Q07 OK   NCERT: minimum at 74 pm, 435.8 kJ/mol released = bond enthalpy. Second route: energy is released when a bond forms because bond dissociation enthalpy is positive.
+=== Q8 F2 exception + C-X trend ===
+Q08 OK   I true (Cl2 > F2), II false (C-X falls from F to I) -> key C
+=== Q9-Q14 VSEPR ===
+Q09 OK   {'H2O': 'bent', 'NH3': 'trigonal pyramidal', 'BF3': 'trigonal planar', 'PCl3': 'trigonal pyramidal', 'SCl2': 'bent', 'SiH4': 'tetrahedral', 'AsH3': 'trigonal pyramidal'} -> (3, 2); slips (4,2) every AB3 pyramidal, (5,0) every lone-pair molecule pyramidal
+Q10 OK   XeF4: 4 bp + 2 lp, octahedral set, lone pairs trans -> square planar (key A)
+Q11 OK   ClF2+, H3O+, IF6+ = ('bent', 'trigonal pyramidal', 'octahedral')
+Q11 OK   B = charges added instead of subtracted -> ('linear', 'T-shaped', 'distorted octahedral')
+Q12 OK   IF7, XeF6 = ('pentagonal bipyramidal', 'distorted octahedral') (key A); D uses XeF5^-: pentagonal planar
+Q13 OK   electron totals {'CO3': 24, 'NO3': 24, 'NH3': 8, 'BF3': 24, 'CH4': 8, 'NH4+': 8, 'CO2': 16, 'N2O': 16, 'SO2': 18, 'H3O+': 8}; isostructural pairs 4 (key C); slips 1 (same charge only), 3 (missed N2O), 6 (formula type)
+Q14 OK   PCl5 TBP: axial pair has 3 neighbours at 90 deg, equatorial 2 -> axial longer (NCERT; real 219 vs 204 pm); all single bonds so C (bond order) wrong. Key D
+=== Q15 bond angles: lone-pair rule + centre atom ===
+Q15 OK   truth (True, False, True) -> key B; A = lone-pair rule reversed (I and II flip together), C = centre rule reversed, D = both (house convention). NCERT angles CH4 109.5, NH3 107.8, H2O 104.5, PH3 93.6
+=== Q16 base angle of electron geometry ===
+Q16 OK   CO2 > SO2 > CH4 > SF6 (key B); A puts SO2 below CH4 (lone-pair ranking across geometries)
+=== Q17-Q19 hybridisation ===
+Q17 OK   {'BCl3': 'sp2', 'BF3': 'sp2', 'NH3': 'sp3', 'C2H4': 'sp2', 'HCHO': 'sp2', 'C2H2': 'sp', 'H2O': 'sp3'} -> all-sp2 set(s) ['B']
+Q18 OK   ClF3 3 bp + 2 lp = sp3d, BrF5 5 bp + 1 lp = sp3d2 -> key C; A/B drop lone pairs, D gives Cl 3 lone pairs
+Q19 OK   {'B': ('sp2', 'sp3'), 'Be': ('sp', 'sp3'), 'Si': ('sp3', 'sp3d2'), 'O': ('sp3', 'sp3')}: only O unchanged (key D)
+Q20 OK   NCERT Fig. 4.9: s-pz end-on in phase = positive overlap, sigma. Second route: B describes negative overlap, C is pi, D reverses NCERT "sigma stronger than pi".
+=== Q21-Q25 MO theory ===
+Q21 OK   electrons {'CN-': 14, 'NO': 15, 'CO+': 13, 'NO+': 14, 'CO': 14, 'NO-': 16}, bond orders {'CN-': 3.0, 'NO': 2.5, 'CO+': 2.5, 'NO+': 3.0, 'CO': 3.0, 'NO-': 2.0} -> same-BO pair(s) ['B']
+Q21 OK   A slip: CN- taken as 13 e -> 2.5 (= NO); D slip: NO- taken as 14 e -> 3 (= CO)
+Q22 OK   N2-type order: paramagnetic ['B2', 'O2'] (key D); O2-type order for all gives ['C2', 'O2'] (option B)
+Q23 OK   rule given -> ('NH3 > NF3', 'H2O > OF2') (key C); real angles agree: NH3 107 > NF3 102, H2O 104.5 > OF2 103.1
+Q24 OK   2s+2p of two atoms: 8 MOs, 4 pi-type -> I, II true, III false (key A)
+Q25 OK   NCERT: sigma = psiA + psiB, sigma* = psiA - psiB (node between nuclei); pi density above/below axis; pi* has an extra node. Only B true.
+=== Q26 lone-pair moment direction ===
+Q26 OK   bond moments toward the centre AND a lone pair: {'NF3': False, 'PCl3': False, 'NH3': True, 'BF3': False} -> NH3 (key D)
+=== Q27-Q30 H-bonding / IMF (statements) ===
+Q27 OK   NCERT: o-nitrophenol intramolecular H-bond -> no association; p-nitrophenol intermolecular -> higher bp (real: 4-nitrophenol bp 279 C vs 2-nitrophenol 214 C).
+Q28 OK   strongest single H-bond F-H...F (about 29 kJ/mol vs O-H...O about 21) -> key A
+Q29 OK   NCERT: H-bonding maximum in solid, minimum in gas; hot liquid in between -> ice > liquid > vapour
+Q30 OK   boiling points K {'HCl': 189, 'HBr': 206, 'HI': 238, 'H2O': 373, 'H2Se': 232}: I false, II true -> key D
+=== Q31-Q40 integer answers and slip values ===
+Q31 OK   Q: 7, R: 6 -> 13; slips 3 (|ON|), 16 (ion electrons)
+Q32 OK   CO3^2- 16, CN- 4; slips 10 (pairs), 34 (all valence e); key no longer equals a valence total (24)
+Q33 OK   {'SO2': 1, 'SO3': 0, 'SOCl2': 1, 'SO2Cl2': 0, 'XeO4': 0, 'XeO2F2': 1, 'POCl3': 0, 'ClO2F': 1} -> 4; slip (=O as 1 e) gives exactly-one-lp count 1
+Q34 OK   hybrid orbitals 10; slips 7 (sigma bonds), 4 (atoms), 16 (4 x 4)
+Q35 OK   sigma 8, pi 4; slip without C-H 9
+Q36 OK   bond orders {'He2': 0.0, 'He2+': 0.5, 'H2-': 0.5, 'Be2': 0.0, 'Li2': 1.0, 'Ne2': 0.0, 'B2': 1.0, 'Be2+': 0.5}; zero -> 3; slip 6 (BO 0.5 counted as non-existent), slip 2 (Ne2 missed)
+Q37 OK   released = lattice 788 + electron gain 349 - ionisation 496 = 641; slips 292, 1633, 57
+Q38 OK   unpaired [2, 1, 1, 0]; sum 6.292 BM (exact 6.2925) -> 63
+Q38 OK   slips 40 (mu = n), 35 (O2 paired), 91 (O2^2- with 2 unpaired)
+Q39 OK   shapes {'XeF2': 'linear', 'ClF3': 'T-shaped', 'SF4': 'see-saw', 'PCl5': 'trigonal bipyramidal', 'PF5': 'trigonal bipyramidal', 'BrF3': 'T-shaped'} -> polar ['ClF3', 'SF4', 'BrF3']
+Q39 OK   slips: lone pairs axial -> 2; every lone-pair molecule polar -> 4; TBP called polar -> 5
+Q40 OK   X-Y 4.80e-30, X-Z 8.00e-30; vector sum 3.200e-30 (second route z - 2y cos60 = 3.200e-30) -> 32.00
+Q40 OK   slips 176 (added as numbers), 80 (Y moments cancel), 16 (2y without the angle)
+=== ROBUSTNESS (integer answers near rounding boundaries) ===
+Q40 OK   e = 1.6: 32.000 -> 32
+Q40 OK   e = 1.602: 32.040 -> 32
+Q40 OK   e = 1.6022: 32.044 -> 32
+Q38 OK   roots 1.414, 1.732: 62.920 -> 63 (stem says nearest integer)
+Q38 OK   roots 1.4142135623730951, 1.7320508075688772: 62.925 -> 63 (stem says nearest integer)
+Q38 OK   roots 1.41, 1.73: 62.800 -> 63 (stem says nearest integer)
+=== STRUCTURE / MIX ===
+Q00 OK   types covered 46/46, each once: True
+levels {1: 6, 2: 22, 3: 11, 4: 1} | shapes {'single': 34, 'side_by_side': 4, 'chain': 2} | kinds {'mcq': 30, 'numerical': 10} | MCQ keys {'A': 8, 'B': 8, 'C': 7, 'D': 7}
+FAILS 0 []

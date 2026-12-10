@@ -1,0 +1,222 @@
+[
+ {
+  "id": "mp-ct-01",
+  "question": "An atom at rest absorbs a photon of wavelength $310\\ \\mathrm{nm}$ and then returns to its original state by emitting two photons one after the other. The first emitted photon has wavelength $496\\ \\mathrm{nm}$. Neglect recoil. The wavelength of the second emitted photon is close to (take $hc = 1240\\ \\mathrm{eV\\,nm}$)",
+  "options": {
+   "A": "$186\\ \\mathrm{nm}$",
+   "B": "$191\\ \\mathrm{nm}$",
+   "C": "$806\\ \\mathrm{nm}$",
+   "D": "$827\\ \\mathrm{nm}$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-02",
+  "question": "A parallel beam of light of power $60\\ \\mathrm{W}$ falls normally on a flat surface. The surface absorbs $40\\%$ of the light and reflects the remaining $60\\%$ straight back. The force exerted by the light on the surface is ($c = 3\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$)",
+  "options": {
+   "A": "$2.0\\times10^{-7}\\ \\mathrm{N}$",
+   "B": "$2.4\\times10^{-7}\\ \\mathrm{N}$",
+   "C": "$3.2\\times10^{-7}\\ \\mathrm{N}$",
+   "D": "$4.0\\times10^{-7}\\ \\mathrm{N}$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-03",
+  "question": "The electric field of a light wave falling on a metal surface is $E = E_0 \\sin\\left(4.5\\times10^{15}\\,t\\right)\\cos\\left(3.0\\times10^{15}\\,t\\right)$ (SI units, $t$ in seconds). The work function of the metal is $1.5\\ \\mathrm{eV}$. Take $\\dfrac{h}{2\\pi} = 6.6\\times10^{-16}\\ \\mathrm{eV\\,s}$. The maximum kinetic energy of the emitted photoelectrons is",
+  "options": {
+   "A": "$0.48\\ \\mathrm{eV}$",
+   "B": "$1.47\\ \\mathrm{eV}$",
+   "C": "$3.45\\ \\mathrm{eV}$",
+   "D": "$29.6\\ \\mathrm{eV}$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-04",
+  "question": "Light of frequency $1.5\\,\\nu_0$ ($\\nu_0$ = threshold frequency) falls on a photocathode. The intensity is then halved, the frequency staying the same. Consider the statements: I. The saturation photocurrent becomes half. II. The maximum kinetic energy of the photoelectrons becomes half. III. Electrons now leave the surface only after a longer delay. IV. The stopping potential does not change. The correct statements are",
+  "options": {
+   "A": "I and IV only",
+   "B": "I and II only",
+   "C": "I, III and IV only",
+   "D": "IV only"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-05",
+  "question": "Consider these observations: I. Photoelectric emission starts with no measurable time lag even for very weak light. II. Electrons accelerated through $54\\ \\mathrm{V}$ and directed at a nickel crystal give a strong scattered beam at one particular angle. III. Light passing through two narrow slits forms bright and dark fringes. IV. The maximum kinetic energy of photoelectrons does not depend on the intensity of the light. The observations that need the photon (particle) picture of light are",
+  "options": {
+   "A": "I only",
+   "B": "I and IV only",
+   "C": "I, II and IV only",
+   "D": "II and III only"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-06",
+  "question": "A metal has threshold wavelength $600\\ \\mathrm{nm}$. It is lit first by light of wavelength $400\\ \\mathrm{nm}$ and then by light of wavelength $200\\ \\mathrm{nm}$. The ratios $K_2/K_1$ of the maximum kinetic energies and $v_2/v_1$ of the maximum speeds of the photoelectrons (second light to first) are",
+  "options": {
+   "A": "$2$ and $\\sqrt{2}$",
+   "B": "$4$ and $\\sqrt{2}$",
+   "C": "$4$ and $2$",
+   "D": "$4$ and $4$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-07",
+  "question": "Light from the $n = 4 \\to n = 2$ transition of hydrogen atoms ($E_n = -13.6/n^2\\ \\mathrm{eV}$) falls on a metal of work function $1.75\\ \\mathrm{eV}$. The fastest photoelectrons enter a uniform magnetic field of $1.0\\times10^{-4}\\ \\mathrm{T}$ perpendicular to their velocity. The radius of their circular path is close to ($m_e = 9.0\\times10^{-31}\\ \\mathrm{kg}$, $e = 1.6\\times10^{-19}\\ \\mathrm{C}$)",
+  "options": {
+   "A": "$2.1\\ \\mathrm{cm}$",
+   "B": "$3.0\\ \\mathrm{cm}$",
+   "C": "$4.3\\ \\mathrm{cm}$",
+   "D": "$5.4\\ \\mathrm{cm}$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-08",
+  "question": "An electron, initially at rest, is accelerated through a potential difference of $100\\ \\mathrm{V}$; its de Broglie wavelength is then $\\lambda_1$. It is now accelerated further so that its de Broglie wavelength becomes $\\lambda_1/3$. The additional potential difference is",
+  "options": {
+   "A": "$125\\ \\mathrm{V}$",
+   "B": "$200\\ \\mathrm{V}$",
+   "C": "$800\\ \\mathrm{V}$",
+   "D": "$900\\ \\mathrm{V}$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-09",
+  "question": "A deuteron (mass $2\\,\\mathrm{u}$, charge $+e$) and an alpha particle (mass $4\\,\\mathrm{u}$, charge $+2e$) are compared in three cases: (i) both have the same kinetic energy; (ii) both are accelerated from rest through the same potential difference; (iii) both have the same de Broglie wavelength. The values of $\\lambda_d/\\lambda_\\alpha$ in (i), $\\lambda_d/\\lambda_\\alpha$ in (ii) and $K_d/K_\\alpha$ in (iii) are respectively",
+  "options": {
+   "A": "$\\sqrt{2},\\ 2,\\ 2$",
+   "B": "$\\sqrt{2},\\ \\sqrt{2},\\ 2$",
+   "C": "$\\sqrt{2},\\ 2,\\ \\frac12$",
+   "D": "$2,\\ 4,\\ 2$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-10",
+  "question": "Two particles move at right angles to each other with de Broglie wavelengths $3.0\\ \\mathrm{pm}$ and $4.0\\ \\mathrm{pm}$. They collide and stick together. The de Broglie wavelength of the combined particle is",
+  "options": {
+   "A": "$1.71\\ \\mathrm{pm}$",
+   "B": "$2.4\\ \\mathrm{pm}$",
+   "C": "$3.5\\ \\mathrm{pm}$",
+   "D": "$5.0\\ \\mathrm{pm}$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-11",
+  "question": "Helium atoms (molar mass $4\\ \\mathrm{g\\,mol^{-1}}$) moving with the rms speed of a gas at $27\\,^{\\circ}\\mathrm{C}$ have the same de Broglie wavelength as neon atoms (molar mass $20\\ \\mathrm{g\\,mol^{-1}}$) moving with the rms speed of a gas at temperature",
+  "options": {
+   "A": "$-213\\,^{\\circ}\\mathrm{C}$",
+   "B": "$5.4\\,^{\\circ}\\mathrm{C}$",
+   "C": "$60\\,^{\\circ}\\mathrm{C}$",
+   "D": "$1227\\,^{\\circ}\\mathrm{C}$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-12",
+  "question": "An electron moving with speed $v_0$ along $+x$ enters, at $t = 0$, one of two regions: (P) a uniform magnetic field along $+z$; (Q) a uniform electric field $E_0$ along $-x$. Ignore gravity. At time $t = \\dfrac{m v_0}{2eE_0}$, the ratio $\\lambda_Q/\\lambda_P$ of its de Broglie wavelengths in the two cases is",
+  "options": {
+   "A": "$4/9$",
+   "B": "$2/3$",
+   "C": "$1$",
+   "D": "$2$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-13",
+  "question": "Alpha particles of kinetic energy $6.0\\ \\mathrm{MeV}$ are directed at a thin foil of tin ($Z = 50$). Take $\\dfrac{e^2}{4\\pi\\varepsilon_0} = 1.44\\ \\mathrm{MeV\\,fm}$. The distance of closest approach in a head-on collision, and the impact parameter of an alpha particle scattered through $60^{\\circ}$, are respectively close to",
+  "options": {
+   "A": "$12\\ \\mathrm{fm}$ and $10.4\\ \\mathrm{fm}$",
+   "B": "$24\\ \\mathrm{fm}$ and $6.9\\ \\mathrm{fm}$",
+   "C": "$24\\ \\mathrm{fm}$ and $20.8\\ \\mathrm{fm}$",
+   "D": "$24\\ \\mathrm{fm}$ and $41.6\\ \\mathrm{fm}$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-14",
+  "question": "Statement I: The scattering of a few alpha particles through large angles in Rutherford's experiment showed that the positive charge of an atom is spread uniformly over its whole volume. Statement II: In Bohr's model, an atom emits radiation only when its electron jumps from a higher stationary orbit to a lower one, the photon energy being equal to the energy difference of the orbits. In the light of these statements,",
+  "options": {
+   "A": "both Statement I and Statement II are true",
+   "B": "both Statement I and Statement II are false",
+   "C": "Statement I is true but Statement II is false",
+   "D": "Statement I is false but Statement II is true"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-15",
+  "question": "In a $\\mathrm{He^{+}}$ ion the electron is in the orbit whose circumference holds exactly three de Broglie wavelengths of the electron. For the ground state of hydrogen take $r_1 = 0.53\\ \\text{\\AA}$ and $v_1 = 2.2\\times10^{6}\\ \\mathrm{m\\,s^{-1}}$. The time taken by the electron for one revolution in this orbit is close to",
+  "options": {
+   "A": "$3.41\\times10^{-16}\\ \\mathrm{s}$",
+   "B": "$1.02\\times10^{-15}\\ \\mathrm{s}$",
+   "C": "$2.04\\times10^{-15}\\ \\mathrm{s}$",
+   "D": "$4.09\\times10^{-15}\\ \\mathrm{s}$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-16",
+  "question": "A $\\mathrm{He^{+}}$ ion in its ground state absorbs a photon of energy $48.36\\ \\mathrm{eV}$ (take $E_n = -13.6\\,Z^2/n^2\\ \\mathrm{eV}$). In its new state, the orbital angular momentum and the kinetic energy of the electron are respectively",
+  "options": {
+   "A": "$\\dfrac{3h}{2\\pi}$ and $6.04\\ \\mathrm{eV}$",
+   "B": "$\\dfrac{3h}{2\\pi}$ and $12.09\\ \\mathrm{eV}$",
+   "C": "$\\dfrac{3h}{2\\pi}$ and $48.36\\ \\mathrm{eV}$",
+   "D": "$3h$ and $6.04\\ \\mathrm{eV}$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-17",
+  "question": "A particle of mass $m$ moves in a circular orbit under a central potential energy $U(r) = k r^{3}$ ($k > 0$). If Bohr's quantisation of angular momentum is applied, the total energy of the particle in the $n$th orbit varies as $n^{y}$, where $y$ is",
+  "options": {
+   "A": "$-2$",
+   "B": "$\\dfrac{2}{5}$",
+   "C": "$\\dfrac{6}{5}$",
+   "D": "$2$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-18",
+  "question": "In a muonic hydrogen atom the electron is replaced by a muon, which has the same charge and $207$ times the electron's mass. Treat the proton as infinitely heavy and use $E_n = -13.6/n^2\\ \\mathrm{eV}$ for hydrogen and $hc = 1240\\ \\mathrm{eV\\,nm}$. The wavelength of the photon emitted in the $n = 2 \\to n = 1$ transition of muonic hydrogen is close to",
+  "options": {
+   "A": "$0.00284\\ \\mathrm{nm}$",
+   "B": "$0.59\\ \\mathrm{nm}$",
+   "C": "$122\\ \\mathrm{nm}$",
+   "D": "$2.5\\times10^{4}\\ \\mathrm{nm}$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-19",
+  "question": "The longest wavelength in the Lyman series of hydrogen is $121.5\\ \\mathrm{nm}$. The shortest wavelength in the Paschen series of hydrogen is close to",
+  "options": {
+   "A": "$91.1\\ \\mathrm{nm}$",
+   "B": "$273.4\\ \\mathrm{nm}$",
+   "C": "$364.5\\ \\mathrm{nm}$",
+   "D": "$820.1\\ \\mathrm{nm}$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "mp-ct-20",
+  "question": "Two samples of hydrogen atoms are in the ground state ($E_n = -13.6/n^2\\ \\mathrm{eV}$). Sample P is bombarded with electrons of kinetic energy $12.9\\ \\mathrm{eV}$. Sample Q is illuminated with photons of energy $12.9\\ \\mathrm{eV}$. The numbers of different spectral lines emitted afterwards by P and by Q are respectively",
+  "options": {
+   "A": "$3$ and $0$",
+   "B": "$6$ and $0$",
+   "C": "$6$ and $6$",
+   "D": "$10$ and $0$"
+  },
+  "kind": "mcq"
+ }
+]

@@ -1,0 +1,657 @@
+{
+"Q001": {
+"id": "jee-hostserver001-7SzlK7SuRz7ZUhsP",
+"year": "2002",
+"skill": "Carbylamine reaction: isocyanide test for primary amines"
+},
+"Q002": {
+"id": "jee-hostserver001-bM7SUYNwptnDi0Fz",
+"year": "2003",
+"skill": "Basic strength of aliphatic amines: inductive effect and solvation"
+},
+"Q003": {
+"id": "jee-hostserver001-hJHWVnlI9CBG7k1X",
+"year": "2003",
+"skill": "Cyanides and isocyanides: structure, preparation and reactions"
+},
+"Q004": {
+"id": "jee-hostserver001-1wuw1ZJYf4CjXzFL",
+"year": "2005",
+"skill": "Preparation of amines by reduction and ammonolysis; choosing the route"
+},
+"Q005": {
+"id": "jee-hostserver001-QfrV4a6kSjevrzbq",
+"year": "2005",
+"skill": "Basic strength of aromatic amines and delocalised nitrogen"
+},
+"Q006": {
+"id": "jee-hostserver001-hke6MPMCXaonrXTi",
+"year": "2007",
+"skill": "Basic strength of aliphatic amines: inductive effect and solvation"
+},
+"Q007": {
+"id": "jee-hostserver001-xd31OYquU0O1dgA1",
+"year": "2007",
+"skill": "Carbylamine reaction: isocyanide test for primary amines"
+},
+"Q008": {
+"id": "pyq-aieee-2010-04-25-chem-p586c0n007",
+"year": "2010",
+"skill": "Diazotisation and replacement of the diazonium group"
+},
+"Q009": {
+"id": "jee-hostserver001-GSEYOeCPTrIA1uLw",
+"year": "2013",
+"skill": "Acylation of amines and Schiff base formation"
+},
+"Q010": {
+"id": "jee-hostserver001-vCJ0ZXKZ9SArXNQF",
+"year": "2013",
+"skill": "Cyanides and isocyanides: structure, preparation and reactions"
+},
+"Q011": {
+"id": "pyq-jm-2013-04-07-chem-p649c1n014",
+"year": "2013",
+"skill": "Hofmann bromamide degradation of amides"
+},
+"Q012": {
+"id": "jee-hostserver001-OW5Yew1POHLRleED",
+"year": "2014",
+"skill": "Basic strength of aliphatic amines: inductive effect and solvation"
+},
+"Q013": {
+"id": "jee-hostserver001-2GYzQ9iPnqF8sJJmBAeQ4",
+"year": "2016",
+"skill": "Hinsberg's test and distinguishing primary, secondary and tertiary amines"
+},
+"Q014": {
+"id": "jee-hostserver001-FgWsiOBla9Dqi6ph",
+"year": "2016",
+"skill": "Hofmann bromamide degradation of amides"
+},
+"Q015": {
+"id": "jee-hostserver001-O9PF9AzPPibDyUmMwkS2V",
+"year": "2016",
+"skill": "Diazotisation and replacement of the diazonium group"
+},
+"Q016": {
+"id": "jee-hostserver001-B9RemIihTHRDJ7fS",
+"year": "2018",
+"skill": "Basic strength of aromatic amines and delocalised nitrogen"
+},
+"Q017": {
+"id": "jee-hostserver001-59BJhaBiyFUZMKkVX83rsa0w2w9jx0tyhjc",
+"year": "2019",
+"skill": "Preparation of amines by reduction and ammonolysis; choosing the route"
+},
+"Q018": {
+"id": "jee-hostserver001-IraPHZmXOikPwDmCaphaf",
+"year": "2019",
+"skill": "Hinsberg's test and distinguishing primary, secondary and tertiary amines"
+},
+"Q019": {
+"id": "pyq-jm-2019-01-10-s2-che-13",
+"year": "2019",
+"skill": "Hofmann bromamide degradation of amides"
+},
+"Q020": {
+"id": "pyq-jm-2019-01-12-s1-che-02",
+"year": "2019",
+"skill": "Basic strength of aromatic amines and delocalised nitrogen"
+},
+"Q021": {
+"id": "jee-hostserver001-19aprmiysO3gtOfcsO7k9k2k5idtar7",
+"year": "2020",
+"skill": "Classification, structure and physical properties of amines"
+},
+"Q022": {
+"id": "jee-hostserver001-KfpWZam4pbxLkBtIVXjgy2xukfjbr0ts",
+"year": "2020",
+"skill": "Basic strength of aromatic amines and delocalised nitrogen"
+},
+"Q023": {
+"id": "jee-hostserver001-rkxCXZW1PjLQ7qUzSJjgy2xukfjah2zh",
+"year": "2020",
+"skill": "Preparation of amines by reduction and ammonolysis; choosing the route"
+},
+"Q024": {
+"id": "jee-hostserver001-z23SrcXjtoeb27s5vQjgy2xukft5g2f3",
+"year": "2020",
+"skill": "Basic strength of aromatic amines and delocalised nitrogen"
+},
+"Q025": {
+"id": "pyq-jm-2020-09-03-s2-che-18",
+"year": "2020",
+"skill": "Diazotisation and replacement of the diazonium group"
+},
+"Q026": {
+"id": "pyq-jm-2020-09-04-s2-q42",
+"year": "2020",
+"skill": "Diazotisation and replacement of the diazonium group"
+},
+"Q027": {
+"id": "pyq-jm-2020-09-05-s2-che-11",
+"year": "2020",
+"skill": "Protecting the amino group: acetanilide route"
+},
+"Q028": {
+"id": "pyq-jm-2020-09-06-s2-q28",
+"year": "2020",
+"skill": "Gabriel phthalimide synthesis of primary amines"
+},
+"Q029": {
+"id": "jee-hostserver001-1krq637r5",
+"year": "2021",
+"skill": "Carbylamine reaction: isocyanide test for primary amines"
+},
+"Q030": {
+"id": "jee-hostserver001-1krq6tmqs",
+"year": "2021",
+"skill": "Acylation of amines and Schiff base formation"
+},
+"Q031": {
+"id": "jee-hostserver001-1krx604we",
+"year": "2021",
+"skill": "Cyanides and isocyanides: structure, preparation and reactions"
+},
+"Q032": {
+"id": "jee-hostserver001-1krz0c21g",
+"year": "2021",
+"skill": "Basic strength of aromatic amines and delocalised nitrogen"
+},
+"Q033": {
+"id": "jee-hostserver001-1ktih5mqn",
+"year": "2021",
+"skill": "Preparation of amines by reduction and ammonolysis; choosing the route"
+},
+"Q034": {
+"id": "jee-hostserver001-7NudWE0Pd6VRZKz21W1kmj8cx36",
+"year": "2021",
+"skill": "Preparation of amines by reduction and ammonolysis; choosing the route"
+},
+"Q035": {
+"id": "jee-hostserver001-DmrPZdbthdot2aUXpD1kmitq92x",
+"year": "2021",
+"skill": "Preparation of amines by reduction and ammonolysis; choosing the route"
+},
+"Q036": {
+"id": "jee-hostserver001-NReYmPyrooo4Ow5dgV1klurhdy6",
+"year": "2021",
+"skill": "Basic strength of aromatic amines and delocalised nitrogen"
+},
+"Q037": {
+"id": "jee-hostserver001-OQLKCrFpifIF1WUlhA1klsblv1b",
+"year": "2021",
+"skill": "Azo coupling of diazonium salts: dyes and their colours"
+},
+"Q038": {
+"id": "jee-hostserver001-d4FaJ5Ftcr2BmdeFjo1kmm0fgi5",
+"year": "2021",
+"skill": "Direct bromination, nitration and sulphonation of aniline"
+},
+"Q039": {
+"id": "jee-hostserver001-fVsnuiPkKHTkWjuYUc1kmitlhyd",
+"year": "2021",
+"skill": "Basic strength of aromatic amines and delocalised nitrogen"
+},
+"Q040": {
+"id": "jee-hostserver001-lXqqqlAxX4ZbbG6NXt1kmkisrv9",
+"year": "2021",
+"skill": "Hinsberg's test and distinguishing primary, secondary and tertiary amines"
+},
+"Q041": {
+"id": "jee-hostserver001-vLAfMdDZwU0wZaX6gq1kmm0yfvt",
+"year": "2021",
+"skill": "Hofmann bromamide degradation of amides"
+},
+"Q042": {
+"id": "pyq-jm-2021-02-24-s2-q42",
+"year": "2021",
+"skill": "Azo coupling of diazonium salts: dyes and their colours"
+},
+"Q043": {
+"id": "pyq-jm-2021-02-24-s2-q47",
+"year": "2021",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q044": {
+"id": "pyq-jm-2021-02-24-s2-q59",
+"year": "2021",
+"skill": "Gabriel phthalimide synthesis of primary amines"
+},
+"Q045": {
+"id": "pyq-jm-2021-02-25-s2-q48",
+"year": "2021",
+"skill": "Carbylamine reaction: isocyanide test for primary amines"
+},
+"Q046": {
+"id": "pyq-jm-2021-03-16-s1-q47",
+"year": "2021",
+"skill": "Diazotisation and replacement of the diazonium group"
+},
+"Q047": {
+"id": "pyq-jm-2021-03-16-s1-q48",
+"year": "2021",
+"skill": "Hofmann bromamide degradation of amides"
+},
+"Q048": {
+"id": "pyq-jm-2021-03-17-s1-q46",
+"year": "2021",
+"skill": "Hofmann bromamide degradation of amides"
+},
+"Q049": {
+"id": "pyq-jm-2021-03-17-s2-q47",
+"year": "2021",
+"skill": "Diazotisation and replacement of the diazonium group"
+},
+"Q050": {
+"id": "pyq-jm-2021-03-18-s2-q47",
+"year": "2021",
+"skill": "Hinsberg's test and distinguishing primary, secondary and tertiary amines"
+},
+"Q051": {
+"id": "pyq-jm-2021-07-20-s2-che-20",
+"year": "2021",
+"skill": "Azo coupling of diazonium salts: dyes and their colours"
+},
+"Q052": {
+"id": "pyq-jm-2021-07-22-s2-q47",
+"year": "2021",
+"skill": "Diazotisation and replacement of the diazonium group"
+},
+"Q053": {
+"id": "pyq-jm-2021-07-22-s2-q48",
+"year": "2021",
+"skill": "Direct bromination, nitration and sulphonation of aniline"
+},
+"Q054": {
+"id": "pyq-jm-2021-07-25-s1-q46",
+"year": "2021",
+"skill": "Hinsberg's test and distinguishing primary, secondary and tertiary amines"
+},
+"Q055": {
+"id": "pyq-jm-2021-07-25-s1-q47",
+"year": "2021",
+"skill": "Gabriel phthalimide synthesis of primary amines"
+},
+"Q056": {
+"id": "pyq-jm-2021-07-25-s2-q47",
+"year": "2021",
+"skill": "Azo coupling of diazonium salts: dyes and their colours"
+},
+"Q057": {
+"id": "pyq-jm-2021-07-27-s2-che-12",
+"year": "2021",
+"skill": "Gabriel phthalimide synthesis of primary amines"
+},
+"Q058": {
+"id": "pyq-jm-2021-08-26-s2-q47",
+"year": "2021",
+"skill": "Acylation of amines and Schiff base formation"
+},
+"Q059": {
+"id": "pyq-jm-2021-08-27-s1-q46",
+"year": "2021",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q060": {
+"id": "pyq-jm-2021-08-27-s1-q47",
+"year": "2021",
+"skill": "Classification, structure and physical properties of amines"
+},
+"Q061": {
+"id": "pyq-jm-2021-08-27-s2-q47",
+"year": "2021",
+"skill": "Acylation of amines and Schiff base formation"
+},
+"Q062": {
+"id": "pyq-jm-2021-08-31-s1-q48",
+"year": "2021",
+"skill": "Cyanides and isocyanides: structure, preparation and reactions"
+},
+"Q063": {
+"id": "pyq-jm-2021-08-31-s2-q46",
+"year": "2021",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q064": {
+"id": "pyq-jm-2021-08-31-s2-q47",
+"year": "2021",
+"skill": "Protecting the amino group: acetanilide route"
+},
+"Q065": {
+"id": "pyq-jm-2021-09-01-s2-q48",
+"year": "2021",
+"skill": "Diazotisation and replacement of the diazonium group"
+},
+"Q066": {
+"id": "jee-hostserver001-1l54yqd21",
+"year": "2022",
+"skill": "Nitro compounds: ring substitution, Friedel-Crafts limits and nitroalkanes"
+},
+"Q067": {
+"id": "jee-hostserver001-1l56y55q4",
+"year": "2022",
+"skill": "Classification, structure and physical properties of amines"
+},
+"Q068": {
+"id": "jee-hostserver001-1l57selme",
+"year": "2022",
+"skill": "Hofmann bromamide degradation of amides"
+},
+"Q069": {
+"id": "jee-hostserver001-1l5bdlh0b",
+"year": "2022",
+"skill": "Preparation of amines by reduction and ammonolysis; choosing the route"
+},
+"Q070": {
+"id": "jee-hostserver001-1l6gr5n2c",
+"year": "2022",
+"skill": "Nitro compounds: ring substitution, Friedel-Crafts limits and nitroalkanes"
+},
+"Q071": {
+"id": "jee-hostserver001-1l6nwylpp",
+"year": "2022",
+"skill": "Direct bromination, nitration and sulphonation of aniline"
+},
+"Q072": {
+"id": "pyq-jm-2022-06-24-s1-che-16",
+"year": "2022",
+"skill": "Cyanides and isocyanides: structure, preparation and reactions"
+},
+"Q073": {
+"id": "pyq-jm-2022-06-26-s2-che-17",
+"year": "2022",
+"skill": "Hinsberg's test and distinguishing primary, secondary and tertiary amines"
+},
+"Q074": {
+"id": "pyq-jm-2022-06-26-s2-che-18",
+"year": "2022",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q075": {
+"id": "pyq-jm-2022-06-28-s2-che-17",
+"year": "2022",
+"skill": "Direct bromination, nitration and sulphonation of aniline"
+},
+"Q076": {
+"id": "pyq-jm-2022-06-29-s1-che-16",
+"year": "2022",
+"skill": "Protecting the amino group: acetanilide route"
+},
+"Q077": {
+"id": "pyq-jm-2022-07-25-s1-che-16",
+"year": "2022",
+"skill": "Gabriel phthalimide synthesis of primary amines"
+},
+"Q078": {
+"id": "pyq-jm-2022-07-26-s2-che-17",
+"year": "2022",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q079": {
+"id": "pyq-jm-2022-07-27-s1-che-20",
+"year": "2022",
+"skill": "Hinsberg's test and distinguishing primary, secondary and tertiary amines"
+},
+"Q080": {
+"id": "jee-hostserver001-1ldscxm1g",
+"year": "2023",
+"skill": "Hofmann bromamide degradation of amides"
+},
+"Q081": {
+"id": "jee-hostserver001-1lh32v2jd",
+"year": "2023",
+"skill": "Gabriel phthalimide synthesis of primary amines"
+},
+"Q082": {
+"id": "jee-hostserver001-jaoe38c1lsd9uetm",
+"year": "2024",
+"skill": "Direct bromination, nitration and sulphonation of aniline"
+},
+"Q083": {
+"id": "jee-hostserver001-jaoe38c1lsda4ppj",
+"year": "2024",
+"skill": "Acylation of amines and Schiff base formation"
+},
+"Q084": {
+"id": "jee-hostserver001-lsbmht85",
+"year": "2024",
+"skill": "Nitro compounds: ring substitution, Friedel-Crafts limits and nitroalkanes"
+},
+"Q085": {
+"id": "jee-hostserver001-lsbmt320",
+"year": "2024",
+"skill": "Classification, structure and physical properties of amines"
+},
+"Q086": {
+"id": "jee-hostserver001-luy1mwwn",
+"year": "2024",
+"skill": "Nitro compounds: ring substitution, Friedel-Crafts limits and nitroalkanes"
+},
+"Q087": {
+"id": "jee-hostserver001-lv3xmb83",
+"year": "2024",
+"skill": "Hinsberg's test and distinguishing primary, secondary and tertiary amines"
+},
+"Q088": {
+"id": "jee-hostserver001-lv7v4nzz",
+"year": "2024",
+"skill": "Direct bromination, nitration and sulphonation of aniline"
+},
+"Q089": {
+"id": "jee-hostserver001-lvc57ud6",
+"year": "2024",
+"skill": "Azo coupling of diazonium salts: dyes and their colours"
+},
+"Q090": {
+"id": "pyq-jm-2024-01-29-s2-q68",
+"year": "2024",
+"skill": "Diazotisation and replacement of the diazonium group"
+},
+"Q091": {
+"id": "pyq-jm-2024-01-30-s1-che-12",
+"year": "2024",
+"skill": "Hofmann bromamide degradation of amides"
+},
+"Q092": {
+"id": "pyq-jm-2024-01-30-s1-che-18",
+"year": "2024",
+"skill": "Azo coupling of diazonium salts: dyes and their colours"
+},
+"Q093": {
+"id": "pyq-jm-2024-01-30-s2-che-08",
+"year": "2024",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q094": {
+"id": "pyq-jm-2024-01-31-s2-che-09",
+"year": "2024",
+"skill": "Azo coupling of diazonium salts: dyes and their colours"
+},
+"Q095": {
+"id": "pyq-jm-2024-02-01-s2-che-24",
+"year": "2024",
+"skill": "Hinsberg's test and distinguishing primary, secondary and tertiary amines"
+},
+"Q096": {
+"id": "pyq-jm-2024-04-04-s2-che-26",
+"year": "2024",
+"skill": "Gabriel phthalimide synthesis of primary amines"
+},
+"Q097": {
+"id": "pyq-jm-2024-04-05-s2-che-23",
+"year": "2024",
+"skill": "Diazotisation and replacement of the diazonium group"
+},
+"Q098": {
+"id": "pyq-jm-2024-04-06-s2-che-13",
+"year": "2024",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q099": {
+"id": "pyq-jm-2024-04-08-s1-che-27",
+"year": "2024",
+"skill": "Azo coupling of diazonium salts: dyes and their colours"
+},
+"Q100": {
+"id": "jee-hostserver001-m9dunrnc",
+"year": "2025",
+"skill": "Basic strength of aliphatic amines: inductive effect and solvation"
+},
+"Q101": {
+"id": "jee-hostserver001-m9e5j4rt",
+"year": "2025",
+"skill": "Azo coupling of diazonium salts: dyes and their colours"
+},
+"Q102": {
+"id": "jee2025-jee_main_2025_2201_s1_q75",
+"year": "2025",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q103": {
+"id": "jee2025-jee_main_2025_2301_s1_q72",
+"year": "2025",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q104": {
+"id": "jee2025-jee_main_2025_2301_s2_q74",
+"year": "2025",
+"skill": "Azo coupling of diazonium salts: dyes and their colours"
+},
+"Q105": {
+"id": "jee2025-jee_main_2025_2801_s1_q70",
+"year": "2025",
+"skill": "Hofmann bromamide degradation of amides"
+},
+"Q106": {
+"id": "jee2025-jee_main_2025_2901_s1_q72",
+"year": "2025",
+"skill": "Basic strength of aromatic amines and delocalised nitrogen"
+},
+"Q107": {
+"id": "pyq-jm-2025-01-22-s1-che-09",
+"year": "2025",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q108": {
+"id": "pyq-jm-2025-01-23-s1-che-11",
+"year": "2025",
+"skill": "Hinsberg's test and distinguishing primary, secondary and tertiary amines"
+},
+"Q109": {
+"id": "pyq-jm-2025-01-24-s2-q70",
+"year": "2025",
+"skill": "Protecting the amino group: acetanilide route"
+},
+"Q110": {
+"id": "pyq-jm-2025-01-29-s2-che-13",
+"year": "2025",
+"skill": "Azo coupling of diazonium salts: dyes and their colours"
+},
+"Q111": {
+"id": "pyq-jm-2025-04-03-s1-che-19",
+"year": "2025",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q112": {
+"id": "pyq-jm-2025-04-03-s2-che-08",
+"year": "2025",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q113": {
+"id": "pyq-jm-2026-01-21-s1-q60",
+"year": "2026",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q114": {
+"id": "pyq-jm-2026-01-21-s1-q61",
+"year": "2026",
+"skill": "Hofmann bromamide degradation of amides"
+},
+"Q115": {
+"id": "pyq-jm-2026-01-21-s1-q74",
+"year": "2026",
+"skill": "Protecting the amino group: acetanilide route"
+},
+"Q116": {
+"id": "pyq-jm-2026-01-21-s2-q64",
+"year": "2026",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q117": {
+"id": "pyq-jm-2026-01-22-s1-q57",
+"year": "2026",
+"skill": "Nitro compounds: ring substitution, Friedel-Crafts limits and nitroalkanes"
+},
+"Q118": {
+"id": "pyq-jm-2026-01-22-s1-q70",
+"year": "2026",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q119": {
+"id": "pyq-jm-2026-01-22-s2-q61",
+"year": "2026",
+"skill": "Preparation of amines by reduction and ammonolysis; choosing the route"
+},
+"Q120": {
+"id": "pyq-jm-2026-01-23-s1-q57",
+"year": "2026",
+"skill": "Protecting the amino group: acetanilide route"
+},
+"Q121": {
+"id": "pyq-jm-2026-01-23-s1-q61",
+"year": "2026",
+"skill": "Hofmann bromamide degradation of amides"
+},
+"Q122": {
+"id": "pyq-jm-2026-01-24-s2-q52",
+"year": "2026",
+"skill": "Cyanides and isocyanides: structure, preparation and reactions"
+},
+"Q123": {
+"id": "pyq-jm-2026-01-28-s1-q65",
+"year": "2026",
+"skill": "Hofmann bromamide degradation of amides"
+},
+"Q124": {
+"id": "pyq-jm-2026-01-28-s2-q57",
+"year": "2026",
+"skill": "Hinsberg's test and distinguishing primary, secondary and tertiary amines"
+},
+"Q125": {
+"id": "pyq-jm-2026-04-02-s2-q68",
+"year": "2026",
+"skill": "Multi-step conversions through nitro, amino and diazonium compounds"
+},
+"Q126": {
+"id": "pyq-jm-2026-04-02-s2-q75",
+"year": "2026",
+"skill": "Protecting the amino group: acetanilide route"
+},
+"Q127": {
+"id": "pyq-jm-2026-04-04-s1-q67",
+"year": "2026",
+"skill": "Diazotisation and replacement of the diazonium group"
+},
+"Q128": {
+"id": "pyq-jm-2026-04-05-s1-q68",
+"year": "2026",
+"skill": "Gabriel phthalimide synthesis of primary amines"
+},
+"Q129": {
+"id": "pyq-jm-2026-04-05-s2-q67",
+"year": "2026",
+"skill": "Direct bromination, nitration and sulphonation of aniline"
+},
+"Q130": {
+"id": "pyq-jm-2026-04-06-s1-q72",
+"year": "2026",
+"skill": "Azo coupling of diazonium salts: dyes and their colours"
+},
+"Q131": {
+"id": "pyq-jm-2026-04-08-s2-che-68",
+"year": "2026",
+"skill": "Hofmann bromamide degradation of amides"
+}
+}

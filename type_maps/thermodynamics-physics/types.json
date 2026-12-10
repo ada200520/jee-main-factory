@@ -1,0 +1,2000 @@
+{
+ "chapter": "Thermodynamics",
+ "subject": "Physics",
+ "slug": "thermodynamics-physics",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Merged per-process sign statements (TX05+16+20), isobaric numerics into TX13 (isochoric ones to TX09), graph reading TX25 into TX02, Carnot-limit TX31 into TX34 (Q067 to TX30). Split TX09 (dU = nCv dT vs U = (f/2)PV) and TX29 (T-S diagram, out of syllabus). Moved Q031 to TX21, Q066 to TX08, Q055/Q079 to TX18, Q068 to TX30. 2026 Q122 (curved closed path) placed in TX26 as its hard form. Added TX38 (work against constant external pressure). TX04 is kinetic theory (mis-tag), out of scope. Unsure: refrigerator COP (TX35) and Carnot types after the 2024 syllabus cut; kept because 2025 papers still ask Carnot engines. Teacher should check Q121's figure (read as an isochoric line).",
+ "held_out_fit": "13/14 = 92.9%",
+ "n_types": 33,
+ "n_questions_placed": 129,
+ "warnings": [],
+ "types": [
+  {
+   "id": "TX01",
+   "name": "State vs path functions; intensive vs extensive; what each law defines",
+   "deciding_idea": "P, V, T and U are state functions while heat and work depend on the path; a ratio of two extensive quantities (or extensive per mass) is intensive; the zeroth law gives temperature and the first law gives internal energy.",
+   "trap": "Calling heat or work a state variable, or calling an extensive-per-mass quantity extensive.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Thermal equilibrium, state variables and the ideal gas",
+   "subtopic": "State variables, state functions and path functions",
+   "variants": [
+    "level 1: which quantity does not describe the state of a system (work)",
+    "level 1: heat and work are path functions",
+    "level 2: five statements mixing zeroth law -> temperature, first law -> internal energy, intensive x extensive, extensive / mass"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 2,
+   "years": {
+    "2003": 1,
+    "2004": 1,
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.591,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-VbcbsEYA92IvPgf7",
+    "jee-hostserver001-Jmxp9s6IgC7sI2V0",
+    "jee-hostserver001-3L4Q827tOxhWqGHdNu1kmhod4hp",
+    "pyq-jm-2026-04-05-s1-q33"
+   ],
+   "bhokal_topic": "Thermal equilibrium, state variables and the ideal gas",
+   "bhokal_subtopic": "State variables, state functions and path functions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-05-s1-q33",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/pyq-jm-2026-04-05-s1-q33.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-05-s1-q33"
+   }
+  },
+  {
+   "id": "TX02",
+   "name": "Ideal-gas law read from a graph: slopes and T proportional to PV",
+   "deciding_idea": "PV = nRT on a graph: the slope of a V-T line is nR/P (of a P-T line is proportional to density), and at any marked point T is proportional to PV.",
+   "trap": "Reading the steeper V-T line as the higher pressure, or assuming T constant along a P-V line.",
+   "level": "1-2",
+   "shape": "graph",
+   "topic": "Thermal equilibrium, state variables and the ideal gas",
+   "subtopic": "Gas-law graphs: isotherms, isobars and isochores",
+   "variants": [
+    "level 1: two isobars on V-T: which pressure is larger",
+    "level 1: P-T lines of three densities: order them",
+    "level 1: T2/T1 = P2V2/(P1V1) at the ends of a P-V line with V2 = 2V1",
+    "level 2: P given as a function of V (P = P0[1 - (1/2)(V0/V)^2]): dT = d(PV)/(nR) between two volumes",
+    "level 2: redraw a cycle given on V-T axes as a P-V cycle"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "V-T, P-T or P-V straight lines with the points or lines to compare marked"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.608,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-pTZsZT5pD2FitHc8y91klt2t99p",
+    "pyq-jm-2024-01-31-s1-phy-08",
+    "pyq-jm-2024-04-04-s1-phy-18"
+   ],
+   "bhokal_topic": "Thermal equilibrium, state variables and the ideal gas",
+   "bhokal_subtopic": "Gas-law graphs: isotherms, isobars and isochores",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-01-31-s1-phy-08",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/pyq-jm-2024-01-31-s1-phy-08-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-31-s1-phy-08"
+   }
+  },
+  {
+   "id": "TX03",
+   "name": "Process from a P-T relation: convert with PV = nRT",
+   "deciding_idea": "Put PV = nRT into the given P-T law to get V(T): P proportional to T means constant volume, PT^2 = constant means V proportional to T^3 so the expansion coefficient is 3/T.",
+   "trap": "Reading P proportional to T as isobaric, or differentiating P instead of V for the expansion coefficient.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Thermal equilibrium, state variables and the ideal gas",
+   "subtopic": "Gas-law graphs: isotherms, isobars and isochores",
+   "variants": [
+    "level 3: PT^2 = constant, volume expansion coefficient (1/V)(dV/dT)",
+    "level 2: P rises linearly with T, statements (W = 0, Q = dU, isochoric, U increases)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldr10ozk",
+    "jee-hostserver001-m6ulvdpp"
+   ],
+   "bhokal_topic": "Thermal equilibrium, state variables and the ideal gas",
+   "bhokal_subtopic": "Gas-law graphs: isotherms, isobars and isochores",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6ulvdpp",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6ulvdpp"
+   }
+  },
+  {
+   "id": "TX04",
+   "name": "Same gas in two vessels: pressure and rms speed",
+   "deciding_idea": "At same T and V, rms speed is the same and pressure is proportional to number of molecules",
+   "trap": "Letting rms speed change with number of molecules",
+   "level": "1",
+   "shape": "statements",
+   "topic": "Thermal equilibrium, state variables and the ideal gas",
+   "subtopic": "Molecular speeds and kinetic energy of a gas",
+   "variants": [
+    "ratio of molecules gives pressure ratio, rms speed same"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Kinetic-theory idea (rms speed same, pressure proportional to number of molecules); belongs to the Kinetic Theory chapter map, a Bhokal mis-tag here.",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6jhlhju"
+   ],
+   "bhokal_topic": "Thermal equilibrium, state variables and the ideal gas",
+   "bhokal_subtopic": "Molecular speeds and kinetic energy of a gas",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "TX05",
+   "name": "Signs of Q, W and dU in each process (qualitative first law)",
+   "deciding_idea": "From dQ = dU + dW: isothermal dU = 0 so Q = W, adiabatic Q = 0 so W = -dU (compression heats the gas, molar heat capacity 0), isochoric W = 0 so Q = dU, isobaric heat goes partly to work.",
+   "trap": "Thinking heat added must raise the temperature, that no heat means no temperature change, or mixing work done ON and BY the gas.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Internal energy, work and the first law",
+   "subtopic": "Heat, work and the first law of thermodynamics",
+   "variants": [
+    "level 1: match isothermal, adiabatic, isochoric, isobaric with their Q, W, dU conditions",
+    "level 1: process in which internal energy stays constant; heat given in an isothermal process: statements on U and work",
+    "level 1: adiabatic compression: which statement is NOT true (U unchanged)",
+    "level 2: assertion on dQ = dU - dW when dW is work done ON the system; 'heat added must raise T' is false"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 9,
+   "years": {
+    "2020": 1,
+    "2023": 6,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 5.334,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-yw27ZfrN1jXuiyVJNNjgy2xukfahogtq",
+    "jee-hostserver001-1ldr1avjg",
+    "jee-hostserver001-1ldso98ll",
+    "jee-hostserver001-1ldtxm3m5",
+    "jee-hostserver001-1lgswlsgn",
+    "jee-hostserver001-1lgvrk9lj",
+    "jee-hostserver001-1lh011ing",
+    "jee-hostserver001-m6v426sm",
+    "jee-hostserver001-m9dunq50"
+   ],
+   "bhokal_topic": "Thermodynamic processes",
+   "bhokal_subtopic": "Heat, work and the first law of thermodynamics",
+   "topic_source": "model",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 8,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-m6v426sm",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6v426sm",
+    "medium": "jee-hostserver001-1lh011ing"
+   }
+  },
+  {
+   "id": "TX06",
+   "name": "First law numbers: Q = dU + W (rates, heat per minute, piston)",
+   "deciding_idea": "Apply Q = dU + W with W done by the gas, taking dU = nCv dT when the gas and its temperature rise are given, or the rate form when powers are given.",
+   "trap": "Adding the work instead of subtracting it, using nCp dT for dU, or mixing J/min with W.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Internal energy, work and the first law",
+   "subtopic": "Heat, work and the first law of thermodynamics",
+   "variants": [
+    "level 1: heat rate 1000 W, work rate 200 W, rate of rise of U",
+    "level 2: heater in J/min vs output in W, time to raise U by a given amount",
+    "level 2: helium given 48 J and dT = 2 C, work = Q - nCv dT",
+    "level 3: gas heated under a light piston of area A at 1 atm: W = Q - dU, then piston shift x = W/(P A)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2023": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.73,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktabqj29",
+    "jee-hostserver001-1lh24e1qg",
+    "jee-hostserver001-lvb29efa",
+    "pyq-jm-2026-01-23-s2-q34"
+   ],
+   "bhokal_topic": "Internal energy, work and the first law",
+   "bhokal_subtopic": "Heat, work and the first law of thermodynamics",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lvb29efa",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lvb29efa",
+    "medium": "pyq-jm-2026-01-23-s2-q34"
+   }
+  },
+  {
+   "id": "TX07",
+   "name": "Work as area under a P-V path; compare W and dU along different paths",
+   "deciding_idea": "Work is the signed area under the P-V path (positive when the volume grows), so it changes with the path, while dU depends only on the end temperatures.",
+   "trap": "Taking equal work for paths with the same end volumes, or different dU for end points on one isotherm.",
+   "level": "1-2",
+   "shape": "graph",
+   "topic": "Internal energy, work and the first law",
+   "subtopic": "Work done by a gas: area under the P-V curve",
+   "variants": [
+    "level 1: order the works of isobaric, isothermal and adiabatic expansions between the same volumes (isobaric > isothermal > adiabatic)",
+    "level 2: three paths from A to points on one isotherm: dU equal, W > 0, = 0, < 0 by volume change",
+    "level 2: work along an open path D -> E -> F (straight line then isobaric) = signed area (JEE Main 2023 form)",
+    "level 2: which legs of a drawn path absorb heat (sign of dU from PV, sign of W from dV)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "P-V diagram with several paths from one start point, or an open path whose area must be read"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.672,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l54uy534",
+    "jee-hostserver001-23BdQWEDHcd9ZwMZljjgy2xukfg6tbnz"
+   ],
+   "bhokal_topic": "Internal energy, work and the first law",
+   "bhokal_subtopic": "Work done by a gas: area under the P-V curve",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l54uy534",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l54uy534",
+    "medium": "jee-hostserver001-23BdQWEDHcd9ZwMZljjgy2xukfg6tbnz"
+   }
+  },
+  {
+   "id": "TX08",
+   "name": "First-law bookkeeping between two states or round a cycle",
+   "deciding_idea": "dU is the same for every path between two states and zero round a cycle, so Q - W of one path or leg gives the missing Q, W or dU of another.",
+   "trap": "Equating Q or W of two paths, forgetting dU(cycle) = 0, or the sign of work done ON the gas.",
+   "level": "1-2",
+   "shape": "graph",
+   "topic": "Internal energy, work and the first law",
+   "subtopic": "Different paths between the same two states",
+   "variants": [
+    "level 1: dU1 vs dU2 for two drawn paths A to B",
+    "level 1: path ACB gives Q and W, path ADB gives W, find Q",
+    "level 2: cycle ABCA with heat on each leg, work on one leg and U at A: work on another leg"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "P-V diagram with two paths between A and B, or a triangular cycle with legs labelled"
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2005": 1,
+    "2019": 2,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.838,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-seRcS8mEhAdmW7ja",
+    "jee-hostserver001-XxHabjszhMGgkvqJRC3rsa0w2w9jx3nw01t",
+    "pyq-jm-2019-01-09-s1-phy-24",
+    "pyq-jm-2022-06-28-s2-phy-08"
+   ],
+   "bhokal_topic": "Internal energy, work and the first law",
+   "bhokal_subtopic": "Different paths between the same two states",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2019-01-09-s1-phy-24",
+   "anchor_level": "easy",
+   "anchor_year": "2019",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/pyq-jm-2019-01-09-s1-phy-24-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2019-01-09-s1-phy-24",
+    "medium": "pyq-jm-2022-06-28-s2-phy-08"
+   }
+  },
+  {
+   "id": "TX09",
+   "name": "dU = nCv dT for any process (Cv from f or from Cp - R)",
+   "deciding_idea": "The change of internal energy of an ideal gas is nCv dT = nR dT/(gamma - 1) for every process, so take Cv from f or from Cp - R (in the units given), never the process heat.",
+   "trap": "Using nCp dT at constant pressure, or subtracting R in J from Cp in cal.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Internal energy, work and the first law",
+   "subtopic": "Internal energy of an ideal gas and degrees of freedom",
+   "variants": [
+    "level 1: 7 mol monoatomic gas, dT = 40 K at constant pressure: dU = (3/2)nR dT",
+    "level 1: 10 mol O2 at constant volume with Cp = 7 cal and R = 2 cal: dU in cal",
+    "level 2: Cp in cal with R in J: convert, then dU",
+    "level 2: isochoric heating drawn on a graph: Q = dU = Cv V dP / R",
+    "level 1: assertion dU = nR dT/(gamma - 1); statements on dU of each leg of a drawn cycle"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 17,
+    "what": "P-V or P-T figure only when the temperatures or the isochoric line are given on a drawn process"
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2014": 1,
+    "2022": 1,
+    "2024": 1,
+    "2026": 4
+   },
+   "last": 2026,
+   "importance": 6.118,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-qZb3efdEollnE0p1",
+    "jee-hostserver001-1l6gmsotu",
+    "pyq-jm-2026-01-21-s1-q50",
+    "pyq-jm-2026-04-02-s2-q48",
+    "pyq-jm-2026-04-05-s1-q32",
+    "pyq-jm-2026-01-24-s2-q34",
+    "jee-hostserver001-jaoe38c1lsc3f7nf"
+   ],
+   "bhokal_topic": "Specific heats of gases",
+   "bhokal_subtopic": "Molar specific heats Cp and Cv, Mayer's relation and γ",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 4,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 17,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-21-s1-q50",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/pyq-jm-2026-01-21-s1-q50.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-21-s1-q50",
+    "medium": "pyq-jm-2026-04-02-s2-q48"
+   }
+  },
+  {
+   "id": "TX37",
+   "name": "Internal energy of a gas sample: U = (f/2)PV",
+   "deciding_idea": "The total internal energy of an ideal gas is U = (f/2)nRT = (f/2)PV, so a given U-PV relation fixes f (the type of gas) and PV gives U of a room.",
+   "trap": "Using f = 3 for air, or keeping the additive constant as part of f.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Internal energy, work and the first law",
+   "subtopic": "Internal energy of an ideal gas and degrees of freedom",
+   "variants": [
+    "level 2: U = 3PV + 4: f = 6, polyatomic",
+    "level 1: internal energy of the air in a 4 m x 4 m x 3 m room at 1 atm: (5/2)PV"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-807Tx8PLagOu2pPq951kluljren",
+    "jee-hostserver001-m9e5j3yu"
+   ],
+   "bhokal_topic": "Internal energy, work and the first law",
+   "bhokal_subtopic": "Internal energy of an ideal gas and degrees of freedom",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9e5j3yu",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9e5j3yu",
+    "medium": "jee-hostserver001-807Tx8PLagOu2pPq951kluljren"
+   }
+  },
+  {
+   "id": "TX10",
+   "name": "Kinetic energy turned into internal energy",
+   "deciding_idea": "In a sudden stop of an insulated moving vessel, bulk KE becomes internal energy: (1/2)Mv^2 = nCvdT",
+   "trap": "Using Cp or leaving out the 1/2",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Internal energy, work and the first law",
+   "subtopic": "Internal energy of an ideal gas and degrees of freedom",
+   "variants": [
+    "level 2-3: insulated vessel of gas (molar mass M, gamma) moving at v suddenly stopped: (1/2)Mv^2 per mole = Cv dT, so dT = M v^2 (gamma - 1)/(2R)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2011": 1
+   },
+   "last": 2011,
+   "importance": 0.035,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3YZYD3TTq3QaD6mB"
+   ],
+   "bhokal_topic": "Internal energy, work and the first law",
+   "bhokal_subtopic": "Internal energy of an ideal gas and degrees of freedom",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-3YZYD3TTq3QaD6mB",
+   "anchor_level": "medium",
+   "anchor_year": "2011",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-3YZYD3TTq3QaD6mB"
+   }
+  },
+  {
+   "id": "TX11",
+   "name": "Heating a liquid: dU = m s dT",
+   "deciding_idea": "Ignoring expansion, W is about 0 so dU = Q = m s dT",
+   "trap": "Using Cv of a gas or including work",
+   "level": "1",
+   "shape": "numerical",
+   "topic": "Internal energy, work and the first law",
+   "subtopic": "First law for liquids and phase change",
+   "variants": [
+    "heat water from 30 to 50 C, change in internal energy"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 0,
+   "years": {
+    "2011": 1,
+    "2016": 1
+   },
+   "last": 2016,
+   "importance": 0.143,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-fcs8i3JM6xyXAx18",
+    "jee-hostserver001-73fG3Emr0PyubcHvpDd5u"
+   ],
+   "bhokal_topic": "Internal energy, work and the first law",
+   "bhokal_subtopic": "First law for liquids and phase change",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-73fG3Emr0PyubcHvpDd5u",
+   "anchor_level": "easy",
+   "anchor_year": "2016",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-73fG3Emr0PyubcHvpDd5u"
+   }
+  },
+  {
+   "id": "TX12",
+   "name": "Phase change: dU = mL - P dV",
+   "deciding_idea": "Latent heat is the heat; part goes to work against atmosphere P dV; dU = Q - P dV",
+   "trap": "Taking dU equal to the latent heat",
+   "level": "1-2",
+   "shape": "chain",
+   "topic": "Internal energy, work and the first law",
+   "subtopic": "First law for liquids and phase change",
+   "variants": [
+    "level 1: melting ice: volume falls, the atmosphere does work on the ice-water system, U rises",
+    "level 2: 1 kg water boiled to steam at 1 atm: dU = mL - P dV",
+    "level 2: liquid to vapour with 10% of the heat used for expansion work: dU = 0.9 Q with Q = P dV / 0.1"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2023": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.024,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldydw41j",
+    "pyq-jm-2023-04-11-s1-q44",
+    "jee-hostserver001-m9fnurdj"
+   ],
+   "bhokal_topic": "Internal energy, work and the first law",
+   "bhokal_subtopic": "First law for liquids and phase change",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9fnurdj",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9fnurdj",
+    "medium": "jee-hostserver001-1ldydw41j"
+   }
+  },
+  {
+   "id": "TX13",
+   "name": "Heat split at constant pressure: dQ : dU : dW",
+   "deciding_idea": "At constant pressure dQ = nCp dT, dU = nCv dT and dW = nR dT = P dV, so W/Q = 1 - 1/gamma = 2/(f + 2) for the given gamma or f.",
+   "trap": "Using Cv for the heat, or mixing up gamma and f (rotating but not vibrating = 5 degrees of freedom).",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Specific heats of gases",
+   "subtopic": "How heat is shared between ΔU and work at constant pressure",
+   "variants": [
+    "level 1: diatomic gas (gamma 1.4) does W isobarically: heat = 3.5 W",
+    "level 1: ratio W/Q for a monoatomic gas, or dQ : dU : dW = 7 : 5 : 2 for diatomic",
+    "level 1: W = nR dT for n moles heated at 1 atm from 20 C to 90 C",
+    "level 2: f = 8 degrees of freedom, work given: heat; E1/E2 = Cp/Cv as x/9",
+    "level 2: ratio in terms of n, R and the heat capacity Cv (nR/(Cv + nR))"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 15,
+   "n_2019_26": 14,
+   "years": {
+    "2016": 1,
+    "2019": 3,
+    "2021": 2,
+    "2022": 2,
+    "2023": 1,
+    "2024": 2,
+    "2025": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 8.503,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-37LVjsorAZZAURzCyuJRO",
+    "jee-hostserver001-SiUiqscAgq9DjtfucRX02",
+    "jee-hostserver001-aAVEJjHVxfZv6fLGg53rsa0w2w9jx7f8ml3",
+    "jee-hostserver001-db2z1YbN0RodtG5y4i18hoxe66ijvztlnmy",
+    "jee-hostserver001-1ktms90wo",
+    "pyq-jm-2021-02-25-s1-phy-A04",
+    "jee-hostserver001-1l56w4ypt",
+    "jee-hostserver001-1l6ntrlhg",
+    "jee-hostserver001-ldo65oa8",
+    "jee-hostserver001-lsamui7s",
+    "jee-hostserver001-lv3vec1d",
+    "jee-hostserver001-m6ulv987",
+    "jee2025-jee_main_2025_2401_s1_q49",
+    "pyq-jm-2026-01-21-s2-q47",
+    "pyq-jm-2026-04-02-s1-q33"
+   ],
+   "bhokal_topic": "Specific heats of gases",
+   "bhokal_subtopic": "How heat is shared between ΔU and work at constant pressure",
+   "topic_source": "model",
+   "n_real_19_26": 14,
+   "real_levels": {
+    "easy": 14,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 14 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-21-s2-q47",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/pyq-jm-2026-01-21-s2-q47.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-21-s2-q47"
+   }
+  },
+  {
+   "id": "TX14",
+   "name": "Molar heat capacity of a process: C = Cv + P dV/(n dT)",
+   "deciding_idea": "For any process C = dQ/(n dT) = Cv + P dV/(n dT): for PV^x = K this gives C = Cv + R/(1 - x); a given work fraction or a non-ideal equation of state gives dV/dT the same way.",
+   "trap": "Using Cv + R for every process, or the ideal-gas Cp for a gas with another equation of state.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Specific heats of gases",
+   "subtopic": "Molar specific heats Cp and Cv, Mayer's relation and γ",
+   "variants": [
+    "level 3: rigid diatomic gas does work Q/5 when given Q: C = Cv/(1 - W/Q)",
+    "level 3: constant molar heat capacity C in a PV^x process: x = (C - Cp)/(C - Cv)",
+    "level 3: process P proportional to V (or V proportional to T^2): C = Cv + R/2",
+    "level 4 (hard): real gas PV^2 = RT: Cp = Cv + P(dV/dT) at constant P = Cv + R/(2V)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2016": 1,
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.075,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-R0fjEpIjLlBYS4EGun1klunkp9k",
+    "jee-hostserver001-lvc57cty",
+    "jee-hostserver001-9fYG3EF9zUCYN3zW"
+   ],
+   "bhokal_topic": "Specific heats of gases",
+   "bhokal_subtopic": "How heat is shared between ΔU and work at constant pressure",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lvc57cty",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-R0fjEpIjLlBYS4EGun1klunkp9k",
+    "hard": "jee-hostserver001-lvc57cty"
+   }
+  },
+  {
+   "id": "TX17",
+   "name": "Isothermal leg: W = nRT ln(V2/V1) = nRT ln(P1/P2)",
+   "deciding_idea": "Along an isothermal leg dU = 0 and the work (and heat) is nRT ln(V2/V1) = nRT ln(P1/P2), read from the diagram and added to the other legs.",
+   "trap": "Using P dV with a constant P, using T in Celsius, or the wrong sign for work done on the gas.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Thermodynamic processes",
+   "subtopic": "Isothermal process of an ideal gas",
+   "variants": [
+    "level 2: work on the gas along the isothermal leg of a cycle drawn on a P-T diagram (414R vs 690R)",
+    "level 3: adiabatic leg then isothermal leg with P, V values: net heat absorbed = heat of the isothermal leg"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "P-T or P-V diagram with the isothermal leg and its end pressures/volumes marked"
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2009": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.023,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-YWGOIEt58Pw4FQSH",
+    "jee2025-jee_main_2025_2901_s2_q38"
+   ],
+   "bhokal_topic": "Thermodynamic processes",
+   "bhokal_subtopic": "Isothermal process of an ideal gas",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2901_s2_q38",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/jee2025-jee_main_2025_2901_s2_q38-stem.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2901_s2_q38"
+   }
+  },
+  {
+   "id": "TX18",
+   "name": "Adiabatic relations: final T, P, V or gamma",
+   "deciding_idea": "Use PV^gamma, TV^(gamma-1) or T^gamma P^(1-gamma) = constant (gamma from f) to get the final state, or the exponent to get gamma and identify the gas.",
+   "trap": "Using Boyle's law for a sudden change, or the wrong exponent (gamma vs gamma - 1).",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Thermodynamic processes",
+   "subtopic": "Adiabatic process of an ideal gas",
+   "variants": [
+    "level 1: sudden compression to V/8 or V/4: final P or T",
+    "level 1: density 32 times: pressure ratio; TV^x = const for rigid diatomic: x",
+    "level 1: fractional change dP/P = -gamma dV/V",
+    "level 2: volume x8 and T x1/4: gamma = 5/3, identify He",
+    "level 2: same start, isothermal vs adiabatic compression to V/8: ratio of final pressures",
+    "level 3: chain: isothermal doubling then adiabatic redoubling (or adiabatic then isobaric): final P or T"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 17,
+   "n_2019_26": 16,
+   "years": {
+    "2018": 1,
+    "2019": 1,
+    "2020": 3,
+    "2021": 1,
+    "2022": 4,
+    "2023": 2,
+    "2024": 1,
+    "2025": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 9.044,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-eHuZq3Bejv3eD1dq",
+    "jee-hostserver001-TlvR0hlvkD43IJNRYfvW6",
+    "jee-hostserver001-JFRS6Oi3mT4XfdvGVi7k9k2k5ldlbd5",
+    "jee-hostserver001-JPEYJc3DN0sgCEnH4djgy2xukev3hx9u",
+    "jee-hostserver001-xO2KAckBRKc7N6yJvsjgy2xukfl3wcwy",
+    "jee-hostserver001-ENeG2yFWa6drdsi2WH1kmlwacmy",
+    "jee-hostserver001-1l5693oxw",
+    "jee-hostserver001-1l6gmtw8s",
+    "jee-hostserver001-1l6p60sh7",
+    "jee-hostserver001-1lgozkn8g",
+    "jee-hostserver001-luy9cm2x",
+    "jee-hostserver001-m9dn10o7",
+    "jee-hostserver001-m9fnur4a",
+    "jee2025-jee_main_2025_2301_s1_q47",
+    "pyq-jm-2026-01-22-s1-q31",
+    "jee-hostserver001-1l6dy5qp6",
+    "jee-hostserver001-1lgxx0jl0"
+   ],
+   "bhokal_topic": "Thermodynamic processes",
+   "bhokal_subtopic": "Adiabatic process of an ideal gas",
+   "topic_source": "model",
+   "n_real_19_26": 16,
+   "real_levels": {
+    "easy": 11,
+    "medium": 5,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 16 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-m9dn10o7",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9dn10o7",
+    "medium": "pyq-jm-2026-01-22-s1-q31"
+   }
+  },
+  {
+   "id": "TX19",
+   "name": "Adiabatic work and dU: W = nR(T1 - T2)/(gamma - 1) = -dU",
+   "deciding_idea": "In an adiabatic process W = (P1V1 - P2V2)/(gamma - 1) = nCv(T1 - T2) = -dU, so find the final temperature or PV first, then the work.",
+   "trap": "Using nRT ln(V2/V1), or dropping the sign of dU in an expansion.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Thermodynamic processes",
+   "subtopic": "Adiabatic process of an ideal gas",
+   "variants": [
+    "level 1: adiabatic work depends only on the change in temperature",
+    "level 2: gas expanded adiabatically to double volume with gamma = 3/2: W in RT",
+    "level 2: 1 L of air at STP to 3 L, or 0.15 m^3 at 8 bar to 1 bar: W from P1V1 - P2V2",
+    "level 2: monoatomic gas expanded to 27V: dU = -(4/3)PV",
+    "level 2: identify the gas from W, n and dT of an adiabatic compression",
+    "level 4 (hard): isothermal work RT ln2 equals adiabatic work nCv(T1 - T2) over the same expansion: find the final temperature"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 10,
+    "what": "P-V cycle with P and V values when the adiabatic leg is part of a drawn cycle"
+   },
+   "n_all": 11,
+   "n_2019_26": 10,
+   "years": {
+    "2006": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 2,
+    "2025": 1,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 7.553,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-cQ7bgxuWcaSB1sYG",
+    "jee-hostserver001-vbAyya031H3KKQdbIm7k9k2k5dtnp2f",
+    "jee-hostserver001-LvGVRLRmXskV7IQLhp1kmkr66f2",
+    "jee-hostserver001-1l5w2lv8a",
+    "jee-hostserver001-1ldofz995",
+    "jee-hostserver001-luyit8ee",
+    "jee-hostserver001-lv2ersc0",
+    "jee-hostserver001-m6qmywrj",
+    "pyq-jm-2026-01-23-s2-q38",
+    "pyq-jm-2026-04-02-s1-q47",
+    "pyq-jm-2026-04-08-s2-phy-36"
+   ],
+   "bhokal_topic": "Thermodynamic processes",
+   "bhokal_subtopic": "Adiabatic process of an ideal gas",
+   "topic_source": "model",
+   "n_real_19_26": 10,
+   "real_levels": {
+    "easy": 2,
+    "medium": 7,
+    "hard": 1
+   },
+   "pic_share": 10,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 10 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-m6qmywrj",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6qmywrj",
+    "medium": "pyq-jm-2026-04-02-s1-q47",
+    "hard": "pyq-jm-2026-01-23-s2-q38"
+   }
+  },
+  {
+   "id": "TX21",
+   "name": "Carnot-type cycle: two adiabats between the same two isotherms",
+   "deciding_idea": "Two adiabats joining the same two isotherms have equal volume ratios (TV^(gamma-1) = const gives Va/Vd = Vb/Vc) and equal-and-opposite works nCv(T1 - T2), so the adiabatic works cancel round the cycle.",
+   "trap": "Inverting the volume ratios, or thinking the two adiabatic works add.",
+   "level": "3-4",
+   "shape": "graph",
+   "topic": "Thermodynamic processes",
+   "subtopic": "Adiabatic process of an ideal gas",
+   "variants": [
+    "level 3: ratio Va/Vd vs Vb/Vc for two adiabats cutting two isotherms",
+    "level 4 (hard): cycle ABCDA with isothermal AB, CD and adiabatic BC, DA: W_AD = W_BC, W_BC + W_DA = 0, compare isothermal works"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "two adiabats cutting two isotherms on a P-V diagram, points labelled"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.968,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-04-08-s1-phy-11",
+    "jee-hostserver001-1kryvqhj8"
+   ],
+   "bhokal_topic": "Thermodynamic processes",
+   "bhokal_subtopic": "Adiabatic process of an ideal gas",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1kryvqhj8",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/jee-hostserver001-1kryvqhj8-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-08-s1-phy-11",
+    "hard": "jee-hostserver001-1kryvqhj8"
+   }
+  },
+  {
+   "id": "TX22",
+   "name": "Free expansion into vacuum / burst",
+   "deciding_idea": "Sudden expansion with no heat and no work: irreversible adiabatic (no external work); for ideal gas dT=0",
+   "trap": "Calling it reversible isothermal",
+   "level": "1",
+   "shape": "statements",
+   "topic": "Thermodynamic processes",
+   "subtopic": "Free expansion and insulated containers",
+   "variants": [
+    "level 1: balloon of helium bursts: irreversible adiabatic expansion",
+    "level 1: free expansion into vacuum in an insulated vessel: Q = 0, W = 0, dU = 0, so T unchanged for an ideal gas"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-6z2uwDk0IqiA27WtDHjgy2xukf169bn6"
+   ],
+   "bhokal_topic": "Thermodynamic processes",
+   "bhokal_subtopic": "Free expansion and insulated containers",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-6z2uwDk0IqiA27WtDHjgy2xukf169bn6",
+   "anchor_level": "easy",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-6z2uwDk0IqiA27WtDHjgy2xukf169bn6"
+   }
+  },
+  {
+   "id": "TX23",
+   "name": "Isothermal vs adiabatic curves: slopes and graph shapes",
+   "deciding_idea": "On P-V the adiabatic slope -gamma P/V is steeper than the isothermal -P/V, and on P-T or V-T axes the isotherm is a vertical line while the adiabat is a curve.",
+   "trap": "Reversing which curve is steeper, or drawing the isotherm horizontal on P-T or V-T axes.",
+   "level": "2-4",
+   "shape": "graph",
+   "topic": "Thermodynamic processes",
+   "subtopic": "Isothermal versus adiabatic: comparing the two",
+   "variants": [
+    "level 2: assertion: with rising pressure the volume falls faster in which process",
+    "level 2: adiabatic bulk modulus gamma P vs isothermal P (ratio gamma)",
+    "level 4 (hard): pick the correct pair among P-V, P-T and V-T graphs labelled isothermal and adiabatic"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "P-V, P-T and V-T graphs with an isothermal and an adiabatic curve (only for the graph-picking form)"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-17-s2-q19",
+    "jee2025-jee_main_2025_2901_s2_q33"
+   ],
+   "bhokal_topic": "Thermodynamic processes",
+   "bhokal_subtopic": "Isothermal versus adiabatic: comparing the two",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2901_s2_q33",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/jee2025-jee_main_2025_2901_s2_q33.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2901_s2_q33",
+    "hard": "pyq-jm-2021-03-17-s2-q19"
+   }
+  },
+  {
+   "id": "TX24",
+   "name": "Polytropic work for PV^x = K",
+   "deciding_idea": "For PV^x = K the work is (P1V1 - P2V2)/(x - 1) = nR(T1 - T2)/(x - 1); a law like P = kV^m or V proportional to T^k is first rewritten as PV^x = K.",
+   "trap": "Using the adiabatic gamma or the ln formula, or the sign of x when P = kV^m (x = -m).",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Thermodynamic processes",
+   "subtopic": "Polytropic process PV^n = constant",
+   "variants": [
+    "level 3: PV^(3/2) = K, work from A to B",
+    "level 3: V proportional to T^(2/3) (x = -1/2): work for dT = 60 K is 40R",
+    "level 4 (hard): P = kV^3 (x = -3): work in nR when T goes 100 C to 300 C"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.968,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-St00Xw55JXUjgYKxKw1klrz73r5",
+    "jee-hostserver001-lsbl72nk"
+   ],
+   "bhokal_topic": "Thermodynamic processes",
+   "bhokal_subtopic": "Polytropic process PV^n = constant",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsbl72nk",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lsbl72nk",
+    "hard": "jee-hostserver001-St00Xw55JXUjgYKxKw1klrz73r5"
+   }
+  },
+  {
+   "id": "TX26",
+   "name": "Net work of a closed cycle = signed enclosed area",
+   "deciding_idea": "Round a closed cycle dU = 0, so net heat = net work = the area enclosed on the P-V diagram, positive clockwise and negative anticlockwise, with each axis in its own units.",
+   "trap": "Ignoring the direction (sign) of the loop, or using the same unit for both axes of an ellipse.",
+   "level": "1-4",
+   "shape": "graph",
+   "topic": "Cyclic processes",
+   "subtopic": "Cyclic process on a P-V diagram: net work and net heat",
+   "variants": [
+    "level 1: triangular or rectangular cycle ABC: work = area",
+    "level 2: circle or ellipse with different axis scales: heat = pi a b in J",
+    "level 4 (hard): one side is a curve given by an equation such as (V - 2)^2 = 4ap: integrate for the area and take the sign from the direction"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "circle/ellipse or closed shape on P-V"
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 1,
+    "2025": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 4.828,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-20-s1-phy-30",
+    "jee2025-jee_main_2025_2401_s2_q31",
+    "pyq-jm-2025-04-07-s1-phy-23",
+    "pyq-jm-2026-01-28-s2-q50",
+    "pyq-jm-2026-01-28-s1-q41"
+   ],
+   "bhokal_topic": "Cyclic processes",
+   "bhokal_subtopic": "Cyclic process on a P-V diagram: net work and net heat",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "jee2025-jee_main_2025_2401_s2_q31",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/jee2025-jee_main_2025_2401_s2_q31-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-28-s2-q50",
+    "medium": "jee2025-jee_main_2025_2401_s2_q31",
+    "hard": "pyq-jm-2026-01-28-s1-q41"
+   }
+  },
+  {
+   "id": "TX27",
+   "name": "Cycle of named legs: net work or heat leg by leg",
+   "deciding_idea": "Add the legs with their own formulas (isothermal nRT ln, isobaric P dV, isochoric zero work, adiabatic -dU); round the cycle dU = 0 so net Q = net W.",
+   "trap": "Dropping a leg, or the sign of work on a compression leg.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Cyclic processes",
+   "subtopic": "Cyclic process on a P-V diagram: net work and net heat",
+   "variants": [
+    "level 3: isothermal expansion to 2V (or 4V), isobaric compression back, isochoric return: net heat P0V0(2 ln2 - 0.75) type",
+    "level 4 (hard): isothermal expansion, isochoric cooling, adiabatic compression back: net work RT(ln2 - 1/(2(gamma - 1)))"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "P-V loop with the legs labelled by process"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s1-q09",
+    "pyq-jm-2021-02-24-s2-q05",
+    "jee-hostserver001-m9gxgbe1"
+   ],
+   "bhokal_topic": "Cyclic processes",
+   "bhokal_subtopic": "Cyclic process on a P-V diagram: net work and net heat",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 67,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-24-s1-q09",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/pyq-jm-2021-02-24-s1-q09-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-02-24-s1-q09",
+    "hard": "pyq-jm-2021-02-24-s2-q05"
+   }
+  },
+  {
+   "id": "TX28",
+   "name": "Second law statements and reversibility",
+   "deciding_idea": "Heat cannot flow by itself from cold to hot (Clausius) and no cycle turns heat fully into work (Kelvin); only slow, frictionless (quasi-static) processes are reversible.",
+   "trap": "Calling it conservation of energy, or calling a sudden or friction process reversible.",
+   "level": "1",
+   "shape": "single",
+   "topic": "Second law, heat engines and refrigerators",
+   "subtopic": "Second law statements and reversibility",
+   "variants": [
+    "level 1: name the law behind 'heat cannot by itself flow from cold to hot'",
+    "level 1: pick the reversible process from a list (quasi-static, no friction, no free expansion)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2003": 1
+   },
+   "last": 2003,
+   "importance": 0.006,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-DaO8lQ0ROBSNJEVc"
+   ],
+   "bhokal_topic": "Second law, heat engines and refrigerators",
+   "bhokal_subtopic": "Second law statements and reversibility",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-DaO8lQ0ROBSNJEVc",
+   "anchor_level": "easy",
+   "anchor_year": "2003",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-DaO8lQ0ROBSNJEVc"
+   }
+  },
+  {
+   "id": "TX29",
+   "name": "Efficiency of a general cycle: eta = W(net) / heat absorbed",
+   "deciding_idea": "Over one cycle W(net) = sum of all heats, and efficiency = W(net) divided by the heat absorbed only (the positive Q's).",
+   "trap": "Dividing by the net heat or by all heats, or counting rejected heat as input.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Second law, heat engines and refrigerators",
+   "subtopic": "Heat engine: work, heat and efficiency",
+   "variants": [
+    "level 2: heats 1915, -40, +125, -Q J in one cycle at 50% efficiency: find Q",
+    "level 3: monoatomic gas round a rectangle (P0, 2P0, V0, 2V0) described in words: heat absorbed on the two input legs, efficiency"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-02-s2-q08"
+   ],
+   "bhokal_topic": "Second law, heat engines and refrigerators",
+   "bhokal_subtopic": "Heat engine: work, heat and efficiency",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-02-s2-q08",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/pyq-jm-2020-09-02-s2-q08.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2020-09-02-s2-q08"
+   }
+  },
+  {
+   "id": "TX36",
+   "name": "Efficiency from a T-S diagram",
+   "deciding_idea": "On a temperature-entropy diagram heat is the area under the curve, so the efficiency is the enclosed area over the area under the heat-input leg.",
+   "trap": "Reading the T-S diagram as a P-V diagram.",
+   "level": "3",
+   "shape": "graph",
+   "topic": "Second law, heat engines and refrigerators",
+   "subtopic": "Heat engine: work, heat and efficiency",
+   "variants": [
+    "level 3: triangular T-S cycle of a reversible engine: efficiency"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "T-S diagram of the cycle"
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2005": 1
+   },
+   "last": 2005,
+   "importance": 0.009,
+   "asked_2019_26": false,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Entropy and T-S diagrams are not in the NTA JEE Main syllabus (NCERT gives no entropy); asked only in 2005.",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-H1YqT9KTqfN91dLZ"
+   ],
+   "bhokal_topic": "Second law, heat engines and refrigerators",
+   "bhokal_subtopic": "Heat engine: work, heat and efficiency",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "TX30",
+   "name": "Carnot efficiency: eta = 1 - T2/T1 = W/Q1 = 1 - Q2/Q1",
+   "deciding_idea": "For a Carnot (reversible) engine eta = 1 - T2/T1 in kelvin and also W/Q1 = 1 - Q2/Q1, so any one of W, Q1, Q2 or a reservoir temperature follows.",
+   "trap": "Using Celsius temperatures, or mixing kcal and J.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Second law, heat engines and refrigerators",
+   "subtopic": "Carnot engine efficiency: source and sink temperatures",
+   "variants": [
+    "level 1: efficiency between steam point and ice point",
+    "level 1: W per cycle given between 400 K and 800 K: heat from source",
+    "level 2: 5000 kcal from 727 C to 127 C: work in J",
+    "level 2: Q1 and Q2 given with the source at 227 C: sink temperature from Q2/Q1 = T2/T1",
+    "level 2: ratio of efficiencies for two pairs of temperatures"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 1,
+    "2022": 5,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 2.888,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-17-s1-q03",
+    "pyq-jm-2022-06-24-s2-phy-05",
+    "pyq-jm-2022-06-26-s1-phy-07",
+    "pyq-jm-2022-06-27-s1-phy-21",
+    "pyq-jm-2023-04-08-s2-q34",
+    "pyq-jm-2022-06-29-s1-phy-26",
+    "pyq-jm-2022-07-25-s2-phy-15"
+   ],
+   "bhokal_topic": "Second law, heat engines and refrigerators",
+   "bhokal_subtopic": "Carnot engine efficiency: source and sink temperatures",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 5,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2023-04-08-s2-q34",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/pyq-jm-2023-04-08-s2-q34.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2023-04-08-s2-q34",
+    "medium": "pyq-jm-2022-06-24-s2-phy-05"
+   }
+  },
+  {
+   "id": "TX34",
+   "name": "Carnot efficiency as the upper limit for a real engine",
+   "deciding_idea": "No engine between T1 and T2 can beat 1 - T2/T1, so a real engine's W/Q1 gives an inequality: a minimum source (or maximum sink) temperature, and claims above the Carnot value are false.",
+   "trap": "Using equality instead of the inequality, or saying a real engine can equal or beat Carnot.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Second law, heat engines and refrigerators",
+   "subtopic": "Carnot cycle: four stages and its properties",
+   "variants": [
+    "level 2: engine between boiling and freezing points: efficiency below 27% and below Carnot (statements)",
+    "level 2: takes 300 J, delivers 180 J, cold side 324 K: minimum hot-reservoir temperature",
+    "level 4 (hard): cold side 400 K, takes 300 J and rejects 240 J: least possible T1 (inequality, not equality)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.249,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-27-s2-q26",
+    "pyq-jm-2022-06-26-s2-phy-25",
+    "pyq-jm-2023-04-12-s1-q38"
+   ],
+   "bhokal_topic": "Second law, heat engines and refrigerators",
+   "bhokal_subtopic": "Carnot cycle: four stages and its properties",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2023-04-12-s1-q38",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/pyq-jm-2023-04-12-s1-q38.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-06-26-s2-phy-25",
+    "medium": "pyq-jm-2023-04-12-s1-q38",
+    "hard": "pyq-jm-2021-08-27-s2-q26"
+   }
+  },
+  {
+   "id": "TX32",
+   "name": "Changing source or sink temperature",
+   "deciding_idea": "Set eta1 = 1 - T2/T1 and the changed one; solve for the temperature (Kelvin differences equal Celsius differences)",
+   "trap": "Using Celsius or changing both temperatures",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Second law, heat engines and refrigerators",
+   "subtopic": "Carnot engine efficiency: source and sink temperatures",
+   "variants": [
+    "level 3: sink at 27 C, efficiency 25%: change of source temperature for 50%",
+    "level 4 (hard): efficiency 1/6 doubles when the sink drops 62 C: source temperature (a Celsius drop is the same kelvin drop)",
+    "level 4 (hard): 50% efficiency 'increases by 30%' when the sink drops 40 C: read the increase correctly, then solve"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 2,
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 1.475,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-25-s2-q25",
+    "pyq-jm-2021-07-25-s2-q09",
+    "pyq-jm-2022-06-24-s1-phy-17",
+    "pyq-jm-2022-07-28-s1-phy-07"
+   ],
+   "bhokal_topic": "Second law, heat engines and refrigerators",
+   "bhokal_subtopic": "Carnot engine efficiency: source and sink temperatures",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-07-28-s1-phy-07",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/pyq-jm-2022-07-28-s1-phy-07.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-24-s1-phy-17",
+    "hard": "pyq-jm-2022-07-28-s1-phy-07"
+   }
+  },
+  {
+   "id": "TX33",
+   "name": "Carnot engines in series or split in two",
+   "deciding_idea": "In series, same heat passes on: equal work gives T2=(T1+T3)/2 type; overall efficiency is not additive",
+   "trap": "Adding efficiencies of the two stages",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Second law, heat engines and refrigerators",
+   "subtopic": "Carnot engine efficiency: source and sink temperatures",
+   "variants": [
+    "level 3: two engines in series with equal work: T2 = (T1 + T3)/2",
+    "level 3: equal efficiencies in series: T2 = sqrt(T1 T3)",
+    "level 3: E1 473-373 K and E2 373-273 K vs E 473-273 K: eta is not eta1 + eta2",
+    "level 4 (hard): engine B takes only half of the heat rejected by A: relation for the middle temperature"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.537,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-09-s2-phy-01",
+    "pyq-jm-2021-07-27-s2-phy-14",
+    "jee-hostserver001-m6w9ob5c",
+    "jee2025-jee_main_2025_2801_s1_q31"
+   ],
+   "bhokal_topic": "Second law, heat engines and refrigerators",
+   "bhokal_subtopic": "Carnot engine efficiency: source and sink temperatures",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: level 3: two engines in series with equal work: T2 = (T1 + T3)/2; level 3: equal efficiencies in series: T2 = sqrt(T1 T3); level 3: E1 473-373 K and E2 373-273 K vs E 473-273 K: eta is not eta1 + eta2; level 4 (hard): engine B takes only half of the heat rejected by A: relation for the middle temperature",
+   "anchor": "jee-hostserver001-m6w9ob5c",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6w9ob5c",
+    "hard": "pyq-jm-2021-07-27-s2-phy-14"
+   }
+  },
+  {
+   "id": "TX35",
+   "name": "Refrigerator and heat pump: coefficient of performance",
+   "deciding_idea": "For a reversible refrigerator COP = Q2/W = T2/(T1 - T2), and the heat given to the hot side is Q2 + W.",
+   "trap": "Using the engine efficiency formula, or forgetting to add W to Q2.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Second law, heat engines and refrigerators",
+   "subtopic": "Refrigerator and heat pump: coefficient of performance",
+   "variants": [
+    "level 3: minimum work to freeze 100 g water at 0 C with surroundings at 27 C: heat released = mL + W",
+    "level 2: Carnot engine of efficiency eta run as a refrigerator: COP = (1 - eta)/eta, heat taken from the cold side for given W",
+    "level 2: heat pump COP = T1/(T1 - T2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-03-s2-phy-21"
+   ],
+   "bhokal_topic": "Second law, heat engines and refrigerators",
+   "bhokal_subtopic": "Refrigerator and heat pump: coefficient of performance",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-03-s2-phy-21",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/thermodynamics-physics/anchor_imgs/pyq-jm-2020-09-03-s2-phy-21.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2020-09-03-s2-phy-21"
+   }
+  },
+  {
+   "id": "TX38",
+   "name": "Irreversible expansion against a constant external pressure",
+   "deciding_idea": "When a gas expands suddenly against a constant outside pressure the work is P_ext x dV, not nRT ln(V2/V1), even if the start and end temperatures are equal.",
+   "trap": "Using the reversible isothermal formula nRT ln(V2/V1), or the sign of work done ON the gas.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Internal energy, work and the first law",
+   "subtopic": "Work done by a gas: area under the P-V curve",
+   "variants": [
+    "level 1: gas expands isothermally from 10^-3 to 10^-2 m^3 at 300 K against 10^5 Pa: work on the gas = -900 J",
+    "level 2: same expansion done reversibly vs against constant P_ext: compare the works"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "AIEEE/JEE Main: 'ideal gas expands isothermally from 10^-3 m^3 to 10^-2 m^3 at 300 K against a constant pressure of 10^5 N/m^2; work done on the gas' (answer -900 J); exact year unsure",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 115,
+  "real_mix": {
+   "easy": 52,
+   "medium": 37,
+   "hard": 10
+  },
+  "real_pic_share": 17,
+  "anchor_mix": {
+   "easy": 53,
+   "medium": 37,
+   "hard": 10
+  },
+  "n_anchors": 30,
+  "types_in_scope": 31,
+  "types_test_count_2": 8,
+  "questions_if_all_asked": 39,
+  "types_picture_yes": 6,
+  "types_picture_depends": 2
+ }
+}

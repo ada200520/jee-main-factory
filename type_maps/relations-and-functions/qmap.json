@@ -1,0 +1,842 @@
+{
+"Q001": {
+"id": "jee-hostserver001-bIuxRNjZnQV19sc9",
+"year": "2002",
+"skill": "Periodic functions: period of expressions and periodicity from conditions"
+},
+"Q002": {
+"id": "jee-hostserver001-rGh90lKpMIAeYj89",
+"year": "2002",
+"skill": "Periodic functions: period of expressions and periodicity from conditions"
+},
+"Q003": {
+"id": "jee-hostserver001-xkNnw5MPjtXPCYQ0",
+"year": "2002",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q004": {
+"id": "jee-hostserver001-8TmUW15AHe2hgz5a",
+"year": "2003",
+"skill": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations"
+},
+"Q005": {
+"id": "jee-hostserver001-TXeVoSP3SOStAzKB",
+"year": "2003",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q006": {
+"id": "jee-hostserver001-eDxALxbmMByHC8s7",
+"year": "2003",
+"skill": "Even and odd functions: testing, properties and decomposition"
+},
+"Q007": {
+"id": "jee-hostserver001-jKHkNWI2VphTKzW4",
+"year": "2003",
+"skill": "Domain of logarithmic and exponential functions, including nested logarithms"
+},
+"Q008": {
+"id": "jee-hostserver001-7lH4aEIStXIhkbBM",
+"year": "2004",
+"skill": "Even and odd functions: testing, properties and decomposition"
+},
+"Q009": {
+"id": "jee-hostserver001-htONhxhNRHk21CjA",
+"year": "2004",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q010": {
+"id": "jee-hostserver001-twJaTXmPzxEKgG6b",
+"year": "2004",
+"skill": "Meaning of a function and evaluating it at given values"
+},
+"Q011": {
+"id": "jee-hostserver001-yihWYw1MdWfWneMT",
+"year": "2004",
+"skill": "Range of trigonometric expressions"
+},
+"Q012": {
+"id": "jee-hostserver001-TmvD2W4ixwMufq70",
+"year": "2005",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q013": {
+"id": "jee-hostserver001-d90DFXOHvtSgLUje",
+"year": "2007",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q014": {
+"id": "jee-hostserver001-Jh1LdFJkemGj6fH0",
+"year": "2008",
+"skill": "Finding the inverse function and its values"
+},
+"Q015": {
+"id": "jee-hostserver001-PjsG1USbhMNW1Hsh",
+"year": "2009",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q016": {
+"id": "jee-hostserver001-IuZ2hfWBOzl3se7H",
+"year": "2011",
+"skill": "Domain of algebraic functions: roots, fractions and polynomial inequalities"
+},
+"Q017": {
+"id": "jee-hostserver001-l87cb3gu",
+"year": "2016",
+"skill": "Functional equations with f(x) and f of a related argument: elimination"
+},
+"Q018": {
+"id": "jee-hostserver001-q6wg32x7mKUhAZRYfi7cS",
+"year": "2016",
+"skill": "Repeated compositions and fixed points"
+},
+"Q019": {
+"id": "jee-hostserver001-2v2CovVtbLHzzXns",
+"year": "2017",
+"skill": "Determining a function of assumed form from given conditions"
+},
+"Q020": {
+"id": "jee-hostserver001-KGE8ikCoX9SUExIo",
+"year": "2017",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q021": {
+"id": "jee-hostserver001-g5GINXf1pcMuUqCs3v0PL",
+"year": "2017",
+"skill": "Composite functions: evaluating fog and gof"
+},
+"Q022": {
+"id": "jee-hostserver001-igQxD7UV54aBTe7EncVNQ",
+"year": "2017",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q023": {
+"id": "jee-hostserver001-NmOxptYb4egNVmQdBRShM",
+"year": "2018",
+"skill": "Finding the inverse function and its values"
+},
+"Q024": {
+"id": "jee-hostserver001-7Gxl5AoOoGNHBVk7crwGB",
+"year": "2019",
+"skill": "Even and odd functions: testing, properties and decomposition"
+},
+"Q025": {
+"id": "jee-hostserver001-7T8qHanHgmWJe870g3Bhs",
+"year": "2019",
+"skill": "Meaning of a function and evaluating it at given values"
+},
+"Q026": {
+"id": "jee-hostserver001-9RGTj3z7ViLdFImDSD3rsa0w2w9jwxrfvb9",
+"year": "2019",
+"skill": "Image and preimage of a set under a function"
+},
+"Q027": {
+"id": "jee-hostserver001-ZRBU7jlXwR6K9rsXplsf6",
+"year": "2019",
+"skill": "Composite functions: evaluating fog and gof"
+},
+"Q028": {
+"id": "jee-hostserver001-dfuBeaBmWfo5qPrwGI18hoxe66ijvwpyj7h",
+"year": "2019",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q029": {
+"id": "jee-hostserver001-i3Uk81JW5dW81psdZCrdJ",
+"year": "2019",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q030": {
+"id": "jee-hostserver001-l6ARTWKmS9no4QtJ6Q3rsa0w2w9jx5c382k",
+"year": "2019",
+"skill": "Composite functions: evaluating fog and gof"
+},
+"Q031": {
+"id": "jee-hostserver001-vZDInSndsBCwo3mCTX18hoxe66ijvwp4erx",
+"year": "2019",
+"skill": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations"
+},
+"Q032": {
+"id": "jee-hostserver001-yAWIEwUDWnjs2sVq2ejMn",
+"year": "2019",
+"skill": "Meaning of a function and evaluating it at given values"
+},
+"Q033": {
+"id": "jee-hostserver001-CRBJuTU7aMZV61IoHjjgy2xukg390lo1",
+"year": "2020",
+"skill": "Repeated compositions and fixed points"
+},
+"Q034": {
+"id": "jee-hostserver001-S9ViRTELMsFpCdXCyu7k9k2k5gzd75n",
+"year": "2020",
+"skill": "Finding the inverse function and its values"
+},
+"Q035": {
+"id": "jee-hostserver001-kmmWFv4B3ZGx0zoZFq7k9k2k5khqkpe",
+"year": "2020",
+"skill": "Meaning of a function and evaluating it at given values"
+},
+"Q036": {
+"id": "jee-hostserver001-mH9qMoWcAAQdKfLocU7k9k2k5e36adj",
+"year": "2020",
+"skill": "Composite functions: evaluating fog and gof"
+},
+"Q037": {
+"id": "jee-hostserver001-oOLSAdvLWP0U3MIENGjgy2xukez67a9z",
+"year": "2020",
+"skill": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations"
+},
+"Q038": {
+"id": "jee-hostserver001-uCRfvNgdGc6yDuxSnqjgy2xukfqfns2t",
+"year": "2020",
+"skill": "Counting functions between finite sets"
+},
+"Q039": {
+"id": "pyq-jm-2020-09-06-s1-q58",
+"year": "2020",
+"skill": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations"
+},
+"Q040": {
+"id": "pyq-jm-2020-09-06-s2-q73",
+"year": "2020",
+"skill": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations"
+},
+"Q041": {
+"id": "jee-hostserver001-1krrqrepo",
+"year": "2021",
+"skill": "Composite functions: evaluating fog and gof"
+},
+"Q042": {
+"id": "jee-hostserver001-1krvzt6at",
+"year": "2021",
+"skill": "Repeated compositions and fixed points"
+},
+"Q043": {
+"id": "jee-hostserver001-1krxhvhxq",
+"year": "2021",
+"skill": "Functional equations solved by substituting special values"
+},
+"Q044": {
+"id": "jee-hostserver001-1krzn2o7b",
+"year": "2021",
+"skill": "Invertibility: bijection test and one-one or onto behaviour of compositions"
+},
+"Q045": {
+"id": "jee-hostserver001-1ktk52hwc",
+"year": "2021",
+"skill": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations"
+},
+"Q046": {
+"id": "jee-hostserver001-1kto99h4t",
+"year": "2021",
+"skill": "Range of exponential, logarithmic and inverse trigonometric functions"
+},
+"Q047": {
+"id": "jee-hostserver001-3KiVygqDw488GbnoRq1kmjaxjig",
+"year": "2021",
+"skill": "Finding the inverse function and its values"
+},
+"Q048": {
+"id": "jee-hostserver001-CctLvYFl1Ev2YXQG8W1klrexqta",
+"year": "2021",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q049": {
+"id": "jee-hostserver001-G6M026PNBglYe91OIP1klt7gk5q",
+"year": "2021",
+"skill": "Counting functions between finite sets"
+},
+"Q050": {
+"id": "jee-hostserver001-LQM2NmZMuUOeUUPSBE1kmm3nlbt",
+"year": "2021",
+"skill": "Finding the inverse function and its values"
+},
+"Q051": {
+"id": "jee-hostserver001-TBP1H0CdJEYh9UShXc1klt7f0ou",
+"year": "2021",
+"skill": "Functional equations solved by substituting special values"
+},
+"Q052": {
+"id": "jee-hostserver001-gQxMfOaeoMVTTKD7A61kmlivagb",
+"year": "2021",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q053": {
+"id": "jee-hostserver001-k8qq4kBTBPpAjRvtRg1klrmmoe0",
+"year": "2021",
+"skill": "Functional equations with f(x) and f of a related argument: elimination"
+},
+"Q054": {
+"id": "jee-hostserver001-ogppq1ohbkBSL5dMSx1kluwzw9x",
+"year": "2021",
+"skill": "Counting functions between finite sets"
+},
+"Q055": {
+"id": "jee-hostserver001-pDG9X0KeEGgr6xvj4v1kmlj1fg6",
+"year": "2021",
+"skill": "Algebra of functions: f+g, f-g, fg, f/g and their common domain"
+},
+"Q056": {
+"id": "jee-hostserver001-tXk6WTp3s2gOZF5efd1kls4q62e",
+"year": "2021",
+"skill": "Invertibility: bijection test and one-one or onto behaviour of compositions"
+},
+"Q057": {
+"id": "pyq-jm-2021-02-26-s2-mat-17",
+"year": "2021",
+"skill": "Domain and range of a composite function"
+},
+"Q058": {
+"id": "pyq-jm-2021-03-18-s1-q82",
+"year": "2021",
+"skill": "Functional equations solved by substituting special values"
+},
+"Q059": {
+"id": "pyq-jm-2021-07-20-s1-mat-12",
+"year": "2021",
+"skill": "Domain of algebraic functions: roots, fractions and polynomial inequalities"
+},
+"Q060": {
+"id": "pyq-jm-2021-07-22-s2-q61",
+"year": "2021",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q061": {
+"id": "pyq-jm-2021-07-22-s2-q81",
+"year": "2021",
+"skill": "Counting functions between finite sets"
+},
+"Q062": {
+"id": "pyq-jm-2021-07-27-s1-mat-04",
+"year": "2021",
+"skill": "Counting functions between finite sets"
+},
+"Q063": {
+"id": "pyq-jm-2021-08-26-s2-q61",
+"year": "2021",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q064": {
+"id": "pyq-jm-2021-09-01-s2-q84",
+"year": "2021",
+"skill": "Determining a function of assumed form from given conditions"
+},
+"Q065": {
+"id": "jee-hostserver001-1l546a0kk",
+"year": "2022",
+"skill": "Determining a function of assumed form from given conditions"
+},
+"Q066": {
+"id": "jee-hostserver001-1l54ug8v8",
+"year": "2022",
+"skill": "Determining a function of assumed form from given conditions"
+},
+"Q067": {
+"id": "jee-hostserver001-1l56640do",
+"year": "2022",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q068": {
+"id": "jee-hostserver001-1l57ovytd",
+"year": "2022",
+"skill": "Meaning of a function and evaluating it at given values"
+},
+"Q069": {
+"id": "jee-hostserver001-1l587b7lt",
+"year": "2022",
+"skill": "Repeated compositions and fixed points"
+},
+"Q070": {
+"id": "jee-hostserver001-1l58ex9ng",
+"year": "2022",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q071": {
+"id": "jee-hostserver001-1l5ahps1l",
+"year": "2022",
+"skill": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations"
+},
+"Q072": {
+"id": "jee-hostserver001-1l5ajukpk",
+"year": "2022",
+"skill": "Repeated compositions and fixed points"
+},
+"Q073": {
+"id": "jee-hostserver001-1l6dusstk",
+"year": "2022",
+"skill": "Counting functions between finite sets"
+},
+"Q074": {
+"id": "jee-hostserver001-1l6f0troy",
+"year": "2022",
+"skill": "Counting functions between finite sets"
+},
+"Q075": {
+"id": "jee-hostserver001-1l6f37b3x",
+"year": "2022",
+"skill": "Repeated compositions and fixed points"
+},
+"Q076": {
+"id": "jee-hostserver001-1l6jb0fby",
+"year": "2022",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q077": {
+"id": "jee-hostserver001-1l6jeicx4",
+"year": "2022",
+"skill": "Meaning of a function and evaluating it at given values"
+},
+"Q078": {
+"id": "jee-hostserver001-1l6klddyv",
+"year": "2022",
+"skill": "Counting functions between finite sets"
+},
+"Q079": {
+"id": "jee-hostserver001-1l6m66fbv",
+"year": "2022",
+"skill": "Even and odd functions: testing, properties and decomposition"
+},
+"Q080": {
+"id": "jee-hostserver001-1l6m6qe90",
+"year": "2022",
+"skill": "Determining a function of assumed form from given conditions"
+},
+"Q081": {
+"id": "jee-hostserver001-1l6nld95e",
+"year": "2022",
+"skill": "Determining a function of assumed form from given conditions"
+},
+"Q082": {
+"id": "pyq-jm-2022-06-24-s1-mat-21",
+"year": "2022",
+"skill": "Counting functions between finite sets"
+},
+"Q083": {
+"id": "pyq-jm-2022-06-24-s2-mat-01",
+"year": "2022",
+"skill": "Binary operations: closure, commutativity, associativity, identity and inverse"
+},
+"Q084": {
+"id": "pyq-jm-2022-06-28-s2-mat-29",
+"year": "2022",
+"skill": "Counting functions between finite sets"
+},
+"Q085": {
+"id": "pyq-jm-2022-06-29-s1-mat-15",
+"year": "2022",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q086": {
+"id": "jee-hostserver001-1ldo6xo14",
+"year": "2023",
+"skill": "Functional equations with f(x) and f of a related argument: elimination"
+},
+"Q087": {
+"id": "jee-hostserver001-1ldprz63h",
+"year": "2023",
+"skill": "Range of functions with modulus, greatest integer or fractional part"
+},
+"Q088": {
+"id": "jee-hostserver001-1ldr7zkxa",
+"year": "2023",
+"skill": "Counting functions between finite sets"
+},
+"Q089": {
+"id": "jee-hostserver001-1ldsf1d3h",
+"year": "2023",
+"skill": "Determining a function of assumed form from given conditions"
+},
+"Q090": {
+"id": "jee-hostserver001-1ldsvexaq",
+"year": "2023",
+"skill": "Domain of logarithmic and exponential functions, including nested logarithms"
+},
+"Q091": {
+"id": "jee-hostserver001-1ldswo1xf",
+"year": "2023",
+"skill": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations"
+},
+"Q092": {
+"id": "jee-hostserver001-1ldu4e543",
+"year": "2023",
+"skill": "Counting functions between finite sets"
+},
+"Q093": {
+"id": "jee-hostserver001-1ldu5gt5g",
+"year": "2023",
+"skill": "Range of exponential, logarithmic and inverse trigonometric functions"
+},
+"Q094": {
+"id": "jee-hostserver001-1ldu5xulj",
+"year": "2023",
+"skill": "Determining a function of assumed form from given conditions"
+},
+"Q095": {
+"id": "jee-hostserver001-1ldv2y8dq",
+"year": "2023",
+"skill": "Finding the inverse function and its values"
+},
+"Q096": {
+"id": "jee-hostserver001-1ldwvz91z",
+"year": "2023",
+"skill": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations"
+},
+"Q097": {
+"id": "jee-hostserver001-1ldwwwfha",
+"year": "2023",
+"skill": "Meaning of a function and evaluating it at given values"
+},
+"Q098": {
+"id": "jee-hostserver001-1lgoxs5ux",
+"year": "2023",
+"skill": "Range of exponential, logarithmic and inverse trigonometric functions"
+},
+"Q099": {
+"id": "jee-hostserver001-1lgpyd2rn",
+"year": "2023",
+"skill": "Composite functions: evaluating fog and gof"
+},
+"Q100": {
+"id": "jee-hostserver001-1lgsw05gr",
+"year": "2023",
+"skill": "Domain of algebraic functions: roots, fractions and polynomial inequalities"
+},
+"Q101": {
+"id": "jee-hostserver001-1lgsw4p1x",
+"year": "2023",
+"skill": "Counting functions between finite sets"
+},
+"Q102": {
+"id": "jee-hostserver001-1lgxszp3h",
+"year": "2023",
+"skill": "Repeated compositions and fixed points"
+},
+"Q103": {
+"id": "jee-hostserver001-1lgyoqd24",
+"year": "2023",
+"skill": "Counting functions between finite sets"
+},
+"Q104": {
+"id": "jee-hostserver001-1lgyq24t0",
+"year": "2023",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q105": {
+"id": "jee-hostserver001-1lh2ylef4",
+"year": "2023",
+"skill": "Range of functions with modulus, greatest integer or fractional part"
+},
+"Q106": {
+"id": "jee-hostserver001-ldo7i3kx",
+"year": "2023",
+"skill": "Range of quadratic and rational functions"
+},
+"Q107": {
+"id": "jee-hostserver001-ldo9i6yu",
+"year": "2023",
+"skill": "Range of functions with modulus, greatest integer or fractional part"
+},
+"Q108": {
+"id": "jee-hostserver001-ldqy1wog",
+"year": "2023",
+"skill": "Greatest and least values of a function by bounds and AM-GM"
+},
+"Q109": {
+"id": "jee-hostserver001-ldqyb0zm",
+"year": "2023",
+"skill": "Counting functions between finite sets"
+},
+"Q110": {
+"id": "jee-hostserver001-1lsg4mhuk",
+"year": "2024",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q111": {
+"id": "jee-hostserver001-1lsgb11sw",
+"year": "2024",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q112": {
+"id": "jee-hostserver001-1lsgcodrp",
+"year": "2024",
+"skill": "Counting functions between finite sets"
+},
+"Q113": {
+"id": "jee-hostserver001-jaoe38c1lscna9if",
+"year": "2024",
+"skill": "Domain and range of a composite function"
+},
+"Q114": {
+"id": "jee-hostserver001-jaoe38c1lse52f1r",
+"year": "2024",
+"skill": "Repeated compositions and fixed points"
+},
+"Q115": {
+"id": "jee-hostserver001-jaoe38c1lseypzri",
+"year": "2024",
+"skill": "Domain and range of a composite function"
+},
+"Q116": {
+"id": "jee-hostserver001-lsam05oo",
+"year": "2024",
+"skill": "Domain of algebraic functions: roots, fractions and polynomial inequalities"
+},
+"Q117": {
+"id": "jee-hostserver001-lsaoplpj",
+"year": "2024",
+"skill": "Composite functions: evaluating fog and gof"
+},
+"Q118": {
+"id": "jee-hostserver001-lsbl9xjw",
+"year": "2024",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q119": {
+"id": "jee-hostserver001-luxwcbm5",
+"year": "2024",
+"skill": "Range of trigonometric expressions"
+},
+"Q120": {
+"id": "jee-hostserver001-luxwdqq9",
+"year": "2024",
+"skill": "Counting functions between finite sets"
+},
+"Q121": {
+"id": "jee-hostserver001-luy6z50x",
+"year": "2024",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q122": {
+"id": "jee-hostserver001-luy9clgk",
+"year": "2024",
+"skill": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations"
+},
+"Q123": {
+"id": "jee-hostserver001-lv2erz8l",
+"year": "2024",
+"skill": "Repeated compositions and fixed points"
+},
+"Q124": {
+"id": "jee-hostserver001-lv3ve421",
+"year": "2024",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q125": {
+"id": "jee-hostserver001-lv5gt1wc",
+"year": "2024",
+"skill": "Range of trigonometric expressions"
+},
+"Q126": {
+"id": "jee-hostserver001-lv7v47tt",
+"year": "2024",
+"skill": "Fractional part function: values, properties and equations"
+},
+"Q127": {
+"id": "jee-hostserver001-lv7v4o17",
+"year": "2024",
+"skill": "Counting functions between finite sets"
+},
+"Q128": {
+"id": "jee-hostserver001-lv9s1zso",
+"year": "2024",
+"skill": "Composite functions: evaluating fog and gof"
+},
+"Q129": {
+"id": "jee-hostserver001-lvb29471",
+"year": "2024",
+"skill": "Greatest and least values of a function by bounds and AM-GM"
+},
+"Q130": {
+"id": "jee-hostserver001-lvb294cr",
+"year": "2024",
+"skill": "Range of trigonometric expressions"
+},
+"Q131": {
+"id": "jee-hostserver001-lvc57nwe",
+"year": "2024",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q132": {
+"id": "jee-hostserver001-m6qhb2ff",
+"year": "2025",
+"skill": "Domain of logarithmic and exponential functions, including nested logarithms"
+},
+"Q133": {
+"id": "jee-hostserver001-m6srmy6o",
+"year": "2025",
+"skill": "Domain and range of a composite function"
+},
+"Q134": {
+"id": "jee-hostserver001-m6ulvpm1",
+"year": "2025",
+"skill": "Meaning of a function and evaluating it at given values"
+},
+"Q135": {
+"id": "jee-hostserver001-m6v43dd6",
+"year": "2025",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q136": {
+"id": "jee-hostserver001-m6w9o4oy",
+"year": "2025",
+"skill": "Meaning of a function and evaluating it at given values"
+},
+"Q137": {
+"id": "jee-hostserver001-m6w9ob7s",
+"year": "2025",
+"skill": "Determining a function of assumed form from given conditions"
+},
+"Q138": {
+"id": "jee-hostserver001-m9dmz9ah",
+"year": "2025",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q139": {
+"id": "jee-hostserver001-m9dp7bmn",
+"year": "2025",
+"skill": "Range of quadratic and rational functions"
+},
+"Q140": {
+"id": "jee-hostserver001-m9e5j1ha",
+"year": "2025",
+"skill": "Domain of algebraic functions: roots, fractions and polynomial inequalities"
+},
+"Q141": {
+"id": "jee-hostserver001-m9fnuqfr",
+"year": "2025",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q142": {
+"id": "jee-hostserver001-m9fnuscl",
+"year": "2025",
+"skill": "Domain of logarithmic and exponential functions, including nested logarithms"
+},
+"Q143": {
+"id": "jee-hostserver001-m9ghxlwp",
+"year": "2025",
+"skill": "Domain and range of a composite function"
+},
+"Q144": {
+"id": "jee-hostserver001-m9gxgbnp",
+"year": "2025",
+"skill": "Functional equations with f(x) and f of a related argument: elimination"
+},
+"Q145": {
+"id": "jee-hostserver001-m9gxgcq5",
+"year": "2025",
+"skill": "Domain of logarithmic and exponential functions, including nested logarithms"
+},
+"Q146": {
+"id": "jee2025-jee_main_2025_2201_s1_q12",
+"year": "2025",
+"skill": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations"
+},
+"Q147": {
+"id": "jee2025-jee_main_2025_2201_s2_q06",
+"year": "2025",
+"skill": "Counting functions between finite sets"
+},
+"Q148": {
+"id": "jee2025-jee_main_2025_2401_s1_q04",
+"year": "2025",
+"skill": "Functional equations with f(x) and f of a related argument: elimination"
+},
+"Q149": {
+"id": "jee2025-jee_main_2025_2401_s2_q24",
+"year": "2025",
+"skill": "Counting functions between finite sets"
+},
+"Q150": {
+"id": "jee2025-jee_main_2025_2801_s1_q16",
+"year": "2025",
+"skill": "Functional equations solved by substituting special values"
+},
+"Q151": {
+"id": "jee2025-jee_main_2025_2801_s2_q16",
+"year": "2025",
+"skill": "Onto, into and many-one functions: classifying and finding the co-domain"
+},
+"Q152": {
+"id": "jee2025-jee_main_2025_2801_s2_q20",
+"year": "2025",
+"skill": "Determining a function of assumed form from given conditions"
+},
+"Q153": {
+"id": "jee2025-jee_main_2025_2901_s1_q01",
+"year": "2025",
+"skill": "Reflexive, symmetric, transitive and equivalence relations"
+},
+"Q154": {
+"id": "pyq-jm-2026-01-21-s1-q08",
+"year": "2026",
+"skill": "Counting functions between finite sets"
+},
+"Q155": {
+"id": "pyq-jm-2026-01-22-s1-q06",
+"year": "2026",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q156": {
+"id": "pyq-jm-2026-01-22-s2-q18",
+"year": "2026",
+"skill": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations"
+},
+"Q157": {
+"id": "pyq-jm-2026-01-23-s2-q17",
+"year": "2026",
+"skill": "Counting functions between finite sets"
+},
+"Q158": {
+"id": "pyq-jm-2026-01-24-s1-q19",
+"year": "2026",
+"skill": "Domain of logarithmic and exponential functions, including nested logarithms"
+},
+"Q159": {
+"id": "pyq-jm-2026-01-24-s2-q12",
+"year": "2026",
+"skill": "Functional equations with f(x) and f of a related argument: elimination"
+},
+"Q160": {
+"id": "pyq-jm-2026-01-28-s2-q09",
+"year": "2026",
+"skill": "One-one (injective) functions: testing and conditions"
+},
+"Q161": {
+"id": "pyq-jm-2026-01-28-s2-q20",
+"year": "2026",
+"skill": "Range of trigonometric expressions"
+},
+"Q162": {
+"id": "pyq-jm-2026-04-02-s1-q21",
+"year": "2026",
+"skill": "Domain of logarithmic and exponential functions, including nested logarithms"
+},
+"Q163": {
+"id": "pyq-jm-2026-04-04-s1-q01",
+"year": "2026",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+},
+"Q164": {
+"id": "pyq-jm-2026-04-04-s1-q04",
+"year": "2026",
+"skill": "Counting functions between finite sets"
+},
+"Q165": {
+"id": "pyq-jm-2026-04-04-s2-q01",
+"year": "2026",
+"skill": "Finding the inverse function and its values"
+},
+"Q166": {
+"id": "pyq-jm-2026-04-04-s2-q16",
+"year": "2026",
+"skill": "Functional equations solved by substituting special values"
+},
+"Q167": {
+"id": "pyq-jm-2026-04-05-s1-q21",
+"year": "2026",
+"skill": "Counting functions between finite sets"
+},
+"Q168": {
+"id": "pyq-jm-2026-04-06-s1-q01",
+"year": "2026",
+"skill": "Domain of trigonometric and inverse trigonometric functions"
+}
+}

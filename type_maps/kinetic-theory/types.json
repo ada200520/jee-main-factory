@@ -1,0 +1,2247 @@
+{
+ "chapter": "Kinetic Theory",
+ "subject": "Physics",
+ "slug": "kinetic-theory",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Splits: KT02 (two-state ratio vs process-law expansion coefficient), KT04 (open vessel/balloon vs connected vessels with mole conservation vs dissociation), KT28 (vdW dimensions vs real-gas deviation, out of syllabus). Merges: KT14 into KT15, KT23 into KT24 (same idea, other inputs), KT21 into KT20 (combo). Q031/Q044 moved to KT07 (pressure from KE per molecule). Drafter misplaced 2026 Q141, Q147, Q148: fixed; Q140 (de Broglie) placed in KT10 as its hard form. Added KT37 wall-impact pressure, KT38 discrete rms/mean speed, KT39 compression work (syllabus line), KT40 entropy Q065 (out of scope). Unsure: v_avg/v_p (KT11) not named in the NTA syllabus but asked to 2023; KT28 is really units and dimensions; KT37 year from memory. Teacher: check KT39 overlap with the thermodynamics map.",
+ "held_out_fit": "10/11 = 91%",
+ "n_types": 37,
+ "n_questions_placed": 148,
+ "warnings": [],
+ "types": [
+  {
+   "id": "KT01",
+   "name": "Ideal gas equation: moles, molecules, density or volume from PV = nRT = NkT",
+   "deciding_idea": "Pick the right form (PV = nRT with R, PV = NkT with k, rho = PM/RT), convert every unit to SI and kelvin, then solve for molecules, moles, temperature, density or vessel volume.",
+   "trap": "Using R with a molecule count (or k with moles), leaving cm3, litre, cmHg or atm unconverted, or keeping Celsius.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Ideal gas equation and gas laws",
+   "subtopic": "Ideal gas equation PV = nRT = NkT: moles, molecules and density",
+   "variants": [
+    "temperature from molecules per m3 and pressure (Q113)",
+    "volume of a vessel holding given masses of two gases at STP (Q072)",
+    "density of a gas at a new P and T (rho proportional to P/T)",
+    "molecules in a litre at given P and T (Avogadro / Loschmidt number)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.05,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l54v5c4q",
+    "jee-hostserver001-jaoe38c1lsfls6eq"
+   ],
+   "bhokal_topic": "Ideal gas equation and gas laws",
+   "bhokal_subtopic": "Ideal gas equation PV = nRT = NkT: moles, molecules and density",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsfls6eq",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsfls6eq"
+   }
+  },
+  {
+   "id": "KT02",
+   "name": "Fixed-mass gas law between two states (P1V1/T1 = P2V2/T2)",
+   "deciding_idea": "For a fixed mass PV/T is constant: hold the stated variable constant and ratio the two states in kelvin; a small % rise at constant V gives dP/P = dT/T.",
+   "trap": "Celsius in the ratio, or reading 'pressure rises 0.4% per 1 C' as 250 C instead of 250 K.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Ideal gas equation and gas laws",
+   "subtopic": "Boyle's, Charles's and Gay-Lussac's laws and P-V-T graphs of a fixed mass",
+   "variants": [
+    "closed vessel: pressure rises 0.4% per 1 C, find initial T (Q078, Q129)",
+    "fixed volume at 27 C: temperature to double the pressure, in C (Q134)",
+    "compressed 60 to 20 cm3 while T rises 27 to 77 C: final pressure (Q139, 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.66,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l59q74cs",
+    "jee-hostserver001-m9gxge0e",
+    "jee2025-jee_main_2025_2901_s1_q46",
+    "pyq-jm-2026-01-22-s2-q50"
+   ],
+   "bhokal_topic": "Ideal gas equation and gas laws",
+   "bhokal_subtopic": "Boyle's, Charles's and Gay-Lussac's laws and P-V-T graphs of a fixed mass",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s2-q50",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/kinetic-theory/anchor_imgs/pyq-jm-2026-01-22-s2-q50.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-22-s2-q50",
+    "medium": "jee-hostserver001-1l59q74cs"
+   }
+  },
+  {
+   "id": "KT35",
+   "name": "Volume change along a given process: expansion coefficient and equal small changes",
+   "deciding_idea": "Combine the process law with PV = nRT to write V as a power of T (or P), then differentiate: beta = (1/V) dV/dT (1/T at constant P, 4/T for PT^3 = const); dV is V dP/P at constant T and V dT/T at constant P.",
+   "trap": "Taking beta = 1/T for every process, or losing the power when P is eliminated.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Ideal gas equation and gas laws",
+   "subtopic": "Boyle's, Charles's and Gay-Lussac's laws and P-V-T graphs of a fixed mass",
+   "variants": [
+    "PT^3 = constant: coefficient of volume expansion 4/T (Q145, 2026)",
+    "same |dV| from extra pressure dP at constant T and from cooling dT at constant P: dT = T dP/P (Q029)",
+    "PV^2 = constant or P proportional to T^2: beta"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1R1dDAQKz8jgrDcPs8jgy2xukfaybjcx",
+    "pyq-jm-2026-04-05-s2-q34"
+   ],
+   "bhokal_topic": "Ideal gas equation and gas laws",
+   "bhokal_subtopic": "Boyle's, Charles's and Gay-Lussac's laws and P-V-T graphs of a fixed mass",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-05-s2-q34",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/kinetic-theory/anchor_imgs/pyq-jm-2026-04-05-s2-q34.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-05-s2-q34"
+   }
+  },
+  {
+   "id": "KT03",
+   "name": "Read the gas law from a P-V, V-T or P-T graph of a fixed mass",
+   "deciding_idea": "Read which variable is constant from the graph shape (PV=const hyperbola, P-T line through origin, isobars slope vs pressure).",
+   "trap": "Comparing the slopes of two isobars or isochores the wrong way round (steeper V-T line = lower pressure).",
+   "level": "1-2",
+   "shape": "graph",
+   "topic": "Ideal gas equation and gas laws",
+   "subtopic": "Boyle's, Charles's and Gay-Lussac's laws and P-V-T graphs of a fixed mass",
+   "variants": [
+    "graphs of P-V-T for an ideal gas: pick the correct set (Q066)",
+    "two isobars P1, P2 on a V-T graph: which pressure is larger (Q090)",
+    "density against T at constant P, or PV against P at constant T"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "P-V, V-T or P-T graph(s) of a fixed mass, often two lines (isobars or isochores) to compare, or graph options"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-20-s2-phy-20",
+    "pyq-jm-2022-06-27-s2-phy-07"
+   ],
+   "bhokal_topic": "Ideal gas equation and gas laws",
+   "bhokal_subtopic": "Boyle's, Charles's and Gay-Lussac's laws and P-V-T graphs of a fixed mass",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-27-s2-phy-07",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/kinetic-theory/anchor_imgs/pyq-jm-2022-06-27-s2-phy-07-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-06-27-s2-phy-07"
+   }
+  },
+  {
+   "id": "KT04",
+   "name": "Open vessel or balloon: amount of gas changes with T and P",
+   "deciding_idea": "With the vessel open (P fixed) or the volume fixed, n = PV/RT at each state, so the number of molecules, or the mass of air displaced, varies as P/T.",
+   "trap": "Treating the gas as a fixed mass, the sign of N_f - N_i (molecules leave on heating), or Celsius left in P/T.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Ideal gas equation and gas laws",
+   "subtopic": "Variable amount of gas: gas added, leaked, pumped out or shared between vessels",
+   "variants": [
+    "open room heated 17 to 27 C at 1 atm: N_f - N_i (Q012)",
+    "hard form: balloon of fixed volume rises to 45 cmHg and -7 C, load proportional to air density P/T (Q047)",
+    "gas leaks or is pumped out of a cylinder: fraction of mass left from P and T"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2017": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.462,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-DCoTCCZ9knY62yBW",
+    "jee-hostserver001-1ktdyy2yp"
+   ],
+   "bhokal_topic": "Ideal gas equation and gas laws",
+   "bhokal_subtopic": "Ideal gas equation PV = nRT = NkT: moles, molecules and density",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktdyy2yp",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ktdyy2yp"
+   }
+  },
+  {
+   "id": "KT33",
+   "name": "Connected vessels or mixed samples: total moles conserved",
+   "deciding_idea": "When gas can flow between vessels, or two samples are combined, moles are conserved: sum(P_i V_i / T_i) before = P x sum(V_j / T_j) after, which gives the common pressure or the final temperature.",
+   "trap": "Averaging pressures or temperatures, or using energy conservation (right only for an insulated mix) when the vessel temperatures are held fixed.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Ideal gas equation and gas laws",
+   "subtopic": "Variable amount of gas: gas added, leaked, pumped out or shared between vessels",
+   "variants": [
+    "two equal vessels at 90 kPa, 400 K; one heated to 500 K: common pressure (Q146, 2026)",
+    "vessels V and 2V at different P and T joined, both held at 600 K (Q126)",
+    "samples (n1, P1, V1, T1) and (n2, P2, V2, T2) mixed to P, V: T = T1T2PV/(T2P1V1 + T1P2V2) (Q143, 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.5,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m9fnutnx",
+    "pyq-jm-2026-04-04-s1-q35",
+    "pyq-jm-2026-04-06-s1-q35"
+   ],
+   "bhokal_topic": "Ideal gas equation and gas laws",
+   "bhokal_subtopic": "Variable amount of gas: gas added, leaked, pumped out or shared between vessels",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s1-q35",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/kinetic-theory/anchor_imgs/pyq-jm-2026-04-04-s1-q35.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-04-s1-q35"
+   }
+  },
+  {
+   "id": "KT34",
+   "name": "Dissociating diatomic gas: moles rise, f and M change",
+   "deciding_idea": "If a fraction alpha of n diatomic moles dissociates, moles become n(1 + alpha) (each molecule gives 2 atoms with f = 3 and half the molar mass); use the new mole count in PV = nRT, U = (f/2)nRT or Cv.",
+   "trap": "Counting n dissociated molecules as n monatomic moles instead of 2n, or keeping f = 5 for the atoms.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Specific heats of gases and gas mixtures",
+   "subtopic": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma",
+   "variants": [
+    "25% dissociates while T and V change: P2/P1 (Q033)",
+    "hard form: n of N diatomic moles become monatomic at constant T, change in internal energy (1/2)nRT (Q014)",
+    "partly dissociated gas: equivalent Cv or gamma"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2017": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.396,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-SJnWiaUzWOmZnSwtBKjgy2xukfrv5ssd",
+    "jee-hostserver001-FE1WYEGVIc6GkHzaYB4P8"
+   ],
+   "bhokal_topic": "Specific heats of gases and gas mixtures",
+   "bhokal_subtopic": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-SJnWiaUzWOmZnSwtBKjgy2xukfrv5ssd",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-SJnWiaUzWOmZnSwtBKjgy2xukfrv5ssd"
+   }
+  },
+  {
+   "id": "KT05",
+   "name": "Trapped gas in equilibrium: pressure balance on a piston or liquid column",
+   "deciding_idea": "Balance the forces on the piston or the liquid thread (weight plus pressure on each face), then apply PV = nRT (or P1V1 = P2V2) to the trapped gas on each side.",
+   "trap": "Dropping the piston's weight term, or the rho g h of the mercury thread when the tube is turned over.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Ideal gas equation and gas laws",
+   "subtopic": "Gas trapped by a piston, spring or liquid column: pressure balance",
+   "variants": [
+    "vertical closed cylinder, heavy piston, n moles each side at equal T: find the piston mass (Q022)",
+    "mercury thread trapping air in a tube that is inverted or tilted: new air-column length",
+    "piston held by a spring: compression from a pressure change"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-JlIUmv2W7LyEKKFnAIyr5"
+   ],
+   "bhokal_topic": "Ideal gas equation and gas laws",
+   "bhokal_subtopic": "Gas trapped by a piston, spring or liquid column: pressure balance",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-JlIUmv2W7LyEKKFnAIyr5",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-JlIUmv2W7LyEKKFnAIyr5"
+   }
+  },
+  {
+   "id": "KT06",
+   "name": "Mixture of non-reacting gases: Dalton's law and partial pressures",
+   "deciding_idea": "Total pressure is the sum of partial pressures; each gas obeys PV=nRT separately; moles from mass/molar mass.",
+   "trap": "Using masses instead of moles when comparing pressures.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Ideal gas equation and gas laws",
+   "subtopic": "Mixture of non-reacting gases: Dalton's law, partial pressures and average molar mass",
+   "variants": [
+    "total pressure of a mixture from masses or moles of each gas (Q046, Q057)",
+    "mass or mole ratio of a two-gas mixture from V, T, P and total mass (Q049, Q076)",
+    "CO2 + O2 mixture: moles of each (Q142, 2026)",
+    "same mass of H2 and O2 in equal vessels: pressure ratio (Q112)",
+    "average molar mass of a mixture"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 3,
+    "2022": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.283,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktbngtlc",
+    "jee-hostserver001-1ktjpk972",
+    "jee-hostserver001-d1Dh1z6cmtypQABGHM1kmhp8r9s",
+    "jee-hostserver001-1l57qkk8f",
+    "jee-hostserver001-jaoe38c1lsf1r1av",
+    "pyq-jm-2026-04-02-s2-q34"
+   ],
+   "bhokal_topic": "Ideal gas equation and gas laws",
+   "bhokal_subtopic": "Mixture of non-reacting gases: Dalton's law, partial pressures and average molar mass",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 3,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-jaoe38c1lsf1r1av",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsf1r1av",
+    "medium": "pyq-jm-2026-04-02-s2-q34"
+   }
+  },
+  {
+   "id": "KT07",
+   "name": "Kinetic pressure: P = (1/3) rho v_rms^2 = (2/3) x translational KE per unit volume",
+   "deciding_idea": "Pressure comes from momentum carried to the walls by molecular impacts: P = (1/3)(N/V) m v_rms^2 = (2/3)(N/V) x mean KE, so PV = (2/3) E_trans and N = 3PV/(2 x KE per molecule).",
+   "trap": "Using PV = NkT with the stated temperature when the question gives KE per molecule (the data need not match kT), or writing (3/2)PV as the total energy of a diatomic gas.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Kinetic theory: pressure, temperature and molecular speeds",
+   "subtopic": "Postulates of kinetic theory and the pressure of an ideal gas",
+   "variants": [
+    "why a gas exerts pressure: postulates of kinetic theory (Q062)",
+    "energy of thermal motion from P and density, E = (3/2)PV (Q021)",
+    "number of molecules from P, V and mean KE per molecule (Q031, Q044)",
+    "v_rms from pressure and density, sqrt(3P/rho)",
+    "pressure change when molecular mass doubles and speed halves"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 1.127,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-u4N2icvMVOxcFhCpQ51klrocwqf",
+    "jee-hostserver001-5pwy59byT9YR4rK8OqSV8",
+    "jee-hostserver001-GJh69SLHEUOasOKiqpjgy2xukfgai58o",
+    "jee-hostserver001-1kryt8uuz"
+   ],
+   "bhokal_topic": "Kinetic theory: pressure, temperature and molecular speeds",
+   "bhokal_subtopic": "Postulates of kinetic theory and the pressure of an ideal gas",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-u4N2icvMVOxcFhCpQ51klrocwqf",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-u4N2icvMVOxcFhCpQ51klrocwqf",
+    "medium": "jee-hostserver001-1kryt8uuz"
+   }
+  },
+  {
+   "id": "KT08",
+   "name": "rms speed varies as square root of T (same gas)",
+   "deciding_idea": "v_rms proportional to sqrt(T) at fixed gas; pressure alone does not change it.",
+   "trap": "Using Celsius, or letting a pressure change alter v_rms.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Kinetic theory: pressure, temperature and molecular speeds",
+   "subtopic": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P",
+   "variants": [
+    "temperature raised so v_rms doubles (T x4)",
+    "P and T both changed: only T matters (Q027 trap)",
+    "statement: heated from -73 C to 527 C, v_rms doubles (Q096)",
+    "graph of mean-square speed against T (Q135, picture)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 17,
+    "what": "graph options of mean-square speed (or v_rms) against T"
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2023": 3,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.073,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ujpmVbAmuT0MZd2xaM9Wv",
+    "jee-hostserver001-dGnJYy6YSyceBLcYZi1klrowfet",
+    "jee-hostserver001-1ldugujbl",
+    "jee-hostserver001-1ldyeadfl",
+    "jee-hostserver001-1lh2zqgi8",
+    "pyq-jm-2025-01-28-s1-phy-01"
+   ],
+   "bhokal_topic": "Kinetic theory: pressure, temperature and molecular speeds",
+   "bhokal_subtopic": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 5,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 17,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1ldugujbl",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldugujbl",
+    "medium": "jee-hostserver001-1ldyeadfl"
+   }
+  },
+  {
+   "id": "KT09",
+   "name": "rms speed varies as 1/sqrt(M): compare gases",
+   "deciding_idea": "At same T, v_rms is proportional to 1/sqrt(M); equal v_rms needs T proportional to M.",
+   "trap": "Using atomic mass for diatomic gas; M from vapour density needs a factor 2; forgetting dissociation halves M.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Kinetic theory: pressure, temperature and molecular speeds",
+   "subtopic": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P",
+   "variants": [
+    "ratio of v_rms of two gases at the same T",
+    "temperature at which H2 matches O2 or N2 (Q002, Q036, Q138 with mass ratio given)",
+    "each gas in a mixture keeps its own v_rms (Q020, Q123)",
+    "T doubles and O2 dissociates to O: both T and M change (Q073, Q084)",
+    "vapour density ratio given instead of molar mass (Q133)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 14,
+   "n_2019_26": 13,
+   "years": {
+    "2002": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 3,
+    "2022": 2,
+    "2023": 1,
+    "2024": 3,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 6.961,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-XRCRiBlsQV1VCE8s",
+    "jee-hostserver001-2jvUqHzYygn5u4guHuQCx",
+    "jee-hostserver001-ibtOK02U1yIoljgqUKjgy2xukfosjz4m",
+    "jee-hostserver001-JjZRQITqX850Etxikg1krplnl0i",
+    "pyq-jm-2021-08-26-s1-q02",
+    "pyq-jm-2021-08-27-s2-q08",
+    "jee-hostserver001-1l55k1zzq",
+    "jee-hostserver001-1l6m9z6gc",
+    "jee-hostserver001-1lguxo6ar",
+    "jee-hostserver001-1lsgdgm07",
+    "jee-hostserver001-lsan06k0",
+    "jee-hostserver001-lvc57i7u",
+    "jee2025-jee_main_2025_2801_s2_q35",
+    "pyq-jm-2026-01-21-s2-q42"
+   ],
+   "bhokal_topic": "Kinetic theory: pressure, temperature and molecular speeds",
+   "bhokal_subtopic": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P",
+   "topic_source": "model",
+   "n_real_19_26": 13,
+   "real_levels": {
+    "easy": 12,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 13 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-21-s2-q42",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/kinetic-theory/anchor_imgs/pyq-jm-2026-01-21-s2-q42.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-21-s2-q42",
+    "medium": "jee-hostserver001-1l6m9z6gc"
+   }
+  },
+  {
+   "id": "KT10",
+   "name": "Absolute v_rms from k and molecular mass (or R and M), and the thermal de Broglie wavelength",
+   "deciding_idea": "Evaluate v_rms = sqrt(3kT/m) = sqrt(3RT/M) in SI units for a molecule or a Brownian particle; the momentum sqrt(3mkT) gives the thermal de Broglie wavelength h/sqrt(3mkT).",
+   "trap": "M in g/mol instead of kg/mol, mass per molecule mixed up with molar mass, or Celsius left in.",
+   "level": "1-4",
+   "shape": "numerical",
+   "topic": "Kinetic theory: pressure, temperature and molecular speeds",
+   "subtopic": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P",
+   "variants": [
+    "thermal speed of a helium atom at 300 K (Q015)",
+    "v_rms of N2 from molecular mass (Q099)",
+    "Brownian smoke particle of 5e-17 kg (Q087)",
+    "hard form: de Broglie wavelength of an O2 molecule at 27 C, lambda = h/sqrt(3mkT) (Q140, 2026)",
+    "temperature at which v_rms equals the Earth's escape speed"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2018": 1,
+    "2022": 1,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.339,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-6tPz8WyqIeFT17d4XVKie",
+    "jee-hostserver001-1l6rhrrge",
+    "jee-hostserver001-1lgsxcf9c",
+    "pyq-jm-2026-01-23-s1-q40"
+   ],
+   "bhokal_topic": "Kinetic theory: pressure, temperature and molecular speeds",
+   "bhokal_subtopic": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgsxcf9c",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgsxcf9c",
+    "hard": "pyq-jm-2026-01-23-s1-q40"
+   }
+  },
+  {
+   "id": "KT11",
+   "name": "Relation among v_rms, v_avg and v_p",
+   "deciding_idea": "v_p : v_avg : v_rms = sqrt2 : sqrt(8/pi) : sqrt3 (all proportional to sqrt(T/M)).",
+   "trap": "Mixing up which ratio carries pi (v_avg = sqrt(8RT/(pi M))), or taking v_p as the largest of the three.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Kinetic theory: pressure, temperature and molecular speeds",
+   "subtopic": "Average speed, most probable speed and the Maxwell speed distribution",
+   "variants": [
+    "ratio v_rms/v_avg and solve for unknown parameter",
+    "v_rms in terms of v_p for oxygen at 300 K"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.761,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-N3JuLFKtW3sxfqQhOM1kmlw1724",
+    "jee-hostserver001-1l5akciog",
+    "jee-hostserver001-1ldsb4on3",
+    "jee-hostserver001-1lgq223aw"
+   ],
+   "bhokal_topic": "Kinetic theory: pressure, temperature and molecular speeds",
+   "bhokal_subtopic": "Average speed, most probable speed and the Maxwell speed distribution",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l5akciog",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l5akciog",
+    "medium": "jee-hostserver001-1ldsb4on3"
+   }
+  },
+  {
+   "id": "KT12",
+   "name": "Speed of sound in a gas: v = sqrt(gamma R T/M)",
+   "deciding_idea": "Sound speed depends on gamma and M as well as T; v_sound is a fixed fraction of v_rms.",
+   "trap": "Using sqrt(T/M) alone and forgetting gamma.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Specific heats of gases and gas mixtures",
+   "subtopic": "Molar specific heats Cv and Cp, gamma and Mayer's relation",
+   "variants": [
+    "same T: sound speed ratio of O2 and He (Q008)",
+    "same P/rho for He, CH4, CO2: ratio set by sqrt(gamma) (Q127)",
+    "hard form: v_rms = sqrt2 x sound speed in a He-H2 mixture, find n (needs mixture gamma) (Q082)",
+    "v_rms / v_sound = sqrt(3/gamma)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2008": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.428,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-nQqlq6Qo56DBk2Y3",
+    "jee-hostserver001-m9ghxm6r",
+    "jee-hostserver001-1l6f51n2q"
+   ],
+   "bhokal_topic": "Specific heats of gases and gas mixtures",
+   "bhokal_subtopic": "Molar specific heats Cv and Cp, gamma and Mayer's relation",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6f51n2q",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9ghxm6r",
+    "hard": "jee-hostserver001-1l6f51n2q"
+   }
+  },
+  {
+   "id": "KT13",
+   "name": "Mean translational KE per molecule depends only on T",
+   "deciding_idea": "Average translational KE per molecule = (3/2)kT = (1/2)kT per DOF, independent of gas and mass; so it ratios as T only.",
+   "trap": "Thinking heavier molecules carry more KE, or that a moving container heats the gas.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Kinetic theory: pressure, temperature and molecular speeds",
+   "subtopic": "Kinetic interpretation of temperature: average translational kinetic energy",
+   "variants": [
+    "same T for different gases: ratio of average KE is 1 (Q089, Q104)",
+    "T at which KE doubles or equals a given value (Q101, Q117)",
+    "T from KE in eV, or equal to the KE of an electron accelerated through V (Q107, Q051)",
+    "energy per DOF and for a monatomic molecule (Q061, Q067)",
+    "moving container does not change T (Q003)",
+    "Assertion-Reason: equal average KE means equal T, but v_rms of H2 and O2 differ (Q144, 2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 12,
+   "n_2019_26": 11,
+   "years": {
+    "2002": 1,
+    "2021": 3,
+    "2022": 1,
+    "2023": 3,
+    "2024": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 6.103,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m4xLDHoo8t3QStkL",
+    "jee-hostserver001-1ktmvzpp7",
+    "jee-hostserver001-lRjiLALRPpRZfjdt4T1kmlhq3uw",
+    "pyq-jm-2021-07-22-s2-q05",
+    "pyq-jm-2022-06-26-s2-phy-07",
+    "jee-hostserver001-1ldogglba",
+    "jee-hostserver001-1lgyqtlfw",
+    "jee-hostserver001-lgnytfbn",
+    "jee-hostserver001-jaoe38c1lsc3ypyg",
+    "jee-hostserver001-jaoe38c1lse68uaj",
+    "jee-hostserver001-luxwco4g",
+    "pyq-jm-2026-04-04-s2-q33"
+   ],
+   "bhokal_topic": "Kinetic theory: pressure, temperature and molecular speeds",
+   "bhokal_subtopic": "Kinetic interpretation of temperature: average translational kinetic energy",
+   "topic_source": "model",
+   "n_real_19_26": 11,
+   "real_levels": {
+    "easy": 11,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 11 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-04-04-s2-q33",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/kinetic-theory/anchor_imgs/pyq-jm-2026-04-04-s2-q33.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-04-s2-q33"
+   }
+  },
+  {
+   "id": "KT15",
+   "name": "Energy of a given amount of one gas: total (f/2)nRT or translational (3/2)nRT",
+   "deciding_idea": "Energy = (DOF counted / 2) x nRT (or x NkT for N molecules): all f for internal energy, only 3 for translational KE; a non-rigid diatomic has f = 7.",
+   "trap": "Giving (f/2)nRT when only translational KE is asked (or 3/2 for the total), RT for N molecules instead of kT, or f = 5 for a non-rigid diatomic.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Degrees of freedom and equipartition of energy",
+   "subtopic": "Law of equipartition of energy and internal energy of an ideal gas",
+   "variants": [
+    "internal energy of 2 mol of monatomic gas at 300 K (Q074)",
+    "translational KE of 50 g CO2 at 17 C (Q136)",
+    "total KE of 1 mol O2 at 27 C (Q109)",
+    "10 non-rigid diatomic molecules: 35kT (Q122)",
+    "3 translational + 2 rotational DOF: U and gamma (Q037)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2020": 1,
+    "2022": 1,
+    "2024": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.952,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jafpTQWd84pVQfYxiyjgy2xukfrp43ac",
+    "jee-hostserver001-1l56ad3pb",
+    "jee-hostserver001-jaoe38c1lscpmq3f",
+    "jee-hostserver001-lvb295f4",
+    "pyq-jm-2025-01-28-s2-phy-17"
+   ],
+   "bhokal_topic": "Degrees of freedom and equipartition of energy",
+   "bhokal_subtopic": "Law of equipartition of energy and internal energy of an ideal gas",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 5,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: internal energy of 2 mol of monatomic gas at 300 K (Q074); translational KE of 50 g CO2 at 17 C (Q136); total KE of 1 mol O2 at 27 C (Q109); 10 non-rigid diatomic molecules: 35kT (Q122)",
+   "anchor": "pyq-jm-2025-01-28-s2-phy-17",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/kinetic-theory/anchor_imgs/pyq-jm-2025-01-28-s2-phy-17.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-01-28-s2-phy-17"
+   }
+  },
+  {
+   "id": "KT16",
+   "name": "Internal energy of a gas mixture (additivity)",
+   "deciding_idea": "U of a mixture is the sum of each gas's (f/2) n RT with its own f (rigid O2 f=5, Ar f=3).",
+   "trap": "Using a common f for the mixture.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Degrees of freedom and equipartition of energy",
+   "subtopic": "Law of equipartition of energy and internal energy of an ideal gas",
+   "variants": [
+    "3 mol O2 + 5 mol Ar",
+    "8 mol Ar + 6 mol O2, vibration neglected"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.112,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0Hs2slbFMnthp8c8bAjFf",
+    "jee-hostserver001-5NBpzaifV77DCCQV4pjgy2xukev1nbvn",
+    "jee-hostserver001-jaoe38c1lsd66tqi"
+   ],
+   "bhokal_topic": "Degrees of freedom and equipartition of energy",
+   "bhokal_subtopic": "Law of equipartition of energy and internal energy of an ideal gas",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsd66tqi",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsd66tqi"
+   }
+  },
+  {
+   "id": "KT17",
+   "name": "Degrees of freedom of a molecule (translational + rotational)",
+   "deciding_idea": "Count translational (3) and rotational (2 linear, 3 non-linear) DOF; rigid triatomic non-linear = 6.",
+   "trap": "Treating CH4 or triatomic as linear.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Degrees of freedom and equipartition of energy",
+   "subtopic": "Degrees of freedom of atoms, molecules and solids",
+   "variants": [
+    "rotational and translational DOF of CH4",
+    "triangular rigid triatomic: internal energy",
+    "match gas type with gamma"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "the triangular rigid molecule (atoms at the vertices, massless rods)"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.902,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-04-04-s2-phy-01",
+    "jee-hostserver001-YB1fHHIUFrxgNzeheIjgy2xukf24rxlm"
+   ],
+   "bhokal_topic": "Degrees of freedom and equipartition of energy",
+   "bhokal_subtopic": "Degrees of freedom of atoms, molecules and solids",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-YB1fHHIUFrxgNzeheIjgy2xukf24rxlm",
+   "anchor_level": "easy",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/kinetic-theory/anchor_imgs/jee-hostserver001-YB1fHHIUFrxgNzeheIjgy2xukf24rxlm-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-YB1fHHIUFrxgNzeheIjgy2xukf24rxlm"
+   }
+  },
+  {
+   "id": "KT18",
+   "name": "Vibrational modes add 2 DOF each (non-rigid gases)",
+   "deciding_idea": "Each vibrational mode adds kT (2 quadratic terms): f = f_trans + f_rot + 2 x modes; use it in Cv, gamma, work.",
+   "trap": "Counting a vibrational mode as 1 DOF.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Degrees of freedom and equipartition of energy",
+   "subtopic": "Degrees of freedom of atoms, molecules and solids",
+   "variants": [
+    "gamma of gas with 24 vibrational modes",
+    "rigid vs vibrating diatomic: gamma1 vs gamma2",
+    "specific heat ratio of mono vs polyatomic with 1 vibrational mode",
+    "adiabatic work for polyatomic with 4 vibrational modes (hardest)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 3,
+    "2023": 1,
+    "2025": 3
+   },
+   "last": 2025,
+   "importance": 4.495,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldtz1qik",
+    "jee-hostserver001-LMJLGCnPVhCdO9GPCd1kmj17vjo",
+    "jee-hostserver001-eX8yeE0y1EWPcWf6JJ1kmkahn10",
+    "jee2025-jee_main_2025_02apr_s1_q47",
+    "jee-hostserver001-m6rp6a6h",
+    "jee2025-jee_main_2025_2201_s2_q44",
+    "jee-hostserver001-1ks0k4p91"
+   ],
+   "bhokal_topic": "Degrees of freedom and equipartition of energy",
+   "bhokal_subtopic": "Degrees of freedom of atoms, molecules and solids",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 3,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "jee2025-jee_main_2025_02apr_s1_q47",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/kinetic-theory/anchor_imgs/jee2025-jee_main_2025_02apr_s1_q47.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6rp6a6h",
+    "medium": "jee2025-jee_main_2025_02apr_s1_q47",
+    "hard": "jee-hostserver001-1ks0k4p91"
+   }
+  },
+  {
+   "id": "KT19",
+   "name": "gamma in terms of degrees of freedom: 1 + 2/f",
+   "deciding_idea": "gamma = 1 + 2/f; Cv = fR/2, Cp = (f+2)R/2.",
+   "trap": "Inverting the ratio (Cv/Cp) or using f=3 for diatomic.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Specific heats of gases and gas mixtures",
+   "subtopic": "Molar specific heats Cv and Cp, gamma and Mayer's relation",
+   "variants": [
+    "gamma for f=5",
+    "Cv/Cp in terms of n DOF",
+    "gamma of monatomic vs diatomic comparison",
+    "match gas type with Cp/Cv"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2017": 1,
+    "2021": 1,
+    "2022": 2,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.793,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-FDAMkN5fSAaDcX32dcjFi",
+    "jee-hostserver001-1krqcqw5r",
+    "jee-hostserver001-1l59m787e",
+    "jee-hostserver001-1l6i1565s",
+    "jee-hostserver001-1ldwr2dow",
+    "pyq-jm-2025-04-07-s1-phy-14"
+   ],
+   "bhokal_topic": "Specific heats of gases and gas mixtures",
+   "bhokal_subtopic": "Molar specific heats Cv and Cp, gamma and Mayer's relation",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 5,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: gamma for f=5; Cv/Cp in terms of n DOF; gamma of monatomic vs diatomic comparison; match gas type with Cp/Cv",
+   "anchor": "pyq-jm-2025-04-07-s1-phy-14",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/kinetic-theory/anchor_imgs/pyq-jm-2025-04-07-s1-phy-14.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-04-07-s1-phy-14"
+   }
+  },
+  {
+   "id": "KT20",
+   "name": "Heat at constant volume or constant pressure: Q = n Cv dT or n Cp dT",
+   "deciding_idea": "Identify the process (rigid vessel or no work = constant V; free piston = constant P), take Cv = fR/2 and Cp = Cv + R, count moles (22.4 L per mole at STP, or mass/M), then Q = n C dT; per unit mass cp - cv = R/M.",
+   "trap": "Cp for a rigid container, f = 3 for a diatomic gas, or doubling T when the rms speed doubles (T becomes 4 times).",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Specific heats of gases and gas mixtures",
+   "subtopic": "Molar specific heats Cv and Cp, gamma and Mayer's relation",
+   "variants": [
+    "helium in a fixed 44.8 or 67.2 L cylinder at STP: heat for 20 C (Q018, Q071)",
+    "4 mol rigid diatomic, no work done (Q060)",
+    "heat at constant P from heat at constant V: x gamma (Q028)",
+    "heats at constant P and constant V given: find gamma or f (Q032)",
+    "cp - cv per unit mass of N2 = R/28 (Q006)",
+    "hard form: heat to double the rms speed of a given mass of N2 (T x4) (Q026, Q081, Q085)",
+    "fraction of heat at constant P that raises U (f/(f+2)) or does work (2/(f+2))"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 8,
+   "years": {
+    "2007": 1,
+    "2019": 3,
+    "2020": 1,
+    "2021": 1,
+    "2022": 3
+   },
+   "last": 2022,
+   "importance": 2.462,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-eot4OWRiDLKH5ynQ",
+    "jee-hostserver001-0Otom2zDGN8dI3K4V618hoxe66ijvzmyznh",
+    "jee-hostserver001-uTilrpd98X6CJSFoVauSV",
+    "jee-hostserver001-v9sBRRddI5wqEP93Lg3rsa0w2w9jwzmkaqj",
+    "jee-hostserver001-RDmQjrHwITVPSW674bjgy2xukf3uj5cb",
+    "jee-hostserver001-gqLMEbACUGzGo3A1Yf1krplrqkm",
+    "jee-hostserver001-1l546zhl8",
+    "jee-hostserver001-1l5c4eol6",
+    "jee-hostserver001-1l6nri3bg"
+   ],
+   "bhokal_topic": "Specific heats of gases and gas mixtures",
+   "bhokal_subtopic": "Molar specific heats Cv and Cp, gamma and Mayer's relation",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 4,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1l6nri3bg",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l546zhl8",
+    "medium": "jee-hostserver001-1l6nri3bg",
+    "hard": "jee-hostserver001-1l5c4eol6"
+   }
+  },
+  {
+   "id": "KT22",
+   "name": "Bulk kinetic energy converted to heat on sudden stop",
+   "deciding_idea": "Insulated moving vessel suddenly stopped: (1/2) m v^2 of the gas goes into n Cv dT (or via gamma).",
+   "trap": "Using Cp, or ignoring that only gas mass counts.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Specific heats of gases and gas mixtures",
+   "subtopic": "Molar specific heats Cv and Cp, gamma and Mayer's relation",
+   "variants": [
+    "monatomic gas, container stopped",
+    "gamma=1.4 gas, speed v: temperature rise Mv^2/(5R)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-yPFnNl9HyCTpiXAvGE1klryterv",
+    "pyq-jm-2022-06-26-s1-phy-09"
+   ],
+   "bhokal_topic": "Degrees of freedom and equipartition of energy",
+   "bhokal_subtopic": "Law of equipartition of energy and internal energy of an ideal gas",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-yPFnNl9HyCTpiXAvGE1klryterv",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-yPFnNl9HyCTpiXAvGE1klryterv",
+    "hard": "pyq-jm-2022-06-26-s1-phy-09"
+   }
+  },
+  {
+   "id": "KT24",
+   "name": "Gas mixture: equivalent Cv, Cp and gamma weighted by moles",
+   "deciding_idea": "Cv_mix = sum(n_i Cv_i)/sum(n_i) with Cv_i = f_i R/2 or R/(gamma_i - 1); Cp_mix = Cv_mix + R and gamma_mix = Cp_mix/Cv_mix; run it backwards to find an unknown amount.",
+   "trap": "Averaging gamma (or f) directly by moles, using a mass ratio as a mole ratio, or f = 7 for a rigid diatomic.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Specific heats of gases and gas mixtures",
+   "subtopic": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma",
+   "variants": [
+    "gammas given: 1 mol (7/5) + 1 mol (5/3), or 3:2 / 2:3 moles (Q001, Q004, Q038, Q105)",
+    "molar Cv of a monatomic + diatomic mixture (Q025, Q086, Q116, Q119)",
+    "masses given: 16 g He + 16 g O2, gamma (Q005)",
+    "n He + 2n O2: gamma (Q040)",
+    "inverse: find n for a given gamma, or N so the mixture behaves as diatomic (Q016, Q114)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 12,
+   "n_2019_26": 8,
+   "years": {
+    "2002": 1,
+    "2004": 1,
+    "2005": 1,
+    "2018": 1,
+    "2019": 1,
+    "2020": 2,
+    "2022": 1,
+    "2024": 4
+   },
+   "last": 2024,
+   "importance": 3.893,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Wtincm2iDoaGeqaC",
+    "jee-hostserver001-P4Acm3A1OxAjOz8l",
+    "jee-hostserver001-CvgU46G7abcmnd4S",
+    "jee-hostserver001-PGKTmHvWIYIXR6qqsZIsg",
+    "jee-hostserver001-UIYDiPk7re8pX8vYHm3rsa0w2w9jx3ostqk",
+    "jee-hostserver001-uWx2vVr9cgMamH8hmF7k9k2k5dkln9i",
+    "jee-hostserver001-ysYAdKtQiaarBXb8ox7k9k2k5hhekk9",
+    "jee-hostserver001-1l6p64ssr",
+    "jee-hostserver001-1lsg6302e",
+    "jee-hostserver001-jaoe38c1lsflyhcu",
+    "jee-hostserver001-lsbkmth3",
+    "jee-hostserver001-lv5gs2yl"
+   ],
+   "bhokal_topic": "Specific heats of gases and gas mixtures",
+   "bhokal_subtopic": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 4,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-lsbkmth3",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsbkmth3",
+    "medium": "jee-hostserver001-1lsg6302e"
+   }
+  },
+  {
+   "id": "KT25",
+   "name": "Mixing gases at different temperatures: final T by energy conservation",
+   "deciding_idea": "With no energy loss, sum of internal energies is conserved: n1 f1 T1 + n2 f2 T2 = (n1 f1 + n2 f2) T.",
+   "trap": "Averaging T by moles alone when the gases have different f (weight by n x f), or using P1V1 without converting to moles.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Specific heats of gases and gas mixtures",
+   "subtopic": "Mixing gases at different temperatures: final temperature and pressure",
+   "variants": [
+    "same gas: 0.1 mol at 200 K + 0.05 mol at 400 K (Q039)",
+    "2 mol at T + 6 mol at 2T, both monatomic (Q148, 2026)",
+    "insulated two-chamber vessel, P1V1T1 and P2V2T2: final T (Q007, hard)",
+    "polyatomic gases of different f: T = sum(n f T)/sum(n f) (Q064)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2008": 1,
+    "2011": 1,
+    "2020": 1,
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.893,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-PmDqYapGVC61Vaxd",
+    "jee-hostserver001-cvb8OhdJxDNYfqIV",
+    "jee-hostserver001-wJDE8sSU01TMh8SGDyjgy2xukf6jdpsi",
+    "pyq-jm-2021-03-17-s1-q15",
+    "pyq-jm-2026-04-06-s2-phy-35"
+   ],
+   "bhokal_topic": "Specific heats of gases and gas mixtures",
+   "bhokal_subtopic": "Mixing gases at different temperatures: final temperature and pressure",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-06-s2-phy-35",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/kinetic-theory/anchor_imgs/pyq-jm-2026-04-06-s2-phy-35.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-06-s2-phy-35",
+    "medium": "pyq-jm-2021-03-17-s1-q15"
+   }
+  },
+  {
+   "id": "KT26",
+   "name": "Mean free path: formula and its dependence",
+   "deciding_idea": "lambda = kT/(sqrt2 pi d^2 P) = 1/(sqrt2 n pi d^2); depends on d, n (or P/T), not on speed.",
+   "trap": "Using d instead of d^2; forgetting the sqrt2.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Mean free path and real gases",
+   "subtopic": "Mean free path and collision frequency of gas molecules",
+   "variants": [
+    "lambda for O2 at 27 C and 1 atm from d (Q056)",
+    "lambda from d, T, P: kT/(sqrt2 pi d^2 P) (Q141, 2026)",
+    "ratio of lambda for different diameters at the same n (Q068)",
+    "lambda at constant P when T changes (Q097)",
+    "statements on lambda, diameter and density (Q075, Q118)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2023": 1,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.107,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-TCwXd5eQAWlgxYFmEc1kmip5f3b",
+    "pyq-jm-2021-07-25-s2-q23",
+    "jee-hostserver001-1lgp07l1w",
+    "jee-hostserver001-lv9s23wk",
+    "jee-hostserver001-lv3veaso",
+    "jee-hostserver001-1l56ur4mp",
+    "pyq-jm-2026-01-28-s2-q33"
+   ],
+   "bhokal_topic": "Mean free path and real gases",
+   "bhokal_subtopic": "Mean free path and collision frequency of gas molecules",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 5,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-lv9s23wk",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv9s23wk",
+    "medium": "pyq-jm-2026-01-28-s2-q33"
+   }
+  },
+  {
+   "id": "KT27",
+   "name": "Collision frequency and mean collision time",
+   "deciding_idea": "Collision frequency z = v_avg/lambda, mean time tau = lambda/v_avg; use n, T dependence and adiabatic changes of V and T.",
+   "trap": "Using only T or only n; in an adiabatic change both n and T change.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Mean free path and real gases",
+   "subtopic": "Mean free path and collision frequency of gas molecules",
+   "variants": [
+    "number density increased: ratio of collision frequency",
+    "tau when P doubled and T raised",
+    "lambda and v_avg given: find frequency",
+    "adiabatic expansion: tau scales as V^q with gamma (hardest)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2015": 1,
+    "2019": 1,
+    "2020": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.71,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-RuSGmRRXJ0ZX630YSSIeT",
+    "jee-hostserver001-1lh25jt13",
+    "jee-hostserver001-lv7v4o98",
+    "jee-hostserver001-m9ghxmth",
+    "jee-hostserver001-vkKkodUJbwcBvU05",
+    "jee-hostserver001-dw958HyEAv1F85NhVH7k9k2k5f77x3m"
+   ],
+   "bhokal_topic": "Mean free path and real gases",
+   "bhokal_subtopic": "Mean free path and collision frequency of gas molecules",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: number density increased: ratio of collision frequency; tau when P doubled and T raised; lambda and v_avg given: find frequency; adiabatic expansion: tau scales as V^q with gamma (hardest)",
+   "anchor": "jee-hostserver001-lv7v4o98",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9ghxmth",
+    "medium": "jee-hostserver001-lv7v4o98",
+    "hard": "jee-hostserver001-dw958HyEAv1F85NhVH7k9k2k5f77x3m"
+   }
+  },
+  {
+   "id": "KT28",
+   "name": "Dimensions of van der Waals constants a and b",
+   "deciding_idea": "Only like quantities add: a/V^2 has the dimensions of pressure and b of volume, so [a] = [P V^2], [b] = [V], and a/b^2 has the dimensions of pressure.",
+   "trap": "Treating a/V^2 or b as dimensionless corrections.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Mean free path and real gases",
+   "subtopic": "Real gases: deviation from ideal behaviour and van der Waals equation",
+   "variants": [
+    "dimensions of a/b^2 or a/b from (P + a/V^2)(V - b) = RT (Q108)",
+    "SI units of a and b"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lscpgjpr"
+   ],
+   "bhokal_topic": "Mean free path and real gases",
+   "bhokal_subtopic": "Real gases: deviation from ideal behaviour and van der Waals equation",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lscpgjpr",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lscpgjpr"
+   }
+  },
+  {
+   "id": "KT36",
+   "name": "Real-gas deviation: Cp - Cv differs from R away from ideal conditions",
+   "deciding_idea": "Cp - Cv = R only for an ideal gas; a larger departure from R marks a less ideal state (lower T or higher P).",
+   "trap": "Assuming Cp - Cv = R holds for every state.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Mean free path and real gases",
+   "subtopic": "Real gases: deviation from ideal behaviour and van der Waals equation",
+   "variants": [
+    "Cp - Cv = R in state P and 1.10R in state Q: T_P > T_Q (Q042)"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Real-gas deviation is not in the NTA JEE Main 2024+ physics syllabus for kinetic theory (perfect gas only); not asked since 2021.",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krudowyj"
+   ],
+   "bhokal_topic": "Mean free path and real gases",
+   "bhokal_subtopic": "Real gases: deviation from ideal behaviour and van der Waals equation",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "KT29",
+   "name": "Adiabatic process: PV^gamma, TV^(gamma-1) and work",
+   "deciding_idea": "Use TV^(gamma-1) = const, PV^gamma = const, W = (P1V1 - P2V2)/(gamma - 1) with gamma from f.",
+   "trap": "Using isothermal relations; gamma of the wrong gas.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Thermodynamic processes of an ideal gas",
+   "subtopic": "Adiabatic process and free expansion: PV^gamma = constant",
+   "variants": [
+    "monatomic expansion by releasing a piston: T1/T2 from lengths (Q043)",
+    "work in an adiabatic compression with gamma = 1.5 (Q050)",
+    "adiabatic piston: one side heated, the other side compressed adiabatically to 27P/8, new volume (Q147, 2026)",
+    "hard form: photon gas p = u/3 with u proportional to T^4, T against R (Q010)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2015": 1,
+    "2021": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.991,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kruk24vq",
+    "jee-hostserver001-1ktjqu3uh",
+    "jee-hostserver001-qDsE9riSZq9oH9xq",
+    "pyq-jm-2026-04-06-s2-phy-30"
+   ],
+   "bhokal_topic": "Thermodynamic processes of an ideal gas",
+   "bhokal_subtopic": "Adiabatic process and free expansion: PV^gamma = constant",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1kruk24vq",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1kruk24vq",
+    "medium": "pyq-jm-2026-04-06-s2-phy-30"
+   }
+  },
+  {
+   "id": "KT30",
+   "name": "Polytropic process: molar heat capacity",
+   "deciding_idea": "For a process with a given relation, find C = Cv + R/(1 - n) or Q = dU + dW; work fraction given gives C.",
+   "trap": "Using Cp or Cv for a general process.",
+   "level": "4",
+   "shape": "chain",
+   "topic": "Thermodynamic processes of an ideal gas",
+   "subtopic": "Polytropic process PV^n = constant and general processes: molar heat capacity and extremes",
+   "variants": [
+    "VT = K for a monatomic gas: heat absorbed (Q023)",
+    "work done is Q/4: molar heat capacity (Q080)",
+    "C = Cv + R/(1 - n): isothermal C infinite, adiabatic C = 0, isobaric Cp"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.619,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-PbkKJiwsz1Bvn7lHXHUZc",
+    "jee-hostserver001-1l5bco4rh"
+   ],
+   "bhokal_topic": "Thermodynamic processes of an ideal gas",
+   "bhokal_subtopic": "Polytropic process PV^n = constant and general processes: molar heat capacity and extremes",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l5bco4rh",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l5bco4rh"
+   }
+  },
+  {
+   "id": "KT31",
+   "name": "General P(V) process: temperature change or maximum temperature",
+   "deciding_idea": "Use T = PV/(nR) on the given P(V) and differentiate for the maximum.",
+   "trap": "Skipping the calculus step for the maximum of PV.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Thermodynamic processes of an ideal gas",
+   "subtopic": "Polytropic process PV^n = constant and general processes: molar heat capacity and extremes",
+   "variants": [
+    "P = P0[1 - (V0/V)^2/2]: change in T",
+    "dp/dv = -ap: maximum temperature"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.537,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1jQOswd9eND7CNI0xG3rsa0w2w9jwzi4s2x",
+    "jee-hostserver001-1kth4rlyz"
+   ],
+   "bhokal_topic": "Thermodynamic processes of an ideal gas",
+   "bhokal_subtopic": "Polytropic process PV^n = constant and general processes: molar heat capacity and extremes",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1jQOswd9eND7CNI0xG3rsa0w2w9jwzi4s2x",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1jQOswd9eND7CNI0xG3rsa0w2w9jwzi4s2x",
+    "hard": "jee-hostserver001-1kth4rlyz"
+   }
+  },
+  {
+   "id": "KT32",
+   "name": "Name the process from its defining feature (match list)",
+   "deciding_idea": "Isothermal: T constant (PV const); isochoric: no work; isobaric: P constant; adiabatic: no heat.",
+   "trap": "Swapping isothermal and adiabatic definitions.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Thermodynamic processes of an ideal gas",
+   "subtopic": "Isothermal, isobaric and isochoric processes: work and heat",
+   "variants": [
+    "match process with property",
+    "match list I with list II"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Q9ZnZCWSeC2CyGzOuJ1klrh6cbf",
+    "jee2025-jee_main_2025_2301_s1_q31"
+   ],
+   "bhokal_topic": "Thermodynamic processes of an ideal gas",
+   "bhokal_subtopic": "Isothermal, isobaric and isochoric processes: work and heat",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2301_s1_q31",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/kinetic-theory/anchor_imgs/jee2025-jee_main_2025_2301_s1_q31.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2301_s1_q31"
+   }
+  },
+  {
+   "id": "KT37",
+   "name": "Pressure from molecules hitting a wall: momentum change per second",
+   "deciding_idea": "Each elastic hit gives the wall 2mv cos(theta) of normal momentum; pressure = (hits per second) x 2mv cos(theta) / area.",
+   "trap": "Using mv instead of 2mv, or v instead of v cos(theta) for an oblique hit.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Kinetic theory: pressure, temperature and molecular speeds",
+   "subtopic": "Postulates of kinetic theory and the pressure of an ideal gas",
+   "variants": [
+    "10^23 molecules per second of mass 3.32e-27 kg hit a 2 cm2 wall at 45 deg with 10^3 m/s: pressure about 2.35 kPa",
+    "molecules hitting normally: force on the wall"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2013 (hydrogen molecules striking a 2 cm2 wall at 45 deg; year from memory); NCERT derivation of gas pressure",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "KT38",
+   "name": "rms and mean speed of a given set of molecular speeds",
+   "deciding_idea": "For listed speeds, v_avg = sum(v)/N and v_rms = sqrt(sum(v^2)/N), so v_rms >= v_avg; the mean velocity (a vector) of random motion is zero.",
+   "trap": "Squaring the mean instead of averaging the squares, or using the Maxwell ratios (KT11) for a discrete set.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Kinetic theory: pressure, temperature and molecular speeds",
+   "subtopic": "Average speed, most probable speed and the Maxwell speed distribution",
+   "variants": [
+    "speeds 1, 2, 3, 4, 5 km/s: v_rms and v_avg",
+    "statement: mean velocity and mean momentum of gas molecules are zero"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (rms speed); NCERT Kinetic Theory exercise; AIEEE-era question form",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "KT39",
+   "name": "Work done on compressing an ideal gas: isothermal and isobaric",
+   "deciding_idea": "Isothermal: work on the gas = nRT ln(V1/V2) = nRT ln(P2/P1); isobaric: W = P dV = nR dT; work is the area under the P-V curve.",
+   "trap": "Sign of work (on vs by the gas), the log of the wrong ratio, or P dV used when P changes.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Thermodynamic processes of an ideal gas",
+   "subtopic": "Isothermal, isobaric and isochoric processes: work and heat",
+   "variants": [
+    "isothermal compression to half the volume: work on the gas",
+    "isobaric heating of n moles by dT: work nR dT",
+    "same compression isothermal vs adiabatic: which needs more work"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus: NTA 'Kinetic theory of gases' unit lists 'work done on compressing a gas'",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "KT40",
+   "name": "Entropy when a partition between two gas parts is removed",
+   "deciding_idea": "Entropy is additive and grows in an irreversible change of an isolated system: removing the piston gives S > S1 + S2.",
+   "trap": "Answering S1 + S2 or S1 - S2.",
+   "level": "2",
+   "shape": "single",
+   "topic": "Heat engines, second law and entropy",
+   "subtopic": "Second law of thermodynamics and entropy change of an ideal gas",
+   "variants": [
+    "piston separating parts of entropy S1 and S2 removed (Q065)"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Entropy is not in the rationalised NTA syllabus (second law only qualitatively, with the Carnot engine).",
+   "evidence": "Q065 (2021)",
+   "question_ids": [
+    "pyq-jm-2021-03-18-s2-q11"
+   ],
+   "bhokal_topic": "Heat engines, second law and entropy",
+   "bhokal_subtopic": "Second law of thermodynamics and entropy change of an ideal gas",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 132,
+  "real_mix": {
+   "easy": 64,
+   "medium": 28,
+   "hard": 8
+  },
+  "real_pic_share": 3,
+  "anchor_mix": {
+   "easy": 62,
+   "medium": 28,
+   "hard": 9
+  },
+  "n_anchors": 32,
+  "types_in_scope": 35,
+  "types_test_count_2": 11,
+  "questions_if_all_asked": 46,
+  "types_picture_yes": 1,
+  "types_picture_depends": 1
+ }
+}

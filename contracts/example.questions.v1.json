@@ -1,0 +1,883 @@
+{
+ "schema": "aftertest.questions.v1",
+ "title": "JEE Main Chapter Test: Wave Optics",
+ "class": "12",
+ "subject": "Physics",
+ "chapter": "Wave Optics",
+ "exam_target": "jee_main",
+ "marks": {
+  "correct": 4,
+  "wrong": -1,
+  "blank": 0
+ },
+ "duration_minutes": 120,
+ "author": {
+  "kind": "claude",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-28"
+ },
+ "rights": "owned",
+ "questions": [
+  {
+   "id": "wo-ct-01",
+   "type": "mcq",
+   "type_id": "WO01",
+   "level": 2,
+   "level_reason": "Tests: rays are normals to wavefronts: diverging rays = diverging spherical front.",
+   "question_text": "Which of the following arrangements produces a diverging spherical wavefront?",
+   "options": [
+    {
+     "label": "A",
+     "text": "A plane wavefront just after it passes through a thin convex lens"
+    },
+    {
+     "label": "B",
+     "text": "Light from a point source placed at the focus of a convex lens, just after it leaves the lens"
+    },
+    {
+     "label": "C",
+     "text": "A plane wavefront after it passes through a thin prism"
+    },
+    {
+     "label": "D",
+     "text": "A plane wavefront after it is reflected by a convex mirror"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Rays are normal to the wavefront, so the shape of the front follows the rays.",
+    "A convex lens bends parallel rays towards its focus: converging spherical front. A point source at the focus of a convex lens gives parallel rays: plane front. A thin prism only turns parallel rays: the front stays plane (tilted).",
+    "A convex mirror spreads parallel rays out as if from a point behind it: diverging spherical front."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-02",
+   "type": "mcq",
+   "type_id": "WO02",
+   "level": 2,
+   "level_reason": "Tests: v = c/n: the part of the wavefront in the lower-index region runs ahead, so the front turns toward the higher-index side.",
+   "question_text": "A tall glass tank holds a sugar solution whose refractive index increases steadily from the top of the liquid to the bottom. A narrow laser beam enters through a side wall horizontally, at mid-height. Using Huygens' construction for the wavefront of the beam inside the liquid, which statement is correct?",
+   "options": [
+    {
+     "label": "A",
+     "text": "The beam bends upward, because the lower part of its wavefront travels faster."
+    },
+    {
+     "label": "B",
+     "text": "The beam bends upward, because the upper part of its wavefront travels faster."
+    },
+    {
+     "label": "C",
+     "text": "The beam goes on horizontally, because it enters the liquid at normal incidence."
+    },
+    {
+     "label": "D",
+     "text": "The beam bends downward, because the upper part of its wavefront travels faster."
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Speed $v = c/n$: the upper part of the wavefront is in liquid of lower index, so it travels faster.",
+    "The secondary wavelets from the upper part cover more distance in the same time, so the wavefront tilts and its normal (the ray) turns towards the slower, higher-index side.",
+    "The beam bends downward."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-03",
+   "type": "mcq",
+   "type_id": "WO03",
+   "level": 2,
+   "level_reason": "Tests: sustained interference needs coherent sources: same frequency and a constant phase difference, i.e. both derived from one source.",
+   "question_text": "In which of the following arrangements is a sustained (stationary) interference pattern seen on the screen of a double-slit set-up?",
+   "options": [
+    {
+     "label": "A",
+     "text": "Two identical independent lasers of the same wavelength, one behind each slit"
+    },
+    {
+     "label": "B",
+     "text": "A sodium lamp behind a single narrow slit, whose light then falls on both slits"
+    },
+    {
+     "label": "C",
+     "text": "White light falling on both slits, one slit covered by a red filter and the other by a green filter"
+    },
+    {
+     "label": "D",
+     "text": "Two halves of the glowing tube of one sodium lamp, each half lighting one slit"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "A stationary pattern needs two sources with the same frequency and a constant phase difference.",
+    "Independent sources (two lasers, or two different parts of one lamp) change their phases randomly and independently, so the pattern shifts many times a second and averages out.",
+    "Red and green light have different frequencies: no sustained pattern.",
+    "Light from one narrow slit split into two slits gives two coherent sources: sustained fringes."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-04",
+   "type": "mcq",
+   "type_id": "WO07",
+   "level": 3,
+   "level_reason": "Tests: intensity from a slit proportional to width, so amplitude proportional to the square root of width; Imax = (a1 + a2)^2, Imin = (a1 - a2)^2 (amplitudes add, not intensities).",
+   "question_text": "In a Young's double-slit experiment the two slits are equally wide, and the intensity on the screen due to either slit alone is $I_0$. One slit is now narrowed to one-fourth of its original width, the other being unchanged. The intensity of the light coming through a slit is proportional to its width. The new maximum and minimum intensities of the pattern are, respectively,",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\frac{25}{16}I_0$ and $\\frac{9}{16}I_0$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{5}{4}I_0$ and $\\frac{3}{4}I_0$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{9}{4}I_0$ and $0$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{9}{4}I_0$ and $\\frac{1}{4}I_0$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Intensities from the slits: $I_0$ and $\\frac{I_0}{4}$, so the amplitudes are in the ratio $1 : \\frac12$ (amplitude $\\propto \\sqrt{I}$).",
+    "$I_{max} = \\left(1 + \\frac12\\right)^2 I_0 = \\frac94 I_0$.",
+    "$I_{min} = \\left(1 - \\frac12\\right)^2 I_0 = \\frac14 I_0$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-05",
+   "type": "mcq",
+   "type_id": "WO06",
+   "level": 3,
+   "level_reason": "Tests: write both waves as sines: cos(wt + pi/6) = sin(wt + 2pi/3), phase difference 2pi/3; A^2 = a1^2 + a2^2 + 2 a1 a2 cos(phi) for unequal coherent waves.",
+   "question_text": "At a point, two coherent light waves of the same polarisation arrive with electric fields $E_1 = 4E_0\\sin\\omega t$ and $E_2 = 3E_0\\cos\\left(\\omega t + \\dfrac{\\pi}{6}\\right)$. If $I_1$ is the intensity the first wave alone would produce at the point, the resultant intensity there is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\frac{13}{16}I_1$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{25}{16}I_1$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{37}{16}I_1$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{49}{16}I_1$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "$\\cos\\left(\\omega t + \\frac{\\pi}{6}\\right) = \\sin\\left(\\omega t + \\frac{\\pi}{6} + \\frac{\\pi}{2}\\right) = \\sin\\left(\\omega t + \\frac{2\\pi}{3}\\right)$, so the phase difference is $\\phi = \\frac{2\\pi}{3}$.",
+    "Resultant amplitude: $A^2 = 4^2 + 3^2 + 2(4)(3)\\cos\\frac{2\\pi}{3} = 25 - 12 = 13$ (in units of $E_0^2$).",
+    "Intensity $\\propto A^2$ and $I_1 \\propto 16$: $I = \\frac{13}{16}I_1$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-06",
+   "type": "mcq",
+   "type_id": "WO08a",
+   "level": 2,
+   "level_reason": "Tests: fringe width beta = lambda D / d: scale by each factor.",
+   "question_text": "In a Young's double-slit experiment the slit separation is increased by $50\\%$ and, at the same time, the screen is moved so that the slit-to-screen distance increases by $20\\%$. The fringe width",
+   "options": [
+    {
+     "label": "A",
+     "text": "increases by $80\\%$"
+    },
+    {
+     "label": "B",
+     "text": "decreases by $20\\%$"
+    },
+    {
+     "label": "C",
+     "text": "decreases by $30\\%$"
+    },
+    {
+     "label": "D",
+     "text": "decreases by about $33\\%$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "$\\beta = \\frac{\\lambda D}{d}$.",
+    "New $\\beta = \\frac{1.2}{1.5}\\beta = 0.8\\,\\beta$.",
+    "The fringe width decreases by $20\\%$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-07",
+   "type": "mcq",
+   "type_id": "WO08b",
+   "level": 3,
+   "level_reason": "Tests: angular fringe width lambda/d does not depend on the screen distance; in a medium lambda becomes lambda/n, so the angular width is divided by n.",
+   "question_text": "In a Young's double-slit experiment in air, with the screen $1.0\\ \\mathrm{m}$ from the slits, the angular fringe width (the angle that one fringe width subtends at the slits) is $0.20^\\circ$. Two changes are tried separately. P: the screen is moved to $2.0\\ \\mathrm{m}$ from the slits. Q: with the screen back at $1.0\\ \\mathrm{m}$, the whole apparatus is immersed in a liquid of refractive index $1.6$. The angular fringe widths in P and Q are, respectively,",
+   "options": [
+    {
+     "label": "A",
+     "text": "$0.20^\\circ$ and $0.32^\\circ$"
+    },
+    {
+     "label": "B",
+     "text": "$0.40^\\circ$ and $0.125^\\circ$"
+    },
+    {
+     "label": "C",
+     "text": "$0.40^\\circ$ and $0.32^\\circ$"
+    },
+    {
+     "label": "D",
+     "text": "$0.20^\\circ$ and $0.125^\\circ$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Angular fringe width $\\theta = \\frac{\\beta}{D} = \\frac{\\lambda}{d}$: it does not depend on $D$, so in P it stays $0.20^\\circ$.",
+    "In the liquid the frequency is unchanged and $\\lambda' = \\frac{\\lambda}{n}$, so in Q $\\theta' = \\frac{0.20^\\circ}{1.6} = 0.125^\\circ$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-08",
+   "type": "mcq",
+   "type_id": "WO11",
+   "level": 3,
+   "level_reason": "Tests: I = 4 I0 cos^2(phi/2) for equal slits, I0 = one slit alone; I > I0 for |phi| < 2pi/3 in each fringe; phi grows uniformly with distance on the screen.",
+   "question_text": "In a Young's double-slit experiment with two identical slits, $I_0$ is the intensity on the screen due to one slit alone. Consider a region of the screen near the centre that contains many fringes. The fraction of this region on which the intensity is greater than $I_0$ is close to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$33\\%$"
+    },
+    {
+     "label": "B",
+     "text": "$50\\%$"
+    },
+    {
+     "label": "C",
+     "text": "$67\\%$"
+    },
+    {
+     "label": "D",
+     "text": "$84\\%$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "For equal slits $I = 4I_0\\cos^2\\frac{\\phi}{2}$, with the phase difference $\\phi$ growing uniformly with distance on the screen.",
+    "$I > I_0$ when $\\left|\\cos\\frac{\\phi}{2}\\right| > \\frac12$, i.e. $|\\phi| < \\frac{2\\pi}{3}$ within each fringe ($\\phi$ from $-\\pi$ to $\\pi$).",
+    "Fraction $= \\frac{2\\pi/3}{\\pi} = \\frac23 \\approx 67\\%$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-09",
+   "type": "mcq",
+   "type_id": "WO27",
+   "level": 3,
+   "level_reason": "Tests: dark fringes coincide where (2n1 + 1) lambda1 = (2n2 + 1) lambda2: smallest ODD pair; position y = (path difference) D / d.",
+   "question_text": "Light containing two wavelengths, $500\\ \\mathrm{nm}$ and $700\\ \\mathrm{nm}$, falls on a double slit of slit separation $1.0\\ \\mathrm{mm}$; the screen is $1.0\\ \\mathrm{m}$ away. The least distance from the central maximum at which a dark fringe of one wavelength falls exactly on a dark fringe of the other is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$1.75\\ \\mathrm{mm}$"
+    },
+    {
+     "label": "B",
+     "text": "$3.25\\ \\mathrm{mm}$"
+    },
+    {
+     "label": "C",
+     "text": "$3.75\\ \\mathrm{mm}$"
+    },
+    {
+     "label": "D",
+     "text": "$5.25\\ \\mathrm{mm}$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "Dark fringes are at path difference $(2n+1)\\frac{\\lambda}{2}$. Coincidence: $(2n_1+1)\\,250 = (2n_2+1)\\,350$, i.e. $5(2n_1+1) = 7(2n_2+1)$.",
+    "Smallest odd pair: $2n_1 + 1 = 7$, $2n_2 + 1 = 5$, path difference $= 7\\times250 = 1750\\ \\mathrm{nm}$.",
+    "$y = \\frac{1750\\times10^{-9}\\times1.0}{1.0\\times10^{-3}} = 1.75\\ \\mathrm{mm}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-10",
+   "type": "mcq",
+   "type_id": "WO28",
+   "level": 3,
+   "level_reason": "Tests: zero path difference for all colours: white centre; first-order bright fringe at lambda D / d: shorter wavelength nearer the centre; missing colours where path difference = (n + 1/2) lambda.",
+   "question_text": "A Young's double-slit set-up is lit by white light (wavelengths $400\\ \\mathrm{nm}$ to $700\\ \\mathrm{nm}$). Consider the statements: I. The central fringe is white. II. The first-order bright fringe of $400\\ \\mathrm{nm}$ light is closer to the central fringe than the first-order bright fringe of $700\\ \\mathrm{nm}$ light. III. At a point where the path difference is $1200\\ \\mathrm{nm}$, light of wavelength $480\\ \\mathrm{nm}$ is missing (dark). The correct statements are",
+   "options": [
+    {
+     "label": "A",
+     "text": "I, II and III"
+    },
+    {
+     "label": "B",
+     "text": "II and III only"
+    },
+    {
+     "label": "C",
+     "text": "I and III only"
+    },
+    {
+     "label": "D",
+     "text": "I and II only"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "At the centre every wavelength has zero path difference, so all colours are bright together: white (I true).",
+    "The first-order bright fringe of a colour is at $y = \\frac{\\lambda D}{d}$, so the $400\\ \\mathrm{nm}$ fringe ($\\propto 400$) is nearer the centre than the $700\\ \\mathrm{nm}$ fringe (II true).",
+    "$\\frac{1200}{480} = 2.5 = n + \\frac12$ with $n = 2$: a dark fringe for $480\\ \\mathrm{nm}$ (III true)."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-11",
+   "type": "mcq",
+   "type_id": "WO29",
+   "level": 3,
+   "level_reason": "Tests: a source shift adds a path difference d y0 / L before the slits; the central maximum moves to where the path after the slits cancels it: y = y0 D / L on the opposite side.",
+   "question_text": "In a Young's double-slit experiment the source slit S is $20\\ \\mathrm{cm}$ behind the double slit, on its central line; the slit separation is $1.0\\ \\mathrm{mm}$ and the screen is $1.0\\ \\mathrm{m}$ beyond the double slit, with O the point of the screen on the central line. S is moved $2.0\\ \\mathrm{mm}$ upward, perpendicular to the central line. The central bright fringe now lies",
+   "options": [
+    {
+     "label": "A",
+     "text": "$0.4\\ \\mathrm{mm}$ above O"
+    },
+    {
+     "label": "B",
+     "text": "$0.4\\ \\mathrm{mm}$ below O"
+    },
+    {
+     "label": "C",
+     "text": "$10\\ \\mathrm{mm}$ above O"
+    },
+    {
+     "label": "D",
+     "text": "$10\\ \\mathrm{mm}$ below O"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Before the slits, light reaching the lower slit travels farther by $\\frac{d\\,y_0}{L} = \\frac{d\\times2.0\\ \\mathrm{mm}}{20\\ \\mathrm{cm}}$.",
+    "The central maximum is where the total path difference is zero, so after the slits the upper slit's path must be longer by the same amount: the point lies below O, at $y = y_0\\frac{D}{L} = 2.0\\ \\mathrm{mm}\\times\\frac{100}{20} = 10\\ \\mathrm{mm}$.",
+    "Central fringe $10\\ \\mathrm{mm}$ below O (the fringe width is unchanged)."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-12",
+   "type": "mcq",
+   "type_id": "WO16",
+   "level": 3,
+   "level_reason": "Tests: a half-wave phase jump at each reflection from a denser medium: count the jumps at the top and bottom of the film; extra path 2 n t sets the cancelling thickness: lambda/4n with equal jumps, lambda/2n with one jump.",
+   "question_text": "Light of wavelength $500\\ \\mathrm{nm}$ (in air) falls normally on glass of refractive index $1.5$ coated with a thin film. Film X has refractive index $1.25$; film Y has refractive index $1.75$. Take a ray reflected at a surface beyond which the refractive index is higher to undergo a phase change of $\\pi$, and a ray reflected at a surface beyond which the refractive index is lower to undergo no phase change. For each film, the least non-zero thickness for which the rays reflected from the top and bottom surfaces of the film interfere destructively is, respectively, about",
+   "options": [
+    {
+     "label": "A",
+     "text": "$100\\ \\mathrm{nm}$ and $71\\ \\mathrm{nm}$"
+    },
+    {
+     "label": "B",
+     "text": "$100\\ \\mathrm{nm}$ and $143\\ \\mathrm{nm}$"
+    },
+    {
+     "label": "C",
+     "text": "$200\\ \\mathrm{nm}$ and $143\\ \\mathrm{nm}$"
+    },
+    {
+     "label": "D",
+     "text": "$200\\ \\mathrm{nm}$ and $71\\ \\mathrm{nm}$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "Film X ($1 < 1.25 < 1.5$): both reflections are from a denser medium, both get a half-wave jump, so they cancel when $2nt = \\frac{\\lambda}{2}$: $t = \\frac{\\lambda}{4n} = \\frac{500}{5} = 100\\ \\mathrm{nm}$.",
+    "Film Y ($1.75 > 1.5$): only the top reflection gets the jump, so the rays are already half a wave apart and cancel when $2nt = \\lambda$: $t = \\frac{\\lambda}{2n} = \\frac{500}{3.5} \\approx 143\\ \\mathrm{nm}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-13",
+   "type": "mcq",
+   "type_id": "WO17",
+   "level": 2,
+   "level_reason": "Tests: single-slit minima at a sin(theta) = n lambda, n = 1, 2, ...: y_n = n lambda D / a.",
+   "question_text": "Light of wavelength $600\\ \\mathrm{nm}$ falls normally on a single slit, and the diffraction pattern is seen on a screen $1.5\\ \\mathrm{m}$ away. The third minimum is $9.0\\ \\mathrm{mm}$ from the centre of the pattern. The slit width is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$0.20\\ \\mathrm{mm}$"
+    },
+    {
+     "label": "B",
+     "text": "$0.25\\ \\mathrm{mm}$"
+    },
+    {
+     "label": "C",
+     "text": "$0.30\\ \\mathrm{mm}$"
+    },
+    {
+     "label": "D",
+     "text": "$0.35\\ \\mathrm{mm}$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Minima: $a\\sin\\theta = n\\lambda$, $n = 1, 2, 3, \\dots$, so $y_3 = \\frac{3\\lambda D}{a}$.",
+    "$a = \\frac{3\\times600\\times10^{-9}\\times1.5}{9.0\\times10^{-3}} = 3.0\\times10^{-4}\\ \\mathrm{m} = 0.30\\ \\mathrm{mm}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-14",
+   "type": "mcq",
+   "type_id": "WO19",
+   "level": 2,
+   "level_reason": "Tests: secondary maxima lie about midway between minima, a sin(theta) ~ (n + 1/2) lambda, each lambda D / a wide (half the central width) and much weaker.",
+   "question_text": "For the single-slit diffraction pattern (slit width $a$, wavelength $\\lambda$), consider the statements: I. The secondary maxima lie approximately midway between successive minima, at $a\\sin\\theta \\approx \\left(n + \\frac12\\right)\\lambda$, $n = 1, 2, 3, \\dots$ II. Each secondary maximum is about half as wide as the central maximum. III. The secondary maxima are about as bright as the central maximum. The correct statements are",
+   "options": [
+    {
+     "label": "A",
+     "text": "I only"
+    },
+    {
+     "label": "B",
+     "text": "I and II only"
+    },
+    {
+     "label": "C",
+     "text": "II only"
+    },
+    {
+     "label": "D",
+     "text": "I, II and III"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "Minima are at $a\\sin\\theta = n\\lambda$; between two successive minima lies a secondary maximum, approximately at $\\left(n + \\frac12\\right)\\lambda$ with $n = 1, 2, \\dots$ (I true).",
+    "The central maximum spans from $-\\frac{\\lambda}{a}$ to $\\frac{\\lambda}{a}$; each secondary maximum spans only $\\frac{\\lambda}{a}$: half as wide (II true).",
+    "The secondary maxima become much weaker as $n$ grows (III false)."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-15",
+   "type": "mcq",
+   "type_id": "WO21a",
+   "level": 2,
+   "level_reason": "Tests: Malus: polarised light keeps I0 cos^2(theta) (no halving); absorbed = 1 - cos^2(theta).",
+   "question_text": "Plane-polarised light falls on a polaroid whose pass axis makes an angle of $60^\\circ$ with the direction of vibration of the electric field of the light. The fraction of the incident intensity that the polaroid absorbs is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\frac14$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac12$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac34$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac78$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "The light is already plane polarised, so Malus' law applies directly: transmitted $= I\\cos^2 60^\\circ = \\frac{I}{4}$.",
+    "Absorbed $= I - \\frac{I}{4} = \\frac34 I$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-16",
+   "type": "mcq",
+   "type_id": "WO21b",
+   "level": 4,
+   "level_reason": "Tests: unpolarised part always gives half at every angle; two beams polarised at right angles give I_X cos^2(theta) + I_Y sin^2(theta): max and min both contain a polarised part; solve the max/min ratio together with the total.",
+   "question_text": "Three independent (incoherent) beams travel together: unpolarised light of intensity $I_u$, light plane polarised along a direction X of intensity $I_X$, and light plane polarised perpendicular to X of intensity $10\\ \\mathrm{W\\,m^{-2}}$, with $I_X > 10\\ \\mathrm{W\\,m^{-2}}$. The total intensity is $60\\ \\mathrm{W\\,m^{-2}}$. As a polaroid placed in the beam is rotated, the maximum transmitted intensity is $3$ times the minimum transmitted intensity. The value of $I_X$ is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$25.0\\ \\mathrm{W\\,m^{-2}}$"
+    },
+    {
+     "label": "B",
+     "text": "$30.0\\ \\mathrm{W\\,m^{-2}}$"
+    },
+    {
+     "label": "C",
+     "text": "$40.0\\ \\mathrm{W\\,m^{-2}}$"
+    },
+    {
+     "label": "D",
+     "text": "$43.3\\ \\mathrm{W\\,m^{-2}}$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "With the pass axis at $\\theta$ to X, the transmitted intensity is $\\frac{I_u}{2} + I_X\\cos^2\\theta + 10\\sin^2\\theta$.",
+    "Maximum ($\\theta = 0$): $\\frac{I_u}{2} + I_X$; minimum ($\\theta = 90^\\circ$): $\\frac{I_u}{2} + 10$.",
+    "$\\frac{I_u}{2} + I_X = 3\\left(\\frac{I_u}{2} + 10\\right)$ gives $I_X = I_u + 30$; with $I_u + I_X + 10 = 60$: $2I_u = 20$, $I_u = 10$, $I_X = 40\\ \\mathrm{W\\,m^{-2}}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-17",
+   "type": "mcq",
+   "type_id": "WO24a",
+   "level": 2,
+   "level_reason": "Tests: Brewster: tan(i_p) = n2/n1 with n1 the medium the light comes from.",
+   "question_text": "Light travelling inside a glass block of refractive index $1.6$ falls on the boundary between the glass and a liquid of refractive index $1.2$. The angle of incidence (in the glass) for which the reflected light is completely plane polarised is close to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$37^\\circ$"
+    },
+    {
+     "label": "B",
+     "text": "$49^\\circ$"
+    },
+    {
+     "label": "C",
+     "text": "$53^\\circ$"
+    },
+    {
+     "label": "D",
+     "text": "$58^\\circ$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "Brewster's law for light going from medium 1 to medium 2: $\\tan i_p = \\frac{n_2}{n_1}$.",
+    "Here $n_1 = 1.6$ (glass), $n_2 = 1.2$ (liquid): $\\tan i_p = 0.75$, $i_p \\approx 37^\\circ$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-18",
+   "type": "mcq",
+   "type_id": "WO25",
+   "level": 3,
+   "level_reason": "Tests: angle subtended = separation / distance; Rayleigh limit theta = 1.22 lambda / D for a circular objective of diameter D.",
+   "question_text": "A camera on a satellite orbiting $400\\ \\mathrm{km}$ above the ground must just resolve two small objects on the ground $0.50\\ \\mathrm{m}$ apart, using light of wavelength $500\\ \\mathrm{nm}$. Take the least angle that a circular aperture of diameter $D$ can resolve as $\\frac{1.22\\lambda}{D}$. The least diameter of the camera lens aperture is close to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$24.4\\ \\mathrm{cm}$"
+    },
+    {
+     "label": "B",
+     "text": "$40.0\\ \\mathrm{cm}$"
+    },
+    {
+     "label": "C",
+     "text": "$48.8\\ \\mathrm{cm}$"
+    },
+    {
+     "label": "D",
+     "text": "$97.6\\ \\mathrm{cm}$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Angle subtended by the objects: $\\theta = \\frac{0.50}{4.0\\times10^{5}} = 1.25\\times10^{-6}\\ \\mathrm{rad}$.",
+    "$\\theta = \\frac{1.22\\lambda}{D}$, so $D = \\frac{1.22\\times500\\times10^{-9}}{1.25\\times10^{-6}} = 0.488\\ \\mathrm{m} = 48.8\\ \\mathrm{cm}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-19",
+   "type": "mcq",
+   "type_id": "WO30",
+   "level": 2,
+   "level_reason": "Tests: only transverse waves can be polarised; a polaroid passes the E-field component along its pass axis; light scattered at 90 degrees is plane polarised.",
+   "question_text": "Consider the statements: I. Sound waves in air cannot be polarised. II. A polaroid lets through the component of the electric field of the light perpendicular to its pass axis. III. Sunlight scattered by the sky in a direction at right angles to the incident sunlight is plane polarised. The correct statements are",
+   "options": [
+    {
+     "label": "A",
+     "text": "I only"
+    },
+    {
+     "label": "B",
+     "text": "III only"
+    },
+    {
+     "label": "C",
+     "text": "I, II and III"
+    },
+    {
+     "label": "D",
+     "text": "I and III only"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Sound in air is longitudinal; only transverse waves can be polarised (I true).",
+    "A polaroid transmits the electric-field component along its pass axis and absorbs the perpendicular one (II false).",
+    "Scattering at $90^\\circ$ leaves only the vibration perpendicular to the plane of incident and scattered rays: plane polarised (III true)."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-20",
+   "type": "mcq",
+   "type_id": "WO18",
+   "level": 2,
+   "level_reason": "Tests: central maximum width = 2 lambda D / a (both sides of the first minima).",
+   "question_text": "Light of wavelength $500\\ \\mathrm{nm}$ falls normally on a slit of width $0.20\\ \\mathrm{mm}$. Treating the pattern as a far-field (Fraunhofer) pattern, at what distance from the slit must a screen be placed so that the width of the central maximum on it is five times the slit width?",
+   "options": [
+    {
+     "label": "A",
+     "text": "$10.0\\ \\mathrm{cm}$"
+    },
+    {
+     "label": "B",
+     "text": "$16.4\\ \\mathrm{cm}$"
+    },
+    {
+     "label": "C",
+     "text": "$20.0\\ \\mathrm{cm}$"
+    },
+    {
+     "label": "D",
+     "text": "$40.0\\ \\mathrm{cm}$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Width of the central maximum $= 2\\times\\frac{\\lambda D}{a}$ (from the first minimum on one side to the first minimum on the other).",
+    "$\\frac{2\\lambda D}{a} = 5a$ gives $D = \\frac{5a^2}{2\\lambda} = \\frac{5\\times(2\\times10^{-4})^2}{2\\times5\\times10^{-7}} = 0.20\\ \\mathrm{m} = 20\\ \\mathrm{cm}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-21",
+   "type": "integer",
+   "type_id": "WO04",
+   "level": 2,
+   "level_reason": "Tests: optical path = n L; phase difference = (2 pi / lambda0) x (difference in optical paths).",
+   "question_text": "Two light waves of vacuum wavelength $500\\ \\mathrm{nm}$ start in phase. One passes through a transparent plate of thickness $10\\ \\mu\\mathrm{m}$ and refractive index $1.8$; the other passes through a layer of liquid of the same thickness and refractive index $1.5$. The rest of their paths are equal and in air. On emerging, the wave that went through the plate lags behind the other by a phase of $x\\pi$. The value of $x$ is ______.",
+   "answer_int": 12,
+   "worked_solution": [
+    "Optical paths: $1.8\\times10 = 18\\ \\mu\\mathrm{m}$ and $1.5\\times10 = 15\\ \\mu\\mathrm{m}$; difference $3\\ \\mu\\mathrm{m}$.",
+    "$\\phi = \\frac{2\\pi}{\\lambda_0}\\times3\\ \\mu\\mathrm{m} = \\frac{2\\pi\\times3000}{500} = 12\\pi$, $x = 12$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-22",
+   "type": "integer",
+   "type_id": "WO24b",
+   "level": 3,
+   "level_reason": "Tests: at the polarising angle the reflected and refracted rays are perpendicular: i_p + r = 90 degrees; Brewster: mu = tan(i_p).",
+   "question_text": "Unpolarised light travelling in air falls on the flat surface of a transparent slab. At a certain angle of incidence the reflected light is completely plane polarised, and the refracted ray then makes an angle of $37^\\circ$ with the normal. Take $\\sin37^\\circ = 0.6$ and $\\tan37^\\circ = 0.75$. The refractive index of the slab is $\\frac{x}{100}$. The value of $x$ is ______ (nearest integer).",
+   "answer_int": 133,
+   "worked_solution": [
+    "When the reflected light is completely polarised, the reflected and refracted rays are perpendicular, so $i_p + r = 90^\\circ$ and $i_p = 53^\\circ$.",
+    "$\\mu = \\tan i_p = \\tan53^\\circ = \\frac{1}{\\tan37^\\circ} = \\frac43 = 1.333$, so $x = 133$. (Check with Snell: $\\frac{\\sin53^\\circ}{\\sin37^\\circ} = \\frac{0.8}{0.6} = \\frac43$.)"
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-23",
+   "type": "integer",
+   "type_id": "WO10",
+   "level": 2,
+   "level_reason": "Tests: bright fringes at n beta, dark fringes at (n - 1/2) beta (n = 1, 2, ...); opposite sides add.",
+   "question_text": "In a Young's double-slit experiment, light of wavelength $500\\ \\mathrm{nm}$ is used, the slit separation is $0.50\\ \\mathrm{mm}$ and the screen is $0.80\\ \\mathrm{m}$ away. The distance between the third dark fringe on one side of the central maximum and the fourth bright fringe on the other side is $x\\times10^{-1}\\ \\mathrm{mm}$. The value of $x$ is ______.",
+   "answer_int": 52,
+   "worked_solution": [
+    "$\\beta = \\frac{\\lambda D}{d} = \\frac{500\\times10^{-9}\\times0.80}{0.50\\times10^{-3}} = 0.80\\ \\mathrm{mm}$.",
+    "Third dark fringe: $2.5\\beta = 2.0\\ \\mathrm{mm}$; fourth bright fringe: $4\\beta = 3.2\\ \\mathrm{mm}$.",
+    "Opposite sides: $2.0 + 3.2 = 5.2\\ \\mathrm{mm}$, $x = 52$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-24",
+   "type": "integer",
+   "type_id": "WO12",
+   "level": 2,
+   "level_reason": "Tests: bright fringes of all wavelengths coincide where n1 l1 = n2 l2 = n3 l3: least common multiple of the three; y = (path difference) D / d.",
+   "question_text": "Light containing three wavelengths, $400\\ \\mathrm{nm}$, $500\\ \\mathrm{nm}$ and $600\\ \\mathrm{nm}$, falls on a double slit of slit separation $0.50\\ \\mathrm{mm}$; the screen is $1.2\\ \\mathrm{m}$ away. The least non-zero distance from the central maximum at which bright fringes of all three wavelengths coincide is $x\\times10^{-1}\\ \\mathrm{mm}$. The value of $x$ is ______.",
+   "answer_int": 144,
+   "worked_solution": [
+    "Bright fringes coincide where the path difference is a whole number of each wavelength: the least common multiple of $400$, $500$ and $600\\ \\mathrm{nm}$, which is $6000\\ \\mathrm{nm}$ (orders $15$, $12$, $10$).",
+    "$y = \\frac{6000\\times10^{-9}\\times1.2}{0.50\\times10^{-3}} = 14.4\\ \\mathrm{mm}$, $x = 144$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-25",
+   "type": "integer",
+   "type_id": "WO13",
+   "level": 2,
+   "level_reason": "Tests: a sheet adds extra path (mu - 1) t; a shift of m fringe widths means (mu - 1) t = m lambda.",
+   "question_text": "In a Young's double-slit experiment with light of wavelength $600\\ \\mathrm{nm}$, a thin glass sheet of refractive index $1.5$ is placed over one slit. The central maximum moves through exactly $4$ fringe widths. The thickness of the sheet is $x\\times10^{-1}\\ \\mu\\mathrm{m}$. The value of $x$ is ______.",
+   "answer_int": 48,
+   "worked_solution": [
+    "The sheet adds an extra optical path $(\\mu - 1)t$; each fringe width of shift corresponds to one wavelength of extra path.",
+    "$(1.5 - 1)t = 4\\times600\\ \\mathrm{nm}$, so $t = 4800\\ \\mathrm{nm} = 4.8\\ \\mu\\mathrm{m}$, $x = 48$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-26",
+   "type": "integer",
+   "type_id": "WO14",
+   "level": 3,
+   "level_reason": "Tests: at large angles use d sin(theta) = n lambda exactly; position on a flat screen y = D tan(theta), not D sin(theta) or n lambda D / d.",
+   "question_text": "In a double-slit experiment the slit separation is $2.0\\ \\mu\\mathrm{m}$ and the wavelength is $500\\ \\mathrm{nm}$. A flat screen is placed $1.0\\ \\mathrm{m}$ from the slits (a distance much larger than the slit separation), parallel to the plane of the slits. The distance on the screen between the first-order and the second-order bright fringes on the same side is ______ $\\mathrm{cm}$ (nearest integer).",
+   "answer_int": 32,
+   "worked_solution": [
+    "Here $\\frac{\\lambda}{d} = 0.25$ is not small, so use $d\\sin\\theta = n\\lambda$ exactly: $\\sin\\theta_1 = \\frac{0.5}{2.0} = 0.25$, $\\sin\\theta_2 = 0.50$ ($\\theta_2 = 30^\\circ$).",
+    "On a flat screen $y = D\\tan\\theta$: $y_1 = \\frac{0.25}{\\sqrt{1 - 0.0625}} = 0.258\\ \\mathrm{m}$, $y_2 = \\tan30^\\circ = 0.577\\ \\mathrm{m}$.",
+    "$y_2 - y_1 = 0.319\\ \\mathrm{m} \\approx 32\\ \\mathrm{cm}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-27",
+   "type": "integer",
+   "type_id": "WO15",
+   "level": 2,
+   "level_reason": "Tests: dark fringes at d sin(theta) = (n + 1/2) lambda with |sin(theta)| < 1: count both sides.",
+   "question_text": "In a double-slit experiment the slit separation is $2.76\\ \\mu\\mathrm{m}$ and the wavelength is $600\\ \\mathrm{nm}$. A large curved screen receives the light at all angles up to $90^\\circ$ on both sides of the central line. The total number of dark fringes (minima) on the screen is ______.",
+   "answer_int": 10,
+   "worked_solution": [
+    "Minima: $d\\sin\\theta = \\left(n + \\frac12\\right)\\lambda$ with $|\\sin\\theta| < 1$, so $n + \\frac12 < \\frac{d}{\\lambda} = \\frac{2.76}{0.6} = 4.6$.",
+    "$n = 0, 1, 2, 3, 4$: five minima on each side.",
+    "Total $= 10$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-28",
+   "type": "integer",
+   "type_id": "WO20",
+   "level": 3,
+   "level_reason": "Tests: the central diffraction maximum ends at sin(theta) = lambda / a; double-slit orders inside: n lambda / d < lambda / a, i.e. |n| < d / a; count both sides and the centre.",
+   "question_text": "In a double-slit experiment the distance between the centres of the two slits is $0.36\\ \\mathrm{mm}$ and each slit is $0.050\\ \\mathrm{mm}$ wide. The wavelength is $600\\ \\mathrm{nm}$ and the screen is $1.5\\ \\mathrm{m}$ away. The number of bright interference fringes lying within the central maximum of the single-slit diffraction pattern is ______.",
+   "answer_int": 15,
+   "worked_solution": [
+    "The central diffraction maximum extends to $\\sin\\theta = \\frac{\\lambda}{a}$; bright fringe $n$ is at $\\sin\\theta = \\frac{n\\lambda}{d}$.",
+    "Inside: $|n| < \\frac{d}{a} = \\frac{0.36}{0.050} = 7.2$, so $n = -7, \\dots, 7$.",
+    "Number $= 2\\times7 + 1 = 15$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-29",
+   "type": "integer",
+   "type_id": "WO21c",
+   "level": 4,
+   "level_reason": "Tests: first polariser passes half of unpolarised light; rotating analyser: average of cos^2 over a turn is 1/2; energy in one turn = power x period, T = 1 / (revolutions per second).",
+   "question_text": "Unpolarised light of intensity $80\\ \\mathrm{W\\,m^{-2}}$ and cross-section $5.0\\ \\mathrm{cm^2}$ falls normally on a fixed polariser. Behind it, an analyser rotates about the beam at $10$ revolutions per second. Both sheets are ideal polaroids: each transmits the electric-field component along its pass axis and absorbs all the rest (nothing is reflected). The total light energy absorbed by the polariser and the analyser together during one revolution of the analyser is ______ $\\mu\\mathrm{J}$.",
+   "answer_int": 3000,
+   "worked_solution": [
+    "Incident power: $80\\times5.0\\times10^{-4} = 0.040\\ \\mathrm{W}$.",
+    "After the polariser: $0.020\\ \\mathrm{W}$; after the rotating analyser the power is $0.020\\cos^2\\omega t$, whose average over a turn is $0.010\\ \\mathrm{W}$.",
+    "Absorbed on average: $0.040 - 0.010 = 0.030\\ \\mathrm{W}$.",
+    "One revolution lasts $0.10\\ \\mathrm{s}$: energy $= 0.030\\times0.10 = 3.0\\times10^{-3}\\ \\mathrm{J} = 3000\\ \\mu\\mathrm{J}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "wo-ct-30",
+   "type": "integer",
+   "type_id": "WO22",
+   "level": 3,
+   "level_reason": "Tests: multiply the Malus factors of consecutive sheets, starting with the half from the first sheet: (I0/2) cos^2(theta) cos^2(90 - theta); the middle sheet gives the most light at 45 degrees: I0/8.",
+   "question_text": "Unpolarised light of intensity $128\\ \\mathrm{W\\,m^{-2}}$ falls on a polaroid $P_1$. A second polaroid $P_3$, placed behind it, has its pass axis perpendicular to that of $P_1$. A third polaroid $P_2$ is placed between them with its pass axis at $30^\\circ$ to that of $P_1$. $P_2$ is now turned to the orientation that gives the largest intensity out of $P_3$. The intensity of the light coming out of $P_3$ rises by ______ $\\mathrm{W\\,m^{-2}}$.",
+   "answer_int": 4,
+   "worked_solution": [
+    "At $30^\\circ$: $I = \\frac{128}{2}\\cos^2 30^\\circ\\cos^2 60^\\circ = 64\\times\\frac34\\times\\frac14 = 12\\ \\mathrm{W\\,m^{-2}}$.",
+    "In general $I = \\frac{I_0}{2}\\cos^2\\theta\\sin^2\\theta = \\frac{I_0}{8}\\sin^2 2\\theta$, largest at $\\theta = 45^\\circ$: $\\frac{128}{8} = 16\\ \\mathrm{W\\,m^{-2}}$.",
+    "Rise $= 16 - 12 = 4\\ \\mathrm{W\\,m^{-2}}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 29 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  }
+ ]
+}

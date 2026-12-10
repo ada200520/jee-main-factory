@@ -1,0 +1,2974 @@
+{
+ "chapter": "Motion in a Plane",
+ "subject": "Physics",
+ "slug": "motion-in-a-plane",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Merged MAP04 into MAP02 and MAP23 into MAP18 (45 +/- alpha pairs are complementary angles). Split MAP01 (component form), MAP05 (figure components vs polygon symmetry), MAP29 (opposite point vs general heading), MAP46 (a_t = a_c integration vs power). Moved 13 questions to their deciding idea: ratio questions into MAP14, Q004/Q033 into MAP34 (equal horizontal velocity), Q131/Q142 into MAP15 (time symmetry), Q082 into MAP20. Added MAP47 (net acceleration, circular) and MAP48 (range of resultant), no Bhokal question. MAP13 dimensions is out of scope (Units and Measurements mis-tag): that is the 1 REAL GAP. Unsure: projectile on an incline not added (not NCERT); MAP38 rolling and MAP45 angular acceleration overlap Rotational Motion; a teacher should check MAP47/MAP48 frequency.",
+ "held_out_fit": "8/8 = 100%",
+ "n_types": 50,
+ "n_questions_placed": 147,
+ "warnings": [],
+ "types": [
+  {
+   "id": "MAP01a",
+   "name": "Resolution by an angle from a stated axis",
+   "deciding_idea": "The component along an axis is R cos(angle with that axis) and the other is R sin of it; first read which axis the angle is measured from",
+   "trap": "Using cos for the x-component when the angle is given from the y-axis",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Vectors: representation, addition and resolution",
+   "subtopic": "Resolution of a vector into components",
+   "variants": [
+    "angle given from the y-axis, one component given -> the other",
+    "sound of a plane heard from an angle while the plane is overhead: v_plane = v_sound cos(angle)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.722,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-EX0cmRwaf0Nbuoj1pnaQd",
+    "jee-hostserver001-lgnyee6z"
+   ],
+   "bhokal_topic": "Vectors: representation, addition and resolution",
+   "bhokal_subtopic": "Resolution of a vector into components",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lgnyee6z",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lgnyee6z",
+    "medium": "jee-hostserver001-EX0cmRwaf0Nbuoj1pnaQd"
+   }
+  },
+  {
+   "id": "MAP01b",
+   "name": "Vector in component form: magnitude, unit vector, add or subtract",
+   "deciding_idea": "Work with i, j, k components: |A| = sqrt(Ax^2 + Ay^2 + Az^2), unit vector = A/|A|, a vector of magnitude m along B is m times the unit vector of B, and sums or differences go component by component",
+   "trap": "Not normalising B before scaling, or subtracting in the wrong order (B - A vs A - B)",
+   "level": "1",
+   "shape": "single",
+   "topic": "Vectors: representation, addition and resolution",
+   "subtopic": "Resolution of a vector into components",
+   "variants": [
+    "vector with the magnitude of A along B -> its components",
+    "B - A given -> |B|",
+    "unit vector along the displacement between two points"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.152,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lsg77p5k",
+    "jee-hostserver001-1lgsx8o8b"
+   ],
+   "bhokal_topic": "Vectors: representation, addition and resolution",
+   "bhokal_subtopic": "Resolution of a vector into components",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lsg77p5k",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lsg77p5k"
+   }
+  },
+  {
+   "id": "MAP02",
+   "name": "Resultant of two vectors: magnitude and direction",
+   "deciding_idea": "R^2 = A^2 + B^2 + 2AB cos(theta) with tan(alpha) = B sin(theta)/(A + B cos(theta)); for equal magnitudes |A+B| = 2A cos(theta/2) and |A-B| = 2A sin(theta/2)",
+   "trap": "Using +2AB cos(theta) for |A-B|, or measuring the resultant's angle from the wrong vector",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Vectors: representation, addition and resolution",
+   "subtopic": "Resultant of two vectors by triangle and parallelogram law",
+   "variants": [
+    "perpendicular forces A and A/2 -> resultant",
+    "equal magnitudes: half-angle forms, |A-B| = |A+B| tan(theta/2)",
+    "resultant of (2Q+2P) and (2Q-2P) and its angle with Q",
+    "statement on the resultant of (P+Q) and (P-Q) at two angles"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.529,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktjncsc4",
+    "jee-hostserver001-1l5ak77sx",
+    "jee-hostserver001-1lh018ywo",
+    "jee-hostserver001-jaoe38c1lsd5t0u4",
+    "jee-hostserver001-lv7v3whh"
+   ],
+   "bhokal_topic": "Vectors: representation, addition and resolution",
+   "bhokal_subtopic": "Resultant of two vectors by triangle and parallelogram law",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 3,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsd5t0u4",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsd5t0u4",
+    "medium": "jee-hostserver001-1l5ak77sx"
+   }
+  },
+  {
+   "id": "MAP03",
+   "name": "Condition on |A+B|, |A-B| or the resultant gives the angle",
+   "deciding_idea": "Write the given condition (|A+B| = n|A-B|, resultant perpendicular to A, resultant equal to one force, doubling one force doubles R) with R^2 = A^2 + B^2 +/- 2AB cos(theta) and solve for cos(theta)",
+   "trap": "Using +2AB cos(theta) for |A-B|, or reading 'resultant perpendicular to A' as theta = 90 degrees instead of A + B cos(theta) = 0",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Vectors: representation, addition and resolution",
+   "subtopic": "Vector subtraction and special conditions on sum and difference",
+   "variants": [
+    "equal magnitudes, |A+B| = n|A-B| (or |A-B| = n|A+B|)",
+    "resultant perpendicular to A with |R| = B/2",
+    "|a+b| = sqrt2 |a-b| with cos(theta) given -> ratio of magnitudes",
+    "one force three times the other, resultant equals the larger -> angle",
+    "doubling one force doubles the resultant -> angle"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2019": 2,
+    "2021": 1,
+    "2022": 1,
+    "2024": 3
+   },
+   "last": 2024,
+   "importance": 3.077,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-10-s2-phy-15",
+    "jee-hostserver001-1krwalshv",
+    "jee-hostserver001-1l547i59w",
+    "jee-hostserver001-luxwe02b",
+    "jee-hostserver001-luz2u47j",
+    "pyq-jm-2024-04-04-s1-phy-29",
+    "pyq-jm-2019-01-10-s2-phy-20"
+   ],
+   "bhokal_topic": "Vectors: representation, addition and resolution",
+   "bhokal_subtopic": "Vector subtraction and special conditions on sum and difference",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 7,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-luxwe02b",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-luxwe02b"
+   }
+  },
+  {
+   "id": "MAP05a",
+   "name": "Resultant of vectors drawn in a figure: add components",
+   "deciding_idea": "Resolve each drawn vector along x and y using its marked angle, add the components, then R = sqrt(Rx^2 + Ry^2) and tan(alpha) = Ry/Rx",
+   "trap": "Taking an angle from the wrong axis, or dropping the sign of a component in another quadrant",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Vectors: representation, addition and resolution",
+   "subtopic": "Resultant of three or more vectors and zero resultant",
+   "variants": [
+    "three equal vectors at marked angles -> |R|",
+    "five forces drawn -> resultant vector",
+    "direction of OA + OB - OC with the x-axis",
+    "hard: angle between A and A - B from a figure"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the vectors drawn from one point with their magnitudes and angles to the axes"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 3,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.623,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktdys8df",
+    "pyq-jm-2021-08-26-s1-q18",
+    "pyq-jm-2024-04-08-s1-phy-28",
+    "jee-hostserver001-1ktbnmv86"
+   ],
+   "bhokal_topic": "Vectors: representation, addition and resolution",
+   "bhokal_subtopic": "Resultant of three or more vectors and zero resultant",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktdys8df",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/motion-in-a-plane/anchor_imgs/jee-hostserver001-1ktdys8df-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-08-s1-phy-28",
+    "medium": "jee-hostserver001-1ktdys8df",
+    "hard": "jee-hostserver001-1ktbnmv86"
+   }
+  },
+  {
+   "id": "MAP05b",
+   "name": "Polygon law and symmetry in a regular figure",
+   "deciding_idea": "Use head-to-tail closure and symmetry: vectors from the centre to the vertices of a regular polygon add to zero, so sums like AB + AC + ... reduce to a multiple of AO",
+   "trap": "Adding chord lengths as numbers, or missing the AO term in each vector",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Vectors: representation, addition and resolution",
+   "subtopic": "Resultant of three or more vectors and zero resultant",
+   "variants": [
+    "octagon: AB + AC + ... + AH given AO",
+    "points on a semicircular arc: AB + AC + AD in terms of AO",
+    "regular hexagon: sum of the vectors from one vertex"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the regular polygon or semicircle with the chord vectors drawn"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-coJDE6JjSbzPsbQVPC1klryjdga",
+    "pyq-jm-2021-07-27-s1-phy-A07"
+   ],
+   "bhokal_topic": "Vectors: representation, addition and resolution",
+   "bhokal_subtopic": "Resultant of three or more vectors and zero resultant",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-coJDE6JjSbzPsbQVPC1klryjdga",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/motion-in-a-plane/anchor_imgs/jee-hostserver001-coJDE6JjSbzPsbQVPC1klryjdga-stem.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-coJDE6JjSbzPsbQVPC1klryjdga"
+   }
+  },
+  {
+   "id": "MAP06",
+   "name": "Dot product: angle, perpendicularity, projection",
+   "deciding_idea": "A.B = AB cos(theta) = AxBx + AyBy + AzBz: zero means perpendicular, cos(theta) = A.B/(AB), the component of A along B is A.B/|B| and the vector projection is (A.B/|B|^2) B",
+   "trap": "Dividing by |A| instead of |B|, or giving the scalar component when the vector projection is asked",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Dot product and cross product",
+   "subtopic": "Dot product: angle, perpendicularity, projection and work",
+   "variants": [
+    "vector projection of A on B",
+    "magnitude of the component of A along B",
+    "projection zero -> unknown component",
+    "perpendicular vectors -> unknown m",
+    "perpendicular plus a linear condition -> ratio a:b",
+    "angle between two vectors from components",
+    "hard: equal magnitudes and perpendicular together -> two equations in two unknowns"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 1,
+    "2022": 2,
+    "2023": 2,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 4.171,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krstql6h",
+    "jee-hostserver001-1l6i1ze2l",
+    "jee-hostserver001-1l6mb4kpu",
+    "jee-hostserver001-1ldwrrpm6",
+    "jee-hostserver001-1ldyevd0h",
+    "jee-hostserver001-m6srn0cc",
+    "jee2025-jee_main_2025_2301_s1_q50"
+   ],
+   "bhokal_topic": "Dot product and cross product",
+   "bhokal_subtopic": "Dot product: angle, perpendicularity, projection and work",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 4,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "jee2025-jee_main_2025_2301_s1_q50",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-plane/anchor_imgs/jee2025-jee_main_2025_2301_s1_q50.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldwrrpm6",
+    "medium": "jee2025-jee_main_2025_2301_s1_q50",
+    "hard": "jee-hostserver001-m6srn0cc"
+   }
+  },
+  {
+   "id": "MAP07",
+   "name": "Cross product properties: anticommutative, zero for parallel vectors",
+   "deciding_idea": "A x B = -(B x A), so A x B = B x A only when A x B = 0, i.e. the vectors are parallel or antiparallel (theta = 0 or 180 degrees); A x A = 0 for every vector",
+   "trap": "Answering 90 degrees, or missing 180 degrees when the answer range is 0-360 degrees",
+   "level": "1",
+   "shape": "single",
+   "topic": "Dot product and cross product",
+   "subtopic": "Cross product: magnitude, direction and area",
+   "variants": [
+    "angle when A x B = B x A",
+    "value of theta in (0, 360) degrees",
+    "which statement is true for A x A or A.A of a constant-magnitude vector"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2004": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.745,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-9kfKtUC7KzYG4UTz",
+    "jee-hostserver001-FRgd3QyfxzTDNx0wrY1klt3fvsx",
+    "jee-hostserver001-1l5ak67ib"
+   ],
+   "bhokal_topic": "Dot product and cross product",
+   "bhokal_subtopic": "Cross product: magnitude, direction and area",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l5ak67ib",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l5ak67ib"
+   }
+  },
+  {
+   "id": "MAP08",
+   "name": "Cross product by determinant: perpendicular unit vector and area",
+   "deciding_idea": "Evaluate A x B as a determinant; it is perpendicular to both, |A x B| = AB sin(theta) = area of the parallelogram on A and B, and the unit normal is (A x B)/|A x B|",
+   "trap": "Forgetting to divide by |A x B|, or reversing the order and so the sign",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Dot product and cross product",
+   "subtopic": "Cross product: magnitude, direction and area",
+   "variants": [
+    "unit vector along P x Q",
+    "unit vector perpendicular to two given vectors",
+    "area of a parallelogram or triangle (half of |A x B|)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldui6nio"
+   ],
+   "bhokal_topic": "Dot product and cross product",
+   "bhokal_subtopic": "Cross product: magnitude, direction and area",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldui6nio",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldui6nio"
+   }
+  },
+  {
+   "id": "MAP09",
+   "name": "Dot and cross product in one question",
+   "deciding_idea": "Use both products together: A.B = |A x B| gives tan(theta) = 1 (45 degrees); the normal to the plane of A and B is A x B; A.(B x C) = 0 means A, B, C are coplanar",
+   "trap": "Taking A.B = |A x B| as perpendicular, or a sign slip in the determinant of B x C",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Dot product and cross product",
+   "subtopic": "Dot and cross product together, triple product and coplanar vectors",
+   "variants": [
+    "A.B = |A x B| -> |A - B|",
+    "A.(B x C) = 0 -> unknown x",
+    "new directions normal to the planes of A,B and A,C -> angle between them"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.295,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krsxbjnt",
+    "jee-hostserver001-ditCSzGW4WhUWtlFQ71krpnfxmb",
+    "jee-hostserver001-lvc57cvn"
+   ],
+   "bhokal_topic": "Dot product and cross product",
+   "bhokal_subtopic": "Dot and cross product together, triple product and coplanar vectors",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lvc57cvn",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lvc57cvn"
+   }
+  },
+  {
+   "id": "MAP10",
+   "name": "Constant acceleration in a plane",
+   "deciding_idea": "Apply v = u + at and s = ut + at^2/2 separately along x and y; the two directions share only the time t",
+   "trap": "Adding the magnitudes of u and a instead of working component by component",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Kinematics in a plane",
+   "subtopic": "Motion with constant acceleration in a plane",
+   "variants": [
+    "speed after t from u and a vectors",
+    "x-coordinate when y reaches a value",
+    "time and y when x reaches a value",
+    "speed when the x-coordinate is given",
+    "projectile with a constant horizontal wind acceleration"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2009": 1,
+    "2020": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.187,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-pBN5sjfn3CUEa9mv",
+    "jee-hostserver001-ZxjUBxMWqDW8EEUc0z7k9k2k5l8xvqh",
+    "jee-hostserver001-hDRWmi5w2yihs2aXhHjgy2xukf6dfz1n",
+    "jee-hostserver001-jaoe38c1lsc42dju"
+   ],
+   "bhokal_topic": "Kinematics in a plane",
+   "bhokal_subtopic": "Motion with constant acceleration in a plane",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ZxjUBxMWqDW8EEUc0z7k9k2k5l8xvqh",
+   "anchor_level": "easy",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-ZxjUBxMWqDW8EEUc0z7k9k2k5l8xvqh",
+    "medium": "jee-hostserver001-jaoe38c1lsc42dju"
+   }
+  },
+  {
+   "id": "MAP11",
+   "name": "Velocity and acceleration from position vector",
+   "deciding_idea": "Differentiate the position vector component by component (v = dr/dt, a = dv/dt); speed is |v| and the direction is the angle of v with the stated axis",
+   "trap": "Differentiating the magnitude |r| instead of the components, or measuring the angle from the wrong axis",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Kinematics in a plane",
+   "subtopic": "Velocity and acceleration vectors from position as a function of time",
+   "variants": [
+    "x = a cos(wt), y = a sin(wt), z = awt -> speed",
+    "r = cos(wt) i + sin(wt) j: v perpendicular to r, a antiparallel to r",
+    "direction of v at t = 2 s from v(t)",
+    "acceleration at t = 1 s from x(t), y(t)",
+    "magnitude and direction of v at t from r(t)",
+    "reverse: integrate a(t) or v(t) with the initial condition"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.849,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-IEMsrMGJtZxDTzgVgsHBJ",
+    "jee-hostserver001-FallPqJDbo23S96oK07k9k2k5hhu0w3",
+    "jee-hostserver001-vqJtPg0eqiAK91QJmL1kmioyfet",
+    "jee-hostserver001-1l6npzmwm",
+    "jee-hostserver001-jaoe38c1lsc2sfsy",
+    "jee2025-jee_main_2025_2401_s2_q44"
+   ],
+   "bhokal_topic": "Kinematics in a plane",
+   "bhokal_subtopic": "Velocity and acceleration vectors from position as a function of time",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 4,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-jaoe38c1lsc2sfsy",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsc2sfsy",
+    "medium": "jee2025-jee_main_2025_2401_s2_q44"
+   }
+  },
+  {
+   "id": "MAP12",
+   "name": "Equation of path of motion",
+   "deciding_idea": "Eliminate t between x(t) and y(t), or write dy/dx = vy/vx and integrate, to get the path; a constant acceleration not parallel to the initial velocity gives a parabola",
+   "trap": "Calling the motion straight-line just because the acceleration is constant",
+   "level": "2",
+   "shape": "chain",
+   "topic": "Kinematics in a plane",
+   "subtopic": "Equation of the path of a particle",
+   "variants": [
+    "v = k(y i + x j) -> y^2 - x^2 = constant",
+    "x = 2 + 4t, y = 3t + 8t^2 -> nature of the motion",
+    "x(t), y(t) given -> equation of the path"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2010": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.668,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-c0mxFZH47FebQVdS",
+    "jee-hostserver001-lv0vxm48"
+   ],
+   "bhokal_topic": "Kinematics in a plane",
+   "bhokal_subtopic": "Equation of the path of a particle",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv0vxm48",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv0vxm48"
+   }
+  },
+  {
+   "id": "MAP13",
+   "name": "Dimensional analysis of kinematic quantities",
+   "deciding_idea": "Every term of a sum has the same dimension, so find each constant's dimension from that",
+   "trap": "Not recognising that sin t needs dimensionless argument",
+   "level": "2",
+   "shape": "single",
+   "topic": "Units and dimensions used in kinematics",
+   "subtopic": "Dimensional analysis: checking and deriving relations",
+   "variants": [
+    "x=A sin t + B cos^2 t + C t^2 + D"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.25,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Dimensional analysis belongs to Units and Measurements (Bhokal tag 'Units and dimensions used in kinematics'); Q136 and the 2026 Q146 (potential energy V = A sqrt(x)/(x + B)) test no motion-in-a-plane idea",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2025-01-23-s1-phy-19",
+    "pyq-jm-2026-04-06-s1-q27"
+   ],
+   "bhokal_topic": "Units and dimensions used in kinematics",
+   "bhokal_subtopic": "Dimensional analysis: checking and deriving relations",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "MAP14",
+   "name": "Ground projectile: T, H, R by formula, scaling and ratios",
+   "deciding_idea": "With ux = u cos(theta) and uy = u sin(theta) use T = 2u sin(theta)/g, H = u^2 sin^2(theta)/2g, R = u^2 sin(2 theta)/g; compare two cases by dividing the formulas (H and R scale as u^2)",
+   "trap": "Angle given from the vertical (swap sin and cos), or using sin(theta) instead of sin(2 theta) in R",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Projectile motion",
+   "subtopic": "Projectile from the ground: time of flight, maximum height and range",
+   "variants": [
+    "H and time to the top for given u and theta",
+    "new H when the speed is halved",
+    "range at 15 degrees given -> range at 45 degrees",
+    "ratio of ranges or heights of two projectiles at given angles and speeds",
+    "angle measured from the vertical: H against the angle (graph options)",
+    "average velocity from launch to the top",
+    "hard: speed taken from uniform circular motion (v = 2 pi R/T) with H = 4R -> angle"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 11,
+    "what": "only the graph-choice form: sketches of H (or R) against the angle of projection as options"
+   },
+   "n_all": 9,
+   "n_2019_26": 9,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 3,
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.803,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktfndfkj",
+    "jee-hostserver001-1lgxx3mgg",
+    "jee-hostserver001-lsbla2py",
+    "jee-hostserver001-lv9s25lo",
+    "pyq-jm-2025-04-03-s1-phy-09",
+    "pyq-jm-2026-04-04-s1-q31",
+    "pyq-jm-2022-07-26-s2-phy-A01",
+    "pyq-jm-2023-04-08-s1-q39",
+    "pyq-jm-2023-04-10-s2-q38"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Projectile from the ground: time of flight, maximum height and range",
+   "topic_source": "model",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 7,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 11,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2025-04-03-s1-phy-09",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/motion-in-a-plane/anchor_imgs/pyq-jm-2025-04-03-s1-phy-09-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-04-s1-q31",
+    "medium": "pyq-jm-2025-04-03-s1-phy-09",
+    "hard": "jee-hostserver001-lsbla2py"
+   }
+  },
+  {
+   "id": "MAP15",
+   "name": "Time to the top and symmetry of the vertical motion",
+   "deciding_idea": "Time to the top is u sin(theta)/g; the vertical motion is symmetric about it, so two times at the same height add to T and the last second before the top mirrors the first second of fall (g/2)",
+   "trap": "Averaging the two times as the time of flight, or forgetting that the last second before the top covers only g/2",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Projectile motion",
+   "subtopic": "Projectile from the ground: time of flight, maximum height and range",
+   "variants": [
+    "same height at 3 s and 5 s -> speed of projection",
+    "inclination zero after t s -> theta in terms of R and t",
+    "height in the first second vs the last second before the top",
+    "top at 2 s, lands on a roof at 3 s -> roof height",
+    "hard: R and t given symbolically -> theta"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 1,
+    "2023": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.172,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5c2upa5",
+    "jee-hostserver001-1lguyit55",
+    "pyq-jm-2026-01-24-s1-q26",
+    "jee2025-jee_main_2025_2201_s1_q48"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Projectile from the ground: time of flight, maximum height and range",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s1-q26",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-plane/anchor_imgs/pyq-jm-2026-01-24-s1-q26.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s1-q26",
+    "hard": "jee-hostserver001-1l5c2upa5"
+   }
+  },
+  {
+   "id": "MAP16",
+   "name": "Maximum range and greatest height with the same speed",
+   "deciding_idea": "With the same throwing speed, R_max = u^2/g at 45 degrees and the greatest height (thrown straight up) is u^2/2g, so R_max = 2 H_max; the wetted area of a fountain is pi R_max^2",
+   "trap": "Using the height at 45 degrees (u^2/4g) as the greatest height a person can throw",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Projectile motion",
+   "subtopic": "Maximum range, complementary angles and relation between range and height",
+   "variants": [
+    "greatest height from the maximum range",
+    "maximum range from the greatest height",
+    "area wetted by a fountain",
+    "assertion: 45 degrees gives maximum range because sin(2 theta) = 1",
+    "farthest reach of bullets fired in all directions -> speed"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 4,
+   "years": {
+    "2011": 1,
+    "2012": 1,
+    "2022": 1,
+    "2023": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.763,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-MELyuSXzxqi9f8q1",
+    "jee-hostserver001-haPdUvKfscDSHeJt",
+    "jee-hostserver001-1l54vi0gs",
+    "jee-hostserver001-1ldye79sy",
+    "pyq-jm-2026-04-04-s2-q47",
+    "jee-hostserver001-1lh24d4cw"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Maximum range, complementary angles and relation between range and height",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 4,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s2-q47",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-plane/anchor_imgs/pyq-jm-2026-04-04-s2-q47.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-04-s2-q47"
+   }
+  },
+  {
+   "id": "MAP17",
+   "name": "Range-height relation fixes the angle",
+   "deciding_idea": "Set R = k H to get tan theta = 4/k",
+   "trap": "Using sin2 and sin^2 identities wrongly",
+   "level": "1-2",
+   "shape": "chain",
+   "topic": "Projectile motion",
+   "subtopic": "Maximum range, complementary angles and relation between range and height",
+   "variants": [
+    "R=H",
+    "R=3H find the range",
+    "same range and height angle"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.05,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6f59icd",
+    "jee-hostserver001-lv3vec4o",
+    "jee-hostserver001-m9gxgbfa"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Maximum range, complementary angles and relation between range and height",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv3vec4o",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv3vec4o",
+    "medium": "jee-hostserver001-m9gxgbfa"
+   }
+  },
+  {
+   "id": "MAP18",
+   "name": "Same range at the same speed: complementary angles",
+   "deciding_idea": "At the same speed equal range needs theta and 90 - theta (or 45 +/- alpha); then H1/H2 = tan^2(theta), T1/T2 = tan(theta), H1 + H2 = u^2/2g, R = 4 sqrt(H1 H2) and T1 T2 = 2R/g",
+   "trap": "Assuming equal heights or equal times because the ranges are equal",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Projectile motion",
+   "subtopic": "Maximum range, complementary angles and relation between range and height",
+   "variants": [
+    "T1 T2 = 2R/g: R from the two times of flight",
+    "one angle 60 degrees -> sum of the two heights",
+    "42 vs 48 degrees: compare R and H",
+    "45 +/- alpha: ratio of heights or of times of flight",
+    "R^2 = 16 h1 h2",
+    "hard: assertion-reason linking R, h1, h2"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 7,
+   "years": {
+    "2004": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.716,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-RGEl2z5XwI22hTpF",
+    "jee-hostserver001-RS2kF4dWR8yra2pq6r3rsa0w2w9jx7pix10",
+    "jee-hostserver001-1ktmncywt",
+    "jee-hostserver001-1l59ltdki",
+    "jee-hostserver001-ldo7i1br",
+    "jee-hostserver001-m6qk8hvk",
+    "pyq-jm-2025-04-07-s1-phy-16",
+    "pyq-jm-2026-04-08-s2-phy-31"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Comparing two projectiles: equal range, equal time or equal speed",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 1,
+    "medium": 5,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-04-08-s2-phy-31",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-plane/anchor_imgs/pyq-jm-2026-04-08-s2-phy-31.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ktmncywt",
+    "medium": "pyq-jm-2026-04-08-s2-phy-31",
+    "hard": "jee-hostserver001-1l59ltdki"
+   }
+  },
+  {
+   "id": "MAP19",
+   "name": "Equation of trajectory",
+   "deciding_idea": "Match y = x tan(theta) - g x^2/(2u^2 cos^2(theta)) (or y = x tan(theta)(1 - x/R)) to the given equation to read tan(theta), u, R and H",
+   "trap": "Matching the x^2 coefficient to g/2u^2 without the cos^2(theta)",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Projectile motion",
+   "subtopic": "Equation of trajectory, wall and obstacle problems",
+   "variants": [
+    "initial velocity (i + 2j) -> equation of the path",
+    "y = 2x - 9x^2 -> theta0 and v0",
+    "y = alpha x - beta x^2 -> theta and H",
+    "unit horizontal velocity and y = 5x(1 - x) -> vertical velocity",
+    "y = x - x^2/20 -> H",
+    "ball just clears a wall of height h at distance x"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2013": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.514,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xyWMmXYRgE7jKZJV",
+    "jee-hostserver001-1jmv4n4kvg5j2lwmpD3rsa0w2w9jx3m3zs1",
+    "jee-hostserver001-RYaTrkX64f11MNp5vg1klulspsw",
+    "jee-hostserver001-1l6gnevp4",
+    "jee-hostserver001-1lgyqw4iu"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Equation of trajectory, wall and obstacle problems",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgyqw4iu",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgyqw4iu"
+   }
+  },
+  {
+   "id": "MAP20",
+   "name": "Projectile velocity at any instant: vx constant, vy = u sin(theta) - gt",
+   "deciding_idea": "The horizontal velocity u cos(theta) never changes and vy = u sin(theta) - gt, so speed, direction, momentum change and speed at the top follow from these two parts",
+   "trap": "Letting the horizontal part change, or taking the speed at the top as zero",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Projectile motion",
+   "subtopic": "Velocity, speed and direction of a projectile at a given time or height",
+   "variants": [
+    "velocity at t = 2 s",
+    "inclination after t s: tan(beta) = tan(alpha) - gt/(u cos(alpha))",
+    "speed at the top = u cos(theta) -> theta -> time of flight",
+    "speed when the direction is 45 degrees -> u (u cos(theta) = v cos 45)",
+    "angle with the horizontal at t from x(t), y(t)",
+    "change in momentum between two marked points = change of the vertical part only",
+    "hard: speed known after 2 s, u unknown -> quadratic, then H"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 14,
+    "what": "only when the angle is read from the drawn path: the trajectory with launch angle and points A, B marked"
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 1,
+    "2022": 2,
+    "2023": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 4.671,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-18-s2-q21",
+    "jee-hostserver001-1l57pde0b",
+    "jee-hostserver001-1l5bcceac",
+    "jee-hostserver001-1lgswxwfv",
+    "pyq-jm-2026-01-22-s1-q26",
+    "pyq-jm-2026-04-04-s2-q29",
+    "jee-hostserver001-1ldpjmv71"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Velocity, speed and direction of a projectile at a given time or height",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 4,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 14,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1l57pde0b",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-22-s1-q26",
+    "medium": "jee-hostserver001-1l57pde0b",
+    "hard": "jee-hostserver001-1l5bcceac"
+   }
+  },
+  {
+   "id": "MAP21",
+   "name": "Radius of curvature of the path: r = v^2/a_normal",
+   "deciding_idea": "Only the acceleration part perpendicular to the velocity bends the path: for a projectile a_n = g cos(alpha) (alpha = angle of the velocity with the horizontal at that instant) and r = v^2/a_n; at the top r = u^2 cos^2(theta)/g",
+   "trap": "Using the full g, or the initial speed and angle at a later instant",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Projectile motion",
+   "subtopic": "Velocity, speed and direction of a projectile at a given time or height",
+   "variants": [
+    "radius of curvature at t = 1 s",
+    "radius at the top",
+    "radius just after launch: u^2/(g cos(theta))"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-NqvTe2S7LfrbBiP8jttgK"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Velocity, speed and direction of a projectile at a given time or height",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-NqvTe2S7LfrbBiP8jttgK",
+   "anchor_level": "hard",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-NqvTe2S7LfrbBiP8jttgK"
+   }
+  },
+  {
+   "id": "MAP22",
+   "name": "Equal time of flight or equal height: equal vertical velocity",
+   "deciding_idea": "T, H and the time to the top depend only on u sin(theta) (and H = gT^2/8), so equal T or H means u1 sin(theta1) = u2 sin(theta2), and a ratio of heights gives the ratio of times as its square root",
+   "trap": "Equating the whole speeds, or using an angle from the vertical as if from the horizontal",
+   "level": "1-2",
+   "shape": "chain",
+   "topic": "Projectile motion",
+   "subtopic": "Comparing two projectiles: equal range, equal time or equal speed",
+   "variants": [
+    "speeds in ratio sqrt3:sqrt2 reach the same height -> angle",
+    "vertical throw and angled throw stay in air equally long -> ratio of heights",
+    "same time to the top at 30 and 45 degrees -> ratio of speeds",
+    "H1 = 8 H2 at the same speed -> T1/T2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 3,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.229,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5w1xu86",
+    "jee-hostserver001-1l6jk4syj",
+    "pyq-jm-2022-07-26-s1-phy-19",
+    "pyq-jm-2025-04-08-s2-phy-04"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Comparing two projectiles: equal range, equal time or equal speed",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l5w1xu86",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l5w1xu86",
+    "medium": "pyq-jm-2025-04-08-s2-phy-04"
+   }
+  },
+  {
+   "id": "MAP24",
+   "name": "Horizontal projection from a height",
+   "deciding_idea": "From a height h the fall time is sqrt(2h/g) whatever the horizontal speed; horizontal distance = v t and the landing speed is sqrt(v^2 + 2gh)",
+   "trap": "Using the total speed for the fall time, or adding the two speeds as numbers",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Projectile motion",
+   "subtopic": "Horizontal projection and projectile from a height",
+   "variants": [
+    "landing speed of a stone thrown from a cliff",
+    "distance of a helicopter from the target when the packet is dropped",
+    "landing distance when the speed and tower height change",
+    "displacement of the landing point from the release point"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.48,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-31-s1-q19",
+    "jee-hostserver001-1ldofpzui",
+    "jee-hostserver001-lv3xmamv",
+    "jee-hostserver001-m9e3ocqp"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Horizontal projection and projectile from a height",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9e3ocqp",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9e3ocqp",
+    "medium": "jee-hostserver001-lv3xmamv"
+   }
+  },
+  {
+   "id": "MAP25",
+   "name": "Projectile at an angle from a height",
+   "deciding_idea": "Measure y from the launch point with the height as a drop: y = u sin(theta) t - g t^2/2; back at the launch level the ground formulas apply, below it solve the quadratic in t",
+   "trap": "Using the ground range formula for a landing below the launch point, or bringing in the height when the ball is back at launch level",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Projectile motion",
+   "subtopic": "Horizontal projection and projectile from a height",
+   "variants": [
+    "distance when the ball is back at the launch height",
+    "time to reach the ground when thrown at an angle from a tower",
+    "landing speed sqrt(u^2 + 2gh)",
+    "greatest height above the ground"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2003": 1
+   },
+   "last": 2003,
+   "importance": 0.006,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-LRr2aKrWHi1D7pDg"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Projectile from the ground: time of flight, maximum height and range",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-LRr2aKrWHi1D7pDg",
+   "anchor_level": "easy",
+   "anchor_year": "2003",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-LRr2aKrWHi1D7pDg"
+   }
+  },
+  {
+   "id": "MAP26",
+   "name": "Ball rolling off a stairway: which step it hits",
+   "deciding_idea": "The path from the top step is y = g x^2/(2u^2); the least speed to reach step n makes the path just pass the edge of step n-1 at (x, y) = ((n-1)w, (n-1)h)",
+   "trap": "Putting the ball at the edge of step n itself, or checking only the first step",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Projectile motion",
+   "subtopic": "Horizontal projection and projectile from a height",
+   "variants": [
+    "minimum speed to clear steps"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lsf2c9hr"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Horizontal projection and projectile from a height",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsf2c9hr",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-jaoe38c1lsf2c9hr"
+   }
+  },
+  {
+   "id": "MAP27",
+   "name": "Elastic bounce turns the velocity horizontal: maximise the fall time",
+   "deciding_idea": "A horizontal velocity after the bounce does not change the remaining vertical fall, so the total time sqrt(2(H-h)/g) + sqrt(2h/g) is maximised over h",
+   "trap": "Thinking the horizontal speed after the bounce changes the time to fall",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Projectile motion",
+   "subtopic": "Horizontal projection and projectile from a height",
+   "variants": [
+    "falling body hits an inclined plane and travels horizontally"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-01-31-s1-phy-25"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Horizontal projection and projectile from a height",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-01-31-s1-phy-25",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-plane/anchor_imgs/pyq-jm-2024-01-31-s1-phy-25.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2024-01-31-s1-phy-25"
+   }
+  },
+  {
+   "id": "MAP28",
+   "name": "Projectile thrown from a moving frame",
+   "deciding_idea": "Add the vehicle's velocity to the throw's horizontal component; time depends only on vertical speed",
+   "trap": "Forgetting that the ball keeps the vehicle's velocity at release (not its acceleration), or giving zero range for the bank observer",
+   "level": "2",
+   "shape": "chain",
+   "topic": "Projectile motion",
+   "subtopic": "Projectile thrown from a moving vehicle, boat or lift",
+   "variants": [
+    "ball released from an accelerating truck -> velocity on hitting the ground",
+    "ball thrown vertically from a boat going downstream -> range seen from the bank",
+    "ball thrown up from a moving train"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5w1teip",
+    "jee-hostserver001-m6qn64o3",
+    "jee2025-jee_main_2025_2901_s1_q47"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Projectile thrown from a moving vehicle, boat or lift",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6qn64o3",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6qn64o3"
+   }
+  },
+  {
+   "id": "MAP29a",
+   "name": "River: reach the point directly opposite (shortest path)",
+   "deciding_idea": "Head upstream so the drift cancels: sin(alpha) = v_river/v_boat (angle with the flow 90 + alpha), possible only if v_boat > v_river; time = d/sqrt(vb^2 - vr^2)",
+   "trap": "Heading straight across, or giving the angle with the normal when the angle with the flow is asked",
+   "level": "1-2",
+   "shape": "chain",
+   "topic": "Relative motion in two dimensions",
+   "subtopic": "River-boat: shortest path, heading upstream and reaching a point",
+   "variants": [
+    "direction with respect to the flow (120 or 150 degrees)",
+    "angle with the flow given -> river speed",
+    "time to cross along the shortest path"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.865,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-mG1tloVLkEn6UfkpdErqQ",
+    "jee-hostserver001-anTz96GHNUDdELsewo1kmkrt6h4",
+    "jee-hostserver001-qESm4glJNeyyZYmUeM1kmiq39no"
+   ],
+   "bhokal_topic": "Relative motion in two dimensions",
+   "bhokal_subtopic": "River-boat: shortest path, heading upstream and reaching a point",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-anTz96GHNUDdELsewo1kmkrt6h4",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-anTz96GHNUDdELsewo1kmkrt6h4"
+   }
+  },
+  {
+   "id": "MAP29b",
+   "name": "River: general heading or reaching a given point",
+   "deciding_idea": "Split the boat's velocity: only the part perpendicular to the bank crosses (t = d/(vb sin(theta))), the along-bank parts with the river give the drift; to reach a point B the resultant velocity must point along AB",
+   "trap": "Using the full boat speed for the crossing time, or forgetting the river adds to the along-bank part",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Relative motion in two dimensions",
+   "subtopic": "River-boat: shortest path, heading upstream and reaching a point",
+   "variants": [
+    "heading at 150 degrees to the flow, crossing time -> river width",
+    "hard: AB at 30 degrees to the flow, equal speeds -> heading with AB (velocity triangle)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "the river with A, B and the angle of AB to the flow, when B is not directly opposite"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-27-s2-phy-09",
+    "jee-hostserver001-m9dunrgf"
+   ],
+   "bhokal_topic": "Relative motion in two dimensions",
+   "bhokal_subtopic": "River-boat: shortest path, heading upstream and reaching a point",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9dunrgf",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9dunrgf",
+    "hard": "pyq-jm-2021-07-27-s2-phy-09"
+   }
+  },
+  {
+   "id": "MAP30",
+   "name": "River: shortest time and drift",
+   "deciding_idea": "Heading perpendicular to the flow gives the least time t = d/v_boat; the drift along the bank is v_river times t",
+   "trap": "Using the resultant speed for the crossing time, or letting the drift cancel on a return trip (it adds)",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Relative motion in two dimensions",
+   "subtopic": "River-boat: shortest time to cross and drift",
+   "variants": [
+    "strokes normal to the flow, drift given -> river speed",
+    "round trip in least time -> total time and total drift"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.762,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldpmvb3w",
+    "pyq-jm-2026-01-21-s2-q41"
+   ],
+   "bhokal_topic": "Relative motion in two dimensions",
+   "bhokal_subtopic": "River-boat: shortest time to cross and drift",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldpmvb3w",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldpmvb3w",
+    "medium": "pyq-jm-2026-01-21-s2-q41"
+   }
+  },
+  {
+   "id": "MAP31",
+   "name": "Closest approach of two ships",
+   "deciding_idea": "In the frame of one ship the other moves with v_rel = vB - vA; the least distance is the perpendicular from the first ship to the line of relative motion, reached at t = -(r.v_rel)/|v_rel|^2",
+   "trap": "Using the ships' own velocities instead of the relative velocity",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Relative motion in two dimensions",
+   "subtopic": "Closest approach, collision and crossing conditions",
+   "variants": [
+    "two ships with velocity vectors and an initial separation -> time of closest approach",
+    "least separation",
+    "condition to collide: relative velocity along the line joining them"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-sdkRni7JNbzv7DlroNM0I"
+   ],
+   "bhokal_topic": "Relative motion in two dimensions",
+   "bhokal_subtopic": "Closest approach, collision and crossing conditions",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-sdkRni7JNbzv7DlroNM0I",
+   "anchor_level": "hard",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-sdkRni7JNbzv7DlroNM0I"
+   }
+  },
+  {
+   "id": "MAP32",
+   "name": "Relative velocity of two bodies",
+   "deciding_idea": "v_AB = v_A - v_B as vectors including components of the 1-D positions as functions of time",
+   "trap": "Subtracting speeds not vectors",
+   "level": "2",
+   "shape": "single",
+   "topic": "Relative motion in two dimensions",
+   "subtopic": "Relative velocity of two moving bodies",
+   "variants": [
+    "x(t) and y(t) particles at t=1"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-UkRHjiSuqelinbY9pF7k9k2k5gya6di"
+   ],
+   "bhokal_topic": "Relative motion in two dimensions",
+   "bhokal_subtopic": "Relative velocity of two moving bodies",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-UkRHjiSuqelinbY9pF7k9k2k5gya6di",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-UkRHjiSuqelinbY9pF7k9k2k5gya6di"
+   }
+  },
+  {
+   "id": "MAP33",
+   "name": "Rain and man: apparent direction",
+   "deciding_idea": "Velocity of rain relative to the man = v_rain - v_man; the umbrella points along this relative velocity, tan(alpha) = horizontal part/vertical part",
+   "trap": "Holding the umbrella along the true rain direction, or adding the man's velocity instead of subtracting it",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Relative motion in two dimensions",
+   "subtopic": "Rain and man: apparent direction of rain and umbrella angle",
+   "variants": [
+    "driver sees rain at 60 degrees, then 45 degrees at a higher speed -> beta",
+    "umbrella at 45 degrees standing, rain vertical when running -> rain speed relative to her",
+    "hard: two speeds and two apparent angles -> true rain velocity"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.672,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-yCYxrhsJ1NECSxo9Tnjgy2xukfyym9zb",
+    "jee-hostserver001-1l57pfsna"
+   ],
+   "bhokal_topic": "Relative motion in two dimensions",
+   "bhokal_subtopic": "Rain and man: apparent direction of rain and umbrella angle",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-yCYxrhsJ1NECSxo9Tnjgy2xukfyym9zb",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-yCYxrhsJ1NECSxo9Tnjgy2xukfyym9zb",
+    "hard": "jee-hostserver001-1l57pfsna"
+   }
+  },
+  {
+   "id": "MAP34",
+   "name": "Equal horizontal velocities: relative motion is a straight line",
+   "deciding_idea": "Bodies with the same acceleration g move in straight lines relative to each other; to meet a horizontally moving target (jet, runner, plane) the projectile's horizontal velocity must equal the target's",
+   "trap": "Expecting a parabola as seen from the plane, or using the full speed instead of u cos(theta)",
+   "level": "1-2",
+   "shape": "chain",
+   "topic": "Relative motion in two dimensions",
+   "subtopic": "Relative trajectory of two projectiles or accelerating bodies",
+   "variants": [
+    "bullet fired to hit a jet passing overhead -> angle (u cos(theta) = jet speed)",
+    "bomb dropped from a plane as seen by the pilot -> straight line down",
+    "runner catches a projectile -> angle (u cos(theta) = runner speed)",
+    "two projectiles thrown together meet in the air"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2004": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.745,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l58cecmx",
+    "jee-hostserver001-gEIilE53zPLVu7ub",
+    "jee-hostserver001-1ktbq4cbo"
+   ],
+   "bhokal_topic": "Projectile motion",
+   "bhokal_subtopic": "Relative trajectory of two projectiles or accelerating bodies",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktbq4cbo",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ktbq4cbo",
+    "medium": "jee-hostserver001-1l58cecmx"
+   }
+  },
+  {
+   "id": "MAP35",
+   "name": "Wind or current: ground velocity and heading",
+   "deciding_idea": "Ground velocity = own velocity + wind velocity as vectors; to travel along a chosen line, head so the cross-wind parts cancel",
+   "trap": "Reading 'wind from north' as blowing towards north",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Relative motion in two dimensions",
+   "subtopic": "Aeroplane in wind and ship in current: heading and ground velocity",
+   "variants": [
+    "butterfly flying north-east in a wind from north -> displacement",
+    "heading needed to fly due north in a cross wind",
+    "ground speed of a plane in a wind"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-pluW1uWZzhcGoy2coR1krpltdw4"
+   ],
+   "bhokal_topic": "Relative motion in two dimensions",
+   "bhokal_subtopic": "Aeroplane in wind and ship in current: heading and ground velocity",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-pluW1uWZzhcGoy2coR1krpltdw4",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-pluW1uWZzhcGoy2coR1krpltdw4"
+   }
+  },
+  {
+   "id": "MAP36",
+   "name": "Change of velocity and average acceleration on an arc",
+   "deciding_idea": "Vector change delta v = 2v sin(theta/2); average velocity = chord / time",
+   "trap": "Using the arithmetic change of speed",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Circular motion",
+   "subtopic": "Change in velocity, average velocity and displacement over an arc",
+   "variants": [
+    "turn of 90 degrees",
+    "east to north average acceleration",
+    "ratio of instantaneous to average"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2005": 1,
+    "2019": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.731,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-K6sHbSdpjPN2aJY5",
+    "jee-hostserver001-VdYTnxX0JjVZXsi6weoRM",
+    "pyq-jm-2023-04-06-s1-q39"
+   ],
+   "bhokal_topic": "Circular motion",
+   "bhokal_subtopic": "Change in velocity, average velocity and displacement over an arc",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-VdYTnxX0JjVZXsi6weoRM",
+   "anchor_level": "easy",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-VdYTnxX0JjVZXsi6weoRM",
+    "medium": "pyq-jm-2023-04-06-s1-q39"
+   }
+  },
+  {
+   "id": "MAP37",
+   "name": "Angular displacement, angular speed and period",
+   "deciding_idea": "theta = s/r, w = v/r = 2 pi/T = 2 pi f; time for n revolutions = n 2 pi r/v",
+   "trap": "Mixing units (ly, AU, rpm) or using degrees in theta = s/r",
+   "level": "2",
+   "shape": "single",
+   "topic": "Circular motion",
+   "subtopic": "Angular displacement, angular velocity, period and frequency",
+   "variants": [
+    "arc length and angle given -> time for n revolutions",
+    "rpm to rad/s and linear speed",
+    "two particles on one circle meet again after 2 pi/|w1 - w2|"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktdz96vv"
+   ],
+   "bhokal_topic": "Circular motion",
+   "bhokal_subtopic": "Angular displacement, angular velocity, period and frequency",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktdz96vv",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ktdz96vv"
+   }
+  },
+  {
+   "id": "MAP38",
+   "name": "Rolling wheel speed of a point",
+   "deciding_idea": "Speed at top is 2v and at the centre height v; point on rim at angle gives v sqrt(2(1+cos))",
+   "trap": "Assuming top speed equals v",
+   "level": "2",
+   "shape": "single",
+   "topic": "Circular motion",
+   "subtopic": "Angular displacement, angular velocity, period and frequency",
+   "variants": [
+    "speed at same height as centre"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m9fnut4s"
+   ],
+   "bhokal_topic": "Circular motion",
+   "bhokal_subtopic": "Angular displacement, angular velocity, period and frequency",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9fnut4s",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9fnut4s"
+   }
+  },
+  {
+   "id": "MAP39",
+   "name": "Uniform circular motion: centripetal acceleration and force",
+   "deciding_idea": "a = v^2/r = omega^2 r, force = m a; average acceleration over a half rotation differs",
+   "trap": "Mixing average and instantaneous",
+   "level": "1",
+   "shape": "single",
+   "topic": "Circular motion",
+   "subtopic": "Centripetal acceleration and force in uniform circular motion",
+   "variants": [
+    "second-hand tip",
+    "groove block",
+    "vehicle on level road angular speed",
+    "merry-go-round centrifugal force",
+    "cycling track revolutions"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2023": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.254,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0sTInJTxtvGaHbK3TUjgy2xukfro4ykf",
+    "jee-hostserver001-JTeCJURXbnCUArkIRP1kmhnrlv6",
+    "jee-hostserver001-1lgozv6yz",
+    "jee-hostserver001-1lh30s344",
+    "pyq-jm-2024-04-05-s2-phy-09"
+   ],
+   "bhokal_topic": "Circular motion",
+   "bhokal_subtopic": "Centripetal acceleration and force in uniform circular motion",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 5,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-05-s2-phy-09",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-plane/anchor_imgs/pyq-jm-2024-04-05-s2-phy-09.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-05-s2-phy-09"
+   }
+  },
+  {
+   "id": "MAP40",
+   "name": "Centripetal force from spring, field or pressure",
+   "deciding_idea": "Identify the real source (spring tension, central force law, liquid pressure) and write it equal to m omega^2 r",
+   "trap": "Using the natural length as the radius, or the far-end radius L instead of the centre of mass L/2 for a spread-out mass",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Circular motion",
+   "subtopic": "Centripetal acceleration and force in uniform circular motion",
+   "variants": [
+    "spring on a smooth table: k(l - l0) = m w^2 l",
+    "central force proportional to 1/r^n -> T proportional to r^((n+1)/2)",
+    "hard: liquid in a closed tube rotated about one end -> force on the far end = M w^2 L/2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-yeOAPlBsskllmodDsi1kltipn9x",
+    "pyq-jm-2022-06-27-s2-phy-04",
+    "jee2025-jee_main_2025_2201_s2_q45"
+   ],
+   "bhokal_topic": "Circular motion",
+   "bhokal_subtopic": "Centripetal acceleration and force in uniform circular motion",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-27-s2-phy-04",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-plane/anchor_imgs/pyq-jm-2022-06-27-s2-phy-04.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-27-s2-phy-04",
+    "hard": "jee2025-jee_main_2025_2201_s2_q45"
+   }
+  },
+  {
+   "id": "MAP41",
+   "name": "Conical pendulum",
+   "deciding_idea": "Resolve tension: T cos = mg and T sin = m v^2/r (or m omega^2 r)",
+   "trap": "Using L as the radius",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Circular motion",
+   "subtopic": "Conical pendulum and mass whirled in a horizontal circle",
+   "variants": [
+    "r = L/sqrt2 -> speed",
+    "tension in the string",
+    "period 2 pi sqrt(L cos(theta)/g)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktbncda8"
+   ],
+   "bhokal_topic": "Circular motion",
+   "bhokal_subtopic": "Conical pendulum and mass whirled in a horizontal circle",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktbncda8",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ktbncda8"
+   }
+  },
+  {
+   "id": "MAP42",
+   "name": "Bead on a rotating wire: the wire's slope fixes w",
+   "deciding_idea": "On the rotating wire the normal reaction balances mg and supplies m w^2 x, so the slope dy/dx = w^2 x/g at the bead; for y = 4Cx^2 this gives w = 2 sqrt(2gC)",
+   "trap": "Keeping the bead's coordinates (a, b) in the answer when x cancels",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Circular motion",
+   "subtopic": "Motion on a circular track or wire: bead and vertical circle",
+   "variants": [
+    "bead on a rotating parabola y = 4Cx^2",
+    "bead on a rotating circular ring: cos(theta) = g/(w^2 R)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the parabolic wire y = 4Cx^2 rotating about the y-axis with the bead at P(a, b)"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-02-s1-q04"
+   ],
+   "bhokal_topic": "Circular motion",
+   "bhokal_subtopic": "Motion on a circular track or wire: bead and vertical circle",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-02-s1-q04",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/motion-in-a-plane/anchor_imgs/pyq-jm-2020-09-02-s1-q04-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2020-09-02-s1-q04"
+   }
+  },
+  {
+   "id": "MAP43",
+   "name": "Vehicle on a flat road",
+   "deciding_idea": "On a level road friction alone gives the centripetal force: mu N >= m v^2/r, so v_max = sqrt(mu r g) when N = mg, independent of the mass",
+   "trap": "Keeping the mass in v_max, or leaving an extra downward force out of the normal reaction",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Circular motion",
+   "subtopic": "Vehicle on a flat circular road: friction and maximum safe speed",
+   "variants": [
+    "maximum speed from mu and r",
+    "new maximum speed when the radius changes (v proportional to sqrt r)",
+    "racing car with downforce: mu(mg + F_L) = m v^2/R"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "only the downforce form: the car on a flat circular track with the downward lift F_L marked"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.249,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-7E3GUEg1rObPsh8wYl1kmj2dcpx",
+    "jee-hostserver001-1l59pr8gl",
+    "jee-hostserver001-1ldsp8hcq"
+   ],
+   "bhokal_topic": "Circular motion",
+   "bhokal_subtopic": "Vehicle on a flat circular road: friction and maximum safe speed",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldsp8hcq",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldsp8hcq",
+    "medium": "jee-hostserver001-7E3GUEg1rObPsh8wYl1kmj2dcpx"
+   }
+  },
+  {
+   "id": "MAP44",
+   "name": "Banked road",
+   "deciding_idea": "Resolve N and friction along and across the slope: v_max^2 = rg(tan(theta) + mu)/(1 - mu tan(theta)); with mu = 0, tan(theta) = v^2/rg; at v_max, N = mg/(cos(theta) - mu sin(theta))",
+   "trap": "Using the flat-road formula, or putting friction up the slope at the maximum speed",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Circular motion",
+   "subtopic": "Banked road: speed, angle of banking and normal reaction",
+   "variants": [
+    "maximum speed with friction on a banked road",
+    "normal reaction at the maximum speed",
+    "ideal banking angle with no friction: tan(theta) = v^2/rg",
+    "statement on a cyclist turning on an unbanked road"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.295,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-EHIIk9UkGtVApYd4mN1kmiopld3",
+    "jee-hostserver001-S5lZvUCZYGi9u6LbmG1krpljzgn",
+    "jee-hostserver001-lvb2955q"
+   ],
+   "bhokal_topic": "Circular motion",
+   "bhokal_subtopic": "Banked road: speed, angle of banking and normal reaction",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lvb2955q",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lvb2955q",
+    "hard": "jee-hostserver001-EHIIk9UkGtVApYd4mN1kmiopld3"
+   }
+  },
+  {
+   "id": "MAP45",
+   "name": "Uniform angular acceleration",
+   "deciding_idea": "Use theta = omega0 t + alpha t^2/2 for the angle in a given second",
+   "trap": "Counting angle in nth second wrongly",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Circular motion",
+   "subtopic": "Non-uniform circular motion and angular acceleration",
+   "variants": [
+    "angle in the next second from the first second",
+    "angular speed after n revolutions",
+    "revolutions made before stopping"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5bbzc2e"
+   ],
+   "bhokal_topic": "Circular motion",
+   "bhokal_subtopic": "Non-uniform circular motion and angular acceleration",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l5bbzc2e",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l5bbzc2e"
+   }
+  },
+  {
+   "id": "MAP46a",
+   "name": "Tangential equals centripetal acceleration: integrate the speed",
+   "deciding_idea": "Set dv/dt = v^2/r (or v dv/ds = v^2/r) and integrate: 1/v0 - 1/v = t/r and v = v0 e^(s/r), then find the time for a given arc",
+   "trap": "Treating the speed as constant, or using t = arc/v0",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Circular motion",
+   "subtopic": "Non-uniform circular motion and angular acceleration",
+   "variants": [
+    "time for the first quarter revolution",
+    "time for the first revolution",
+    "speed after one revolution = v0 e^(2 pi)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.152,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldsbqmho",
+    "jee-hostserver001-jaoe38c1lsfmc9fh"
+   ],
+   "bhokal_topic": "Circular motion",
+   "bhokal_subtopic": "Non-uniform circular motion and angular acceleration",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsfmc9fh",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-jaoe38c1lsfmc9fh"
+   }
+  },
+  {
+   "id": "MAP46b",
+   "name": "Power in non-uniform circular motion: only the tangential force works",
+   "deciding_idea": "From the given centripetal acceleration get v(t) (v^2 = a_c r), then a_t = dv/dt and P = m a_t v; the centripetal force does no work",
+   "trap": "Using the centripetal force in P = F.v",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Circular motion",
+   "subtopic": "Non-uniform circular motion and angular acceleration",
+   "variants": [
+    "a_c = k^2 r t^2 -> P = m k^2 r^2 t",
+    "work done in time t = change in kinetic energy"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l568h81v"
+   ],
+   "bhokal_topic": "Circular motion",
+   "bhokal_subtopic": "Non-uniform circular motion and angular acceleration",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l568h81v",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l568h81v"
+   }
+  },
+  {
+   "id": "MAP47",
+   "name": "Net acceleration in non-uniform circular motion",
+   "deciding_idea": "The tangential part dv/dt and the centripetal part v^2/r are perpendicular, so a = sqrt(a_t^2 + (v^2/r)^2) and its angle with the velocity is tan(phi) = (v^2/r)/a_t",
+   "trap": "Adding the two parts as numbers, or using only v^2/r",
+   "level": "1-2",
+   "shape": "chain",
+   "topic": "Circular motion",
+   "subtopic": "Non-uniform circular motion and angular acceleration",
+   "variants": [
+    "speed increasing at a constant rate on a circle -> net acceleration at a given speed",
+    "v = kt on radius r -> net acceleration at time t",
+    "angle between the net acceleration and the velocity"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus: circular motion with changing speed (NCERT); a standard JEE Main idea, no question of it in this Bhokal set",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "MAP48",
+   "name": "Range of the resultant and forces that can balance",
+   "deciding_idea": "The resultant of A and B lies between |A - B| and A + B; three forces can add to zero only if each is at most the sum of the other two (they close a triangle)",
+   "trap": "Allowing a resultant above A + B or below |A - B|, or forgetting the equality cases (parallel, antiparallel)",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Vectors: representation, addition and resolution",
+   "subtopic": "Resultant of three or more vectors and zero resultant",
+   "variants": [
+    "which value cannot be the resultant of two given forces",
+    "which set of three forces can be in equilibrium",
+    "maximum and minimum resultant given -> the two magnitudes"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "AIEEE-era style (which forces can balance); syllabus: vector addition",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 137,
+  "real_mix": {
+   "easy": 41,
+   "medium": 45,
+   "hard": 14
+  },
+  "real_pic_share": 8,
+  "anchor_mix": {
+   "easy": 40,
+   "medium": 45,
+   "hard": 15
+  },
+  "n_anchors": 47,
+  "types_in_scope": 49,
+  "types_test_count_2": 6,
+  "questions_if_all_asked": 55,
+  "types_picture_yes": 3,
+  "types_picture_depends": 2
+ }
+}

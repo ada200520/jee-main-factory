@@ -1,0 +1,55 @@
+PCM8 construction general (11 directions, 90 points): True
+Q01 brute=41472 key C=41472 OK; distractors A:18144=ok, B:36864=ok, D:65610=ok
+Q02 brute=600 key C=600 OK; distractors A:240=ok, B:360=ok, D:720=ok
+Q03 brute=420 key D=420 OK; distractors A:120=ok, B:300=ok, C:400=ok
+Q04 brute=30 key B=30 OK; distractors A:18=ok, C:36=ok, D:108=ok
+Q05 brute=77328 key B=77328 OK; distractors A:53328=ok, C:79992=ok, D:82656=ok
+Q06 brute=45360 key A=45360 OK; distractors B:50400=ok, C:90720=ok, D:100800=ok
+Q07 brute=19683 key B=19683 OK; distractors A:6561=ok, C:30000=ok, D:59049=ok
+Q08 brute=411 key C=411 OK; distractors A:215=ok, B:410=ok, D:416=ok
+Q09 brute=22 key B=22 OK; distractors A:21=ok, C:84=ok, D:210=ok
+Q10 brute=245 key C=245 OK; distractors A:105=ok, B:140=ok, D:266=ok
+Q11 brute=48 key A=48 OK; distractors B:96=ok, C:288=ok, D:420=ok
+Q12 brute=360 key C=360 OK; distractors A:120=ok, B:180=ok, D:720=ok
+Q13 brute=780 key C=780 OK; distractors A:60=ok, B:720=ok, D:840=ok
+Q14 brute=2160 key C=2160 OK; distractors A:360=ok, B:1080=ok, D:7200=ok
+Q15 brute=960 key A=960 OK; distractors B:1200=ok, C:1440=ok, D:7200=ok
+Q16 brute=720 key A=720 OK; distractors B:1440=ok, C:2520=ok, D:5040=ok
+Q17 brute=401 key B=401 OK; distractors A:400=ok, C:407=ok, D:421=ok
+Q18 brute=627 key D=627 OK; distractors A:606=ok, B:607=ok, C:626=ok
+Q19 brute=512 key D=512 OK; distractors A:96=ok, B:384=ok, C:511=ok
+Q20 brute=1925 key C=1925 OK; distractors A:1500=ok, B:1850=ok, D:6750=ok
+Q21 brute=336 key A=336 OK; distractors B:420=ok, C:462=ok, D:792=ok
+Q22 brute=330 key C=330 OK; distractors A:143=ok, B:210=ok, D:495=ok
+Q23 brute=414 key C=414 OK; distractors A:162=ok, B:378=ok, D:666=ok
+Q24 brute=747 key B=747 OK; distractors A:349=ok, C:801=ok, D:816=ok
+Q25 brute=90 key A=90 OK; distractors B:95=ok, C:100=ok, D:105=ok
+Q26 brute=335 key D=335 OK; distractors A:85=ok, B:125=ok, C:210=ok
+Q27 brute=77 key B=77 OK; distractors A:66=ok, C:88=ok, D:165=ok
+Q28 brute=495 key C=495 OK; distractors A:220=ok, B:330=ok, D:715=ok
+Q29 brute=48620 key D=48620 OK; distractors A:8568=ok, B:24310=ok, C:43758=ok
+Q30 brute sum=313841848320000 key D OK; distractor values ok
+Q31 brute=9240 key C=9240 OK; distractors A:2940=ok, B:7840=ok, D:17640=ok
+Q32 brute=5 key A=5 OK; distractors B:9=ok, C:44=ok, D:84=ok
+Q33 brute=135 key A=135 OK; distractors B:265=ok, C:345=ok, D:360=ok
+Q34 brute=108 key A=108 OK; distractors B:162=ok, C:180=ok, D:450=ok
+Q35 brute=14 key B=14 OK; distractors A:10=ok, C:18=ok, D:28=ok
+Q36 brute=60 key D=60 OK; distractors A:20=ok, B:30=ok, C:40=ok
+Q37 non-integer options ['D'] key D OK
+Q38 brute=2400 key=2400 OK; slips 2240=ok, 2160=ok, 20=ok
+Q39 brute=288 key=288 OK; slips 216=ok, 144=ok, 576=ok
+Q40 brute=2880 key=2880 OK; slips 14400=ok, 480=ok, 24=ok
+Q41 brute=152 key=152 OK; slips 151=ok, 122=ok, 416=ok
+Q42 brute=4824 key=4824 OK; slips 4800=ok, 4776=ok, 4848=ok
+Q43 brute=37 key=37 OK; slips 222=ok, 48=ok
+Q44 brute=41 key=41 OK; slips 56=ok, 46=ok
+Q45 brute=364 key=364 OK; slips 455=ok, 78=ok, 680=ok
+Q46 brute=90 key=90 OK; slips 540=ok, 3=ok
+Q47 brute=153 key=153 OK; slips 18=ok, 306=ok, 105=ok
+Q48 brute=120 key=120 OK; slips 133=ok, 59=ok
+Q49 brute=896 key=896 OK; slips 992=ok, 832=ok, 895=ok
+Q50 brute=278 key=278 OK; slips 264=ok, 277=ok
+types touched 60, distinct 60, repeated []
+types in map not covered: []
+levels [(2, 5), (3, 24), (4, 21)]; shapes {'single': 40, 'chain': 10}; kinds {'mcq': 37, 'numerical': 13}; keys {'C': 12, 'D': 8, 'B': 8, 'A': 9}
+TOTAL FAILS: 0

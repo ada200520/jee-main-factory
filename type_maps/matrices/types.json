@@ -1,0 +1,2334 @@
+{
+ "chapter": "Matrices",
+ "subject": "Mathematics",
+ "slug": "matrices",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "6 splits (M02, M03, M04, M17, M22, M28), 2 merges (M01+M08 transpose-and-eliminate; M09+M10 patterned determinants), 2 adds (M33 Cayley transform holding Q052 + 2026 Q156; M34 area of triangle, syllabus), M16 out of syllabus. Moves: skew/A^T-action questions Q146, Q153, Q166 to M18; adj-matrix identities Q164, Q168 to M13; Q050 to M11; Q105 (PAP^-1) to M25; Q148 (I+N) to M26; Q040, Q098 (power reduction) to M23; Q167 to M32. Unsure: properties of determinants left the 2024 syllabus text, yet 2024 still asked M10 (Q124), so M10/M11 kept in scope. M04b's 2024 recall is unverified. Teacher: check M22a/M22b boundary and Bhokal 'hard' tags (88/149 look inflated).",
+ "held_out_fit": "18/19 = 94.7% (CAUTION: 2026 file was glimpsed, first 330 chars of each line, before draft_map.json was saved; fit is optimistic)",
+ "n_types": 38,
+ "n_questions_placed": 168,
+ "warnings": [],
+ "types": [
+  {
+   "id": "M01",
+   "name": "Transpose the given matrix relation and solve it as a linear system in A and A^T",
+   "deciding_idea": "A relation that mixes A with A^T (or B with B^T) is solved by transposing it to get a second equation and eliminating like simultaneous linear equations; the result is a scalar matrix or a symmetric/skew conclusion.",
+   "trap": "Treating A^T as a known or as A, or stopping after one equation; then |kI| = k^n (not k) for the determinant.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Transpose, symmetric and skew-symmetric matrices, trace",
+   "subtopic": "Transpose of a matrix and its reversal law",
+   "variants": [
+    "level 3: A + B = 2B^T and 3A + 2B = I: transpose the first, eliminate, read whether A, B are symmetric (Q013)",
+    "level 4: A^T = αA + I: transpose again, (1 - α^2)A = (1 + α)I so A = I/(1 - α), then det(A^2 - A) = 4 gives α (Q107)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2017": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.646,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2fwdocUS7iYG0xGqpGtLt",
+    "jee-hostserver001-1lguucigm"
+   ],
+   "bhokal_topic": "Types of matrices and matrix algebra",
+   "bhokal_subtopic": "Equality, addition and scalar multiples of matrices",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lguucigm",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1lguucigm"
+   }
+  },
+  {
+   "id": "M02a",
+   "name": "Product of given matrices: rows into columns, using structure",
+   "deciding_idea": "Multiply rows into columns but use the structure first: a row times a matrix times a column is a scalar (A^T B A with A all ones = sum of entries of B), a_ij = u_i v_j gives a rank-one product, and a row vector times a matrix = O gives linear equations in the unknowns.",
+   "trap": "Computing the full product when only a sum or one row is asked, or getting the orders (1x3)(3x3)(3x1) wrong.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Types of matrices and matrix algebra",
+   "subtopic": "Matrix multiplication: conformability and the product",
+   "variants": [
+    "level 1: A^2 for [[a,b],[b,a]] (Q002); A^T B A with A = [1,1,1]^T is the sum of entries of B (Q073)",
+    "level 2: a_ij = (√2)^(i+j): sum of the third row of A^2 (Q149)",
+    "level 4: row vector [4 a b] times a matrix = O gives a, b, then powers of ω (cube root of unity) give m + n (Q135)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2003": 1,
+    "2022": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.416,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Dxj4NLInsOwXDlXB",
+    "jee-hostserver001-1l6hxkaiy",
+    "jee-hostserver001-m9dm2wvr",
+    "jee2025-jee_main_2025_2901_s2_q04"
+   ],
+   "bhokal_topic": "Types of matrices and matrix algebra",
+   "bhokal_subtopic": "Matrix multiplication: conformability and the product",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2901_s2_q04",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/jee2025-jee_main_2025_2901_s2_q04.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6hxkaiy",
+    "medium": "jee2025-jee_main_2025_2901_s2_q04",
+    "hard": "jee-hostserver001-m9dm2wvr"
+   }
+  },
+  {
+   "id": "M02b",
+   "name": "Zero product AB = O with A, B non-zero: both are singular",
+   "deciding_idea": "If AB = O and B is not O, A cannot be invertible (else B = A^-1 O = O); so |A| = |B| = 0, AX = O has infinitely many solutions and adj A is singular.",
+   "trap": "Scalar habit: concluding A = O or B = O, or that one of them is invertible.",
+   "level": "2",
+   "shape": "statements",
+   "topic": "Types of matrices and matrix algebra",
+   "subtopic": "Matrix multiplication: conformability and the product",
+   "variants": [
+    "level 2: which statement is true for non-zero 3x3 A, B with AB = O (Q078)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6p0ni83"
+   ],
+   "bhokal_topic": "Types of matrices and matrix algebra",
+   "bhokal_subtopic": "Matrix multiplication: conformability and the product",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6p0ni83",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6p0ni83"
+   }
+  },
+  {
+   "id": "M03a",
+   "name": "Expanding (A+B)^2 and (A-B)(A+B) without commuting",
+   "deciding_idea": "(A+B)^2 = A^2 + AB + BA + B^2 and (A-B)(A+B) = A^2 + AB - BA - B^2; a scalar-style identity holds only when AB = BA, so the given identity forces AB = BA or gives equations in the entries.",
+   "trap": "Writing 2AB for AB + BA.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Types of matrices and matrix algebra",
+   "subtopic": "Algebraic laws of matrices: commuting matrices and identities",
+   "variants": [
+    "level 1: A^2 - B^2 = (A - B)(A + B) forces AB = BA (Q004)",
+    "level 4: (A + B)^2 = A^2 + a given matrix and (A + B)^2 = B^2 + ...: compare AB + BA + B^2 entrywise, two conditions give α1, α2 (Q076)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2006": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.421,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ciXKjNjBu8EWyS3",
+    "jee-hostserver001-1l6m6njhu"
+   ],
+   "bhokal_topic": "Types of matrices and matrix algebra",
+   "bhokal_subtopic": "Algebraic laws of matrices: commuting matrices and identities",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6m6njhu",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l6m6njhu"
+   }
+  },
+  {
+   "id": "M03b",
+   "name": "Hidden commuting: XY = I gives YX = I; functions of one matrix commute",
+   "deciding_idea": "Rewrite the condition as XY = I (A^2 + B = A^2 B gives (A^2 - I)(B - I) = I), so YX = I too; and B = (I + A)^-1, C = I - A are functions of A, so BC = CB; use this to swap the order.",
+   "trap": "Computing CB separately from BC, or doubting that a one-sided inverse of a square matrix is two-sided.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Types of matrices and matrix algebra",
+   "subtopic": "Algebraic laws of matrices: commuting matrices and identities",
+   "variants": [
+    "level 3: A^2 + B = A^2 B: (A^2 - I)(B - I) = I, so A^2 B = B A^2 (Q102)",
+    "level 4: B = (I + A)^-1, C = I - A, BC given: CB = BC, then solve CBx = b for x1 + x2 (2026 Q158)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.762,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldybe3tm",
+    "pyq-jm-2026-01-28-s1-q17"
+   ],
+   "bhokal_topic": "Types of matrices and matrix algebra",
+   "bhokal_subtopic": "Algebraic laws of matrices: commuting matrices and identities",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s1-q17",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2026-01-28-s1-q17.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-28-s1-q17"
+   }
+  },
+  {
+   "id": "M04a",
+   "name": "Counting matrices by free entries under a structure (symmetric, skew, commuting, trace)",
+   "deciding_idea": "Turn the condition into which entries are free and which are forced (symmetric: 6 free of 9; skew: zero diagonal and a_ji = -a_ij; commuting with a permutation matrix: equal entries), then multiply the choices per free entry.",
+   "trap": "Treating all 9 entries as free, or missing that a skew matrix needs 0 on the diagonal (impossible when 0 is not allowed, so that set is empty).",
+   "level": "1-4",
+   "shape": "numerical",
+   "topic": "Types of matrices and matrix algebra",
+   "subtopic": "Counting matrices with restricted entries",
+   "variants": [
+    "level 1: symmetric 3x3 with entries from the 10 digits: 10^6 (Q104)",
+    "level 3: AB = BA with A a permutation matrix: entries forced equal, count (Q032)",
+    "level 4: sets S1 (symmetric), S2 (skew: empty when 0 is not in S), S3 (a trace or row condition) from S = {-3,-2,-1,1,2}, count a union (Q134, Q147)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2023": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kruapkyd",
+    "jee-hostserver001-1lgq0m4hk",
+    "jee-hostserver001-m6w9nzvq",
+    "jee2025-jee_main_2025_2801_s1_q22"
+   ],
+   "bhokal_topic": "Types of matrices and matrix algebra",
+   "bhokal_subtopic": "Counting matrices with restricted entries",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6w9nzvq",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgq0m4hk",
+    "hard": "jee-hostserver001-m6w9nzvq"
+   }
+  },
+  {
+   "id": "M04b",
+   "name": "Counting matrices with a determinant condition (singular or non-singular)",
+   "deciding_idea": "Non-singular means det is not 0: for 0-1 matrices the 1s must contain a permutation pattern, for 2x2 count ad = bc (singular) and subtract from the total; count by cases on where entries sit.",
+   "trap": "Counting arrangements without checking the determinant, or missing cases where two rows become equal.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Types of matrices and matrix algebra",
+   "subtopic": "Counting matrices with restricted entries",
+   "variants": [
+    "level 2: number of singular 2x2 matrices with entries from {2,3,6,9}: count ad = bc (recalled JEE Main 2024, unverified)",
+    "level 4: 3x3 non-singular matrices with exactly four 1s and five 0s: a permutation pattern plus one extra 1 (Q007)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2010": 1
+   },
+   "last": 2010,
+   "importance": 0.028,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-vLYN6IboT26J7IDy"
+   ],
+   "bhokal_topic": "Types of matrices and matrix algebra",
+   "bhokal_subtopic": "Counting matrices with restricted entries",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-vLYN6IboT26J7IDy",
+   "anchor_level": "hard",
+   "anchor_year": "2010",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-vLYN6IboT26J7IDy"
+   }
+  },
+  {
+   "id": "M05",
+   "name": "Counting matrices with tr(A^T A) fixed (sum of squares of entries)",
+   "deciding_idea": "tr(A^T A) equals the sum of squares of all entries, so count the ways to write the number as a sum of squares of allowed entries and arrange them in positions.",
+   "trap": "Missing sign choices or ordered placements; forgetting the 0 entries fill the rest.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Types of matrices and matrix algebra",
+   "subtopic": "Counting matrices with restricted entries",
+   "variants": [
+    "level 2: 2x2 symmetric integer matrix with tr(A^2) = 1 (Q053)",
+    "level 3: 3x3 entries from {0,1,2} or {-1,0,1} with tr(M^T M) = 7 or 6: split the number into squares of allowed entries and place them (Q046, Q075)",
+    "level 4: entries {0,1,2,3}, tr(AA^T) = 9 with several square-splits (9, 4+4+1, 4+1+1+1+1+1, nine 1s) (Q047); non-square 3x2 A with entries {-2,...,2}, tr(A^T A) = 5 with sign choices (2026 Q157)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 3,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.643,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-LQSeGCs3mNm7ThykWi1klrju1ju",
+    "jee-hostserver001-YI4Yw7Wd7pYuECq7od1kmhzsuuy",
+    "jee-hostserver001-1l6jekbdu",
+    "pyq-jm-2021-02-26-s1-mat-11",
+    "pyq-jm-2026-01-24-s1-q21"
+   ],
+   "bhokal_topic": "Types of matrices and matrix algebra",
+   "bhokal_subtopic": "Counting matrices with restricted entries",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-LQSeGCs3mNm7ThykWi1klrju1ju",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-LQSeGCs3mNm7ThykWi1klrju1ju",
+    "hard": "pyq-jm-2026-01-24-s1-q21"
+   }
+  },
+  {
+   "id": "M06",
+   "name": "Symmetric and skew-symmetric matrices: transpose rules for products, powers and odd-order skew",
+   "deciding_idea": "Apply (AB)^T = B^T A^T with A^T = A and B^T = -B to decide whether a product or power (A^2B^2 - B^2A^2, B^T A B, odd powers of a skew matrix) is symmetric or skew, and use that an odd-order skew matrix has determinant 0; a symmetric unknown matrix has fewer unknowns.",
+   "trap": "Assuming a product of symmetric matrices is symmetric, or that a skew matrix is invertible (odd order: det = 0, so a homogeneous system with it has non-trivial solutions).",
+   "level": "2-4",
+   "shape": "statements",
+   "topic": "Transpose, symmetric and skew-symmetric matrices, trace",
+   "subtopic": "Symmetric and skew-symmetric matrices: identification and properties",
+   "variants": [
+    "level 2: which statement on A^2, B^2, AB - BA, A^T B A is NOT true (Q077)",
+    "level 3: unknown symmetric 2x2 found from a product equation whose left factor is singular (rows proportional), plus |A| = 2 (Q097)",
+    "level 4: (A^2B^2 - B^2A^2)X = O: the coefficient is skew of order 3, so det 0 and infinitely many solutions (Q030)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.249,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0EINDVkT81wWvriaR41klrkbb9t",
+    "jee-hostserver001-1l6nl9px1",
+    "jee-hostserver001-1ldsgfp13"
+   ],
+   "bhokal_topic": "Transpose, symmetric and skew-symmetric matrices, trace",
+   "bhokal_subtopic": "Symmetric and skew-symmetric matrices: identification and properties",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldsgfp13",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6nl9px1",
+    "hard": "jee-hostserver001-1ldsgfp13"
+   }
+  },
+  {
+   "id": "M07",
+   "name": "Writing A as symmetric plus skew-symmetric",
+   "deciding_idea": "P=(A+A^T)/2 and Q=(A-A^T)/2; the unknown entry is fixed by matching one off-diagonal entry in each part.",
+   "trap": "Mixing up which half is symmetric.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Transpose, symmetric and skew-symmetric matrices, trace",
+   "subtopic": "Splitting a square matrix into symmetric and skew-symmetric parts",
+   "variants": [
+    "given A = P + Q find entries",
+    "find unknown in A written as P+Q"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.537,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-rfc0afjOYGFlvHdYbD3rsa0w2w9jx6595rt",
+    "jee-hostserver001-1krptnjcb"
+   ],
+   "bhokal_topic": "Transpose, symmetric and skew-symmetric matrices, trace",
+   "bhokal_subtopic": "Splitting a square matrix into symmetric and skew-symmetric parts",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krptnjcb",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1krptnjcb"
+   }
+  },
+  {
+   "id": "M10",
+   "name": "Evaluating a patterned determinant (AP, trig, summed or linear-in-r entries) by row/column operations",
+   "deciding_idea": "Use the operation the pattern invites (difference of AP rows, adding all columns, a column linear in r or k) to reduce the determinant to a short factorised expression, then solve the equation or sum it.",
+   "trap": "Expanding blindly (sign slips, long algebra), or missing that a row linear in k makes D_k linear in k, so a sum over k or 2A_10 - A_8 is quick.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Determinants",
+   "subtopic": "Determinants with sequence, trigonometric or summed entries",
+   "variants": [
+    "level 2: direct expansion of a 3x3 with one parameter, then its range or minimum (JEE Main 2019: minimum of det(A)/b)",
+    "level 3: entries in AP (x, y, z or a, b, c, d): R1 + R3 - 2R2 makes a row simple, solve for k or λ (Q044, Q056, Q101)",
+    "level 3: trig entries 1 + cos^2θ, sin^2θ, 4cos6θ: C1 + C2 gives a simple column, then a trig equation (Q018)",
+    "level 4: D_k or A_r with one row linear in k (r): the determinant is linear in k, so sum D_k = 96 gives n, or 2A_10 - A_8 (Q106, Q124)",
+    "level 4: quadratic-form determinant factorises as -(b^2 - ac)(ax^2 + 2bx + c), sign from the discriminant (Q001)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2002": 1,
+    "2019": 1,
+    "2021": 2,
+    "2023": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.534,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Ame1VqiXGsSrDpFU",
+    "jee-hostserver001-8OQG5ZHmm0j8UPp8rP3rsa0w2w9jxb4ij7c",
+    "jee-hostserver001-A4GUzTtASNdDS8C3KA1kmknd2bm",
+    "pyq-jm-2021-07-20-s1-mat-26",
+    "jee-hostserver001-1ldv34755",
+    "jee-hostserver001-1lgrghmb3",
+    "jee-hostserver001-lvc57b13"
+   ],
+   "bhokal_topic": "Determinants",
+   "bhokal_subtopic": "Determinants with sequence, trigonometric or summed entries",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 6
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: level 2: direct expansion of a 3x3 with one parameter, then its range or minimum (JEE Main 2019: minimum of det(A)/b); level 3: entries in AP (x, y, z or a, b, c, d): R1 + R3 - 2R2 makes a row simple, solve for k or λ (Q044, Q056, Q101); level 3: trig entries 1 + cos^2θ, sin^2θ, 4cos6θ: C1 + C2 gives a simple column, then a trig equation (Q018); level 4: D_k or A_r with one row linear in k (r): the determinant is linear in k, so sum D_k = 96 gives n, or 2A_10 - A_8 (Q106, Q124)",
+   "anchor": "jee-hostserver001-lvc57b13",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-lvc57b13"
+   }
+  },
+  {
+   "id": "M11",
+   "name": "Determinant arithmetic: |AB|, |kA|, |A^-1|, row operations, similar matrices",
+   "deciding_idea": "|AB| = |A||B|, |kA| = k^n|A| for order n, |A^T| = |A|, |A^-1| = 1/|A|, |P^-1 A P| = |A|, and a row operation R_i -> pR_i + qR_j multiplies the determinant by p; reduce the asked determinant to these rules before computing anything.",
+   "trap": "Using |kA| = k|A| or |A + B| = |A| + |B|; forgetting the factor p in R_i -> pR_i + qR_j.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Determinants",
+   "subtopic": "Determinant of products, multiples, powers and transposes",
+   "variants": [
+    "level 2: det(B) after R2 -> 2R2 + 5R3 on 2A with det A given (Q050); det(ABA^T) and det(AB^-1) given, find det(BA^-1 B^T) (JEE Main 2019)",
+    "level 3: det((P^-1 A P - I)^2) = det(A - I)^2 since similarity removes P (Q055)",
+    "level 4: 2x2 det((A + I)(adj A + I)) = 4 using A + adj A = (tr A)I, find tr A (Q090)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.065,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-16-s1-q86",
+    "pyq-jm-2022-07-26-s1-mat-04",
+    "jee-hostserver001-t8IVACMgbcUbnsFcWz1klt7w2kq"
+   ],
+   "bhokal_topic": "Determinants",
+   "bhokal_subtopic": "Determinant of products, multiples, powers and transposes",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-07-26-s1-mat-04",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2022-07-26-s1-mat-04.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-t8IVACMgbcUbnsFcWz1klt7w2kq",
+    "hard": "pyq-jm-2022-07-26-s1-mat-04"
+   }
+  },
+  {
+   "id": "M12",
+   "name": "Value of the determinant of an adjoint chain: |adj A| = |A|^(n-1), |adj(kA)|",
+   "deciding_idea": "For order n: |adj A| = |A|^(n-1), adj(kA) = k^(n-1) adj A, |adj(adj A)| = |A|^((n-1)^2); first get |A| (from the given matrix, a row pattern, or AB = I), then raise it to the right power.",
+   "trap": "Using |adj A| = |A|, or forgetting k^n when a scalar is pulled out of a determinant (|adj(3 adj 2A)| has both 3 and 2 inside).",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Adjoint and inverse",
+   "subtopic": "Properties of the adjoint",
+   "variants": [
+    "level 2: |adj(24A)| = |adj(3 adj(2A))|, find |A|^2 (Q084); AB = I with |A| = 1/8, find |adj(B adj 2A)| (Q088)",
+    "level 3: sum over a parameter set of det(adj A) for a given A (Q081); det(adj(adj(3A))) = 2^m 3^n for a patterned A (Q136)",
+    "level 4: B_n = adj(B_(n-1)) iterated four times with B_0 a polynomial in a permutation matrix (Q092); det((a+1) adj((a-1)A)) with a found from A + I (Q138)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2022": 4,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.638,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-24-s1-mat-09",
+    "pyq-jm-2022-06-26-s1-mat-03",
+    "pyq-jm-2022-06-27-s2-mat-04",
+    "pyq-jm-2022-07-28-s1-mat-14",
+    "jee-hostserver001-m9dmho9j",
+    "jee-hostserver001-m9dunr5t"
+   ],
+   "bhokal_topic": "Adjoint and inverse",
+   "bhokal_subtopic": "Properties of the adjoint",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: level 2: |adj(24A)| = |adj(3 adj(2A))|, find |A|^2 (Q084); AB = I with |A| = 1/8, find |adj(B adj 2A)| (Q088); level 3: sum over a parameter set of det(adj A) for a given A (Q081); det(adj(adj(3A))) = 2^m 3^n for a patterned A (Q136); level 4: B_n = adj(B_(n-1)) iterated four times with B_0 a polynomial in a permutation matrix (Q092); det((a+1) adj((a-1)A)) with a found from A + I (Q138)",
+   "anchor": "pyq-jm-2022-06-24-s1-mat-09",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2022-06-24-s1-mat-09.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-24-s1-mat-09",
+    "hard": "jee-hostserver001-m9dmho9j"
+   }
+  },
+  {
+   "id": "M13",
+   "name": "Matrix identities of adjoint and inverse: A adj A = |A| I, adj(adj A) = |A|^(n-2) A",
+   "deciding_idea": "Turn every adjoint into a multiple of A or A^-1: adj A = |A| A^-1, adj(adj A) = |A|^(n-2) A, adj(A^-1) = A/|A|, adj(AB) = adj B adj A; then simplify the matrix expression or compare entries.",
+   "trap": "Treating adj(adj A) as A, dropping the |A| factors, or reversing the order in (AB)^-1.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Adjoint and inverse",
+   "subtopic": "Properties of the adjoint",
+   "variants": [
+    "level 2: A adj A = AA^T gives AA^T = |A| I, compare entries (Q010)",
+    "level 3: B = adj(adj(2A)) = |2A|(2A), then |B| + tr B (Q143); sum of entries of adj(adj(2(adj A)^-1)) (2026 Q164)",
+    "level 4: A^2 + α adj(adj A) + β adj A adj(adj A) = given matrix, i.e. A^2 + α|A|A + β|A|^2 I, compare entries (2026 Q168); inverse of A(adj A^-1 + adj B^-1)^-1 B (Q144); diagonal trig matrix, statements on adj (Q125)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2016": 1,
+    "2024": 1,
+    "2025": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 5.247,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-QFyqBI1sBBGMrWsu",
+    "pyq-jm-2024-01-30-s2-q14",
+    "jee2025-jee_main_2025_2201_s2_q07",
+    "jee2025-jee_main_2025_2301_s1_q10",
+    "pyq-jm-2026-04-04-s1-q06",
+    "pyq-jm-2026-04-06-s1-q21"
+   ],
+   "bhokal_topic": "Adjoint and inverse",
+   "bhokal_subtopic": "Properties of the adjoint",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: level 2: A adj A = AA^T gives AA^T = |A| I, compare entries (Q010); level 3: B = adj(adj(2A)) = |2A|(2A), then |B| + tr B (Q143); sum of entries of adj(adj(2(adj A)^-1)) (2026 Q164); level 4: A^2 + α adj(adj A) + β adj A adj(adj A) = given matrix, i.e. A^2 + α|A|A + β|A|^2 I, compare entries (2026 Q168); inverse of A(adj A^-1 + adj B^-1)^-1 B (Q144); diagonal trig matrix, statements on adj (Q125)",
+   "anchor": "pyq-jm-2026-04-04-s1-q06",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2026-04-04-s1-q06.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2201_s2_q07",
+    "hard": "pyq-jm-2026-04-04-s1-q06"
+   }
+  },
+  {
+   "id": "M14",
+   "name": "Inverse and cofactors from the adjoint formula A^-1 = adj A / |A|",
+   "deciding_idea": "A^-1 = adj A/|A| where adj A is the transpose of the cofactor matrix, and A (cofactor matrix)^T = |A| I; so PQ = kI gives Q = k adj P/|P| and one entry of Q is one cofactor of P.",
+   "trap": "Using the cofactor matrix itself as adj A (forgetting the transpose), or missing that det(cofactor matrix) = |A|^2 for order 3.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Adjoint and inverse",
+   "subtopic": "Cofactor matrix and adjoint of a matrix",
+   "variants": [
+    "level 2: one entry of A^-1 = cofactor/|A| for a numeric 3x3",
+    "level 3: PQ = kI with q23 = -k/8 and |Q| = k^2/2: q23 = k C32/|P| gives α, then k (Q051)",
+    "level 4: B given as the cofactor matrix of A with unknowns α, β: match cofactors, then det(AB) = |A|^3 (Q127)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.968,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-04-05-s2-mat-18",
+    "pyq-jm-2021-02-24-s1-q83"
+   ],
+   "bhokal_topic": "Adjoint and inverse",
+   "bhokal_subtopic": "Cofactor matrix and adjoint of a matrix",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-05-s2-mat-18",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2024-04-05-s2-mat-18.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2024-04-05-s2-mat-18"
+   }
+  },
+  {
+   "id": "M15",
+   "name": "Inverse of a product / normal matrix reversal law",
+   "deciding_idea": "(AB)^{-1}=B^{-1}A^{-1} and (A^{-1})^T = (A^T)^{-1}; with AA'=A'A the matrix B=A^{-1}A' is orthogonal so BB'=I.",
+   "trap": "Forgetting that (A^-1)^T = (A^T)^-1 and that the order reverses, so BB^T is not reduced to I using AA^T = A^T A.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Adjoint and inverse",
+   "subtopic": "Properties of the inverse and reversal law",
+   "variants": [
+    "B = A^{-1}A' with AA'=A'A, find BB'"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2014": 1
+   },
+   "last": 2014,
+   "importance": 0.069,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-NZE3QvqIskeDsv0i"
+   ],
+   "bhokal_topic": "Adjoint and inverse",
+   "bhokal_subtopic": "Properties of the inverse and reversal law",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-NZE3QvqIskeDsv0i",
+   "anchor_level": "medium",
+   "anchor_year": "2014",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-NZE3QvqIskeDsv0i"
+   }
+  },
+  {
+   "id": "M16",
+   "name": "Matrices reachable by one elementary row operation",
+   "deciding_idea": "One row operation: swap two rows, scale one row, or add a multiple of one row to another; test each option against these.",
+   "trap": "Counting two operations as one.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Adjoint and inverse",
+   "subtopic": "Inverse by elementary row or column operations",
+   "variants": [
+    "which option is NOT reachable by a single row operation"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Elementary row/column operations (and the inverse by elementary transformations) were dropped from the NTA JEE Main syllabus from 2024 and from rationalised NCERT; last asked 2022.",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6rdsrjt"
+   ],
+   "bhokal_topic": "Adjoint and inverse",
+   "bhokal_subtopic": "Inverse by elementary row or column operations",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "M17a",
+   "name": "Unknown matrix from a matrix equation: X = A^-1 B or B A^-1",
+   "deciding_idea": "Multiply by A^-1 on the correct side: AX = B gives X = A^-1 B, XA = B gives X = B A^-1; AB_i = c_i column by column means B = A^-1 [c1 c2 c3]; A M scalar means A = k M^-1.",
+   "trap": "Putting A^-1 on the wrong side (PA = B gives P = B A^-1, not A^-1 B).",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Adjoint and inverse",
+   "subtopic": "Matrix equations AX = B and XA = B",
+   "variants": [
+    "level 2: PA = B and AQ = B for 2x2, trace of 2(P + Q) (2026 Q162)",
+    "level 3: AB_1, AB_2, AB_3 given: B = A^-1 [..], then |B| and trace (Q121)",
+    "level 4: A M is a scalar matrix and |3A| = 108: A = k M^-1, find k, then A^2 (Q016)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2018": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.058,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-eHnuQRvur8S3cbRr4ps0G",
+    "jee-hostserver001-lsblig15",
+    "pyq-jm-2026-04-02-s2-q22"
+   ],
+   "bhokal_topic": "Adjoint and inverse",
+   "bhokal_subtopic": "Matrix equations AX = B and XA = B",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-02-s2-q22",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2026-04-02-s2-q22.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-02-s2-q22",
+    "hard": "jee-hostserver001-lsblig15"
+   }
+  },
+  {
+   "id": "M17b",
+   "name": "Unique solution of a linear system: X = A^-1 B (adjoint formula) or Cramer's rule",
+   "deciding_idea": "When |A| is not 0 the solution is X = A^-1 B = (adj A)B/|A|, or x = D_x/D, y = D_y/D, z = D_z/D; when adj A is given, |A|^2 = |adj A| (order 3) fixes |A| up to sign.",
+   "trap": "Taking |A| = √|adj A| with one sign only, or using B adj A instead of (adj A)B.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Systems of linear equations",
+   "subtopic": "Solving a system by the matrix inverse method",
+   "variants": [
+    "level 2: solve a numeric 3x3 system by Cramer's rule or the inverse, report x + y + z",
+    "level 3: adj A given: |A| = ±√(det adj A), X = (adj A)B/|A|, then |x + y + z| (2026 Q154)",
+    "level 4: 2x2 system with a parameter m solved by Cramer, x < 0 and y < 0 give an interval for m, then an integral over it (Q122)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.89,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-luxwcbqo",
+    "pyq-jm-2026-01-22-s2-q09"
+   ],
+   "bhokal_topic": "Adjoint and inverse",
+   "bhokal_subtopic": "Matrix equations AX = B and XA = B",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s2-q09",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2026-01-22-s2-q09.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-22-s2-q09"
+   }
+  },
+  {
+   "id": "M18",
+   "name": "Matrix pinned down by its action on given vectors (linearity), then used",
+   "deciding_idea": "Stack the data: A[v1 v2 v3] = [w1 w2 w3] gives A or the needed entry, or write the target vector as a combination of the v_i and use linearity; extra structure cuts the unknowns (skew-symmetric: only 3 unknowns; A^T v gives combinations of rows), and Av = λv makes A - λI singular.",
+   "trap": "Solving for all 9 entries when one combination is enough, or mixing A^T v (rows) with Av (columns).",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Adjoint and inverse",
+   "subtopic": "Matrix equations AX = B and XA = B",
+   "variants": [
+    "level 2: x1, x2, x3 solve Ax = b1, b2, b3; the solution for a combination of the b's (Q027)",
+    "level 3: A given on three vectors, find a23 (Q145); Av = λv for three vectors, so (A - 2I)X = b or (A - 3I)X = b has a unique solution or none (Q082, Q126)",
+    "level 4: skew-symmetric A (A + A^T = O, or X^T A X = 0 for all X) fixed by Av and A^2 v, then det(adj(2 adj(A + I))) using det(A + I) = 1 + a^2 + b^2 + c^2 (Q146, 2026 Q153); A^T and A given on vectors with det A = 1, then det(adj(A^2 + A)) (2026 Q166)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2020": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 5.812,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2301_s2_q07",
+    "jee-hostserver001-r4m8c8M3NQOXkfjMEDjgy2xukfagtbir",
+    "pyq-jm-2022-06-25-s1-mat-05",
+    "pyq-jm-2024-01-31-s2-q05",
+    "pyq-jm-2026-01-22-s1-q21",
+    "pyq-jm-2026-04-05-s1-q03",
+    "jee2025-jee_main_2025_2401_s1_q23"
+   ],
+   "bhokal_topic": "Adjoint and inverse",
+   "bhokal_subtopic": "Number of solutions of a parametric system: case analysis",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-01-22-s1-q21",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2026-01-22-s1-q21.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-01-31-s2-q05",
+    "hard": "pyq-jm-2026-01-22-s1-q21"
+   }
+  },
+  {
+   "id": "M19",
+   "name": "A^2=I or A^2=A type conditions (involutory/idempotent)",
+   "deciding_idea": "From A^2=I (or A^2=A) derive trace/det constraints: if A is not +/-I then det=-1 and trace=0; count/solve entries with A^2 = I or A(A-I)=0.",
+   "trap": "Assuming A=+/-I only; forgetting the two non-scalar cases.",
+   "level": "2-4",
+   "shape": "statements",
+   "topic": "Powers and special matrices",
+   "subtopic": "Idempotent, involutory and nilpotent matrices",
+   "variants": [
+    "A^2=I, A not scalar: det and trace",
+    "A^2=I with all entries nonzero: relation between a,b",
+    "reflection I-2MM^T: eigenvalues/lambda",
+    "count upper triangular with (I-A)^3 = I-A^3",
+    "A^{n(n+1)}=I for triangular (-1,a;0,b)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2008": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.907,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-adqLo6ekAzwOBx7J",
+    "jee-hostserver001-1lh21bstu",
+    "jee-hostserver001-lsan7qev",
+    "pyq-jm-2021-08-31-s2-q81",
+    "jee-hostserver001-1l5bb0wm7"
+   ],
+   "bhokal_topic": "Powers and special matrices",
+   "bhokal_subtopic": "Idempotent, involutory and nilpotent matrices",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: A^2=I, A not scalar: det and trace; A^2=I with all entries nonzero: relation between a,b; reflection I-2MM^T: eigenvalues/lambda; count upper triangular with (I-A)^3 = I-A^3",
+   "anchor": "jee-hostserver001-lsan7qev",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-lsan7qev"
+   }
+  },
+  {
+   "id": "M20",
+   "name": "Nilpotent matrix: polynomial in N and its inverse",
+   "deciding_idea": "If N^3=O then (alpha I + beta N + gamma N^2)^{-1} = (1/alpha)(I - ..) by matching; use a finite expansion (no cross terms past N^2).",
+   "trap": "Forgetting N^3=O truncates the inverse, so doing full matrix inversion.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Powers and special matrices",
+   "subtopic": "Idempotent, involutory and nilpotent matrices",
+   "variants": [
+    "Y=alpha I+beta X+gamma X^2, compare with given Y^{-1}"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-26-s2-mat-24"
+   ],
+   "bhokal_topic": "Powers and special matrices",
+   "bhokal_subtopic": "Idempotent, involutory and nilpotent matrices",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-26-s2-mat-24",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2022-06-26-s2-mat-24.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2022-06-26-s2-mat-24"
+   }
+  },
+  {
+   "id": "M21",
+   "name": "Orthogonal matrix: AA^T=I conditions and simplification",
+   "deciding_idea": "AA^T=I means rows are orthonormal: sums of squares = 1 and dot products = 0; then A^T=A^{-1} to simplify expressions.",
+   "trap": "Equating AA^T=I to A^2=I.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Powers and special matrices",
+   "subtopic": "Orthogonal matrices and the condition A^T A = I",
+   "variants": [
+    "level 2: AA^T = I: rows have length 1 and are perpendicular, gives p, q, r (Q020); scaled form A^T A = 3I, count the (x, y) (JEE Main 2019)",
+    "level 3: (1/2)A[(A + A^T)^2 + (A - A^T)^2] = A^3 + A^T using AA^T = I (Q118)",
+    "level 4: circulant [[a,b,c],[b,c,a],[c,a,b]] orthogonal: a^2 + b^2 + c^2 = 1, ab + bc + ca = 0, so a + b + c = ±1, then a^3 + b^3 + c^3 - 3abc gives abc (Q029)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.112,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-UJzvMeYq6IQdNHywI6sjl",
+    "pyq-jm-2020-09-02-s2-q54",
+    "jee-hostserver001-jaoe38c1lsezyqu2"
+   ],
+   "bhokal_topic": "Powers and special matrices",
+   "bhokal_subtopic": "Orthogonal matrices and the condition A^T A = I",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsezyqu2",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lsezyqu2",
+    "hard": "pyq-jm-2020-09-02-s2-q54"
+   }
+  },
+  {
+   "id": "M22a",
+   "name": "Inverse (or a linear expression) from a polynomial relation of A",
+   "deciding_idea": "From p(A) = O with a non-zero constant term, factor A out: A(A - 5I) = -7I gives A^-1 = (5I - A)/7; for a given 2x2 first write its relation A^2 - (tr A)A + |A|I = O.",
+   "trap": "Dropping the sign or the constant when moving terms, or dividing by A instead of multiplying by A^-1.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Powers and special matrices",
+   "subtopic": "Matrix polynomials and the Cayley-Hamilton relation",
+   "variants": [
+    "level 1: 10A^-1 for a numeric 2x2 via A^2 - 6A - 10I = O (Q025)",
+    "level 2: A^-1 = αI + βA, find α, β (Q035, Q111); αA^2 + βA = 2I (Q074)",
+    "level 3: (A - 3I)(A - 5I) = O and αA + βA^-1 = 4I (Q014); statements on A^2 - 5A + 7I = O including reducing a cubic (Q011)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 4,
+   "years": {
+    "2016": 1,
+    "2018": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.787,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-WdAPCKhiSFPJAR2URgL8E",
+    "jee-hostserver001-G13VIQ4UxGankd46IX9Mu",
+    "jee-hostserver001-WRLXvWOxnX5Sxd5nGV7k9k2k5hjw6xo",
+    "jee-hostserver001-1ks088t6b",
+    "jee-hostserver001-1l6jb5z9r",
+    "jee-hostserver001-1lgylvto4"
+   ],
+   "bhokal_topic": "Powers and special matrices",
+   "bhokal_subtopic": "Matrix polynomials and the Cayley-Hamilton relation",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-WRLXvWOxnX5Sxd5nGV7k9k2k5hjw6xo",
+   "anchor_level": "easy",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-WRLXvWOxnX5Sxd5nGV7k9k2k5hjw6xo",
+    "medium": "jee-hostserver001-1lgylvto4"
+   }
+  },
+  {
+   "id": "M22b",
+   "name": "A quadratic that kills a non-scalar 2x2 matrix is its characteristic equation",
+   "deciding_idea": "If a 2x2 A is not a scalar matrix, A^2 + pA + qI = O forces p = -tr A and q = |A| (the only monic quadratic it satisfies), so the relation gives the trace, the determinant or unknown entries; scalar matrices kI are the separate exception.",
+   "trap": "Forgetting the scalar matrices (kI satisfies the relation when k is a root), or using the rule for a 3x3 where it does not fix trace and det.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Powers and special matrices",
+   "subtopic": "Matrix polynomials and the Cayley-Hamilton relation",
+   "variants": [
+    "level 2: A = [[4,-2],[α,β]] with A^2 + λA + 18I = O gives |A| = 18 (Q091)",
+    "level 3: A^2 - 4A + I = O and B^2 - 5B - 6I = O fix α, β, then statements on (B - A)(B + A) and det adj(A + B) (2026 Q161); AB^-1 = A^-1 and C similar to A: C^4 + αC^2 + βI = O is the characteristic equation of B (Q123)",
+    "level 4: count 2x2 matrices with entries in {0,...,4}, A^2 - 4A + 3I = O and trace 4: non-scalar so tr 4 and det 3, count ad - bc = 3 with a + d = 4 (2026 Q163)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 1,
+    "2024": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.55,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-07-27-s2-mat-04",
+    "jee-hostserver001-luxwcxug",
+    "pyq-jm-2026-04-02-s1-q04",
+    "pyq-jm-2026-04-04-s1-q05"
+   ],
+   "bhokal_topic": "Powers and special matrices",
+   "bhokal_subtopic": "Matrix polynomials and the Cayley-Hamilton relation",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-02-s1-q04",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2026-04-02-s1-q04.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-07-27-s2-mat-04",
+    "hard": "pyq-jm-2026-04-02-s1-q04"
+   }
+  },
+  {
+   "id": "M23",
+   "name": "Reducing a high power of A to a low-degree polynomial with its quadratic or cubic relation",
+   "deciding_idea": "Get the relation A satisfies (given, or its Cayley-Hamilton equation A^2 - (tr A)A + |A|I = O for a 2x2), then reduce A^n to uA + vI by substitution or a recurrence, and match coefficients or take the determinant of a factored form.",
+   "trap": "Multiplying powers directly, a sign slip in the recurrence, or matching coefficients of I and A when A is a scalar matrix.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Powers and special matrices",
+   "subtopic": "Matrix polynomials and the Cayley-Hamilton relation",
+   "variants": [
+    "level 2: A^2 = 3A + αI and A^4 = 21A + βI: square once and match (Q098)",
+    "level 3: A(A^3 + 3I) = 2I for A with an unknown K: reduce A^4 by Cayley-Hamilton, match coefficients (Q040)",
+    "level 4: det(A^2025 - 3A^2024 + A^2023) = |A|^2023 det(A^2 - 3A + I) (2026 Q152, Q009); P^n = 5I - 8P find n (Q048); P^2 = I - P with two power equations (Q115); cubic relation reduced to A^5 (Q139); A^3 = A for a parametric 3x3 (Q108); A^20 + αA^19 + βA for a triangular 3x3 (Q054)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 8,
+   "years": {
+    "2016": 1,
+    "2021": 3,
+    "2023": 3,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.876,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3HijCKA6R6fQjXo8tvuQN",
+    "jee-hostserver001-b29ZvX12aHiapPJUir1kmm46ruq",
+    "pyq-jm-2021-02-26-s2-mat-06",
+    "jee-hostserver001-1lh2xzk3z",
+    "jee-hostserver001-m9e5j148",
+    "jee-hostserver001-1lguwckg8",
+    "pyq-jm-2026-01-22-s1-q08",
+    "jee-hostserver001-1kteid0ux",
+    "jee-hostserver001-1ldsuoc5l"
+   ],
+   "bhokal_topic": "Powers and special matrices",
+   "bhokal_subtopic": "Matrix polynomials and the Cayley-Hamilton relation",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 7
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-01-22-s1-q08",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2026-01-22-s1-q08.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldsuoc5l",
+    "hard": "pyq-jm-2026-01-22-s1-q08"
+   }
+  },
+  {
+   "id": "M24",
+   "name": "Powers of a rotation matrix (and f(x)f(y)=f(x+y))",
+   "deciding_idea": "The rotation [[c,-s],[s,c]] satisfies A^n = rotation by n*theta, A^{-n} rotation by -n*theta; products multiply angles; use the periodicity of cos and sin.",
+   "trap": "Raising each entry to the n-th power; sign of the angle for inverse.",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Powers and special matrices",
+   "subtopic": "Powers of a matrix by pattern and sums of powers",
+   "variants": [
+    "A^{-50} for theta=pi/12",
+    "A^32=[[0,-1],[1,0]] find alpha",
+    "B=A+A^4 determinant (pi/5)",
+    "rotation with i sin entries, statement not true",
+    "3x3 rotation about an axis, statements on f(-x), f(x+y)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 2,
+    "2020": 2,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.584,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1dHMda3zohOtFwklZhLEe",
+    "jee-hostserver001-Twer9dbwsJBwRwagoq2cN",
+    "jee-hostserver001-Mq79PZTU58QxMIUvbvjgy2xukg0cuvx2",
+    "jee-hostserver001-W3T58kXuIKp6eHtE5Ejgy2xukf8zff62",
+    "jee-hostserver001-lsbku1aw",
+    "jee-hostserver001-m9ghxm42"
+   ],
+   "bhokal_topic": "Powers and special matrices",
+   "bhokal_subtopic": "Powers of a matrix by pattern and sums of powers",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: A^{-50} for theta=pi/12; A^32=[[0,-1],[1,0]] find alpha; B=A+A^4 determinant (pi/5); rotation with i sin entries, statement not true",
+   "anchor": "jee-hostserver001-Mq79PZTU58QxMIUvbvjgy2xukg0cuvx2",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsbku1aw",
+    "medium": "jee-hostserver001-Mq79PZTU58QxMIUvbvjgy2xukg0cuvx2",
+    "hard": "jee-hostserver001-m9ghxm42"
+   }
+  },
+  {
+   "id": "M25",
+   "name": "Powers of a similar matrix: Q = PAP^-1 gives Q^n = PA^nP^-1",
+   "deciding_idea": "When Q = PAP^-1 (P^T = P^-1 for a rotation, or the inverse is written next to it), Q^n = PA^nP^-1, so P^-1 Q^n P = A^n; compute A^n of the simple middle matrix (unipotent [[1,k],[0,1]] or triangular) instead of powers of Q.",
+   "trap": "Multiplying out Q first, or not checking that the outer factors are inverses of each other.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Powers and special matrices",
+   "subtopic": "Powers of a matrix by pattern and sums of powers",
+   "variants": [
+    "level 3: P a rotation, A = [[1,1],[0,1]], P^T Q^2015 P = A^2015 (Q012, Q113)",
+    "level 4: trace of C = P^T B^10 P with a triangular A having entries 1/√2 and 1 (Q129); A^T B A with a complex unipotent B, inverse of A Q^2021 A^T (Q038); B = PAP^-1 with P^-1 given explicitly, sum of entries of B + B^2 + ... + B^50 (Q105)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2016": 1,
+    "2021": 1,
+    "2023": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.459,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-qS95ij4pasrt0BwY2C0oD",
+    "jee-hostserver001-1lgzzvyiu",
+    "jee-hostserver001-m6ripn3u",
+    "jee-hostserver001-1ktbfkr1u",
+    "jee-hostserver001-1lgre7f3c"
+   ],
+   "bhokal_topic": "Powers and special matrices",
+   "bhokal_subtopic": "Powers of a matrix by pattern and sums of powers",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6ripn3u",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-m6ripn3u"
+   }
+  },
+  {
+   "id": "M26",
+   "name": "Powers and sums of powers of I + N (N nilpotent): binomial expansion",
+   "deciding_idea": "Write A = I + N (or kI + N) with N^2 = O or N^3 = O; since I and N commute, A^n = I + nN + C(n,2)N^2, so powers, products, sums of powers and polynomials in A collapse to a few terms.",
+   "trap": "Multiplying powers out, or forgetting the C(n,2)N^2 term when N^2 is not O (3x3).",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Powers and special matrices",
+   "subtopic": "Powers of a matrix by pattern and sums of powers",
+   "variants": [
+    "level 1: P^50 for [[1,0],[1/2,1]] (Q034)",
+    "level 2: product [[1,1],[0,1]][[1,2],[0,1]]...[[1,n-1],[0,1]] = [[1,78],[0,1]] adds the corner entries (JEE Main 2019)",
+    "level 3: (I - adj A)^5 written as a binomial sum (Q089); A^100 = 100B + I so B = N and B^100 = O; (A^15 + B)X = O (2026 Q159, Q150)",
+    "level 4: 3x3 upper unitriangular: b13 of 7A^20 - 20A^7 + 2I (Q057), sum of entries of A + ... + A^20 (Q060), find n, a, b from A^n (Q072); A^(m^2) + A^m = 3I - A^-6 with A = I + N gives m^2 + m = 6 (Q148)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2021": 3,
+    "2022": 2,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 5.302,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krzn7q3c",
+    "pyq-jm-2021-07-20-s1-mat-30",
+    "pyq-jm-2021-07-27-s2-mat-03",
+    "jee-hostserver001-1l6f3ahmk",
+    "pyq-jm-2022-06-29-s2-mat-03",
+    "pyq-jm-2026-01-21-s2-q12",
+    "pyq-jm-2026-01-28-s2-q25",
+    "jee2025-jee_main_2025_2901_s1_q25"
+   ],
+   "bhokal_topic": "Powers and special matrices",
+   "bhokal_subtopic": "Powers of a matrix by pattern and sums of powers",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 6
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-01-21-s2-q12",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2026-01-21-s2-q12.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krzn7q3c",
+    "medium": "pyq-jm-2022-06-29-s2-mat-03",
+    "hard": "pyq-jm-2026-01-21-s2-q12"
+   }
+  },
+  {
+   "id": "M27",
+   "name": "Periodic / recurrence patterns of powers (A^3=I, A^n=A, A^n=A^{n-2}+...)",
+   "deciding_idea": "Compute the first few powers to find the cycle or the recurrence (A^3=I, A^n=A with n mod period, or a relation A^n=A^{n-2}+A^2-I), then reduce the exponent.",
+   "trap": "Skipping the small powers and guessing a pattern; off-by-one in exponent mod the period.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Powers and special matrices",
+   "subtopic": "Powers of a matrix by pattern and sums of powers",
+   "variants": [
+    "level 2: entries of A^4 for [[x,1],[1,0]] with a11 = 109 (Q026)",
+    "level 3: A^3 = A or a short cycle: A^2025 - A^2020 (Q039); X^T A^k X = 33 with A^2 = I + 6E13 (Q080)",
+    "level 4: number of n <= 100 with A^n = A for a complex A (cycle of length 4) (Q064); A^n + (ωB)^n = A + B with ω a cube root of unity (Q070); given recurrence A^n = A^(n-2) + A^2 - I, sum of entries of A^50 (Q140)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 3,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.819,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktcy6d7j",
+    "jee-hostserver001-1l55j80fk",
+    "jee-hostserver001-1l6dwytee",
+    "jee-hostserver001-m9fnusgt",
+    "jee-hostserver001-1l6rfk48l",
+    "jee-hostserver001-qXMCpQCnIQe4sYD3Q2jgy2xukf0ypwyy"
+   ],
+   "bhokal_topic": "Powers and special matrices",
+   "bhokal_subtopic": "Powers of a matrix by pattern and sums of powers",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: level 2: entries of A^4 for [[x,1],[1,0]] with a11 = 109 (Q026); level 3: A^3 = A or a short cycle: A^2025 - A^2020 (Q039); X^T A^k X = 33 with A^2 = I + 6E13 (Q080); level 4: number of n <= 100 with A^n = A for a complex A (cycle of length 4) (Q064); A^n + (ωB)^n = A + B with ω a cube root of unity (Q070); given recurrence A^n = A^(n-2) + A^2 - I, sum of entries of A^50 (Q140)",
+   "anchor": "jee-hostserver001-m9fnusgt",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ktcy6d7j",
+    "hard": "jee-hostserver001-m9fnusgt"
+   }
+  },
+  {
+   "id": "M28a",
+   "name": "Collapsing powers when A^2 = kA or A^2 = kI",
+   "deciding_idea": "Spot A^2 = kA (rank one: a_ij = u_i v_j, or a 2x2 with det 0 so A^2 = (tr A)A) or A^2 = kI (a 2x2 with trace 0 so A^2 = -|A|I); then A^n = k^(n-1)A or alternates between multiples of I and A, and sums of powers become geometric series.",
+   "trap": "Computing each power, or writing A^n = k^n A instead of k^(n-1) A.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Powers and special matrices",
+   "subtopic": "Powers of a matrix by pattern and sums of powers",
+   "variants": [
+    "level 2: 2x2 with det A = 0 and tr A = 1, so A^2 = A and (I + A)^8 = I + 255A (Q137, Q142)",
+    "level 3: a_ij = 2^(j-i): A^2 = 3A, so A^2 + ... + A^10 = (3 + 3^2 + ... + 3^9)A (Q062)",
+    "level 4: skew 2x2 [[0,-α],[α,0]] with M^2 = -α^2 I: sums of even and odd powers, (I - M^2)N = -2I (Q063, Q066); block matrix whose 2x2 block is idempotent, trace of (A + I)^11 (Q096)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2022": 3,
+    "2023": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.741,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5452x4x",
+    "jee-hostserver001-1l54uepk6",
+    "jee-hostserver001-1l5aifh9z",
+    "jee-hostserver001-1ldpsteev",
+    "jee-hostserver001-m9dunndi",
+    "jee2025-jee_main_2025_02apr_s1_q11"
+   ],
+   "bhokal_topic": "Powers and special matrices",
+   "bhokal_subtopic": "Powers of a matrix by pattern and sums of powers",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: level 2: 2x2 with det A = 0 and tr A = 1, so A^2 = A and (I + A)^8 = I + 255A (Q137, Q142); level 3: a_ij = 2^(j-i): A^2 = 3A, so A^2 + ... + A^10 = (3 + 3^2 + ... + 3^9)A (Q062); level 4: skew 2x2 [[0,-α],[α,0]] with M^2 = -α^2 I: sums of even and odd powers, (I - M^2)N = -2I (Q063, Q066); block matrix whose 2x2 block is idempotent, trace of (A + I)^11 (Q096)",
+   "anchor": "jee-hostserver001-m9dunndi",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_02apr_s1_q11",
+    "hard": "jee-hostserver001-m9dunndi"
+   }
+  },
+  {
+   "id": "M28b",
+   "name": "Constant row sums: the all-ones vector is fixed by A",
+   "deciding_idea": "If every row of A sums to r then A[1,...,1]^T = r[1,...,1]^T, so every row of A^n sums to r^n and the sum of all entries of A^n is (order) r^n, without knowing A.",
+   "trap": "Thinking the entries of A are needed, or using column sums when the condition is on rows.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Powers and special matrices",
+   "subtopic": "Powers of a matrix by pattern and sums of powers",
+   "variants": [
+    "level 2: row sums 1, sum of all entries of A^3 = 3 (Q058)",
+    "level 4: row sums r inside a longer expression, e.g. sum of entries of A^n + 2A^m or X^T A^n X with X all ones, entries never given"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-22-s2-q64"
+   ],
+   "bhokal_topic": "Powers and special matrices",
+   "bhokal_subtopic": "Powers of a matrix by pattern and sums of powers",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-07-22-s2-q64",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2021-07-22-s2-q64.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2021-07-22-s2-q64"
+   }
+  },
+  {
+   "id": "M29",
+   "name": "System with no solution: find the parameter values",
+   "deciding_idea": "Set det(coefficient) = 0 to find the critical parameter, then check the constants: the system is inconsistent when the augmented equation fails (row combination gives 0 = nonzero). Both conditions (det=0 and inconsistent constant) are needed.",
+   "trap": "Stopping at det=0 (that gives no solution OR infinitely many); not checking the constant column.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Systems of linear equations",
+   "subtopic": "No solution (inconsistent systems): finding the parameters",
+   "variants": [
+    "alpha x + y + z = alpha-1 symmetric, find alpha",
+    "find (a,b) with det=0 and constant mismatch",
+    "count values of alpha / theta in a range for no solution",
+    "system with trig coefficients, number of theta in (0,4pi)",
+    "count of real lambda (hardest: det=0 with a parameter-dependent constant)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 18,
+   "n_2019_26": 16,
+   "years": {
+    "2005": 1,
+    "2018": 1,
+    "2020": 1,
+    "2021": 5,
+    "2022": 5,
+    "2023": 2,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 8.65,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-58rNudkmSRYVl7JA",
+    "jee-hostserver001-cxX8lOt6W4Ubbzk1YTKQz",
+    "jee-hostserver001-ILoYUJvJqnt3fXMETijgy2xukfg6tviv",
+    "jee-hostserver001-1krw0ttza",
+    "jee-hostserver001-1ktiqe5l2",
+    "jee-hostserver001-C0QoIvmtVpCzopvrR11klrhinn0",
+    "jee-hostserver001-cauxZPLYUekDhfcjXz1kmjb3sh3",
+    "pyq-jm-2021-07-22-s2-q77",
+    "jee-hostserver001-1l587hfiu",
+    "jee-hostserver001-1l5c0yfg6",
+    "jee-hostserver001-1l6dv2rsx",
+    "jee-hostserver001-1l6f0ne7j",
+    "pyq-jm-2022-06-27-s1-mat-02",
+    "jee-hostserver001-1ldomfjmn",
+    "jee-hostserver001-1lgvqob1i",
+    "jee-hostserver001-m6t9xsok",
+    "pyq-jm-2026-01-21-s2-q20",
+    "pyq-jm-2026-04-02-s1-q03"
+   ],
+   "bhokal_topic": "Systems of linear equations",
+   "bhokal_subtopic": "No solution (inconsistent systems): finding the parameters",
+   "topic_source": "model",
+   "n_real_19_26": 16,
+   "real_levels": {
+    "easy": 0,
+    "medium": 10,
+    "hard": 6
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 16 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-01-21-s2-q20",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2026-01-21-s2-q20.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s2-q20",
+    "hard": "jee-hostserver001-1lgvqob1i"
+   }
+  },
+  {
+   "id": "M30",
+   "name": "System with infinitely many solutions: find the parameters",
+   "deciding_idea": "det = 0 AND the constants are in the same relation as the rows (augmented rank = coefficient rank); solve for both parameters, often by linear combination of rows.",
+   "trap": "Using det = 0 only; or not matching constants with the same row combination.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Systems of linear equations",
+   "subtopic": "Infinitely many solutions: finding the parameters",
+   "variants": [
+    "find alpha, beta so infinitely many",
+    "parameters lambda, mu with three-parameter coefficients",
+    "after finding parameters, ask an expression like a+b"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 2,
+    "2024": 1,
+    "2025": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.545,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ks0bjb5g",
+    "jee-hostserver001-1ktepe5b4",
+    "pyq-jm-2024-04-06-s2-mat-29",
+    "jee-hostserver001-m6rp6jsd",
+    "jee-hostserver001-m6srmtin",
+    "jee-hostserver001-m6ulvprk",
+    "pyq-jm-2026-04-04-s2-q03"
+   ],
+   "bhokal_topic": "Systems of linear equations",
+   "bhokal_subtopic": "Infinitely many solutions: finding the parameters",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 6,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-04-04-s2-q03",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2026-04-04-s2-q03.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-04-s2-q03",
+    "hard": "jee-hostserver001-m6srmtin"
+   }
+  },
+  {
+   "id": "M31",
+   "name": "Number of solutions of a parametric system: unique / none / infinite by cases",
+   "deciding_idea": "Case analysis in the parameters: det != 0 gives unique; det = 0 splits into inconsistent or infinitely many by the constants; check each option statement against these cases.",
+   "trap": "Treating det = 0 as a single case, or choosing statements without checking beta for the special alpha.",
+   "level": "2-4",
+   "shape": "statements",
+   "topic": "Systems of linear equations",
+   "subtopic": "Number of solutions of a parametric system: case analysis",
+   "variants": [
+    "for alpha, beta list statements true/false",
+    "find set of lambda values with exactly one/unique solution",
+    "parametric trio with greatest-integer or ordered pair",
+    "system with transformed matrix and solution count"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 11,
+   "n_2019_26": 11,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 7,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 6.211,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktg0cvqr",
+    "pyq-jm-2022-06-25-s2-mat-04",
+    "jee-hostserver001-1ldo5ix8v",
+    "jee-hostserver001-1ldprqy0n",
+    "jee-hostserver001-1ldswccvm",
+    "jee-hostserver001-1ldv2dqa1",
+    "jee-hostserver001-1lgpxsxhd",
+    "jee-hostserver001-1lgxvxhlk",
+    "jee-hostserver001-1lh2yj42z",
+    "jee-hostserver001-1lsg4izdm",
+    "pyq-jm-2026-01-23-s2-q01"
+   ],
+   "bhokal_topic": "Systems of linear equations",
+   "bhokal_subtopic": "Number of solutions of a parametric system: case analysis",
+   "topic_source": "model",
+   "n_real_19_26": 11,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 7
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 11 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-01-23-s2-q01",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2026-01-23-s2-q01.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-23-s2-q01",
+    "hard": "jee-hostserver001-1lsg4izdm"
+   }
+  },
+  {
+   "id": "M32",
+   "name": "Homogeneous system with non-trivial solutions: det = 0",
+   "deciding_idea": "A homogeneous system has non-trivial solutions exactly when det(coefficients) = 0; solve this for the parameter (trig/complex values included) and use it.",
+   "trap": "Forgetting that det != 0 gives only the trivial solution; or solving the wrong det (extra sign).",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Systems of linear equations",
+   "subtopic": "Homogeneous systems: trivial and non-trivial solutions",
+   "variants": [
+    "level 2: numeric homogeneous system: det not 0 so only the trivial solution, or det = 0 (Q028)",
+    "level 3: trig coefficients, det = 0 gives θ in an interval (Q037, Q112); x = cy + bz type gives a^2 + b^2 + c^2 + 2abc = 1 (Q005)",
+    "level 4: complex coefficients, det = 0 gives α/β (Q087); an unknown function in one coefficient and infinitely many solutions for ALL t: det = 0 identically gives f(t), then its monotonicity (2026 Q167); infinitely many solutions restricted to x^2 + y^2 + z^2 = 1: exactly two points (JEE Main 2020)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2008": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.779,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-KZ9FgIlN2I2zF7L0",
+    "jee-hostserver001-smoZSqPnEuRLubvtFV7k9k2k5k6n942",
+    "jee-hostserver001-1ktbc2w2e",
+    "pyq-jm-2022-06-27-s2-mat-03",
+    "jee-hostserver001-1lgym2kp0",
+    "pyq-jm-2026-04-05-s1-q04"
+   ],
+   "bhokal_topic": "Systems of linear equations",
+   "bhokal_subtopic": "Homogeneous systems: trivial and non-trivial solutions",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: level 2: numeric homogeneous system: det not 0 so only the trivial solution, or det = 0 (Q028); level 3: trig coefficients, det = 0 gives θ in an interval (Q037, Q112); x = cy + bz type gives a^2 + b^2 + c^2 + 2abc = 1 (Q005); level 4: complex coefficients, det = 0 gives α/β (Q087); an unknown function in one coefficient and infinitely many solutions for ALL t: det = 0 identically gives f(t), then its monotonicity (2026 Q167); infinitely many solutions restricted to x^2 + y^2 + z^2 = 1: exactly two points (JEE Main 2020)",
+   "anchor": "pyq-jm-2026-04-05-s1-q04",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2026-04-05-s1-q04.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-smoZSqPnEuRLubvtFV7k9k2k5k6n942",
+    "hard": "pyq-jm-2026-04-05-s1-q04"
+   }
+  },
+  {
+   "id": "M33",
+   "name": "Cayley transform: (I + A)(I - A)^-1 with A skew-symmetric is orthogonal",
+   "deciding_idea": "For skew A, I + A and I - A commute and (I ± A)^T = I ∓ A, so B = (I + A)(I - A)^-1 (equivalently B(I - A) = I + A) satisfies B^T B = I; for a 2x2 with tan(θ/2) it is the rotation by θ.",
+   "trap": "Inverting a 3x3 by brute force instead of seeing B^T B = I, or thinking (I - A)^-1(I + A) differs from (I + A)(I - A)^-1.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Powers and special matrices",
+   "subtopic": "Orthogonal matrices and the condition A^T A = I",
+   "variants": [
+    "level 2: A = [[0,-tan(θ/2)],[tan(θ/2),0]], (I + A)(I - A)^-1 = [[a,-b],[b,a]]: a^2 + b^2 = 1 (Q052)",
+    "level 4: 3x3 skew A, B(I - A) = I + A: trace of B^T B = 3 with no inversion (2026 Q156)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.578,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "Q052 (JEE Main 2021), Q156 (JEE Main 2026); drafter had them in two different types (M14, M21).",
+   "question_ids": [
+    "pyq-jm-2021-02-25-s1-mat-04",
+    "pyq-jm-2026-01-23-s2-q23"
+   ],
+   "bhokal_topic": "Adjoint and inverse",
+   "bhokal_subtopic": "Inverse of a matrix by the adjoint formula",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-25-s1-mat-04",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/matrices/anchor_imgs/pyq-jm-2021-02-25-s1-mat-04.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-02-25-s1-mat-04",
+    "hard": "pyq-jm-2026-01-23-s2-q23"
+   }
+  },
+  {
+   "id": "M34",
+   "name": "Area of a triangle and collinearity by a determinant",
+   "deciding_idea": "Area = (1/2)|det[[x1,y1,1],[x2,y2,1],[x3,y3,1]]|; area 0 means collinear; a given area gives det = ±2(area), so two values of the unknown.",
+   "trap": "Dropping the modulus and missing the second value of k, or forgetting the factor 1/2.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Determinants",
+   "subtopic": "Area of a triangle using determinants",
+   "variants": [
+    "level 1: area of a triangle with given vertices, or condition for three points to be collinear",
+    "level 2: area given, find all values of k (± case)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus: NTA JEE Main 2024+ Unit 3 lists 'area of triangles using determinants'; asked in AIEEE-era papers, no Bhokal question in this chapter.",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 152,
+  "real_mix": {
+   "easy": 5,
+   "medium": 33,
+   "hard": 62
+  },
+  "real_pic_share": 0,
+  "anchor_mix": {
+   "easy": 3,
+   "medium": 36,
+   "hard": 61
+  },
+  "n_anchors": 36,
+  "types_in_scope": 37,
+  "types_test_count_2": 14,
+  "questions_if_all_asked": 51,
+  "types_picture_yes": 0,
+  "types_picture_depends": 0
+ }
+}

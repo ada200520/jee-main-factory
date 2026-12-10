@@ -1,0 +1,1806 @@
+{
+ "chapter": "Application of Integrals",
+ "subject": "Mathematics",
+ "slug": "application-of-integrals",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "19 draft types became 28. Split: y = k/x from exp/log; folded |quadratic| from linear modulus; trig max/min from algebraic; [x] from case-defined functions. Added: two-circle lens and hyperbola-line (both 2026), loop/astroid, sign-inequality region, inverse-function area (syllabus only, no paper confirmed: unsure). Moved three-boundary parabola questions out of AI05/AI06 into AI09; formula-only ellipse-minus-polygon questions into AI02. All pictures set to no (real share 1/142), AI19 depends. Nothing out of syllabus. Teacher check: AI18 is a two-chapter combo kept because it is asked yearly since 2022; AI03b/AI23 could be read as one hyperbola type. Bhokal repeats: Q123=Q137, Q126=Q139, Q130=Q136, Q014=Q114.",
+ "held_out_fit": "14/16 = 87.5%",
+ "n_types": 28,
+ "n_questions_placed": 158,
+ "warnings": [],
+ "types": [
+  {
+   "id": "AI01",
+   "name": "Area between one curve and the x-axis between ordinates: split where it crosses the axis",
+   "deciding_idea": "Find where the curve crosses the x-axis inside the interval, integrate each piece separately and add the pieces as positive areas.",
+   "trap": "Integrating straight through, so the part below the axis cancels the part above and the answer comes out too small.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Area under a single curve",
+   "subtopic": "Area under a curve and the x-axis between given ordinates",
+   "variants": [
+    "cubic between its local maximum and minimum points, crossing the x-axis in between: total area (hard, numerical)",
+    "curve on one side of the axis, but the limit q must first be found from a side condition such as rational roots (hard only by the extra step)",
+    "area between x = g(y) and the y-axis between y = c and y = d: integrate in y"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktd2yfdk",
+    "jee-hostserver001-ldqwiizg"
+   ],
+   "bhokal_topic": "Area under a single curve",
+   "bhokal_subtopic": "Area under a curve and the x-axis between given ordinates",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ldqwiizg",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-ldqwiizg"
+   }
+  },
+  {
+   "id": "AI02",
+   "name": "Nested standard figures (circle, ellipse, rhombus or square): areas by formula, no integration",
+   "deciding_idea": "Recognise each boundary as a standard figure, use pi r^2, pi a b and polygon areas, and subtract the inner figure from the outer one.",
+   "trap": "Starting a long integration; subtracting the wrong way round; not checking that the inner figure really lies inside the outer one.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Area under a single curve",
+   "subtopic": "Area of standard figures by integration (circle, ellipse, triangle, parabola segment)",
+   "variants": [
+    "inside an ellipse and outside the rhombus |x|/a + |y|/b = 1 inscribed in it (medium)",
+    "inside an ellipse and outside the square |x| + |y| = 1 (medium)",
+    "hard: two difference areas given (circle minus ellipse, ellipse minus circle); solve for a and b (numerical)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-29-s2-mat-25",
+    "pyq-jm-2026-01-21-s1-q11",
+    "jee-hostserver001-d6xFyNgEj2CmZ6SHmgjgy2xukewn1vf0"
+   ],
+   "bhokal_topic": "Modulus, max-min and piecewise functions",
+   "bhokal_subtopic": "Area of regions with modulus in both x and y and symmetry",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s1-q11",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-integrals/anchor_imgs/pyq-jm-2026-01-21-s1-q11.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s1-q11",
+    "hard": "pyq-jm-2022-06-29-s2-mat-25"
+   }
+  },
+  {
+   "id": "AI03a",
+   "name": "Area with an exponential or logarithmic curve",
+   "deciding_idea": "Find the meeting points (often by inspection), then integrate the exp/log boundary: by parts for ln, or switch to dy so the log curve becomes an exponential.",
+   "trap": "Integrating ln in x when dy is one line; limits from an unchecked meeting point; for |e^x - 1| not splitting at x = 0.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Area under a single curve",
+   "subtopic": "Area under or between exponential, logarithmic and trigonometric curves",
+   "variants": [
+    "y = ln(x + e) with the coordinate axes (medium)",
+    "y = 2^x against a line or V in the first quadrant (medium)",
+    "two log curves and a vertical line, above y = 1 (hard)",
+    "y = e^x against y = |e^x - 1| and the y-axis (hard)",
+    "a^x against a parabola, x^2 <= y <= 2^x"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2005": 1,
+    "2019": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.629,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-cZPz7mFQ5ox2xoIa",
+    "jee-hostserver001-I1nmB5bUtKNBoasg383rsa0w2w9jx25emr2",
+    "pyq-jm-2022-07-28-s2-mat-10",
+    "pyq-jm-2025-01-24-s2-q03"
+   ],
+   "bhokal_topic": "Area under a single curve",
+   "bhokal_subtopic": "Area under or between exponential, logarithmic and trigonometric curves",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-I1nmB5bUtKNBoasg383rsa0w2w9jx25emr2",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-I1nmB5bUtKNBoasg383rsa0w2w9jx25emr2",
+    "hard": "pyq-jm-2025-01-24-s2-q03"
+   }
+  },
+  {
+   "id": "AI03b",
+   "name": "Region with the curve y = k/x (xy = k): the log comes from 1/x",
+   "deciding_idea": "Find where y = k/x meets the other boundaries, split the region at that corner, and integrate k/x to get k ln x on its part.",
+   "trap": "Using the hyperbola as the boundary over the whole range when a line or parabola is the boundary on part of it; wrong limits in the ln term.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Area under a single curve",
+   "subtopic": "Area under or between exponential, logarithmic and trigonometric curves",
+   "variants": [
+    "y = x, y = 1/x, a vertical line x = e and the x-axis (easy)",
+    "xy <= 8 with 1 <= y <= x^2 (hard)",
+    "y = 1/x against a parabola meeting at a given point, answer in the form l sqrt5 + m - n ln(1 + sqrt5) (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2011": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.925,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-6sHxXhoKXtc1O9cA",
+    "jee-hostserver001-lv0vxbvp",
+    "pyq-jm-2026-01-28-s1-q14"
+   ],
+   "bhokal_topic": "Area under a single curve",
+   "bhokal_subtopic": "Area under or between exponential, logarithmic and trigonometric curves",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s1-q14",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-integrals/anchor_imgs/pyq-jm-2026-01-28-s1-q14.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-28-s1-q14"
+   }
+  },
+  {
+   "id": "AI04",
+   "name": "Area between sin x and cos x type curves: split where they cross",
+   "deciding_idea": "Find where sin x = cos x inside the interval, decide which curve is on top on each side, and integrate each piece separately.",
+   "trap": "Not splitting at the crossing, so sin x - cos x changes sign inside the integral; missing a second crossing (5pi/4) on a long interval.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Area under a single curve",
+   "subtopic": "Area under or between exponential, logarithmic and trigonometric curves",
+   "variants": [
+    "sin x and cos x between ordinates covering more than one crossing, 0 to 3pi/2 (medium)",
+    "ratio A1 : A2 of two regions cut by sin x, cos x and the axes (medium)",
+    "a composite that reduces to cos x, between limits that are roots of a quadratic (medium)",
+    "hard: with a modulus, |cos x - sin x| <= y <= sin x, or y = sin x + cos x against y = |cos x - sin x|"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2010": 1,
+    "2018": 1,
+    "2021": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.363,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-AX7qp2uZbAWLtltG",
+    "jee-hostserver001-55bGpDRnxxSxO83e",
+    "jee-hostserver001-1kto652vo",
+    "pyq-jm-2021-02-26-s2-mat-A07",
+    "jee-hostserver001-1ldsf7k2m"
+   ],
+   "bhokal_topic": "Area under a single curve",
+   "bhokal_subtopic": "Area under or between exponential, logarithmic and trigonometric curves",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-26-s2-mat-A07",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-integrals/anchor_imgs/pyq-jm-2021-02-26-s2-mat-A07.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-02-26-s2-mat-A07",
+    "hard": "jee-hostserver001-1ldsf7k2m"
+   }
+  },
+  {
+   "id": "AI05",
+   "name": "Region enclosed by a parabola and one straight line",
+   "deciding_idea": "Find the two meeting points and integrate upper minus lower; for a sideways parabola (y^2 = 4ax) integrate right minus left in y.",
+   "trap": "Integrating a sideways parabola in x without splitting at the vertex; limits taken in the wrong variable; forgetting a cut such as x >= 0.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Area between two curves",
+   "subtopic": "Area between a parabola and a straight line",
+   "variants": [
+    "upright parabola and a line in set form, x^2 <= y <= x + 2 (easy)",
+    "sideways parabola y^2 = 2x or (y - 1)^2 = 1 - x with a slant line: integrate in y (medium)",
+    "numerical form with a scaled answer, 8A or 6 alpha (medium)",
+    "the same lens cut by x >= 0 or by ordinates x = 0 and x = 3 (easy-medium)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 17,
+   "n_2019_26": 15,
+   "years": {
+    "2007": 1,
+    "2015": 1,
+    "2019": 4,
+    "2020": 2,
+    "2021": 3,
+    "2022": 1,
+    "2023": 2,
+    "2024": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 6.16,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-XTxcDJGWpMyOANNI",
+    "jee-hostserver001-1YN4VE8zviTQTiOCB718hoxe66ijvwoz4p3",
+    "jee-hostserver001-1dTbUwB1nv6yAQrJbYghx",
+    "jee-hostserver001-TsupCJrGClDjxoGzUl18hoxe66ijvww5mu1",
+    "jee-hostserver001-jYiGJS0vOPirByaUJpCZg",
+    "jee-hostserver001-ev69psbeho98LVk3LE7k9k2k5fjbh1k",
+    "jee-hostserver001-oliGjHCWAC079qXRzK7k9k2k5higv7o",
+    "jee-hostserver001-1krvzemnw",
+    "jee-hostserver001-1krxjjxgo",
+    "jee-hostserver001-1ktbilndb",
+    "pyq-jm-2022-06-24-s2-mat-26",
+    "jee-hostserver001-1ldwxskv5",
+    "jee-hostserver001-1ldyb9d7r",
+    "jee-hostserver001-1lsgb2phy",
+    "jee-hostserver001-lv2er3kw",
+    "jee-hostserver001-m9e5j6z6",
+    "jee-hostserver001-OJxelJmkjNf7amKn"
+   ],
+   "bhokal_topic": "Area between two curves",
+   "bhokal_subtopic": "Area between a parabola and a straight line",
+   "topic_source": "model",
+   "n_real_19_26": 15,
+   "real_levels": {
+    "easy": 6,
+    "medium": 9,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 15 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-m9e5j6z6",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krxjjxgo",
+    "medium": "jee-hostserver001-m9e5j6z6"
+   }
+  },
+  {
+   "id": "AI06",
+   "name": "Region enclosed by two parabolas (or two power curves)",
+   "deciding_idea": "Solve the two curves together for the meeting points, then integrate the difference in the variable in which both are single-valued (dy for x = ... forms).",
+   "trap": "Integrating sideways parabolas in x; missing the symmetry factor 2; wrong curve taken as the outer one.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Area between two curves",
+   "subtopic": "Area between two parabolas or other power curves",
+   "variants": [
+    "two upright parabolas opening opposite ways, y = x^2 - 5x and y = 7x - x^2 (easy)",
+    "both sideways, x + 2y^2 = 0 and x + 3y^2 = 1: integrate in y (medium)",
+    "one upright and one sideways, y = (x - 2)^2 and y^2 = 16 - 8x (medium)",
+    "a parabola with the rational curve x(1 + y^2) = 1: tan^-1 appears (medium)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 10,
+   "n_2019_26": 9,
+   "years": {
+    "2008": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 2,
+    "2024": 2,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.957,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-pMzAZwRFlpht8r8n",
+    "jee-hostserver001-vc73pE7QbP2xsKjFnTjgy2xukg395b9n",
+    "jee-hostserver001-yPCA6PkvYr7HYrsAwf1klrmdwhc",
+    "jee-hostserver001-1l58f80fj",
+    "jee-hostserver001-1l59ju9ac",
+    "jee-hostserver001-jaoe38c1lsd4h6fi",
+    "jee-hostserver001-lv7v3qu3",
+    "jee-hostserver001-m6rhys7x",
+    "jee-hostserver001-m6rp6a4c",
+    "pyq-jm-2026-04-04-s2-q18"
+   ],
+   "bhokal_topic": "Area between two curves",
+   "bhokal_subtopic": "Area between two parabolas or other power curves",
+   "topic_source": "model",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 3,
+    "medium": 6,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-04-04-s2-q18",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-integrals/anchor_imgs/pyq-jm-2026-04-04-s2-q18.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-04-s2-q18",
+    "medium": "jee-hostserver001-m6rhys7x"
+   }
+  },
+  {
+   "id": "AI07",
+   "name": "Circle (or ellipse) and a parabola: circle piece plus parabola piece",
+   "deciding_idea": "Find where the conic and the parabola meet, split the region there, and add the parabola piece (integral) to the circle piece (sector/segment or the sqrt(a^2 - x^2) integral).",
+   "trap": "Giving the larger part when the smaller is asked, or inside when outside is asked; dropping the pi or sin^-1 term of the circle piece.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Area between two curves",
+   "subtopic": "Area between a circle or ellipse and a line or parabola",
+   "variants": [
+    "smaller part of a circle cut off by a parabola (medium)",
+    "inside a shifted circle through the origin and outside the parabola, (x - 2sqrt3)^2 + y^2 = 12 with y^2 = 2sqrt3 x (hard)",
+    "circle minus an easy enclosed region: a parabola-line lens, or the two arches |y| = 1 - x^2 (hard)",
+    "ellipse 4x^2 + y^2 <= 8 with y^2 <= 4x (hard)",
+    "extra cut x >= 1 or a line, answer given in a sin^-1 form (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 15,
+   "n_2019_26": 12,
+   "years": {
+    "2014": 1,
+    "2016": 1,
+    "2017": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 3,
+    "2024": 2,
+    "2025": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 8.376,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-DI501ESEKnVjEWBw",
+    "jee-hostserver001-UNVOXbPQzfaJPPXv",
+    "jee-hostserver001-d3UyzVS5F5KKpkXlftdxY",
+    "jee-hostserver001-mrazloIgO7RLHAf87O7k9k2k5e2xp0r",
+    "jee-hostserver001-xq9dux4OasWkcREEcJ1klrggz5j",
+    "jee-hostserver001-1l6jbsxxf",
+    "jee-hostserver001-1ldsv2h4c",
+    "jee-hostserver001-1lguvhkpl",
+    "jee-hostserver001-lgnz10hf",
+    "jee-hostserver001-luy6z4gc",
+    "jee-hostserver001-lv3ve4fr",
+    "jee-hostserver001-m6qvbck4",
+    "jee2025-jee_main_2025_2201_s1_q09",
+    "jee2025-jee_main_2025_2901_s2_q17",
+    "pyq-jm-2026-01-22-s2-q07"
+   ],
+   "bhokal_topic": "Area between two curves",
+   "bhokal_subtopic": "Area between a circle or ellipse and a line or parabola",
+   "topic_source": "model",
+   "n_real_19_26": 12,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 10
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 12 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-22-s2-q07",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-integrals/anchor_imgs/pyq-jm-2026-01-22-s2-q07.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-luy6z4gc",
+    "hard": "pyq-jm-2026-01-22-s2-q07"
+   }
+  },
+  {
+   "id": "AI08",
+   "name": "Circle or ellipse cut by a line or by a V (y = |x - 1|)",
+   "deciding_idea": "Find where the line(s) meet the conic; for a circle the area is a sector plus or minus triangles (or the sqrt(a^2 - x^2) integral minus the line), for an ellipse integrate (b/a) sqrt(a^2 - x^2).",
+   "trap": "Giving the smaller part when the larger is asked; treating the two arms of the V as one chord; using circle sector angles directly for an ellipse.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Area between two curves",
+   "subtopic": "Area between a circle or ellipse and a line or parabola",
+   "variants": [
+    "part of a circle below a slant chord, answer in a sin^-1 form (hard, numerical)",
+    "between the V y = |x - 1| and a circle; larger portion asked (hard, numerical)",
+    "first-quadrant part of an ellipse below the line y = x (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2022": 1,
+    "2024": 2,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.69,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6p2kie8",
+    "jee-hostserver001-jaoe38c1lsf0hs1k",
+    "jee-hostserver001-luxweb0r",
+    "jee-hostserver001-m6srmtsp",
+    "jee2025-jee_main_2025_2301_s1_q22"
+   ],
+   "bhokal_topic": "Area between two curves",
+   "bhokal_subtopic": "Area between a circle or ellipse and a line or parabola",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: part of a circle below a slant chord, answer in a sin^-1 form (hard, numerical); between the V y = |x - 1| and a circle; larger portion asked (hard, numerical); first-quadrant part of an ellipse below the line y = x (hard)",
+   "anchor": "jee-hostserver001-m6srmtsp",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-m6srmtsp"
+   }
+  },
+  {
+   "id": "AI09",
+   "name": "Region with three or more boundaries: break it where the boundary changes",
+   "deciding_idea": "Sketch every boundary, find all corner points, and split the region at each corner so that each piece has one top and one bottom (or one left and one right) curve.",
+   "trap": "Using one top-minus-bottom pair across the whole region; missing a corner; keeping a piece that one of the inequalities excludes.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Area between two curves",
+   "subtopic": "Regions bounded by three or more curves or given by inequalities",
+   "variants": [
+    "parabola, slant line and the axes in the first quadrant (medium)",
+    "two parabolas capped by a horizontal line, x^2 <= y <= 8 - x^2 with y <= 7 (medium)",
+    "parabola and line cut by a vertical line, or the 'larger region' asked (hard)",
+    "three parabolas, or two parabolas and a line with y >= 0 (hard, numerical)",
+    "difference A1 - A2 of two such regions (medium)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 20,
+   "n_2019_26": 15,
+   "years": {
+    "2012": 1,
+    "2013": 1,
+    "2016": 1,
+    "2017": 1,
+    "2018": 1,
+    "2019": 2,
+    "2021": 1,
+    "2022": 3,
+    "2023": 3,
+    "2024": 3,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 9.69,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-pgV7X2hCYOLs7nkDCGAqG",
+    "jee-hostserver001-FEfb6CgsB2oAvcfP",
+    "jee-hostserver001-ThczWi1ecPYlB5lQwPItg",
+    "jee-hostserver001-6Oe5Nkd1BXdoY6FgrjK1p",
+    "jee-hostserver001-VgYeNczCUuvuSa2x6S3rsa0w2w9jx61y3q1",
+    "pyq-jm-2021-07-22-s2-q83",
+    "jee-hostserver001-1l544ulfw",
+    "jee-hostserver001-1l566hjjl",
+    "jee-hostserver001-1l6kjv7su",
+    "jee-hostserver001-1lgzyidm2",
+    "jee-hostserver001-1lh23quiq",
+    "jee-hostserver001-lsblh7jy",
+    "jee-hostserver001-lvc57b84",
+    "pyq-jm-2026-01-21-s2-q09",
+    "pyq-jm-2026-01-24-s1-q05",
+    "pyq-jm-2026-04-06-s1-q19",
+    "jee-hostserver001-SVlnixqVTARTxEc5",
+    "jee-hostserver001-2vnQTfUpqrB6aQZg",
+    "jee-hostserver001-1ldr7y2pf",
+    "jee-hostserver001-1lsg57scj"
+   ],
+   "bhokal_topic": "Area between two curves",
+   "bhokal_subtopic": "Regions bounded by three or more curves or given by inequalities",
+   "topic_source": "model",
+   "n_real_19_26": 15,
+   "real_levels": {
+    "easy": 0,
+    "medium": 6,
+    "hard": 9
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 15 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-24-s1-q05",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-integrals/anchor_imgs/pyq-jm-2026-01-24-s1-q05.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s1-q05",
+    "hard": "pyq-jm-2026-01-21-s2-q09"
+   }
+  },
+  {
+   "id": "AI10",
+   "name": "Area bounded by a curve, its tangent (or normal) and an axis or line",
+   "deciding_idea": "Write the tangent (or normal) at the given point, find where it meets the axis or the other line, then integrate curve minus tangent; if only tangent, normal and axis bound the region it is a triangle.",
+   "trap": "Forgetting the axis is the third boundary (the region ends where the tangent meets it); slope sign error; for y = x^3 missing that the tangent cuts the curve again.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Tangents, division of area and unknown constants",
+   "subtopic": "Area bounded by a tangent or normal to a curve",
+   "variants": [
+    "upright parabola, its tangent at a point and the coordinate axes (medium)",
+    "sideways parabola (y - 2)^2 = x - 1, its tangent and the x-axis: integrate in y (medium to hard)",
+    "y = x^3 and its tangent, which meets the curve again (medium)",
+    "triangle formed by the tangent, the normal and the x-axis for an implicit curve: no integration (hard, numerical)",
+    "curve, tangent and a second line in the first quadrant (hard, numerical)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2009": 1,
+    "2019": 2,
+    "2021": 1,
+    "2022": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 2.203,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-IFwRcsOuCCngSl5t",
+    "jee-hostserver001-mdpcBn9fdbD5jQ5ut30AV",
+    "jee-hostserver001-uQTkAboyY20GxQ1XzsGfr",
+    "jee-hostserver001-1ktg2vo7y",
+    "jee-hostserver001-1l6f3sq57",
+    "jee-hostserver001-1lgrgc23k",
+    "pyq-jm-2023-04-11-s2-q25"
+   ],
+   "bhokal_topic": "Tangents, division of area and unknown constants",
+   "bhokal_subtopic": "Area bounded by a tangent or normal to a curve",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1lgrgc23k",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgrgc23k",
+    "hard": "pyq-jm-2023-04-11-s2-q25"
+   }
+  },
+  {
+   "id": "AI11",
+   "name": "Area is given: find the unknown constant",
+   "deciding_idea": "Write the area as a function of the constant (a limit, slope or coefficient), set it equal to the given value or to a second area, and keep only the root the stated condition allows.",
+   "trap": "Keeping a root outside the allowed range; using fixed limits when the meeting points also depend on the constant.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Tangents, division of area and unknown constants",
+   "subtopic": "Finding an unknown constant from a given area",
+   "variants": [
+    "unknown end ordinate x = t or alpha (medium)",
+    "unknown lambda in both curves, y^2 = 4 lambda x and y = lambda x (medium)",
+    "two areas set equal or in a ratio: lens of two parabolas = k times the lens of one parabola and y = alpha x (hard, numerical)",
+    "unknown shift inside a modulus, |x + alpha| <= y <= 2 - |x| (hard)",
+    "unknown in an exponential or a/x^2 boundary (medium)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 10,
+   "n_2019_26": 9,
+   "years": {
+    "2018": 1,
+    "2019": 2,
+    "2022": 2,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 6.058,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-8L5Ej5Etn8PQ5O4I0IQ6b",
+    "jee-hostserver001-bauLwyzOpatnYqvKltGUV",
+    "jee-hostserver001-olQ2CuKJqbEOapJsuh3rsa0w2w9jxaoline",
+    "jee-hostserver001-1l5w1a9en",
+    "jee-hostserver001-1l6ggjssj",
+    "jee-hostserver001-1ldv36uu9",
+    "jee-hostserver001-lvb294kx",
+    "jee2025-jee_main_2025_2301_s2_q01",
+    "pyq-jm-2026-01-28-s2-q01",
+    "pyq-jm-2026-04-05-s2-q24"
+   ],
+   "bhokal_topic": "Tangents, division of area and unknown constants",
+   "bhokal_subtopic": "Finding an unknown constant from a given area",
+   "topic_source": "model",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 0,
+    "medium": 6,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-28-s2-q01",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-integrals/anchor_imgs/pyq-jm-2026-01-28-s2-q01.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-28-s2-q01",
+    "hard": "pyq-jm-2026-04-05-s2-q24"
+   }
+  },
+  {
+   "id": "AI12",
+   "name": "A line divides a region in a given ratio (or bisects it)",
+   "deciding_idea": "Find the total area, write the area on one side of the dividing line (or compute both parts), and impose the ratio.",
+   "trap": "Using part : whole where part : part is asked; for y = alpha cutting a lens, integrating in x instead of y.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Tangents, division of area and unknown constants",
+   "subtopic": "Dividing an area by a line or curve into a given ratio or equal parts",
+   "variants": [
+    "a fixed vertical line splits a parabola-line lens: find m : n (medium)",
+    "y = alpha or x = b bisects a lens: the equation that alpha or a satisfies (hard)",
+    "y = mx bisects the area under a curve between ordinates (hard, numerical)",
+    "the V y = 2|x| divides the region between y = x^3 and y^2 = x: ratio of the parts (hard, numerical)",
+    "two parabolas y^2 = 4x and x^2 = 4y dividing a square into three parts (AIEEE 2005 form)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2020": 2,
+    "2021": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-97vagoGtOJjPTsqqEL7k9k2k5gryhb0",
+    "jee-hostserver001-vVmxpIPbu31oaPTkNFjgy2xukezery5f",
+    "jee-hostserver001-1ktkeocfd",
+    "pyq-jm-2022-06-24-s1-mat-29",
+    "pyq-jm-2026-01-22-s1-q12"
+   ],
+   "bhokal_topic": "Tangents, division of area and unknown constants",
+   "bhokal_subtopic": "Dividing an area by a line or curve into a given ratio or equal parts",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-24-s1-mat-29",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-integrals/anchor_imgs/pyq-jm-2022-06-24-s1-mat-29.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s1-q12",
+    "hard": "pyq-jm-2022-06-24-s1-mat-29"
+   }
+  },
+  {
+   "id": "AI13a",
+   "name": "Modulus of a linear expression (V-shaped or x|x| boundary): open it at the kink",
+   "deciding_idea": "Open each modulus at its zero, draw the broken line (or the two parabola pieces of x|x|), find where it meets the other boundary on each branch, and add the pieces.",
+   "trap": "Using one arm of the V for the whole region; missing that the V meets the curve on both arms; for x|x - a| forgetting the part below the x-axis.",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Modulus, max-min and piecewise functions",
+   "subtopic": "Area with modulus functions in y",
+   "variants": [
+    "straight pieces only: y = |x - 1| against y = 3 - |x|, or y = |x - 1| + |x - 2| against y = 3 (easy to medium, polygon)",
+    "y = x|x| or x|x - 3| with the x-axis and ordinates (medium)",
+    "V against a parabola, x^2 + 4x + 2 <= y <= |x + 2| (medium)",
+    "V against y = 4 sqrt x, |x - 5| <= y <= 4 sqrt x (hard, numerical)",
+    "three conditions with two different V's and a parabola (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 13,
+   "n_2019_26": 11,
+   "years": {
+    "2003": 1,
+    "2004": 1,
+    "2019": 1,
+    "2022": 1,
+    "2023": 2,
+    "2024": 1,
+    "2025": 5,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 8.547,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-o1c9eAEZCudbpToS",
+    "jee-hostserver001-0zJaHFqpedZaI9Xm",
+    "jee-hostserver001-K7S3uSiqOCZZI0fYX9H7G",
+    "jee-hostserver001-1l55hj2ov",
+    "jee-hostserver001-1ldoocgjv",
+    "jee-hostserver001-1lh2xt7m5",
+    "jee-hostserver001-lv9s20di",
+    "jee-hostserver001-m6qhunl7",
+    "jee-hostserver001-m6ulvj5e",
+    "jee-hostserver001-m6w9o8uw",
+    "jee-hostserver001-m9ghxm4n",
+    "jee-hostserver001-m9gxgbr9",
+    "pyq-jm-2026-01-24-s2-q13"
+   ],
+   "bhokal_topic": "Modulus, max-min and piecewise functions",
+   "bhokal_subtopic": "Area with modulus functions in y",
+   "topic_source": "model",
+   "n_real_19_26": 11,
+   "real_levels": {
+    "easy": 0,
+    "medium": 7,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 11 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-m6ulvj5e",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6ulvj5e",
+    "hard": "pyq-jm-2026-01-24-s2-q13"
+   }
+  },
+  {
+   "id": "AI13b",
+   "name": "Modulus of a quadratic, y = |x^2 - a^2|: the middle arch is folded up",
+   "deciding_idea": "Draw y = |x^2 - a^2| with the middle arch reflected above the axis, solve for the meeting points separately on the folded arch and on the outer arms, and integrate piece by piece.",
+   "trap": "Solving only x^2 - a^2 = k, so the meeting points on the folded arch are missed; forgetting the factor 2 from symmetry.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Modulus, max-min and piecewise functions",
+   "subtopic": "Area with modulus functions in y",
+   "variants": [
+    "|x^2 - 1| against the line y = 1 (medium)",
+    "|x^2 - 9| against y = 3: surd limits (hard)",
+    "x^2 <= y <= |x^2 - 4| with y >= 1 (hard)",
+    "|x^2 - 2| <= y <= x, a slant line (hard, numerical)",
+    "|4 - x^2| <= y <= x^2, y <= 4, x >= 0 with the answer as 80 sqrt2 / alpha - beta (hard, numerical)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2022": 2,
+    "2023": 2,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.843,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l589ntbl",
+    "jee-hostserver001-1l6hzgs0d",
+    "jee-hostserver001-1lgoxjwx4",
+    "jee-hostserver001-1lgvqkz5x",
+    "jee-hostserver001-m9dunrsb",
+    "jee2025-jee_main_2025_02apr_s1_q22"
+   ],
+   "bhokal_topic": "Modulus, max-min and piecewise functions",
+   "bhokal_subtopic": "Area with modulus functions in y",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-m9dunrsb",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6hzgs0d",
+    "hard": "jee-hostserver001-m9dunrsb"
+   }
+  },
+  {
+   "id": "AI14",
+   "name": "Region symmetric in x and/or y (|x|, |y| in the conditions): one part times the count",
+   "deciding_idea": "Use the symmetry given by |x| and |y| to reduce to one quadrant or one half, find that part by integration, and multiply.",
+   "trap": "Multiplying by the wrong number of copies; forgetting that the second condition removes part of every quadrant.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Modulus, max-min and piecewise functions",
+   "subtopic": "Area of regions with modulus in both x and y and symmetry",
+   "variants": [
+    "|x| + |y| <= 1 cut by 2y^2 >= |x| (hard)",
+    "the four curves y = ln x, ln|x|, |ln x|, |ln|x||: four equal pieces (hard)",
+    "even region under both pi - |x| and |x sin x| above the x-axis (hard, by parts)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2002": 1,
+    "2020": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.517,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-v8p9syKOxJlo7k47",
+    "jee-hostserver001-7aBmgaMUOgZkTjOAaljgy2xukfuuu3jm",
+    "pyq-jm-2026-04-04-s1-q18"
+   ],
+   "bhokal_topic": "Modulus, max-min and piecewise functions",
+   "bhokal_subtopic": "Area of regions with modulus in both x and y and symmetry",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s1-q18",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-integrals/anchor_imgs/pyq-jm-2026-04-04-s1-q18.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-04-s1-q18"
+   }
+  },
+  {
+   "id": "AI15a",
+   "name": "Boundary given as min{f, g} or max{f, g} (algebraic): switch at the crossing",
+   "deciding_idea": "Find where f = g, decide which one is the min (or max) on each side, and integrate each piece against the other boundary.",
+   "trap": "Taking max where min is asked; using the crossing of f and g as the end points when the region ends where min{f, g} meets the lower curve.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Modulus, max-min and piecewise functions",
+   "subtopic": "Area and integral with max, min, greatest integer and piecewise functions",
+   "variants": [
+    "parabola below the min of two lines, x^2 <= y <= min{x + 2, 4 - 3x} (medium)",
+    "0 <= y <= min{2x, 6x - x^2} (medium, numerical)",
+    "min of a line and a semicircle: ratio of two areas (hard)",
+    "max{0, ln x} <= y <= 2^x between ordinates (hard)",
+    "max{|x|, x|x - 2|} with the x-axis and ordinates (hard, numerical)",
+    "f defined by a min on one interval and a max on the next (hard, numerical)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2023": 1,
+    "2024": 2,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 4.857,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-cffEOVLEI7ehYNp5lZ1kmko9iza",
+    "pyq-jm-2021-07-27-s1-mat-A01",
+    "jee-hostserver001-1l6dvcsqp",
+    "jee-hostserver001-1ldsvyln7",
+    "jee-hostserver001-jaoe38c1lscojzx5",
+    "jee-hostserver001-jaoe38c1lsfl0gg5",
+    "jee-hostserver001-m9dqv4qg",
+    "jee-hostserver001-m9fnur2t"
+   ],
+   "bhokal_topic": "Modulus, max-min and piecewise functions",
+   "bhokal_subtopic": "Area and integral with max, min, greatest integer and piecewise functions",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-jaoe38c1lscojzx5",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lscojzx5",
+    "hard": "jee-hostserver001-m9dqv4qg"
+   }
+  },
+  {
+   "id": "AI15b",
+   "name": "Area under max{sin x, cos x} or min{sin x, cos x} and the x-axis",
+   "deciding_idea": "Mark where sin x = cos x to know which one is the max (or min) on each interval, then mark where that chosen curve crosses the x-axis, and add all pieces as positive areas.",
+   "trap": "Not splitting where the max/min curve itself goes below the x-axis, so negative parts cancel; using the wrong one of sin and cos on an interval.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Modulus, max-min and piecewise functions",
+   "subtopic": "Area and integral with max, min, greatest integer and piecewise functions",
+   "variants": [
+    "max{sin x, cos x} over -pi to pi with the x-axis (hard)",
+    "min{sin x, cos x} over -pi to pi, A^2 asked (hard, numerical)",
+    "max{sin x, cos x} from 0 to 3pi/2, A + A^2 asked (hard, numerical)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2023": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.402,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgpxipld",
+    "jee-hostserver001-lv5gs18q",
+    "pyq-jm-2026-01-23-s1-q21"
+   ],
+   "bhokal_topic": "Modulus, max-min and piecewise functions",
+   "bhokal_subtopic": "Area and integral with max, min, greatest integer and piecewise functions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-23-s1-q21",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-integrals/anchor_imgs/pyq-jm-2026-01-23-s1-q21.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-23-s1-q21"
+   }
+  },
+  {
+   "id": "AI16a",
+   "name": "Greatest integer [x] in the boundary: break at the integers",
+   "deciding_idea": "Replace [x] by its constant value on each unit interval, compare with the other curve there, and integrate interval by interval.",
+   "trap": "Treating [x] as x; in max or min{x^2 + c, 1 + [x]} not checking inside each unit interval where the two swap.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Modulus, max-min and piecewise functions",
+   "subtopic": "Area and integral with max, min, greatest integer and piecewise functions",
+   "variants": [
+    "(x - 1)[x] <= y <= 2 sqrt x on 0 <= x <= 2 (hard)",
+    "integral of max{x^2, 1 + [x]} from 0 to 2 (hard)",
+    "area under min{x^2 + 3/4, 1 + [x]} cut by x + y = 2 and the axes (hard, numerical)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.286,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-TjLSpk6Qv1h0WchkY2jgy2xukfqfasd9",
+    "jee-hostserver001-1ldsvuk9z",
+    "jee-hostserver001-1lgyom5cr"
+   ],
+   "bhokal_topic": "Modulus, max-min and piecewise functions",
+   "bhokal_subtopic": "Area and integral with max, min, greatest integer and piecewise functions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldsvuk9z",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ldsvuk9z"
+   }
+  },
+  {
+   "id": "AI16b",
+   "name": "Function given by cases or as a composite: write it out, then the area",
+   "deciding_idea": "First write the function explicitly on each interval (cases, f o g, (x + |x|)/2), sketch it, then find the area against the other curve piece by piece.",
+   "trap": "Composing in the wrong order or with the wrong branch; missing a meeting point on one of the branches.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Modulus, max-min and piecewise functions",
+   "subtopic": "Area and integral with max, min, greatest integer and piecewise functions",
+   "variants": [
+    "tent function (x, then 1 - x) against the parabola (x - 1/2)^2 (hard)",
+    "f o g with f = (x + |x|)/2 and g given by cases, bounded by y = 0 and a slant line (hard, numerical)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.774,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-P3CagPVm1jMSVgFFUg7k9k2k5kgx0xy",
+    "jee-hostserver001-1ldptrjv7"
+   ],
+   "bhokal_topic": "Modulus, max-min and piecewise functions",
+   "bhokal_subtopic": "Area and integral with max, min, greatest integer and piecewise functions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldptrjv7",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ldptrjv7"
+   }
+  },
+  {
+   "id": "AI17",
+   "name": "Area as a function of a parameter: maximise or minimise it",
+   "deciding_idea": "Write the area wholly in terms of one parameter, then maximise or minimise it by calculus or AM-GM.",
+   "trap": "Optimising before reducing to one parameter; missing that both signs of the parameter give the optimum; wrong allowed range.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Area between two curves",
+   "subtopic": "Area between a parabola and a straight line",
+   "variants": [
+    "minimum of S1/S2: chord-parabola area over the triangle area for points P, Q on y = x^2 (hard, numerical)",
+    "values of k for which the area between two parabolas with k in both is maximum (hard, numerical)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.28,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lsan0p30",
+    "pyq-jm-2024-02-01-s2-q27"
+   ],
+   "bhokal_topic": "Area between two curves",
+   "bhokal_subtopic": "Area between a parabola and a straight line",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsan0p30",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-lsan0p30"
+   }
+  },
+  {
+   "id": "AI18",
+   "name": "Curve not given directly: find the function first, then the area",
+   "deciding_idea": "Get the explicit curve from the condition (functional or integral equation, differentiability, locus, points it passes through, decoded definition) and only then set up the area.",
+   "trap": "Setting up the area with an undetermined form; one wrong constant from the condition changes every limit.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Area and functions",
+   "subtopic": "Area involving an unknown function, its inverse or its properties",
+   "variants": [
+    "integral equation f(x) = 1 - 2x + integral of e^(x-t) f(t) dt: solve for f, then area with the axes (hard)",
+    "piecewise f made differentiable: find a and b, then area against a horizontal line (hard, numerical)",
+    "locus of a centre turns out to be a parabola; area between it and a line (hard)",
+    "parabola through three given points, then its region with a circle (hard, numerical)",
+    "function decoded from mappings (phi(x) = 2^x), then area against x^2 (hard)",
+    "solution curve of a differential equation, then area with the axes"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2022": 1,
+    "2023": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.172,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6dwd0i9",
+    "jee-hostserver001-1lgxw9wy2",
+    "jee-hostserver001-m9ghxloj",
+    "jee2025-jee_main_2025_2201_s1_q23",
+    "pyq-jm-2026-04-06-s1-q20"
+   ],
+   "bhokal_topic": "Area between two curves",
+   "bhokal_subtopic": "Area between a parabola and a straight line",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: integral equation f(x) = 1 - 2x + integral of e^(x-t) f(t) dt: solve for f, then area with the axes (hard); piecewise f made differentiable: find a and b, then area against a horizontal line (hard, numerical); locus of a centre turns out to be a parabola; area between it and a line (hard); parabola through three given points, then its region with a circle (hard, numerical)",
+   "anchor": "pyq-jm-2026-04-06-s1-q20",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-integrals/anchor_imgs/pyq-jm-2026-04-06-s1-q20.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-06-s1-q20"
+   }
+  },
+  {
+   "id": "AI19",
+   "name": "Area function given: differentiate it to get the curve",
+   "deciding_idea": "Differentiate the given area A(beta) with respect to the moving limit to get f, or turn a relation between two areas (A1 = 2 A2) into a differential equation for the curve.",
+   "trap": "Substituting into the area formula instead of differentiating it; taking A2 as the area under the curve when it is the area between the curve and the y-axis (xy minus the integral).",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Area and functions",
+   "subtopic": "Curve found from an area condition (area function and its derivative)",
+   "variants": [
+    "area from pi/4 to beta given as a formula in beta; find f(pi/2) (medium)",
+    "figure with A1 = 2 A2 at every point of the curve: differential equation, then a tangent/normal question (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "only for the A1/A2 form: a first-quadrant curve from the origin to a point P(x, y), with A1 the region between the curve and the x-axis and A2 the region between the curve and the y-axis (as in JEE Main 2022); the area-formula form has no figure"
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2005": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.419,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-TRI2HT1xJbgKZHyz",
+    "pyq-jm-2022-07-27-s2-mat-10"
+   ],
+   "bhokal_topic": "Area and functions",
+   "bhokal_subtopic": "Curve found from an area condition (area function and its derivative)",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-07-27-s2-mat-10",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/application-of-integrals/anchor_imgs/pyq-jm-2022-07-27-s2-mat-10-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2022-07-27-s2-mat-10"
+   }
+  },
+  {
+   "id": "AI20",
+   "name": "Closed curve that is not a conic (loop y^2 = x^2 f(x), astroid): extent, symmetry, substitution",
+   "deciding_idea": "Find the x-range where the curve exists and its symmetry, write one symmetric piece as y = ..., and evaluate that integral with a trigonometric substitution.",
+   "trap": "Integrating over a range where y^2 is negative; forgetting the symmetry factor; treating the astroid like a circle.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Area under a single curve",
+   "subtopic": "Area under a curve and the x-axis between given ordinates",
+   "variants": [
+    "loop 4y^2 = x^2 (4 - x)(x - 2): twice the integral from 2 to 4 (hard)",
+    "astroid x^(2/3) + y^(2/3) <= 1 cut by x + y >= 0 and y >= 0 (hard, numerical)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2021 (Q051) and 2022 (Q061)",
+   "question_ids": [
+    "jee-hostserver001-aqpkRU5oUGyE2Sx1Fh1kmm2mc49",
+    "jee-hostserver001-1l56u5mze"
+   ],
+   "bhokal_topic": "Area under a single curve",
+   "bhokal_subtopic": "Area under a curve and the x-axis between given ordinates",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l56u5mze",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l56u5mze"
+   }
+  },
+  {
+   "id": "AI21",
+   "name": "Region picked out by a sign inequality (product/quotient > 0): which strips count",
+   "deciding_idea": "Use the sign scheme of the expression in x together with the sign of y to decide which vertical strips of the base region count above and below the axis; by symmetry the two sets of strips are complementary.",
+   "trap": "Ignoring that the sign of y flips which strips qualify; grinding strip by strip instead of seeing the complementary halves; counting an excluded line.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Area between two curves",
+   "subtopic": "Regions bounded by three or more curves or given by inequalities",
+   "variants": [
+    "inside y^2 <= 4x, x < 4 with xy(x - 1)(x - 2)/((x - 3)(x - 4)) > 0 (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2024 (Q106)",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lse5f37p"
+   ],
+   "bhokal_topic": "Area between two curves",
+   "bhokal_subtopic": "Regions bounded by three or more curves or given by inequalities",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lse5f37p",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-jaoe38c1lse5f37p"
+   }
+  },
+  {
+   "id": "AI22",
+   "name": "Area common to two circles (lens = two circular segments)",
+   "deciding_idea": "Find the common chord and the angle it subtends at each centre; the lens is the sum of two segments (sector minus triangle), or integrate between the two arcs.",
+   "trap": "Adding sectors without subtracting the triangles; wrong central angle (pi/3 instead of 2pi/3).",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Area between two curves",
+   "subtopic": "Area between a circle or ellipse and a line or parabola",
+   "variants": [
+    "equal circles, each through the other's centre: x^2 + y^2 = 4 and x^2 + (y - 2)^2 = 4 (medium)",
+    "unequal circles: two different central angles (harder)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (held-out Q148)",
+   "question_ids": [
+    "pyq-jm-2026-01-23-s2-q08"
+   ],
+   "bhokal_topic": "Area between two curves",
+   "bhokal_subtopic": "Area between a circle or ellipse and a line or parabola",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-23-s2-q08",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-integrals/anchor_imgs/pyq-jm-2026-01-23-s2-q08.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-23-s2-q08"
+   }
+  },
+  {
+   "id": "AI23",
+   "name": "Hyperbola x^2/a^2 - y^2/b^2 = 1 cut by a line: integral of sqrt(x^2 - a^2)",
+   "deciding_idea": "Find where the line meets the branch; area = the part under the line (triangle) minus the integral of (b/a) sqrt(x^2 - a^2), which brings a log term.",
+   "trap": "Using the circle formula (sin^-1) for sqrt(x^2 - a^2); wrong sign or argument of the log term; taking both branches.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Area between two curves",
+   "subtopic": "Area between a circle or ellipse and a line or parabola",
+   "variants": [
+    "chord through the vertex: 16x^2 - 9y^2 = 144 with 8x - 3y = 24, answer combined with a log (hard, numerical)",
+    "branch cut off by an ordinate x = k"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (held-out Q153)",
+   "question_ids": [
+    "pyq-jm-2026-04-02-s2-q24"
+   ],
+   "bhokal_topic": "Area between two curves",
+   "bhokal_subtopic": "Area between a parabola and a straight line",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-02-s2-q24",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-integrals/anchor_imgs/pyq-jm-2026-04-02-s2-q24.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-02-s2-q24"
+   }
+  },
+  {
+   "id": "AI24",
+   "name": "Area with an inverse function: mirror in the line y = x",
+   "deciding_idea": "The area between y = f(x) and y = f^-1(x) is twice the area between f and the line y = x; an area under f^-1 is found by integrating f in y (rectangle minus the area under f).",
+   "trap": "Trying to write f^-1 explicitly; forgetting the factor 2; wrong rectangle corners.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Area and functions",
+   "subtopic": "Area involving an unknown function, its inverse or its properties",
+   "variants": [
+    "area between an increasing f and its inverse, which meet on y = x",
+    "area under g = f^-1 between x = f(a) and x = f(b), using b f(b) - a f(a) - integral of f"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus: standard idea, named in Bhokal's subtopic ('its inverse'); no Bhokal JEE Main question, paper not confirmed (unsure)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 137,
+  "real_mix": {
+   "easy": 7,
+   "medium": 36,
+   "hard": 58
+  },
+  "real_pic_share": 1,
+  "anchor_mix": {
+   "easy": 4,
+   "medium": 37,
+   "hard": 59
+  },
+  "n_anchors": 27,
+  "types_in_scope": 28,
+  "types_test_count_2": 11,
+  "questions_if_all_asked": 39,
+  "types_picture_yes": 0,
+  "types_picture_depends": 1
+ }
+}

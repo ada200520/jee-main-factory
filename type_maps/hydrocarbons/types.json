@@ -1,0 +1,1771 @@
+{
+ "chapter": "Hydrocarbons",
+ "subject": "Chemistry",
+ "slug": "hydrocarbons",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Draft was coarse: 7 types mixed a rule with its named exception or opposite reagent (Markovnikov/peroxide, cold/hot KMnO4 vs ozonolysis, bromonium/hydroboration, rate/rearrangement, classify/count, mechanism/selectivity, alkene/alkyne elimination): split. Added alkyne hydration (Q071), alkane isomerisation/aromatisation (Q075), acetylide alkylation (Q070), cis/trans properties (Q018 moved), polymerisation (syllabus, no Bhokal question). HX09 widened to all alkane preparations (Q080). Moved Q064 to counting, Q054 to KMnO4. Benzene/EAS live in the aromatic-compounds map, isomer counting in isomerism, heat-of-hydrogenation order in GOC. Unsure: HX08 butane conformers vs syllabus 'of ethane' (kept); HX18 is close to a combo (kept: JEE asks reagent sequences). Teacher: check Q070 (2 deg halide alkylation key).",
+ "held_out_fit": "9/12 = 75%",
+ "n_types": 30,
+ "n_questions_placed": 81,
+ "warnings": [],
+ "types": [
+  {
+   "id": "HX01",
+   "name": "Hybridisation of each carbon and sigma/pi bond count",
+   "deciding_idea": "A carbon's hybridisation follows its pi bonds (none = sp3, one = sp2, two incl. the central carbon of C=C=C = sp); a single bond is 1 sigma, a double 1 sigma + 1 pi, a triple 1 sigma + 2 pi, C-H bonds included.",
+   "trap": "Leaving out the C-H sigma bonds; calling the central allene carbon sp2.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Structure, bonding and isomerism of hydrocarbons",
+   "subtopic": "Hybridization, shape and bond parameters of alkanes, alkenes and alkynes",
+   "variants": [
+    "L1: hybridisation of each numbered carbon of an allene or enyne",
+    "L2: sigma and pi count of a named enyne/diene (name -> structure first)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-mdQud17aY3e3WX6XcB1klurfm78",
+    "jee-hostserver001-m6qlbtfp"
+   ],
+   "bhokal_topic": "Structure, bonding and isomerism of hydrocarbons",
+   "bhokal_subtopic": "Hybridization, shape and bond parameters of alkanes, alkenes and alkynes",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6qlbtfp",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6qlbtfp"
+   }
+  },
+  {
+   "id": "HX02",
+   "name": "Bond length, strength and s-character across C-C, C=C, C#C",
+   "deciding_idea": "More s-character (sp > sp2 > sp3) gives shorter, stronger C-C and C-H bonds and a more acidic C-H; a pi bond is weaker than a sigma bond, so C=C is stronger than C-C but less than twice it and alkenes are less stable/more reactive than alkanes.",
+   "trap": "Saying a triple bond is three times a single bond, or that ethyne's C-H is longer or less acidic than ethane's.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Structure, bonding and isomerism of hydrocarbons",
+   "subtopic": "Hybridization, shape and bond parameters of alkanes, alkenes and alkynes",
+   "variants": [
+    "L1: the incorrect statement about ethyne (C-C length, linearity, acidity, s-character)",
+    "L2: statement pair on weak pi bonds vs strength of the double bond"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.05,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5bdfzjg",
+    "jee-hostserver001-luxzq9jw"
+   ],
+   "bhokal_topic": "Structure, bonding and isomerism of hydrocarbons",
+   "bhokal_subtopic": "Hybridization, shape and bond parameters of alkanes, alkenes and alkynes",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-luxzq9jw",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-luxzq9jw"
+   }
+  },
+  {
+   "id": "HX03a",
+   "name": "Classifying 1, 2, 3, 4 degree carbons and hydrogens",
+   "deciding_idea": "Draw the skeleton from the name or formula and label each carbon by how many carbons it is bonded to; its hydrogens carry the same label, so count CH3 (1 deg), CH2 (2 deg) and CH (3 deg) hydrogens.",
+   "trap": "Counting carbons when hydrogens are asked (one CH2 = two secondary H); taking a cyclic C5H10 (molar mass 70) for a C5H12 isomer.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Structure, bonding and isomerism of hydrocarbons",
+   "subtopic": "Isomers, IUPAC names and counting products: types of carbon and hydrogen atoms",
+   "variants": [
+    "L1: alkane with exactly two secondary hydrogens among four IUPAC names",
+    "L2: C5H12 isomer (M = 72) with three primary carbons"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m6rp5us4",
+    "pyq-jm-2026-04-05-s2-q64"
+   ],
+   "bhokal_topic": "Structure, bonding and isomerism of hydrocarbons",
+   "bhokal_subtopic": "Isomers, IUPAC names and counting products: types of carbon and hydrogen atoms",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-05-s2-q64",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2026-04-05-s2-q64.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-05-s2-q64"
+   }
+  },
+  {
+   "id": "HX03b",
+   "name": "Counting halogenation products by equivalent hydrogens",
+   "deciding_idea": "Each set of equivalent hydrogens gives one monosubstitution product (add stereoisomers when a new chiral centre forms); for further or poly-halogenation list every distinct placement of the halogens on the skeleton.",
+   "trap": "Counting a chiral product once when stereoisomers are asked (or twice when only structural isomers are asked); missing that neopentane has one kind of H; undercounting the bromo derivatives of ethane (9).",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Structure, bonding and isomerism of hydrocarbons",
+   "subtopic": "Isomers, IUPAC names and counting products: types of carbon and hydrogen atoms",
+   "variants": [
+    "L2: C5H12 isomer that gives only one monochloride (neopentane)",
+    "L2: number of monochlorination products of 2-methylbutane (structural, or with stereoisomers)",
+    "L3: number of bromo derivatives of ethane with excess Br2 (mono to hexa)",
+    "L4 hard form: the chiral dichloropropane chlorinated further - number of structural trichloro products"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2012": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.196,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-TbB49EEyllHLCA4I",
+    "jee-hostserver001-1lh29honw",
+    "pyq-jm-2024-01-31-s2-che-24",
+    "jee2025-jee_main_2025_2301_s1_q60"
+   ],
+   "bhokal_topic": "Structure, bonding and isomerism of hydrocarbons",
+   "bhokal_subtopic": "Isomers, IUPAC names and counting products: types of carbon and hydrogen atoms",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: L2: C5H12 isomer that gives only one monochloride (neopentane); L2: number of monochlorination products of 2-methylbutane (structural, or with stereoisomers); L3: number of bromo derivatives of ethane with excess Br2 (mono to hexa); L4 hard form: the chiral dichloropropane chlorinated further - number of structural trichloro products",
+   "anchor": "jee2025-jee_main_2025_2301_s1_q60",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/jee2025-jee_main_2025_2301_s1_q60.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-31-s2-che-24",
+    "medium": "jee-hostserver001-1lh29honw",
+    "hard": "jee2025-jee_main_2025_2301_s1_q60"
+   }
+  },
+  {
+   "id": "HX04",
+   "name": "Boiling and melting point trends of hydrocarbons",
+   "deciding_idea": "Boiling point rises with chain length and falls with branching (less surface contact), while melting point rises with symmetry (better packing): neopentane boils lowest but melts highest of the pentanes.",
+   "trap": "Applying the branching rule for boiling point to melting point.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Properties and reactions of alkanes",
+   "subtopic": "Boiling points, melting points and polarity of hydrocarbons",
+   "variants": [
+    "L1: lowest boiling point among butane, isobutane, butene, butyne",
+    "L2: statement pair on neopentane (one monosubstituted product; higher mp than n-pentane)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2004": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.007,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-pe3VuSMjafKGXbUY",
+    "jee-hostserver001-m9e5j43v"
+   ],
+   "bhokal_topic": "Properties and reactions of alkanes",
+   "bhokal_subtopic": "Boiling points, melting points and polarity of hydrocarbons",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9e5j43v",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9e5j43v"
+   }
+  },
+  {
+   "id": "HX05a",
+   "name": "Radical chain steps in alkane halogenation",
+   "deciding_idea": "Halogenation runs as initiation (light splits X2 into 2 X radicals), propagation (X. + RH -> R. + HX, then R. + X2 -> RX + X.) and termination (radicals pair, so CH3. + CH3. gives ethane as a by-product).",
+   "trap": "Writing an H radical or H2 in a propagation step; not seeing why ethane appears in the chlorination of methane.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Properties and reactions of alkanes",
+   "subtopic": "Free radical halogenation of alkanes: mechanism and selectivity",
+   "variants": [
+    "L1: products A and B of Cl. + CH4",
+    "L2: which step forms ethane / which steps carry the chain"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6gqjxu9"
+   ],
+   "bhokal_topic": "Properties and reactions of alkanes",
+   "bhokal_subtopic": "Free radical halogenation of alkanes: mechanism and selectivity",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6gqjxu9",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6gqjxu9"
+   }
+  },
+  {
+   "id": "HX05b",
+   "name": "Selectivity of radical halogenation (Br2 vs Cl2)",
+   "deciding_idea": "Radical stability 3 > 2 > 1 makes the tertiary H react fastest; bromination is highly selective (the tertiary bromide dominates) while chlorination is far less selective, so its product share follows number of H x relative reactivity.",
+   "trap": "Choosing the primary bromide because there are more primary hydrogens; applying bromine's selectivity to chlorine.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Properties and reactions of alkanes",
+   "subtopic": "Free radical halogenation of alkanes: mechanism and selectivity",
+   "variants": [
+    "L1: main product of 2-methylbutane with Br2/light (2-bromo-2-methylbutane)",
+    "L2: compare the Cl2 and Br2 product mixtures of the same alkane"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2005": 1
+   },
+   "last": 2005,
+   "importance": 0.009,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-hWTepb6yo1U6lbU2"
+   ],
+   "bhokal_topic": "Properties and reactions of alkanes",
+   "bhokal_subtopic": "Free radical halogenation of alkanes: mechanism and selectivity",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-hWTepb6yo1U6lbU2",
+   "anchor_level": "easy",
+   "anchor_year": "2005",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-hWTepb6yo1U6lbU2"
+   }
+  },
+  {
+   "id": "HX06",
+   "name": "Combustion stoichiometry and gas-volume (eudiometry) problems",
+   "deciding_idea": "Balance CxHy + (x + y/4) O2 -> x CO2 + y/2 H2O and use mole = volume ratios at the same T and P; water as liquid takes no volume, and air is only 20% O2.",
+   "trap": "Counting liquid water as gas volume; using the air volume as the O2 volume; forgetting leftover O2 and N2 in the final gas volume.",
+   "level": "1-4",
+   "shape": "numerical",
+   "topic": "Properties and reactions of alkanes",
+   "subtopic": "Combustion, pyrolysis, isomerisation and octane number of alkanes",
+   "variants": [
+    "L1: moles of O2 for one alkane or a mixture",
+    "L2: identify the alkane from O2 moles/volume, or give the sum of C and H atoms",
+    "L2: alkane needing 8 mol O2 that gives one monochloride: count its primary carbons (with HX03a/b)",
+    "L4 hard form: gas burnt in air (20% O2), water liquid, final volume given -> find CxHy (N2 and unused O2 stay in the gas)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2016": 2,
+    "2020": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 2.977,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-TA3us7UrAp2iuloV",
+    "jee-hostserver001-lgZ0ZnOGvoPshY5c2Oqdb",
+    "jee-hostserver001-kkH0bln60u4q234LHjjgy2xukfjfqvd1",
+    "pyq-jm-2026-04-02-s1-q73",
+    "pyq-jm-2026-04-06-s2-che-72"
+   ],
+   "bhokal_topic": "Properties and reactions of alkanes",
+   "bhokal_subtopic": "Combustion, pyrolysis, isomerisation and octane number of alkanes",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: L1: moles of O2 for one alkane or a mixture; L2: identify the alkane from O2 moles/volume, or give the sum of C and H atoms; L2: alkane needing 8 mol O2 that gives one monochloride: count its primary carbons (with HX03a/b); L4 hard form: gas burnt in air (20% O2), water liquid, final volume given -> find CxHy (N2 and unused O2 stay in the gas)",
+   "anchor": "pyq-jm-2026-04-06-s2-che-72",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2026-04-06-s2-che-72.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-02-s1-q73",
+    "medium": "pyq-jm-2026-04-06-s2-che-72"
+   }
+  },
+  {
+   "id": "HX07",
+   "name": "Controlled oxidation of alkanes (NCERT reagent -> product)",
+   "deciding_idea": "Each controlled oxidation has a fixed reagent-product pair: CH4 + O2 (Cu, 523 K, 100 atm) -> CH3OH; CH4 + O2 (Mo2O3) -> HCHO; ethane + O2 ((CH3COO)2Mn) -> CH3COOH; KMnO4 oxidises only a tertiary C-H, giving a tertiary alcohol.",
+   "trap": "Thinking n-alkanes are easily oxidised by KMnO4 to alcohols; swapping the Mo2O3 (aldehyde) and Cu (alcohol) products; counting an alkene cleavage as alcohol-forming.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Properties and reactions of alkanes",
+   "subtopic": "Combustion, pyrolysis, isomerisation and octane number of alkanes",
+   "variants": [
+    "L1: reagent for propane -> propanal (or methane -> methanal)",
+    "L2: which listed reactions give an alcohol (alkane oxidations mixed with KMnO4/H+ on an alkene)",
+    "L2: KMnO4 on 2-methylbutane gives 2-methylbutan-2-ol (statement pair)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.905,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-V3gZMChucf9b9KzhZ91kmkicf5x",
+    "pyq-jm-2021-02-24-s1-q42",
+    "pyq-jm-2026-01-28-s2-q53"
+   ],
+   "bhokal_topic": "Properties and reactions of alkanes",
+   "bhokal_subtopic": "Combustion, pyrolysis, isomerisation and octane number of alkanes",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s2-q53",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2026-01-28-s2-q53.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-02-24-s1-q42",
+    "medium": "pyq-jm-2026-01-28-s2-q53"
+   }
+  },
+  {
+   "id": "HX08",
+   "name": "Conformations: Newman and sawhorse, dihedral angle",
+   "deciding_idea": "Read the dihedral angle between the named bonds in a Newman/sawhorse drawing: eclipsed 0 deg, staggered 60 deg (gauche) or 180 deg (anti, the maximum), skew anything in between; staggered is lowest in energy and conformers interconvert freely.",
+   "trap": "Measuring the angle to the wrong back-carbon bond in a skew form; calling the 60 deg gauche form the staggered form with maximum dihedral angle.",
+   "level": "1-3",
+   "shape": "graph",
+   "topic": "Properties and reactions of alkanes",
+   "subtopic": "Conformations of ethane and butane",
+   "variants": [
+    "L2: dihedral angle of two marked H atoms in a drawn skew ethane",
+    "L3: which drawn structure is staggered with the largest dihedral angle (anti)",
+    "L1: energy order eclipsed > skew > staggered; conformers are not isolable"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "Newman or sawhorse projections of ethane (or butane) conformers, in the stem or as options"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.619,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-T7UIanTTVWttBVV7tn3rsa0w2w9jx7zisi8",
+    "pyq-jm-2022-06-25-s1-che-12"
+   ],
+   "bhokal_topic": "Properties and reactions of alkanes",
+   "bhokal_subtopic": "Conformations of ethane and butane",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-25-s1-che-12",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2022-06-25-s1-che-12-option-a.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-25-s1-che-12"
+   }
+  },
+  {
+   "id": "HX09",
+   "name": "Preparation of alkanes: what each route does to the carbon count",
+   "deciding_idea": "Soda-lime decarboxylation of RCOONa gives R-H (one carbon fewer); Kolbe electrolysis and Wurtz join two R groups (R-R, and a mixture gives R-R, R-R', R'-R'); Grignard + water and reduction of RX or alkenes keep the count, so methane cannot come from Kolbe or Wurtz.",
+   "trap": "Forgetting the cross product of a mixed Kolbe/Wurtz; claiming Kolbe electrolysis of sodium acetate gives methane.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Preparation of alkanes",
+   "subtopic": "Kolbe electrolysis and decarboxylation of carboxylate salts",
+   "variants": [
+    "L1: number of alkanes from electrolysis of a mixture of two sodium carboxylates",
+    "L2: statement check on which routes give methane (decarboxylation of sodium ethanoate, Kolbe, CH3MgBr + H2O, Wurtz, hydrogenation of an unsaturated hydrocarbon)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.89,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-01-31-s1-che-27",
+    "pyq-jm-2026-04-06-s1-q65"
+   ],
+   "bhokal_topic": "Preparation of alkanes",
+   "bhokal_subtopic": "Kolbe electrolysis and decarboxylation of carboxylate salts",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-06-s1-q65",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2026-04-06-s1-q65.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-31-s1-che-27",
+    "medium": "pyq-jm-2026-04-06-s1-q65"
+   }
+  },
+  {
+   "id": "HX10",
+   "name": "Hydrogenation: reagent for full, cis or trans reduction",
+   "deciding_idea": "H2 with Pt/Pd/Ni reduces C=C or C#C fully to the alkane; H2 with Lindlar's catalyst (Pd on CaCO3/BaSO4 poisoned with quinoline or S) stops an alkyne at the cis alkene; Na in liquid NH3 gives the trans alkene.",
+   "trap": "Swapping Lindlar (cis) and Na/liq. NH3 (trans); choosing Zn-Hg/HCl or Sn/HCl to reduce a C=C.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Preparation, stability and hydrogenation of alkenes and alkynes",
+   "subtopic": "Hydrogenation of alkenes and alkynes: cis and trans products",
+   "variants": [
+    "L1: reagent for but-1-ene -> butane",
+    "L1: reagent that turns 2-hexyne into trans-2-hexene",
+    "L1: composition of Lindlar's catalyst"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 1,
+   "years": {
+    "2003": 1,
+    "2012": 1,
+    "2018": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.545,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xUYAEGRuMSmmUT7a",
+    "jee-hostserver001-87dWb2mHmAAnL6oz",
+    "jee-hostserver001-jJQuoLtlHQfjujXJ",
+    "jee-hostserver001-ditAYlp468Ihw58lXJ1kmhtjw42"
+   ],
+   "bhokal_topic": "Preparation, stability and hydrogenation of alkenes and alkynes",
+   "bhokal_subtopic": "Hydrogenation of alkenes and alkynes: cis and trans products",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ditAYlp468Ihw58lXJ1kmhtjw42",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-ditAYlp468Ihw58lXJ1kmhtjw42"
+   }
+  },
+  {
+   "id": "HX11a",
+   "name": "Beta-elimination to alkenes: Saytzeff product (alc. KOH on RX, conc. H2SO4 on alcohols)",
+   "deciding_idea": "Alcoholic KOH on an alkyl halide, or hot conc. H2SO4/H3PO4 on an alcohol, removes H from a beta-carbon to give the more substituted (Saytzeff) alkene; with excess acid a diol loses two waters to give a diene.",
+   "trap": "Taking aq. KOH (gives the alcohol) or PCC (oxidises) as the elimination reagent; giving the less substituted alkene.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Preparation, stability and hydrogenation of alkenes and alkynes",
+   "subtopic": "Elimination reactions and stability of alkenes: Saytzeff (Zaitsev) rule",
+   "variants": [
+    "L2: reagent for pentan-1-ol -> pent-1-ene, and the product when a butanediol meets excess of it (buta-1,3-diene)",
+    "L2: major alkene from 2-bromobutane with alc. KOH (but-2-ene)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2026-04-05-s1-q67"
+   ],
+   "bhokal_topic": "Preparation, stability and hydrogenation of alkenes and alkynes",
+   "bhokal_subtopic": "Elimination reactions and stability of alkenes: Saytzeff (Zaitsev) rule",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-05-s1-q67",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2026-04-05-s1-q67.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-05-s1-q67"
+   }
+  },
+  {
+   "id": "HX11b",
+   "name": "Alkynes by double dehydrohalogenation of dihalides",
+   "deciding_idea": "A vicinal or geminal dihalide loses the first HX with alc. KOH to a vinyl halide, but the second HX needs the stronger base NaNH2; a terminal alkyne stays as its sodium salt until water or dilute acid is added.",
+   "trap": "Stopping at the vinyl halide with alc. KOH alone; forgetting the acetylide salt when NaNH2 is in excess.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Preparation, stability and hydrogenation of alkenes and alkynes",
+   "subtopic": "Elimination reactions and stability of alkenes: Saytzeff (Zaitsev) rule",
+   "variants": [
+    "L2: product of CH3CH2CHBrCH2Br with alc. KOH then NaNH2/liq. NH3",
+    "L1: CaC2 + H2O gives ethyne (other preparation of alkynes)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-12-s2-che-04"
+   ],
+   "bhokal_topic": "Preparation, stability and hydrogenation of alkenes and alkynes",
+   "bhokal_subtopic": "Elimination reactions and stability of alkenes: Saytzeff (Zaitsev) rule",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2019-01-12-s2-che-04",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2019-01-12-s2-che-04.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2019-01-12-s2-che-04"
+   }
+  },
+  {
+   "id": "HX12a",
+   "name": "Markovnikov addition of HX (and ICl) via the more stable carbocation",
+   "deciding_idea": "The electrophile (H+, or I+ from ICl) adds to the carbon that leaves the more stable carbocation (more alkyl, resonance, O lone-pair donor) and the nucleophile ends on that carbon; an EWG such as NO2 pushes the cation away from itself, and an alkyne takes two HX to a gem-dihalide.",
+   "trap": "Putting Br next to NO2 by habit; in ICl the I adds first, so Cl ends on the more substituted carbon; gem- (not vic-) dihalide from an alkyne + 2HBr.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Electrophilic addition to alkenes",
+   "subtopic": "Markovnikov rule and peroxide effect in addition of HX",
+   "variants": [
+    "L2: HBr on methyl vinyl ether (CH3CHBrOCH3)",
+    "L2: which reaction gives 2,2-dibromopropane (propyne + 2HBr)",
+    "L4 hard form: 2HBr on a ring diene carrying CH3 and NO2 (the EWG reverses the side)",
+    "L4 hard form: ICl on a deuterium-labelled alkene",
+    "L4 hard form: 1 eq HBr on a drawn polyene - which C=C reacts (most stable cation)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the alkene skeleton (often a ring with CH3/NO2/OCH3/D labels) and product structures as options"
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2006": 1,
+    "2007": 1,
+    "2019": 1,
+    "2020": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.498,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2006-04-30-chem-p322c1n064",
+    "jee-hostserver001-EdtroXvb7mZHiUJT",
+    "jee-hostserver001-qtLXWIkmrkVi33znUIqhG",
+    "pyq-jm-2020-09-06-s1-q29",
+    "pyq-jm-2025-04-04-s2-che-16"
+   ],
+   "bhokal_topic": "Electrophilic addition to alkenes",
+   "bhokal_subtopic": "Markovnikov rule and peroxide effect in addition of HX",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "variety: L2: HBr on methyl vinyl ether (CH3CHBrOCH3); L2: which reaction gives 2,2-dibromopropane (propyne + 2HBr); L4 hard form: 2HBr on a ring diene carrying CH3 and NO2 (the EWG reverses the side); L4 hard form: ICl on a deuterium-labelled alkene",
+   "anchor": "pyq-jm-2025-04-04-s2-che-16",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2025-04-04-s2-che-16-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2025-04-04-s2-che-16"
+   }
+  },
+  {
+   "id": "HX12b",
+   "name": "Peroxide (Kharasch) effect: anti-Markovnikov HBr by radicals",
+   "deciding_idea": "With a peroxide, HBr adds by a radical chain: the peroxide makes Br radicals (not H), Br. adds to give the more stable carbon radical, so Br ends on the less substituted carbon; HCl and HI show no peroxide effect.",
+   "trap": "Saying the peroxide makes H radicals; applying the effect to HCl/HI; forgetting that without peroxide the Markovnikov product returns.",
+   "level": "2-4",
+   "shape": "statements",
+   "topic": "Electrophilic addition to alkenes",
+   "subtopic": "Markovnikov rule and peroxide effect in addition of HX",
+   "variants": [
+    "L3: statements on PhCH=CH2 + HBr with (PhCOO)2 (radical stability, role of peroxide, by-product, minor product, no-peroxide case)",
+    "L4 hard form: products of three alkenes with HBr (one with peroxide), then their boiling-point order"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "the alkenes reacted with HBr when several are compared side by side"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-06-s2-q30",
+    "pyq-jm-2026-01-28-s1-q62"
+   ],
+   "bhokal_topic": "Electrophilic addition to alkenes",
+   "bhokal_subtopic": "Markovnikov rule and peroxide effect in addition of HX",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-06-s2-q30",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2020-09-06-s2-q30-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2020-09-06-s2-q30"
+   }
+  },
+  {
+   "id": "HX13a",
+   "name": "Carbocation stability decides the rate of electrophilic addition",
+   "deciding_idea": "The slow step is protonation to the carbocation, so the alkene giving the more stable cation (3 > 2 > 1, benzylic/allylic resonance, O lone pair) forms it faster and reacts faster with HBr.",
+   "trap": "Thinking the less stable cation forms faster; expecting an EWG-substituted alkene to add fastest.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Electrophilic addition to alkenes",
+   "subtopic": "Carbocation stability and rearrangement in electrophilic addition",
+   "variants": [
+    "L1: of the two cations from but-1-ene + HBr, which is more stable and formed faster",
+    "L3: which of four drawn alkenes reacts fastest with HBr(aq)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the alkenes (or the two carbocations) to compare"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-17-s2-q45",
+    "jee2025-jee_main_2025_2401_s1_q51"
+   ],
+   "bhokal_topic": "Electrophilic addition to alkenes",
+   "bhokal_subtopic": "Carbocation stability and rearrangement in electrophilic addition",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2401_s1_q51",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/jee2025-jee_main_2025_2401_s1_q51-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-03-17-s2-q45",
+    "medium": "jee2025-jee_main_2025_2401_s1_q51"
+   }
+  },
+  {
+   "id": "HX13b",
+   "name": "Carbocation rearrangement (H/CH3 shift, ring expansion) decides the product",
+   "deciding_idea": "After H+ adds, a 1,2-hydride or methyl shift (or expansion of a strained ring) moves the positive charge to a more stable centre and the nucleophile bonds there; count stereoisomers when new chiral centres form.",
+   "trap": "Writing the unrearranged Markovnikov product; missing ring expansion next to a small ring; leaving stereoisomers out of a count.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Electrophilic addition to alkenes",
+   "subtopic": "Carbocation stability and rearrangement in electrophilic addition",
+   "variants": [
+    "L2: HBr on CH3CH=CHCH(CH3)2 gives the tertiary bromide after a hydride shift",
+    "L3: HI on a drawn ring alkene with a shift or ring expansion",
+    "L3: isobutene + isobutane with H+ (cation alkylation and hydride transfer -> isooctane)",
+    "L4 hard form: number of isomeric products of 3-chloro-1-butene + HCl via carbocations (with stereoisomers)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "the branched or ring alkene where the shift must be seen; product options as structures"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.511,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-05-s2-che-01",
+    "pyq-jm-2021-02-24-s1-q41",
+    "pyq-jm-2022-06-25-s1-che-13",
+    "jee-hostserver001-1lgsz0udv"
+   ],
+   "bhokal_topic": "Electrophilic addition to alkenes",
+   "bhokal_subtopic": "Carbocation stability and rearrangement in electrophilic addition",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 50,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2022-06-25-s1-che-13",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2022-06-25-s1-che-13-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-25-s1-che-13",
+    "hard": "jee-hostserver001-1lgsz0udv"
+   }
+  },
+  {
+   "id": "HX14a",
+   "name": "Halonium-ion additions: Br2, Br2/H2O, Br2/ROH, bromolactone",
+   "deciding_idea": "Br2 forms a bridged bromonium ion that is opened anti; if water, an alcohol or a carboxylate is present it opens the bromonium at the more substituted carbon, giving a bromohydrin, a bromo ether or a bromolactone instead of the dibromide.",
+   "trap": "Giving the vicinal dibromide in water or methanol; putting OH/OR on the less substituted carbon; syn instead of anti addition.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Electrophilic addition to alkenes",
+   "subtopic": "Reactions of alkenes with halogens and water: bromonium ion, hydration, hydroboration",
+   "variants": [
+    "L2: bromine water on propene gives 1-bromopropan-2-ol (assertion-reason)",
+    "L4 hard form: Br2 in CH3OH on a drawn ring alkene (bromo ether, anti and Markovnikov)",
+    "L3: Br2/NaHCO3 on an unsaturated acid gives a bromolactone",
+    "L1: decolourising Br2 in CCl4 as the test for unsaturation"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "the alkene or unsaturated acid and product structures (cyclic bromo ether, bromolactone)"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.249,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-31-s1-q44",
+    "pyq-jm-2022-06-25-s2-che-15",
+    "pyq-jm-2023-04-08-s2-q71"
+   ],
+   "bhokal_topic": "Electrophilic addition to alkenes",
+   "bhokal_subtopic": "Reactions of alkenes with halogens and water: bromonium ion, hydration, hydroboration",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 67,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-25-s2-che-15",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2022-06-25-s2-che-15-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2023-04-08-s2-q71",
+    "hard": "pyq-jm-2022-06-25-s2-che-15"
+   }
+  },
+  {
+   "id": "HX14b",
+   "name": "Hydration of alkenes: acid-catalysed (Markovnikov) vs hydroboration-oxidation (anti-Markovnikov)",
+   "deciding_idea": "H2O/H+ adds through a carbocation, so OH goes to the more substituted carbon (and may rearrange), while BH3 then H2O2/OH- adds H and OH syn with OH on the less substituted carbon and no rearrangement.",
+   "trap": "Using acid hydration when the target OH is on the less substituted carbon; expecting rearrangement in hydroboration.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Electrophilic addition to alkenes",
+   "subtopic": "Reactions of alkenes with halogens and water: bromonium ion, hydration, hydroboration",
+   "variants": [
+    "L3: reagents turning a drawn alkene A into carbonyl B (hydroboration-oxidation, then PCC)",
+    "L2: product of one alkene with dil. H2SO4 vs with B2H6 then H2O2/OH-"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "the start and target structures A and B"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-24-s2-che-15"
+   ],
+   "bhokal_topic": "Electrophilic addition to alkenes",
+   "bhokal_subtopic": "Reactions of alkenes with halogens and water: bromonium ion, hydration, hydroboration",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-24-s2-che-15",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2022-06-24-s2-che-15-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-24-s2-che-15"
+   }
+  },
+  {
+   "id": "HX15a",
+   "name": "Products of reductive ozonolysis",
+   "deciding_idea": "O3 then Zn/H2O cuts every C=C and puts C=O on both ends: =CH2 gives HCHO, =CHR an aldehyde, =CR2 a ketone; cis and trans isomers give the same products, and an alkyne gives a 1,2-dicarbonyl.",
+   "trap": "Writing acids under Zn/H2O work-up; thinking cis and trans give different products; missing whether a chiral carbon survives in a product.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Oxidation and ozonolysis",
+   "subtopic": "Oxidation of alkenes and alkynes: products with ozone and permanganate",
+   "variants": [
+    "L1: ozonolysis of but-2-ene gives ethanal",
+    "L3: statements on ozonolysis products of cis-but-2-ene and of 3,6-dimethyloct-4-ene (does a chiral carbon remain?)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2008": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.018,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2008-04-27-chem-p320c0n009",
+    "jee-hostserver001-m9e5jaqp"
+   ],
+   "bhokal_topic": "Oxidation and ozonolysis",
+   "bhokal_subtopic": "Oxidation of alkenes and alkynes: products with ozone and permanganate",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9e5jaqp",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9e5jaqp"
+   }
+  },
+  {
+   "id": "HX15b",
+   "name": "KMnO4 on alkenes: cold dilute (syn diol) vs hot acidic (cleavage)",
+   "deciding_idea": "Cold dilute KMnO4 (Baeyer, 273 K) adds two OH syn to give a diol without breaking the C-C bond; hot or acidic KMnO4 cleaves the C=C: =CH2 -> CO2 (effervescence), =CHR -> RCOOH, =CR2 -> ketone, and a ring alkene opens to a dicarboxylic or keto acid.",
+   "trap": "Treating cold and hot KMnO4 alike; giving an aldehyde from hot KMnO4; forgetting the CO2 from a terminal =CH2.",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Oxidation and ozonolysis",
+   "subtopic": "Oxidation of alkenes and alkynes: products with ozone and permanganate",
+   "variants": [
+    "L1: hot KMnO4/H+ on cyclohexene gives adipic acid",
+    "L2: one ring alkene with cold dilute vs hot KMnO4 (diol vs dicarboxylic acid)",
+    "L2: the C4H8 isomer giving a ketone with gas effervescence (2-methylpropene)",
+    "L3: Na/liq. NH3 then cold KMnO4 on but-2-yne: O atoms or molar mass of the diol",
+    "L4 hard form: reagents X and Y giving the same ketone but different by-products (HCHO vs HCOOH/CO2)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "the (often ring) alkene and the reagent scheme; products as structures"
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 2,
+    "2022": 2,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.755,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krq6chqc",
+    "pyq-jm-2021-02-24-s1-q45",
+    "jee-hostserver001-1l549k6lc",
+    "pyq-jm-2022-07-25-s1-che-13",
+    "pyq-jm-2024-04-05-s2-che-13",
+    "jee-hostserver001-lvc57nnz"
+   ],
+   "bhokal_topic": "Oxidation and ozonolysis",
+   "bhokal_subtopic": "Oxidation of alkenes and alkynes: products with ozone and permanganate",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 1,
+    "medium": 4,
+    "hard": 1
+   },
+   "pic_share": 67,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-1krq6chqc",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/jee-hostserver001-1krq6chqc-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-05-s2-che-13",
+    "medium": "jee-hostserver001-1krq6chqc",
+    "hard": "pyq-jm-2022-07-25-s1-che-13"
+   }
+  },
+  {
+   "id": "HX16",
+   "name": "Deducing the hydrocarbon from its ozonolysis or oxidation products",
+   "deciding_idea": "Join the carbonyl carbons back with C=C, using H2 uptake and the formula to count the C=C bonds and rings; one dicarbonyl chain from one molecule means a ring, and HCHO (or CO2 from KMnO4) means a terminal =CH2.",
+   "trap": "Joining the wrong carbonyl pair; missing a ring or a second C=C shown by H2 uptake; reading KMnO4 acids as ozonolysis aldehydes.",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Oxidation and ozonolysis",
+   "subtopic": "Finding the hydrocarbon from its ozonolysis or oxidation products",
+   "variants": [
+    "L1: symmetrical alkene giving 2 mol of one aldehyde; HCHO means a vinyl group",
+    "L2: alkene from two named carbonyls (acetone + propanal), or its molar mass",
+    "L3: ring alkene or cyclic diene from a keto-aldehyde or from dialdehydes (ring opening)",
+    "L4 hard form: hydrocarbon from H2 uptake + KMnO4/H+ acids and ketones, then count its sigma bonds; or a drawn multi-step scheme ending in ozonolysis"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 44,
+    "what": "the multi-step scheme, or ring alkenes as options when the answer is cyclic"
+   },
+   "n_all": 12,
+   "n_2019_26": 9,
+   "years": {
+    "2010": 1,
+    "2011": 2,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 2,
+    "2025": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 6.372,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2010-04-25-chem-p319c0n017",
+    "jee-hostserver001-MjCtO8sCU6fKyleK",
+    "pyq-aieee-2011-05-01-chem-p319c0n015",
+    "pyq-jm-2020-09-06-s1-q28",
+    "pyq-jm-2021-07-25-s1-q42",
+    "pyq-jm-2022-06-27-s1-che-14",
+    "jee-hostserver001-1lh04xswe",
+    "jee-hostserver001-ldo9kl4l",
+    "jee2025-jee_main_2025_2301_s2_q70",
+    "jee2025-jee_main_2025_2801_s2_q54",
+    "pyq-jm-2025-04-03-s1-che-20",
+    "pyq-jm-2026-04-04-s1-q64"
+   ],
+   "bhokal_topic": "Oxidation and ozonolysis",
+   "bhokal_subtopic": "Finding the hydrocarbon from its ozonolysis or oxidation products",
+   "topic_source": "model",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 1,
+    "medium": 5,
+    "hard": 3
+   },
+   "pic_share": 44,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 4)",
+   "anchor": "jee2025-jee_main_2025_2301_s2_q70",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/jee2025-jee_main_2025_2301_s2_q70.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lh04xswe",
+    "medium": "jee-hostserver001-ldo9kl4l",
+    "hard": "jee2025-jee_main_2025_2301_s2_q70"
+   }
+  },
+  {
+   "id": "HX17",
+   "name": "Acidity of terminal alkynes: which reagents react",
+   "deciding_idea": "Only an sp C-H (terminal alkyne, pKa about 25) reacts with Na, NaNH2, CH3MgX (giving CH4) and ammoniacal AgNO3/Cu2Cl2 (precipitate); NaOH is too weak a base, and internal alkynes, alkenes and alkanes do not react.",
+   "trap": "Thinking NaOH removes the alkyne proton or that but-2-yne reacts with Na; 1 mol of a terminal alkyne with Na gives only 0.5 mol H2.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Alkynes and conversions between hydrocarbons",
+   "subtopic": "Acidity of terminal alkynes: acetylides, tests and shifting the triple bond",
+   "variants": [
+    "L1: which reagent does not react with acetylene (NaOH)",
+    "L1: product of CH3MgX with propyne (methane)",
+    "L2: H2 from Na or NH3 from NaNH2 for a given amount of propyne",
+    "L1: acidity order ethyne > ethene > ethane by s-character"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 2,
+   "years": {
+    "2002": 2,
+    "2008": 1,
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.355,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-OR4TrBhIdxazt1Iy",
+    "jee-hostserver001-lkk68ldp",
+    "pyq-aieee-2008-04-27-chem-p320c0n031",
+    "jee-hostserver001-1krrhtybh",
+    "jee2025-jee_main_2025_2201_s1_q58"
+   ],
+   "bhokal_topic": "Alkynes and conversions between hydrocarbons",
+   "bhokal_subtopic": "Acidity of terminal alkynes: acetylides, tests and shifting the triple bond",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2201_s1_q58",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/jee2025-jee_main_2025_2201_s1_q58.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krrhtybh",
+    "medium": "jee2025-jee_main_2025_2201_s1_q58"
+   }
+  },
+  {
+   "id": "HX18",
+   "name": "Reagent sequence through an alkene/alkyne intermediate",
+   "deciding_idea": "When the target cannot be reached in one step, go through an intermediate: eliminate to an alkene then re-add HX to move a halogen; add Br2, eliminate twice to the alkyne, then Lindlar or Na/NH3 to set cis or trans; alkylate the acetylide before reducing.",
+   "trap": "Using aq. KOH (substitution) where alc. KOH (elimination) is needed; mixing up Lindlar (cis) and Na/NH3 (trans); dropping one step of the sequence.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Alkynes and conversions between hydrocarbons",
+   "subtopic": "Multi-step conversions between hydrocarbons: choosing reagents and final product",
+   "variants": [
+    "L2: reagents X and Y to turn 1-bromopropane into 2-bromopropane",
+    "L3: reagents for trans- to cis-1-phenylpropene via the dibromide and the alkyne",
+    "L3: styrene -> Br2 -> excess NaNH2 -> CH3I -> Na/NH3: molar mass of the product"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "the reaction scheme with reagents when the start is a ring or aryl compound"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2023": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.402,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldpowrdg",
+    "pyq-jm-2024-04-04-s1-che-19",
+    "pyq-jm-2026-04-04-s2-q64"
+   ],
+   "bhokal_topic": "Alkynes and conversions between hydrocarbons",
+   "bhokal_subtopic": "Multi-step conversions between hydrocarbons: choosing reagents and final product",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-04-s1-che-19",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2024-04-04-s1-che-19.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-04-s1-che-19"
+   }
+  },
+  {
+   "id": "HX19",
+   "name": "Alkane isomerisation, aromatisation, pyrolysis and steam reforming",
+   "deciding_idea": "Anhydrous AlCl3/HCl isomerises an n-alkane to branched isomers; Cr2O3/V2O5/Mo2O3 on Al2O3 at about 773 K aromatises C6+ n-alkanes (n-hexane -> benzene, n-heptane -> toluene, through the cyclised ring); heat alone cracks an alkane into smaller alkanes and alkenes; CH4 + H2O (Ni) -> CO + 3H2.",
+   "trap": "Choosing an alkene or triene as the starting compound; forgetting that isomerisation and aromatisation keep the carbon count.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Properties and reactions of alkanes",
+   "subtopic": "Combustion, pyrolysis, isomerisation and octane number of alkanes",
+   "variants": [
+    "L2: compound that isomerises to 2,4-dimethylpentane, aromatises to toluene and cyclises to methylcyclohexane (heptane)",
+    "L1: product of aromatisation of n-hexane; products of pyrolysis of a small alkane"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (held-out Q075); NCERT alkane reactions",
+   "question_ids": [
+    "pyq-jm-2026-04-02-s2-q64"
+   ],
+   "bhokal_topic": "Properties and reactions of alkanes",
+   "bhokal_subtopic": "Combustion, pyrolysis, isomerisation and octane number of alkanes",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-02-s2-q64",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2026-04-02-s2-q64.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-02-s2-q64"
+   }
+  },
+  {
+   "id": "HX20",
+   "name": "Acetylide alkylation: building a longer alkyne",
+   "deciding_idea": "NaNH2 turns a terminal alkyne into an acetylide ion that displaces the halide of an alkyl halide, joining that alkyl group to the triple-bond carbon; the product's chain = alkyne carbons + alkyl carbons with the triple bond where it was.",
+   "trap": "Moving the triple bond when naming; joining the alkyl group at the wrong end; (teacher note) a 2 deg or 3 deg halide mostly eliminates, though the paper may still take the substitution product.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Alkynes and conversions between hydrocarbons",
+   "subtopic": "Acidity of terminal alkynes: acetylides, tests and shifting the triple bond",
+   "variants": [
+    "L2: ethyne + NaNH2 then CH3CH2Br: name the alkyne",
+    "L3: 1,2-dibromobutane + 2NaNH2, then NaNH2 and isopropyl bromide: name Y (2-methylhex-3-yne)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "the dihalide/alkyne and reagent scheme"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (held-out Q070)",
+   "question_ids": [
+    "pyq-jm-2026-01-22-s2-q52"
+   ],
+   "bhokal_topic": "Alkynes and conversions between hydrocarbons",
+   "bhokal_subtopic": "Multi-step conversions between hydrocarbons: choosing reagents and final product",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s2-q52",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2026-01-22-s2-q52-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s2-q52"
+   }
+  },
+  {
+   "id": "HX21",
+   "name": "Hydration of alkynes (HgSO4/dil. H2SO4): methyl ketone, or ethanal from ethyne",
+   "deciding_idea": "Hg2+/H+ adds water to a triple bond the Markovnikov way and the enol tautomerises to a carbonyl, so ethyne gives ethanal and every other terminal alkyne gives a methyl ketone (iodoform positive, Tollens negative).",
+   "trap": "Giving propanal from propyne or stopping at the enol; forgetting that an unsymmetrical internal alkyne gives a ketone mixture.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Alkynes and conversions between hydrocarbons",
+   "subtopic": "Hydration of alkynes (Kucherov reaction)",
+   "variants": [
+    "L1: product of propyne (acetone) or ethyne (acetaldehyde) with HgSO4/dil. H2SO4",
+    "L4 hard form: work back from a methyl ketone (iodoform +, Tollens -) through Hg2+/H+ hydration and NaNH2 double elimination to the C9H10Br2 dibromide"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "option structures of the starting dihalide or alkyne"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (held-out Q071); hydration of propyne/ethyne also asked in JEE Main papers, usually tagged under aldehydes and ketones",
+   "question_ids": [
+    "pyq-jm-2026-01-22-s2-q70"
+   ],
+   "bhokal_topic": "Alkynes and conversions between hydrocarbons",
+   "bhokal_subtopic": "Multi-step conversions between hydrocarbons: choosing reagents and final product",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s2-q70",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/hydrocarbons/anchor_imgs/pyq-jm-2026-01-22-s2-q70-option-a.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-22-s2-q70"
+   }
+  },
+  {
+   "id": "HX22",
+   "name": "Polymerisation of alkenes and alkynes",
+   "deciding_idea": "Alkenes join by addition (ethene -> polythene, propene -> polypropene, repeat unit = monomer formula), and ethyne passed through a red-hot iron tube at 873 K trimerises to benzene (propyne -> mesitylene).",
+   "trap": "Thinking ethyne gives a saturated chain here; giving toluene instead of 1,3,5-trimethylbenzene from propyne.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Alkynes and conversions between hydrocarbons",
+   "subtopic": "Polymerisation of alkenes and alkynes",
+   "variants": [
+    "L1: product of ethyne through a red-hot iron tube (benzene)",
+    "L1: monomer or repeat unit of a given addition polymer"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (NTA 2024+ Hydrocarbons: alkenes 'ozonolysis and polymerization', alkynes 'polymerization'; NCERT 13.4.4)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "HX23",
+   "name": "Cis vs trans alkenes: dipole, boiling point, melting point, stability",
+   "deciding_idea": "A cis alkene has a net dipole so it boils higher, while the trans isomer packs better (higher mp) and is more stable (lower heat of hydrogenation); cis/trans isomers exist only when each double-bond carbon carries two different groups.",
+   "trap": "Giving the trans isomer the higher boiling point; calling an alkene with =CH2 or =C(CH3)2 cis/trans.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Preparation, stability and hydrogenation of alkenes and alkynes",
+   "subtopic": "Hydrogenation of alkenes and alkynes: cis and trans products",
+   "variants": [
+    "L2: Lindlar product X vs Na/liq. NH3 product Y of 2-butyne: which has the higher dipole and bp",
+    "L1: which alkene shows geometrical isomerism"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2018": 1
+   },
+   "last": 2018,
+   "importance": 0.168,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2018 (Q018, moved from HX10); NTA syllabus 'Alkenes - geometrical isomerism'",
+   "question_ids": [
+    "jee-hostserver001-y6j26Xr7oVlfOzKVQX7YF"
+   ],
+   "bhokal_topic": "Preparation, stability and hydrogenation of alkenes and alkynes",
+   "bhokal_subtopic": "Hydrogenation of alkenes and alkynes: cis and trans products",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-y6j26Xr7oVlfOzKVQX7YF",
+   "anchor_level": "easy",
+   "anchor_year": "2018",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-y6j26Xr7oVlfOzKVQX7YF"
+   }
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 63,
+  "real_mix": {
+   "easy": 25,
+   "medium": 54,
+   "hard": 21
+  },
+  "real_pic_share": 38,
+  "anchor_mix": {
+   "easy": 24,
+   "medium": 55,
+   "hard": 21
+  },
+  "n_anchors": 29,
+  "types_in_scope": 30,
+  "types_test_count_2": 6,
+  "questions_if_all_asked": 36,
+  "types_picture_yes": 6,
+  "types_picture_depends": 6
+ }
+}

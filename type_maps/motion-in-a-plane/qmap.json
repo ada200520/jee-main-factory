@@ -1,0 +1,737 @@
+{
+"Q001": {
+"id": "jee-hostserver001-LRr2aKrWHi1D7pDg",
+"year": "2003",
+"skill": "Projectile from the ground: time of flight, maximum height and range"
+},
+"Q002": {
+"id": "jee-hostserver001-9kfKtUC7KzYG4UTz",
+"year": "2004",
+"skill": "Cross product: magnitude, direction and area"
+},
+"Q003": {
+"id": "jee-hostserver001-RGEl2z5XwI22hTpF",
+"year": "2004",
+"skill": "Maximum range, complementary angles and relation between range and height"
+},
+"Q004": {
+"id": "jee-hostserver001-gEIilE53zPLVu7ub",
+"year": "2004",
+"skill": "Projectile from the ground: time of flight, maximum height and range"
+},
+"Q005": {
+"id": "jee-hostserver001-K6sHbSdpjPN2aJY5",
+"year": "2005",
+"skill": "Change in velocity, average velocity and displacement over an arc"
+},
+"Q006": {
+"id": "jee-hostserver001-pBN5sjfn3CUEa9mv",
+"year": "2009",
+"skill": "Motion with constant acceleration in a plane"
+},
+"Q007": {
+"id": "jee-hostserver001-c0mxFZH47FebQVdS",
+"year": "2010",
+"skill": "Equation of the path of a particle"
+},
+"Q008": {
+"id": "jee-hostserver001-MELyuSXzxqi9f8q1",
+"year": "2011",
+"skill": "Maximum range, complementary angles and relation between range and height"
+},
+"Q009": {
+"id": "jee-hostserver001-haPdUvKfscDSHeJt",
+"year": "2012",
+"skill": "Maximum range, complementary angles and relation between range and height"
+},
+"Q010": {
+"id": "jee-hostserver001-xyWMmXYRgE7jKZJV",
+"year": "2013",
+"skill": "Equation of trajectory, wall and obstacle problems"
+},
+"Q011": {
+"id": "jee-hostserver001-1jmv4n4kvg5j2lwmpD3rsa0w2w9jx3m3zs1",
+"year": "2019",
+"skill": "Equation of trajectory, wall and obstacle problems"
+},
+"Q012": {
+"id": "jee-hostserver001-EX0cmRwaf0Nbuoj1pnaQd",
+"year": "2019",
+"skill": "Resolution of a vector into components"
+},
+"Q013": {
+"id": "jee-hostserver001-IEMsrMGJtZxDTzgVgsHBJ",
+"year": "2019",
+"skill": "Velocity and acceleration vectors from position as a function of time"
+},
+"Q014": {
+"id": "jee-hostserver001-NqvTe2S7LfrbBiP8jttgK",
+"year": "2019",
+"skill": "Velocity, speed and direction of a projectile at a given time or height"
+},
+"Q015": {
+"id": "jee-hostserver001-RS2kF4dWR8yra2pq6r3rsa0w2w9jx7pix10",
+"year": "2019",
+"skill": "Comparing two projectiles: equal range, equal time or equal speed"
+},
+"Q016": {
+"id": "jee-hostserver001-VdYTnxX0JjVZXsi6weoRM",
+"year": "2019",
+"skill": "Change in velocity, average velocity and displacement over an arc"
+},
+"Q017": {
+"id": "jee-hostserver001-mG1tloVLkEn6UfkpdErqQ",
+"year": "2019",
+"skill": "River-boat: shortest path, heading upstream and reaching a point"
+},
+"Q018": {
+"id": "jee-hostserver001-sdkRni7JNbzv7DlroNM0I",
+"year": "2019",
+"skill": "Closest approach, collision and crossing conditions"
+},
+"Q019": {
+"id": "pyq-jm-2019-01-10-s2-phy-15",
+"year": "2019",
+"skill": "Vector subtraction and special conditions on sum and difference"
+},
+"Q020": {
+"id": "pyq-jm-2019-01-10-s2-phy-20",
+"year": "2019",
+"skill": "Resultant of two vectors by triangle and parallelogram law"
+},
+"Q021": {
+"id": "jee-hostserver001-0sTInJTxtvGaHbK3TUjgy2xukfro4ykf",
+"year": "2020",
+"skill": "Centripetal acceleration and force in uniform circular motion"
+},
+"Q022": {
+"id": "jee-hostserver001-FallPqJDbo23S96oK07k9k2k5hhu0w3",
+"year": "2020",
+"skill": "Velocity and acceleration vectors from position as a function of time"
+},
+"Q023": {
+"id": "jee-hostserver001-UkRHjiSuqelinbY9pF7k9k2k5gya6di",
+"year": "2020",
+"skill": "Relative velocity of two moving bodies"
+},
+"Q024": {
+"id": "jee-hostserver001-ZxjUBxMWqDW8EEUc0z7k9k2k5l8xvqh",
+"year": "2020",
+"skill": "Motion with constant acceleration in a plane"
+},
+"Q025": {
+"id": "jee-hostserver001-hDRWmi5w2yihs2aXhHjgy2xukf6dfz1n",
+"year": "2020",
+"skill": "Motion with constant acceleration in a plane"
+},
+"Q026": {
+"id": "jee-hostserver001-yCYxrhsJ1NECSxo9Tnjgy2xukfyym9zb",
+"year": "2020",
+"skill": "Rain and man: apparent direction of rain and umbrella angle"
+},
+"Q027": {
+"id": "pyq-jm-2020-09-02-s1-q04",
+"year": "2020",
+"skill": "Motion on a circular track or wire: bead and vertical circle"
+},
+"Q028": {
+"id": "jee-hostserver001-1krstql6h",
+"year": "2021",
+"skill": "Dot product: angle, perpendicularity, projection and work"
+},
+"Q029": {
+"id": "jee-hostserver001-1krsxbjnt",
+"year": "2021",
+"skill": "Dot and cross product together, triple product and coplanar vectors"
+},
+"Q030": {
+"id": "jee-hostserver001-1krwalshv",
+"year": "2021",
+"skill": "Vector subtraction and special conditions on sum and difference"
+},
+"Q031": {
+"id": "jee-hostserver001-1ktbncda8",
+"year": "2021",
+"skill": "Conical pendulum and mass whirled in a horizontal circle"
+},
+"Q032": {
+"id": "jee-hostserver001-1ktbnmv86",
+"year": "2021",
+"skill": "Vector subtraction and special conditions on sum and difference"
+},
+"Q033": {
+"id": "jee-hostserver001-1ktbq4cbo",
+"year": "2021",
+"skill": "Horizontal projection and projectile from a height"
+},
+"Q034": {
+"id": "jee-hostserver001-1ktdys8df",
+"year": "2021",
+"skill": "Resultant of three or more vectors and zero resultant"
+},
+"Q035": {
+"id": "jee-hostserver001-1ktdz96vv",
+"year": "2021",
+"skill": "Angular displacement, angular velocity, period and frequency"
+},
+"Q036": {
+"id": "jee-hostserver001-1ktfndfkj",
+"year": "2021",
+"skill": "Projectile from the ground: time of flight, maximum height and range"
+},
+"Q037": {
+"id": "jee-hostserver001-1ktjncsc4",
+"year": "2021",
+"skill": "Resultant of two vectors by triangle and parallelogram law"
+},
+"Q038": {
+"id": "jee-hostserver001-1ktmncywt",
+"year": "2021",
+"skill": "Comparing two projectiles: equal range, equal time or equal speed"
+},
+"Q039": {
+"id": "jee-hostserver001-7E3GUEg1rObPsh8wYl1kmj2dcpx",
+"year": "2021",
+"skill": "Vehicle on a flat circular road: friction and maximum safe speed"
+},
+"Q040": {
+"id": "jee-hostserver001-EHIIk9UkGtVApYd4mN1kmiopld3",
+"year": "2021",
+"skill": "Banked road: speed, angle of banking and normal reaction"
+},
+"Q041": {
+"id": "jee-hostserver001-FRgd3QyfxzTDNx0wrY1klt3fvsx",
+"year": "2021",
+"skill": "Cross product: magnitude, direction and area"
+},
+"Q042": {
+"id": "jee-hostserver001-JTeCJURXbnCUArkIRP1kmhnrlv6",
+"year": "2021",
+"skill": "Centripetal acceleration and force in uniform circular motion"
+},
+"Q043": {
+"id": "jee-hostserver001-RYaTrkX64f11MNp5vg1klulspsw",
+"year": "2021",
+"skill": "Equation of trajectory, wall and obstacle problems"
+},
+"Q044": {
+"id": "jee-hostserver001-S5lZvUCZYGi9u6LbmG1krpljzgn",
+"year": "2021",
+"skill": "Banked road: speed, angle of banking and normal reaction"
+},
+"Q045": {
+"id": "jee-hostserver001-anTz96GHNUDdELsewo1kmkrt6h4",
+"year": "2021",
+"skill": "River-boat: shortest path, heading upstream and reaching a point"
+},
+"Q046": {
+"id": "jee-hostserver001-coJDE6JjSbzPsbQVPC1klryjdga",
+"year": "2021",
+"skill": "Resultant of three or more vectors and zero resultant"
+},
+"Q047": {
+"id": "jee-hostserver001-ditCSzGW4WhUWtlFQ71krpnfxmb",
+"year": "2021",
+"skill": "Dot and cross product together, triple product and coplanar vectors"
+},
+"Q048": {
+"id": "jee-hostserver001-pluW1uWZzhcGoy2coR1krpltdw4",
+"year": "2021",
+"skill": "Aeroplane in wind and ship in current: heading and ground velocity"
+},
+"Q049": {
+"id": "jee-hostserver001-qESm4glJNeyyZYmUeM1kmiq39no",
+"year": "2021",
+"skill": "River-boat: shortest path, heading upstream and reaching a point"
+},
+"Q050": {
+"id": "jee-hostserver001-vqJtPg0eqiAK91QJmL1kmioyfet",
+"year": "2021",
+"skill": "Velocity and acceleration vectors from position as a function of time"
+},
+"Q051": {
+"id": "jee-hostserver001-yeOAPlBsskllmodDsi1kltipn9x",
+"year": "2021",
+"skill": "Centripetal acceleration and force in uniform circular motion"
+},
+"Q052": {
+"id": "pyq-jm-2021-03-18-s2-q21",
+"year": "2021",
+"skill": "Velocity, speed and direction of a projectile at a given time or height"
+},
+"Q053": {
+"id": "pyq-jm-2021-07-27-s1-phy-A07",
+"year": "2021",
+"skill": "Resultant of three or more vectors and zero resultant"
+},
+"Q054": {
+"id": "pyq-jm-2021-07-27-s2-phy-09",
+"year": "2021",
+"skill": "River-boat: shortest path, heading upstream and reaching a point"
+},
+"Q055": {
+"id": "pyq-jm-2021-08-26-s1-q18",
+"year": "2021",
+"skill": "Resultant of three or more vectors and zero resultant"
+},
+"Q056": {
+"id": "pyq-jm-2021-08-31-s1-q19",
+"year": "2021",
+"skill": "Horizontal projection and projectile from a height"
+},
+"Q057": {
+"id": "jee-hostserver001-1l547i59w",
+"year": "2022",
+"skill": "Vector subtraction and special conditions on sum and difference"
+},
+"Q058": {
+"id": "jee-hostserver001-1l54vi0gs",
+"year": "2022",
+"skill": "Maximum range, complementary angles and relation between range and height"
+},
+"Q059": {
+"id": "jee-hostserver001-1l568h81v",
+"year": "2022",
+"skill": "Non-uniform circular motion and angular acceleration"
+},
+"Q060": {
+"id": "jee-hostserver001-1l57pde0b",
+"year": "2022",
+"skill": "Velocity, speed and direction of a projectile at a given time or height"
+},
+"Q061": {
+"id": "jee-hostserver001-1l57pfsna",
+"year": "2022",
+"skill": "Rain and man: apparent direction of rain and umbrella angle"
+},
+"Q062": {
+"id": "jee-hostserver001-1l58cecmx",
+"year": "2022",
+"skill": "Relative trajectory of two projectiles or accelerating bodies"
+},
+"Q063": {
+"id": "jee-hostserver001-1l59ltdki",
+"year": "2022",
+"skill": "Comparing two projectiles: equal range, equal time or equal speed"
+},
+"Q064": {
+"id": "jee-hostserver001-1l59pr8gl",
+"year": "2022",
+"skill": "Vehicle on a flat circular road: friction and maximum safe speed"
+},
+"Q065": {
+"id": "jee-hostserver001-1l5ak67ib",
+"year": "2022",
+"skill": "Cross product: magnitude, direction and area"
+},
+"Q066": {
+"id": "jee-hostserver001-1l5ak77sx",
+"year": "2022",
+"skill": "Vector subtraction and special conditions on sum and difference"
+},
+"Q067": {
+"id": "jee-hostserver001-1l5bbzc2e",
+"year": "2022",
+"skill": "Non-uniform circular motion and angular acceleration"
+},
+"Q068": {
+"id": "jee-hostserver001-1l5bcceac",
+"year": "2022",
+"skill": "Velocity, speed and direction of a projectile at a given time or height"
+},
+"Q069": {
+"id": "jee-hostserver001-1l5c2upa5",
+"year": "2022",
+"skill": "Projectile from the ground: time of flight, maximum height and range"
+},
+"Q070": {
+"id": "jee-hostserver001-1l5w1teip",
+"year": "2022",
+"skill": "Projectile thrown from a moving vehicle, boat or lift"
+},
+"Q071": {
+"id": "jee-hostserver001-1l5w1xu86",
+"year": "2022",
+"skill": "Comparing two projectiles: equal range, equal time or equal speed"
+},
+"Q072": {
+"id": "jee-hostserver001-1l6f59icd",
+"year": "2022",
+"skill": "Maximum range, complementary angles and relation between range and height"
+},
+"Q073": {
+"id": "jee-hostserver001-1l6gnevp4",
+"year": "2022",
+"skill": "Equation of trajectory, wall and obstacle problems"
+},
+"Q074": {
+"id": "jee-hostserver001-1l6i1ze2l",
+"year": "2022",
+"skill": "Dot product: angle, perpendicularity, projection and work"
+},
+"Q075": {
+"id": "jee-hostserver001-1l6jk4syj",
+"year": "2022",
+"skill": "Comparing two projectiles: equal range, equal time or equal speed"
+},
+"Q076": {
+"id": "jee-hostserver001-1l6mb4kpu",
+"year": "2022",
+"skill": "Dot product: angle, perpendicularity, projection and work"
+},
+"Q077": {
+"id": "jee-hostserver001-1l6npzmwm",
+"year": "2022",
+"skill": "Velocity and acceleration vectors from position as a function of time"
+},
+"Q078": {
+"id": "pyq-jm-2022-06-27-s2-phy-04",
+"year": "2022",
+"skill": "Centripetal acceleration and force in uniform circular motion"
+},
+"Q079": {
+"id": "pyq-jm-2022-07-26-s1-phy-19",
+"year": "2022",
+"skill": "Comparing two projectiles: equal range, equal time or equal speed"
+},
+"Q080": {
+"id": "pyq-jm-2022-07-26-s2-phy-A01",
+"year": "2022",
+"skill": "Comparing two projectiles: equal range, equal time or equal speed"
+},
+"Q081": {
+"id": "jee-hostserver001-1ldofpzui",
+"year": "2023",
+"skill": "Horizontal projection and projectile from a height"
+},
+"Q082": {
+"id": "jee-hostserver001-1ldpjmv71",
+"year": "2023",
+"skill": "Projectile from the ground: time of flight, maximum height and range"
+},
+"Q083": {
+"id": "jee-hostserver001-1ldpmvb3w",
+"year": "2023",
+"skill": "River-boat: shortest time to cross and drift"
+},
+"Q084": {
+"id": "jee-hostserver001-1ldsbqmho",
+"year": "2023",
+"skill": "Non-uniform circular motion and angular acceleration"
+},
+"Q085": {
+"id": "jee-hostserver001-1ldsp8hcq",
+"year": "2023",
+"skill": "Vehicle on a flat circular road: friction and maximum safe speed"
+},
+"Q086": {
+"id": "jee-hostserver001-1ldui6nio",
+"year": "2023",
+"skill": "Cross product: magnitude, direction and area"
+},
+"Q087": {
+"id": "jee-hostserver001-1ldwrrpm6",
+"year": "2023",
+"skill": "Dot product: angle, perpendicularity, projection and work"
+},
+"Q088": {
+"id": "jee-hostserver001-1ldye79sy",
+"year": "2023",
+"skill": "Maximum range, complementary angles and relation between range and height"
+},
+"Q089": {
+"id": "jee-hostserver001-1ldyevd0h",
+"year": "2023",
+"skill": "Dot product: angle, perpendicularity, projection and work"
+},
+"Q090": {
+"id": "jee-hostserver001-1lgozv6yz",
+"year": "2023",
+"skill": "Centripetal acceleration and force in uniform circular motion"
+},
+"Q091": {
+"id": "jee-hostserver001-1lgswxwfv",
+"year": "2023",
+"skill": "Velocity, speed and direction of a projectile at a given time or height"
+},
+"Q092": {
+"id": "jee-hostserver001-1lgsx8o8b",
+"year": "2023",
+"skill": "Vector subtraction and special conditions on sum and difference"
+},
+"Q093": {
+"id": "jee-hostserver001-1lguyit55",
+"year": "2023",
+"skill": "Projectile from the ground: time of flight, maximum height and range"
+},
+"Q094": {
+"id": "jee-hostserver001-1lgxx3mgg",
+"year": "2023",
+"skill": "Projectile from the ground: time of flight, maximum height and range"
+},
+"Q095": {
+"id": "jee-hostserver001-1lgyqw4iu",
+"year": "2023",
+"skill": "Equation of trajectory, wall and obstacle problems"
+},
+"Q096": {
+"id": "jee-hostserver001-1lh018ywo",
+"year": "2023",
+"skill": "Resultant of two vectors by triangle and parallelogram law"
+},
+"Q097": {
+"id": "jee-hostserver001-1lh24d4cw",
+"year": "2023",
+"skill": "Maximum range, complementary angles and relation between range and height"
+},
+"Q098": {
+"id": "jee-hostserver001-1lh30s344",
+"year": "2023",
+"skill": "Centripetal acceleration and force in uniform circular motion"
+},
+"Q099": {
+"id": "jee-hostserver001-ldo7i1br",
+"year": "2023",
+"skill": "Maximum range, complementary angles and relation between range and height"
+},
+"Q100": {
+"id": "jee-hostserver001-lgnyee6z",
+"year": "2023",
+"skill": "Resolution of a vector into components"
+},
+"Q101": {
+"id": "pyq-jm-2023-04-06-s1-q39",
+"year": "2023",
+"skill": "Change in velocity, average velocity and displacement over an arc"
+},
+"Q102": {
+"id": "pyq-jm-2023-04-08-s1-q39",
+"year": "2023",
+"skill": "Comparing two projectiles: equal range, equal time or equal speed"
+},
+"Q103": {
+"id": "pyq-jm-2023-04-10-s2-q38",
+"year": "2023",
+"skill": "Comparing two projectiles: equal range, equal time or equal speed"
+},
+"Q104": {
+"id": "jee-hostserver001-1lsg77p5k",
+"year": "2024",
+"skill": "Resolution of a vector into components"
+},
+"Q105": {
+"id": "jee-hostserver001-jaoe38c1lsc2sfsy",
+"year": "2024",
+"skill": "Velocity and acceleration vectors from position as a function of time"
+},
+"Q106": {
+"id": "jee-hostserver001-jaoe38c1lsc42dju",
+"year": "2024",
+"skill": "Motion with constant acceleration in a plane"
+},
+"Q107": {
+"id": "jee-hostserver001-jaoe38c1lsd5t0u4",
+"year": "2024",
+"skill": "Resultant of two vectors by triangle and parallelogram law"
+},
+"Q108": {
+"id": "jee-hostserver001-jaoe38c1lsf2c9hr",
+"year": "2024",
+"skill": "Horizontal projection and projectile from a height"
+},
+"Q109": {
+"id": "jee-hostserver001-jaoe38c1lsfmc9fh",
+"year": "2024",
+"skill": "Non-uniform circular motion and angular acceleration"
+},
+"Q110": {
+"id": "jee-hostserver001-lsbla2py",
+"year": "2024",
+"skill": "Projectile from the ground: time of flight, maximum height and range"
+},
+"Q111": {
+"id": "jee-hostserver001-luxwe02b",
+"year": "2024",
+"skill": "Vector subtraction and special conditions on sum and difference"
+},
+"Q112": {
+"id": "jee-hostserver001-luz2u47j",
+"year": "2024",
+"skill": "Vector subtraction and special conditions on sum and difference"
+},
+"Q113": {
+"id": "jee-hostserver001-lv0vxm48",
+"year": "2024",
+"skill": "Equation of the path of a particle"
+},
+"Q114": {
+"id": "jee-hostserver001-lv3vec4o",
+"year": "2024",
+"skill": "Maximum range, complementary angles and relation between range and height"
+},
+"Q115": {
+"id": "jee-hostserver001-lv3xmamv",
+"year": "2024",
+"skill": "Horizontal projection and projectile from a height"
+},
+"Q116": {
+"id": "jee-hostserver001-lv7v3whh",
+"year": "2024",
+"skill": "Resultant of two vectors by triangle and parallelogram law"
+},
+"Q117": {
+"id": "jee-hostserver001-lv9s25lo",
+"year": "2024",
+"skill": "Projectile from the ground: time of flight, maximum height and range"
+},
+"Q118": {
+"id": "jee-hostserver001-lvb2955q",
+"year": "2024",
+"skill": "Banked road: speed, angle of banking and normal reaction"
+},
+"Q119": {
+"id": "jee-hostserver001-lvc57cvn",
+"year": "2024",
+"skill": "Dot and cross product together, triple product and coplanar vectors"
+},
+"Q120": {
+"id": "pyq-jm-2024-01-31-s1-phy-25",
+"year": "2024",
+"skill": "Horizontal projection and projectile from a height"
+},
+"Q121": {
+"id": "pyq-jm-2024-04-04-s1-phy-29",
+"year": "2024",
+"skill": "Vector subtraction and special conditions on sum and difference"
+},
+"Q122": {
+"id": "pyq-jm-2024-04-05-s2-phy-09",
+"year": "2024",
+"skill": "Centripetal acceleration and force in uniform circular motion"
+},
+"Q123": {
+"id": "pyq-jm-2024-04-08-s1-phy-28",
+"year": "2024",
+"skill": "Resultant of three or more vectors and zero resultant"
+},
+"Q124": {
+"id": "jee-hostserver001-m6qk8hvk",
+"year": "2025",
+"skill": "Comparing two projectiles: equal range, equal time or equal speed"
+},
+"Q125": {
+"id": "jee-hostserver001-m6qn64o3",
+"year": "2025",
+"skill": "Projectile thrown from a moving vehicle, boat or lift"
+},
+"Q126": {
+"id": "jee-hostserver001-m6srn0cc",
+"year": "2025",
+"skill": "Dot product: angle, perpendicularity, projection and work"
+},
+"Q127": {
+"id": "jee-hostserver001-m9dunrgf",
+"year": "2025",
+"skill": "River-boat: shortest path, heading upstream and reaching a point"
+},
+"Q128": {
+"id": "jee-hostserver001-m9e3ocqp",
+"year": "2025",
+"skill": "Horizontal projection and projectile from a height"
+},
+"Q129": {
+"id": "jee-hostserver001-m9fnut4s",
+"year": "2025",
+"skill": "Angular displacement, angular velocity, period and frequency"
+},
+"Q130": {
+"id": "jee-hostserver001-m9gxgbfa",
+"year": "2025",
+"skill": "Maximum range, complementary angles and relation between range and height"
+},
+"Q131": {
+"id": "jee2025-jee_main_2025_2201_s1_q48",
+"year": "2025",
+"skill": "Projectile from the ground: time of flight, maximum height and range"
+},
+"Q132": {
+"id": "jee2025-jee_main_2025_2201_s2_q45",
+"year": "2025",
+"skill": "Centripetal acceleration and force in uniform circular motion"
+},
+"Q133": {
+"id": "jee2025-jee_main_2025_2301_s1_q50",
+"year": "2025",
+"skill": "Dot product: angle, perpendicularity, projection and work"
+},
+"Q134": {
+"id": "jee2025-jee_main_2025_2401_s2_q44",
+"year": "2025",
+"skill": "Velocity and acceleration vectors from position as a function of time"
+},
+"Q135": {
+"id": "jee2025-jee_main_2025_2901_s1_q47",
+"year": "2025",
+"skill": "Projectile thrown from a moving vehicle, boat or lift"
+},
+"Q136": {
+"id": "pyq-jm-2025-01-23-s1-phy-19",
+"year": "2025",
+"skill": "Dimensional analysis: checking and deriving relations"
+},
+"Q137": {
+"id": "pyq-jm-2025-04-03-s1-phy-09",
+"year": "2025",
+"skill": "Projectile from the ground: time of flight, maximum height and range"
+},
+"Q138": {
+"id": "pyq-jm-2025-04-07-s1-phy-16",
+"year": "2025",
+"skill": "Comparing two projectiles: equal range, equal time or equal speed"
+},
+"Q139": {
+"id": "pyq-jm-2025-04-08-s2-phy-04",
+"year": "2025",
+"skill": "Comparing two projectiles: equal range, equal time or equal speed"
+},
+"Q140": {
+"id": "pyq-jm-2026-01-21-s2-q41",
+"year": "2026",
+"skill": "River-boat: shortest time to cross and drift"
+},
+"Q141": {
+"id": "pyq-jm-2026-01-22-s1-q26",
+"year": "2026",
+"skill": "Velocity, speed and direction of a projectile at a given time or height"
+},
+"Q142": {
+"id": "pyq-jm-2026-01-24-s1-q26",
+"year": "2026",
+"skill": "Equation of trajectory, wall and obstacle problems"
+},
+"Q143": {
+"id": "pyq-jm-2026-04-04-s1-q31",
+"year": "2026",
+"skill": "Projectile from the ground: time of flight, maximum height and range"
+},
+"Q144": {
+"id": "pyq-jm-2026-04-04-s2-q29",
+"year": "2026",
+"skill": "Velocity, speed and direction of a projectile at a given time or height"
+},
+"Q145": {
+"id": "pyq-jm-2026-04-04-s2-q47",
+"year": "2026",
+"skill": "Maximum range, complementary angles and relation between range and height"
+},
+"Q146": {
+"id": "pyq-jm-2026-04-06-s1-q27",
+"year": "2026",
+"skill": "Dimensional analysis: checking and deriving relations"
+},
+"Q147": {
+"id": "pyq-jm-2026-04-08-s2-phy-31",
+"year": "2026",
+"skill": "Maximum range, complementary angles and relation between range and height"
+}
+}

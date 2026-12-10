@@ -1,0 +1,1782 @@
+{
+"Q001": {
+"id": "jee-hostserver001-O2Ykyj1nWTzQNYTw",
+"year": "2002",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q002": {
+"id": "jee-hostserver001-Vah0GQp8qnQsrnOi",
+"year": "2002",
+"skill": "Integration by parts"
+},
+"Q003": {
+"id": "jee-hostserver001-e87VKbcXQlihzLai",
+"year": "2002",
+"skill": "Integrals of x\u00b7f(sin x) from 0 to \u03c0"
+},
+"Q004": {
+"id": "jee-hostserver001-fOTnK3XKAyiYtvBR",
+"year": "2002",
+"skill": "Periodic functions and integrals over many periods"
+},
+"Q005": {
+"id": "jee-hostserver001-hqF2I8KjE6uVCfhw",
+"year": "2002",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q006": {
+"id": "jee-hostserver001-0Mv321urQHCrm7sB",
+"year": "2003",
+"skill": "Integration by parts"
+},
+"Q007": {
+"id": "jee-hostserver001-5d1PWQJ8XGbfoKZR",
+"year": "2003",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q008": {
+"id": "jee-hostserver001-I6qJxSWERiZM8zTy",
+"year": "2003",
+"skill": "Limits involving integrals"
+},
+"Q009": {
+"id": "jee-hostserver001-YkVDaKdcUs4nswLz",
+"year": "2003",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q010": {
+"id": "jee-hostserver001-MCOERemigEhmIwRq",
+"year": "2004",
+"skill": "Linear ratios of sin x and cos x"
+},
+"Q011": {
+"id": "jee-hostserver001-i7dl4gKHTGzDLWWS",
+"year": "2004",
+"skill": "Linear ratios of sin x and cos x"
+},
+"Q012": {
+"id": "jee-hostserver001-mF2HI0v3oqpZ6K8Y",
+"year": "2004",
+"skill": "Integrals of x\u00b7f(sin x) from 0 to \u03c0"
+},
+"Q013": {
+"id": "jee-hostserver001-tPVNHNIpqwfMq5M6",
+"year": "2004",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q014": {
+"id": "jee-hostserver001-yxxHHZHxwFw8kp9m",
+"year": "2004",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q015": {
+"id": "jee-hostserver001-WZH8LobJQ9h9MXPm",
+"year": "2005",
+"skill": "Bounds and inequalities for definite integrals"
+},
+"Q016": {
+"id": "jee-hostserver001-hKe3lNduHiApUmZ8",
+"year": "2005",
+"skill": "e^x[f(x) + f'(x)] and exact product forms"
+},
+"Q017": {
+"id": "jee-hostserver001-hYawqjqSy59anVIp",
+"year": "2005",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q018": {
+"id": "jee-hostserver001-7ans7jSH92bUnBqo",
+"year": "2006",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q019": {
+"id": "jee-hostserver001-83nydnA4phzxG3p2",
+"year": "2006",
+"skill": "Even and odd functions on symmetric limits"
+},
+"Q020": {
+"id": "jee-hostserver001-EDjmCbMZawF5OenO",
+"year": "2006",
+"skill": "Integrals of x\u00b7f(sin x) from 0 to \u03c0"
+},
+"Q021": {
+"id": "jee-hostserver001-0TSlPppNziu0Gv6m",
+"year": "2007",
+"skill": "Linear ratios of sin x and cos x"
+},
+"Q022": {
+"id": "jee-hostserver001-zX0bJHNzNUnkDwG7",
+"year": "2008",
+"skill": "Linear ratios of sin x and cos x"
+},
+"Q023": {
+"id": "jee-hostserver001-qzGZ9MQkHcseTyc4",
+"year": "2009",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q024": {
+"id": "jee-hostserver001-vm6dQ1l0S3JOzXyO",
+"year": "2010",
+"skill": "Integral equations with fixed limits and functional relations"
+},
+"Q025": {
+"id": "jee-hostserver001-vJfDoRzgVdTiREgH",
+"year": "2011",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q026": {
+"id": "jee-hostserver001-2ACvJSdqk8b5slgg",
+"year": "2012",
+"skill": "Linear ratios of sin x and cos x"
+},
+"Q027": {
+"id": "jee-hostserver001-7Kbr9AwkQApiexVy",
+"year": "2013",
+"skill": "Integration by parts"
+},
+"Q028": {
+"id": "jee-hostserver001-4BKFMfmAUvUVke3R",
+"year": "2014",
+"skill": "Perfect-square radicals turned into a modulus"
+},
+"Q029": {
+"id": "jee-hostserver001-nZ3cEdvpgAwa9myY",
+"year": "2015",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q030": {
+"id": "jee-hostserver001-t8g0J8Q5j5Uqh3wN",
+"year": "2015",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q031": {
+"id": "jee-hostserver001-5PeyGagsIrrEEA35wifL0",
+"year": "2016",
+"skill": "Inverse trigonometric functions inside the integrand"
+},
+"Q032": {
+"id": "jee-hostserver001-7Gnzjnba9fRxVw93NEa9p",
+"year": "2016",
+"skill": "Powers of sin x, cos x, tan x and sec x"
+},
+"Q033": {
+"id": "jee-hostserver001-LQe1HRHuBYA8dRTJJfiHH",
+"year": "2016",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q034": {
+"id": "jee-hostserver001-QoEAdmndUyEMxCwIweErw",
+"year": "2016",
+"skill": "Integral equations with variable limits"
+},
+"Q035": {
+"id": "jee-hostserver001-kUOFTa2sNbMr1KkF",
+"year": "2016",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q036": {
+"id": "jee-hostserver001-43iXG9zjRuTrzgRtZqrQT",
+"year": "2017",
+"skill": "Trigonometric substitution for sqrt(a^2 \u00b1 x^2) and sqrt(x^2 \u2212 a^2)"
+},
+"Q037": {
+"id": "jee-hostserver001-5rgUmlOIq0Q0L7jm",
+"year": "2017",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q038": {
+"id": "jee-hostserver001-fBGcqpp56sjJxOFIirviI",
+"year": "2017",
+"skill": "Standard integrals and rewriting the integrand"
+},
+"Q039": {
+"id": "jee-hostserver001-iKxtxDJH7ZA06wso35mnL",
+"year": "2017",
+"skill": "Perfect-square radicals turned into a modulus"
+},
+"Q040": {
+"id": "jee-hostserver001-q5elwpzUgF4Mve5d",
+"year": "2017",
+"skill": "Trigonometric identities used before integrating"
+},
+"Q041": {
+"id": "jee-hostserver001-bzr1Kmi7SeJ5VlDhpuDlx",
+"year": "2018",
+"skill": "Bounds and inequalities for definite integrals"
+},
+"Q042": {
+"id": "jee-hostserver001-lmtomciSwqh47mDgXTMln",
+"year": "2018",
+"skill": "Leibniz rule: derivative of an integral with variable limits"
+},
+"Q043": {
+"id": "jee-hostserver001-nN0nJ47xujdPhmz7yV4hn",
+"year": "2018",
+"skill": "Even and odd functions on symmetric limits"
+},
+"Q044": {
+"id": "jee-hostserver001-sDlJBQ4AqBdys5neBbBT4",
+"year": "2018",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q045": {
+"id": "jee-hostserver001-sWW8X3j3VBEBvcDd",
+"year": "2018",
+"skill": "Powers of sin x, cos x, tan x and sec x"
+},
+"Q046": {
+"id": "jee-hostserver001-u7bfYkLqQ1Ri6xiLX6tgK",
+"year": "2018",
+"skill": "Standard integrals and rewriting the integrand"
+},
+"Q047": {
+"id": "jee-hostserver001-2TA2SAVPabICEfCIXG3rsa0w2w9jx2b6x3x",
+"year": "2019",
+"skill": "Integration by parts"
+},
+"Q048": {
+"id": "jee-hostserver001-6w5HWVsQQcJWqT6LDMHjl",
+"year": "2019",
+"skill": "Even and odd functions on symmetric limits"
+},
+"Q049": {
+"id": "jee-hostserver001-7dfDkLzie5qJotpAyJPsR",
+"year": "2019",
+"skill": "Even and odd functions on symmetric limits"
+},
+"Q050": {
+"id": "jee-hostserver001-7eehTp46kzo6JgEura18hoxe66ijvwu5o7l",
+"year": "2019",
+"skill": "Limits involving integrals"
+},
+"Q051": {
+"id": "jee-hostserver001-AQn2qq06q2fjAXy7QknRR",
+"year": "2019",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q052": {
+"id": "jee-hostserver001-AZI26JLdbb4NGYwieCd4T",
+"year": "2019",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q053": {
+"id": "jee-hostserver001-Bi9Bsa02Lq6vcZ6XI5adz",
+"year": "2019",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q054": {
+"id": "jee-hostserver001-NGp83ukLX0F1lubeJ33rsa0w2w9jwxvclk0",
+"year": "2019",
+"skill": "Trigonometric substitution for sqrt(a^2 \u00b1 x^2) and sqrt(x^2 \u2212 a^2)"
+},
+"Q055": {
+"id": "jee-hostserver001-PYnBJilIrz8XFwr7gR18hoxe66ijvwvro3u",
+"year": "2019",
+"skill": "e^x[f(x) + f'(x)] and exact product forms"
+},
+"Q056": {
+"id": "jee-hostserver001-QtWndUPN5ICUBfhiUWRfe",
+"year": "2019",
+"skill": "Powers of sin x, cos x, tan x and sec x"
+},
+"Q057": {
+"id": "jee-hostserver001-S2eHDIbrxUdmooH9dWT9i",
+"year": "2019",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q058": {
+"id": "jee-hostserver001-Ve0Btsv6GeVJ9Ug36y3rsa0w2w9jx25p121",
+"year": "2019",
+"skill": "Powers of sin x, cos x, tan x and sec x"
+},
+"Q059": {
+"id": "jee-hostserver001-WJSwZSmnDltFY0gKeEQW0",
+"year": "2019",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q060": {
+"id": "jee-hostserver001-ZtWfcgjHBtokIgHrSu7d4",
+"year": "2019",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q061": {
+"id": "jee-hostserver001-cSvyruRIVbuUj4gZhH0nC",
+"year": "2019",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q062": {
+"id": "jee-hostserver001-dsxm8kHFIFngSyvhIT3rsa0w2w9jx5brt6e",
+"year": "2019",
+"skill": "Partial fractions"
+},
+"Q063": {
+"id": "jee-hostserver001-g1HvVGGm3HmxOOwDTB3rsa0w2w9jwxzkfe2",
+"year": "2019",
+"skill": "Integrals from 0 to 2a: f(x) and f(2a\u2212x)"
+},
+"Q064": {
+"id": "jee-hostserver001-k0vrHx9KC2v0TCKPU1nFZ",
+"year": "2019",
+"skill": "Cyclic parts: integrals that reproduce themselves"
+},
+"Q065": {
+"id": "jee-hostserver001-maAWrFq0m2nmYcAJtZ3rsa0w2w9jx5cfz6r",
+"year": "2019",
+"skill": "Trigonometric identities used before integrating"
+},
+"Q066": {
+"id": "jee-hostserver001-p6chnBVIYFmsOS0wrDfOu",
+"year": "2019",
+"skill": "Trigonometric identities used before integrating"
+},
+"Q067": {
+"id": "jee-hostserver001-rLxHSZ2R8C1omj8xb43rsa0w2w9jx6g9d50",
+"year": "2019",
+"skill": "Limits involving integrals"
+},
+"Q068": {
+"id": "jee-hostserver001-ufHaLBHc98mkwrZOC618hoxe66ijvwufwrk",
+"year": "2019",
+"skill": "Inverse trigonometric functions inside the integrand"
+},
+"Q069": {
+"id": "jee-hostserver001-vJn2EyBHRDhnGJNUko3rsa0w2w9jxb3cgo0",
+"year": "2019",
+"skill": "Evaluating a definite integral from its antiderivative"
+},
+"Q070": {
+"id": "jee-hostserver001-vbOxkVhe5Ag4Et5ukbMbS",
+"year": "2019",
+"skill": "Changing the variable and the limits"
+},
+"Q071": {
+"id": "jee-hostserver001-vnub8GmPI1I4MyT3bDdFj",
+"year": "2019",
+"skill": "Changing the variable and the limits"
+},
+"Q072": {
+"id": "jee-hostserver001-wH0XiFnWxUutIMcwlOwvx",
+"year": "2019",
+"skill": "Trigonometric substitution for sqrt(a^2 \u00b1 x^2) and sqrt(x^2 \u2212 a^2)"
+},
+"Q073": {
+"id": "jee-hostserver001-xn6ue9zHp1nBwlYZ056NP",
+"year": "2019",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q074": {
+"id": "jee-hostserver001-ye4tbM04B4WyItNxoFvXn",
+"year": "2019",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q075": {
+"id": "jee-hostserver001-7CoM1UAK7oFjOeAfUm7k9k2k5khl5cw",
+"year": "2020",
+"skill": "Trigonometric identities used before integrating"
+},
+"Q076": {
+"id": "jee-hostserver001-9sxJlaYOooElkHjpOCjgy2xukf0q9pa8",
+"year": "2020",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q077": {
+"id": "jee-hostserver001-AHLBLmZMvlqRanb5By7k9k2k5itvbgi",
+"year": "2020",
+"skill": "Evaluating a definite integral from its antiderivative"
+},
+"Q078": {
+"id": "jee-hostserver001-Dh8HpGOX6THu4Upn4Gjgy2xukg38tscz",
+"year": "2020",
+"skill": "e^x[f(x) + f'(x)] and exact product forms"
+},
+"Q079": {
+"id": "jee-hostserver001-FFP4KNctrxuI4U5aFqjgy2xukfw122qb",
+"year": "2020",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q080": {
+"id": "jee-hostserver001-GbIwcD7jCGMKEpGbhmjgy2xukf7gh1qh",
+"year": "2020",
+"skill": "Integration by parts"
+},
+"Q081": {
+"id": "jee-hostserver001-KYxZdnmXcvF8YGpLge7k9k2k5fia9dd",
+"year": "2020",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q082": {
+"id": "jee-hostserver001-RognVI7rIVMeBEOJCg7k9k2k5iqewxy",
+"year": "2020",
+"skill": "Inverse trigonometric functions inside the integrand"
+},
+"Q083": {
+"id": "jee-hostserver001-aEHNBpLgZlUpf8cadcjgy2xukfjjgzep",
+"year": "2020",
+"skill": "e^x[f(x) + f'(x)] and exact product forms"
+},
+"Q084": {
+"id": "jee-hostserver001-ccqUxwJrneLUb7B9yj7k9k2k5kh9wos",
+"year": "2020",
+"skill": "Monotonicity and extrema of F(x) = \u222b_a^x f(t)dt"
+},
+"Q085": {
+"id": "jee-hostserver001-eWTJ6SlzQ17mZgakyQjgy2xukfw0k3gs",
+"year": "2020",
+"skill": "Limits involving integrals"
+},
+"Q086": {
+"id": "jee-hostserver001-fCbDUKnetkr7Rql8k5jgy2xukfajri80",
+"year": "2020",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q087": {
+"id": "jee-hostserver001-jCA7Iy7zecSUIYnIOg7k9k2k5fnvr31",
+"year": "2020",
+"skill": "Trigonometric identities used before integrating"
+},
+"Q088": {
+"id": "jee-hostserver001-jgUAE7YDRC8UIu9j6Gjgy2xukf45aw9x",
+"year": "2020",
+"skill": "Inverse trigonometric functions inside the integrand"
+},
+"Q089": {
+"id": "jee-hostserver001-m2nLubDEJo1qVTMWIO7k9k2k5ith9ii",
+"year": "2020",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q090": {
+"id": "jee-hostserver001-nbq0G4yuH6pBXiIQ7yjgy2xukf7gl39c",
+"year": "2020",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q091": {
+"id": "jee-hostserver001-ojZlauFkWetuotMrqmjgy2xukfg7467a",
+"year": "2020",
+"skill": "f(x)/(1 + k^x) type integrals on symmetric limits"
+},
+"Q092": {
+"id": "jee-hostserver001-r9KdaZAY4B8jIk7oltjgy2xukezfrqar",
+"year": "2020",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q093": {
+"id": "jee-hostserver001-xOohIAUZiGPdaMQWK1jgy2xukewsvkoq",
+"year": "2020",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q094": {
+"id": "pyq-jm-2020-09-04-s2-q73",
+"year": "2020",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q095": {
+"id": "jee-hostserver001-1gtnINHDALrDtWp8iv1kluhl7sf",
+"year": "2021",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q096": {
+"id": "jee-hostserver001-1krpt3zg2",
+"year": "2021",
+"skill": "Changing the variable and the limits"
+},
+"Q097": {
+"id": "jee-hostserver001-1krrqkq1g",
+"year": "2021",
+"skill": "Evaluating a definite integral from its antiderivative"
+},
+"Q098": {
+"id": "jee-hostserver001-1krru916m",
+"year": "2021",
+"skill": "Even and odd functions on symmetric limits"
+},
+"Q099": {
+"id": "jee-hostserver001-1kryg955g",
+"year": "2021",
+"skill": "Changing the variable and the limits"
+},
+"Q100": {
+"id": "jee-hostserver001-1krzlm5le",
+"year": "2021",
+"skill": "Leibniz rule: derivative of an integral with variable limits"
+},
+"Q101": {
+"id": "jee-hostserver001-1krzmibsx",
+"year": "2021",
+"skill": "Even and odd functions on symmetric limits"
+},
+"Q102": {
+"id": "jee-hostserver001-1ks05rb02",
+"year": "2021",
+"skill": "f(x)/(1 + k^x) type integrals on symmetric limits"
+},
+"Q103": {
+"id": "jee-hostserver001-1ks0ccco5",
+"year": "2021",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q104": {
+"id": "jee-hostserver001-1ks0cs08h",
+"year": "2021",
+"skill": "Integral equations with variable limits"
+},
+"Q105": {
+"id": "jee-hostserver001-1ktbey39j",
+"year": "2021",
+"skill": "Perfect-square radicals turned into a modulus"
+},
+"Q106": {
+"id": "jee-hostserver001-1ktepadjh",
+"year": "2021",
+"skill": "Quadratic expressions: completing the square"
+},
+"Q107": {
+"id": "jee-hostserver001-1ktg3oaty",
+"year": "2021",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q108": {
+"id": "jee-hostserver001-1ktgqhz9h",
+"year": "2021",
+"skill": "Exponential and logarithmic substitution"
+},
+"Q109": {
+"id": "jee-hostserver001-1ktiotbdz",
+"year": "2021",
+"skill": "Integral equations with variable limits"
+},
+"Q110": {
+"id": "jee-hostserver001-1ktirsgas",
+"year": "2021",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q111": {
+"id": "jee-hostserver001-1ktka5vae",
+"year": "2021",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q112": {
+"id": "jee-hostserver001-1ktke5n0m",
+"year": "2021",
+"skill": "Partial fractions"
+},
+"Q113": {
+"id": "jee-hostserver001-1ktnzk3or",
+"year": "2021",
+"skill": "Limits involving integrals"
+},
+"Q114": {
+"id": "jee-hostserver001-1kto5yxz5",
+"year": "2021",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q115": {
+"id": "jee-hostserver001-1kto9vgym",
+"year": "2021",
+"skill": "Integral equations with fixed limits and functional relations"
+},
+"Q116": {
+"id": "jee-hostserver001-6mNbfsr4rNmQELaPU61kls409xr",
+"year": "2021",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q117": {
+"id": "jee-hostserver001-AZS5ox5Pdy8Y10mvNF1kmjccvuv",
+"year": "2021",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q118": {
+"id": "jee-hostserver001-F2KjHonbVsNXO5wm871klt9qgz7",
+"year": "2021",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q119": {
+"id": "jee-hostserver001-IfPvLnsNDscWEEcX6S1klrjrrft",
+"year": "2021",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q120": {
+"id": "jee-hostserver001-LAeG6W8QyF222p0jls1kmm38pjl",
+"year": "2021",
+"skill": "Bounds and inequalities for definite integrals"
+},
+"Q121": {
+"id": "jee-hostserver001-NNxLSevDSb1pc2kNN81klugd103",
+"year": "2021",
+"skill": "f(x)/(1 + k^x) type integrals on symmetric limits"
+},
+"Q122": {
+"id": "jee-hostserver001-U00iEUsehx8dZ22WFB1kluwqi02",
+"year": "2021",
+"skill": "Integral equations with variable limits"
+},
+"Q123": {
+"id": "jee-hostserver001-ZJfj298ec1lDoMQg4x1kmhzfc4e",
+"year": "2021",
+"skill": "Periodic functions and integrals over many periods"
+},
+"Q124": {
+"id": "jee-hostserver001-fLZLj1ECpiOuil3cac1klrkgs1n",
+"year": "2021",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q125": {
+"id": "jee-hostserver001-kS6QZFldzuh02L2VvE1kmhzjbbd",
+"year": "2021",
+"skill": "Leibniz rule: derivative of an integral with variable limits"
+},
+"Q126": {
+"id": "jee-hostserver001-o4pjeaV1pkGvUJWd111kmjab62m",
+"year": "2021",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q127": {
+"id": "jee-hostserver001-oryA5enuTQBkUls5XD1klrkw9n0",
+"year": "2021",
+"skill": "Integral equations with fixed limits and functional relations"
+},
+"Q128": {
+"id": "jee-hostserver001-qAj5oXiZQmjkLusOyY1kmknyiwo",
+"year": "2021",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q129": {
+"id": "jee-hostserver001-qaDgVipCZFCuXu1Pxz1klt7lrht",
+"year": "2021",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q130": {
+"id": "jee-hostserver001-rymMYDE5Xap5FUPpvJ1kls58c1v",
+"year": "2021",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q131": {
+"id": "jee-hostserver001-sP3TYDhkd2SEqbv1Om1klrli04i",
+"year": "2021",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q132": {
+"id": "jee-hostserver001-tBRlCNOOh5nOH5YgEh1kmkn1xxj",
+"year": "2021",
+"skill": "Periodic functions and integrals over many periods"
+},
+"Q133": {
+"id": "jee-hostserver001-xeclbysY3loXLaNaYZ1klugk4ig",
+"year": "2021",
+"skill": "Periodic functions and integrals over many periods"
+},
+"Q134": {
+"id": "pyq-jm-2021-02-24-s1-q70",
+"year": "2021",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q135": {
+"id": "pyq-jm-2021-02-25-s1-mat-02",
+"year": "2021",
+"skill": "Definite integral as signed area and geometric evaluation"
+},
+"Q136": {
+"id": "pyq-jm-2021-02-25-s2-q64",
+"year": "2021",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q137": {
+"id": "pyq-jm-2021-02-25-s2-q74",
+"year": "2021",
+"skill": "Limits of sums and products turned into integrals"
+},
+"Q138": {
+"id": "pyq-jm-2021-02-26-s2-mat-04",
+"year": "2021",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q139": {
+"id": "pyq-jm-2021-02-26-s2-mat-13",
+"year": "2021",
+"skill": "Changing the variable and the limits"
+},
+"Q140": {
+"id": "pyq-jm-2021-03-16-s1-q87",
+"year": "2021",
+"skill": "Limits of sums and products turned into integrals"
+},
+"Q141": {
+"id": "pyq-jm-2021-03-16-s2-q74",
+"year": "2021",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q142": {
+"id": "pyq-jm-2021-03-16-s2-q81",
+"year": "2021",
+"skill": "Rational functions of x^2 and x^n"
+},
+"Q143": {
+"id": "pyq-jm-2021-03-17-s2-q75",
+"year": "2021",
+"skill": "Leibniz rule: derivative of an integral with variable limits"
+},
+"Q144": {
+"id": "pyq-jm-2021-03-18-s1-q73",
+"year": "2021",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q145": {
+"id": "pyq-jm-2021-03-18-s1-q83",
+"year": "2021",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q146": {
+"id": "pyq-jm-2021-07-20-s1-mat-16",
+"year": "2021",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q147": {
+"id": "pyq-jm-2021-07-20-s2-mat-13",
+"year": "2021",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q148": {
+"id": "pyq-jm-2021-07-20-s2-mat-22",
+"year": "2021",
+"skill": "Partial fractions"
+},
+"Q149": {
+"id": "pyq-jm-2021-07-22-s2-q76",
+"year": "2021",
+"skill": "Periodic functions and integrals over many periods"
+},
+"Q150": {
+"id": "pyq-jm-2021-07-25-s1-q64",
+"year": "2021",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q151": {
+"id": "pyq-jm-2021-08-26-s1-q70",
+"year": "2021",
+"skill": "Limits of sums and products turned into integrals"
+},
+"Q152": {
+"id": "pyq-jm-2021-08-26-s2-q67",
+"year": "2021",
+"skill": "f(x)/(1 + k^x) type integrals on symmetric limits"
+},
+"Q153": {
+"id": "pyq-jm-2021-08-26-s2-q74",
+"year": "2021",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q154": {
+"id": "pyq-jm-2021-08-27-s1-q68",
+"year": "2021",
+"skill": "Limits of sums and products turned into integrals"
+},
+"Q155": {
+"id": "pyq-jm-2021-08-27-s1-q77",
+"year": "2021",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q156": {
+"id": "jee-hostserver001-1l544p8qe",
+"year": "2022",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q157": {
+"id": "jee-hostserver001-1l545kvee",
+"year": "2022",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q158": {
+"id": "jee-hostserver001-1l54b0obe",
+"year": "2022",
+"skill": "Integral equations with fixed limits and functional relations"
+},
+"Q159": {
+"id": "jee-hostserver001-1l54b41yo",
+"year": "2022",
+"skill": "Definite integral as signed area and geometric evaluation"
+},
+"Q160": {
+"id": "jee-hostserver001-1l55hdycb",
+"year": "2022",
+"skill": "e^x[f(x) + f'(x)] and exact product forms"
+},
+"Q161": {
+"id": "jee-hostserver001-1l55hht4t",
+"year": "2022",
+"skill": "Periodic functions and integrals over many periods"
+},
+"Q162": {
+"id": "jee-hostserver001-1l566dpzj",
+"year": "2022",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q163": {
+"id": "jee-hostserver001-1l56qx530",
+"year": "2022",
+"skill": "Monotonicity and extrema of F(x) = \u222b_a^x f(t)dt"
+},
+"Q164": {
+"id": "jee-hostserver001-1l56qytz0",
+"year": "2022",
+"skill": "Integral equations with variable limits"
+},
+"Q165": {
+"id": "jee-hostserver001-1l56r4q3p",
+"year": "2022",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q166": {
+"id": "jee-hostserver001-1l57o9ptf",
+"year": "2022",
+"skill": "e^x[f(x) + f'(x)] and exact product forms"
+},
+"Q167": {
+"id": "jee-hostserver001-1l57oc7k9",
+"year": "2022",
+"skill": "f(x)/(1 + k^x) type integrals on symmetric limits"
+},
+"Q168": {
+"id": "jee-hostserver001-1l58ai6jr",
+"year": "2022",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q169": {
+"id": "jee-hostserver001-1l58aq8wy",
+"year": "2022",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q170": {
+"id": "jee-hostserver001-1l58fbnfg",
+"year": "2022",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q171": {
+"id": "jee-hostserver001-1l58h6qb5",
+"year": "2022",
+"skill": "Rational functions of x^2 and x^n"
+},
+"Q172": {
+"id": "jee-hostserver001-1l59kj9rb",
+"year": "2022",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q173": {
+"id": "jee-hostserver001-1l59l6mpi",
+"year": "2022",
+"skill": "Partial fractions"
+},
+"Q174": {
+"id": "jee-hostserver001-1l5c2bxms",
+"year": "2022",
+"skill": "Integral equations with fixed limits and functional relations"
+},
+"Q175": {
+"id": "jee-hostserver001-1l5c2cwqz",
+"year": "2022",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q176": {
+"id": "jee-hostserver001-1l5w1ciod",
+"year": "2022",
+"skill": "e^x[f(x) + f'(x)] and exact product forms"
+},
+"Q177": {
+"id": "jee-hostserver001-1l6f157cx",
+"year": "2022",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q178": {
+"id": "jee-hostserver001-1l6f3imiz",
+"year": "2022",
+"skill": "Integral equations with variable limits"
+},
+"Q179": {
+"id": "jee-hostserver001-1l6f3l2tc",
+"year": "2022",
+"skill": "Evaluating a definite integral from its antiderivative"
+},
+"Q180": {
+"id": "jee-hostserver001-1l6gjh7xh",
+"year": "2022",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q181": {
+"id": "jee-hostserver001-1l6hydgfm",
+"year": "2022",
+"skill": "Periodic functions and integrals over many periods"
+},
+"Q182": {
+"id": "jee-hostserver001-1l6hzevej",
+"year": "2022",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q183": {
+"id": "jee-hostserver001-1l6jbku4w",
+"year": "2022",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q184": {
+"id": "jee-hostserver001-1l6jdqp3s",
+"year": "2022",
+"skill": "Monotonicity and extrema of F(x) = \u222b_a^x f(t)dt"
+},
+"Q185": {
+"id": "jee-hostserver001-1l6kjxlll",
+"year": "2022",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q186": {
+"id": "jee-hostserver001-1l6klps4r",
+"year": "2022",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q187": {
+"id": "jee-hostserver001-1l6klsu23",
+"year": "2022",
+"skill": "Integral equations with variable limits"
+},
+"Q188": {
+"id": "jee-hostserver001-1l6m6dywt",
+"year": "2022",
+"skill": "Integral equations with variable limits"
+},
+"Q189": {
+"id": "jee-hostserver001-1l6m6kw3s",
+"year": "2022",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q190": {
+"id": "jee-hostserver001-1l6nm7c4a",
+"year": "2022",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q191": {
+"id": "jee-hostserver001-1l6npjdpk",
+"year": "2022",
+"skill": "Trigonometric identities used before integrating"
+},
+"Q192": {
+"id": "jee-hostserver001-1l6p1b4ew",
+"year": "2022",
+"skill": "Weierstrass substitution t = tan(x/2)"
+},
+"Q193": {
+"id": "jee-hostserver001-1l6p2ihmv",
+"year": "2022",
+"skill": "Leibniz rule: derivative of an integral with variable limits"
+},
+"Q194": {
+"id": "jee-hostserver001-1l6re2c2a",
+"year": "2022",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q195": {
+"id": "pyq-jm-2022-06-24-s2-mat-06",
+"year": "2022",
+"skill": "f(x)/(1 + k^x) type integrals on symmetric limits"
+},
+"Q196": {
+"id": "pyq-jm-2022-06-25-s1-mat-02",
+"year": "2022",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q197": {
+"id": "pyq-jm-2022-07-25-s1-mat-09",
+"year": "2022",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q198": {
+"id": "pyq-jm-2022-07-25-s1-mat-27",
+"year": "2022",
+"skill": "Limits of sums and products turned into integrals"
+},
+"Q199": {
+"id": "pyq-jm-2022-07-25-s2-mat-07",
+"year": "2022",
+"skill": "Limits of sums and products turned into integrals"
+},
+"Q200": {
+"id": "pyq-jm-2022-07-26-s1-mat-10",
+"year": "2022",
+"skill": "Limits of sums and products turned into integrals"
+},
+"Q201": {
+"id": "pyq-jm-2022-07-27-s2-mat-06",
+"year": "2022",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q202": {
+"id": "jee-hostserver001-1ldo61zd1",
+"year": "2023",
+"skill": "Even and odd functions on symmetric limits"
+},
+"Q203": {
+"id": "jee-hostserver001-1ldo73jao",
+"year": "2023",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q204": {
+"id": "jee-hostserver001-1ldonnoj6",
+"year": "2023",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q205": {
+"id": "jee-hostserver001-1ldoo6cqc",
+"year": "2023",
+"skill": "Integral equations with fixed limits and functional relations"
+},
+"Q206": {
+"id": "jee-hostserver001-1ldpt0own",
+"year": "2023",
+"skill": "Weierstrass substitution t = tan(x/2)"
+},
+"Q207": {
+"id": "jee-hostserver001-1ldr6vx1p",
+"year": "2023",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q208": {
+"id": "jee-hostserver001-1ldsuma7b",
+"year": "2023",
+"skill": "Integral equations with fixed limits and functional relations"
+},
+"Q209": {
+"id": "jee-hostserver001-1ldu5exe2",
+"year": "2023",
+"skill": "Rational functions of x^2 and x^n"
+},
+"Q210": {
+"id": "jee-hostserver001-1ldu6241m",
+"year": "2023",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q211": {
+"id": "jee-hostserver001-1ldv16kbb",
+"year": "2023",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q212": {
+"id": "jee-hostserver001-1ldv1n42c",
+"year": "2023",
+"skill": "Rational functions of x^2 and x^n"
+},
+"Q213": {
+"id": "jee-hostserver001-1ldwx9a09",
+"year": "2023",
+"skill": "Standard special integrals with a^2 \u00b1 x^2"
+},
+"Q214": {
+"id": "jee-hostserver001-1ldyc3v3b",
+"year": "2023",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q215": {
+"id": "jee-hostserver001-1ldyc80xq",
+"year": "2023",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q216": {
+"id": "jee-hostserver001-1lgoxpnhf",
+"year": "2023",
+"skill": "Integration by parts"
+},
+"Q217": {
+"id": "jee-hostserver001-1lgoy1rhw",
+"year": "2023",
+"skill": "e^x[f(x) + f'(x)] and exact product forms"
+},
+"Q218": {
+"id": "jee-hostserver001-1lgpy0x97",
+"year": "2023",
+"skill": "Exponential and logarithmic substitution"
+},
+"Q219": {
+"id": "jee-hostserver001-1lgq0ygkp",
+"year": "2023",
+"skill": "Evaluating a definite integral from its antiderivative"
+},
+"Q220": {
+"id": "jee-hostserver001-1lgrgllfd",
+"year": "2023",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q221": {
+"id": "jee-hostserver001-1lgrgryfu",
+"year": "2023",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q222": {
+"id": "jee-hostserver001-1lgsvib75",
+"year": "2023",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q223": {
+"id": "jee-hostserver001-1lgsvsu3q",
+"year": "2023",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q224": {
+"id": "jee-hostserver001-1lguu4z56",
+"year": "2023",
+"skill": "Integration by parts"
+},
+"Q225": {
+"id": "jee-hostserver001-1lguwr95k",
+"year": "2023",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q226": {
+"id": "jee-hostserver001-1lgvpopd6",
+"year": "2023",
+"skill": "Integral equations with variable limits"
+},
+"Q227": {
+"id": "jee-hostserver001-1lgvpqqkm",
+"year": "2023",
+"skill": "Exponential and logarithmic substitution"
+},
+"Q228": {
+"id": "jee-hostserver001-1lgxgz9mo",
+"year": "2023",
+"skill": "e^x[f(x) + f'(x)] and exact product forms"
+},
+"Q229": {
+"id": "jee-hostserver001-1lgyl5enm",
+"year": "2023",
+"skill": "Exponential and logarithmic substitution"
+},
+"Q230": {
+"id": "jee-hostserver001-1lgyoktep",
+"year": "2023",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q231": {
+"id": "jee-hostserver001-1lgzzmzjh",
+"year": "2023",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q232": {
+"id": "jee-hostserver001-1lh0010vg",
+"year": "2023",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q233": {
+"id": "jee-hostserver001-1lh21dq8w",
+"year": "2023",
+"skill": "Integral equations with fixed limits and functional relations"
+},
+"Q234": {
+"id": "jee-hostserver001-1lh21fmey",
+"year": "2023",
+"skill": "Integration by parts"
+},
+"Q235": {
+"id": "jee-hostserver001-1lh2y8vvh",
+"year": "2023",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q236": {
+"id": "jee-hostserver001-1lh2ycyh6",
+"year": "2023",
+"skill": "Limits of sums and products turned into integrals"
+},
+"Q237": {
+"id": "jee-hostserver001-ldo82cg6",
+"year": "2023",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q238": {
+"id": "jee-hostserver001-ldo9n0jy",
+"year": "2023",
+"skill": "Integral equations with variable limits"
+},
+"Q239": {
+"id": "jee-hostserver001-ldr0pnrl",
+"year": "2023",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q240": {
+"id": "jee-hostserver001-lgnwfxh4",
+"year": "2023",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q241": {
+"id": "jee-hostserver001-1lsg3nvgv",
+"year": "2024",
+"skill": "Changing the variable and the limits"
+},
+"Q242": {
+"id": "jee-hostserver001-1lsg3stoy",
+"year": "2024",
+"skill": "Changing the variable and the limits"
+},
+"Q243": {
+"id": "jee-hostserver001-1lsg420oq",
+"year": "2024",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q244": {
+"id": "jee-hostserver001-1lsg47bl6",
+"year": "2024",
+"skill": "Evaluating a definite integral from its antiderivative"
+},
+"Q245": {
+"id": "jee-hostserver001-1lsg8xaqg",
+"year": "2024",
+"skill": "Limits of sums and products turned into integrals"
+},
+"Q246": {
+"id": "jee-hostserver001-1lsga9myw",
+"year": "2024",
+"skill": "Limits involving integrals"
+},
+"Q247": {
+"id": "jee-hostserver001-jaoe38c1lscnrzev",
+"year": "2024",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q248": {
+"id": "jee-hostserver001-jaoe38c1lscnv0ux",
+"year": "2024",
+"skill": "Weierstrass substitution t = tan(x/2)"
+},
+"Q249": {
+"id": "jee-hostserver001-jaoe38c1lscoi3t2",
+"year": "2024",
+"skill": "Even and odd functions on symmetric limits"
+},
+"Q250": {
+"id": "jee-hostserver001-jaoe38c1lsd4i9ml",
+"year": "2024",
+"skill": "Even and odd functions on symmetric limits"
+},
+"Q251": {
+"id": "jee-hostserver001-jaoe38c1lsd4ywg3",
+"year": "2024",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q252": {
+"id": "jee-hostserver001-jaoe38c1lse5tymd",
+"year": "2024",
+"skill": "Changing the variable and the limits"
+},
+"Q253": {
+"id": "jee-hostserver001-jaoe38c1lse5vpfh",
+"year": "2024",
+"skill": "Monotonicity and extrema of F(x) = \u222b_a^x f(t)dt"
+},
+"Q254": {
+"id": "jee-hostserver001-jaoe38c1lse60n68",
+"year": "2024",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q255": {
+"id": "jee-hostserver001-jaoe38c1lseyv2z0",
+"year": "2024",
+"skill": "Rational functions of x^2 and x^n"
+},
+"Q256": {
+"id": "jee-hostserver001-jaoe38c1lsf0gf9u",
+"year": "2024",
+"skill": "f(x)/(1 + k^x) type integrals on symmetric limits"
+},
+"Q257": {
+"id": "jee-hostserver001-jaoe38c1lsfl2jrf",
+"year": "2024",
+"skill": "Limits involving integrals"
+},
+"Q258": {
+"id": "jee-hostserver001-jaoe38c1lsflco0v",
+"year": "2024",
+"skill": "Perfect-square radicals turned into a modulus"
+},
+"Q259": {
+"id": "jee-hostserver001-lsam93zl",
+"year": "2024",
+"skill": "Trigonometric identities used before integrating"
+},
+"Q260": {
+"id": "jee-hostserver001-lsamq77b",
+"year": "2024",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q261": {
+"id": "jee-hostserver001-lsan5y2d",
+"year": "2024",
+"skill": "Integral equations with variable limits"
+},
+"Q262": {
+"id": "jee-hostserver001-lsao9n4x",
+"year": "2024",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q263": {
+"id": "jee-hostserver001-lsbke98l",
+"year": "2024",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q264": {
+"id": "jee-hostserver001-luxwdx2t",
+"year": "2024",
+"skill": "Even and odd functions on symmetric limits"
+},
+"Q265": {
+"id": "jee-hostserver001-luxwehsa",
+"year": "2024",
+"skill": "Inverse trigonometric functions inside the integrand"
+},
+"Q266": {
+"id": "jee-hostserver001-luxweovm",
+"year": "2024",
+"skill": "Limits involving integrals"
+},
+"Q267": {
+"id": "jee-hostserver001-luy6z4yq",
+"year": "2024",
+"skill": "Linear ratios of sin x and cos x"
+},
+"Q268": {
+"id": "jee-hostserver001-luy9clal",
+"year": "2024",
+"skill": "Limits of sums and products turned into integrals"
+},
+"Q269": {
+"id": "jee-hostserver001-lv0vxbpa",
+"year": "2024",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q270": {
+"id": "jee-hostserver001-lv0vxdgv",
+"year": "2024",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q271": {
+"id": "jee-hostserver001-lv0vxdop",
+"year": "2024",
+"skill": "Partial fractions"
+},
+"Q272": {
+"id": "jee-hostserver001-lv2er436",
+"year": "2024",
+"skill": "Limits involving integrals"
+},
+"Q273": {
+"id": "jee-hostserver001-lv2ers9h",
+"year": "2024",
+"skill": "f(x)/(1 + k^x) type integrals on symmetric limits"
+},
+"Q274": {
+"id": "jee-hostserver001-lv3vefcu",
+"year": "2024",
+"skill": "Exponential and logarithmic substitution"
+},
+"Q275": {
+"id": "jee-hostserver001-lv5grw2g",
+"year": "2024",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q276": {
+"id": "jee-hostserver001-lv5gs8hd",
+"year": "2024",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q277": {
+"id": "jee-hostserver001-lv7v3ka9",
+"year": "2024",
+"skill": "Integrals of x\u00b7f(sin x) from 0 to \u03c0"
+},
+"Q278": {
+"id": "jee-hostserver001-lv7v4o3r",
+"year": "2024",
+"skill": "Linear ratios of sin x and cos x"
+},
+"Q279": {
+"id": "jee-hostserver001-lv9s205z",
+"year": "2024",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q280": {
+"id": "jee-hostserver001-lv9s20mx",
+"year": "2024",
+"skill": "Integrals of x\u00b7f(sin x) from 0 to \u03c0"
+},
+"Q281": {
+"id": "jee-hostserver001-lvb294zl",
+"year": "2024",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q282": {
+"id": "jee-hostserver001-lvc57ayt",
+"year": "2024",
+"skill": "Powers of sin x, cos x, tan x and sec x"
+},
+"Q283": {
+"id": "jee-hostserver001-lvc58e3u",
+"year": "2024",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q284": {
+"id": "pyq-jm-2024-01-27-s1-mat-01",
+"year": "2024",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q285": {
+"id": "pyq-jm-2024-01-29-s2-q08",
+"year": "2024",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q286": {
+"id": "pyq-jm-2024-01-30-s1-q24",
+"year": "2024",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q287": {
+"id": "pyq-jm-2024-04-04-s2-mat-22",
+"year": "2024",
+"skill": "Powers of sin x, cos x, tan x and sec x"
+},
+"Q288": {
+"id": "pyq-jm-2024-04-06-s2-mat-19",
+"year": "2024",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q289": {
+"id": "jee-hostserver001-m6qhuiyk",
+"year": "2025",
+"skill": "Monotonicity and extrema of F(x) = \u222b_a^x f(t)dt"
+},
+"Q290": {
+"id": "jee-hostserver001-m6qi3rgw",
+"year": "2025",
+"skill": "Changing the variable and the limits"
+},
+"Q291": {
+"id": "jee-hostserver001-m6qi9jr2",
+"year": "2025",
+"skill": "Limits involving integrals"
+},
+"Q292": {
+"id": "jee-hostserver001-m6qigntk",
+"year": "2025",
+"skill": "Integral equations with variable limits"
+},
+"Q293": {
+"id": "jee-hostserver001-m6qvb5uy",
+"year": "2025",
+"skill": "Integration by parts"
+},
+"Q294": {
+"id": "jee-hostserver001-m6ri1a2g",
+"year": "2025",
+"skill": "Integration by parts"
+},
+"Q295": {
+"id": "jee-hostserver001-m6riijlf",
+"year": "2025",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q296": {
+"id": "jee-hostserver001-m6ripn67",
+"year": "2025",
+"skill": "Integral equations with variable limits"
+},
+"Q297": {
+"id": "jee-hostserver001-m6rp5ugj",
+"year": "2025",
+"skill": "e^x[f(x) + f'(x)] and exact product forms"
+},
+"Q298": {
+"id": "jee-hostserver001-m6srn17x",
+"year": "2025",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q299": {
+"id": "jee-hostserver001-m6t9xsut",
+"year": "2025",
+"skill": "Integration by parts"
+},
+"Q300": {
+"id": "jee-hostserver001-m6ulvpe3",
+"year": "2025",
+"skill": "Reduction formulas and Beta-type integrals"
+},
+"Q301": {
+"id": "jee-hostserver001-m6v42gc3",
+"year": "2025",
+"skill": "Quadratic expressions: completing the square"
+},
+"Q302": {
+"id": "jee-hostserver001-m6w9nlge",
+"year": "2025",
+"skill": "f(x)/(1 + k^x) type integrals on symmetric limits"
+},
+"Q303": {
+"id": "jee-hostserver001-m9dmfnxp",
+"year": "2025",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q304": {
+"id": "jee-hostserver001-m9dwktzy",
+"year": "2025",
+"skill": "Substitution u = f(x) when f'(x) is present"
+},
+"Q305": {
+"id": "jee-hostserver001-m9e5j1r3",
+"year": "2025",
+"skill": "f(x)/(1 + k^x) type integrals on symmetric limits"
+},
+"Q306": {
+"id": "jee-hostserver001-m9e5j1y0",
+"year": "2025",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q307": {
+"id": "jee-hostserver001-m9e5j6ty",
+"year": "2025",
+"skill": "Integrals of x\u00b7f(sin x) from 0 to \u03c0"
+},
+"Q308": {
+"id": "jee-hostserver001-m9fnuqp8",
+"year": "2025",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q309": {
+"id": "jee-hostserver001-m9fnuqq9",
+"year": "2025",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q310": {
+"id": "jee-hostserver001-m9fnusw6",
+"year": "2025",
+"skill": "Integral equations with fixed limits and functional relations"
+},
+"Q311": {
+"id": "jee-hostserver001-m9gxgcad",
+"year": "2025",
+"skill": "Integrals of x\u00b7f(sin x) from 0 to \u03c0"
+},
+"Q312": {
+"id": "jee2025-jee_main_2025_02apr_s1_q23",
+"year": "2025",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q313": {
+"id": "jee2025-jee_main_2025_2301_s1_q08",
+"year": "2025",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q314": {
+"id": "jee2025-jee_main_2025_2301_s1_q20",
+"year": "2025",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q315": {
+"id": "jee2025-jee_main_2025_2301_s2_q19",
+"year": "2025",
+"skill": "Integration by parts"
+},
+"Q316": {
+"id": "jee2025-jee_main_2025_2401_s2_q22",
+"year": "2025",
+"skill": "Quadratic expressions: completing the square"
+},
+"Q317": {
+"id": "jee2025-jee_main_2025_2801_s1_q19",
+"year": "2025",
+"skill": "Integral equations with variable limits"
+},
+"Q318": {
+"id": "jee2025-jee_main_2025_2801_s2_q10",
+"year": "2025",
+"skill": "Integration by parts"
+},
+"Q319": {
+"id": "jee2025-jee_main_2025_2801_s2_q12",
+"year": "2025",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q320": {
+"id": "jee2025-jee_main_2025_2801_s2_q18",
+"year": "2025",
+"skill": "Leibniz rule: derivative of an integral with variable limits"
+},
+"Q321": {
+"id": "jee2025-jee_main_2025_2901_s1_q08",
+"year": "2025",
+"skill": "Linear ratios of sin x and cos x"
+},
+"Q322": {
+"id": "jee2025-jee_main_2025_2901_s1_q22",
+"year": "2025",
+"skill": "Integral equations with variable limits"
+},
+"Q323": {
+"id": "jee2025-jee_main_2025_2901_s2_q02",
+"year": "2025",
+"skill": "Monotonicity and extrema of F(x) = \u222b_a^x f(t)dt"
+},
+"Q324": {
+"id": "pyq-jm-2025-01-29-s2-mat-25",
+"year": "2025",
+"skill": "Splitting the interval: modulus, piecewise, min and max functions"
+},
+"Q325": {
+"id": "pyq-jm-2025-04-02-s2-mat-11",
+"year": "2025",
+"skill": "Integral equations with variable limits"
+},
+"Q326": {
+"id": "pyq-jm-2025-04-04-s1-mat-16",
+"year": "2025",
+"skill": "Even and odd functions on symmetric limits"
+},
+"Q327": {
+"id": "pyq-jm-2025-04-08-s2-mat-18",
+"year": "2025",
+"skill": "King property: replacing x by a+b\u2212x"
+},
+"Q328": {
+"id": "pyq-jm-2026-01-21-s1-q05",
+"year": "2026",
+"skill": "Even and odd functions on symmetric limits"
+},
+"Q329": {
+"id": "pyq-jm-2026-01-21-s2-q25",
+"year": "2026",
+"skill": "Inverse trigonometric functions inside the integrand"
+},
+"Q330": {
+"id": "pyq-jm-2026-01-22-s1-q15",
+"year": "2026",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q331": {
+"id": "pyq-jm-2026-01-22-s1-q23",
+"year": "2026",
+"skill": "Powers of sin x, cos x, tan x and sec x"
+},
+"Q332": {
+"id": "pyq-jm-2026-01-22-s2-q24",
+"year": "2026",
+"skill": "Periodic functions and integrals over many periods"
+},
+"Q333": {
+"id": "pyq-jm-2026-01-23-s1-q11",
+"year": "2026",
+"skill": "e^x[f(x) + f'(x)] and exact product forms"
+},
+"Q334": {
+"id": "pyq-jm-2026-01-23-s1-q23",
+"year": "2026",
+"skill": "Integral equations with variable limits"
+},
+"Q335": {
+"id": "pyq-jm-2026-01-23-s2-q03",
+"year": "2026",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q336": {
+"id": "pyq-jm-2026-01-23-s2-q24",
+"year": "2026",
+"skill": "Integral equations with variable limits"
+},
+"Q337": {
+"id": "pyq-jm-2026-01-24-s1-q10",
+"year": "2026",
+"skill": "e^x[f(x) + f'(x)] and exact product forms"
+},
+"Q338": {
+"id": "pyq-jm-2026-01-24-s1-q24",
+"year": "2026",
+"skill": "Integral equations with variable limits"
+},
+"Q339": {
+"id": "pyq-jm-2026-01-24-s2-q24",
+"year": "2026",
+"skill": "Integral equations with fixed limits and functional relations"
+},
+"Q340": {
+"id": "pyq-jm-2026-01-28-s1-q19",
+"year": "2026",
+"skill": "Powers of sin x, cos x, tan x and sec x"
+},
+"Q341": {
+"id": "pyq-jm-2026-01-28-s1-q20",
+"year": "2026",
+"skill": "Evaluating a definite integral from its antiderivative"
+},
+"Q342": {
+"id": "pyq-jm-2026-01-28-s1-q24",
+"year": "2026",
+"skill": "Periodic functions and integrals over many periods"
+},
+"Q343": {
+"id": "pyq-jm-2026-01-28-s2-q02",
+"year": "2026",
+"skill": "Substitution for fractional powers and radicals"
+},
+"Q344": {
+"id": "pyq-jm-2026-01-28-s2-q12",
+"year": "2026",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q345": {
+"id": "pyq-jm-2026-01-28-s2-q24",
+"year": "2026",
+"skill": "Monotonicity and extrema of F(x) = \u222b_a^x f(t)dt"
+},
+"Q346": {
+"id": "pyq-jm-2026-04-02-s1-q19",
+"year": "2026",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q347": {
+"id": "pyq-jm-2026-04-02-s1-q25",
+"year": "2026",
+"skill": "Definite integral as signed area and geometric evaluation"
+},
+"Q348": {
+"id": "pyq-jm-2026-04-02-s2-q17",
+"year": "2026",
+"skill": "Periodic functions and integrals over many periods"
+},
+"Q349": {
+"id": "pyq-jm-2026-04-02-s2-q19",
+"year": "2026",
+"skill": "Partial fractions"
+},
+"Q350": {
+"id": "pyq-jm-2026-04-04-s1-q19",
+"year": "2026",
+"skill": "Greatest integer and fractional part functions in integrals"
+},
+"Q351": {
+"id": "pyq-jm-2026-04-04-s2-q20",
+"year": "2026",
+"skill": "Inverse trigonometric functions inside the integrand"
+},
+"Q352": {
+"id": "pyq-jm-2026-04-04-s2-q25",
+"year": "2026",
+"skill": "Integral equations with variable limits"
+},
+"Q353": {
+"id": "pyq-jm-2026-04-05-s1-q20",
+"year": "2026",
+"skill": "Powers of sin x, cos x, tan x and sec x"
+},
+"Q354": {
+"id": "pyq-jm-2026-04-05-s2-q18",
+"year": "2026",
+"skill": "Exponential and logarithmic substitution"
+},
+"Q355": {
+"id": "pyq-jm-2026-04-05-s2-q19",
+"year": "2026",
+"skill": "Integral equations with variable limits"
+},
+"Q356": {
+"id": "pyq-jm-2026-04-06-s1-q18",
+"year": "2026",
+"skill": "f(x)/(1 + k^x) type integrals on symmetric limits"
+}
+}

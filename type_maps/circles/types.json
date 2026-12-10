@@ -1,0 +1,1930 @@
+{
+ "chapter": "Circles",
+ "subject": "Mathematics",
+ "slug": "circles",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Split C01 (reading centre/radius vs real-circle condition, 2026 Q119) and C07 (inscribed square vs triangle centres). Merged C05 into C04 (circle through points) and C21 into C18 (normal = radius at contact). Moved Q021, Q065, Q066 to C06 (circle touching two lines), Q055 to C09, Q086 to C22 (angle of intersection), Q090/Q108 to new C31 (tangency condition, NTA text). Added C29 (chord bisected at a point: 2026 Q123, Q104) and C30 (common tangents, JEE Main 2019, no Bhokal question). Unsure: NTA 2024 text names only basics, but 2024-26 papers still ask two circles, family and chord of contact, so all kept in scope. Teacher check: C20 (chord of contact vs pole) and C23 (Q046 ellipse locus) may deserve splits.",
+ "held_out_fit": "11/12 = 92%",
+ "n_types": 31,
+ "n_questions_placed": 129,
+ "warnings": [],
+ "types": [
+  {
+   "id": "C01a",
+   "name": "Centre and radius from the general equation",
+   "deciding_idea": "Centre (-g, -f) and r = sqrt(g^2 + f^2 - c) once x^2 and y^2 have coefficient 1; the other end of a diameter is 2C - P.",
+   "trap": "Sign slip in the centre; not dividing by the x^2 coefficient first.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Equation of a circle",
+   "subtopic": "Centre and radius from the general equation of a circle",
+   "variants": [
+    "point diametrically opposite to a given point",
+    "join the centres of several circles: shape of the figure"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2008": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.346,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-erkEpvhy5MhZbgZh",
+    "jee-hostserver001-yqOGL0vZWY5owc1JTs1kmliqxwh"
+   ],
+   "bhokal_topic": "Equation of a circle",
+   "bhokal_subtopic": "Centre and radius from the general equation of a circle",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-yqOGL0vZWY5owc1JTs1kmliqxwh",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-yqOGL0vZWY5owc1JTs1kmliqxwh"
+   }
+  },
+  {
+   "id": "C01b",
+   "name": "When a second-degree equation is a real circle (radius condition)",
+   "deciding_idea": "ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0 is a circle only if a = b (not 0) and h = 0, and a real one only if g^2 + f^2 - c > 0 after dividing by a; a radius range becomes an inequality in the parameter.",
+   "trap": "Using g^2 + f^2 - c before dividing by the x^2 coefficient; missing that the xy coefficient must vanish; r > 0 excludes the point circle.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Equation of a circle",
+   "subtopic": "Condition for a second-degree equation to be a real circle",
+   "variants": [
+    "equation with parameters represents a circle: xy coefficient 0 and equal x^2, y^2 coefficients give the parameter",
+    "radius in a range (0, R]: quadratic inequality in the parameter, count integers",
+    "hard: the parameters come from another chapter (vectors) and the circle condition picks the value"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.578,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-27-s1-q86",
+    "pyq-jm-2026-01-21-s1-q19"
+   ],
+   "bhokal_topic": "Equation of a circle",
+   "bhokal_subtopic": "Centre and radius from the general equation of a circle",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s1-q19",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/circles/anchor_imgs/pyq-jm-2026-01-21-s1-q19.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-21-s1-q19"
+   }
+  },
+  {
+   "id": "C02",
+   "name": "Circle from its centre and radius data (diameters meet at the centre)",
+   "deciding_idea": "Fix the centre first (two diameters meet at the centre; the centre may be given by another curve or a limit), get r from a point on the circle, the area or a perpendicular radius, then write (x-h)^2+(y-k)^2=r^2.",
+   "trap": "Taking the diameter as the radius or r^2 wrongly from the area; points P with CP perpendicular to OC are C +/- r*(unit perpendicular), not points on the axes.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Equation of a circle",
+   "subtopic": "Equation of a circle from centre, radius or diameter data",
+   "variants": [
+    "two diameters given: centre = their intersection, radius from the area (easy)",
+    "centre known and circle through O: points P with CP perpendicular to OC (rotate the radius by 90 degrees)",
+    "hard: the centre comes from another chapter (focus of a parabola, limit of an intersection point, diameters with an unknown parameter) and the circle condition then finds a parameter"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2006": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.389,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3U5RrWuDdNdu7DGZ",
+    "jee-hostserver001-1ks09eg6q",
+    "pyq-jm-2022-07-25-s1-mat-28",
+    "pyq-jm-2024-04-09-s1-mat-14",
+    "jee2025-jee_main_2025_2301_s2_q23"
+   ],
+   "bhokal_topic": "Equation of a circle",
+   "bhokal_subtopic": "Equation of a circle from centre, radius or diameter data",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2301_s2_q23",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/circles/anchor_imgs/jee2025-jee_main_2025_2301_s2_q23.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ks09eg6q",
+    "hard": "jee2025-jee_main_2025_2301_s2_q23"
+   }
+  },
+  {
+   "id": "C03",
+   "name": "Circle on a segment as diameter: (x-x1)(x-x2)+(y-y1)(y-y2)=0",
+   "deciding_idea": "The circle on PQ as diameter is (x-x1)(x-x2)+(y-y1)(y-y2)=0; when the abscissae and ordinates of P, Q are roots of quadratics it is x^2-(sum)x+(product)+y^2-(sum)y+(product)=0 by Vieta, without solving.",
+   "trap": "Mixing which quadratic gives the abscissae and which the ordinates; comparing with a given circle before making the x^2 coefficient 1.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Equation of a circle",
+   "subtopic": "Equation of a circle from centre, radius or diameter data",
+   "variants": [
+    "ends given as points: diametric form directly",
+    "abscissae and ordinates are roots of two quadratics: Vieta gives the circle",
+    "hard: compare the Vieta circle with a given circle with unknown coefficients and find a combination of them"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 0.819,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5ajotbj",
+    "jee-hostserver001-1l6hyv47p"
+   ],
+   "bhokal_topic": "Equation of a circle",
+   "bhokal_subtopic": "Equation of a circle from centre, radius or diameter data",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l5ajotbj",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6hyv47p",
+    "hard": "jee-hostserver001-1l5ajotbj"
+   }
+  },
+  {
+   "id": "C04",
+   "name": "Circle through given points (perpendicular bisector; concyclic points)",
+   "deciding_idea": "Each pair of points on the circle puts the centre on their perpendicular bisector; three points fix x^2+y^2+2gx+2fy+c=0, and a fourth point is concyclic only if it satisfies that circle.",
+   "trap": "Assuming a given chord is a diameter (Q067 says AB is not); start with the triple that contains the origin so c = 0.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Equation of a circle",
+   "subtopic": "Circle through given points: circumcircle and centre on a line",
+   "variants": [
+    "four points concyclic: circle through the three easy points, plug the fourth for k (and r)",
+    "two points + centre on a line: intersect the perpendicular bisector with the line",
+    "rectangle inscribed: its diagonal is a diameter, centre on a given diameter line",
+    "hard: centre on another circle gives two centres, or the points are a parabola's axis intercepts"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2022": 2,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.459,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l57p6r2o",
+    "pyq-jm-2022-06-26-s1-mat-12",
+    "jee-hostserver001-lsbkwd8l",
+    "jee-hostserver001-m9gxgb8u",
+    "jee2025-jee_main_2025_2201_s1_q15"
+   ],
+   "bhokal_topic": "Equation of a circle",
+   "bhokal_subtopic": "Circle through given points: circumcircle and centre on a line",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-m9gxgb8u",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsbkwd8l",
+    "medium": "jee-hostserver001-m9gxgb8u",
+    "hard": "jee-hostserver001-1l57p6r2o"
+   }
+  },
+  {
+   "id": "C06",
+   "name": "Circle touching the axes or two given lines (r = distance from centre)",
+   "deciding_idea": "A tangent line is at distance r from the centre: touching an axis at a given point puts the centre on the perpendicular there with r = |other coordinate|; touching two lines puts the centre on their angle bisector (midway between parallel lines, so the diameter equals the gap).",
+   "trap": "Touching both axes gives centre (+/-r, +/-r) with signs set by the quadrant; through a given point this is a quadratic with TWO circles; for parallel tangents the radius is half the gap.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Equation of a circle",
+   "subtopic": "Circles touching the axes or two given lines",
+   "variants": [
+    "touches an axis at a given point and passes through another point",
+    "touches both axes, or two perpendicular lines such as x=3, y=2 or x+y=3, x-y=3, and passes through a point: quadratic in r, two circles, sum/product of roots",
+    "touches two parallel lines: diameter = distance between them, centre on the mid-parallel",
+    "locus of the centre of a circle touching two lines = their angle bisectors",
+    "hard: a figure (squares, foot of the perpendicular from a point of the circle to the chord AB joining the contact points) with the circle touching two sides"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 6,
+   "years": {
+    "2012": 1,
+    "2016": 1,
+    "2020": 1,
+    "2022": 2,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.385,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-JQOYhImF3TPwcQ2r",
+    "jee-hostserver001-KGtTt7pYyTrsPHIXJGpXP",
+    "jee-hostserver001-1lh23y6we",
+    "jee-hostserver001-lv9s1zub",
+    "jee2025-jee_main_2025_02apr_s1_q25",
+    "jee-hostserver001-EfmKOioHmsuvP1wBRvjgy2xukf0zcypw",
+    "pyq-jm-2022-06-25-s1-mat-01",
+    "pyq-jm-2022-06-25-s2-mat-10"
+   ],
+   "bhokal_topic": "Equation of a circle",
+   "bhokal_subtopic": "Circles touching the axes or lying in a quadrant",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "jee2025-jee_main_2025_02apr_s1_q25",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/circles/anchor_imgs/jee2025-jee_main_2025_02apr_s1_q25.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-25-s2-mat-10",
+    "hard": "jee2025-jee_main_2025_02apr_s1_q25"
+   }
+  },
+  {
+   "id": "C07a",
+   "name": "Square inscribed in a circle",
+   "deciding_idea": "A square inscribed in a circle has its diagonal equal to the diameter (side = r*sqrt(2)); its vertices are the centre +/- r along the two diagonal directions.",
+   "trap": "Taking side = diameter; when the sides are parallel to y = x + c the diagonals are along the axes, so the vertices are (h +/- r, k) and (h, k +/- r).",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Equation of a circle",
+   "subtopic": "Circle with triangles and squares: incircle, circumcircle, inscribed figures",
+   "variants": [
+    "sides parallel to the axes: vertex nearest the origin",
+    "sides parallel to a slanted line: sum of x^2 + y^2 over the vertices",
+    "square inscribed in the incircle of an equilateral triangle (r = a/(2*sqrt(3)))"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.49,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-dGyz2Ms65BQBVjVOx30tZ",
+    "jee-hostserver001-lv0vxc6v",
+    "jee-hostserver001-lvc57bdz"
+   ],
+   "bhokal_topic": "Equation of a circle",
+   "bhokal_subtopic": "Circle with triangles and squares: incircle, circumcircle, inscribed figures",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv0vxc6v",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv0vxc6v"
+   }
+  },
+  {
+   "id": "C07b",
+   "name": "Circle on a triangle: circumcircle, incircle, right angle in a semicircle",
+   "deciding_idea": "Use the triangle centre the circle is built on: a right angle at a vertex makes the opposite side a diameter (circumcentre = its midpoint); the incentre is (aA + bB + cC)/(a + b + c) with inradius = area/s; an orthocentre fixes the third vertex.",
+   "trap": "Using the centroid for the incentre or circumcentre; forgetting that an inscribed right angle makes the hypotenuse a diameter.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Equation of a circle",
+   "subtopic": "Circle with triangles and squares: incircle, circumcircle, inscribed figures",
+   "variants": [
+    "right angle at A in an inscribed triangle: BC is a diameter, area from AB",
+    "orthocentre given: find the third vertex, then the circle through it",
+    "hard: triangle cut off by a tangent and the axes, circle centred at its incentre through the origin"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.377,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-17-s2-q73",
+    "jee-hostserver001-1l54bapov",
+    "jee-hostserver001-lvb294qv"
+   ],
+   "bhokal_topic": "Equation of a circle",
+   "bhokal_subtopic": "Circle with triangles and squares: incircle, circumcircle, inscribed figures",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lvb294qv",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lvb294qv",
+    "hard": "pyq-jm-2021-03-17-s2-q73"
+   }
+  },
+  {
+   "id": "C08",
+   "name": "Parametric point on a circle (h + r cos t, k + r sin t): extremes",
+   "deciding_idea": "Write a point of the circle as (h + r cos t, k + r sin t) (the other end of a diameter is t + pi) so a distance or expression becomes a function of t, then use the max/min of a cos t + b sin t.",
+   "trap": "Forgetting that the other diameter end is (h - r cos t, k - r sin t) and that perpendicular distances carry an absolute value.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Equation of a circle",
+   "subtopic": "Parametric form of a circle",
+   "variants": [
+    "max/min of ax+by or of a distance for a point on a circle",
+    "hard: product of perpendicular distances from both ends of a variable diameter to a line"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-04-s2-q74"
+   ],
+   "bhokal_topic": "Equation of a circle",
+   "bhokal_subtopic": "Parametric form of a circle",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-04-s2-q74",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/circles/anchor_imgs/pyq-jm-2020-09-04-s2-q74.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2020-09-04-s2-q74"
+   }
+  },
+  {
+   "id": "C09",
+   "name": "Point inside a circle; circle inside a region (sign of S1)",
+   "deciding_idea": "A point is inside, on or outside S=0 as S1 <, =, > 0; a circle avoids the axes or stays inside a quadrant when r < |h| and r < |k|; combine these inequalities (and region boundaries) to get a parameter range or count lattice points.",
+   "trap": "Strict vs non-strict inequalities; forgetting the real-circle condition r^2 > 0; lattice points on the boundary.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Point, line and circle",
+   "subtopic": "Position of a point with respect to a circle",
+   "variants": [
+    "circle lies in a quadrant / does not meet the axes and a given point is inside it: range of c or k",
+    "point (p, p+1) inside a region bounded by a circle and a line: interval of p",
+    "hard: count integer points common to a circle region and an ellipse region"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.659,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kru4cxvo",
+    "jee-hostserver001-1l6rg5oz4",
+    "jee-hostserver001-1lh23ruwz",
+    "jee-hostserver001-1l56r83vp"
+   ],
+   "bhokal_topic": "Point, line and circle",
+   "bhokal_subtopic": "Position of a point with respect to a circle",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lh23ruwz",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1lh23ruwz"
+   }
+  },
+  {
+   "id": "C10",
+   "name": "Line cuts or misses a circle (distance vs radius)",
+   "deciding_idea": "A line cuts the circle in two points when the centre-to-line distance d < r and misses it when d > r; turn this into a range or a count of the line's parameter.",
+   "trap": "Dropping the absolute value in d (the inequality is two-sided); end values excluded for two distinct points; a line between two circles also needs the centres on opposite sides.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Point, line and circle",
+   "subtopic": "Position of a line with respect to a circle",
+   "variants": [
+    "3x-4y=m cuts in two points: range of m",
+    "number of integral k for two distinct points",
+    "hard: a variable line lies between two circles without cutting either: d >= r for both and centres on opposite sides, sum of integral values"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2010": 1,
+    "2020": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.618,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-6ss2xEl1EvF1sipa",
+    "pyq-jm-2020-09-02-s1-q74",
+    "pyq-jm-2021-08-31-s1-q86"
+   ],
+   "bhokal_topic": "Point, line and circle",
+   "bhokal_subtopic": "Position of a line with respect to a circle",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-08-31-s1-q86",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/circles/anchor_imgs/pyq-jm-2021-08-31-s1-q86.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2020-09-02-s1-q74",
+    "hard": "pyq-jm-2021-08-31-s1-q86"
+   }
+  },
+  {
+   "id": "C11",
+   "name": "Greatest and least distance from a point to a circle",
+   "deciding_idea": "The nearest and farthest points of a circle from a point (or from another circle) lie on the line through the centre: distances |d - r| and d + r.",
+   "trap": "Using d instead of d +/- r; for a point inside, the least distance is r - d.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Point, line and circle",
+   "subtopic": "Greatest and least distance from a point to a circle",
+   "variants": [
+    "max/min of PQ or PQ^2 for Q on a circle",
+    "PA^2 + PB^2 is largest at the point of the circle farthest from the midpoint of AB",
+    "largest and smallest circles through a point with centre on a given circle",
+    "hard: smallest r so that two given circles lie inside a third (d + r_A <= r)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2017": 1,
+    "2021": 3,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.757,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-RKxAtAiPnPuYZZifgEV7R",
+    "jee-hostserver001-1ks0au11w",
+    "jee-hostserver001-pEYxJxihaVS8EGPeEO1kluvq0eh",
+    "pyq-jm-2021-07-20-s2-mat-06",
+    "jee-hostserver001-lv7v3k7d"
+   ],
+   "bhokal_topic": "Point, line and circle",
+   "bhokal_subtopic": "Greatest and least distance from a point to a circle",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ks0au11w",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv7v3k7d",
+    "hard": "jee-hostserver001-1ks0au11w"
+   }
+  },
+  {
+   "id": "C12",
+   "name": "Length of the chord cut by a line: 2*sqrt(r^2 - d^2)",
+   "deciding_idea": "The chord cut by a line is 2*sqrt(r^2 - d^2), d = distance from the centre to the line; used forward (find the length) or backward (a given length fixes r, the centre or a parameter).",
+   "trap": "Forgetting the factor 2; using d instead of d^2; the backward use often gives two circles.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Chords, intercepts and circle theorems",
+   "subtopic": "Length of the chord cut off by a line",
+   "variants": [
+    "direct: chord of a known circle along a line",
+    "backward: the chord length fixes r or a parameter (two circles may fit)",
+    "sum over a family of lines, or two parallel chords at a given distance",
+    "hard: the circle itself must first be built (touches a line with centre on an axis, centre from two perpendicular lines, inscribed equilateral triangle gives r), then the chord",
+    "the perpendicular bisector of a chord is a diameter: area of the quadrilateral with perpendicular diagonals"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 11,
+   "n_2019_26": 11,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 3,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 7.861,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-61W16N54NVigiXQdvP8G4",
+    "jee-hostserver001-8Hmto3n9u9rvWrSaFljgy2xukfqcq27h",
+    "jee-hostserver001-1ktbehi2f",
+    "pyq-jm-2022-06-24-s2-mat-27",
+    "jee-hostserver001-1lgrgje37",
+    "jee-hostserver001-lv2eruuk",
+    "jee-hostserver001-m6srn69c",
+    "jee2025-jee_main_2025_2301_s1_q21",
+    "jee2025-jee_main_2025_2901_s1_q20",
+    "pyq-jm-2026-04-02-s2-q10",
+    "pyq-jm-2026-04-06-s1-q22"
+   ],
+   "bhokal_topic": "Chords, intercepts and circle theorems",
+   "bhokal_subtopic": "Length of the chord cut off by a line",
+   "topic_source": "model",
+   "n_real_19_26": 11,
+   "real_levels": {
+    "easy": 0,
+    "medium": 6,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 11 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-04-02-s2-q10",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/circles/anchor_imgs/pyq-jm-2026-04-02-s2-q10.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-02-s2-q10",
+    "hard": "pyq-jm-2026-04-06-s1-q22"
+   }
+  },
+  {
+   "id": "C13",
+   "name": "Intercepts on the axes and how many points a circle meets the axes",
+   "deciding_idea": "x-intercept = 2*sqrt(g^2 - c), y-intercept = 2*sqrt(f^2 - c); the circle meets an axis in 2, 1 or 0 points as g^2 - c (or f^2 - c) is >, = or < 0, and meeting the axes in exactly 3 points means it passes through the origin.",
+   "trap": "Writing sqrt(g^2 - c) for the whole intercept; missing the origin case of 'exactly three points'.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Chords, intercepts and circle theorems",
+   "subtopic": "Intercepts cut by a circle on the coordinate axes",
+   "variants": [
+    "touches one axis and cuts a given intercept on the other",
+    "intercepts given: find g, f, c, then a tangent or distance",
+    "number of points where a circle (centre from another chapter) meets the axes",
+    "hard: equal intercepts + exactly three meeting points => circle through the origin, then a chord condition"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 4.565,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kryesdeh",
+    "jee-hostserver001-ZkMgZkefk4fu6UwEbm1kmixaf77",
+    "jee-hostserver001-1l6jdc4r8",
+    "jee2025-jee_main_2025_2801_s1_q02",
+    "pyq-jm-2026-04-02-s1-q24",
+    "pyq-jm-2026-04-04-s2-q06"
+   ],
+   "bhokal_topic": "Chords, intercepts and circle theorems",
+   "bhokal_subtopic": "Intercepts cut by a circle on the coordinate axes",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-04-02-s1-q24",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/circles/anchor_imgs/pyq-jm-2026-04-02-s1-q24.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2801_s1_q02",
+    "hard": "pyq-jm-2026-04-02-s1-q24"
+   }
+  },
+  {
+   "id": "C14",
+   "name": "Diameter of one circle is a chord of another circle",
+   "deciding_idea": "The line of centres is perpendicular to the common chord, which is a diameter of the first circle, so R^2 = r1^2 + (C1C2)^2.",
+   "trap": "Adding the radii, or using the diameter 2*r1 in place of r1.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Chords, intercepts and circle theorems",
+   "subtopic": "Chord properties and basic theorems of a circle",
+   "variants": [
+    "both centres given directly",
+    "hard: the second centre must be found first (intersection of two lines) or surd centres, r^2 asked"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2016": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.485,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-wr3znUdfJFsVkS7T",
+    "pyq-jm-2021-02-24-s1-q88",
+    "jee-hostserver001-1l55j0dpj",
+    "jee-hostserver001-jaoe38c1lse5ofy4"
+   ],
+   "bhokal_topic": "Chords, intercepts and circle theorems",
+   "bhokal_subtopic": "Chord properties and basic theorems of a circle",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lse5ofy4",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lse5ofy4",
+    "hard": "jee-hostserver001-1l55j0dpj"
+   }
+  },
+  {
+   "id": "C15",
+   "name": "Chord-centre geometry: perpendicular bisects the chord, angle at the centre",
+   "deciding_idea": "The perpendicular from the centre bisects a chord; a chord subtending angle t at the centre has length 2r sin(t/2) and lies at distance r cos(t/2); use these right triangles for lengths and areas.",
+   "trap": "Putting parallel chords on the same side (on opposite sides the distances add); using t instead of t/2.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Chords, intercepts and circle theorems",
+   "subtopic": "Chord properties and basic theorems of a circle",
+   "variants": [
+    "two parallel chords subtending given angles at the centre: distance between them",
+    "figure: chord perpendicular to a radius, area of a triangle",
+    "line through the centre at a given angle to a radius: area of the triangle formed"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "the circle with centre O, points A and B on a radius and chord PQ perpendicular to OB (Q034); other questions are in words"
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2017": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.871,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Bb1rY9owBIJLvGWfcTGpH",
+    "jee-hostserver001-OavNaE5a4W4jEIN4sj1klugtqbo",
+    "jee-hostserver001-1l6m5uq0x"
+   ],
+   "bhokal_topic": "Chords, intercepts and circle theorems",
+   "bhokal_subtopic": "Chord properties and basic theorems of a circle",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-OavNaE5a4W4jEIN4sj1klugtqbo",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/circles/anchor_imgs/jee-hostserver001-OavNaE5a4W4jEIN4sj1klugtqbo-stem.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-OavNaE5a4W4jEIN4sj1klugtqbo"
+   }
+  },
+  {
+   "id": "C16",
+   "name": "Locus of midpoints of chords (CM perpendicular to the chord)",
+   "deciding_idea": "The midpoint M of a chord satisfies CM perpendicular to the chord: chords subtending a fixed angle at the centre have M on a concentric circle of radius r cos(t/2); chords through a fixed point P have M on the circle with CP as diameter.",
+   "trap": "For chords from a point P ON the circle the other end is 2M - P; 'two distinct chords' needs discriminant > 0.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Chords, intercepts and circle theorems",
+   "subtopic": "Locus of the midpoints of chords",
+   "variants": [
+    "chords subtending a given angle at the centre: concentric circle",
+    "chords through a fixed point (the origin): circle on CP as diameter meets a line",
+    "hard: chords from a point on the circle bisected by a given line or the y-axis: midpoint (t, mt), other end on the circle => quadratic in t, distinct chords => D > 0"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2006": 1,
+    "2023": 2,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.926,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-YnQUn55VJcVWDi9o",
+    "jee-hostserver001-1ldwwp6i8",
+    "jee-hostserver001-ldoa8b8u",
+    "pyq-jm-2024-02-01-s2-q16",
+    "pyq-jm-2026-04-04-s1-q13"
+   ],
+   "bhokal_topic": "Chords, intercepts and circle theorems",
+   "bhokal_subtopic": "Locus of the midpoints of chords",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: chords subtending a given angle at the centre: concentric circle; chords through a fixed point (the origin): circle on CP as diameter meets a line; hard: chords from a point on the circle bisected by a given line or the y-axis: midpoint (t, mt), other end on the circle => quadratic in t, distinct chords => D > 0",
+   "anchor": "jee-hostserver001-1ldwwp6i8",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-04-s1-q13",
+    "hard": "jee-hostserver001-1ldwwp6i8"
+   }
+  },
+  {
+   "id": "C17",
+   "name": "Power of a point: tangent length sqrt(S1) and PA*PB = S1",
+   "deciding_idea": "For a point P outside the circle every secant gives PA*PB = S1 = (tangent length)^2; PA + PB = 2*PM (M the chord's midpoint), largest when the secant passes through the centre.",
+   "trap": "Computing PA and PB separately; finding S1 before making the x^2, y^2 coefficients 1.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Tangents and normals",
+   "subtopic": "Length of tangent and power of a point",
+   "variants": [
+    "PA*PB for any line through P",
+    "length of the tangent from a point: sqrt(S1)",
+    "hard: P from another curve (vertex of a parabola), maximum of (PR + PS)^2 over all secants"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2017": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.384,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-NN0JSJAcrtZgFuxsgmSCP",
+    "pyq-jm-2026-04-05-s2-q11"
+   ],
+   "bhokal_topic": "Tangents and normals",
+   "bhokal_subtopic": "Length of tangent and power of a point",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-05-s2-q11",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/circles/anchor_imgs/pyq-jm-2026-04-05-s2-q11.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-05-s2-q11"
+   }
+  },
+  {
+   "id": "C18",
+   "name": "Tangent at a known point: radius perpendicular to the tangent",
+   "deciding_idea": "At the point of contact the radius is perpendicular to the tangent, so the centre lies on the normal through that point at distance r (the tangent at (x1, y1) is T = 0).",
+   "trap": "There are two centres, one on each side of the tangent; the extra condition (below the x-axis, alpha, beta > 0) picks one.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Tangents and normals",
+   "subtopic": "Equation of a tangent to a circle",
+   "variants": [
+    "tangent at a point with the centre on a given line: radius",
+    "two equal circles touching at a point with a common tangent: centres = point +/- r*(unit normal)",
+    "tangent at the origin to the circle through O, A, B: distances of A and B from it",
+    "hard: contact point fixed by its distance from the origin, or the normal through the centre meets another line"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 1,
+    "2021": 2,
+    "2022": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.324,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-bwfEFliy0nuIS6V14kpQ2",
+    "pyq-jm-2021-03-17-s1-q74",
+    "pyq-jm-2021-08-27-s2-q85",
+    "pyq-jm-2022-06-27-s2-mat-29",
+    "pyq-jm-2022-07-27-s2-mat-12",
+    "jee-hostserver001-jaoe38c1lsconj9i"
+   ],
+   "bhokal_topic": "Tangents and normals",
+   "bhokal_subtopic": "Equation of a tangent to a circle",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2021-03-17-s1-q74",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/circles/anchor_imgs/pyq-jm-2021-03-17-s1-q74.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-03-17-s1-q74",
+    "hard": "jee-hostserver001-jaoe38c1lsconj9i"
+   }
+  },
+  {
+   "id": "C19",
+   "name": "Pair of tangents: angle between them and its locus (director circle)",
+   "deciding_idea": "From P at distance d from the centre the tangents make angle T with sin(T/2) = r/d, and the angle at the centre between the contact radii is pi - T; points seeing the circle under a fixed angle lie on a concentric circle (perpendicular tangents: radius r*sqrt(2)).",
+   "trap": "Confusing the angle AOB at the centre with the angle between the tangents (they add to pi); using T instead of T/2.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Tangents and normals",
+   "subtopic": "Pair of tangents from an external point",
+   "variants": [
+    "angle between the tangents given: find P or the tangent length",
+    "director circle: locus of the meet of perpendicular tangents",
+    "hard: angle AOB at the centre given: locus of the meet of the tangents at A and B"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.578,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-17-s2-q78",
+    "pyq-jm-2026-01-21-s1-q10"
+   ],
+   "bhokal_topic": "Tangents and normals",
+   "bhokal_subtopic": "Pair of tangents from an external point",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s1-q10",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/circles/anchor_imgs/pyq-jm-2026-01-21-s1-q10.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-21-s1-q10"
+   }
+  },
+  {
+   "id": "C20",
+   "name": "Chord of contact and pole of a line",
+   "deciding_idea": "The chord of contact from P(x1,y1) is T = 0; conversely the tangents at the ends of a chord lx+my+n=0 meet at its pole, found by matching T = 0 with the line; CP is perpendicular to AB and CM*CP = r^2.",
+   "trap": "Using the tangent at P instead of the chord of contact; matching coefficients before scaling both equations.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Tangents and normals",
+   "subtopic": "Chord of contact and polar of a point",
+   "variants": [
+    "chord of contact from P: area of triangle PAB, ratio of areas PAB/CAB",
+    "chord of given length: tangents at its ends meet at P, distance of P from the chord",
+    "pole of a given line: tangents at the cut points meet there",
+    "hard: a tangent of one circle (or a line from an ellipse problem) cuts another circle; tangents at the cut points meet at its pole"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 2,
+    "2022": 3,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 2.908,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-27-s1-mat-20",
+    "pyq-jm-2021-08-31-s2-q88",
+    "jee-hostserver001-1l6rfz5ti",
+    "pyq-jm-2022-06-29-s1-mat-19",
+    "pyq-jm-2022-07-28-s2-mat-13",
+    "jee-hostserver001-1ldsuhn1h",
+    "pyq-jm-2023-04-13-s1-q15"
+   ],
+   "bhokal_topic": "Tangents and normals",
+   "bhokal_subtopic": "Chord of contact and polar of a point",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 6
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-1ldsuhn1h",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-07-28-s2-mat-13",
+    "hard": "jee-hostserver001-1ldsuhn1h"
+   }
+  },
+  {
+   "id": "C22",
+   "name": "Angle of intersection and orthogonal circles",
+   "deciding_idea": "At a common point the two radii and the line of centres form a triangle: cos T = (r1^2 + r2^2 - d^2)/(2 r1 r2); orthogonal means d^2 = r1^2 + r2^2, i.e. 2gg' + 2ff' = c + c'; the common chord is 2 r1 r2 sin T / d.",
+   "trap": "Sign or factor slip in 2gg' + 2ff' = c + c'; the angle between the radii and the angle between the circles are supplementary, check which is given.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Two circles",
+   "subtopic": "Orthogonal circles and angle of intersection",
+   "variants": [
+    "locus of the centre of a circle through a point and orthogonal to a fixed circle",
+    "orthogonal circles of given radii: common chord length",
+    "hard: angle between the radii at a common point given: find the distance of centres, then the common chord"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 2,
+   "years": {
+    "2004": 1,
+    "2005": 1,
+    "2019": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.866,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-k3MJZWxo319I8veN",
+    "jee-hostserver001-4lEUAEKUXUmcORcA",
+    "jee-hostserver001-ezwzoSZQrfXnvICEWi3rsa0w2w9jx5zq07t",
+    "jee-hostserver001-1lsg53zah"
+   ],
+   "bhokal_topic": "Two circles",
+   "bhokal_subtopic": "Orthogonal circles and angle of intersection",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ezwzoSZQrfXnvICEWi3rsa0w2w9jx5zq07t",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-ezwzoSZQrfXnvICEWi3rsa0w2w9jx5zq07t",
+    "hard": "jee-hostserver001-1lsg53zah"
+   }
+  },
+  {
+   "id": "C23",
+   "name": "Circle touching a given circle",
+   "deciding_idea": "External/internal tangency: d=r1+r2 or |r1-r2|; use it to find radius, centre or locus",
+   "trap": "Mixing internal (|r1 - r2|) and external (r1 + r2) touching; the contact point divides C1C2 internally in r1:r2 for external touching, externally for internal touching.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Two circles",
+   "subtopic": "Circles touching a given circle",
+   "variants": [
+    "touching externally at a given point: centre of the other circle along the line of centres",
+    "contact point divides the line of centres in r1:r2, find a parameter",
+    "unknown circle through given points touching a fixed circle: d = r1 +/- r2",
+    "locus of the centre of a circle touching one circle internally and another externally: sum of distances constant (ellipse)",
+    "hard: figure-based (square, circle touching two sides and another circle), then a tangent length"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2018": 1,
+    "2021": 2,
+    "2022": 1,
+    "2024": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.513,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0D5SbWICmfbrSiS6nhSKX",
+    "pyq-jm-2021-03-16-s1-q89",
+    "pyq-jm-2021-03-18-s2-q74",
+    "pyq-jm-2022-07-25-s2-mat-28",
+    "jee-hostserver001-luy9clii",
+    "jee-hostserver001-lv5grw3t",
+    "jee-hostserver001-m9e5j5yz"
+   ],
+   "bhokal_topic": "Two circles",
+   "bhokal_subtopic": "Circles touching a given circle",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-luy9clii",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9e5j5yz",
+    "hard": "jee-hostserver001-luy9clii"
+   }
+  },
+  {
+   "id": "C24",
+   "name": "Relative position of two circles and common tangents",
+   "deciding_idea": "Compare d with r1+r2 and |r1-r2| to count common tangents and decide intersect/touch",
+   "trap": "Off-by-one in tangent count",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Two circles",
+   "subtopic": "Relative position of two circles and number of common tangents",
+   "variants": [
+    "count common tangents (4, 3, 2, 1, 0) from d vs r1 + r2 and |r1 - r2|",
+    "two distinct intersection points: |r1 - r2| < d < r1 + r2 gives the range of r",
+    "least distance between points of two circles = d - r1 - r2",
+    "statement check about two given circles"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 3,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.385,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-17-s1-q75",
+    "pyq-jm-2021-03-17-s1-q86",
+    "pyq-jm-2021-03-18-s1-q75",
+    "pyq-jm-2023-04-15-s1-q13",
+    "jee-hostserver001-1lsg8yeao",
+    "jee2025-jee_main_2025_2201_s1_q16",
+    "pyq-jm-2026-01-22-s1-q10"
+   ],
+   "bhokal_topic": "Two circles",
+   "bhokal_subtopic": "Relative position of two circles and number of common tangents",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 4,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-22-s1-q10",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/circles/anchor_imgs/pyq-jm-2026-01-22-s1-q10.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lsg8yeao",
+    "medium": "pyq-jm-2026-01-22-s1-q10"
+   }
+  },
+  {
+   "id": "C25",
+   "name": "Common chord (radical axis) S1 - S2 = 0",
+   "deciding_idea": "The common chord of two intersecting circles is S1 - S2 = 0 (both written with x^2, y^2 coefficient 1); its length is 2*sqrt(r1^2 - d1^2) using either centre.",
+   "trap": "Subtracting before making the x^2, y^2 coefficients equal to 1.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Two circles",
+   "subtopic": "Common chord and radical axis",
+   "variants": [
+    "line of the common chord meets an axis: a distance",
+    "length of the common chord of two given circles",
+    "radical centre of three circles (syllabus, rare)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lv9s1zqi"
+   ],
+   "bhokal_topic": "Two circles",
+   "bhokal_subtopic": "Common chord and radical axis",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv9s1zqi",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv9s1zqi"
+   }
+  },
+  {
+   "id": "C26",
+   "name": "Locus leading to a circle",
+   "deciding_idea": "Take (x,y), apply the given condition (ratio of distances, sum of squares, tangent circle, moving segment), simplify to a circle",
+   "trap": "Not recognising Apollonius circle",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Family of circles, images and loci",
+   "subtopic": "Locus problems that lead to a circle",
+   "variants": [
+    "ratio of distances from two fixed points (Apollonius circle)",
+    "sum of squares of distances from fixed points",
+    "point dividing the segment from a fixed point to a moving point of a circle (midpoint or m:n): a scaled circle",
+    "hard: chord of fixed length moving on a circle (dividing point on a concentric circle), or centroid of a triangle whose vertices on the axes lie on a fixed-radius circle through O"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2009": 1,
+    "2021": 3,
+    "2023": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.28,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ExtzD08AoBipFNWA",
+    "jee-hostserver001-0m8EX9yisbE45d5O431klrmflld",
+    "jee-hostserver001-1ktbiovly",
+    "jee-hostserver001-9DizyxVsY5PYMF4DAQ1kluxkl2d",
+    "jee-hostserver001-1lgvq76au",
+    "jee-hostserver001-1lgxvzvzw",
+    "pyq-jm-2026-01-24-s1-q17"
+   ],
+   "bhokal_topic": "Family of circles, images and loci",
+   "bhokal_subtopic": "Locus problems that lead to a circle",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-1lgvq76au",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgvq76au",
+    "hard": "pyq-jm-2026-01-24-s1-q17"
+   }
+  },
+  {
+   "id": "C27",
+   "name": "Image (reflection) of a circle or point in a line",
+   "deciding_idea": "Reflect the centre; radius is unchanged",
+   "trap": "Reflecting equation instead of centre",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Family of circles, images and loci",
+   "subtopic": "Mirror image of a circle or point in a line",
+   "variants": [
+    "image of a point on a circle",
+    "image of circle in line then compare equations",
+    "family line through fixed point: locus of the image",
+    "hardest: reflect circle on a diameter of an intersecting circle"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2015": 1,
+    "2022": 1,
+    "2023": 2,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 4.159,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-53q58LReyCXabFV0",
+    "jee-hostserver001-1l6p3thnw",
+    "jee-hostserver001-1ldv1zshn",
+    "jee-hostserver001-1lh00nw5i",
+    "jee-hostserver001-lv3ve68b",
+    "jee-hostserver001-m6ulvp8z",
+    "jee2025-jee_main_2025_2401_s1_q14"
+   ],
+   "bhokal_topic": "Family of circles, images and loci",
+   "bhokal_subtopic": "Mirror image of a circle or point in a line",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-lv3ve68b",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv3ve68b",
+    "hard": "jee-hostserver001-m6ulvp8z"
+   }
+  },
+  {
+   "id": "C28",
+   "name": "Family of circles: S + kS' = 0, S + kL = 0, point-circle + k*tangent",
+   "deciding_idea": "Every circle through the common points of S = 0 and S' = 0 (or S = 0 and a line L = 0) is S + kS' = 0 (S + kL = 0); a circle touching line L at P is (x-x1)^2 + (y-y1)^2 + kL = 0; one extra condition fixes k.",
+   "trap": "For two conics k must make the x^2 and y^2 coefficients equal (and xy zero) before reading a circle; k = -1 gives the common chord, not a circle.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Family of circles, images and loci",
+   "subtopic": "Family of circles through intersections: S + λS' = 0 and S + λL = 0",
+   "variants": [
+    "through the common points of two circles, with centre on a line or through a point",
+    "circle touching a line at a given point (point-circle + kL) cutting another circle at the ends of its diameter",
+    "hard: the common points of two ellipses lie on a circle: choose k so S + kS' is a circle, read centre and radius",
+    "smallest circle through the common points of a circle and a line: centre on the line"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-04-s2-q65",
+    "jee-hostserver001-1ktd2kuim",
+    "pyq-jm-2026-01-23-s2-q10"
+   ],
+   "bhokal_topic": "Family of circles, images and loci",
+   "bhokal_subtopic": "Family of circles through intersections: S + λS' = 0 and S + λL = 0",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: through the common points of two circles, with centre on a line or through a point; circle touching a line at a given point (point-circle + kL) cutting another circle at the ends of its diameter; hard: the common points of two ellipses lie on a circle: choose k so S + kS' is a circle, read centre and radius; smallest circle through the common points of a circle and a line: centre on the line",
+   "anchor": "pyq-jm-2026-01-23-s2-q10",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/circles/anchor_imgs/pyq-jm-2026-01-23-s2-q10.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2020-09-04-s2-q65",
+    "hard": "pyq-jm-2026-01-23-s2-q10"
+   }
+  },
+  {
+   "id": "C29",
+   "name": "Chord with a given midpoint (T = S1); shortest chord through a point",
+   "deciding_idea": "The chord bisected at M is T = S1 (perpendicular to CM) with half-length sqrt(r^2 - CM^2); among chords through an inside point M the shortest (farthest from the centre) is the one bisected at M, the longest is the diameter.",
+   "trap": "Taking the chord along CM (that is the diameter, the longest); not checking that M is inside the circle.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Chords, intercepts and circle theorems",
+   "subtopic": "Chord with a given midpoint: equation T = S1",
+   "variants": [
+    "length of the chord whose midpoint is given: 2*sqrt(r^2 - CM^2)",
+    "equation of the chord bisected at a given point (T = S1)",
+    "hard: shortest chord / chord farthest from the centre through a point, of a circle that must first be built (circle on a chord as diameter)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2025 (Q104: chord with mid-point (1, 2)), 2026 (Q123)",
+   "question_ids": [
+    "jee-hostserver001-m6qhovza",
+    "pyq-jm-2026-01-28-s1-q02"
+   ],
+   "bhokal_topic": "Equation of a circle",
+   "bhokal_subtopic": "Circle through given points: circumcircle and centre on a line",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6qhovza",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6qhovza",
+    "hard": "pyq-jm-2026-01-28-s1-q02"
+   }
+  },
+  {
+   "id": "C30",
+   "name": "Common tangents of two circles: length, meeting point, tangent at contact",
+   "deciding_idea": "Direct common tangent length = sqrt(d^2 - (r1 - r2)^2), transverse = sqrt(d^2 - (r1 + r2)^2); direct tangents meet at the point dividing C1C2 externally in r1:r2, transverse ones internally; for touching circles the common tangent at the contact point is S1 - S2 = 0.",
+   "trap": "Swapping the two length formulas (direct uses r1 - r2); internal vs external division for the meeting point.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Two circles",
+   "subtopic": "Common tangents: length and point of intersection",
+   "variants": [
+    "circles touching: common tangent S1 - S2 = 0 passes through which point",
+    "length of a direct or transverse common tangent",
+    "point where the common tangents meet, then the tangent's equation (distance = r)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2019 (April): common tangent to x^2+y^2=4 and x^2+y^2+6x+8y-24=0 passes through which point; length/meeting point of common tangents is a standard idea (no Bhokal question)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "C31",
+   "name": "Tangency condition and tangent of a given slope (point of contact)",
+   "deciding_idea": "A line touches the circle exactly when the centre-to-line distance equals r (y = mx + c touches x^2 + y^2 = a^2 iff c^2 = a^2(1 + m^2)); the point of contact is the foot of the perpendicular from the centre.",
+   "trap": "Giving only one of the two tangents y = mx +/- a*sqrt(1 + m^2); taking a wrong point of the line as the contact point instead of the foot of the perpendicular.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Tangents and normals",
+   "subtopic": "Condition of tangency and tangent of a given slope",
+   "variants": [
+    "tangents of a given slope, or parallel/perpendicular to a given line",
+    "a line through two points meets the circle at only one point: find the contact point",
+    "hard: one line touches a circle and an ellipse: contact points, then a length or area"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2024 (Q090), 2025 (Q108); named in the NTA syllabus (condition for y = mx + c to be a tangent, point of tangency)",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lsf0k4jf",
+    "jee-hostserver001-m9ghxm2m"
+   ],
+   "bhokal_topic": "Point, line and circle",
+   "bhokal_subtopic": "Position of a line with respect to a circle",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9ghxm2m",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-m9ghxm2m"
+   }
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 114,
+  "real_mix": {
+   "easy": 5,
+   "medium": 43,
+   "hard": 52
+  },
+  "real_pic_share": 1,
+  "anchor_mix": {
+   "easy": 3,
+   "medium": 43,
+   "hard": 53
+  },
+  "n_anchors": 30,
+  "types_in_scope": 31,
+  "types_test_count_2": 12,
+  "questions_if_all_asked": 43,
+  "types_picture_yes": 0,
+  "types_picture_depends": 1
+ }
+}

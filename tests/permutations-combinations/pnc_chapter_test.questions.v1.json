@@ -1,0 +1,1528 @@
+{
+ "schema": "aftertest.questions.v1",
+ "title": "JEE Main Chapter Test: Permutations and Combinations",
+ "class": "11",
+ "subject": "Mathematics",
+ "chapter": "Permutations and Combinations",
+ "exam_target": "jee_main",
+ "marks": {
+  "correct": 4,
+  "wrong": -1,
+  "blank": 0
+ },
+ "duration_minutes": 180,
+ "author": {
+  "kind": "claude",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-17"
+ },
+ "rights": "owned",
+ "questions": [
+  {
+   "id": "pnc-ct-01",
+   "type": "mcq",
+   "type_id": "PC01",
+   "level": 2,
+   "level_reason": "Tests: multiply over stages, add over exclusive lengths.",
+   "question_text": "A lock code is a string of either $4$ or $5$ digits, each digit taken from $1, 2, \\ldots, 9$, in which no two consecutive digits are equal (a digit may appear again later). The number of possible lock codes is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$18144$"
+    },
+    {
+     "label": "B",
+     "text": "$36864$"
+    },
+    {
+     "label": "C",
+     "text": "$41472$"
+    },
+    {
+     "label": "D",
+     "text": "$65610$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Length 4: first digit 9 ways, each next digit 8 ways (anything except the previous one): $9\\cdot 8^3=4608$.",
+    "Length 5: $9\\cdot 8^4=36864$.",
+    "The lengths are exclusive cases, so add: $4608+36864=41472$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-02",
+   "type": "mcq",
+   "type_id": "PC03",
+   "level": 3,
+   "level_reason": "Tests: leading digit fixed by the range, rest by nPr; two lengths, each with its own end of the range.",
+   "question_text": "Using the digits $0, 2, 3, 5, 6, 8$ without repetition, the number of integers strictly greater than $3000$ and strictly less than $60000$ that can be formed is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$240$"
+    },
+    {
+     "label": "B",
+     "text": "$360$"
+    },
+    {
+     "label": "C",
+     "text": "$600$"
+    },
+    {
+     "label": "D",
+     "text": "$720$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "4-digit numbers above 3000: first digit from $\\{3,5,6,8\\}$ (4 ways), the other three places ${}^5P_3=60$: $240$. (3000 itself needs two 0s, so no number equals 3000.)",
+    "5-digit numbers below 60000: first digit from $\\{2,3,5\\}$: $3\\cdot{}^5P_4=360$.",
+    "Total $240+360=600$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-03",
+   "type": "mcq",
+   "type_id": "PC04",
+   "level": 3,
+   "level_reason": "Tests: 0 can end the number but cannot lead: split \"ends in 0\" from \"ends in 2, 4, 6\".",
+   "question_text": "The number of four-digit even numbers with all digits different that can be formed from the digits $0, 1, 2, 3, 4, 5, 6$ is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$120$"
+    },
+    {
+     "label": "B",
+     "text": "$300$"
+    },
+    {
+     "label": "C",
+     "text": "$400$"
+    },
+    {
+     "label": "D",
+     "text": "$420$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Last digit 0: the other three places ${}^6P_3=120$.",
+    "Last digit 2, 4 or 6: first digit from the 5 left that are not 0: 5 ways, then $5\\cdot4$ for the middle: $3\\cdot100=300$.",
+    "Total $420$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-04",
+   "type": "mcq",
+   "type_id": "PC06a",
+   "level": 3,
+   "level_reason": "Tests: divisible by 25: the last two digits are 00, 25, 50 or 75; 0 cannot lead in the 25 and 75 cases.",
+   "question_text": "The number of four-digit numbers with all digits different, formed from the digits $0, 1, 2, 5, 7, 8$, that are divisible by $25$ is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$18$"
+    },
+    {
+     "label": "B",
+     "text": "$30$"
+    },
+    {
+     "label": "C",
+     "text": "$36$"
+    },
+    {
+     "label": "D",
+     "text": "$108$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "Possible endings: 25, 50, 75 (00 needs two 0s).",
+    "Ending 50: first two digits from $\\{1,2,7,8\\}$: ${}^4P_2=12$.",
+    "Ending 25: left $\\{0,1,7,8\\}$, first digit not 0: $3\\cdot3=9$; ending 75: likewise 9.",
+    "Total 30."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-05",
+   "type": "mcq",
+   "type_id": "PC07",
+   "level": 3,
+   "level_reason": "Tests: each digit appears equally often per place; 0 cannot lead: count the leading place separately.",
+   "question_text": "The sum of all four-digit numbers that can be formed by using each of the digits $0, 2, 4, 6$ exactly once is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$53328$"
+    },
+    {
+     "label": "B",
+     "text": "$77328$"
+    },
+    {
+     "label": "C",
+     "text": "$79992$"
+    },
+    {
+     "label": "D",
+     "text": "$82656$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "There are $3\\cdot 3!=18$ numbers.",
+    "Thousands place: each of 2, 4, 6 appears $3!=6$ times: $12\\cdot6\\cdot1000=72000$.",
+    "Each lower place: 0 appears 6 times, each of 2, 4, 6 appears $(18-6)/3=4$ times: $12\\cdot4\\cdot111=5328$.",
+    "Sum $=77328$. (Check: all 24 strings give $12\\cdot6\\cdot1111=79992$; strings starting with 0 give $12\\cdot2\\cdot111=2664$; $79992-2664=77328$.)"
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-06",
+   "type": "mcq",
+   "type_id": "PC11",
+   "level": 3,
+   "level_reason": "Tests: choose the repeated digit and the three others, arrange with $5!/2!$; remove the numbers starting with 0 (exactly one tenth by symmetry).",
+   "question_text": "The number of five-digit numbers in which exactly one digit occurs twice and the remaining three digits are different from it and from each other is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$45360$"
+    },
+    {
+     "label": "B",
+     "text": "$50400$"
+    },
+    {
+     "label": "C",
+     "text": "$90720$"
+    },
+    {
+     "label": "D",
+     "text": "$100800$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "Strings of length 5 (0 allowed in front): repeated digit 10 ways, the other three ${}^9C_3=84$, arrangements $\\frac{5!}{2!}=60$: $50400$.",
+    "The digits play symmetric roles, so exactly $\\frac{1}{10}$ of these strings start with 0.",
+    "Answer $\\frac{9}{10}\\cdot 50400=45360$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-07",
+   "type": "mcq",
+   "type_id": "PC12",
+   "level": 3,
+   "level_reason": "Tests: for any first four digits, the last digit completes the residue mod 3 in exactly 3 ways.",
+   "question_text": "The number of five-digit numbers, none of whose digits is $0$, whose sum of digits is divisible by $3$ is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$6561$"
+    },
+    {
+     "label": "B",
+     "text": "$19683$"
+    },
+    {
+     "label": "C",
+     "text": "$30000$"
+    },
+    {
+     "label": "D",
+     "text": "$59049$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "Choose the first four digits freely from $1$ to $9$: $9^4$ ways.",
+    "The digits $1$ to $9$ contain exactly three of each residue mod 3, so whatever the first four digits, exactly 3 choices of the last digit make the sum a multiple of",
+    "3. Answer $9^4\\cdot3=19683$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-08",
+   "type": "mcq",
+   "type_id": "PCM5",
+   "level": 3,
+   "level_reason": "Tests: with repetition every fixed prefix leaves $5^{k}$ numbers.",
+   "question_text": "All four-digit numbers whose digits are taken from $\\{1, 3, 5, 7, 9\\}$ (repetition allowed) are written in increasing order. The serial number of $7351$ in this list is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$215$"
+    },
+    {
+     "label": "B",
+     "text": "$410$"
+    },
+    {
+     "label": "C",
+     "text": "$411$"
+    },
+    {
+     "label": "D",
+     "text": "$416$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Numbers before 7351: 1. first digit 1, 3 or 5: $3\\cdot5^3=375$. 2. 7 then second digit 1: $5^2=25$. 3. 73 then third digit 1 or 3: $2\\cdot5=10$. 4. 735 then fourth digit below 1: 0. 5. $375+25+10=410$ numbers come before, so the serial number is 411."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-09",
+   "type": "mcq",
+   "type_id": "PC13",
+   "level": 3,
+   "level_reason": "Tests: strictly increasing digits: choosing the set fixes the number; the last digit is the largest chosen digit, so it must be even.",
+   "question_text": "The number of six-digit even numbers whose digits are strictly increasing from left to right is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$21$"
+    },
+    {
+     "label": "B",
+     "text": "$22$"
+    },
+    {
+     "label": "C",
+     "text": "$84$"
+    },
+    {
+     "label": "D",
+     "text": "$210$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "0 cannot appear (it would have to be the first digit), so the digits form a 6-element subset of $\\{1,\\ldots,9\\}$, and each subset gives exactly one number.",
+    "The last digit is the largest element; it must be even: 6 or 8 (it is at least 6).",
+    "Largest 6: the other five from $\\{1,\\ldots,5\\}$: ${}^5C_5=1$; largest 8: ${}^7C_5=21$. Total 22."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-10",
+   "type": "mcq",
+   "type_id": "PC10",
+   "level": 4,
+   "level_reason": "Tests: list the digit-count patterns that give the sum; each of 1, 2, 3 at least once, then $n!/(a!b!c!)$.",
+   "question_text": "The number of seven-digit numbers formed by using only the digits $1, 2, 3$, each of them at least once, whose sum of digits is $12$, is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$105$"
+    },
+    {
+     "label": "B",
+     "text": "$140$"
+    },
+    {
+     "label": "C",
+     "text": "$245$"
+    },
+    {
+     "label": "D",
+     "text": "$266$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Let 1, 2, 3 occur $p, q, r$ times: $p+q+r=7$, $p+2q+3r=12$, so $q+2r=5$.",
+    "With $q, r\\ge1$: $(q,r)=(1,2), p=4$ or $(3,1), p=3$. ($r=0$ is not allowed.)",
+    "Arrangements: $\\frac{7!}{4!\\,1!\\,2!}=105$ and $\\frac{7!}{3!\\,3!\\,1!}=140$. Total $245$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-11",
+   "type": "mcq",
+   "type_id": "PC14",
+   "level": 2,
+   "level_reason": "Tests: fill the restricted places first, arrange the rest with repeats divided out.",
+   "question_text": "The number of arrangements of all the letters of the word BANANAS in which the three A's occupy only odd-numbered places is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$48$"
+    },
+    {
+     "label": "B",
+     "text": "$96$"
+    },
+    {
+     "label": "C",
+     "text": "$288$"
+    },
+    {
+     "label": "D",
+     "text": "$420$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "The odd places are 1, 3, 5, 7 (four places). Choose 3 of them for the identical A's: ${}^4C_3=4$.",
+    "The other four places get B, N, N, S: $\\frac{4!}{2!}=12$.",
+    "Total $4\\cdot12=48$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-12",
+   "type": "mcq",
+   "type_id": "PC15",
+   "level": 2,
+   "level_reason": "Tests: glue the vowels into one unit; arrange units and the inside, dividing repeats in each.",
+   "question_text": "The number of arrangements of all the letters of the word PARALLEL in which all the vowels are together is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$120$"
+    },
+    {
+     "label": "B",
+     "text": "$180$"
+    },
+    {
+     "label": "C",
+     "text": "$360$"
+    },
+    {
+     "label": "D",
+     "text": "$720$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Vowels A, A, E form one block: inside $\\frac{3!}{2!}=3$ orders.",
+    "Units: block, P, R, L, L, L: $\\frac{6!}{3!}=120$.",
+    "Total $120\\cdot3=360$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-13",
+   "type": "mcq",
+   "type_id": "PC16",
+   "level": 4,
+   "level_reason": "Tests: \"not all together\" = total minus \"all together\" (not the gap method); divide by the repeats in both counts.",
+   "question_text": "The number of arrangements of all the letters of the word COOKBOOK in which the four O's are not all together is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$60$"
+    },
+    {
+     "label": "B",
+     "text": "$720$"
+    },
+    {
+     "label": "C",
+     "text": "$780$"
+    },
+    {
+     "label": "D",
+     "text": "$840$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Total: $\\frac{8!}{4!\\,2!}=840$.",
+    "All four O's together: one block with C, K, K, B: $\\frac{5!}{2!}=60$.",
+    "Answer $840-60=780$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-14",
+   "type": "mcq",
+   "type_id": "PC24",
+   "level": 4,
+   "level_reason": "Tests: select the letters first with C; then arrange with the position rule: ends ordered, middle free.",
+   "question_text": "Five-letter words with all letters different are formed by choosing $3$ consonants from $B, C, D, F, G$ and $2$ vowels from $A, E, I, O$. The number of such words that begin and end with a consonant is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$360$"
+    },
+    {
+     "label": "B",
+     "text": "$1080$"
+    },
+    {
+     "label": "C",
+     "text": "$2160$"
+    },
+    {
+     "label": "D",
+     "text": "$7200$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Choose letters: ${}^5C_3\\cdot{}^4C_2=10\\cdot6=60$.",
+    "The two ends get 2 of the 3 chosen consonants in order: $3\\cdot2=6$.",
+    "The middle three letters (one consonant, two vowels) in any order: $3!=6$.",
+    "Total $60\\cdot36=2160$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-15",
+   "type": "mcq",
+   "type_id": "PC18",
+   "level": 4,
+   "level_reason": "Tests: round table: $(n-1)!$ with a glued pair; not together = total minus together (both inside the circle count).",
+   "question_text": "Eight persons, among them $A, B, C, D$, sit around a round table. The number of arrangements in which $C$ and $D$ sit next to each other but $A$ and $B$ do not is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$960$"
+    },
+    {
+     "label": "B",
+     "text": "$1200$"
+    },
+    {
+     "label": "C",
+     "text": "$1440$"
+    },
+    {
+     "label": "D",
+     "text": "$7200$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "Glue $C, D$: 7 units round a table: $6!\\cdot2=1440$.",
+    "Of these, $A, B$ also together: 6 units: $5!\\cdot2\\cdot2=480$.",
+    "Answer $1440-480=960$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-16",
+   "type": "mcq",
+   "type_id": "PCM11",
+   "level": 2,
+   "level_reason": "Tests: necklace: $(n-1)!/2$, a flip gives the same necklace; glue the two beads.",
+   "question_text": "Eight different beads are strung on a necklace. The number of necklaces in which two particular beads are next to each other is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$720$"
+    },
+    {
+     "label": "B",
+     "text": "$1440$"
+    },
+    {
+     "label": "C",
+     "text": "$2520$"
+    },
+    {
+     "label": "D",
+     "text": "$5040$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "Glue the two beads: 7 units on a necklace: $\\frac{(7-1)!}{2}=360$.",
+    "The two beads in either order: $\\times2$.",
+    "Answer $720$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-17",
+   "type": "mcq",
+   "type_id": "PC19",
+   "level": 3,
+   "level_reason": "Tests: count words starting with each smaller unused letter, place by place, then add 1.",
+   "question_text": "All the words (with or without meaning) formed by using all the letters of the word PLANET are arranged as in a dictionary. The serial number of the word NEPTAL is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$400$"
+    },
+    {
+     "label": "B",
+     "text": "$401$"
+    },
+    {
+     "label": "C",
+     "text": "$407$"
+    },
+    {
+     "label": "D",
+     "text": "$421$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "Letters in order: A, E, L, N, P, T. 1. First letter N: smaller A, E, L: $3\\cdot5!=360$. 2. Second E (left A, E, L, P, T): smaller A: $1\\cdot4!=24$. 3. Third P (left A, L, P, T): smaller A, L: $2\\cdot3!=12$. 4. Fourth T (left A, L, T): smaller A, L: $2\\cdot2!=4$. 5. Then A, L: 0. 6. Words before NEPTAL: $400$; serial number $401$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-18",
+   "type": "mcq",
+   "type_id": "PC21",
+   "level": 4,
+   "level_reason": "Tests: split by repetition pattern: all different / one pair / two pairs / three alike / four alike.",
+   "question_text": "The number of four-letter words (with or without meaning) that can be formed from the letters of the word ASSESSMENT is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$606$"
+    },
+    {
+     "label": "B",
+     "text": "$607$"
+    },
+    {
+     "label": "C",
+     "text": "$626$"
+    },
+    {
+     "label": "D",
+     "text": "$627$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Letters: S (4), E (2), A, M, N, T: 6 different letters. 1. All different: ${}^6P_4=360$. 2. One pair (S or E) + 2 others from the remaining 5: $2\\cdot{}^5C_2\\cdot\\frac{4!}{2!}=240$. 3. Two pairs S, S, E, E: $\\frac{4!}{2!2!}=6$. 4. Three S + one other (5 choices): $5\\cdot4=20$. 5. SSSS: 1. Total $627$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-19",
+   "type": "mcq",
+   "type_id": "PCM1",
+   "level": 3,
+   "level_reason": "Tests: identical kind with p objects gives p+1 choices; distinct ones 2 each.",
+   "question_text": "A basket has $4$ identical mangoes, $3$ identical apples and $5$ different oranges. The number of ways of choosing some fruits from the basket so that at least one mango is chosen is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$96$"
+    },
+    {
+     "label": "B",
+     "text": "$384$"
+    },
+    {
+     "label": "C",
+     "text": "$511$"
+    },
+    {
+     "label": "D",
+     "text": "$512$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Mangoes: 1, 2, 3 or 4 of them: 4 ways.",
+    "Apples: 0 to 3: 4 ways.",
+    "Oranges (different): each in or out: $2^5=32$.",
+    "Total $4\\cdot4\\cdot32=512$ (at least one mango already makes the selection non-empty)."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-20",
+   "type": "mcq",
+   "type_id": "PC22",
+   "level": 4,
+   "level_reason": "Tests: \"at least\" conditions: list every exact composition and add.",
+   "question_text": "A team of $6$ is to be chosen from $5$ seniors, $6$ juniors and $3$ freshers (all different persons) so that it has at least $2$ seniors and at least $2$ juniors. The number of such teams is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$1500$"
+    },
+    {
+     "label": "B",
+     "text": "$1850$"
+    },
+    {
+     "label": "C",
+     "text": "$1925$"
+    },
+    {
+     "label": "D",
+     "text": "$6750$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Compositions (seniors, juniors, freshers): $(2,2,2)$: $10\\cdot15\\cdot3=450$; $(2,3,1)$: $10\\cdot20\\cdot3=600$; $(2,4,0)$: $10\\cdot15=150$; $(3,2,1)$: $10\\cdot15\\cdot3=450$; $(3,3,0)$: $10\\cdot20=200$; $(4,2,0)$: $5\\cdot15=75$. Total $1925$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-21",
+   "type": "mcq",
+   "type_id": "PC23",
+   "level": 3,
+   "level_reason": "Tests: one person excluded: shrink the pool; \"at least one of A, B\": complement of \"neither\".",
+   "question_text": "A team of $5$ is to be chosen from $12$ players, among them $A$, $B$ and $C$. The team must contain at least one of $A$ and $B$, and $C$ must not be in it. The number of such teams is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$336$"
+    },
+    {
+     "label": "B",
+     "text": "$420$"
+    },
+    {
+     "label": "C",
+     "text": "$462$"
+    },
+    {
+     "label": "D",
+     "text": "$792$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "Leave $C$ out: 11 players, ${}^{11}C_5=462$ teams.",
+    "Teams with neither $A$ nor $B$: ${}^9C_5=126$.",
+    "Answer $462-126=336$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-22",
+   "type": "mcq",
+   "type_id": "PCM7",
+   "level": 3,
+   "level_reason": "Tests: no two consecutive: put the gaps in first, ${}^{n-r+1}C_r$.",
+   "question_text": "The number of ways of choosing $4$ numbers from $1, 2, 3, \\ldots, 14$ so that no two of the chosen numbers are consecutive integers is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$143$"
+    },
+    {
+     "label": "B",
+     "text": "$210$"
+    },
+    {
+     "label": "C",
+     "text": "$330$"
+    },
+    {
+     "label": "D",
+     "text": "$495$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Write the chosen numbers $a<b<c<d$ with gaps of at least 2; put $b'=b-1, c'=c-2, d'=d-3$.",
+    "Then $a<b'<c'<d'$ is any 4-subset of $\\{1,\\ldots,11\\}$.",
+    "Answer ${}^{11}C_4=330$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-23",
+   "type": "mcq",
+   "type_id": "PC02",
+   "level": 3,
+   "level_reason": "Tests: a sum condition on entries becomes cases of entry patterns, each a multiset placement.",
+   "question_text": "The number of $3\\times3$ matrices with every entry from $\\{0,1,2\\}$ and the sum of all entries equal to $4$ is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$162$"
+    },
+    {
+     "label": "B",
+     "text": "$378$"
+    },
+    {
+     "label": "C",
+     "text": "$414$"
+    },
+    {
+     "label": "D",
+     "text": "$666$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Non-zero entries can be: 1. four 1's: ${}^9C_4=126$; 2. one 2 and two 1's: $9\\cdot{}^8C_2=252$; 3. two 2's: ${}^9C_2=36$. Total $414$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-24",
+   "type": "mcq",
+   "type_id": "PC25",
+   "level": 3,
+   "level_reason": "Tests: $C(n,3)$ minus $C(k,3)$ for every line; each vertex lies on two lines.",
+   "question_text": "On the sides of a square $ABCD$ the following points are marked: the four vertices, and $2, 3, 4, 5$ further points in the interiors of $AB, BC, CD, DA$ respectively. The number of triangles whose vertices are three of these $18$ points is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$349$"
+    },
+    {
+     "label": "B",
+     "text": "$747$"
+    },
+    {
+     "label": "C",
+     "text": "$801$"
+    },
+    {
+     "label": "D",
+     "text": "$816$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "All triples: ${}^{18}C_3=816$.",
+    "Collinear points per side, vertices included: $AB$: 4, $BC$: 5, $CD$: 6, $DA$: 7.",
+    "Remove ${}^4C_3+{}^5C_3+{}^6C_3+{}^7C_3=4+10+20+35=69$.",
+    "Answer $747$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-25",
+   "type": "mcq",
+   "type_id": "PCM8",
+   "level": 3,
+   "level_reason": "Tests: start from ${}^{n}C_2$; parallel pairs give no point; a concurrent bunch gives one point.",
+   "question_text": "Fifteen lines are drawn in a plane. Five of them are parallel to one another, four others pass through one common point $P$, and apart from this no two lines are parallel and no three lines pass through one point. The number of points of intersection of these lines is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$90$"
+    },
+    {
+     "label": "B",
+     "text": "$95$"
+    },
+    {
+     "label": "C",
+     "text": "$100$"
+    },
+    {
+     "label": "D",
+     "text": "$105$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "If no two were parallel and no three concurrent: ${}^{15}C_2=105$.",
+    "The 5 parallel lines lose ${}^5C_2=10$ points.",
+    "The 4 concurrent lines give 1 point instead of ${}^4C_2=6$: lose 5.",
+    "$105-10-5=90$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-26",
+   "type": "mcq",
+   "type_id": "PCM10",
+   "level": 3,
+   "level_reason": "Tests: a rectangle = 2 vertical lines and 2 horizontal lines; squares of side $k$ on an $m\\times n$ board: $(m-k+1)(n-k+1)$.",
+   "question_text": "A board is divided into $5 \\times 7$ unit squares by its grid lines ($5$ rows and $7$ columns). The number of rectangles formed by the grid lines that are not squares is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$85$"
+    },
+    {
+     "label": "B",
+     "text": "$125$"
+    },
+    {
+     "label": "C",
+     "text": "$210$"
+    },
+    {
+     "label": "D",
+     "text": "$335$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Rectangles: 6 horizontal and 8 vertical lines: ${}^6C_2\\cdot{}^8C_2=15\\cdot28=420$.",
+    "Squares: $5\\cdot7+4\\cdot6+3\\cdot5+2\\cdot4+1\\cdot3=85$.",
+    "Answer $420-85=335$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-27",
+   "type": "mcq",
+   "type_id": "PC26",
+   "level": 3,
+   "level_reason": "Tests: diagonals $n(n-3)/2$ give $n$; triangles with no polygon side: $n(n-4)(n-5)/6$.",
+   "question_text": "A convex polygon has $44$ diagonals. The number of triangles whose vertices are vertices of this polygon and none of whose sides is a side of the polygon is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$66$"
+    },
+    {
+     "label": "B",
+     "text": "$77$"
+    },
+    {
+     "label": "C",
+     "text": "$88$"
+    },
+    {
+     "label": "D",
+     "text": "$165$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "$\\frac{n(n-3)}{2}=44\\Rightarrow n=11$.",
+    "All triangles ${}^{11}C_3=165$.",
+    "Exactly one side common: $n(n-4)=77$; two sides common: $n=11$.",
+    "Answer $165-77-11=77$ $\\big(=\\frac{11\\cdot7\\cdot6}{6}\\big)$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-28",
+   "type": "mcq",
+   "type_id": "PC28a",
+   "level": 3,
+   "level_reason": "Tests: ratio of neighbouring $^nC_r$: $\\frac{n-r+1}{r}$; Pascal: $^nC_r+{}^nC_{r+1}={}^{n+1}C_{r+1}$.",
+   "question_text": "If ${}^{n}C_{r-1} : {}^{n}C_{r} : {}^{n}C_{r+1} = 1 : 3 : 6$, then ${}^{n}C_{r} + {}^{n}C_{r+1}$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$220$"
+    },
+    {
+     "label": "B",
+     "text": "$330$"
+    },
+    {
+     "label": "C",
+     "text": "$495$"
+    },
+    {
+     "label": "D",
+     "text": "$715$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "$\\frac{{}^nC_r}{{}^nC_{r-1}}=\\frac{n-r+1}{r}=3\\Rightarrow n+1=4r$.",
+    "$\\frac{{}^nC_{r+1}}{{}^nC_r}=\\frac{n-r}{r+1}=2\\Rightarrow n=3r+2$.",
+    "So $r=3, n=11$ (check: $55:165:330=1:3:6$).",
+    "${}^{11}C_3+{}^{11}C_4={}^{12}C_4=495$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-29",
+   "type": "mcq",
+   "type_id": "PC28b",
+   "level": 3,
+   "level_reason": "Tests: hockey stick: $\\sum_{k=4}^{17}{}^kC_4={}^{18}C_5$; greatest ${}^{18}C_r$ at $r=9$.",
+   "question_text": "If ${}^{4}C_{4} + {}^{5}C_{4} + {}^{6}C_{4} + \\cdots + {}^{17}C_{4} = {}^{m}C_{5}$, then the greatest value of ${}^{m}C_{r}$, $0 \\le r \\le m$, is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$8568$"
+    },
+    {
+     "label": "B",
+     "text": "$24310$"
+    },
+    {
+     "label": "C",
+     "text": "$43758$"
+    },
+    {
+     "label": "D",
+     "text": "$48620$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Repeated Pascal (${}^4C_4={}^5C_5$, then ${}^5C_5+{}^5C_4={}^6C_5$, ...): the sum is ${}^{18}C_5$, so $m=18$.",
+    "$m$ even: the greatest is ${}^{18}C_9=48620$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-30",
+   "type": "mcq",
+   "type_id": "PC28c",
+   "level": 4,
+   "level_reason": "Tests: telescoping: $(r^2+1)\\,r!=r\\,(r+1)!-(r-1)\\,r!$.",
+   "question_text": "The value of $\\displaystyle\\sum_{r=1}^{15} (r^{2}+1)\\cdot r!$ is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$14\\cdot 15!$"
+    },
+    {
+     "label": "B",
+     "text": "$16!-1$"
+    },
+    {
+     "label": "C",
+     "text": "$15\\cdot 16!-1$"
+    },
+    {
+     "label": "D",
+     "text": "$15\\cdot 16!$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "$r(r+1)!-(r-1)r!=r!\\,[r(r+1)-(r-1)]=(r^2+1)\\,r!$.",
+    "Summing from $r=1$ to $15$ the terms cancel: $15\\cdot16!-0\\cdot1!=15\\cdot16!$. (Check $n=2$: $2+10=12=2\\cdot3!$.)"
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-31",
+   "type": "mcq",
+   "type_id": "PC32",
+   "level": 4,
+   "level_reason": "Tests: list the size patterns allowed by the caps; equal group sizes: no extra $3!$ for the pattern (3,3,3); unequal (4,3,2): times $3!$ for the hostels.",
+   "question_text": "Nine students are to be sent to three different hostels $H_1, H_2, H_3$ so that each hostel gets at least $2$ and at most $4$ of them. The number of ways of doing this is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$2940$"
+    },
+    {
+     "label": "B",
+     "text": "$7840$"
+    },
+    {
+     "label": "C",
+     "text": "$9240$"
+    },
+    {
+     "label": "D",
+     "text": "$17640$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Allowed sizes: $\\{4,3,2\\}$ and $\\{3,3,3\\}$.",
+    "$\\{4,3,2\\}$: $\\frac{9!}{4!3!2!}=1260$ ways to form the groups with sizes given to $H_1,H_2,H_3$ in a fixed order, times $3!$ orders of the sizes: $7560$.",
+    "$\\{3,3,3\\}$: $\\frac{9!}{(3!)^3}=1680$ (hostels named, no further factor).",
+    "Total $9240$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-32",
+   "type": "mcq",
+   "type_id": "PC34",
+   "level": 3,
+   "level_reason": "Tests: identical objects into identical boxes = partitions of the number.",
+   "question_text": "The number of ways of putting $10$ identical balls into $4$ identical boxes so that every box gets at least $1$ and at most $4$ balls is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$5$"
+    },
+    {
+     "label": "B",
+     "text": "$9$"
+    },
+    {
+     "label": "C",
+     "text": "$44$"
+    },
+    {
+     "label": "D",
+     "text": "$84$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "Partitions of 10 into exactly 4 parts, each at most 4: $4+4+1+1,\\ 4+3+2+1,\\ 4+2+2+2,\\ 3+3+3+1,\\ 3+3+2+2$. Answer 5."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-33",
+   "type": "mcq",
+   "type_id": "PC35",
+   "level": 3,
+   "level_reason": "Tests: choose the correct ones, derange the rest.",
+   "question_text": "Six letters are put at random into six envelopes addressed to them, one letter in each envelope. The number of ways in which exactly two letters go into their correct envelopes is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$135$"
+    },
+    {
+     "label": "B",
+     "text": "$265$"
+    },
+    {
+     "label": "C",
+     "text": "$345$"
+    },
+    {
+     "label": "D",
+     "text": "$360$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "Choose the two correct letters: ${}^6C_2=15$.",
+    "The other four must all be wrong: $D_4=4!\\left(1-1+\\frac12-\\frac16+\\frac1{24}\\right)=9$.",
+    "Answer $15\\cdot9=135$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-34",
+   "type": "mcq",
+   "type_id": "PC39",
+   "level": 4,
+   "level_reason": "Tests: ordered factorisation: share each prime's exponent among $a,b,c$ by stars and bars; a perfect square: only even exponents for $a$.",
+   "question_text": "The number of ordered triples $(a, b, c)$ of positive integers with $abc = 2160$ in which $a$ is a perfect square is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$108$"
+    },
+    {
+     "label": "B",
+     "text": "$162$"
+    },
+    {
+     "label": "C",
+     "text": "$180$"
+    },
+    {
+     "label": "D",
+     "text": "$450$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "$2160=2^4\\cdot3^3\\cdot5$. 1. Prime 2: $a$ gets 0, 2 or 4, then $b, c$ share the rest: $5+3+1=9$. 2. Prime 3: $a$ gets 0 or 2: $4+2=6$. 3. Prime 5: $a$ gets 0: $2$. 4. Answer $9\\cdot6\\cdot2=108$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-35",
+   "type": "mcq",
+   "type_id": "PC40",
+   "level": 3,
+   "level_reason": "Tests: Legendre: sum of $[n/p^k]$; composite base: the scarcest prime power decides.",
+   "question_text": "The largest natural number $n$ for which $72^{n}$ divides $60!$ is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$10$"
+    },
+    {
+     "label": "B",
+     "text": "$14$"
+    },
+    {
+     "label": "C",
+     "text": "$18$"
+    },
+    {
+     "label": "D",
+     "text": "$28$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "$72=2^3\\cdot3^2$. 1. Power of 2 in $60!$: $30+15+7+3+1=56$, so at most $\\lfloor56/3\\rfloor=18$. 2. Power of 3: $20+6+2=28$, so at most $\\lfloor28/2\\rfloor=14$. 3. $n=\\min(18,14)=14$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-36",
+   "type": "mcq",
+   "type_id": "PC43",
+   "level": 3,
+   "level_reason": "Tests: the last game is won by the series winner; arrange only the games before it.",
+   "question_text": "Two players $P$ and $Q$ play a series of games; the first to win $4$ games wins the series, and no game is drawn. The number of different game-by-game results in which the series lasts at least $6$ games is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$20$"
+    },
+    {
+     "label": "B",
+     "text": "$30$"
+    },
+    {
+     "label": "C",
+     "text": "$40$"
+    },
+    {
+     "label": "D",
+     "text": "$60$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "The winner wins the last game.",
+    "6 games, winner $P$: among the first 5, $P$ wins 3: ${}^5C_3=10$. 7 games: ${}^6C_3=20$.",
+    "Either player can win: $2(10+20)=60$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-37",
+   "type": "mcq",
+   "type_id": "PC44",
+   "level": 3,
+   "level_reason": "Tests: $(mn)!/((m!)^n)$ and $(mn)!/((m!)^n n!)$ count group divisions, so they are integers.",
+   "question_text": "Which one of the following numbers is NOT an integer?",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\dfrac{15!}{(3!)^5\\,5!}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\dfrac{16!}{(4!)^4}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\dfrac{12!}{(2!)^6}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\dfrac{12!}{(4!)^4}$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "$\\dfrac{15!}{(3!)^5\\,5!}$ counts the ways to split 15 objects into 5 unnamed groups of 3: an integer.",
+    "$\\dfrac{16!}{(4!)^4}$ and $\\dfrac{12!}{(2!)^6}$ are multinomial coefficients (16 into four named groups of 4; 12 into six named pairs): integers.",
+    "$\\dfrac{12!}{(4!)^4}$: four groups of 4 need 16 objects; directly $12!/(4!)^4 = 479001600/331776 = 1443.75$, not an integer, so this is the number that is not an integer."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-38",
+   "type": "integer",
+   "type_id": "PC05",
+   "level": 4,
+   "level_reason": "Tests: digit sum: choose which 3 digits to leave out (sum of the left-out digits a multiple of 3); count left-out triples by residues mod 3.",
+   "question_text": "The number of five-digit numbers with all digits different, formed from the digits $1, 2, 3, 4, 5, 6, 7, 8$, that are divisible by $3$ is ______.",
+   "answer_int": 2400,
+   "worked_solution": [
+    "$1+2+\\cdots+8=36$ is a multiple of 3, so the 3 digits left out must have a sum that is a multiple of 3.",
+    "Residues: 0: $\\{3,6\\}$, 1: $\\{1,4,7\\}$, 2: $\\{2,5,8\\}$. Left-out triples: $(1,1,1)$: 1; $(2,2,2)$: 1; one of each residue: $2\\cdot3\\cdot3=18$; total 20 digit sets.",
+    "Each set of 5 digits gives $5!=120$ numbers: $20\\cdot120=2400$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-39",
+   "type": "integer",
+   "type_id": "PC06b",
+   "level": 4,
+   "level_reason": "Tests: divisibility by 11: (sum in odd places) - (sum in even places) is a multiple of 11.",
+   "question_text": "The number of seven-digit numbers formed by using each of the digits $0, 1, 2, 3, 4, 5, 6$ exactly once that are divisible by $11$ is ______.",
+   "answer_int": 288,
+   "worked_solution": [
+    "Places 1, 3, 5, 7 (sum $S_o$) and 2, 4, 6 (sum $S_e$); $S_o+S_e=21$ is odd, so $S_o-S_e=\\pm11$.",
+    "$S_o=16, S_e=5$: three digits with sum 5: $\\{0,1,4\\},\\{0,2,3\\}$. $S_o=5$ needs four digits with sum 5: impossible (least is $0+1+2+3=6$).",
+    "In both sets 0 sits in an even place, so no number starts with 0.",
+    "Count $2\\cdot3!\\cdot4!=288$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-40",
+   "type": "integer",
+   "type_id": "PC17",
+   "level": 4,
+   "level_reason": "Tests: gap method: arrange the boys, put the girls into gaps; end seats taken by boys: only the inner gaps are allowed.",
+   "question_text": "Five boys and three girls (all different) sit in a row of $8$ seats. The number of arrangements in which no two girls sit next to each other and both end seats are occupied by boys is ______.",
+   "answer_int": 2880,
+   "worked_solution": [
+    "Arrange the boys: $5!=120$.",
+    "The ends must be boys, so the girls may use only the 4 gaps between boys: ${}^4P_3=24$.",
+    "Total $120\\cdot24=2880$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-41",
+   "type": "integer",
+   "type_id": "PC20",
+   "level": 4,
+   "level_reason": "Tests: rank with repeated letters: each block divided by the factorials of the letters left.",
+   "question_text": "All the words (with or without meaning) formed by using all the letters of the word TOMATO are arranged as in a dictionary. The serial number of the word TOMATO is ______.",
+   "answer_int": 152,
+   "worked_solution": [
+    "Letters A, M, O, O, T, T. 1. First letter A or M: each $\\frac{5!}{2!2!}=30$; first O: $\\frac{5!}{2!}=60$; sum 120. 2. T fixed, second letter A or M (left A, M, O, O, T): each $\\frac{4!}{2!}=12$; 24. 3. TO fixed, third letter A (left A, M, O, T): $3!=6$. 4. TOM, then A: 0. 5. TOMA, fifth letter O before T: 1. 6. Before TOMATO: $120+24+6+1=151$; serial number $152$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-42",
+   "type": "integer",
+   "type_id": "PCM6",
+   "level": 4,
+   "level_reason": "Tests: inclusion-exclusion on two blocks; the blocks overlap, so \"both\" means the single block BADE.",
+   "question_text": "The number of arrangements of the seven letters $A, B, C, D, E, F, G$ in a row in which neither the string BAD nor the string ADE appears (as consecutive letters in this order) is ______.",
+   "answer_int": 4824,
+   "worked_solution": [
+    "Total $7!=5040$.",
+    "BAD as a block: $5!=120$; ADE as a block: $120$.",
+    "Both: they share A, D, so both appear only as BADE: $4!=24$.",
+    "Neither $=5040-120-120+24=4824$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-43",
+   "type": "integer",
+   "type_id": "PC29",
+   "level": 4,
+   "level_reason": "Tests: positive solutions by stars and bars: ${}^{23}C_2$; distinct values: remove two-equal and all-equal, then divide by $3!$.",
+   "question_text": "The number of sets $\\{x, y, z\\}$ of three distinct positive integers with $x + y + z = 24$ is ______.",
+   "answer_int": 37,
+   "worked_solution": [
+    "Ordered positive solutions: ${}^{23}C_2=253$.",
+    "All equal: $(8,8,8)$, 1. Exactly two equal: $2a+b=24$, $a=1..11$, $a\\ne8$: 10 values, 3 positions: 30.",
+    "All distinct ordered: $253-30-1=222$.",
+    "Sets: $222/3!=37$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-44",
+   "type": "integer",
+   "type_id": "PC30",
+   "level": 4,
+   "level_reason": "Tests: fix the variable with coefficient 2, count the rest; digit caps: $1\\le a\\le9$, $0\\le b\\le9$.",
+   "question_text": "The number of three-digit numbers $\\overline{abc}$ (hundreds digit $a$, tens digit $b$, units digit $c$) such that $a + b + 2c = 14$ is ______.",
+   "answer_int": 41,
+   "worked_solution": [
+    "For each $c$, count $a+b=14-2c$ with $1\\le a\\le9$, $0\\le b\\le9$: $c=0$: $a+b=14$: $a=5..9$: 5. $c=1$: 12: $a=3..9$: 7. $c=2$: 10: $a=1..9$: 9. $c=3$: 8: $a=1..8$: 8. $c=4$: 6: 6. $c=5$: 4: 4. $c=6$: 2: 2. $c=7$: 0: none. Total $5+7+9+8+6+4+2=41$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-45",
+   "type": "integer",
+   "type_id": "PCM9",
+   "level": 2,
+   "level_reason": "Tests: strict inequality to an equation with a slack variable.",
+   "question_text": "The number of ordered triples $(x, y, z)$ of positive integers with $x + y + z < 15$ is ______.",
+   "answer_int": 364,
+   "worked_solution": [
+    "$x+y+z\\le14$; put $x=1+x', y=1+y', z=1+z'$ and a slack $w\\ge0$: $x'+y'+z'+w=11$.",
+    "Non-negative solutions ${}^{14}C_3=364$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-46",
+   "type": "integer",
+   "type_id": "PCM3",
+   "level": 4,
+   "level_reason": "Tests: onto count by inclusion-exclusion: $3^6-3\\cdot2^6+3$; identical bags: divide by $3!$.",
+   "question_text": "Six different gifts are to be packed into three identical bags so that no bag is empty. The number of ways of doing this is ______.",
+   "answer_int": 90,
+   "worked_solution": [
+    "Bags labelled, none empty: $3^6-{}^3C_1 2^6+{}^3C_2 1^6=729-192+3=540$.",
+    "The bags are identical and every bag is non-empty, so each packing was counted $3!$ times: $540/6=90$. (Check by patterns: $\\{4,1,1\\}$: 15, $\\{3,2,1\\}$: 60, $\\{2,2,2\\}$: 15; total 90.)"
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-47",
+   "type": "integer",
+   "type_id": "PCM2",
+   "level": 4,
+   "level_reason": "Tests: games among a group of $g$ = ${}^gC_2$; between two groups = product; form and solve the equation in $m$.",
+   "question_text": "In a chess tournament every participant plays every other participant exactly once. Each participant is a boy or a girl. Exactly $3$ games were played between two girls, and the number of games played between two boys exceeds the number of games played between a boy and a girl by $60$. The total number of games played in the tournament is ______.",
+   "answer_int": 153,
+   "worked_solution": [
+    "${}^gC_2=3\\Rightarrow g=3$ girls.",
+    "With $m$ boys: ${}^mC_2-3m=60\\Rightarrow m^2-7m-120=0\\Rightarrow m=15$.",
+    "Participants $18$; games ${}^{18}C_2=153$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-48",
+   "type": "integer",
+   "type_id": "PC37",
+   "level": 4,
+   "level_reason": "Tests: $\\gcd(n,60)=4$: $n=4m$ with $\\gcd(m,15)=1$; count $m$ coprime to 15 by inclusion-exclusion.",
+   "question_text": "The number of three-digit natural numbers $n$ for which $\\gcd(n, 60) = 4$ is ______.",
+   "answer_int": 120,
+   "worked_solution": [
+    "$60=4\\cdot15$; $\\gcd(4m,60)=4\\gcd(m,15)$, so $n=4m$ with $\\gcd(m,15)=1$ ($m$ may be even: $\\gcd(8,60)=4$).",
+    "$100\\le4m\\le999\\Rightarrow25\\le m\\le249$.",
+    "Coprime to 15 in $1..249$: $249-83-49+16=133$; in $1..24$: $24-8-4+1=13$.",
+    "Answer $133-13=120$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-49",
+   "type": "integer",
+   "type_id": "PC42",
+   "level": 4,
+   "level_reason": "Tests: complement: product not divisible by 4 = no even element, or exactly one even element that is $2\\times$odd.",
+   "question_text": "Let $S = \\{1, 2, 3, \\ldots, 10\\}$. The number of subsets of $S$ for which the product of all the elements is divisible by $4$ is ______.",
+   "answer_int": 896,
+   "worked_solution": [
+    "Total subsets $2^{10}=1024$ (the empty set has product 1, not divisible by 4).",
+    "Not divisible by 4: no even element: subsets of $\\{1,3,5,7,9\\}$: 32; exactly one even element and it is 2, 6 or 10: $3\\cdot32=96$.",
+    "Answer $1024-128=896$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "pnc-ct-50",
+   "type": "integer",
+   "type_id": "PC45",
+   "level": 4,
+   "level_reason": "Tests: count by residues mod 5: $b$ is almost uniform, the two extra $b$ residues need matching $a$.",
+   "question_text": "The number of ordered pairs $(a, b)$ with $a \\in \\{3, 6, 9, \\ldots, 99\\}$ and $b \\in \\{1, 2, 3, \\ldots, 42\\}$ such that $a + b$ is divisible by $5$ is ______.",
+   "answer_int": 278,
+   "worked_solution": [
+    "$b$: residues 1 and 2 (mod 5) occur 9 times, residues 0, 3, 4 occur 8 times.",
+    "For each $a$ there are 8 good $b$, plus 1 more if $-a\\equiv1$ or $2$, i.e. $a\\equiv4$ or $3 \\pmod 5$.",
+    "$a=3k$, $k=1..33$: $a\\equiv3$ when $k\\equiv1$: 7 values; $a\\equiv4$ when $k\\equiv3$: 7 values.",
+    "Total $33\\cdot8+7+7=278$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 17 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  }
+ ]
+}

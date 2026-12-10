@@ -1,0 +1,1886 @@
+{
+ "chapter": "Mechanical Properties of Solids",
+ "subject": "Physics",
+ "slug": "mechanical-properties-of-solids",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Added graph-slope type for unplaced 2026 Q081/Q092. Combos removed: catapult merged into energy (MPS15); vertical-circle and wave-speed tension moved into MPS04 as variants; MPS11 now only the sagging-wire geometry. Splits: MPS12 into load-below-a-section / own-weight half force / tapered wire; MPS21 density change split off; MPS01 is now own-weight stress rho g h (Q006, Q069); Q054 to MPS04; Q067 to a new stress-kinds type; Poisson's ratio type (Q075). Added without Bhokal questions: stress-strain curve regions (JEE 2021), wires side by side (NCERT), beam sag (year unconfirmed, a teacher may drop it). Unsure: Poisson's ratio, moduli relations and elastic energy left rationalised NCERT, but JEE asked them 2025-26, so kept. No torsion or inclined-plane type (not in syllabus).",
+ "held_out_fit": "10/12 = 83%",
+ "n_types": 32,
+ "n_questions_placed": 92,
+ "warnings": [],
+ "types": [
+  {
+   "id": "MPS01",
+   "name": "Stress from own weight = rho g h: area cancels, stress grows with size",
+   "deciding_idea": "A body's own weight over its cross-section gives stress = rho g h, so the stress does not depend on the area and grows in proportion to height or linear size",
+   "trap": "Keeping the stress unchanged when a body is scaled up (weight grows as L^3, area only as L^2), or making the maximum hanging length depend on the wire's area",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Rod or wire stretching under its own weight or acceleration",
+   "variants": [
+    "giant or model scaled by n at the same density: stress at the base becomes n times (2017)",
+    "maximum length of a wire hanging under its own weight before breaking, L = breaking stress/(rho g), on a planet with a different g (2024)",
+    "maximum height of a mountain or pillar from the elastic limit of rock (NCERT)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2017": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.774,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-5Fr2EmRJzoJz60RU",
+    "pyq-jm-2024-04-05-s1-phy-25"
+   ],
+   "bhokal_topic": "Stress, strain and elastic behaviour",
+   "bhokal_subtopic": "Stress and strain: types, units and stress on an inclined section",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-05-s1-phy-25",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/mechanical-properties-of-solids/anchor_imgs/pyq-jm-2024-04-05-s1-phy-25.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-05-s1-phy-25"
+   }
+  },
+  {
+   "id": "MPS02",
+   "name": "What elasticity means: more elastic = larger Y; Y falls with temperature",
+   "deciding_idea": "Elasticity comes from interatomic restoring forces; a material is more elastic when it needs more stress for the same strain (larger Y, higher elastic limit), and Y decreases as temperature rises",
+   "trap": "Calling rubber more elastic than steel because it stretches more; saying Y rises or stays fixed when temperature rises",
+   "level": "1",
+   "shape": "statements",
+   "topic": "Stress, strain and elastic behaviour",
+   "subtopic": "Elastic and plastic behaviour of materials: hysteresis and factors affecting elasticity",
+   "variants": [
+    "assertion-reason: steel is used in bridges because it is more elastic with a high elastic limit (2023)",
+    "assertion-reason: elasticity and the interatomic restoring force (2024)",
+    "effect of temperature on Y (2024)",
+    "perfectly rigid body has infinite Y; a plastic body does not regain its shape"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2023": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.792,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldwrer3c",
+    "jee-hostserver001-jaoe38c1lscp7t6k",
+    "jee-hostserver001-lsblcutl"
+   ],
+   "bhokal_topic": "Stress, strain and elastic behaviour",
+   "bhokal_subtopic": "Elastic and plastic behaviour of materials: hysteresis and factors affecting elasticity",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lscp7t6k",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lscp7t6k"
+   }
+  },
+  {
+   "id": "MPS03",
+   "name": "Interatomic potential: equilibrium separation",
+   "deciding_idea": "Equilibrium separation is where dU/dr = 0 for the given U(r)",
+   "trap": "Setting U = 0 instead of dU/dr = 0, or inverting A/B in the answer",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Stress, strain and elastic behaviour",
+   "subtopic": "Elastic and plastic behaviour of materials: hysteresis and factors affecting elasticity",
+   "variants": [
+    "U = A/r^10 - B/r^5: equilibrium distance (2022)",
+    "force F = -dU/dr from U(r) and where it is zero",
+    "dissociation energy U(infinity) - U(r0)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5bbwgkf"
+   ],
+   "bhokal_topic": "Stress, strain and elastic behaviour",
+   "bhokal_subtopic": "Elastic and plastic behaviour of materials: hysteresis and factors affecting elasticity",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l5bbwgkf",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l5bbwgkf"
+   }
+  },
+  {
+   "id": "MPS04",
+   "name": "One wire: stress, strain and extension from Y = (F/A)/(dL/L)",
+   "deciding_idea": "For a single wire dL = F L/(A Y), stress = F/A and strain = dL/L; get the load right (mg, another planet's g, a shared load, or the tension the set-up supplies) and the true area",
+   "trap": "Diameter used as radius; dL taken as the final length; forgetting g or the planet's g; not sharing the load among columns; hollow area taken as pi R^2",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Young's modulus: extension of a wire under a load",
+   "variants": [
+    "extension or strain from load, length and radius (2023, 2025)",
+    "stress in a wire holding a mass: find the mass (2023)",
+    "force to double the length: strain = 1 so F = Y A (2022)",
+    "elongation on another planet: dL proportional to g (2022, 2023)",
+    "load shared by four hollow columns: annulus area, compression strain (2021, medium)",
+    "tension supplied by other physics: vertical circle T = mg + mv^2/r, wave speed T = mu v^2 (2022, medium)",
+    "Searle's load immersed in a liquid: tension falls to Mg(1 - rho_liquid/rho_body) (2019)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 10,
+   "n_2019_26": 10,
+   "years": {
+    "2021": 1,
+    "2022": 4,
+    "2023": 4,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 5.014,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktjmub5w",
+    "jee-hostserver001-1l58czda7",
+    "jee-hostserver001-1l6m9vr2u",
+    "jee-hostserver001-1ldnwwl5p",
+    "jee-hostserver001-1ldyd0l6c",
+    "jee-hostserver001-1lh25wfvf",
+    "jee-hostserver001-m9dnkcqw",
+    "jee-hostserver001-1lh31om75",
+    "jee-hostserver001-1l6ntp3ah",
+    "jee-hostserver001-1l6riu824"
+   ],
+   "bhokal_topic": "Young's modulus and wires",
+   "bhokal_subtopic": "Young's modulus: extension of a wire under a load",
+   "topic_source": "model",
+   "n_real_19_26": 10,
+   "real_levels": {
+    "easy": 7,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 10 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-1l6ntp3ah",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9dnkcqw",
+    "medium": "jee-hostserver001-1l6ntp3ah"
+   }
+  },
+  {
+   "id": "MPS05",
+   "name": "Y is a property of the material",
+   "deciding_idea": "Y depends only on the material, not on length, area or load",
+   "trap": "Applying the extension formula and saying Y changes with length or area",
+   "level": "1",
+   "shape": "single",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Comparing wires: how extension depends on length, radius and material",
+   "variants": [
+    "length doubled, radius halved (2022)",
+    "length doubled, area halved (2024)",
+    "radius and length both doubled (2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.3,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6p4eiz0",
+    "pyq-jm-2024-01-30-s1-phy-04",
+    "pyq-jm-2026-04-05-s1-q31"
+   ],
+   "bhokal_topic": "Young's modulus and wires",
+   "bhokal_subtopic": "Young's modulus: extension of a wire under a load",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-05-s1-q31",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/mechanical-properties-of-solids/anchor_imgs/pyq-jm-2026-04-05-s1-q31.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-05-s1-q31"
+   }
+  },
+  {
+   "id": "MPS06",
+   "name": "Wire pulled at both ends: tension equals the force at one end",
+   "deciding_idea": "A wire pulled by F at each end (two people, or over a pulley with W on each side) has tension F, the same as one end fixed and the other pulled by F",
+   "trap": "Taking the tension as 2F (adding both pulls) or zero (forces cancel)",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Young's modulus: extension of a wire under a load",
+   "variants": [
+    "wire over a pulley with W at both ends: elongation same as with one W hung (2006)",
+    "two persons pull with 200 N each: extension (2024)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2006": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.652,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-5c7wvUHfFHzyXpmW",
+    "jee-hostserver001-luz2u49f"
+   ],
+   "bhokal_topic": "Young's modulus and wires",
+   "bhokal_subtopic": "Young's modulus: extension of a wire under a load",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-luz2u49f",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-luz2u49f"
+   }
+  },
+  {
+   "id": "MPS07",
+   "name": "Compare two wires: ratio of extension",
+   "deciding_idea": "dL = FL/(A Y): write the ratio from the proportionality, area from radius or diameter squared",
+   "trap": "Using radius instead of radius squared; mixing proportional and inverse",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Comparing wires: how extension depends on length, radius and material",
+   "variants": [
+    "same material, change length and radius or diameter: new extension (2021-2024)",
+    "different Y and area, same load: extension ratio (2023)",
+    "length ratio from extensions and radii (2021)",
+    "same extension for the same load: find the radius or the Y ratio (2019 medium, 2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 9,
+   "years": {
+    "2019": 1,
+    "2021": 2,
+    "2022": 1,
+    "2023": 2,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.189,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-sfjvWDEF1lrWPk7u3xrf2",
+    "jee-hostserver001-HwhTNbyVdytUQj4HJR1klropy90",
+    "jee-hostserver001-hYQiBj1dPUS2WLvS9b1kmkrry9q",
+    "jee-hostserver001-1l6dzvufq",
+    "jee-hostserver001-lgnx23k6",
+    "pyq-jm-2023-04-10-s2-q35",
+    "jee-hostserver001-jaoe38c1lsflradt",
+    "pyq-jm-2025-04-07-s1-phy-20",
+    "pyq-jm-2026-01-28-s1-q35"
+   ],
+   "bhokal_topic": "Young's modulus and wires",
+   "bhokal_subtopic": "Comparing wires: how extension depends on length, radius and material",
+   "topic_source": "model",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 8,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-sfjvWDEF1lrWPk7u3xrf2",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-28-s1-q35",
+    "medium": "jee-hostserver001-sfjvWDEF1lrWPk7u3xrf2"
+   }
+  },
+  {
+   "id": "MPS08",
+   "name": "Same-volume wires: area and length are linked",
+   "deciding_idea": "With equal volume, A1 L1 = A2 L2, so length changes inversely with area",
+   "trap": "Treating length as unchanged when area changes",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Comparing wires: how extension depends on length, radius and material",
+   "variants": [
+    "same volume, area ratio 3:1",
+    "same volume same material force ratio"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2009": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.663,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-4E6505zL8Y7DJqxT",
+    "jee-hostserver001-jaoe38c1lsfmbbbf"
+   ],
+   "bhokal_topic": "Young's modulus and wires",
+   "bhokal_subtopic": "Comparing wires: how extension depends on length, radius and material",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsfmbbbf",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lsfmbbbf"
+   }
+  },
+  {
+   "id": "MPS09",
+   "name": "Wires joined end to end (series)",
+   "deciding_idea": "Same force through both; elongations add; equivalent Y from total extension",
+   "trap": "Adding Y values, splitting the load between the wires, or averaging Y when lengths differ",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Wires and rods joined in series or in parallel",
+   "variants": [
+    "brass + steel in series: stress for a given total elongation (2019)",
+    "equivalent Y of two equal-size wires: 2Y1Y2/(Y1 + Y2) (2021)",
+    "load from the net elongation of steel + copper (2022)",
+    "net change in length of two strings with different L and Y (2026)",
+    "equal elongations: L/Y equal for both, find the length of B (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.447,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-5AuQ1lpbd5dl3vApLN3rsa0w2w9jwzkr8qb",
+    "jee-hostserver001-1krukd8y4",
+    "jee-hostserver001-1l6kmts29",
+    "pyq-jm-2026-04-04-s1-q34",
+    "pyq-jm-2026-04-06-s1-q34"
+   ],
+   "bhokal_topic": "Young's modulus and wires",
+   "bhokal_subtopic": "Wires and rods joined in series or in parallel",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-04-04-s1-q34",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/mechanical-properties-of-solids/anchor_imgs/pyq-jm-2026-04-04-s1-q34.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-06-s1-q34",
+    "medium": "pyq-jm-2026-04-04-s1-q34"
+   }
+  },
+  {
+   "id": "MPS10",
+   "name": "Natural length from two tension readings",
+   "deciding_idea": "Length is linear in tension: l = l0 + T k, so solve two equations for l0 (or tension for a given length)",
+   "trap": "Taking the first length as natural length; averaging",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Force-extension and load-strain graphs of wires",
+   "variants": [
+    "two tensions, two lengths: natural length l0 = (l1 T2 - l2 T1)/(T2 - T1) (2021-2025)",
+    "two masses hung: L = 2L1 - L2 (2022)",
+    "tension for a given length (3a - 2b) (2024)",
+    "given 10 l2 = 11 l1, find l0 (2023)",
+    "hard form: symbolic answer with options that swap T1 and T2 or flip a sign (2021, tagged hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 3,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.545,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krqb43b2",
+    "jee-hostserver001-tNRj6vkhfycBqnaLWg1klulog2u",
+    "pyq-jm-2021-07-20-s1-phy-08",
+    "jee-hostserver001-1l5471gh6",
+    "jee-hostserver001-1lguyq0b4",
+    "jee-hostserver001-lv0vy0ap",
+    "jee-hostserver001-m9e5j3uq"
+   ],
+   "bhokal_topic": "Young's modulus and wires",
+   "bhokal_subtopic": "Force-extension and load-strain graphs of wires",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 6,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-m9e5j3uq",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9e5j3uq",
+    "hard": "jee-hostserver001-1krqb43b2"
+   }
+  },
+  {
+   "id": "MPS11",
+   "name": "Wire sagging under a load hung at its middle",
+   "deciding_idea": "A taut wire pulled down at its middle stretches by geometry: each half becomes (L/2) sec(theta), so strain = sec(theta) - 1 = theta^2/2, while 2T sin(theta) = mg gives the tension",
+   "trap": "Using T = mg, or taking the strain as theta instead of theta^2/2",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Young's modulus: extension of a wire under a load",
+   "variants": [
+    "find the area A from the sag angle and the hung mass (2024, hard)",
+    "find the sag depth x for a given mass: x^3 = mg L^3/(8 Y A)",
+    "find the hung mass for a given angle"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "horizontal wire between two rigid supports pulled down at the middle by a hung mass, with the angle at the supports marked"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-04-06-s2-phy-27"
+   ],
+   "bhokal_topic": "Young's modulus and wires",
+   "bhokal_subtopic": "Young's modulus: extension of a wire under a load",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-06-s2-phy-27",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/mechanical-properties-of-solids/anchor_imgs/pyq-jm-2024-04-06-s2-phy-27-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2024-04-06-s2-phy-27"
+   }
+  },
+  {
+   "id": "MPS12a",
+   "name": "Load on a section = everything hanging below it",
+   "deciding_idea": "The tension at any section of a wire equals the total weight below that section: loads hung lower down plus the part of the wire below",
+   "trap": "Using only the load attached directly to a wire (the upper wire carries both loads), or ignoring the wire's own weight below the section",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Rod or wire stretching under its own weight or acceleration",
+   "variants": [
+    "two loads hung one below the other on two wires: strain ratio of upper to lower (2024)",
+    "ratio of elongations of two stacked strings with different L and Y (2026)",
+    "heavy wire with a load: stress at a distance x from the top = (W + w(l - x)/l)/A (2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.14,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2026-04-02-s1-q49",
+    "jee-hostserver001-lsanfj48",
+    "pyq-jm-2026-04-04-s2-q31"
+   ],
+   "bhokal_topic": "Young's modulus and wires",
+   "bhokal_subtopic": "Rod or wire stretching under its own weight or acceleration",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s2-q31",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/mechanical-properties-of-solids/anchor_imgs/pyq-jm-2026-04-04-s2-q31.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-02-s1-q49",
+    "medium": "pyq-jm-2026-04-04-s2-q31"
+   }
+  },
+  {
+   "id": "MPS12b",
+   "name": "Elongation under own weight or acceleration: use half the force",
+   "deciding_idea": "When tension grows linearly along a rod (own weight, or a rod pulled and accelerating), the total extension is that of the average tension: dL = W L/(2 A Y)",
+   "trap": "Using the full weight W, which doubles the answer",
+   "level": "2",
+   "shape": "single",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Rod or wire stretching under its own weight or acceleration",
+   "variants": [
+    "heavy rod hanging from a support: elongation due to its own weight (2021)",
+    "heavy wire with a load at its end: dL = (W + w/2) L/(A Y)",
+    "rod pulled by F on a smooth floor (accelerating): extension F L/(2 A Y)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kth46c6p"
+   ],
+   "bhokal_topic": "Young's modulus and wires",
+   "bhokal_subtopic": "Rod or wire stretching under its own weight or acceleration",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1kth46c6p",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1kth46c6p"
+   }
+  },
+  {
+   "id": "MPS12c",
+   "name": "Tapering (conical) wire: add up the extension along the length",
+   "deciding_idea": "With the radius changing along the length, add up dL = F dx/(pi r(x)^2 Y); for a linear taper from r1 to r2 the extension is F L/(pi r1 r2 Y)",
+   "trap": "Using one end's radius, or the mean radius squared, instead of r1 x r2",
+   "level": "4",
+   "shape": "chain",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Rod or wire stretching under its own weight or acceleration",
+   "variants": [
+    "conical wire with radii R and 3R, mass M at the bottom: extended length (2016, hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2016": 1
+   },
+   "last": 2016,
+   "importance": 0.107,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-zdD0wVmKXtdZg2E0Owa42"
+   ],
+   "bhokal_topic": "Young's modulus and wires",
+   "bhokal_subtopic": "Young's modulus: extension of a wire under a load",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-zdD0wVmKXtdZg2E0Owa42",
+   "anchor_level": "hard",
+   "anchor_year": "2016",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-zdD0wVmKXtdZg2E0Owa42"
+   }
+  },
+  {
+   "id": "MPS13",
+   "name": "Breaking stress: the true tension must stay below breaking stress x area",
+   "deciding_idea": "Maximum tension = breaking (or elastic-limit) stress x area; find the true tension at the critical moment (pulley, circle, lift) and, with two wires, check each wire and take the smaller limit",
+   "trap": "Using the hung weight instead of the true tension; radius for diameter; checking only one of two wires",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Breaking stress, breaking force and safe load",
+   "variants": [
+    "minimum diameter for a load within the elastic limit (2019)",
+    "rope area for a larger crane capacity (2022)",
+    "two blocks over a pulley: T = 2 m1 m2 g/(m1 + m2), minimum radius (2021, hard)",
+    "mass whirled in a horizontal circle: maximum speed or angular speed (2022)",
+    "two wires in a chain with a pan: maximum mass before either breaks (2021, 2026)",
+    "lift hung on a wire: maximum acceleration, T = m(g + a) (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 43,
+    "what": "two wires in a chain holding masses and a pan; two blocks over a pulley"
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2019": 1,
+    "2021": 2,
+    "2022": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 4.184,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-l0FYcefgpmcQI4b0Bn3rsa0w2w9jwzmniit",
+    "jee-hostserver001-1ktbrqdrv",
+    "pyq-jm-2021-08-27-s2-q24",
+    "jee-hostserver001-1l6i1u0sy",
+    "jee-hostserver001-1l6rik7mm",
+    "pyq-jm-2026-04-05-s1-q43",
+    "pyq-jm-2026-04-06-s1-q30"
+   ],
+   "bhokal_topic": "Young's modulus and wires",
+   "bhokal_subtopic": "Breaking stress, breaking force and safe load",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 2,
+    "medium": 4,
+    "hard": 1
+   },
+   "pic_share": 43,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-04-06-s1-q30",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/mechanical-properties-of-solids/anchor_imgs/pyq-jm-2026-04-06-s1-q30.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6i1u0sy",
+    "medium": "pyq-jm-2026-04-06-s1-q30",
+    "hard": "jee-hostserver001-1ktbrqdrv"
+   }
+  },
+  {
+   "id": "MPS14",
+   "name": "Searle's experiment: percentage error in Y",
+   "deciding_idea": "With Y = 4 M g L/(pi d^2 l), relative errors add with their powers: dY/Y = dM/M + dl/l + 2 dd/d (L exact)",
+   "trap": "Not doubling the diameter error; adding absolute errors instead of relative ones",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Young's modulus: extension of a wire under a load",
+   "variants": [
+    "error in Y from extension and diameter uncertainties: diameter counts twice (2022)",
+    "error from the smallest divisions of an M-l graph (2024)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.05,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6gnmpdg",
+    "jee-hostserver001-lv5gsk3x"
+   ],
+   "bhokal_topic": "Young's modulus and wires",
+   "bhokal_subtopic": "Young's modulus: extension of a wire under a load",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6gnmpdg",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv5gsk3x",
+    "medium": "jee-hostserver001-1l6gnmpdg"
+   }
+  },
+  {
+   "id": "MPS15",
+   "name": "Elastic energy stored in a stretched wire",
+   "deciding_idea": "Energy stored = 1/2 F dL = 1/2 x stress x strain x volume = Y A dL^2/(2L); per unit volume = stress^2/(2Y)",
+   "trap": "Using F x dL (missing the half), or thinking all of gravity's loss mg dL is stored (only half is)",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Elastic potential energy",
+   "subtopic": "Elastic potential energy of a stretched wire and energy per unit volume",
+   "variants": [
+    "work done in stretching a wire (2004)",
+    "energy per unit volume from stress and Y, or from strain (2005, 2023)",
+    "area of a wire from the stored energy (2023)",
+    "energy stored from length, stretch and volume (2026)",
+    "catapult: stored energy becomes the stone's kinetic energy, find v or Y (2019, 2021)",
+    "ratio of energy densities of two wires under the same load from their diameters (2020)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 5,
+   "years": {
+    "2004": 1,
+    "2005": 1,
+    "2019": 1,
+    "2021": 1,
+    "2023": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.828,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-RiPAAa5xJCjViIwD",
+    "jee-hostserver001-S6j9UNcdkfJJNxbl",
+    "jee-hostserver001-IgaETLABE4gqyEzTmMyzl",
+    "jee-hostserver001-1kryyvsag",
+    "jee-hostserver001-1lgq3rfvr",
+    "jee-hostserver001-1lh028g0a",
+    "pyq-jm-2026-04-05-s2-q46"
+   ],
+   "bhokal_topic": "Elastic potential energy",
+   "bhokal_subtopic": "Elastic potential energy of a stretched wire and energy per unit volume",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 2,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-1lgq3rfvr",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgq3rfvr",
+    "medium": "pyq-jm-2026-04-05-s2-q46"
+   }
+  },
+  {
+   "id": "MPS17",
+   "name": "Wire as a spring: k = YA/L",
+   "deciding_idea": "The wire acts as a spring of constant YA/L, so frequency f = (1/2 pi) sqrt(YA/mL)",
+   "trap": "Forgetting the area or the length in k",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Elastic potential energy",
+   "subtopic": "Energy balance for a mass hanging on an elastic wire",
+   "variants": [
+    "frequency of vertical oscillation of a mass on a wire (2020)",
+    "period ratio for two wires of different L, A or Y",
+    "energy stored = k x^2/2 with k = Y A/L"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-06-s1-q06"
+   ],
+   "bhokal_topic": "Elastic potential energy",
+   "bhokal_subtopic": "Energy balance for a mass hanging on an elastic wire",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-06-s1-q06",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/mechanical-properties-of-solids/anchor_imgs/pyq-jm-2020-09-06-s1-q06.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2020-09-06-s1-q06"
+   }
+  },
+  {
+   "id": "MPS18",
+   "name": "Bulk modulus: direct B = -P/(dV/V)",
+   "deciding_idea": "Pressure change = B x fractional volume change",
+   "trap": "Using the volume itself instead of the fractional change; % and unit slips (cm^3, mm^3, atm)",
+   "level": "1",
+   "shape": "numerical",
+   "topic": "Bulk modulus, Poisson's ratio and relations between moduli",
+   "subtopic": "Bulk modulus: volume change under hydraulic pressure",
+   "variants": [
+    "pressure to reduce a liquid's volume by 2% (2022)",
+    "ratio of bulk moduli of two liquids from their compressions (2023)",
+    "volume contraction of a copper cube in mm^3 (2025)",
+    "initial volume from a volume change at 4 atm extra (2025)",
+    "compressibility = 1/B"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2022": 1,
+    "2023": 1,
+    "2025": 3
+   },
+   "last": 2025,
+   "importance": 3.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5c2lxov",
+    "jee-hostserver001-1ldohiq7x",
+    "jee2025-jee_main_2025_2401_s2_q47",
+    "jee2025-jee_main_2025_2801_s2_q46",
+    "pyq-jm-2025-04-08-s2-phy-23"
+   ],
+   "bhokal_topic": "Bulk modulus, Poisson's ratio and relations between moduli",
+   "bhokal_subtopic": "Bulk modulus: volume change under hydraulic pressure",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 5,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee2025-jee_main_2025_2401_s2_q47",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/mechanical-properties-of-solids/anchor_imgs/jee2025-jee_main_2025_2401_s2_q47.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2401_s2_q47"
+   }
+  },
+  {
+   "id": "MPS19",
+   "name": "Bulk modulus of a gas from P(V)",
+   "deciding_idea": "B = -V dP/dV: differentiate the given P-V relation",
+   "trap": "Taking B = P regardless of the law",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Bulk modulus, Poisson's ratio and relations between moduli",
+   "subtopic": "Bulk modulus: volume change under hydraulic pressure",
+   "variants": [
+    "isothermal gas with P = a V^-3: B = 3P (2023)",
+    "isothermal ideal gas B = P, adiabatic B = gamma P"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgq2fq2p"
+   ],
+   "bhokal_topic": "Bulk modulus, Poisson's ratio and relations between moduli",
+   "bhokal_subtopic": "Bulk modulus: volume change under hydraulic pressure",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgq2fq2p",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgq2fq2p"
+   }
+  },
+  {
+   "id": "MPS20",
+   "name": "Linear strain and volume strain connection",
+   "deciding_idea": "dV/V = 3 dr/r (or 3 dL/L) for small changes",
+   "trap": "Using dV/V = dL/L",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Bulk modulus, Poisson's ratio and relations between moduli",
+   "subtopic": "Bulk modulus: volume change under hydraulic pressure",
+   "variants": [
+    "% change in a cube's side under hydrostatic pressure (2020)",
+    "sphere in a liquid under a loaded piston: dr/r = mg/(3Ka) (2018)",
+    "fractional change in radius of a sphere at a depth"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2018": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.43,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-QHDq0apaUDoblbX1Z9jgy2xukfajwke5",
+    "jee-hostserver001-E1fhHHnC7NNfj8KM"
+   ],
+   "bhokal_topic": "Bulk modulus, Poisson's ratio and relations between moduli",
+   "bhokal_subtopic": "Bulk modulus: volume change under hydraulic pressure",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-QHDq0apaUDoblbX1Z9jgy2xukfajwke5",
+   "anchor_level": "easy",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-QHDq0apaUDoblbX1Z9jgy2xukfajwke5"
+   }
+  },
+  {
+   "id": "MPS21a",
+   "name": "Deep sea: pressure rho g h compresses a body by P/B",
+   "deciding_idea": "The extra pressure at depth h is rho g h (of the water), and the fractional volume change is rho g h/B",
+   "trap": "Adding atmospheric pressure, or using the body's density instead of the water's",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Bulk modulus, Poisson's ratio and relations between moduli",
+   "subtopic": "Compressibility of liquids: depth of ocean, density change and piston problems",
+   "variants": [
+    "depth at which a rubber ball loses 0.5% or 0.02% of its volume (2021, 2024)",
+    "fractional compression of water at the ocean bottom (2024, 2025)",
+    "ratio of hydraulic stress to hydraulic strain (= B) from depth and compression (2021)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 2,
+    "2024": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.935,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kth5n4f0",
+    "pyq-jm-2021-03-17-s2-q20",
+    "jee-hostserver001-jaoe38c1lsc4okne",
+    "jee-hostserver001-jaoe38c1lse6sd4s",
+    "jee2025-jee_main_2025_2901_s1_q39"
+   ],
+   "bhokal_topic": "Bulk modulus, Poisson's ratio and relations between moduli",
+   "bhokal_subtopic": "Compressibility of liquids: depth of ocean, density change and piston problems",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 4,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee2025-jee_main_2025_2901_s1_q39",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/mechanical-properties-of-solids/anchor_imgs/jee2025-jee_main_2025_2901_s1_q39.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2901_s1_q39",
+    "medium": "pyq-jm-2021-03-17-s2-q20"
+   }
+  },
+  {
+   "id": "MPS21b",
+   "name": "Density rises when a body is compressed: d rho/rho = P/B",
+   "deciding_idea": "Mass stays fixed, so the fractional increase in density equals the fractional decrease in volume: d rho = rho P/B",
+   "trap": "Writing d rho = P/(rho B) or rho B/P, or thinking the density is unchanged",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Bulk modulus, Poisson's ratio and relations between moduli",
+   "subtopic": "Compressibility of liquids: depth of ocean, density change and piston problems",
+   "variants": [
+    "increase in density under a uniform pressure P (2021)",
+    "density of sea water at the ocean bottom from depth and B"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-HJBUayuAzuAhaoYvJH1kltjallu"
+   ],
+   "bhokal_topic": "Bulk modulus, Poisson's ratio and relations between moduli",
+   "bhokal_subtopic": "Compressibility of liquids: depth of ocean, density change and piston problems",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-HJBUayuAzuAhaoYvJH1kltjallu",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-HJBUayuAzuAhaoYvJH1kltjallu"
+   }
+  },
+  {
+   "id": "MPS22",
+   "name": "Relations among Y, K, eta and Poisson's ratio",
+   "deciding_idea": "Recall Y = 3K(1-2 sigma) = 2 eta (1+sigma) and sigma from K and eta",
+   "trap": "Mixing which modulus goes with which expression",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Bulk modulus, Poisson's ratio and relations between moduli",
+   "subtopic": "Relations between Y, G, K and Poisson's ratio",
+   "variants": [
+    "choose sigma from K and eta: (3K - 2 eta)/(6K + 2 eta) (2023)",
+    "Y = 9K eta/(3K + eta) by eliminating sigma (2021, medium)",
+    "Y = 3K(1 - 2 sigma) = 2 eta(1 + sigma): find one modulus from two others"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-YXotwE6VkXcHCifO5o1klrhu9ll",
+    "jee-hostserver001-1ldr0y4nb"
+   ],
+   "bhokal_topic": "Bulk modulus, Poisson's ratio and relations between moduli",
+   "bhokal_subtopic": "Relations between Y, G, K and Poisson's ratio",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldr0y4nb",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldr0y4nb",
+    "medium": "jee-hostserver001-YXotwE6VkXcHCifO5o1klrhu9ll"
+   }
+  },
+  {
+   "id": "MPS23",
+   "name": "Shear modulus: F/A = eta x theta",
+   "deciding_idea": "Tangential force acts on the narrow face (area = length x thickness) and displacement = theta x thickness",
+   "trap": "Using the wrong face area; theta vs displacement",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Shear modulus, torsion and bending",
+   "subtopic": "Shear modulus (modulus of rigidity): shear strain and tangential force",
+   "variants": [
+    "displacement of the upper edge of a slab with force on the narrow face (2022)",
+    "angle of a vertical rod under a top shear force (2025)",
+    "two slabs with thickness and angle ratios: ratio of shear moduli (2025)",
+    "cube: displacement of the upper face from F, side and eta (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.66,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6jjig8p",
+    "jee-hostserver001-m9fnut8s",
+    "jee-hostserver001-m9ghxn0z",
+    "pyq-jm-2026-04-05-s1-q46"
+   ],
+   "bhokal_topic": "Shear modulus, torsion and bending",
+   "bhokal_subtopic": "Shear modulus (modulus of rigidity): shear strain and tangential force",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-m9fnut8s",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9fnut8s",
+    "medium": "pyq-jm-2026-04-05-s1-q46"
+   }
+  },
+  {
+   "id": "MPS24",
+   "name": "Thermal stress: the blocked strain alpha dT becomes elastic strain",
+   "deciding_idea": "When a rod is stopped from expanding or contracting, the blocked thermal strain alpha dT becomes elastic strain, so stress = Y alpha dT and force = Y A alpha dT",
+   "trap": "Using the length change without dividing by L, or not making the load supply exactly the blocked thermal strain",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Thermal expansion and thermal stress",
+   "subtopic": "Thermal stress: rod or wire prevented from expanding",
+   "variants": [
+    "rod between rigid walls heated: compressive force F = Y A alpha dT, find Y (2019)",
+    "rod cooled but prevented from contracting by a hung mass: find the mass (2020)",
+    "rod cooled, then a mass restores the original length (2023, hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldpn28e5"
+   ],
+   "bhokal_topic": "Thermal expansion and thermal stress",
+   "bhokal_subtopic": "Thermal stress: rod or wire prevented from expanding",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldpn28e5",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ldpn28e5"
+   }
+  },
+  {
+   "id": "MPS25",
+   "name": "Kinds of stress and strain and the modulus each one defines",
+   "deciding_idea": "Longitudinal (tensile or compressive) stress goes with Young's modulus, tangential (shearing) stress with the shear modulus, and uniform normal pressure (hydraulic stress) with the bulk modulus; liquids and gases have only a bulk modulus",
+   "trap": "Matching shearing forces with Young's modulus, or giving a liquid a Young's or shear modulus",
+   "level": "1",
+   "shape": "match",
+   "topic": "Stress, strain and elastic behaviour",
+   "subtopic": "Stress and strain: types, units and stress on an inclined section",
+   "variants": [
+    "match descriptions of forces with stress, Young's, shear and bulk modulus (2024)",
+    "which moduli a solid, a liquid and a gas have",
+    "units and dimensions of stress, strain and modulus"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2024 (Q067)",
+   "question_ids": [
+    "jee-hostserver001-lv9s212a"
+   ],
+   "bhokal_topic": "Stress, strain and elastic behaviour",
+   "bhokal_subtopic": "Stress and strain: types, units and stress on an inclined section",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv9s212a",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv9s212a"
+   }
+  },
+  {
+   "id": "MPS26",
+   "name": "Y from the slope of a stress-strain or load-extension graph",
+   "deciding_idea": "On a stress-strain line Y is the slope; on a strain-stress or extension-load line Y comes from 1/slope (Y = L/(A x slope of dL vs W)), so first read which quantity is on which axis",
+   "trap": "Picking the steepest line as the largest Y when strain is on the y-axis; forgetting the factor L/A for an extension-load graph",
+   "level": "1-2",
+   "shape": "graph",
+   "topic": "Stress, strain and elastic behaviour",
+   "subtopic": "Hooke's law and reading the stress-strain curve",
+   "variants": [
+    "strain-stress plot of four materials: which has the largest Y (2026)",
+    "extension vs load line for a 1 m wire of given area: find Y (2026)",
+    "load-extension lines of wires of the same material and length: which is thickest"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "straight stress-strain (or strain-stress) lines for several materials through the origin; an extension-load line with marked values"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 2.5,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (Q081, Q092)",
+   "question_ids": [
+    "pyq-jm-2026-01-23-s1-q27",
+    "pyq-jm-2026-04-06-s2-phy-33"
+   ],
+   "bhokal_topic": "Stress, strain and elastic behaviour",
+   "bhokal_subtopic": "Hooke's law and reading the stress-strain curve",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-23-s1-q27",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/mechanical-properties-of-solids/anchor_imgs/pyq-jm-2026-01-23-s1-q27-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-23-s1-q27"
+   }
+  },
+  {
+   "id": "MPS27",
+   "name": "Stress-strain curve: limits, ductile, brittle and elastomers",
+   "deciding_idea": "On a stress-strain curve Hooke's law holds up to the proportional limit, then come the yield point, ultimate stress and fracture; a wide gap between ultimate and fracture means ductile, a small gap brittle; elastomers (rubber, aorta) have no linear region but recover",
+   "trap": "Calling a material brittle because it is stiff (steep slope), or mixing up the elastic limit with the ultimate stress",
+   "level": "1-2",
+   "shape": "graph",
+   "topic": "Stress, strain and elastic behaviour",
+   "subtopic": "Hooke's law and reading the stress-strain curve",
+   "variants": [
+    "two stress-strain curves on the same scale: which is more elastic and which more brittle (JEE Main 2021)",
+    "name the point or region on a labelled curve where Hooke's law ends or a permanent set begins",
+    "elastomer curve: large strain, no linear part"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 0,
+    "what": "stress-strain curves with labelled points (proportional limit, yield, ultimate, fracture) or two materials on the same axes"
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2021 (stress-strain graphs of two materials, same scale: elastic vs brittle); NEET 2019; NCERT stress-strain curve section",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "MPS28",
+   "name": "Wires side by side or a rigid bar on wires: equal extension shares the load",
+   "deciding_idea": "Wires holding one rigid bar side by side stretch by the same amount, so each carries Y A dL/L, in proportion to Y A/L; for equal tension or equal stress choose the areas, or place the load by torques",
+   "trap": "Giving every wire the same tension by default, or using the series rule (adding extensions)",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Young's modulus and wires",
+   "subtopic": "Wires and rods joined in series or in parallel",
+   "variants": [
+    "rigid bar on copper end wires and an iron middle wire: diameter ratio for equal tension (NCERT)",
+    "rod hung by a steel and a brass wire: where to hang a load for equal stress or equal strain",
+    "equivalent Y of two wires side by side: (Y1 A1 + Y2 A2)/(A1 + A2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 0,
+    "what": "a rigid bar hung by two or three vertical wires with the load position marked"
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (NCERT exercise: rigid bar on three wires); Bhokal's 'series or in parallel' subtopic holds only series questions",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "MPS29",
+   "name": "Poisson's ratio: lateral strain = sigma x longitudinal strain",
+   "deciding_idea": "Poisson's ratio sigma = lateral strain / longitudinal strain links the change in diameter to the change in length (and dV/V = strain x (1 - 2 sigma))",
+   "trap": "Inverting the ratio (longitudinal/lateral), or using the lateral strain directly in Y = stress/strain",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Bulk modulus, Poisson's ratio and relations between moduli",
+   "subtopic": "Relations between Y, G, K and Poisson's ratio",
+   "variants": [
+    "longitudinal strain from the transverse strain and sigma, then energy density (2025)",
+    "change in diameter of a stretched wire",
+    "sigma = 0.5 means no change in volume"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2025 (Q075)",
+   "question_ids": [
+    "jee2025-jee_main_2025_02apr_s1_q50"
+   ],
+   "bhokal_topic": "Elastic potential energy",
+   "bhokal_subtopic": "Elastic potential energy of a stretched wire and energy per unit volume",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_02apr_s1_q50",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/mechanical-properties-of-solids/anchor_imgs/jee2025-jee_main_2025_02apr_s1_q50.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_02apr_s1_q50"
+   }
+  },
+  {
+   "id": "MPS30",
+   "name": "Bending of a beam: sag = W l^3/(4 b d^3 Y)",
+   "deciding_idea": "A beam of breadth b and depth d loaded at its centre sags by W l^3/(4 b d^3 Y), so depth matters most (sag falls as 1/d^3)",
+   "trap": "Treating breadth and depth alike, or using d instead of d^3",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Shear modulus, torsion and bending",
+   "subtopic": "Bending of a beam: sag under a central load",
+   "variants": [
+    "sag of a bar loaded at its centre: choose the formula",
+    "sag ratio when the depth or the length is doubled",
+    "why I-section beams: depth gives stiffness"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main online paper (sag of a steel bar of length l, breadth b, depth d loaded at the centre; year unconfirmed); NCERT applications of elastic behaviour",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 85,
+  "real_mix": {
+   "easy": 58,
+   "medium": 38,
+   "hard": 5
+  },
+  "real_pic_share": 7,
+  "anchor_mix": {
+   "easy": 52,
+   "medium": 38,
+   "hard": 10
+  },
+  "n_anchors": 29,
+  "types_in_scope": 32,
+  "types_test_count_2": 9,
+  "questions_if_all_asked": 41,
+  "types_picture_yes": 2,
+  "types_picture_depends": 3
+ }
+}

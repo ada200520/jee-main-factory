@@ -1,0 +1,542 @@
+{
+"Q001": {
+"id": "jee-hostserver001-3BKJ6l1wQpkLN7tB",
+"year": "2004",
+"skill": "Relations from given sums of sines and cosines of angles"
+},
+"Q002": {
+"id": "jee-hostserver001-9L50ljSVtdEZAmnd",
+"year": "2006",
+"skill": "Relations between sin\u03b8 and cos\u03b8: powers and elimination of a parameter"
+},
+"Q003": {
+"id": "jee-hostserver001-hd48oCskZmQcbGFf",
+"year": "2009",
+"skill": "Relations from given sums of sines and cosines of angles"
+},
+"Q004": {
+"id": "jee-hostserver001-CKkZX75qLg5aUvAv",
+"year": "2011",
+"skill": "Maximum and minimum of other trigonometric expressions"
+},
+"Q005": {
+"id": "jee-hostserver001-T8c6mk5UF9taxkOB",
+"year": "2014",
+"skill": "Relations between sin\u03b8 and cos\u03b8: powers and elimination of a parameter"
+},
+"Q006": {
+"id": "jee-hostserver001-vvonxCPLDXK1IQm4XaIMW",
+"year": "2016",
+"skill": "Maximum and minimum of other trigonometric expressions"
+},
+"Q007": {
+"id": "jee-hostserver001-SeQofKYPFzNpqJwL",
+"year": "2017",
+"skill": "Equations reducible to a quadratic in one function"
+},
+"Q008": {
+"id": "jee-hostserver001-96UfPZHX8yI3nr1Mzp18hoxe66ijvwpjdul",
+"year": "2019",
+"skill": "Sum to product and product to sum formulae"
+},
+"Q009": {
+"id": "jee-hostserver001-G4svy42K3MikqAuXaU18hoxe66ijvwuh9my",
+"year": "2019",
+"skill": "Triple angle formulae and the product sin\u03b8 sin(60\u00b0\u2212\u03b8) sin(60\u00b0+\u03b8)"
+},
+"Q010": {
+"id": "jee-hostserver001-NehdCaCp32Un7xttPHdPb",
+"year": "2019",
+"skill": "Proving and simplifying with fundamental identities"
+},
+"Q011": {
+"id": "jee-hostserver001-bphMWKhkG9CXaybI3b30Z",
+"year": "2019",
+"skill": "Finding a sum or difference of angles from given ratios"
+},
+"Q012": {
+"id": "jee-hostserver001-e4bRKSVACJYj70SZqn3rsa0w2w9jx65v8fb",
+"year": "2019",
+"skill": "Product forms sin(A+B)sin(A\u2212B) and cos\u00b2A \u2212 sin\u00b2B"
+},
+"Q013": {
+"id": "jee-hostserver001-nvMc3eovpat0DlEbPzFtJ",
+"year": "2019",
+"skill": "Maximum and minimum of a sin\u03b8 + b cos\u03b8"
+},
+"Q014": {
+"id": "jee-hostserver001-2IgmuZ8GACutFW67uv7k9k2k5kh6qs3",
+"year": "2020",
+"skill": "Proving and simplifying with fundamental identities"
+},
+"Q015": {
+"id": "jee-hostserver001-7j1f4iHiihhSRLgPEH7k9k2k5itrr6k",
+"year": "2020",
+"skill": "Double angle formulae and expressions in tan\u03b8"
+},
+"Q016": {
+"id": "jee-hostserver001-FrL0CoCOTxGqqgxgm1jgy2xukez5prmu",
+"year": "2020",
+"skill": "Existence of solutions: bounds and parameter conditions"
+},
+"Q017": {
+"id": "jee-hostserver001-ob7w7Pqmgg7gJ5rZurjgy2xukfqdnbzg",
+"year": "2020",
+"skill": "Double angle formulae and expressions in tan\u03b8"
+},
+"Q018": {
+"id": "jee-hostserver001-rPyf3XUC2TZFVtTerz7k9k2k5hkb2j0",
+"year": "2020",
+"skill": "Finding a sum or difference of angles from given ratios"
+},
+"Q019": {
+"id": "jee-hostserver001-1krzm14od",
+"year": "2021",
+"skill": "Half-angle formulae and choosing the sign by quadrant"
+},
+"Q020": {
+"id": "jee-hostserver001-1ks082nke",
+"year": "2021",
+"skill": "Double angle formulae and expressions in tan\u03b8"
+},
+"Q021": {
+"id": "jee-hostserver001-1ktd1gy9c",
+"year": "2021",
+"skill": "Values at standard angles and allied angles"
+},
+"Q022": {
+"id": "jee-hostserver001-BsuLEX4QMoaT0JZXqP1klt7sbsa",
+"year": "2021",
+"skill": "Existence of solutions: bounds and parameter conditions"
+},
+"Q023": {
+"id": "jee-hostserver001-TmaIWZqCcYAXnrHmjJ1klrh57ue",
+"year": "2021",
+"skill": "Equations with logarithm, exponential, modulus or restricted domain"
+},
+"Q024": {
+"id": "jee-hostserver001-UnK3tRJPrakUcdlvs61kmm2o767",
+"year": "2021",
+"skill": "Proving and simplifying with fundamental identities"
+},
+"Q025": {
+"id": "jee-hostserver001-mS2BpguXsYP3SeqGbW1kmhz5a04",
+"year": "2021",
+"skill": "Relations between sin\u03b8 and cos\u03b8: powers and elimination of a parameter"
+},
+"Q026": {
+"id": "jee-hostserver001-x224fLDpPMTj1APtsv1kluhwa2j",
+"year": "2021",
+"skill": "Equations of the form a sin\u03b8 + b cos\u03b8 = c"
+},
+"Q027": {
+"id": "pyq-jm-2021-02-25-s1-mat-12",
+"year": "2021",
+"skill": "Trigonometric inequalities"
+},
+"Q028": {
+"id": "pyq-jm-2021-03-16-s1-q68",
+"year": "2021",
+"skill": "Equations with logarithm, exponential, modulus or restricted domain"
+},
+"Q029": {
+"id": "pyq-jm-2021-03-17-s2-q79",
+"year": "2021",
+"skill": "Mixed trigonometric and algebraic equations: graphical counting"
+},
+"Q030": {
+"id": "pyq-jm-2021-03-18-s1-q90",
+"year": "2021",
+"skill": "Equations with logarithm, exponential, modulus or restricted domain"
+},
+"Q031": {
+"id": "pyq-jm-2021-07-22-s2-q62",
+"year": "2021",
+"skill": "Existence of solutions: bounds and parameter conditions"
+},
+"Q032": {
+"id": "pyq-jm-2021-07-25-s1-q80",
+"year": "2021",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q033": {
+"id": "pyq-jm-2021-07-27-s2-mat-16",
+"year": "2021",
+"skill": "Sum and difference formulae for sin, cos and tan"
+},
+"Q034": {
+"id": "pyq-jm-2021-08-26-s1-q71",
+"year": "2021",
+"skill": "Equations with logarithm, exponential, modulus or restricted domain"
+},
+"Q035": {
+"id": "pyq-jm-2021-08-27-s2-q89",
+"year": "2021",
+"skill": "Equations reducible to a quadratic in one function"
+},
+"Q036": {
+"id": "pyq-jm-2021-08-31-s2-q78",
+"year": "2021",
+"skill": "Equations with logarithm, exponential, modulus or restricted domain"
+},
+"Q037": {
+"id": "pyq-jm-2021-09-01-s2-q79",
+"year": "2021",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q038": {
+"id": "jee-hostserver001-1l55iwg5a",
+"year": "2022",
+"skill": "Finding a sum or difference of angles from given ratios"
+},
+"Q039": {
+"id": "jee-hostserver001-1l56rn0ah",
+"year": "2022",
+"skill": "Exact values of sin 18\u00b0, cos 36\u00b0 and related angles"
+},
+"Q040": {
+"id": "jee-hostserver001-1l57oq18q",
+"year": "2022",
+"skill": "Summation of sine and cosine series with angles in AP"
+},
+"Q041": {
+"id": "jee-hostserver001-1l58aokp9",
+"year": "2022",
+"skill": "Triple angle formulae and the product sin\u03b8 sin(60\u00b0\u2212\u03b8) sin(60\u00b0+\u03b8)"
+},
+"Q042": {
+"id": "jee-hostserver001-1l58glche",
+"year": "2022",
+"skill": "Triple angle formulae and the product sin\u03b8 sin(60\u00b0\u2212\u03b8) sin(60\u00b0+\u03b8)"
+},
+"Q043": {
+"id": "jee-hostserver001-1l59komxs",
+"year": "2022",
+"skill": "Exact values of sin 18\u00b0, cos 36\u00b0 and related angles"
+},
+"Q044": {
+"id": "jee-hostserver001-1l6f2znok",
+"year": "2022",
+"skill": "Products of cosines with doubling angles"
+},
+"Q045": {
+"id": "pyq-jm-2022-06-24-s1-mat-19",
+"year": "2022",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q046": {
+"id": "pyq-jm-2022-06-24-s2-mat-13",
+"year": "2022",
+"skill": "Equations solved by factorising or by transformation formulae"
+},
+"Q047": {
+"id": "pyq-jm-2022-06-25-s1-mat-25",
+"year": "2022",
+"skill": "Equations reducible to a quadratic in one function"
+},
+"Q048": {
+"id": "pyq-jm-2022-06-29-s1-mat-04",
+"year": "2022",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q049": {
+"id": "pyq-jm-2022-06-29-s1-mat-05",
+"year": "2022",
+"skill": "Mixed trigonometric and algebraic equations: graphical counting"
+},
+"Q050": {
+"id": "pyq-jm-2022-06-29-s2-mat-24",
+"year": "2022",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q051": {
+"id": "pyq-jm-2022-07-25-s1-mat-18",
+"year": "2022",
+"skill": "Equations with logarithm, exponential, modulus or restricted domain"
+},
+"Q052": {
+"id": "pyq-jm-2022-07-26-s1-mat-18",
+"year": "2022",
+"skill": "Equations with logarithm, exponential, modulus or restricted domain"
+},
+"Q053": {
+"id": "pyq-jm-2022-07-26-s2-mat-25",
+"year": "2022",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q054": {
+"id": "pyq-jm-2022-07-28-s2-mat-27",
+"year": "2022",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q055": {
+"id": "jee-hostserver001-1ldr7eiav",
+"year": "2023",
+"skill": "Values at standard angles and allied angles"
+},
+"Q056": {
+"id": "jee-hostserver001-1ldsf366t",
+"year": "2023",
+"skill": "Maximum and minimum of other trigonometric expressions"
+},
+"Q057": {
+"id": "jee-hostserver001-1ldsud15f",
+"year": "2023",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q058": {
+"id": "jee-hostserver001-1lgxtayey",
+"year": "2023",
+"skill": "Products of cosines with doubling angles"
+},
+"Q059": {
+"id": "jee-hostserver001-1lgylyp94",
+"year": "2023",
+"skill": "Triple angle formulae and the product sin\u03b8 sin(60\u00b0\u2212\u03b8) sin(60\u00b0+\u03b8)"
+},
+"Q060": {
+"id": "jee-hostserver001-1lh2ythlt",
+"year": "2023",
+"skill": "Exact values of sin 18\u00b0, cos 36\u00b0 and related angles"
+},
+"Q061": {
+"id": "pyq-jm-2023-04-10-s2-q02",
+"year": "2023",
+"skill": "Equations with logarithm, exponential, modulus or restricted domain"
+},
+"Q062": {
+"id": "pyq-jm-2023-04-11-s1-q16",
+"year": "2023",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q063": {
+"id": "jee-hostserver001-1lsg3vc3r",
+"year": "2024",
+"skill": "Sum and difference formulae for sin, cos and tan"
+},
+"Q064": {
+"id": "jee-hostserver001-1lsgaqmf3",
+"year": "2024",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q065": {
+"id": "jee-hostserver001-jaoe38c1lscnfni9",
+"year": "2024",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q066": {
+"id": "jee-hostserver001-jaoe38c1lsd4e0v7",
+"year": "2024",
+"skill": "Equations with logarithm, exponential, modulus or restricted domain"
+},
+"Q067": {
+"id": "jee-hostserver001-jaoe38c1lseydb0d",
+"year": "2024",
+"skill": "Equations of the form a sin\u03b8 + b cos\u03b8 = c"
+},
+"Q068": {
+"id": "jee-hostserver001-jaoe38c1lsfkwdj6",
+"year": "2024",
+"skill": "Proving and simplifying with fundamental identities"
+},
+"Q069": {
+"id": "jee-hostserver001-lsamiw6x",
+"year": "2024",
+"skill": "Existence of solutions: bounds and parameter conditions"
+},
+"Q070": {
+"id": "jee-hostserver001-lsaodfiz",
+"year": "2024",
+"skill": "Finding a sum or difference of angles from given ratios"
+},
+"Q071": {
+"id": "jee-hostserver001-lsblfc2j",
+"year": "2024",
+"skill": "Existence of solutions: bounds and parameter conditions"
+},
+"Q072": {
+"id": "jee-hostserver001-luy6z4wc",
+"year": "2024",
+"skill": "Triple angle formulae and the product sin\u03b8 sin(60\u00b0\u2212\u03b8) sin(60\u00b0+\u03b8)"
+},
+"Q073": {
+"id": "jee-hostserver001-lv2erh14",
+"year": "2024",
+"skill": "Existence of solutions: bounds and parameter conditions"
+},
+"Q074": {
+"id": "jee-hostserver001-lv3ve3z9",
+"year": "2024",
+"skill": "Exact values of sin 18\u00b0, cos 36\u00b0 and related angles"
+},
+"Q075": {
+"id": "jee-hostserver001-lv5grwfx",
+"year": "2024",
+"skill": "Finding all ratios from one given ratio"
+},
+"Q076": {
+"id": "jee-hostserver001-lv7v3v7b",
+"year": "2024",
+"skill": "Equations of the form a sin\u03b8 + b cos\u03b8 = c"
+},
+"Q077": {
+"id": "jee-hostserver001-lv9s20oc",
+"year": "2024",
+"skill": "Mixed trigonometric and algebraic equations: graphical counting"
+},
+"Q078": {
+"id": "jee-hostserver001-m6riijj5",
+"year": "2025",
+"skill": "Summation of sine and cosine series with angles in AP"
+},
+"Q079": {
+"id": "jee-hostserver001-m6rp5oyz",
+"year": "2025",
+"skill": "Equations reducible to a quadratic in one function"
+},
+"Q080": {
+"id": "jee-hostserver001-m9dqxpqy",
+"year": "2025",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q081": {
+"id": "jee-hostserver001-m9e5j1bs",
+"year": "2025",
+"skill": "Equations reducible to a quadratic in one function"
+},
+"Q082": {
+"id": "jee-hostserver001-m9fnuqmq",
+"year": "2025",
+"skill": "Mixed trigonometric and algebraic equations: graphical counting"
+},
+"Q083": {
+"id": "jee-hostserver001-m9ghxllg",
+"year": "2025",
+"skill": "Relations between sin\u03b8 and cos\u03b8: powers and elimination of a parameter"
+},
+"Q084": {
+"id": "jee-hostserver001-m9gxgbwc",
+"year": "2025",
+"skill": "Equations reducible to a quadratic in one function"
+},
+"Q085": {
+"id": "jee2025-jee_main_2025_02apr_s1_q16",
+"year": "2025",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q086": {
+"id": "jee2025-jee_main_2025_2301_s1_q15",
+"year": "2025",
+"skill": "Sum and difference formulae for sin, cos and tan"
+},
+"Q087": {
+"id": "jee2025-jee_main_2025_2301_s2_q08",
+"year": "2025",
+"skill": "Triple angle formulae and the product sin\u03b8 sin(60\u00b0\u2212\u03b8) sin(60\u00b0+\u03b8)"
+},
+"Q088": {
+"id": "jee2025-jee_main_2025_2901_s2_q15",
+"year": "2025",
+"skill": "Relations between sin\u03b8 and cos\u03b8: powers and elimination of a parameter"
+},
+"Q089": {
+"id": "pyq-jm-2026-01-21-s1-q16",
+"year": "2026",
+"skill": "Sum and difference formulae for sin, cos and tan"
+},
+"Q090": {
+"id": "pyq-jm-2026-01-22-s1-q24",
+"year": "2026",
+"skill": "Product forms sin(A+B)sin(A\u2212B) and cos\u00b2A \u2212 sin\u00b2B"
+},
+"Q091": {
+"id": "pyq-jm-2026-01-22-s2-q23",
+"year": "2026",
+"skill": "Finding a sum or difference of angles from given ratios"
+},
+"Q092": {
+"id": "pyq-jm-2026-01-23-s1-q02",
+"year": "2026",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q093": {
+"id": "pyq-jm-2026-01-23-s1-q04",
+"year": "2026",
+"skill": "Maximum and minimum of other trigonometric expressions"
+},
+"Q094": {
+"id": "pyq-jm-2026-01-23-s2-q06",
+"year": "2026",
+"skill": "Maximum and minimum of a sin\u03b8 + b cos\u03b8"
+},
+"Q095": {
+"id": "pyq-jm-2026-01-23-s2-q15",
+"year": "2026",
+"skill": "Sum and difference formulae for sin, cos and tan"
+},
+"Q096": {
+"id": "pyq-jm-2026-01-24-s1-q02",
+"year": "2026",
+"skill": "Products of cosines with doubling angles"
+},
+"Q097": {
+"id": "pyq-jm-2026-01-24-s1-q20",
+"year": "2026",
+"skill": "Sum and difference formulae for sin, cos and tan"
+},
+"Q098": {
+"id": "pyq-jm-2026-01-24-s2-q21",
+"year": "2026",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q099": {
+"id": "pyq-jm-2026-01-28-s1-q13",
+"year": "2026",
+"skill": "Sum and difference formulae for sin, cos and tan"
+},
+"Q100": {
+"id": "pyq-jm-2026-04-02-s1-q11",
+"year": "2026",
+"skill": "Triple angle formulae and the product sin\u03b8 sin(60\u00b0\u2212\u03b8) sin(60\u00b0+\u03b8)"
+},
+"Q101": {
+"id": "pyq-jm-2026-04-02-s1-q12",
+"year": "2026",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q102": {
+"id": "pyq-jm-2026-04-02-s2-q13",
+"year": "2026",
+"skill": "Maximum and minimum of other trigonometric expressions"
+},
+"Q103": {
+"id": "pyq-jm-2026-04-04-s1-q23",
+"year": "2026",
+"skill": "Summation of sine and cosine series with angles in AP"
+},
+"Q104": {
+"id": "pyq-jm-2026-04-04-s1-q24",
+"year": "2026",
+"skill": "Double angle formulae and expressions in tan\u03b8"
+},
+"Q105": {
+"id": "pyq-jm-2026-04-05-s1-q06",
+"year": "2026",
+"skill": "Finding a sum or difference of angles from given ratios"
+},
+"Q106": {
+"id": "pyq-jm-2026-04-05-s1-q12",
+"year": "2026",
+"skill": "Existence of solutions: bounds and parameter conditions"
+},
+"Q107": {
+"id": "pyq-jm-2026-04-05-s2-q23",
+"year": "2026",
+"skill": "Counting and summing solutions in a given interval"
+},
+"Q108": {
+"id": "pyq-jm-2026-04-06-s1-q14",
+"year": "2026",
+"skill": "Counting and summing solutions in a given interval"
+}
+}

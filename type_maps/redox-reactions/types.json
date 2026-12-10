@@ -1,0 +1,1701 @@
+{
+ "chapter": "Redox Reactions",
+ "subject": "Chemistry",
+ "slug": "redox-reactions",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Splits: RR04 (inert-pair stability, Q055, is not the highest/lowest-ON rule), RR17 (E° ranking vs halogen strength deciding the product), RR21 (KMnO4 conditions vs indicators/apparatus). RR16 recast as KMnO4/K2Cr2O7/iodide product by medium (took Q050, Q066; Q016 moved to RR15). Merged RR09 into RR06 and RR23 into RR24. Added RR29 (O/H/F exception ONs, places 2026 Q071) and RR30 (dual-role reagent, syllabus only). Q070 moved to RR18 (two active parts). Level 4 bands: RR11 (BH4-/ClO3-) and RR22 (basic MnO4- + KI). REAL GAP 1 = Q054 alkyne reduction, a Bhokal mis-tag from Hydrocarbons, held in out-of-scope RR31. Unsure: normality, n-factor, iodometry and double-indicator are beyond NCERT but still asked (2026); H2O2 types after the Hydrogen unit was dropped. Teacher: check RR30's need.",
+ "held_out_fit": "8/9 = 89%",
+ "n_types": 29,
+ "n_questions_placed": 72,
+ "warnings": [],
+ "types": [
+  {
+   "id": "RR01",
+   "name": "Spot the redox reaction by checking ON changes",
+   "deciding_idea": "A reaction is redox only if some element's oxidation number changes; acid-base, precipitation, double-displacement and hydrolysis reactions (even of Xe fluorides) keep every ON.",
+   "trap": "Hidden change: XeF4 + O2F2 -> XeF6 + O2 is redox because O in O2F2 is +1, while XeF6 hydrolysis to XeOF4 or XeO2F2 is not redox.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Concept of oxidation and reduction",
+   "subtopic": "Recognising redox reactions and their types: combination, decomposition, displacement, com...",
+   "variants": [
+    "L1: pick the displacement (Zn + AgCN) among metathesis/neutralisation reactions",
+    "L2: Xe fluoride or O2F2 reactions where the ON change is hidden",
+    "reject the one non-redox reaction among four"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2017": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.401,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-bUz5bDaiqt75drYS",
+    "jee-hostserver001-AZIQSjpVsC1nOZTE",
+    "jee-hostserver001-uOActAkQoaumecjQJo7k9k2k5epwqeu"
+   ],
+   "bhokal_topic": "Concept of oxidation and reduction",
+   "bhokal_subtopic": "Recognising redox reactions and their types: combination, decomposition, displacement, combustion",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-uOActAkQoaumecjQJo7k9k2k5epwqeu",
+   "anchor_level": "easy",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-uOActAkQoaumecjQJo7k9k2k5epwqeu"
+   }
+  },
+  {
+   "id": "RR02",
+   "name": "Classify a redox reaction: combination, decomposition, displacement, disproportionation",
+   "deciding_idea": "Classify by what happens to the elements: combination (species join, incl. CH4 combustion), decomposition (one compound splits, 2NaH -> 2Na + H2), metal/non-metal displacement (V2O5 + 5Ca), disproportionation (one element in one species goes both up and down).",
+   "trap": "Calling CH4 combustion a displacement, or forgetting that one reaction can be both redox and displacement (Zn + [Au(CN)2]-).",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Concept of oxidation and reduction",
+   "subtopic": "Recognising redox reactions and their types: combination, decomposition, displacement, com...",
+   "variants": [
+    "match list: four reactions to four types",
+    "which labels (redox, displacement, decomposition) fit one given reaction"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lh27pci2",
+    "pyq-jm-2025-01-28-s1-che-03"
+   ],
+   "bhokal_topic": "Concept of oxidation and reduction",
+   "bhokal_subtopic": "Recognising redox reactions and their types: combination, decomposition, displacement, combustion",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-01-28-s1-che-03",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2025-01-28-s1-che-03.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-01-28-s1-che-03"
+   }
+  },
+  {
+   "id": "RR03",
+   "name": "Name the oxidising agent and reducing agent in a reaction",
+   "deciding_idea": "The oxidising agent is the species whose element is reduced (ON falls) and the reducing agent the one whose element is oxidised; track the ON in every step, including both steps of a catalytic cycle.",
+   "trap": "Confusing 'species oxidised' with 'oxidising agent'; in the Fe3+-catalysed I-/S2O8^2- reaction Fe3+ oxidises I- and Fe2+ reduces S2O8^2-, not the reverse.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Concept of oxidation and reduction",
+   "subtopic": "Species oxidised, species reduced, oxidising agent and reducing agent in a reaction",
+   "variants": [
+    "which reaction shows the oxidising behaviour of conc. H2SO4 (S falls from +6)",
+    "L3: roles of the catalyst ion in each step of a catalysed redox cycle",
+    "classical definitions: removal of hydrogen or addition of an electronegative element as oxidation"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2006": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.652,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-vmryv46T98UL1Lk5",
+    "pyq-jm-2024-04-08-s1-che-17"
+   ],
+   "bhokal_topic": "Concept of oxidation and reduction",
+   "bhokal_subtopic": "Species oxidised, species reduced, oxidising agent and reducing agent in a reaction",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-08-s1-che-17",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2024-04-08-s1-che-17.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-08-s1-che-17"
+   }
+  },
+  {
+   "id": "RR04",
+   "name": "Oxidant, reductant or both from the element's ON range",
+   "deciding_idea": "An element at its highest ON can only be reduced (oxidant only), at its lowest only oxidised (reductant only), and at an intermediate ON it can act as both (H2SO3, HNO2, H2O2).",
+   "trap": "Taking NaH as an oxidant (H is -1, its lowest, so hydride is a reductant) or thinking SO4^2- or H3PO4 can reduce.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Concept of oxidation and reduction",
+   "subtopic": "Can a species act as oxidant, reductant or both: highest and lowest oxidation state",
+   "variants": [
+    "which compound cannot act as both (H3PO4 among H2SO3, HNO2, H2O2)",
+    "which cannot be an oxidising agent (N3-)",
+    "statement form: sodium hydride as an oxidising agent"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.23,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-vlhjHX6yKGZg6V7YU07k9k2k5idmyit",
+    "jee-hostserver001-91lPBnmet4BGfbFKjY1kmiunroc",
+    "jee-hostserver001-jaoe38c1lscrqpvw"
+   ],
+   "bhokal_topic": "Concept of oxidation and reduction",
+   "bhokal_subtopic": "Can a species act as oxidant, reductant or both: highest and lowest oxidation state",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: which compound cannot act as both (H3PO4 among H2SO3, HNO2, H2O2); which cannot be an oxidising agent (N3-); statement form: sodium hydride as an oxidising agent",
+   "anchor": "jee-hostserver001-jaoe38c1lscrqpvw",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lscrqpvw"
+   }
+  },
+  {
+   "id": "RR26",
+   "name": "Oxidant or reductant from stability of the ON (inert pair effect)",
+   "deciding_idea": "For heavy p-block ions the more stable state decides the role: Pb4+, Tl3+, Bi5+ are oxidants because the lower state is more stable, Sn2+ is a reductant because Sn4+ is more stable, while Sn4+, Pb2+ and Tl+ are stable and do not act.",
+   "trap": "Applying the highest-ON rule and calling Sn4+ an oxidant, or Pb2+ a reductant.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Concept of oxidation and reduction",
+   "subtopic": "Can a species act as oxidant, reductant or both: stability of oxidation states (inert pair effect)",
+   "variants": [
+    "count the oxidising ions among Sn4+, Sn2+, Pb2+, Pb4+, Tl3+, Tl+",
+    "which ion is the strongest reducing agent among Ge2+, Sn2+, Pb2+"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-04-06-s2-che-12"
+   ],
+   "bhokal_topic": "Concept of oxidation and reduction",
+   "bhokal_subtopic": "Can a species act as oxidant, reductant or both: highest and lowest oxidation state",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-06-s2-che-12",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2024-04-06-s2-che-12.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-06-s2-che-12"
+   }
+  },
+  {
+   "id": "RR05",
+   "name": "ON in the product of a non-redox change (dichromate to chromate, chromyl chloride)",
+   "deciding_idea": "Know the product of a familiar non-redox reaction and see that the metal keeps its ON: Cr2O7^2- + OH- gives CrO4^2- and K2Cr2O7 + KCl + conc. H2SO4 gives CrO2Cl2, Cr +6 in both.",
+   "trap": "Assuming dichromate is reduced to Cr3+ just because it is a well-known oxidant.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Oxidation number",
+   "subtopic": "Rules for oxidation number and assigning it in simple compounds and ions",
+   "variants": [
+    "ON of Cr after dichromate is treated with base",
+    "ON of Cr in the chromyl chloride test product",
+    "Xe keeps +6 in the partial hydrolysis product of XeF6"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.968,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lsda2rjf",
+    "jee-hostserver001-9KUPMuqvsxidkPpuBO1klue8sl2"
+   ],
+   "bhokal_topic": "Oxidation number",
+   "bhokal_subtopic": "Rules for oxidation number and assigning it in simple compounds and ions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsda2rjf",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsda2rjf"
+   }
+  },
+  {
+   "id": "RR06",
+   "name": "ON of an element by the sum rule (oxoacids, oxoanions, oxides): value, sum or order",
+   "deciding_idea": "Fix O = -2, H = +1, alkali metal = +1 and the overall charge, solve for the one unknown atom, then add or order the values as asked.",
+   "trap": "Using the ion charge wrongly in a potassium salt (Fe in K2FeO4 is +6), or taking N in N2O as +2 and breaking the order.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Oxidation number",
+   "subtopic": "Oxidation number of the central atom in oxoacids, oxoanions and oxides",
+   "variants": [
+    "sum of ONs of Cr, Mn, Fe in K2Cr2O7, KMnO4, K2FeO4",
+    "order of N in N2O, NO, N2O3, NO2, NO3-",
+    "sum of Br ONs in bromic and perbromic acid",
+    "pick the compound or Stock name with a given ON",
+    "L3: change in Xe ON from XeF4 to its hydrolysis product XeO3"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.824,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ILZMXBbS6Wf9jXCoyj6rP",
+    "jee-hostserver001-uNrZvCorxnp4BUjUHOjgy2xukeyh0ywx",
+    "jee-hostserver001-9qj8Tm9aeBraxksqGm1kmm1cgbf",
+    "jee-hostserver001-1ldolmvvn",
+    "pyq-jm-2023-04-10-s2-q88"
+   ],
+   "bhokal_topic": "Oxidation number",
+   "bhokal_subtopic": "Oxidation number of the central atom in oxoacids, oxoanions and oxides",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 4,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2023-04-10-s2-q88",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2023-04-10-s2-q88.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldolmvvn",
+    "medium": "pyq-jm-2023-04-10-s2-q88"
+   }
+  },
+  {
+   "id": "RR07",
+   "name": "ON from structure: peroxy, S-S, P-P links and average ON",
+   "deciding_idea": "When atoms of one element sit in different bonding environments (peroxide O, S-S or P-P bond, P-H), the formula gives only an average ON; the structure gives each atom's real ON.",
+   "trap": "Giving every S in S4O6^2- +2.5, Cr in CrO5 +10, or S in H2SO5 / H2S2O8 +8 / +7 instead of +6 with peroxide oxygen.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Oxidation number",
+   "subtopic": "Oxidation number in compounds with peroxy, S-S, P-P or P-H links and average oxidation num...",
+   "variants": [
+    "ON of P in H4P2O7, H4P2O5 and hypophosphoric acid H4P2O6 (P-P bond)",
+    "which sulphur oxoacid has S in two different ONs (thiosulphate, tetrathionate)",
+    "L3: CrO5, H2SO5, K2S2O8 with peroxide links; Fe3O4 / Pb3O4 mixed oxides (average 8/3)",
+    "carbon atoms in one organic molecule (CH3COOH: -3 and +3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.249,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krz034xm",
+    "pyq-jm-2022-06-28-s2-che-11",
+    "jee-hostserver001-1ldpq62ve"
+   ],
+   "bhokal_topic": "Oxidation number",
+   "bhokal_subtopic": "Oxidation number in compounds with peroxy, S-S, P-P or P-H links and average oxidation number",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: ON of P in H4P2O7, H4P2O5 and hypophosphoric acid H4P2O6 (P-P bond); which sulphur oxoacid has S in two different ONs (thiosulphate, tetrathionate); L3: CrO5, H2SO5, K2S2O8 with peroxide links; Fe3O4 / Pb3O4 mixed oxides (average 8/3); carbon atoms in one organic molecule (CH3COOH: -3 and +3)",
+   "anchor": "pyq-jm-2022-06-28-s2-che-11",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2022-06-28-s2-che-11.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldpq62ve",
+    "medium": "pyq-jm-2022-06-28-s2-che-11"
+   }
+  },
+  {
+   "id": "RR08",
+   "name": "ON of a metal in complexes, oxo-cations and double salts",
+   "deciding_idea": "Neutral ligands (CO, NH3, H2O) add 0, anionic ligands add their charge, and oxo-cations such as VO^2+ carry the charge shown; solve for the metal.",
+   "trap": "Giving CO a -1 charge (Fe in Fe(CO)5 is 0) or reading VO^2+ as a neutral oxide.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Oxidation number",
+   "subtopic": "Oxidation state of the metal in coordination complexes and double salts",
+   "variants": [
+    "sum of metal ONs in Fe(CO)5, VO^2+ and WO3",
+    "metal ON in [Fe(CN)6]3-, Ni(CO)4 or Mohr's salt"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgyt55ii"
+   ],
+   "bhokal_topic": "Oxidation number",
+   "bhokal_subtopic": "Oxidation state of the metal in coordination complexes and double salts",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgyt55ii",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgyt55ii"
+   }
+  },
+  {
+   "id": "RR10",
+   "name": "Change in ON / electrons gained or lost in a given change",
+   "deciding_idea": "Electrons per formula unit = change in ON of the active atom x the number of those atoms, read from the given reactant and product.",
+   "trap": "Mixing per-atom and per-ion counts: C in C2O4^2- -> CO2 changes by 1 per C but 2 per ion; Cr2O7^2- -> 2Cr3+ is 3 per Cr but 6 per ion.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Oxidation number",
+   "subtopic": "Change in oxidation number and electrons transferred, finding the product's oxidation stat...",
+   "variants": [
+    "which change has a change of five (MnO4- -> Mn2+)",
+    "change in ON of C when oxalate becomes CO2 at the KMnO4 end point",
+    "L3 combo: Mn ON difference plus d-electron count of another product"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krxb954p",
+    "pyq-jm-2022-07-27-s1-che-28",
+    "jee-hostserver001-m9ghxnw0"
+   ],
+   "bhokal_topic": "Oxidation number",
+   "bhokal_subtopic": "Change in oxidation number and electrons transferred, finding the product's oxidation state",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: which change has a change of five (MnO4- -> Mn2+); change in ON of C when oxalate becomes CO2 at the KMnO4 end point; L3 combo: Mn ON difference plus d-electron count of another product",
+   "anchor": "pyq-jm-2022-07-27-s1-che-28",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2022-07-27-s1-che-28.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-07-27-s1-che-28",
+    "medium": "jee-hostserver001-m9ghxnw0"
+   }
+  },
+  {
+   "id": "RR11",
+   "name": "Balance a redox equation in acidic medium (half-reaction method)",
+   "deciding_idea": "Balance each half for the active atom, then O with H2O, H with H+ and charge with electrons; scale the halves so the electrons cancel and read the asked coefficient or n.",
+   "trap": "Wrong H+ count (2MnO4- + 5C2O4^2- needs 16 H+, i.e. 8 per MnO4-), or missing that H (-1 to +1), not B, is oxidised in BH4-.",
+   "level": "1-4",
+   "shape": "numerical",
+   "topic": "Balancing redox equations",
+   "subtopic": "Ion-electron (half-reaction) method in acidic medium",
+   "variants": [
+    "coefficients x, y, z for MnO4- / C2O4^2- / H+",
+    "sum X + Y + Z for Cr2O7^2- with Fe2+",
+    "half reaction of Cr2O7^2- (14 H+, 6 e-, 2Cr3+)",
+    "moles of H+ needed per mole MnO4- with oxalate",
+    "L4: unfamiliar pair (BH4- + ClO3- -> H2BO3- + Cl-) where the oxidised atom is hidden and n = total electrons in the balanced equation (24) for the Nernst equation"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2013": 1,
+    "2021": 1,
+    "2023": 1,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.425,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2013-04-07-chem-p212c1n016",
+    "pyq-jm-2021-03-16-s1-q57",
+    "jee-hostserver001-1lgp3h0ep",
+    "jee-hostserver001-jaoe38c1lsda6dnv",
+    "jee-hostserver001-lsbmpghu",
+    "pyq-jm-2026-01-28-s1-q75"
+   ],
+   "bhokal_topic": "Balancing redox equations",
+   "bhokal_subtopic": "Ion-electron (half-reaction) method in acidic medium",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-jaoe38c1lsda6dnv",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsbmpghu",
+    "medium": "jee-hostserver001-jaoe38c1lsda6dnv",
+    "hard": "pyq-jm-2026-01-28-s1-q75"
+   }
+  },
+  {
+   "id": "RR12",
+   "name": "Balance a redox equation in basic medium",
+   "deciding_idea": "Balance as in acid, then add OH- to both sides to remove every H+ (or balance O and H with OH-/H2O directly) and read the asked coefficient.",
+   "trap": "Leaving H+ in a basic-medium equation, or treating S8 -> S2- + S2O3^2- (disproportionation) as two separate reactions with separate S8.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Balancing redox equations",
+   "subtopic": "Balancing in basic medium and finding the sum of coefficients",
+   "variants": [
+    "MnO4- + I- -> MnO2 + I2 in base: coefficient of OH-",
+    "L3: S8 disproportionation in alkali: coefficient of OH-",
+    "P4 + OH- -> PH3 + H2PO2-"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.968,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s1-q57",
+    "pyq-jm-2024-01-30-s1-che-29"
+   ],
+   "bhokal_topic": "Balancing redox equations",
+   "bhokal_subtopic": "Balancing in basic medium and finding the sum of coefficients",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-01-30-s1-che-29",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2024-01-30-s1-che-29.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-01-30-s1-che-29"
+   }
+  },
+  {
+   "id": "RR13",
+   "name": "Which species can disproportionate, and into what products",
+   "deciding_idea": "Only a species whose element is in an intermediate ON (with stable states above and below) can disproportionate; its products lie one above and one below that ON.",
+   "trap": "Picking ClO4- / BrO4- (highest ON) or F2 (no positive ON) as able to disproportionate, or choosing a product pair that is not one up and one down.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Special redox behaviour",
+   "subtopic": "Disproportionation and comproportionation reactions",
+   "variants": [
+    "which oxyanion of Cl or Br does NOT disproportionate",
+    "which halogens can (Cl2, Br2, I2 but not F2)",
+    "products: HOCl -> HCl + HClO3; MnO4^2- in acid -> MnO4- + MnO2"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2006": 1,
+    "2021": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.229,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2006-04-30-chem-p505c0n040",
+    "pyq-jm-2021-07-20-s1-che-20",
+    "pyq-jm-2024-04-08-s1-che-14",
+    "pyq-jm-2025-01-22-s2-che-20",
+    "pyq-jm-2026-01-21-s1-q56"
+   ],
+   "bhokal_topic": "Special redox behaviour",
+   "bhokal_subtopic": "Disproportionation and comproportionation reactions",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 4,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-21-s1-q56",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2026-01-21-s1-q56.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-21-s1-q56"
+   }
+  },
+  {
+   "id": "RR14",
+   "name": "Is this reaction a disproportionation (or comproportionation)?",
+   "deciding_idea": "A reaction is a disproportionation only when one element in a single species is both oxidised and reduced; check every element's ON across the given equation.",
+   "trap": "Calling a half-reaction, or a reaction where two different elements change, a disproportionation; missing that 2H2O2 -> 2H2O + O2 and 2NO2 + H2O -> HNO3 + HNO2 are disproportionations.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Special redox behaviour",
+   "subtopic": "Disproportionation and comproportionation reactions",
+   "variants": [
+    "pick the disproportionation among four Mn reactions",
+    "reject the one that is not a disproportionation",
+    "comproportionation as the reverse case (Ag2+ + Ag -> 2Ag+, IO3- + 5I- -> 3I2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 0.819,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-26-s2-che-08",
+    "pyq-jm-2022-07-26-s1-che-08"
+   ],
+   "bhokal_topic": "Special redox behaviour",
+   "bhokal_subtopic": "Disproportionation and comproportionation reactions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-26-s2-che-08",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2022-06-26-s2-che-08.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-06-26-s2-che-08"
+   }
+  },
+  {
+   "id": "RR15",
+   "name": "H2O2 as oxidant or reductant: role and products",
+   "deciding_idea": "H2O2 (O at -1) is an oxidant when it ends as H2O/OH- (O to -2) and a reductant when it releases O2 (O to 0); the products and coefficients follow from that role.",
+   "trap": "Calling H2O2 an oxidant in a reaction that gives O2 (with Cl2, KIO4 or I2 in base it is the reductant).",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Special redox behaviour",
+   "subtopic": "Hydrogen peroxide as oxidising and reducing agent",
+   "variants": [
+    "which equation shows the oxidising nature of H2O2",
+    "which half reactions show its reducing action",
+    "L3: products and coefficient sum of H2O2 with Fe2+ (base) and with MnO4- (acid)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2014": 1,
+    "2020": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.659,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-6gt8nqdfhZsoiXTH",
+    "pyq-jm-2021-02-25-s1-che-A02",
+    "pyq-jm-2020-09-04-s2-q49"
+   ],
+   "bhokal_topic": "Special redox behaviour",
+   "bhokal_subtopic": "Hydrogen peroxide as oxidising and reducing agent",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-25-s1-che-A02",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2021-02-25-s1-che-A02.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-02-25-s1-che-A02",
+    "medium": "pyq-jm-2020-09-04-s2-q49"
+   }
+  },
+  {
+   "id": "RR16",
+   "name": "Product of KMnO4 / K2Cr2O7 / iodide by medium, and its ON",
+   "deciding_idea": "MnO4- goes to Mn2+ in acid, MnO2 in neutral or faintly alkaline and MnO4^2- in strong alkali; Cr2O7^2- goes to Cr3+; I- goes to I2 in acid but to IO3- with alkaline MnO4-.",
+   "trap": "Writing Mn2+ for a basic-medium reaction (KMnO4 + H2O2 in base gives MnO2, Mn +4), or I2 for iodide with alkaline MnO4-.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Oxidation number",
+   "subtopic": "Change in oxidation number and electrons transferred, finding the product's oxidation state",
+   "variants": [
+    "ON of Mn in the product with H2O2 in basic medium (+4)",
+    "main Mn product with H2O2 in acid (Mn2+)",
+    "what I- becomes with MnO4- in alkaline medium (IO3-)",
+    "ON of Cr in the product of KI + acidified K2Cr2O7 (+3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 2,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.709,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-07-25-s1-che-08",
+    "pyq-jm-2022-07-27-s2-che-27",
+    "jee-hostserver001-jaoe38c1lsfjzybv",
+    "pyq-jm-2026-01-23-s2-q63"
+   ],
+   "bhokal_topic": "Special redox behaviour",
+   "bhokal_subtopic": "Hydrogen peroxide as oxidising and reducing agent",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 4,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-23-s2-q63",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2026-01-23-s2-q63.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-23-s2-q63"
+   }
+  },
+  {
+   "id": "RR17",
+   "name": "Rank oxidising or reducing agents from E° values",
+   "deciding_idea": "A lower (more negative) standard reduction potential makes the reduced form a stronger reducing agent and a higher E° makes the oxidised form a stronger oxidant; a reductant can reduce any oxidant above it in the series.",
+   "trap": "Ranking the reduced forms (Fe2+, Co2+) as if E° measured their reducing power, i.e. reading the series the wrong way round.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Electrochemical series and cells",
+   "subtopic": "Electrochemical series and standard reduction potentials",
+   "variants": [
+    "order of reducing power of Al, Cr, Fe2+, Co2+ from E° values",
+    "strongest oxidant or reductant in a list",
+    "is a displacement feasible (Zn in CuSO4 vs Cu in ZnSO4; which metal gives H2 with acid)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2026-01-22-s2-q63"
+   ],
+   "bhokal_topic": "Electrochemical series and cells",
+   "bhokal_subtopic": "Electrochemical series and standard reduction potentials",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s2-q63",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2026-01-22-s2-q63.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-22-s2-q63"
+   }
+  },
+  {
+   "id": "RR27",
+   "name": "Halogen oxidising power decides the product (F2 > Cl2 > Br2 > I2)",
+   "deciding_idea": "A stronger oxidant takes the same reductant to a higher ON: Br2 or Cl2 oxidise S2O3^2- to SO4^2- (S +6) but weaker I2 only to S4O6^2- (S +2.5), and a halogen displaces only the halides below it.",
+   "trap": "Explaining the difference as bromine being oxidised or iodine being the stronger oxidant, or thinking I2 can displace Cl- or Br-.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Electrochemical series and cells",
+   "subtopic": "Relative oxidising power of halogens (electrochemical series)",
+   "variants": [
+    "justify thiosulphate's different products with I2 and Br2",
+    "which halogen displacement reaction is feasible",
+    "F2 oxidises water to O2 while I2 cannot"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-04-08-s1-che-09"
+   ],
+   "bhokal_topic": "Electrochemical series and cells",
+   "bhokal_subtopic": "Electrochemical series and standard reduction potentials",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-08-s1-che-09",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2024-04-08-s1-che-09.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-08-s1-che-09"
+   }
+  },
+  {
+   "id": "RR18",
+   "name": "n-factor of a species in its reaction (two active parts, mixtures, medium)",
+   "deciding_idea": "n-factor = total ON change per formula unit in that reaction, counting every part that changes: FeC2O4 gives 3 (Fe2+ and oxalate), Fe2(C2O4)3 gives 6, FeSO4 1, Fe2(SO4)3 0.",
+   "trap": "Taking n = 1 for ferrous oxalate (forgetting oxalate is oxidised too) or giving an Fe3+ sulphate an n-factor.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Equivalent weight and n-factor",
+   "subtopic": "n-factor in a specific reaction: disproportionation, salts with two active atoms and given...",
+   "variants": [
+    "volume of K2Cr2O7 for a given mass of ferrous oxalate",
+    "moles of KMnO4 to oxidise a mixture of FeC2O4, Fe2(C2O4)3, FeSO4 and Fe2(SO4)3",
+    "equivalent mass of KMnO4 in acid / neutral / strong alkali (M/5, M/3, M/1)",
+    "n-factor in a disproportionation (Cl2 -> Cl- + ClO3-, n = 5/3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-slYLNkJOzOyAXojifajgy2xukfq9pezo",
+    "pyq-jm-2026-04-04-s1-q56"
+   ],
+   "bhokal_topic": "Equivalent weight and n-factor",
+   "bhokal_subtopic": "n-factor in a specific reaction: disproportionation, salts with two active atoms and given products",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: volume of K2Cr2O7 for a given mass of ferrous oxalate; moles of KMnO4 to oxidise a mixture of FeC2O4, Fe2(C2O4)3, FeSO4 and Fe2(SO4)3; equivalent mass of KMnO4 in acid / neutral / strong alkali (M/5, M/3, M/1); n-factor in a disproportionation (Cl2 -> Cl- + ClO3-, n = 5/3)",
+   "anchor": "pyq-jm-2026-04-04-s1-q56",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2026-04-04-s1-q56.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-04-s1-q56"
+   }
+  },
+  {
+   "id": "RR19",
+   "name": "Law of equivalence with n-factors worked out from ON changes",
+   "deciding_idea": "Equivalents of oxidant = equivalents of reductant (M x V x n), with each n-factor found from the ON change to the stated products.",
+   "trap": "Using n = 1 or 2 for thiosulphate going to sulphate (it is 8) or 6 for chromate going to Cr(OH)4- (it is 3).",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Equivalent weight and n-factor",
+   "subtopic": "Law of equivalence: reacting ratio of oxidant and reductant",
+   "variants": [
+    "volume of CrO4^2- for S2O3^2- -> SO4^2- in base",
+    "L3: find the unknown final ON of a metal ion from the moles of oxidant it consumed"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-25-s1-che-02"
+   ],
+   "bhokal_topic": "Equivalent weight and n-factor",
+   "bhokal_subtopic": "Law of equivalence: reacting ratio of oxidant and reductant",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-25-s1-che-02",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2021-02-25-s1-che-02.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-02-25-s1-che-02"
+   }
+  },
+  {
+   "id": "RR20",
+   "name": "KMnO4 / K2Cr2O7 titration: volume, molarity or mass",
+   "deciding_idea": "Use the balanced ratio (2 MnO4- : 5 C2O4^2-, 1 MnO4- : 5 Fe2+, 1 Cr2O7^2- : 6 Fe2+) or n-factors to turn one measured quantity into the asked one.",
+   "trap": "Using a 1:1 ratio, or forgetting that Mohr's salt supplies only Fe2+ (n = 1) while oxalic acid has n = 2.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Redox titrations",
+   "subtopic": "Titrations with potassium permanganate and potassium dichromate",
+   "variants": [
+    "molarity of KMnO4 from an oxalic acid titre",
+    "mass or molarity of K2Cr2O7 for a volume of Mohr's salt",
+    "volume left in a 50 mL burette after the end point",
+    "strength of oxalic acid dihydrate solution"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2011": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.662,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2011-05-01-chem-p017c0n008",
+    "jee-hostserver001-1ks1jhofn",
+    "jee-hostserver001-1l55oahmw",
+    "jee-hostserver001-lv0vyra5",
+    "pyq-jm-2026-01-23-s2-q73"
+   ],
+   "bhokal_topic": "Redox titrations",
+   "bhokal_subtopic": "Titrations with potassium permanganate and potassium dichromate",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-23-s2-q73",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2026-01-23-s2-q73.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-23-s2-q73",
+    "medium": "jee-hostserver001-1l55oahmw"
+   }
+  },
+  {
+   "id": "RR21",
+   "name": "KMnO4 titration conditions: dil. H2SO4 only, warm oxalic acid, Mn2+ autocatalysis",
+   "deciding_idea": "KMnO4 titrations use dilute H2SO4 only (HCl is oxidised to Cl2, HNO3 is itself an oxidant); oxalic acid is warmed to about 60 °C because the reaction is slow until Mn2+ forms and catalyses it, while Fe2+ (FAS) reacts fast cold; KMnO4 is its own indicator.",
+   "trap": "Thinking HCl fails because it adds extra H+, or that the FAS titration also needs heating.",
+   "level": "1-3",
+   "shape": "statements",
+   "topic": "Redox titrations",
+   "subtopic": "Titrations with potassium permanganate and potassium dichromate: conditions and indicators",
+   "variants": [
+    "why HCl makes the oxalic acid / KMnO4 result unsatisfactory",
+    "L3 statement pair: heating for oxalic acid but not FAS, and the reason (Mn2+ autocatalysis)",
+    "self-indicator: end point is the first permanent pink"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2008": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.018,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2008-04-27-chem-p017c0n013",
+    "jee-hostserver001-m6w9o93c",
+    "jee2025-jee_main_2025_2801_s1_q68"
+   ],
+   "bhokal_topic": "Redox titrations",
+   "bhokal_subtopic": "Titrations with potassium permanganate and potassium dichromate",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6w9o93c",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6w9o93c"
+   }
+  },
+  {
+   "id": "RR28",
+   "name": "Indicators and apparatus: acid-base vs redox titrations",
+   "deciding_idea": "Acid-base indicators respond to pH (phenolphthalein, methyl orange) and redox indicators to electrode potential (diphenylamine, starch for I2, KMnO4 itself); an HCl vs NaOH titration needs burette, pipette, tile and indicator but no heating.",
+   "trap": "Swapping the two statements (redox indicators sensitive to pH), or thinking a Bunsen burner is needed for HCl vs NaOH.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Redox titrations",
+   "subtopic": "Acid-base and redox titrations: indicators and apparatus",
+   "variants": [
+    "statement pair on what redox and acid-base indicators sense",
+    "which apparatus is not needed for HCl vs NaOH",
+    "which indicator suits a given titration"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.774,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-fJgmdZRvqRLiiFd7mUjgy2xukevksjwi",
+    "jee-hostserver001-1lgys8ty2"
+   ],
+   "bhokal_topic": "Redox titrations",
+   "bhokal_subtopic": "Acid-base neutralisation and other volumetric calculations with normality",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgys8ty2",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgys8ty2"
+   }
+  },
+  {
+   "id": "RR22",
+   "name": "Iodometric titration: oxidant frees I2 from KI, I2 titrated with hypo",
+   "deciding_idea": "Equivalents of oxidant = equivalents of I2 liberated = moles of S2O3^2- (n = 1), so hypo used equals the electrons the oxidant took (2Cu2+ -> I2 -> 2S2O3^2-).",
+   "trap": "Using n = 5 for MnO4- in basic medium (it is 3, to MnO2), or not checking that KI is in excess before counting I2.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Redox titrations",
+   "subtopic": "Iodometric and iodimetric titrations",
+   "variants": [
+    "L3: molarity of Cu2+ from the hypo titre with excess KI",
+    "L3: MnO4- (basic) + excess KI, find the hypo molarity",
+    "L4: MnO4- (basic) + KI with a limiting-reagent check, find the hypo volume in L"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 2.91,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6i6eqso",
+    "pyq-jm-2026-01-28-s1-q71",
+    "pyq-jm-2026-04-06-s2-che-73"
+   ],
+   "bhokal_topic": "Redox titrations",
+   "bhokal_subtopic": "Iodometric and iodimetric titrations",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: L3: molarity of Cu2+ from the hypo titre with excess KI; L3: MnO4- (basic) + excess KI, find the hypo molarity; L4: MnO4- (basic) + KI with a limiting-reagent check, find the hypo volume in L",
+   "anchor": "pyq-jm-2026-01-28-s1-q71",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2026-01-28-s1-q71.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-06-s2-che-73",
+    "hard": "pyq-jm-2026-01-28-s1-q71"
+   }
+  },
+  {
+   "id": "RR24",
+   "name": "Acid-base equivalents: N = M x n-factor, neutralisation and leftover",
+   "deciding_idea": "Equivalents of acid = equivalents of base (N x V, with N = M x basicity or acidity); use it to find basicity, a leftover normality after mixing, a needed volume or water of crystallisation.",
+   "trap": "Forgetting n = 2 for H2SO4, Na2CO3 or M(OH)2, or dividing a leftover by the wrong total volume.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Redox titrations",
+   "subtopic": "Acid-base neutralisation and other volumetric calculations with normality",
+   "variants": [
+    "basicity of an acid from neutralisation volumes",
+    "normality of H2SO4 left after partial neutralisation",
+    "x in Na2CO3.xH2O from a given normality",
+    "volume of a pure acid of given density needed"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2022": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.593,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-DD98dZed5YgA5ZUouyjgy2xukfchmxk0",
+    "jee-hostserver001-1l59rrtym",
+    "jee-hostserver001-1l6ku767y",
+    "jee-hostserver001-1lduligif"
+   ],
+   "bhokal_topic": "Redox titrations",
+   "bhokal_subtopic": "Acid-base neutralisation and other volumetric calculations with normality",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-1l59rrtym",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l59rrtym",
+    "medium": "jee-hostserver001-1lduligif"
+   }
+  },
+  {
+   "id": "RR25",
+   "name": "Double-indicator titration of a NaOH / Na2CO3 mixture",
+   "deciding_idea": "The phenolphthalein end point = all NaOH + half of Na2CO3 (to NaHCO3); the methyl-orange step = the other half, so the second titre alone fixes Na2CO3.",
+   "trap": "Counting Na2CO3 fully at the phenolphthalein stage, or using the total titre for NaOH.",
+   "level": "3",
+   "shape": "numerical",
+   "topic": "Redox titrations",
+   "subtopic": "Acid-base neutralisation and other volumetric calculations with normality",
+   "variants": [
+    "weight % of Na2CO3 or NaOH in an impure mixture",
+    "NaHCO3 + Na2CO3 mixture version"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jR6G1U3lIXmR5hprc61klsc56n9"
+   ],
+   "bhokal_topic": "Redox titrations",
+   "bhokal_subtopic": "Acid-base neutralisation and other volumetric calculations with normality",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jR6G1U3lIXmR5hprc61klsc56n9",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jR6G1U3lIXmR5hprc61klsc56n9"
+   }
+  },
+  {
+   "id": "RR29",
+   "name": "ON of O, H and F in special compounds (OF2, peroxides, superoxides, hydrides)",
+   "deciding_idea": "F is always -1 and the more electronegative partner takes the negative ON, so O is +2 in OF2, +1 in O2F2, -1 in peroxides, -1/2 in superoxides, -2 in normal oxides, and H is -1 in metal hydrides.",
+   "trap": "Writing O as -2 in OF2, Na2O2 or KO2, or H as +1 in NaH or CaH2.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Oxidation number",
+   "subtopic": "Oxidation number of oxygen, hydrogen and metals in peroxides, superoxides, fluorides and hydrides",
+   "variants": [
+    "statement pair: electronegativity F > O > N and O is +2 in OF2, -2 in Na2O",
+    "ON of O in KO2, BaO2, O2F2",
+    "ON of H in NaH or LiAlH4"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (held-out Q071); NCERT ON rules",
+   "question_ids": [
+    "pyq-jm-2026-04-05-s1-q58"
+   ],
+   "bhokal_topic": "Oxidation number",
+   "bhokal_subtopic": "Oxidation number of oxygen, hydrogen and metals in peroxides, superoxides, fluorides and hydrides",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-05-s1-q58",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/redox-reactions/anchor_imgs/pyq-jm-2026-04-05-s1-q58.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-05-s1-q58"
+   }
+  },
+  {
+   "id": "RR30",
+   "name": "One reagent, two roles in a molecular equation (HCl with KMnO4, HNO3 with Cu)",
+   "deciding_idea": "Balance the molecular equation by ON change, then split the reagent's coefficient into the part whose ON changes (reductant/oxidant) and the part that only supplies ions (acid or salt former).",
+   "trap": "Saying all 16 HCl in 2KMnO4 + 16HCl are oxidised (only 10 give Cl2), or all 4 HNO3 with Cu are reduced (only 2 give NO2).",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Balancing redox equations",
+   "subtopic": "Oxidation-number method for molecular equations",
+   "variants": [
+    "moles of HCl acting as reductant per mole of KMnO4",
+    "fraction of HNO3 acting as oxidant with Cu (dilute or conc.)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (NCERT oxidation-number method of balancing; classic KMnO4 + HCl and Cu + HNO3 equations)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "RR31",
+   "name": "Alkyne reduction: Lindlar/Pd (cis) vs Na in liquid NH3 (trans) [Hydrocarbons]",
+   "deciding_idea": "Catalytic H2 on a poisoned Pd catalyst gives the cis-alkene, Na in liquid NH3 gives the trans-alkene.",
+   "trap": "Swapping cis and trans products.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Special redox behaviour",
+   "subtopic": "Oxidation and reduction in organic reactions: hydrogenation",
+   "variants": [
+    "identify the alkyne and product from the given alkene"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "skeletal alkene structure"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Alkyne reduction stereochemistry is a Hydrocarbons idea (Bhokal mis-tag), not a Redox Reactions type; tested in Hydrocarbons.",
+   "evidence": "Bhokal mis-tag (2024 question belongs to Hydrocarbons)",
+   "question_ids": [
+    "pyq-jm-2024-02-01-s2-che-12"
+   ],
+   "bhokal_topic": "Special redox behaviour",
+   "bhokal_subtopic": "Oxidation and reduction in organic reactions: hydrogenation, SeO2 oxidation, carbon oxidation state",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 64,
+  "real_mix": {
+   "easy": 56,
+   "medium": 41,
+   "hard": 3
+  },
+  "real_pic_share": 2,
+  "anchor_mix": {
+   "easy": 56,
+   "medium": 41,
+   "hard": 4
+  },
+  "n_anchors": 27,
+  "types_in_scope": 28,
+  "types_test_count_2": 11,
+  "questions_if_all_asked": 39,
+  "types_picture_yes": 0,
+  "types_picture_depends": 0
+ }
+}

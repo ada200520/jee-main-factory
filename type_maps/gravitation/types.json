@@ -1,0 +1,2516 @@
+{
+ "chapter": "Gravitation",
+ "subject": "Physics",
+ "slug": "gravitation",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "minor fixes",
+ "review_notes": "Splits: G03 (fixed COM vs collision-time scaling, new G42), G33 (orbit after collision vs ellipse extremes by energy + L, new G38), G36 (Q060 relative angular speed, new G39). Merged G24 into G22 (KE to infinity = escape speed in energy form). Added G40 (PE of a system of particles, held-out Q174) and G41 (air drag, syllabus). Moved Q061 to G36 (same planet ratio) and Q176 to G22. Bhokal mis-tag: Q083 (dam mgh power, Work-Energy-Power) sits in G21; its variant removed, do not use it as an anchor. Unsure: G26 self-energy 3GM^2/5R is beyond NCERT but asked 2021, kept; G12 tunnel SHM kept. Teacher check: G10 small-h vs exact h = d kept as one type with a level-4 variant.",
+ "held_out_fit": "9/10 = 90%",
+ "n_types": 41,
+ "n_questions_placed": 179,
+ "warnings": [],
+ "types": [
+  {
+   "id": "G01",
+   "name": "Force between point masses and superposition",
+   "deciding_idea": "Net force = Gm1m2/r^2 per pair, added as vectors (also when mass is transferred or distance changed)",
+   "trap": "adding magnitudes instead of vectors; forgetting that the product of masses changes when mass is transferred; missing the diagonal pair in a square",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Newton's law of gravitation",
+   "subtopic": "Net gravitational force on a mass by superposition of point masses",
+   "variants": [
+    "mass transferred between two bodies: product m1*m2 changes",
+    "collinear or square-corner masses: vector sum including the diagonal pair (easy to medium)",
+    "two touching uniform spheres: each acts as a point at its centre, mass proportional to density*R^3, so F proportional to R^4"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "square with the masses marked at its corners"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 2,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.709,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l55jw5xz",
+    "jee-hostserver001-1l6dy2uti",
+    "jee-hostserver001-jaoe38c1lse61sz2",
+    "pyq-jm-2026-01-22-s1-q33"
+   ],
+   "bhokal_topic": "Newton's law of gravitation",
+   "bhokal_subtopic": "Net gravitational force on a mass by superposition of point masses",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lse61sz2",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l55jw5xz",
+    "medium": "jee-hostserver001-jaoe38c1lse61sz2"
+   }
+  },
+  {
+   "id": "G02",
+   "name": "Force by extended bodies: ring, rod, arc",
+   "deciding_idea": "Integrate or use symmetry: ring on axis, rod along a line, semicircular arc at centre",
+   "trap": "using total mass at centre of mass for a nearby rod/arc; missing symmetry cancellation",
+   "level": "3",
+   "shape": "chain",
+   "topic": "Newton's law of gravitation",
+   "subtopic": "Gravitational force due to extended bodies: ring, rod, arc and touching spheres",
+   "variants": [
+    "rod with mass at a distance a: integral of dm/x^2",
+    "semicircular arc at its centre",
+    "ring on axis of a sphere"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "ring and sphere / rod geometry"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.177,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-fymKG3IhXIFlVqb7wfnK1",
+    "jee-hostserver001-sxZy0kS8uRzbdMJOWj1kltjgndt",
+    "jee-hostserver001-lv0vxkbr"
+   ],
+   "bhokal_topic": "Newton's law of gravitation",
+   "bhokal_subtopic": "Gravitational force due to extended bodies: ring, rod, arc and touching spheres",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv0vxkbr",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv0vxkbr"
+   }
+  },
+  {
+   "id": "G03",
+   "name": "Bodies released from rest under mutual gravity: centre of mass stays fixed",
+   "deciding_idea": "Only internal forces act, so the centre of mass stays at rest: distances moved are in inverse ratio of the masses; momentum plus energy conservation give the speeds at any separation",
+   "trap": "forgetting that the surfaces meet (subtract the radii), or letting only one body move",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Newton's law of gravitation",
+   "subtopic": "Two bodies attracting each other alone: relative motion and momentum conservation",
+   "variants": [
+    "meeting point of two spheres of different mass and radius",
+    "speed of each body, or relative speed of approach, when the separation has dropped to r (momentum + energy)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2003": 1
+   },
+   "last": 2003,
+   "importance": 0.006,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-R4pcXzy0527zrAzT"
+   ],
+   "bhokal_topic": "Newton's law of gravitation",
+   "bhokal_subtopic": "Two bodies attracting each other alone: relative motion and momentum conservation",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-R4pcXzy0527zrAzT",
+   "anchor_level": "medium",
+   "anchor_year": "2003",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-R4pcXzy0527zrAzT"
+   }
+  },
+  {
+   "id": "G42",
+   "name": "Time to collide under mutual gravity: scaling with size and mass",
+   "deciding_idea": "Time for bodies released from rest to collide depends only on G, m and the size a, so T is proportional to sqrt(a^3/(Gm)) (the Kepler-III scaling)",
+   "trap": "scaling T linearly with a, or using a constant acceleration",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Newton's law of gravitation",
+   "subtopic": "Two bodies attracting each other alone: relative motion and momentum conservation",
+   "variants": [
+    "hard: three equal spheres at the corners of an equilateral triangle; new collision time when side and mass change"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m9fnurp1"
+   ],
+   "bhokal_topic": "Newton's law of gravitation",
+   "bhokal_subtopic": "Net gravitational force on a mass by superposition of point masses",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9fnurp1",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-m9fnurp1"
+   }
+  },
+  {
+   "id": "G04",
+   "name": "Equal masses moving on one circle under their mutual attraction",
+   "deciding_idea": "Net inward force from the other masses on one equals m v^2/r (sum of components)",
+   "trap": "taking the separation equal to the radius r (it is 2r for two particles), or using only the nearest neighbour",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Newton's law of gravitation",
+   "subtopic": "Two masses in circular motion about their common centre: binary stars",
+   "variants": [
+    "two equal particles on one circle: separation is the diameter 2r (medium)",
+    "hard: three particles on an equilateral triangle or four at square corners on the circle: add the radial components of all the other forces"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2014": 1,
+    "2021": 2,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.748,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ahlnTnaPo4XNBFY8",
+    "jee-hostserver001-1ks18gqcx",
+    "jee-hostserver001-ikQPxx5wpz4uPOxaba1klrholsa",
+    "jee-hostserver001-1ldsnu25e",
+    "jee-hostserver001-lgny675b"
+   ],
+   "bhokal_topic": "Newton's law of gravitation",
+   "bhokal_subtopic": "Two masses in circular motion about their common centre: binary stars",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldsnu25e",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldsnu25e",
+    "hard": "jee-hostserver001-ikQPxx5wpz4uPOxaba1klrholsa"
+   }
+  },
+  {
+   "id": "G05",
+   "name": "Binary stars: common period, unequal masses",
+   "deciding_idea": "Both stars share one angular speed about the COM; radii inversely proportional to masses; force uses full separation",
+   "trap": "using M and r of one star in Kepler-form without the other mass",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Newton's law of gravitation",
+   "subtopic": "Two masses in circular motion about their common centre: binary stars",
+   "variants": [
+    "period of two unequal masses at separation d",
+    "ratio of periods and radii of the two stars"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krqd0iy8",
+    "jee-hostserver001-7JnEoGPaIoBFxShumE1klri98sn"
+   ],
+   "bhokal_topic": "Newton's law of gravitation",
+   "bhokal_subtopic": "Two masses in circular motion about their common centre: binary stars",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-7JnEoGPaIoBFxShumE1klri98sn",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krqd0iy8",
+    "medium": "jee-hostserver001-7JnEoGPaIoBFxShumE1klri98sn"
+   }
+  },
+  {
+   "id": "G06",
+   "name": "Orbit under force proportional to r^-n",
+   "deciding_idea": "Set force = m v^2/R and read T from R and n; for density 1/r^2 first find the force law",
+   "trap": "assuming T^2 proportional to R^3 for any force law",
+   "level": "3",
+   "shape": "chain",
+   "topic": "Newton's law of gravitation",
+   "subtopic": "Modified force law: orbit when force varies as the nth power of distance",
+   "variants": [
+    "power-law force: T proportional to R^((n+1)/2)",
+    "force found from a given mass density"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2004": 1,
+    "2018": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.815,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xEphVcFhVVV7FQnG",
+    "jee-hostserver001-eyOAI1M2PavCgFN5",
+    "jee-hostserver001-lsamy2vh"
+   ],
+   "bhokal_topic": "Newton's law of gravitation",
+   "bhokal_subtopic": "Modified force law: orbit when force varies as the nth power of distance",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsamy2vh",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lsamy2vh"
+   }
+  },
+  {
+   "id": "G07",
+   "name": "Surface gravity g = GM/R^2 and planet scaling",
+   "deciding_idea": "g depends on M/R^2 or on density times R; scale with ratios",
+   "trap": "mixing up mass-ratio and density-ratio forms",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Acceleration due to gravity",
+   "subtopic": "Surface gravity g = GM/R^2: dependence on mass, radius and density of a planet",
+   "variants": [
+    "g ratio from mass and radius ratios",
+    "g from density and radius (g proportional to density*R), or same density with mass k times (g proportional to k^(1/3))",
+    "percent change in g when the radius shrinks at constant mass",
+    "consequence of a scaled g on another planet: pendulum period, jump height or time of flight"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2005": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 2,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.411,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-HX17M0EaT8QqzrLp",
+    "jee-hostserver001-1krw97dzk",
+    "jee-hostserver001-1l6m9tn6b",
+    "jee-hostserver001-1lh252xti",
+    "pyq-jm-2023-04-11-s1-q46",
+    "jee-hostserver001-jaoe38c1lsc33oqz",
+    "jee2025-jee_main_2025_2401_s2_q48"
+   ],
+   "bhokal_topic": "Acceleration due to gravity",
+   "bhokal_subtopic": "Surface gravity g = GM/R^2: dependence on mass, radius and density of a planet",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 5,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: g ratio from mass and radius ratios; g from density and radius (g proportional to density*R), or same density with mass k times (g proportional to k^(1/3)); percent change in g when the radius shrinks at constant mass; consequence of a scaled g on another planet: pendulum period, jump height or time of flight",
+   "anchor": "jee2025-jee_main_2025_2401_s2_q48",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/gravitation/anchor_imgs/jee2025-jee_main_2025_2401_s2_q48.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2401_s2_q48",
+    "medium": "jee-hostserver001-1lh252xti"
+   }
+  },
+  {
+   "id": "G08",
+   "name": "g and weight at height above the surface",
+   "deciding_idea": "g' = g R^2/(R+h)^2 with the distance from the centre; weight and pendulum period follow",
+   "trap": "using h instead of R+h (distance from the centre), or the small-h form 1 - 2h/R when h is comparable to R",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Acceleration due to gravity",
+   "subtopic": "Variation of g with height above the surface",
+   "variants": [
+    "height for a given fraction of g",
+    "percent decrease in weight at small h",
+    "pendulum or seconds pendulum at a height",
+    "weight/force at multiple of R"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 16,
+   "n_2019_26": 15,
+   "years": {
+    "2009": 1,
+    "2019": 1,
+    "2022": 6,
+    "2023": 5,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 7.78,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-DJA6gakv8s78Q6bP",
+    "jee-hostserver001-HLuqiuPqmYocjJR4xL18hoxe66ijvztpv00",
+    "jee-hostserver001-1l5ak9ev3",
+    "jee-hostserver001-1l5c3sj2c",
+    "jee-hostserver001-1l6f509ec",
+    "jee-hostserver001-1l6f55tlh",
+    "jee-hostserver001-1l6gmz34p",
+    "pyq-jm-2022-06-25-s1-phy-05",
+    "jee-hostserver001-1ldwqz3lt",
+    "jee-hostserver001-1ldyd2c7x",
+    "jee-hostserver001-1lgyqka47",
+    "jee-hostserver001-ldo6n798",
+    "pyq-jm-2023-04-06-s2-q36",
+    "jee-hostserver001-1lsg75mte",
+    "jee-hostserver001-lv2erys9",
+    "pyq-jm-2026-04-04-s2-q30"
+   ],
+   "bhokal_topic": "Acceleration due to gravity",
+   "bhokal_subtopic": "Variation of g with height above the surface",
+   "topic_source": "model",
+   "n_real_19_26": 15,
+   "real_levels": {
+    "easy": 12,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 15 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-04-04-s2-q30",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/gravitation/anchor_imgs/pyq-jm-2026-04-04-s2-q30.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-04-s2-q30",
+    "medium": "jee-hostserver001-1lsg75mte"
+   }
+  },
+  {
+   "id": "G09",
+   "name": "g and weight at depth inside the Earth (uniform density)",
+   "deciding_idea": "g' = g(1 - d/R): linear in distance from the centre, zero at the centre",
+   "trap": "using the height formula inside the Earth",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Acceleration due to gravity",
+   "subtopic": "Variation of g with depth inside the Earth",
+   "variants": [
+    "weight at a depth d",
+    "statements: g is maximum at the surface, zero at centre"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2022": 1,
+    "2023": 4,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 3.098,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l57ptkmv",
+    "jee-hostserver001-1ldofuwj7",
+    "jee-hostserver001-1ldwrlc96",
+    "jee-hostserver001-1lgyfbw5p",
+    "jee-hostserver001-1lh02a7gd",
+    "jee-hostserver001-lvb29ej7"
+   ],
+   "bhokal_topic": "Acceleration due to gravity",
+   "bhokal_subtopic": "Variation of g with depth inside the Earth",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 6,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: weight at a depth d; statements: g is maximum at the surface, zero at centre",
+   "anchor": "jee-hostserver001-lvb29ej7",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lvb29ej7"
+   }
+  },
+  {
+   "id": "G10",
+   "name": "g at height and at depth compared",
+   "deciding_idea": "Equate (1+h/R)^-2 with (1-d/R) or two points with the same g: exact (quadratic) or small-h approximation",
+   "trap": "using d = 2h when h is not small",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Acceleration due to gravity",
+   "subtopic": "Variation of g with depth inside the Earth",
+   "variants": [
+    "same g at height h and depth d (small h)",
+    "same weight at height h and same depth h exactly",
+    "two points inside and outside with equal g (figure)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 12,
+    "what": "earth with points A, B, C on a radius"
+   },
+   "n_all": 9,
+   "n_2019_26": 8,
+   "years": {
+    "2005": 1,
+    "2020": 2,
+    "2021": 2,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-NwEGmO4A7wagMLmX",
+    "jee-hostserver001-uieo9M9hxL3WUNSGk1jgy2xukfg7aaur",
+    "jee-hostserver001-v73vAqbrjACDGVn0Xijgy2xukexxbbjs",
+    "jee-hostserver001-1ktjq4l8a",
+    "pyq-jm-2021-02-26-s2-phy-07",
+    "jee-hostserver001-1l6p5yz0a",
+    "jee-hostserver001-1ldpkdljv",
+    "jee-hostserver001-jaoe38c1lsf1734z",
+    "pyq-jm-2026-04-05-s1-q28"
+   ],
+   "bhokal_topic": "Acceleration due to gravity",
+   "bhokal_subtopic": "Variation of g with depth inside the Earth",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 1,
+    "medium": 5,
+    "hard": 2
+   },
+   "pic_share": 12,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-04-05-s1-q28",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/gravitation/anchor_imgs/pyq-jm-2026-04-05-s1-q28.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6p5yz0a",
+    "medium": "pyq-jm-2026-04-05-s1-q28",
+    "hard": "jee-hostserver001-jaoe38c1lsf1734z"
+   }
+  },
+  {
+   "id": "G11",
+   "name": "Rotation of Earth: apparent g and weight",
+   "deciding_idea": "g_eff = g - w^2 R cos^2(lat); maximum at poles, minimum at the equator",
+   "trap": "applying the reduction at the poles or using cos instead of cos^2",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Acceleration due to gravity",
+   "subtopic": "Effect of Earth's rotation on g: latitude, poles, equator and apparent weight",
+   "variants": [
+    "weight at the equator from pole value",
+    "spin rate for a given reduced weight or for floating (day length)",
+    "qualitative statements"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 6,
+   "years": {
+    "2017": 1,
+    "2018": 1,
+    "2020": 2,
+    "2021": 2,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 2.403,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-cHKCIlto0NLtWaegyU28r",
+    "jee-hostserver001-OSuATH4nBcRDsemOQm5yS",
+    "jee-hostserver001-EwYQGoScQ3F4Q9ebqu7k9k2k5fb2gev",
+    "jee-hostserver001-LIfiREm7HD14hnjG9cjgy2xukfl43bnp",
+    "jee-hostserver001-DTg56QR7gdFJEwDrmI1klrnrxks",
+    "jee-hostserver001-UKrdZK6HTkDJS4Z1Kz1kmlvfe2f",
+    "jee-hostserver001-1l58hk8w7",
+    "jee-hostserver001-1lgvrxzo1"
+   ],
+   "bhokal_topic": "Acceleration due to gravity",
+   "bhokal_subtopic": "Effect of Earth's rotation on g: latitude, poles, equator and apparent weight",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 1,
+    "medium": 5,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: weight at the equator from pole value; spin rate for a given reduced weight or for floating (day length); qualitative statements",
+   "anchor": "jee-hostserver001-1lgvrxzo1",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgvrxzo1",
+    "medium": "jee-hostserver001-1l58hk8w7"
+   }
+  },
+  {
+   "id": "G12",
+   "name": "Motion in a tunnel through the Earth",
+   "deciding_idea": "Inside the Earth the force is linear in r, so motion is SHM with T = 2 pi sqrt(R/g)",
+   "trap": "using constant g or orbital period formula",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Acceleration due to gravity",
+   "subtopic": "Motion of a body in a tunnel through the Earth",
+   "variants": [
+    "time period through a diameter tunnel: T = 2 pi sqrt(R/g), independent of the body's mass",
+    "tunnel along a chord: the same period, only the component along the tunnel acts",
+    "speed at the centre when released from the surface: v = sqrt(gR)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lduhejk2"
+   ],
+   "bhokal_topic": "Acceleration due to gravity",
+   "bhokal_subtopic": "Motion of a body in a tunnel through the Earth",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lduhejk2",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lduhejk2"
+   }
+  },
+  {
+   "id": "G13",
+   "name": "Neutral (zero-field) point between two masses",
+   "deciding_idea": "Field vanishes where G m1/r1^2 = G m2/r2^2; weight/potential behaves accordingly",
+   "trap": "assuming potential is also zero at the neutral point",
+   "level": "3",
+   "shape": "single",
+   "topic": "Gravitational field and potential",
+   "subtopic": "Gravitational field strength of point masses and the neutral point",
+   "variants": [
+    "position and potential at the neutral point",
+    "weight of a traveller between planets"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "weight versus time graph choices"
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2011": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.363,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-PHJa0snc3xgjrE0U",
+    "jee-hostserver001-1krpo0kkb"
+   ],
+   "bhokal_topic": "Gravitational field and potential",
+   "bhokal_subtopic": "Gravitational potential of point masses and systems of particles",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krpo0kkb",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/gravitation/anchor_imgs/jee-hostserver001-1krpo0kkb-stem.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1krpo0kkb"
+   }
+  },
+  {
+   "id": "G14",
+   "name": "Potentials of point masses added as scalars: escape from a point between bodies",
+   "deciding_idea": "Potential at a point is the scalar sum of -GM/r of every body (ring on its axis: -GM/sqrt(R^2+x^2)); to escape from there KE must equal -mV; V and g at one point give r = |V|/g",
+   "trap": "adding potentials as vectors (getting zero at the midpoint) or confusing field with potential",
+   "level": "3",
+   "shape": "chain",
+   "topic": "Gravitational field and potential",
+   "subtopic": "Gravitational potential of point masses and systems of particles",
+   "variants": [
+    "minimum speed to escape from the midpoint between two bodies or from the centre of a binary star",
+    "distance and height from given V and g at a point",
+    "particle released on the axis of a ring: speed at the centre by energy conservation"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.177,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-JElfsLqhtqVj9cMxPNpU8",
+    "jee-hostserver001-1kth3u9z1",
+    "jee-hostserver001-1lsgx6elh"
+   ],
+   "bhokal_topic": "Gravitational field and potential",
+   "bhokal_subtopic": "Gravitational potential of point masses and systems of particles",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lsgx6elh",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lsgx6elh"
+   }
+  },
+  {
+   "id": "G15",
+   "name": "Minimum speed to cross the neutral point between two planets",
+   "deciding_idea": "Particle only needs to reach the point of zero net field; use potential energy difference between surface and neutral point",
+   "trap": "launching with escape speed or using the straight midpoint",
+   "level": "4",
+   "shape": "chain",
+   "topic": "Gravitational field and potential",
+   "subtopic": "Gravitational potential of point masses and systems of particles",
+   "variants": [
+    "two planets of different mass and radius, speed from the surface"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "two planets on a line with separation"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.59,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-NLt4siTZCUeim2398ojgy2xukg0hqiet",
+    "pyq-jm-2021-07-27-s1-phy-05"
+   ],
+   "bhokal_topic": "Gravitational field and potential",
+   "bhokal_subtopic": "Gravitational potential of point masses and systems of particles",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-07-27-s1-phy-05",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/gravitation/anchor_imgs/pyq-jm-2021-07-27-s1-phy-05-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2021-07-27-s1-phy-05"
+   }
+  },
+  {
+   "id": "G16",
+   "name": "Field of a shell and solid sphere",
+   "deciding_idea": "Shell field zero inside, GM/r^2 outside; solid sphere linear inside; g-versus-r graph",
+   "trap": "assuming potential is also zero inside",
+   "level": "1-2",
+   "shape": "graph",
+   "topic": "Gravitational field and potential",
+   "subtopic": "Field of a spherical shell and solid sphere: inside, on the surface and outside",
+   "variants": [
+    "field inside a uniform shell is zero (statements)",
+    "g versus r graph for a solid planet: linear inside, 1/r^2 outside",
+    "two spheres' E-versus-r graphs: read the masses from the surface (peak) field values"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "g versus r graph options"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kta8w9bm",
+    "pyq-jm-2022-06-26-s1-phy-06"
+   ],
+   "bhokal_topic": "Gravitational field and potential",
+   "bhokal_subtopic": "Field of a spherical shell and solid sphere: inside, on the surface and outside",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-26-s1-phy-06",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/gravitation/anchor_imgs/pyq-jm-2022-06-26-s1-phy-06-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-06-26-s1-phy-06"
+   }
+  },
+  {
+   "id": "G17",
+   "name": "Potential of a shell and solid sphere",
+   "deciding_idea": "Potential inside a shell is constant equal to its surface value; solid sphere inside is -3/2 of surface value",
+   "trap": "taking potential as zero inside",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Gravitational field and potential",
+   "subtopic": "Gravitational potential of a shell and solid sphere: inside, surface and outside",
+   "variants": [
+    "potential at the centre of a uniform solid sphere = 1.5 times the surface value",
+    "potential inside a shell with an extra mass at the centre",
+    "V-versus-r graph shape: constant inside a shell, parabola inside a solid sphere, -1/r outside",
+    "work to move a small mass from the centre to the surface"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktfm4sii",
+    "jee-hostserver001-1lgsxaxnl"
+   ],
+   "bhokal_topic": "Gravitational field and potential",
+   "bhokal_subtopic": "Gravitational potential of a shell and solid sphere: inside, surface and outside",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgsxaxnl",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgsxaxnl"
+   }
+  },
+  {
+   "id": "G18",
+   "name": "Field and potential relation E = -dV/dr",
+   "deciding_idea": "Field is minus the gradient of potential; integrate the field to get potential with the given reference",
+   "trap": "sign and the reference point",
+   "level": "3",
+   "shape": "single",
+   "topic": "Gravitational field and potential",
+   "subtopic": "Relation between field and potential: E = -dV/dr and graphs",
+   "variants": [
+    "potential from a given field E(r) with a given reference point",
+    "field as a function of x from a given potential form",
+    "uniform vector field E = a i + b j: V = -(ax + by); no work along a line perpendicular to E"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.774,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-JZM1W6Nb01kbMNm2T7jgy2xukf6hcdq6",
+    "jee-hostserver001-1ldr2al1l"
+   ],
+   "bhokal_topic": "Gravitational field and potential",
+   "bhokal_subtopic": "Relation between field and potential: E = -dV/dr and graphs",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldr2al1l",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldr2al1l"
+   }
+  },
+  {
+   "id": "G19",
+   "name": "Non-uniform density sphere: enclosed mass",
+   "deciding_idea": "Gravity at r depends only on mass enclosed within r (integrate density); then use orbit or field",
+   "trap": "using total mass or constant density",
+   "level": "4",
+   "shape": "chain",
+   "topic": "Gravitational field and potential",
+   "subtopic": "Field in a sphere with a cavity or non-uniform density",
+   "variants": [
+    "density K/r: orbit speed",
+    "density varying with r^2: field at depth",
+    "density K/r^2: T versus R"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2020": 2
+   },
+   "last": 2020,
+   "importance": 0.734,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-nHZUU19s7VE7hQMCgSDac",
+    "jee-hostserver001-1o6C7Qu4KDyhQmZQQ6jgy2xukev1eaty",
+    "jee-hostserver001-tVvLTC6iX4v2OZy4rjjgy2xukf3qy45t"
+   ],
+   "bhokal_topic": "Gravitational field and potential",
+   "bhokal_subtopic": "Field in a sphere with a cavity or non-uniform density",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1o6C7Qu4KDyhQmZQQ6jgy2xukev1eaty",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1o6C7Qu4KDyhQmZQQ6jgy2xukev1eaty"
+   }
+  },
+  {
+   "id": "G20",
+   "name": "Sphere with a cavity: superposition",
+   "deciding_idea": "Force = full sphere minus the sphere that would fill the cavity (cavity mass proportional to volume)",
+   "trap": "taking the cavity as missing mass at the centre",
+   "level": "3",
+   "shape": "chain",
+   "topic": "Gravitational field and potential",
+   "subtopic": "Field in a sphere with a cavity or non-uniform density",
+   "variants": [
+    "off-centre cavity attraction ratio F1:F2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "sphere with a spherical hollow and the external particle"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-tRpFJfRFsTl5EOSBbL1klrwwvqy",
+    "jee2025-jee_main_2025_2201_s1_q42"
+   ],
+   "bhokal_topic": "Gravitational field and potential",
+   "bhokal_subtopic": "Field in a sphere with a cavity or non-uniform density",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2201_s1_q42",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/gravitation/anchor_imgs/jee2025-jee_main_2025_2201_s1_q42-stem.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2201_s1_q42"
+   }
+  },
+  {
+   "id": "G21",
+   "name": "Change in gravitational PE: lifting a body to a height",
+   "deciding_idea": "Use U = -GMm/r and take the difference between the two radii; mgh only when h is much smaller than R",
+   "trap": "applying mgh at large heights",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Potential energy and escape speed",
+   "subtopic": "Change in potential energy and work done in lifting a body to a height",
+   "variants": [
+    "gain in PE raised to h = R, 2R or 3R: mgh/(1 + h/R), not mgh",
+    "work to take a small mass from the surface of a small sphere to infinity",
+    "PE gain expressed through g and R instead of G and M"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2004": 1,
+    "2005": 1,
+    "2022": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.086,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3doGoWyeohUWtqgf",
+    "jee-hostserver001-rNwgmKFOSSQgCzZV",
+    "jee-hostserver001-1l55juo36",
+    "jee-hostserver001-1l6rh9ui9",
+    "pyq-jm-2026-04-05-s2-q32"
+   ],
+   "bhokal_topic": "Potential energy and escape speed",
+   "bhokal_subtopic": "Change in potential energy and work done in lifting a body to a height",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-05-s2-q32",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/gravitation/anchor_imgs/pyq-jm-2026-04-05-s2-q32.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-05-s2-q32",
+    "medium": "jee-hostserver001-1l6rh9ui9"
+   }
+  },
+  {
+   "id": "G22",
+   "name": "Escape speed and energy to reach infinity: formula and planet scaling",
+   "deciding_idea": "v_e = sqrt(2GM/R) = sqrt(2gR), proportional to R*sqrt(density); the minimum KE to reach infinity is GMm/R = mgR (the same speed a body gains falling in from infinity); from a point at distance r use r, not R",
+   "trap": "forgetting the factor 2 (orbital speed), writing (1/2)mgR for the energy, or scaling with M/R^2 instead of M/R",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Potential energy and escape speed",
+   "subtopic": "Escape speed: formula, dependence on planet and launch conditions",
+   "variants": [
+    "escape speed from mass and radius ratios",
+    "from density and radius ratios",
+    "radius to compress the Earth to for a multiple of v_e",
+    "minimum launch energy on a planet of other size or density (scale GMm/R, proportional to density*R^2)",
+    "escape from a point at height h above the surface",
+    "body falling from infinity reaches v_e; KE = mgR"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 19,
+   "n_2019_26": 16,
+   "years": {
+    "2002": 1,
+    "2008": 1,
+    "2012": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 4,
+    "2024": 3,
+    "2025": 3,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 10.744,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-w3I1CXletGh0mbjL",
+    "jee-hostserver001-RjMWoBxj4sK6AiG6",
+    "jee-hostserver001-HRdYbt32HlVxvYeW",
+    "jee-hostserver001-i78V2HeDkRD8DPxXHN4Cx",
+    "jee-hostserver001-97LU0e1lqmdn5gpKEK7k9k2k5lc1lci",
+    "jee-hostserver001-pCTHnMPcSwrLyRajNb1kmj3xssq",
+    "jee-hostserver001-1l547jjt6",
+    "jee-hostserver001-1ldnw3vyn",
+    "jee-hostserver001-1ldoff4pr",
+    "jee-hostserver001-1lgq1c0ah",
+    "jee-hostserver001-1lgrhjnmi",
+    "jee-hostserver001-1lsg6odx4",
+    "jee-hostserver001-jaoe38c1lsd83bit",
+    "jee-hostserver001-lvc57pmu",
+    "jee-hostserver001-m6rk3fqa",
+    "jee-hostserver001-m9fnut7x",
+    "jee-hostserver001-m9ghxmqo",
+    "pyq-jm-2026-01-22-s1-q35",
+    "pyq-jm-2026-04-02-s2-q31"
+   ],
+   "bhokal_topic": "Potential energy and escape speed",
+   "bhokal_subtopic": "Escape speed: formula, dependence on planet and launch conditions",
+   "topic_source": "model",
+   "n_real_19_26": 16,
+   "real_levels": {
+    "easy": 11,
+    "medium": 5,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 16 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-04-02-s2-q31",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/gravitation/anchor_imgs/pyq-jm-2026-04-02-s2-q31.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-02-s2-q31",
+    "medium": "pyq-jm-2026-01-22-s1-q35"
+   }
+  },
+  {
+   "id": "G23",
+   "name": "Escape speed: conceptual facts",
+   "deciding_idea": "Escape speed does not depend on the mass of the body or the direction of projection; and why atmospheres leave planets",
+   "trap": "thinking projection angle or body mass matters",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Potential energy and escape speed",
+   "subtopic": "Escape speed: formula, dependence on planet and launch conditions",
+   "variants": [
+    "independent of mass",
+    "oblique launch at 45 degrees",
+    "assertion and reason about atmosphere or ratio M/R"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2002": 1,
+    "2003": 1,
+    "2021": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.362,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-FDLqTQutEYbfE6Rf",
+    "jee-hostserver001-ZgE0IquZtHg5OwIe",
+    "pyq-jm-2021-02-25-s1-phy-17",
+    "jee-hostserver001-1lgoyfzdm",
+    "jee-hostserver001-1lh24ku0k"
+   ],
+   "bhokal_topic": "Potential energy and escape speed",
+   "bhokal_subtopic": "Escape speed: formula, dependence on planet and launch conditions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgoyfzdm",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgoyfzdm"
+   }
+  },
+  {
+   "id": "G25",
+   "name": "Escape from a circular orbit: extra speed",
+   "deciding_idea": "v_e = sqrt2 times v_o so the extra speed is (sqrt2 - 1) v_o",
+   "trap": "giving v_e rather than the extra speed",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Potential energy and escape speed",
+   "subtopic": "Escape speed: formula, dependence on planet and launch conditions",
+   "variants": [
+    "minimum increase in orbital speed: (sqrt2 - 1) v_o",
+    "ratio of orbital speed to escape speed in a low orbit: 1/sqrt2",
+    "energy form: extra KE needed to escape from orbit radius r = GMm/2r"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2016": 1,
+    "2019": 1,
+    "2020": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.091,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Dy8gMv06swuzNAoE",
+    "jee-hostserver001-zgvITvPSQFNCof3MzzwaR",
+    "jee-hostserver001-VHcy9CkWpZG6nMnj4Ajgy2xukfak8dx2",
+    "jee-hostserver001-1lgsx75tb"
+   ],
+   "bhokal_topic": "Potential energy and escape speed",
+   "bhokal_subtopic": "Escape speed: formula, dependence on planet and launch conditions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-VHcy9CkWpZG6nMnj4Ajgy2xukfak8dx2",
+   "anchor_level": "easy",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-VHcy9CkWpZG6nMnj4Ajgy2xukfak8dx2",
+    "medium": "jee-hostserver001-1lgsx75tb"
+   }
+  },
+  {
+   "id": "G26",
+   "name": "Self-energy of a uniform solid sphere (energy to break up a planet)",
+   "deciding_idea": "Energy needed to disperse a uniform sphere to infinity equals 3GM^2/(5R) (its self-energy is -3GM^2/5R)",
+   "trap": "using GM^2/R or GM^2/2R (the point-mass or shell value)",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Potential energy and escape speed",
+   "subtopic": "Gravitational potential energy of a system of particles and work to rearrange it",
+   "variants": [
+    "energy to disperse the whole Earth"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-R3koN9GdIiZHtOapbr1kmipx3uy"
+   ],
+   "bhokal_topic": "Potential energy and escape speed",
+   "bhokal_subtopic": "Gravitational potential energy of a system of particles and work to rearrange it",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-R3koN9GdIiZHtOapbr1kmipx3uy",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-R3koN9GdIiZHtOapbr1kmipx3uy"
+   }
+  },
+  {
+   "id": "G27",
+   "name": "Vertical projection or fall from a height",
+   "deciding_idea": "Energy conservation with -GMm/r for a body shot up or dropped from height h or R",
+   "trap": "using mgh or v = sqrt(2gh)",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Potential energy and escape speed",
+   "subtopic": "Vertical projection from a planet by energy conservation: maximum height and speed at a he...",
+   "variants": [
+    "height reached when launched at a fraction lambda of v_e: h = R lambda^2/(1 - lambda^2)",
+    "speed on hitting the Earth when released from height R, or arriving from 10R with a given speed",
+    "speed far away when launched faster than v_e: v_inf^2 = v^2 - v_e^2",
+    "hard: time to reach height h when launched at v_e (integrate dt = dr/v(r))"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2020": 1,
+    "2021": 2,
+    "2022": 2,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 2.761,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-VnTbssCTwNkSY0QC9M7k9k2k5hi3kw8",
+    "jee-hostserver001-1krsuid2y",
+    "jee-hostserver001-ocXJ2ZZEAXgwGZ0Unp1klt3inpo",
+    "jee-hostserver001-1l6kmozat",
+    "pyq-jm-2022-07-26-s2-phy-A08",
+    "jee-hostserver001-ldquud7t",
+    "jee-hostserver001-lgnybh2l"
+   ],
+   "bhokal_topic": "Potential energy and escape speed",
+   "bhokal_subtopic": "Vertical projection from a planet by energy conservation: maximum height and speed at a height",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 6,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 7)",
+   "anchor": "jee-hostserver001-ldquud7t",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-ldquud7t",
+    "hard": "jee-hostserver001-1krsuid2y"
+   }
+  },
+  {
+   "id": "G28",
+   "name": "Weightlessness and conceptual facts of an orbit",
+   "deciding_idea": "Inside an orbit the body is in free fall, weightless; period and speed independent of the satellite mass",
+   "trap": "thinking gravity is zero",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Satellites",
+   "subtopic": "Weightlessness and conceptual facts about a satellite in circular orbit",
+   "variants": [
+    "what happens if gravity suddenly vanished: moves along the tangent",
+    "quantity same for two satellites of different mass in one orbit: speed, period",
+    "geostationary facts: 24 h period, equatorial plane, west to east, about 36,000 km high; polar satellite passes over the poles"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.517,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-6qCaJGywpVm4aQ1h",
+    "jee-hostserver001-1lgrhl0d6"
+   ],
+   "bhokal_topic": "Satellites",
+   "bhokal_subtopic": "Weightlessness and conceptual facts about a satellite in circular orbit",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgrhl0d6",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgrhl0d6"
+   }
+  },
+  {
+   "id": "G29",
+   "name": "Orbital speed versus radius",
+   "deciding_idea": "v = sqrt(GM/r): v goes as r^-1/2; from potential U = -C/r",
+   "trap": "taking v proportional to r",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Satellites",
+   "subtopic": "Orbital speed of a satellite and its dependence on orbit radius",
+   "variants": [
+    "speed ratio at two radii",
+    "radius-velocity graph for U = -C/r"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "graph options of r versus v"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.377,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-18-s2-q03",
+    "jee-hostserver001-1l59q5z2l",
+    "jee-hostserver001-lv3vefj4"
+   ],
+   "bhokal_topic": "Satellites",
+   "bhokal_subtopic": "Orbital speed of a satellite and its dependence on orbit radius",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv3vefj4",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv3vefj4",
+    "medium": "pyq-jm-2021-03-18-s2-q03"
+   }
+  },
+  {
+   "id": "G30",
+   "name": "Period from T = 2 pi sqrt(r^3/GM): absolute values, central mass, density, geostationary",
+   "deciding_idea": "T = 2 pi sqrt(r^3/GM) with r = R + h and GM = gR^2: use it in numbers, to find the central mass or density, or to compare orbits around different central masses; a near-surface orbit gives T = sqrt(3 pi/(G rho))",
+   "trap": "using h for r; applying T^2 proportional to r^3 when the central masses differ; missing that a near-surface period depends only on density",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Satellites",
+   "subtopic": "Time period of a satellite and comparing orbits",
+   "variants": [
+    "revolutions per day or period at a given height from M, R or g",
+    "mass of a planet from its moon's period and radius",
+    "stationary orbit of a planet of different mass and spin period",
+    "near-surface period depends only on the planet's density (statements)",
+    "planets around stars of different mass: T proportional to r^(3/2)/sqrt(M)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 12,
+    "what": "earth with two circular orbits"
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2019": 1,
+    "2021": 2,
+    "2023": 1,
+    "2024": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 5.157,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-IjovubYYBDXwSEvtJk3rsa0w2w9jwzj35e6",
+    "jee-hostserver001-1ks198ixv",
+    "pyq-jm-2021-02-25-s1-phy-A07",
+    "jee-hostserver001-1lgvrp2gw",
+    "jee-hostserver001-lv2er9jv",
+    "jee-hostserver001-lv9s213g",
+    "pyq-jm-2026-01-22-s2-q39",
+    "pyq-jm-2026-04-02-s1-q30"
+   ],
+   "bhokal_topic": "Satellites",
+   "bhokal_subtopic": "Time period of a satellite and comparing orbits",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 3,
+    "medium": 5,
+    "hard": 0
+   },
+   "pic_share": 12,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-04-02-s1-q30",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/gravitation/anchor_imgs/pyq-jm-2026-04-02-s1-q30.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-02-s1-q30",
+    "medium": "pyq-jm-2026-01-22-s2-q39"
+   }
+  },
+  {
+   "id": "G31",
+   "name": "Energy relations of a circular orbit",
+   "deciding_idea": "K = -E = U/2 in circular orbit; total energy negative, binding energy = -E",
+   "trap": "using U instead of E or signs",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Satellites",
+   "subtopic": "Energy of a satellite: kinetic, potential, total and binding energy",
+   "variants": [
+    "ratio of kinetic and potential energy (K = -E = -U/2)",
+    "KE of a satellite at a given height",
+    "list match of K, U, E and binding energy",
+    "K, U and E versus r graphs of a satellite"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.362,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-TnF55Ef2X7TMdSZf9id5Q",
+    "jee-hostserver001-1lh00x86h",
+    "jee-hostserver001-lv7v3v9l",
+    "jee-hostserver001-m9e5j416"
+   ],
+   "bhokal_topic": "Satellites",
+   "bhokal_subtopic": "Energy of a satellite: kinetic, potential, total and binding energy",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9e5j416",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9e5j416",
+    "medium": "jee-hostserver001-lv7v3v9l"
+   }
+  },
+  {
+   "id": "G32",
+   "name": "Energy needed to change or reach an orbit",
+   "deciding_idea": "Compare initial and final total energies -GMm/2r (plus launch from the surface)",
+   "trap": "forgetting initial energy on the ground",
+   "level": "3",
+   "shape": "chain",
+   "topic": "Satellites",
+   "subtopic": "Energy of a satellite: kinetic, potential, total and binding energy",
+   "variants": [
+    "raise from 2R to new radius with given energy",
+    "launch from the surface to a given orbit",
+    "split into two orbits"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2018": 1,
+    "2019": 1,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.907,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ny8ocbFf8QMDPlOwFsttQ",
+    "jee-hostserver001-joGNcYCzUBeyp3MYtJaGG",
+    "jee-hostserver001-luxweb2z",
+    "jee-hostserver001-luz2u3w3",
+    "pyq-jm-2026-01-21-s1-q41"
+   ],
+   "bhokal_topic": "Satellites",
+   "bhokal_subtopic": "Energy of a satellite: kinetic, potential, total and binding energy",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s1-q41",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/gravitation/anchor_imgs/pyq-jm-2026-01-21-s1-q41.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s1-q41"
+   }
+  },
+  {
+   "id": "G33",
+   "name": "Orbit after a collision or ejection: momentum conservation, then compare with circular and escape speed",
+   "deciding_idea": "Conserve momentum (in both radial and tangential components) at the instant of the change, then compare the new speed and direction with v_c = sqrt(GM/r) and v_e = sqrt2 v_c: circular, ellipse, or escape",
+   "trap": "assuming the orbit stays circular, or that the body falls straight down when it gains a radial velocity",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Kepler's laws and planetary motion",
+   "subtopic": "Speed and energy at different points of an elliptical orbit",
+   "variants": [
+    "hard: satellite hit by an equal-mass meteorite falling radially (perfectly inelastic)",
+    "hard: body joining a satellite along its velocity at half its speed",
+    "part ejected so the rest goes into a circular orbit: KE of the ejected part"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.472,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ryG1T8AvwxBtSwbdbFL25",
+    "jee-hostserver001-mYzxw4TiukOxKfgLep7k9k2k5i769zr"
+   ],
+   "bhokal_topic": "Satellites",
+   "bhokal_subtopic": "Energy of a satellite: kinetic, potential, total and binding energy",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-mYzxw4TiukOxKfgLep7k9k2k5i769zr",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-mYzxw4TiukOxKfgLep7k9k2k5i769zr"
+   }
+  },
+  {
+   "id": "G38",
+   "name": "Elliptical orbit extremes: energy and angular momentum conservation together",
+   "deciding_idea": "At the nearest and farthest points velocity is perpendicular to the radius, so v1 r1 = v2 r2 and (1/2)v1^2 - GM/r1 = (1/2)v2^2 - GM/r2; solve both together",
+   "trap": "using only one conservation law, or treating the new orbit as a circle",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Kepler's laws and planetary motion",
+   "subtopic": "Speed and energy at different points of an elliptical orbit",
+   "variants": [
+    "hard: speed of a low-orbit satellite boosted by a factor: farthest distance reached",
+    "speeds at perigee and apogee from r_min, r_max and GM",
+    "total energy of an elliptical orbit = -GMm/(r_min + r_max)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jMy0gsVS8L9Ul6e15Zjgy2xukf16efbg"
+   ],
+   "bhokal_topic": "Kepler's laws and planetary motion",
+   "bhokal_subtopic": "Speed and energy at different points of an elliptical orbit",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jMy0gsVS8L9Ul6e15Zjgy2xukf16efbg",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-jMy0gsVS8L9Ul6e15Zjgy2xukf16efbg"
+   }
+  },
+  {
+   "id": "G34",
+   "name": "Angular momentum of circular orbits",
+   "deciding_idea": "L = m sqrt(GM r), constant in a central force",
+   "trap": "forgetting mass dependence",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Satellites",
+   "subtopic": "Angular momentum of a satellite and effect of air drag on its orbit",
+   "variants": [
+    "compare planets of different mass and radius",
+    "angular momentum of a satellite above surface",
+    "period ratio using L"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lv5gse0c",
+    "jee2025-jee_main_2025_2301_s2_q48",
+    "jee2025-jee_main_2025_2901_s2_q46"
+   ],
+   "bhokal_topic": "Satellites",
+   "bhokal_subtopic": "Angular momentum of a satellite and effect of air drag on its orbit",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2301_s2_q48",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/gravitation/anchor_imgs/jee2025-jee_main_2025_2301_s2_q48.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2301_s2_q48",
+    "hard": "jee-hostserver001-lv5gse0c"
+   }
+  },
+  {
+   "id": "G35",
+   "name": "Kepler's first and second laws",
+   "deciding_idea": "Areal velocity L/2m is constant; planet moves faster when nearer the Sun",
+   "trap": "believing speed is constant",
+   "level": "1-4",
+   "shape": "statements",
+   "topic": "Kepler's laws and planetary motion",
+   "subtopic": "Kepler's first and second laws: elliptical orbit, areal velocity and angular momentum",
+   "variants": [
+    "areal velocity from angular momentum",
+    "triangle area fraction of an ellipse (time)",
+    "true/false law statements"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": "ellipse path with the Sun at focus"
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2016": 1,
+    "2021": 2,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.275,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-D1B7JPA4oRHdibvJyjLN7",
+    "jee-hostserver001-7SlPrQN46cTFTLyekk1kmlvpws3",
+    "jee-hostserver001-gsljhrfY7zIYTCsx3S1kltj103i",
+    "jee-hostserver001-1lh30uw1f",
+    "jee-hostserver001-m9e4iu4s"
+   ],
+   "bhokal_topic": "Kepler's laws and planetary motion",
+   "bhokal_subtopic": "Kepler's first and second laws: elliptical orbit, areal velocity and angular momentum",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 4,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9e4iu4s",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9e4iu4s"
+   }
+  },
+  {
+   "id": "G36",
+   "name": "Kepler's third law: comparing orbits around the same central body",
+   "deciding_idea": "T^2/r^3 is the same for every orbit around one central body (r = R + h, semi-major axis for an ellipse): compare periods, radii and angular speeds",
+   "trap": "using the wrong power, h in place of R + h, or thinking the satellite's mass matters",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Kepler's laws and planetary motion",
+   "subtopic": "Kepler's third law: T^2 proportional to a^3 and comparing planets or moons",
+   "variants": [
+    "period at a new distance (4 times, 9 times, one fourth)",
+    "percent change in T for a small change in r: dT/T = 1.5 dr/r",
+    "distance from a given period",
+    "angular speed ratio from periods",
+    "statements: period independent of the satellite's mass; Kepler's laws list",
+    "elliptical orbit: use the semi-major axis (r_min + r_max)/2"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 16,
+   "n_2019_26": 14,
+   "years": {
+    "2003": 1,
+    "2004": 1,
+    "2021": 4,
+    "2022": 3,
+    "2023": 3,
+    "2024": 2,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 7.369,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-KtUWn2cwiqkCwKsv",
+    "jee-hostserver001-ZcBvISXpJculBaNl",
+    "jee-hostserver001-1krqauf83",
+    "jee-hostserver001-doA9Yy306JJCrcWKTC1kmkrmejs",
+    "pyq-jm-2021-02-24-s1-q05",
+    "jee-hostserver001-1l54v1rrr",
+    "jee-hostserver001-1l568yvnp",
+    "jee-hostserver001-1l5bbgmzz",
+    "jee-hostserver001-1ldsamjxf",
+    "jee-hostserver001-1ldtyi5sp",
+    "jee-hostserver001-1ldwrgknp",
+    "jee-hostserver001-jaoe38c1lscp51wv",
+    "jee-hostserver001-jaoe38c1lsflq7rh",
+    "jee2025-jee_main_2025_2301_s2_q38",
+    "jee2025-jee_main_2025_2401_s1_q29",
+    "jee-hostserver001-56WBuMrdtHRvDxZhIW1kmkbsz5z"
+   ],
+   "bhokal_topic": "Satellites",
+   "bhokal_subtopic": "Time period of a satellite and comparing orbits",
+   "topic_source": "model",
+   "n_real_19_26": 14,
+   "real_levels": {
+    "easy": 13,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 14 times in 2019-26 (cut 7)",
+   "anchor": "jee2025-jee_main_2025_2301_s2_q38",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/gravitation/anchor_imgs/jee2025-jee_main_2025_2301_s2_q38.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2301_s2_q38",
+    "medium": "jee-hostserver001-56WBuMrdtHRvDxZhIW1kmkbsz5z"
+   }
+  },
+  {
+   "id": "G39",
+   "name": "Two satellites in coplanar orbits: relative angular speed and closest approach",
+   "deciding_idea": "Find both radii and speeds from Kepler's third law; the angular speed of one seen from the other at closest approach is (relative velocity)/(separation) = (v1 - v2)/(r2 - r1); successive closest approaches repeat after 2 pi/(w1 - w2)",
+   "trap": "subtracting the two angular speeds when asked for the angular speed seen from the other satellite, or adding speeds for the same sense of motion",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Satellites",
+   "subtopic": "Time period of a satellite and comparing orbits",
+   "variants": [
+    "hard: periods 1 h and 8 h, inner radius given: angular speed of the outer one seen from the inner at closest approach",
+    "time between two successive closest approaches"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktmuaixh"
+   ],
+   "bhokal_topic": "Kepler's laws and planetary motion",
+   "bhokal_subtopic": "Kepler's third law: T^2 proportional to a^3 and comparing planets or moons",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktmuaixh",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ktmuaixh"
+   }
+  },
+  {
+   "id": "G37",
+   "name": "Speeds in an elliptical orbit: angular momentum conservation",
+   "deciding_idea": "v1 r1 = v2 r2 at perihelion and aphelion",
+   "trap": "using ratio of speeds equal to ratio of distances not inverse",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Kepler's laws and planetary motion",
+   "subtopic": "Speed and energy at different points of an elliptical orbit",
+   "variants": [
+    "max speed from min speed and distances",
+    "speed ratio at farthest and nearest",
+    "comet speed"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.918,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-06-s1-q05",
+    "jee-hostserver001-1krumgywu",
+    "jee-hostserver001-uB8v7xxObniWZRhlP31kmhonmay"
+   ],
+   "bhokal_topic": "Kepler's laws and planetary motion",
+   "bhokal_subtopic": "Speed and energy at different points of an elliptical orbit",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krumgywu",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krumgywu"
+   }
+  },
+  {
+   "id": "G40",
+   "name": "Potential energy of a system of point masses: assemble, rearrange or separate",
+   "deciding_idea": "U = -G * sum of m_i m_j / r_ij over every pair, each pair counted once; work by an external agent = U_final - U_initial",
+   "trap": "counting a pair twice or missing the diagonal pairs; sign of the work (taking U_initial - U_final)",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Potential energy and escape speed",
+   "subtopic": "Gravitational potential energy of a system of particles and work to rearrange it",
+   "variants": [
+    "three masses moved from a triangle of side a to side b",
+    "four masses at square corners: six pairs including the diagonals",
+    "work to take one mass of the group to infinity"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (Q174); NCERT worked example (four masses on a square)",
+   "question_ids": [
+    "pyq-jm-2026-01-24-s1-q42"
+   ],
+   "bhokal_topic": "Potential energy and escape speed",
+   "bhokal_subtopic": "Gravitational potential energy of a system of particles and work to rearrange it",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s1-q42",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/gravitation/anchor_imgs/pyq-jm-2026-01-24-s1-q42.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s1-q42"
+   }
+  },
+  {
+   "id": "G41",
+   "name": "Satellite in thin air: drag lowers the orbit and speeds it up",
+   "deciding_idea": "Drag removes energy, so E = -GMm/2r falls and r decreases; then speed and KE rise, PE falls by twice the KE rise, angular momentum m sqrt(GMr) falls",
+   "trap": "thinking drag slows the satellite down or keeps its angular momentum constant",
+   "level": "2",
+   "shape": "statements",
+   "topic": "Satellites",
+   "subtopic": "Angular momentum of a satellite and effect of air drag on its orbit",
+   "variants": [
+    "which of K, U, E, L, speed increase or decrease as the orbit decays"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (motion of a satellite, orbit energy); Bhokal subtopic names air drag but holds no drag question",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 156,
+  "real_mix": {
+   "easy": 51,
+   "medium": 40,
+   "hard": 10
+  },
+  "real_pic_share": 6,
+  "anchor_mix": {
+   "easy": 45,
+   "medium": 40,
+   "hard": 15
+  },
+  "n_anchors": 40,
+  "types_in_scope": 41,
+  "types_test_count_2": 9,
+  "questions_if_all_asked": 50,
+  "types_picture_yes": 1,
+  "types_picture_depends": 6
+ }
+}

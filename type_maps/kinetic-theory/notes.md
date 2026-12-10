@@ -1,0 +1,12 @@
+# Kinetic Theory notes (KT)
+- 32 types (hint 18): finer than the hint because rms speed, mixtures and specific-heat chains each have several different deciding ideas.
+- Unsure: KT09 (rms vs 1/sqrt M, 13 q, maybe too coarse; hard forms are dissociation and vapour density); KT04 (number of moles changes: bundles leak/connect/dissociate/balloon); KT20 (mixture from types/masses, includes inverse problems).
+- Possibly too fine: KT07, KT14 vs KT13 (translational vs total energy), KT05/KT29 (1-2 questions each).
+- Q065 (entropy) put out of scope: not in rationalised syllabus.
+- Q082 (sound speed in mixture with rms) is under KT12; it also needs mixture Cv.
+- Q037 (3 trans + 2 rot molecule, tagged equipartition) placed in KT14; Q014 (diatomic to monatomic) in KT14.
+- Q137 (match gas type with gamma) placed in KT19 (also DOF counting).
+- Q075, Q118 statement questions placed under mean free path (KT27).
+- Held-out: 10/11 placed; Q140 de Broglie wavelength of O2 not placed (dual-nature link).
+- Pictures: almost none; only graph questions (Q066, Q090, Q135) and Q034 triangular molecule.
+- test_count 2 given to 14 types by the 2019-26 frequency rule (>=4 recent questions).

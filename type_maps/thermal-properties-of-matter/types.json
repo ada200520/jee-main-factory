@@ -1,0 +1,2058 @@
+{
+ "chapter": "Thermal Properties of Matter",
+ "subject": "Physics",
+ "slug": "thermal-properties-of-matter",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Split TPM22 (parallel vs junction networks). Merged TPM17 into TPM13 (KE-to-heat plus melting is a combo); its Q085 has no KE and moved to TPM16. Moved Q010 (pressure undone by heating) to TPM08, the blocked-expansion idea. Added 9 types Bhokal lacks: Wien, cooling-rate comparison, black body/Kirchhoff, convection, anomalous water, wrong metal-scale reading, ice layer growth, variable specific heat, pressure vs melting/boiling point (evidence years from memory, a teacher should confirm). Levels fixed to real E/M/H; hard bands on TPM08, TPM22b, TPM24. Newton's law of cooling kept in syllabus (NCERT 10.10, asked 2025) though the NTA list may not name it. TPM27 (mass-energy on freezing, 2002) borderline. Bhokal TPM03 tyre question is really gas laws: fine.",
+ "held_out_fit": "8/8 = 100%",
+ "n_types": 36,
+ "n_questions_placed": 94,
+ "warnings": [],
+ "types": [
+  {
+   "id": "TPM01",
+   "name": "Celsius-Fahrenheit-Kelvin: a reading vs a change",
+   "deciding_idea": "Readings convert by C/5 = (F-32)/9 = (K-273)/5, but a temperature CHANGE converts by 9/5 only (no 32, and 1 K = 1 C degree).",
+   "trap": "Adding 32 (or 273) when converting a rise in temperature.",
+   "level": "1",
+   "shape": "single",
+   "topic": "Heat, temperature and thermometry",
+   "subtopic": "Temperature scales: Celsius, Fahrenheit and Kelvin conversions",
+   "variants": [
+    "convert a reading",
+    "convert a temperature change (difference)",
+    "identify the C-F line on a graph"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "C vs F straight-line graph options"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lv0vy00d",
+    "pyq-jm-2025-01-24-s2-q44"
+   ],
+   "bhokal_topic": "Heat, temperature and thermometry",
+   "bhokal_subtopic": "Temperature scales: Celsius, Fahrenheit and Kelvin conversions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-01-24-s2-q44",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/thermal-properties-of-matter/anchor_imgs/pyq-jm-2025-01-24-s2-q44-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-01-24-s2-q44"
+   }
+  },
+  {
+   "id": "TPM02",
+   "name": "New or faulty linear scale from its two fixed points",
+   "deciding_idea": "Any linear scale gives the same fraction (reading - ice point)/(steam point - ice point); equate the fractions (also for a resistance thermometer R_t).",
+   "trap": "Taking 0 and 100 as the faulty scale's fixed points, or forgetting the final conversion to K or F.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Heat, temperature and thermometry",
+   "subtopic": "Reading on a new linear scale and thermometer fixed points",
+   "variants": [
+    "faulty thermometer reads 5 and 95 at fixed points: true temperature",
+    "new scale X with given freezing/boiling values: convert to F",
+    "platinum resistance thermometer: R at ice and steam points, R at a bath",
+    "thermometer reads x0 in steam and x0/3 in ice"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2023": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.874,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3WjYxzZgrMlBhhRb9OnF4",
+    "jee-hostserver001-1lguxgj70",
+    "jee-hostserver001-ldqw3hus",
+    "jee-hostserver001-lv0vxt1h"
+   ],
+   "bhokal_topic": "Heat, temperature and thermometry",
+   "bhokal_subtopic": "Reading on a new linear scale and thermometer fixed points",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-1lguxgj70",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv0vxt1h",
+    "medium": "jee-hostserver001-1lguxgj70"
+   }
+  },
+  {
+   "id": "TPM03",
+   "name": "Constant-volume gas thermometer: P proportional to absolute T",
+   "deciding_idea": "At fixed volume P/T is constant only with T in kelvin; the P vs t(C) line meets P = 0 at -273.15 C.",
+   "trap": "Using Celsius temperatures in the ratio.",
+   "level": "1",
+   "shape": "single",
+   "topic": "Heat, temperature and thermometry",
+   "subtopic": "Gas thermometers and absolute zero",
+   "variants": [
+    "tyre pressure after warming",
+    "gas thermometer pressure in an unknown liquid",
+    "extrapolate a P vs t line to find absolute zero"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5w2ab6v",
+    "jee-hostserver001-1ldspkn0n"
+   ],
+   "bhokal_topic": "Heat, temperature and thermometry",
+   "bhokal_subtopic": "Gas thermometers and absolute zero",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldspkn0n",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldspkn0n"
+   }
+  },
+  {
+   "id": "TPM04",
+   "name": "Linear expansion of one length: dL = alpha L dT",
+   "deciding_idea": "Each length (rod, diameter, gap) grows by alpha L dT, with L its own length at the start of that heating step.",
+   "trap": "For a second heating step using the original length instead of the already-expanded one; forgetting that a hole or ring diameter expands like the metal.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Thermal expansion",
+   "subtopic": "Linear expansion of solids: ΔL = αLΔT",
+   "variants": [
+    "two rods heated to different temperatures end equal: ratio of alphas",
+    "heat a ring to fit over a bangle (diameter expands)",
+    "successive heatings T1->T2->T3: dL2 = dL1(1 + alpha dT) (2026)",
+    "gap to leave between rails"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.869,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xixUBcsElOF06DLf7WOnG",
+    "jee-hostserver001-1l54ukkoa",
+    "pyq-jm-2026-04-04-s2-q34"
+   ],
+   "bhokal_topic": "Thermal expansion",
+   "bhokal_subtopic": "Linear expansion of solids: ΔL = αLΔT",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s2-q34",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/thermal-properties-of-matter/anchor_imgs/pyq-jm-2026-04-04-s2-q34.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-xixUBcsElOF06DLf7WOnG",
+    "medium": "pyq-jm-2026-04-04-s2-q34"
+   }
+  },
+  {
+   "id": "TPM05",
+   "name": "Area, volume and density change: beta = 2 alpha, gamma = 3 alpha",
+   "deciding_idea": "A quantity proportional to L^n changes by n alpha dT: area 2 alpha, volume 3 alpha, density falls by 3 alpha dT.",
+   "trap": "Forgetting the factor 2 or 3, or using the length change alone.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Thermal expansion",
+   "subtopic": "Area and volume expansion of solids",
+   "variants": [
+    "percentage change in density from percentage change in length",
+    "volume rise of a cube from its side or its total surface area",
+    "area rise of a sheet after heat Q is supplied (dT = Q/mc first)",
+    "moment of inertia or radius of a disc on heating (2 alpha dT)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.999,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-yyC60k4DnxkwfO9w1xjgy2xukexrvjsd",
+    "jee-hostserver001-nOINpzjUPZIIlg9XAV1klrhg8al",
+    "jee-hostserver001-1l59m1icq",
+    "jee-hostserver001-m9fnut77"
+   ],
+   "bhokal_topic": "Thermal expansion",
+   "bhokal_subtopic": "Area and volume expansion of solids",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-m9fnut77",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-nOINpzjUPZIIlg9XAV1klrhg8al",
+    "medium": "jee-hostserver001-m9fnut77"
+   }
+  },
+  {
+   "id": "TPM06",
+   "name": "Pendulum clock and temperature",
+   "deciding_idea": "T is proportional to sqrt(L), so dT/T = (1/2) alpha d(theta); a clock loses time when hot and gains when cold.",
+   "trap": "Missing the 1/2, or the sign (a hot clock runs slow).",
+   "level": "2",
+   "shape": "single",
+   "topic": "Thermal expansion",
+   "subtopic": "Pendulum clock and temperature: time gained or lost",
+   "variants": [
+    "slope of the change in period vs temperature graph",
+    "seconds lost per day at a higher temperature",
+    "temperature at which the clock keeps correct time, given gain and loss at two temperatures"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2016": 1
+   },
+   "last": 2016,
+   "importance": 0.107,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-cE2dTyqEJkwu2BREMOFsV"
+   ],
+   "bhokal_topic": "Thermal expansion",
+   "bhokal_subtopic": "Pendulum clock and temperature: time gained or lost",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-cE2dTyqEJkwu2BREMOFsV",
+   "anchor_level": "medium",
+   "anchor_year": "2016",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-cE2dTyqEJkwu2BREMOFsV"
+   }
+  },
+  {
+   "id": "TPM07",
+   "name": "Liquid in an expanding vessel: real vs apparent expansion",
+   "deciding_idea": "Apparent expansion = (gamma_liquid - gamma_vessel) V dT; the empty volume stays constant when V_liquid gamma_liquid = V_vessel gamma_vessel.",
+   "trap": "Ignoring the vessel's own expansion.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Thermal expansion",
+   "subtopic": "Real and apparent expansion of liquids; anomalous expansion of water",
+   "variants": [
+    "constant unfilled volume of a beaker partly filled with mercury",
+    "liquid that overflows from a full vessel on heating",
+    "upthrust on a sunk solid at two temperatures (liquid and solid both expand)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ZFeFZkrk542zaNIPSejgy2xukf250xxc"
+   ],
+   "bhokal_topic": "Thermal expansion",
+   "bhokal_subtopic": "Real and apparent expansion of liquids; anomalous expansion of water",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ZFeFZkrk542zaNIPSejgy2xukf250xxc",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-ZFeFZkrk542zaNIPSejgy2xukf250xxc"
+   }
+  },
+  {
+   "id": "TPM08",
+   "name": "Blocked expansion: thermal stress Y alpha dT (pressure K gamma dT)",
+   "deciding_idea": "When expansion is prevented, the thermal strain alpha dT becomes elastic strain: stress = Y alpha dT, F = Y A alpha dT (independent of length); for all-round compression P = K (3 alpha) dT.",
+   "trap": "Making the force depend on length, missing the 1/2 in stored energy, or using gamma where alpha is needed.",
+   "level": "1-4",
+   "shape": "numerical",
+   "topic": "Thermal expansion",
+   "subtopic": "Thermal stress in a rod held between rigid supports",
+   "variants": [
+    "force or stress in a rod or rail held between rigid walls",
+    "compressive force that keeps the length unchanged: find alpha or gamma",
+    "external pressure undone by heating: dT = P/(3 alpha K)",
+    "wire cooled between supports: tension proportional to the fall, find the temperature for 1.4T (2026)",
+    "hard: elastic energy stored per metre = (1/2) Y A (alpha dT)^2"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 6,
+   "years": {
+    "2017": 3,
+    "2019": 2,
+    "2021": 2,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.239,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-PkfQ4yGV8oKsws68z31oe",
+    "jee-hostserver001-jCMGKOq1PZGleFvceyXci",
+    "jee-hostserver001-D3NcFbtZorNToyDMnYLtC",
+    "jee-hostserver001-mc6HbLgr5N2zZ8U0vN3rsa0w2w9jx7ibh2q",
+    "jee-hostserver001-1ktmwlb23",
+    "pyq-jm-2021-07-22-s2-q25",
+    "jee-hostserver001-1lgyran38",
+    "pyq-jm-2026-01-24-s1-q35",
+    "jee-hostserver001-OQw0DGU5ITOsOm5I"
+   ],
+   "bhokal_topic": "Thermal expansion",
+   "bhokal_subtopic": "Thermal stress in a rod held between rigid supports",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 3,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-24-s1-q35",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/thermal-properties-of-matter/anchor_imgs/pyq-jm-2026-01-24-s1-q35.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgyran38",
+    "medium": "pyq-jm-2026-01-24-s1-q35",
+    "hard": "pyq-jm-2021-07-22-s2-q25"
+   }
+  },
+  {
+   "id": "TPM09",
+   "name": "Bimetallic strip: which way it bends",
+   "deciding_idea": "On heating the higher-alpha metal ends on the outer (convex) side; on cooling the strip bends the other way.",
+   "trap": "Applying the heating rule unchanged when the strip is put in a cold bath.",
+   "level": "1",
+   "shape": "single",
+   "topic": "Thermal expansion",
+   "subtopic": "Bimetallic strip and two rods with constant difference in length",
+   "variants": [
+    "direction of bending on heating",
+    "direction of bending on cooling",
+    "radius of curvature R = d/((alpha1 - alpha2) dT)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "strip of metals A and B clamped at one end, options showing it bent up or down"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-6fCurmHX8XxbNl9yVO1kmipketj"
+   ],
+   "bhokal_topic": "Thermal expansion",
+   "bhokal_subtopic": "Bimetallic strip and two rods with constant difference in length",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-6fCurmHX8XxbNl9yVO1kmipketj",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/thermal-properties-of-matter/anchor_imgs/jee-hostserver001-6fCurmHX8XxbNl9yVO1kmipketj-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-6fCurmHX8XxbNl9yVO1kmipketj"
+   }
+  },
+  {
+   "id": "TPM10",
+   "name": "Two rods together: add expansions (joined) or equal expansions (constant difference)",
+   "deciding_idea": "Joined end to end the expansions add: dL = (alpha1 L1 + alpha2 L2) dT, so alpha_eff = (alpha1 L1 + alpha2 L2)/(L1 + L2); a constant length difference needs alpha1 L1 = alpha2 L2.",
+   "trap": "Averaging the alphas without weighting by length.",
+   "level": "1-2",
+   "shape": "chain",
+   "topic": "Thermal expansion",
+   "subtopic": "Bimetallic strip and two rods with constant difference in length",
+   "variants": [
+    "effective alpha of two wires joined end to end",
+    "length of a composite rod after heating (2026)",
+    "scale of fixed length from brass and iron parts"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-05-s2-phy-06",
+    "jee-hostserver001-1l6dzyev1",
+    "pyq-jm-2026-01-21-s1-q27"
+   ],
+   "bhokal_topic": "Thermal expansion",
+   "bhokal_subtopic": "Bimetallic strip and two rods with constant difference in length",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s1-q27",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/thermal-properties-of-matter/anchor_imgs/pyq-jm-2026-01-21-s1-q27.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6dzyev1",
+    "medium": "pyq-jm-2026-01-21-s1-q27"
+   }
+  },
+  {
+   "id": "TPM11",
+   "name": "Heat capacity, specific heat, water equivalent: meaning and dimensions",
+   "deciding_idea": "Heat capacity = heat per degree for the whole body, specific heat = per unit mass, water equivalent = mass of water with the same heat capacity; s has dimensions L^2 T^-2 K^-1.",
+   "trap": "Calling heat per degree of a body its specific heat; wrong dimensions of R (per mole, not per kg).",
+   "level": "1",
+   "shape": "statements",
+   "topic": "Calorimetry and change of state",
+   "subtopic": "Specific heat, heat capacity and water equivalent",
+   "variants": [
+    "name for heat needed per 1 degree",
+    "dimension statements of s and R"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.645,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-p9pw0pPuGDcwMcYi",
+    "jee-hostserver001-lvb2957z"
+   ],
+   "bhokal_topic": "Calorimetry and change of state",
+   "bhokal_subtopic": "Specific heat, heat capacity and water equivalent",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lvb2957z",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lvb2957z"
+   }
+  },
+  {
+   "id": "TPM12",
+   "name": "Heater, burner or geyser heats water: P t (efficiency) = m s dT",
+   "deciding_idea": "Energy supplied per unit time (power x efficiency, or fuel rate x heat of combustion) equals the rate m s dT taken by the water.",
+   "trap": "Mixing litres per minute with kg per second, cal with J, or forgetting the efficiency.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Calorimetry and change of state",
+   "subtopic": "Specific heat, heat capacity and water equivalent",
+   "variants": [
+    "time for a heater to warm 1 L of water",
+    "heater with 70% efficiency",
+    "flow geyser: fuel burnt per minute or per second (2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2004": 1,
+    "2022": 1,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.179,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-PdZBrJ3r2oWdvvgs",
+    "jee-hostserver001-1l58ii9b3",
+    "jee-hostserver001-ldo7fkbb",
+    "pyq-jm-2026-01-21-s1-q35"
+   ],
+   "bhokal_topic": "Calorimetry and change of state",
+   "bhokal_subtopic": "Specific heat, heat capacity and water equivalent",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s1-q35",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/thermal-properties-of-matter/anchor_imgs/pyq-jm-2026-01-21-s1-q35.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-ldo7fkbb",
+    "medium": "pyq-jm-2026-01-21-s1-q35"
+   }
+  },
+  {
+   "id": "TPM13",
+   "name": "Mechanical energy turned into heat (may also melt)",
+   "deciding_idea": "The given fraction of lost KE or PE (or spring energy) = m s dT, plus m L if the body melts.",
+   "trap": "Forgetting the given fraction, or the latent heat (and heating up to the melting point) when the bullet melts.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Calorimetry and change of state",
+   "subtopic": "Specific heat, heat capacity and water equivalent",
+   "variants": [
+    "waterfall: temperature rise g h / s",
+    "hammer on a nail: one fourth of KE heats the nail",
+    "bullet stops in a target: half the KE heats the bullet",
+    "spring oscillation dies out in water",
+    "hard: bullet warms to its melting point and melts, find its speed"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.619,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-pukagGVR02XHr15lnwERI",
+    "jee-hostserver001-JZcpM9fe01VEwHAglwjgy2xukfdquq1c",
+    "pyq-jm-2021-08-27-s2-q07",
+    "jee-hostserver001-1l56utt40",
+    "jee-hostserver001-1l5bc1d28",
+    "jee-hostserver001-m9dnlc35"
+   ],
+   "bhokal_topic": "Calorimetry and change of state",
+   "bhokal_subtopic": "Specific heat, heat capacity and water equivalent",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 2,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-1l56utt40",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9dnlc35",
+    "medium": "jee-hostserver001-1l56utt40"
+   }
+  },
+  {
+   "id": "TPM14",
+   "name": "Calorimetry without change of state: heat lost = heat gained",
+   "deciding_idea": "The sum of all heat changes is zero, including the calorimeter's heat capacity or water equivalent.",
+   "trap": "Ignoring the calorimeter or vessel, or assuming equal specific heats.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Calorimetry and change of state",
+   "subtopic": "Mixing without change of state: principle of calorimetry",
+   "variants": [
+    "specific heat of a hot metal dropped into a calorimeter",
+    "percentage rise of water temperature with a vessel of given heat capacity",
+    "two liquids mixed at other masses or temperatures",
+    "three liquids mixed pairwise: third mixture temperature (hardest)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 4,
+   "years": {
+    "2017": 2,
+    "2019": 3,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 1.225,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-PBqFAIUbQh46dmcET2nsP",
+    "jee-hostserver001-m8buGfkTMHHXb97h",
+    "jee-hostserver001-DwfLvMCr0LpNvhouT8gC1",
+    "jee-hostserver001-Y9S8VSVchZtYzf6AAnCqc",
+    "jee-hostserver001-bfUiMaYwBtFrFmZZ3KdBX",
+    "jee-hostserver001-1ktbmyhe5"
+   ],
+   "bhokal_topic": "Calorimetry and change of state",
+   "bhokal_subtopic": "Mixing without change of state: principle of calorimetry",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-1ktbmyhe5",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ktbmyhe5"
+   }
+  },
+  {
+   "id": "TPM15",
+   "name": "Mixing with ice or steam: decide the final state first",
+   "deciding_idea": "Compare the heat available with the heat needed to reach 0 C (or 100 C); the final state is at 0/100 C with some ice/steam left, or in between.",
+   "trap": "Assuming all the ice melts (or all steam condenses).",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Calorimetry and change of state",
+   "subtopic": "Mixing with ice or steam: final state of the mixture",
+   "variants": [
+    "ice in warm water: mass melted when water reaches 0 C",
+    "steam into water or ice to reach a given temperature: steam mass",
+    "hot block on a large ice block: maximum ice melted",
+    "ice at -10 C added to water: fall in water temperature (2026)",
+    "ice at -20 C added, some ice left: mass of ice added"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2019": 2,
+    "2020": 3,
+    "2022": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.275,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-EAZwNsvKvmhHFGOaaB3rsa0w2w9jx3pfzz9",
+    "jee-hostserver001-xxbIhbYH4jJG4sIDBboVo",
+    "jee-hostserver001-bHoL65jKiqMDEXNs897k9k2k5feclgs",
+    "pyq-jm-2020-09-03-s2-phy-20",
+    "pyq-jm-2020-09-04-s1-q07",
+    "jee-hostserver001-1l6f5k912",
+    "pyq-jm-2022-06-25-s2-phy-05",
+    "pyq-jm-2026-01-28-s1-q44"
+   ],
+   "bhokal_topic": "Calorimetry and change of state",
+   "bhokal_subtopic": "Mixing with ice or steam: final state of the mixture",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 5,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-1l6f5k912",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6f5k912",
+    "medium": "pyq-jm-2026-01-28-s1-q44"
+   }
+  },
+  {
+   "id": "TPM16",
+   "name": "Heat budget through stages with latent heat",
+   "deciding_idea": "Add the heat for each stage in order (m s dT up to the change point, m L at it, m s dT after) and see which stage a given heat reaches.",
+   "trap": "Skipping a phase-change stage or using one specific heat for ice, water and steam.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Calorimetry and change of state",
+   "subtopic": "Latent heat calculations: Q = mL",
+   "variants": [
+    "ice at -10 C to vapour at 110 C: total heat",
+    "given heat to ice at -12 C: final state statements",
+    "kettle of known power: time to boil the water away",
+    "steam cooled to 20 C: heat rejected per minute",
+    "bullet warmed to its melting point and melted: its mass from total heat",
+    "heat from cooling x g of water evaporates (1000 - x) g (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 1,
+    "2022": 1,
+    "2023": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.381,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-wwRshZJkaDInCamqZP3rsa0w2w9jx6rc23k",
+    "pyq-jm-2022-06-25-s1-phy-24",
+    "jee-hostserver001-1lds9yjwc",
+    "jee2025-jee_main_2025_2201_s1_q27",
+    "pyq-jm-2026-04-05-s2-q47",
+    "jee2025-jee_main_2025_2301_s1_q27"
+   ],
+   "bhokal_topic": "Calorimetry and change of state",
+   "bhokal_subtopic": "Latent heat calculations: Q = mL",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 2,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 4)",
+   "anchor": "jee2025-jee_main_2025_2301_s1_q27",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/thermal-properties-of-matter/anchor_imgs/jee2025-jee_main_2025_2301_s1_q27.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2301_s1_q27",
+    "medium": "pyq-jm-2026-04-05-s2-q47"
+   }
+  },
+  {
+   "id": "TPM18",
+   "name": "Evaporation under vacuum freezes the rest",
+   "deciding_idea": "The latent heat for the part that evaporates at 0 C comes from the part that freezes: m_v L_v = m_i L_f with m_v + m_i = total mass.",
+   "trap": "Treating the whole mass as evaporating, or using specific heat instead of latent heats.",
+   "level": "3",
+   "shape": "chain",
+   "topic": "Calorimetry and change of state",
+   "subtopic": "Latent heat calculations: Q = mL",
+   "variants": [
+    "adiabatic pumping of air over water at 0C"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-9scdtfJGNx08W7qOuJB4F"
+   ],
+   "bhokal_topic": "Calorimetry and change of state",
+   "bhokal_subtopic": "Latent heat calculations: Q = mL",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-9scdtfJGNx08W7qOuJB4F",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-9scdtfJGNx08W7qOuJB4F"
+   }
+  },
+  {
+   "id": "TPM19",
+   "name": "Heating curve: slopes and flat parts",
+   "deciding_idea": "On a T vs heat (or time at constant power) graph the slope is 1/(m s) and the flat parts are changes of state whose length is m L.",
+   "trap": "Treating a flat part as no heat supply, or drawing ice and water with the same slope (ice has about half the specific heat, so it rises faster).",
+   "level": "1-2",
+   "shape": "graph",
+   "topic": "Calorimetry and change of state",
+   "subtopic": "Heating curves: temperature versus heat or time",
+   "variants": [
+    "qualitative ice to steam curve",
+    "water from -20 C to 120 C: temperature vs heat (2026)",
+    "ratio of specific heats of two metals from slopes"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "temperature vs heat or time graphs with flat parts at 0 C and 100 C, or two straight lines for two metals"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.218,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krulsom1",
+    "pyq-jm-2024-01-30-s2-phy-04",
+    "pyq-jm-2026-01-28-s1-q38"
+   ],
+   "bhokal_topic": "Calorimetry and change of state",
+   "bhokal_subtopic": "Heating curves: temperature versus heat or time",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s1-q38",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/thermal-properties-of-matter/anchor_imgs/pyq-jm-2026-01-28-s1-q38-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-28-s1-q38",
+    "medium": "jee-hostserver001-1krulsom1"
+   }
+  },
+  {
+   "id": "TPM20",
+   "name": "One slab or rod: heat current H = K A dT / L",
+   "deciding_idea": "Steady heat current through one conductor is K A dT / L; with ice or water at an end, H = (mass per second) x L.",
+   "trap": "Wrong thickness or area (which face), or reading a high K as good for keeping a temperature difference.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Conduction and modes of heat transfer",
+   "subtopic": "Steady-state conduction through one rod or slab: H = KAΔT/L",
+   "variants": [
+    "ice box wall: ice melted per hour",
+    "rod between steam and ice: ice melted per second",
+    "which property a thermoelectric harvester needs (low thermal, high electrical conductivity)",
+    "heat current when length or radius of a rod changes"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6i1373g",
+    "jee-hostserver001-m6qii9iz"
+   ],
+   "bhokal_topic": "Conduction and modes of heat transfer",
+   "bhokal_subtopic": "Steady-state conduction through one rod or slab: H = KAΔT/L",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6qii9iz",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6qii9iz",
+    "medium": "jee-hostserver001-1l6i1373g"
+   }
+  },
+  {
+   "id": "TPM21",
+   "name": "Conductors in series: same heat current, resistances add",
+   "deciding_idea": "The same H flows through each part; R = L/(K A) add, and each part's temperature drop is proportional to its R.",
+   "trap": "Using the parallel formula, or averaging K without weighting by thickness.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Conduction and modes of heat transfer",
+   "subtopic": "Thermal resistance: rods and slabs in series and parallel",
+   "variants": [
+    "heat rate through a composite slab",
+    "interface temperature of two or three sections",
+    "equivalent conductivity of two slabs or wires in series",
+    "unknown K from given end and junction temperatures",
+    "temperature vs position graph: steeper in the lower-K part"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "two slabs/rods joined end to end with end and junction temperatures"
+   },
+   "n_all": 8,
+   "n_2019_26": 6,
+   "years": {
+    "2004": 1,
+    "2007": 1,
+    "2020": 1,
+    "2021": 2,
+    "2022": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 2.27,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-E0PASQmkx7bIhneV",
+    "jee-hostserver001-qC1cqhv8VOtI3UJZ",
+    "pyq-jm-2020-09-06-s2-q08",
+    "jee-hostserver001-E9NkG1T0M7tTbjjWl01kmj1h6nh",
+    "jee-hostserver001-GwI0nGXTjxK9X8rSfc1kltitszl",
+    "pyq-jm-2022-06-24-s1-phy-20",
+    "pyq-jm-2022-06-29-s1-phy-23",
+    "pyq-jm-2023-04-13-s2-q53"
+   ],
+   "bhokal_topic": "Conduction and modes of heat transfer",
+   "bhokal_subtopic": "Thermal resistance: rods and slabs in series and parallel",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 3,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 67,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2022-06-24-s1-phy-20",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/thermal-properties-of-matter/anchor_imgs/pyq-jm-2022-06-24-s1-phy-20-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-06-24-s1-phy-20",
+    "medium": "pyq-jm-2022-06-29-s1-phy-23"
+   }
+  },
+  {
+   "id": "TPM22a",
+   "name": "Conductors side by side (parallel): equivalent conductivity",
+   "deciding_idea": "Each conductor has the same temperature drop and the heat currents add, so K_eq = (K1 A1 + K2 A2)/(A1 + A2).",
+   "trap": "Using the series formula, or averaging K without weighting by area (core pi R^2 vs shell 3 pi R^2).",
+   "level": "2",
+   "shape": "single",
+   "topic": "Conduction and modes of heat transfer",
+   "subtopic": "Thermal resistance: rods and slabs in series and parallel",
+   "variants": [
+    "solid cylinder inside a cylindrical shell, heat along the length",
+    "two slabs side by side between the same walls",
+    "wall of one slab in series with two slabs in parallel"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-IePFxWpif4iMvXIYdhYDr"
+   ],
+   "bhokal_topic": "Conduction and modes of heat transfer",
+   "bhokal_subtopic": "Thermal resistance: rods and slabs in series and parallel",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-IePFxWpif4iMvXIYdhYDr",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-IePFxWpif4iMvXIYdhYDr"
+   }
+  },
+  {
+   "id": "TPM22b",
+   "name": "Junction networks: heat currents balance at a node",
+   "deciding_idea": "In steady state the net heat current into any junction is zero: sum of (T_i - theta)/R_i = 0 gives the junction temperature.",
+   "trap": "Assuming a connecting or bridging rod carries no heat, or treating a branched set-up as one series line.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Conduction and modes of heat transfer",
+   "subtopic": "Thermal resistance: rods and slabs in series and parallel",
+   "variants": [
+    "Y-shaped joint of three rods with end temperatures: heat current or junction temperature",
+    "rod joined at the middle of another, three ends held: heat current in the side rod",
+    "bent rod bridging two points of a rod: temperature difference across it",
+    "three conductors of different K and area meeting at one point",
+    "hard: frame of rods of two materials, two junction temperatures at once (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "rods meeting at a junction or a frame of rods with end temperatures marked"
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2014": 1,
+    "2019": 1,
+    "2021": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.856,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-CZBbHg7fWexeDiVe",
+    "pyq-jm-2019-01-09-s1-phy-17",
+    "pyq-jm-2021-08-27-s1-q30",
+    "jee2025-jee_main_2025_2201_s1_q50",
+    "pyq-jm-2026-01-22-s1-q37"
+   ],
+   "bhokal_topic": "Conduction and modes of heat transfer",
+   "bhokal_subtopic": "Thermal resistance: rods and slabs in series and parallel",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-22-s1-q37",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/thermal-properties-of-matter/anchor_imgs/pyq-jm-2026-01-22-s1-q37-stem.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2201_s1_q50",
+    "hard": "pyq-jm-2026-01-22-s1-q37"
+   }
+  },
+  {
+   "id": "TPM23",
+   "name": "Radial and non-uniform conduction by integration",
+   "deciding_idea": "When the area or K changes along the path, add thin layers: dT = H dr/(K A(r)); between spherical shells H = 4 pi K r1 r2 dT/(r2 - r1).",
+   "trap": "Using the flat-slab formula with an average area.",
+   "level": "3",
+   "shape": "single",
+   "topic": "Conduction and modes of heat transfer",
+   "subtopic": "Radial and non-uniform conduction by integration",
+   "variants": [
+    "heat flow between concentric spherical shells",
+    "cylindrical pipe: H = 2 pi K L dT / ln(r2/r1)",
+    "tapered rod or K varying with x"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktjnr4zg"
+   ],
+   "bhokal_topic": "Conduction and modes of heat transfer",
+   "bhokal_subtopic": "Radial and non-uniform conduction by integration",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktjnr4zg",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ktjnr4zg"
+   }
+  },
+  {
+   "id": "TPM24",
+   "name": "Newton's law of cooling: time or temperature over intervals",
+   "deciding_idea": "Rate of fall is proportional to (mean body temperature in the interval - surroundings); exactly, T - T0 falls exponentially.",
+   "trap": "Assuming equal drops in equal times, or using an end temperature instead of the mean.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Newton's law of cooling",
+   "subtopic": "Newton's law of cooling: time and temperature calculations",
+   "variants": [
+    "temperature after the next equal interval (hard form)",
+    "time to cool through another interval in the same room",
+    "ratio of times for small drops at different excess temperatures",
+    "statements mixing Newton's law with a Stefan T^4 ratio",
+    "exponential form: ln(T - T0) vs t is a straight line"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2020": 1,
+    "2021": 2,
+    "2022": 1,
+    "2023": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.839,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-03-s2-phy-11",
+    "pyq-jm-2021-07-22-s2-q23",
+    "pyq-jm-2021-07-27-s1-phy-A04",
+    "jee-hostserver001-1l6jhh8jx",
+    "pyq-jm-2023-04-06-s2-q38",
+    "jee-hostserver001-m6qipm83",
+    "jee-hostserver001-m6v42bbd"
+   ],
+   "bhokal_topic": "Newton's law of cooling",
+   "bhokal_subtopic": "Newton's law of cooling: time and temperature calculations",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 6,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-m6qipm83",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6qipm83",
+    "hard": "pyq-jm-2021-07-22-s2-q23"
+   }
+  },
+  {
+   "id": "TPM25",
+   "name": "Stefan-Boltzmann law: power radiated P = e sigma A T^4",
+   "deciding_idea": "Power radiated is e sigma A T^4 with T in kelvin and A the radiating surface; net loss to surroundings is e sigma A (T^4 - T0^4).",
+   "trap": "Using Celsius, squaring T instead of the fourth power, or taking cross-section instead of surface area.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Thermal radiation",
+   "subtopic": "Stefan–Boltzmann law: power radiated by a hot body",
+   "variants": [
+    "ratio of power of two spheres of different radius and temperature",
+    "emissivity of a bulb filament from its power and size",
+    "net power lost to surroundings at T0",
+    "factor by which T must rise to double the power"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.005,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-cxAlORaaQyDPNfje",
+    "jee-hostserver001-m9e5j908"
+   ],
+   "bhokal_topic": "Thermal radiation",
+   "bhokal_subtopic": "Stefan–Boltzmann law: power radiated by a hot body",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9e5j908",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9e5j908"
+   }
+  },
+  {
+   "id": "TPM26",
+   "name": "Radiation from a star received far away",
+   "deciding_idea": "Luminosity 4 pi R^2 sigma T^4 spreads over 4 pi d^2, so received intensity is proportional to R^2 T^4 / d^2; a planet's temperature follows from absorbed = emitted.",
+   "trap": "Forgetting that R (and d) also enter, not just T^4.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Thermal radiation",
+   "subtopic": "Sun, stars and planets: luminosity, solar constant and energy balance",
+   "variants": [
+    "sun's T and R doubled: ratio received on earth",
+    "solar constant from the sun's T, R and distance",
+    "equilibrium temperature of a planet"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2004": 1
+   },
+   "last": 2004,
+   "importance": 0.007,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-EZB4fpmf7oBd1OMJ"
+   ],
+   "bhokal_topic": "Thermal radiation",
+   "bhokal_subtopic": "Sun, stars and planets: luminosity, solar constant and energy balance",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-EZB4fpmf7oBd1OMJ",
+   "anchor_level": "easy",
+   "anchor_year": "2004",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-EZB4fpmf7oBd1OMJ"
+   }
+  },
+  {
+   "id": "TPM27",
+   "name": "Change of state at constant temperature: latent heat absorbed or released",
+   "deciding_idea": "Melting and boiling take in latent heat at constant temperature; freezing and condensing give it out, so a freezing body loses energy (and, by E = mc^2, a tiny mass).",
+   "trap": "Thinking temperature must change when heat is given, or that the mass is exactly unchanged.",
+   "level": "1",
+   "shape": "single",
+   "topic": "Calorimetry and change of state",
+   "subtopic": "Change of state: melting, boiling, evaporation and sublimation",
+   "variants": [
+    "mass of water on freezing (mass-energy)",
+    "why steam at 100 C burns more than water at 100 C",
+    "why temperature stays constant while ice melts"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2002": 1
+   },
+   "last": 2002,
+   "importance": 0.005,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-4nuBvzWOAdZ8p2PV"
+   ],
+   "bhokal_topic": "Calorimetry and change of state",
+   "bhokal_subtopic": "Change of state: melting, boiling, evaporation and sublimation",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-4nuBvzWOAdZ8p2PV",
+   "anchor_level": "easy",
+   "anchor_year": "2002",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-4nuBvzWOAdZ8p2PV"
+   }
+  },
+  {
+   "id": "TPM28",
+   "name": "Wien's displacement law: lambda_max T = b",
+   "deciding_idea": "The wavelength of peak emission is inversely proportional to absolute temperature (b = 2.9 x 10^-3 m K); hotter bodies peak at shorter wavelength.",
+   "trap": "Using Celsius, or inverting the ratio when T changes.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Thermal radiation",
+   "subtopic": "Wien's displacement law and the black-body spectrum",
+   "variants": [
+    "temperature of a star from its lambda_max",
+    "shift of the peak when T is doubled",
+    "lambda_max given, then intensity sigma T^4 (with Stefan)",
+    "spectral curves at two temperatures: which is hotter (peak and area)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 0,
+    "what": "intensity vs wavelength curves at different temperatures"
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2023 (star with peak at 289.8 nm, find its radiation intensity); NCERT 10.9 radiation",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "TPM29",
+   "name": "Which body cools faster: rate of cooling proportional to A/(m s)",
+   "deciding_idea": "Initial rate of fall dT/dt = e sigma A (T^4 - T0^4)/(m s) (or h A dT/(m s)), so bodies are compared by surface area per heat capacity.",
+   "trap": "Thinking the larger body cools faster because it radiates more power.",
+   "level": "2",
+   "shape": "single",
+   "topic": "Newton's law of cooling",
+   "subtopic": "Rate of cooling: comparing bodies by area, mass and specific heat",
+   "variants": [
+    "sphere, cube and thin plate of same mass and material: which cools fastest",
+    "two spheres of one material, radii r1 and r2: ratio of cooling rates (proportional to 1/r)",
+    "two liquids in identical vessels: ratio of specific heats from cooling times",
+    "hollow and solid spheres of the same radius"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "AIEEE (sphere, cube and plate of same mass heated alike: which cools fastest); syllabus",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "TPM30",
+   "name": "Black body and Kirchhoff's law: a good absorber is a good emitter",
+   "deciding_idea": "At a given wavelength and temperature emissivity equals absorptivity, so the best absorber (black body) is the best emitter.",
+   "trap": "Thinking a shiny or white surface emits more when hot, or that a black body is always black to the eye.",
+   "level": "1",
+   "shape": "statements",
+   "topic": "Thermal radiation",
+   "subtopic": "Black body, emissivity and Kirchhoff's law",
+   "variants": [
+    "which surface is closest to a black body",
+    "black spot on a white plate heated in the dark: which glows brighter",
+    "emissivity of a body that absorbs a given fraction"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "older AIEEE concept question (closest to a black body); NCERT 10.9 radiation",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "TPM31",
+   "name": "Convection and the three modes of heat transfer",
+   "deciding_idea": "Convection is bulk flow of a fluid driven by density difference under gravity; conduction needs a medium, radiation needs none.",
+   "trap": "Expecting convection in a solid or in free fall (no gravity), or radiation to need a medium.",
+   "level": "1",
+   "shape": "statements",
+   "topic": "Conduction and modes of heat transfer",
+   "subtopic": "Convection and choosing the mode",
+   "variants": [
+    "sea breeze by day, land breeze by night",
+    "why a room is heated from below and cooled from above",
+    "which mode carries heat in a given situation (vacuum, liquid, solid)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (NTA: heat transfer by conduction, convection and radiation)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "TPM32",
+   "name": "Anomalous expansion of water: densest at 4 C",
+   "deciding_idea": "Water contracts from 0 C to 4 C and expands above, so its density is largest at 4 C; lakes freeze from the top and the bottom stays at 4 C.",
+   "trap": "Assuming volume rises steadily from 0 C, or picking the graph with the minimum at 0 C.",
+   "level": "1",
+   "shape": "graph",
+   "topic": "Thermal expansion",
+   "subtopic": "Real and apparent expansion of liquids; anomalous expansion of water",
+   "variants": [
+    "volume or density of water vs temperature graph from 0 to 10 C",
+    "temperature at the bottom of a frozen lake",
+    "a body barely floating in water at 4 C: does it sink or rise when warmed or cooled"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 0,
+    "what": "volume or density of water vs temperature near 4 C"
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (NCERT 10.5; Bhokal subtopic names it but holds no such question)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "TPM33",
+   "name": "Metal scale used at another temperature reads wrong",
+   "deciding_idea": "Each division of the scale has grown by (1 + alpha_s dT), so true length = reading x (1 + alpha_s dT); if the object also expands, reading = L (1 + (alpha_o - alpha_s) dT).",
+   "trap": "Correcting in the wrong direction (a hot scale reads LESS than the true length).",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Thermal expansion",
+   "subtopic": "Linear expansion of solids: dL = alpha L dT",
+   "variants": [
+    "steel tape calibrated at 20 C used at 40 C: true length",
+    "copper rod measured with a steel scale at a higher temperature",
+    "error per metre of a scale"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "standard AIEEE/JEE form (scale calibrated at one temperature read at another); syllabus",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "TPM34",
+   "name": "Ice layer thickening on a pond",
+   "deciding_idea": "Heat conducted up through the ice of thickness x freezes the water below: rho L dx/dt = K theta / x, so time is proportional to x2^2 - x1^2.",
+   "trap": "Taking time proportional to the thickness added.",
+   "level": "3",
+   "shape": "chain",
+   "topic": "Conduction and modes of heat transfer",
+   "subtopic": "Radial and non-uniform conduction by integration",
+   "variants": [
+    "time for ice to grow from x1 to x2 with air at -theta",
+    "ratio of times to grow 1->2 cm and 2->3 cm"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "standard IIT-JEE/AIEEE problem (ice on a lake); syllabus (conduction)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "TPM35",
+   "name": "Specific heat that varies with temperature: integrate",
+   "deciding_idea": "When s depends on T, the heat is Q = integral of m s(T) dT, not m s dT at one temperature.",
+   "trap": "Using s at one end (or the average of the ends) times dT.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Calorimetry and change of state",
+   "subtopic": "Specific heat, heat capacity and water equivalent",
+   "variants": [
+    "s proportional to T^3 at low temperature: heat to cool from 20 K to 4 K",
+    "s = a + bT: heat between two temperatures",
+    "heat capacity given as a function of T: final temperature for a given heat"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2016-17 (metal with c proportional to (T/400)^3 cooled from 20 K to 4 K); syllabus",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "TPM36",
+   "name": "Pressure shifts melting and boiling points",
+   "deciding_idea": "Boiling point rises with pressure (pressure cooker) and falls at low pressure (hills); the melting point of ice falls with pressure (regelation).",
+   "trap": "Thinking boiling point is fixed at 100 C, or that pressure raises the melting point of ice.",
+   "level": "1",
+   "shape": "statements",
+   "topic": "Calorimetry and change of state",
+   "subtopic": "Change of state: melting, boiling, evaporation and sublimation",
+   "variants": [
+    "pressure cooker cooks faster",
+    "water boils below 100 C on a mountain",
+    "wire with weights passes through an ice block (regelation)",
+    "sublimation of dry ice at 1 atm"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (NCERT 10.8 change of state)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 80,
+  "real_mix": {
+   "easy": 40,
+   "medium": 56,
+   "hard": 4
+  },
+  "real_pic_share": 16,
+  "anchor_mix": {
+   "easy": 41,
+   "medium": 56,
+   "hard": 4
+  },
+  "n_anchors": 27,
+  "types_in_scope": 36,
+  "types_test_count_2": 10,
+  "questions_if_all_asked": 46,
+  "types_picture_yes": 4,
+  "types_picture_depends": 3
+ }
+}

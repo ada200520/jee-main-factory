@@ -1,0 +1,1594 @@
+{
+ "chapter": "Parabola",
+ "subject": "Mathematics",
+ "slug": "parabola",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Merged PX01+PX03 (same vertex/a/LR-from-distances idea), PX04 into PX07 (Q040 = 2026 Q096: right angle at a moving point, centroid), PX27 into PX08 (outside-point tangent + area combo). Rebuilt PX05 as non-standard-form parabola (moved Q080, Q003; placed 2026 Q102, Q104). Split PX20 (vertex right-angle chord PX29). Moved Q085 to PX16 (symmetry about y = x). Added PX28 slope-form normals (JEE Main 2019 common normal). Fixed PX20 formula (y1+y2 = 4a/m). Levels lowered where real questions are medium. No figures. Unsure: 2024 syllabus text lists only standard forms and tangency, but 2024-26 papers still ask normals, focal chords, chords, so all kept; PX23 (angle between curves) kept. Teacher check: PX05 DE variant, PX22 G.P. question.",
+ "held_out_fit": "12/13 = 92%",
+ "n_types": 26,
+ "n_questions_placed": 106,
+ "warnings": [],
+ "types": [
+  {
+   "id": "PX01",
+   "name": "Vertex, a and latus rectum from focus, directrix or vertex distances",
+   "deciding_idea": "The vertex is midway between the focus and the directrix, a = vertex-focus distance = half the focus-directrix distance, LR = 4a with ends (a, +-2a), focal distance = distance to the directrix; this holds for any orientation using perpendicular distance to an oblique line.",
+   "trap": "Taking LR = 2a or a; using the focus's distance from the origin as a when the vertex is shifted; for an oblique directrix or tangent at the vertex using a horizontal distance instead of the perpendicular one.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Definition and standard forms",
+   "subtopic": "Vertex, focus, directrix, axis and latus rectum from the equation",
+   "variants": [
+    "L1: vertex from focus and an axis-parallel directrix; equation or a point not on it when vertex and focus are on the x-axis (2008, 2019, 2021)",
+    "L2: LR from the vertex and an oblique directrix, or from the focus and the tangent at the vertex (2022)",
+    "L3: latus rectum ends (a, +-2a) used as a common chord of two circles (2020); focal distance SP = x1 + a of a point"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2008": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 1.637,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xfL4pvtMgdFvKaeW",
+    "jee-hostserver001-ae6Mbgijd5ZpQ7Tgz9vBJ",
+    "jee-hostserver001-YdDyAxUKkRDsCFMrbHjgy2xukf3yz3ju",
+    "jee-hostserver001-1ktiqgayf",
+    "jee-hostserver001-1l55ilnlq",
+    "pyq-jm-2022-07-27-s2-mat-13"
+   ],
+   "bhokal_topic": "Definition and standard forms",
+   "bhokal_subtopic": "Equation of a parabola from focus, directrix, vertex or axis",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 3,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2022-07-27-s2-mat-13",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/parabola/anchor_imgs/pyq-jm-2022-07-27-s2-mat-13.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l55ilnlq",
+    "medium": "pyq-jm-2022-07-27-s2-mat-13"
+   }
+  },
+  {
+   "id": "PX02",
+   "name": "Equation of a parabola with an oblique directrix or axis (PS = PM)",
+   "deciding_idea": "Write (distance to the focus)^2 = (perpendicular distance to the directrix)^2; if only the vertex and directrix are given, the focus is the reflection of the directrix foot Z in the vertex (S = 2V - Z).",
+   "trap": "Using the vertex as the focus; forgetting the a^2+b^2 under the line distance when squaring; with axis y = x putting the focus on the wrong side of the vertex.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Definition and standard forms",
+   "subtopic": "Equation of a parabola from focus, directrix, vertex or axis",
+   "variants": [
+    "L2: focus + oblique directrix given, put a stated abscissa and add the ordinates (2025)",
+    "L3: axis y = x with vertex and focus at given distances from O, find the directrix then a point on the curve (2025)",
+    "L4 (hard): vertex + oblique directrix -> focus by reflection -> expand to x^2 + ay^2 + bxy + ... -> sum of coefficients (2022, 2025)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 1,
+    "2025": 3
+   },
+   "last": 2025,
+   "importance": 3.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l56r6xzv",
+    "jee-hostserver001-m9e5j61p",
+    "jee-hostserver001-m9fnusvh",
+    "jee2025-jee_main_2025_2401_s2_q08"
+   ],
+   "bhokal_topic": "Definition and standard forms",
+   "bhokal_subtopic": "Equation of a parabola from focus, directrix, vertex or axis",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-m9fnusvh",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9e5j61p",
+    "hard": "jee-hostserver001-m9fnusvh"
+   }
+  },
+  {
+   "id": "PX07",
+   "name": "Variable triangle on the parabola (right angle or tangent side): locus of its centroid or circumcentre",
+   "deciding_idea": "Take the moving point as (at^2, 2at), use the right-angle or tangency condition to get the other vertices in t, form the centroid or circumcentre and eliminate t (a parametric curve like x = 2t, y = t^2/3 is first turned into x^2 = 12y).",
+   "trap": "Not expressing the second vertex through t (it moves too); for a right angle at a fixed point t0 of the parabola use (t1 + t0)(t2 + t0) = -4; wrong a when the curve is given parametrically.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Locus",
+   "subtopic": "Locus from tangents, normals, variable triangles and families of parabolas",
+   "variants": [
+    "L3: P on the parabola and A on the axis with angle OPA = 90 deg (or SA perpendicular to BA), locus or ordinate of the centroid (2022, 2026)",
+    "L4 (hard): right-angled triangle inscribed with the right angle at a fixed point, locus of the centroid and its LR (2026)",
+    "L4 (hard): triangle cut by x = 0, y = 3 and a variable tangent, locus of the circumcentre (2023)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 1,
+    "2023": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.422,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5aj58pl",
+    "jee-hostserver001-1ldu41vqc",
+    "pyq-jm-2026-01-21-s2-q14",
+    "pyq-jm-2026-04-04-s2-q24"
+   ],
+   "bhokal_topic": "Locus",
+   "bhokal_subtopic": "Locus from tangents, normals, variable triangles and families of parabolas",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-21-s2-q14",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/parabola/anchor_imgs/pyq-jm-2026-01-21-s2-q14.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-21-s2-q14"
+   }
+  },
+  {
+   "id": "PX05",
+   "name": "Parabola in a non-standard form: complete the square to read vertex, focus, latus rectum (also a family or a curve from a slope condition)",
+   "deciding_idea": "Bring the curve to (y-k)^2 = 4A(x-h) or (x-h)^2 = 4A(y-k) (vertex of y = ax^2+bx+c is (-b/2a, -D/4a)) and read vertex, focus, latus rectum, focal distance in the shifted axes; with a parameter, write the vertex in it and eliminate or optimise.",
+   "trap": "Taking the focus of y^2 = 4x + 16 as (1, 0) without the shift; wrong sign of A when it opens left or down; for a family through a point, forgetting the relation between p and q before optimising.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Definition and standard forms",
+   "subtopic": "Vertex, focus, directrix, axis and latus rectum from the equation",
+   "variants": [
+    "L2: vertex or focus of a given shifted equation, then its distance to a circle or a line (2025, 2026)",
+    "L3: family y = ax^2+bx+c with a parameter: locus of the vertex (AIEEE 2006) or minimise the vertex's distance from the x-axis (2026)",
+    "L4 (hard): the curve comes from a tangent-slope condition (solve the differential equation first), then latus rectum, focus or focal distance of the shifted parabola (2022, 2024)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2006": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 4.561,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5b86e0n",
+    "jee-hostserver001-lvc57noi",
+    "pyq-jm-2026-04-02-s2-q12",
+    "pyq-jm-2026-04-05-s1-q10",
+    "jee-hostserver001-m6t9xsz2",
+    "jee-hostserver001-9lMAXEX3SRWedqek"
+   ],
+   "bhokal_topic": "Definition and standard forms",
+   "bhokal_subtopic": "Vertex, focus, directrix, axis and latus rectum from the equation",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-m6t9xsz2",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-02-s2-q12",
+    "hard": "jee-hostserver001-m6t9xsz2"
+   }
+  },
+  {
+   "id": "PX06",
+   "name": "Locus of a midpoint or dividing point of a segment from a moving point of the parabola",
+   "deciding_idea": "Let the moving point be (at^2,2at) or (x1,y1) on the curve, write the section/midpoint formula and eliminate the parameter",
+   "trap": "Mixing up the ratio direction; with a foot of perpendicular (line y=x) the point itself is not on the line",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Locus",
+   "subtopic": "Locus of a midpoint or dividing point of a segment from a moving point on the parabola",
+   "variants": [
+    "L2: midpoint of a fixed point and a moving point, or the point dividing OQ / (0,-1)Q in a ratio (AIEEE 2005, 2015, 2020)",
+    "L3: midpoint of the focus and a moving point, read the new directrix (2021); midpoint of chords through the vertex, then a second section locus (2026)",
+    "L4 (hard): midpoint of P and its foot on y = x (2021); M midpoint of PN, line through M parallel to the axis meets the curve again (2020); locus conic, then its chord bisected at a point (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 6,
+   "years": {
+    "2005": 1,
+    "2015": 1,
+    "2020": 2,
+    "2021": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.775,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-evpXasRCTfr92zs0",
+    "jee-hostserver001-2KV25TyV87muR2Xt",
+    "jee-hostserver001-8r6EX9Sd1qXSMJx8mk7k9k2k5gypkn5",
+    "jee-hostserver001-L76uaJ1Go15PoOPVJXjgy2xukf0pks9k",
+    "jee-hostserver001-Zs5uWLenVyBwNLYaxY1klrhcogv",
+    "pyq-jm-2021-07-20-s2-mat-12",
+    "pyq-jm-2026-01-21-s1-q04",
+    "pyq-jm-2026-01-22-s2-q08"
+   ],
+   "bhokal_topic": "Locus",
+   "bhokal_subtopic": "Locus of a midpoint or dividing point of a segment from a moving point on the parabola",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-21-s1-q04",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/parabola/anchor_imgs/pyq-jm-2026-01-21-s1-q04.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s2-q08",
+    "hard": "pyq-jm-2026-01-21-s1-q04"
+   }
+  },
+  {
+   "id": "PX08",
+   "name": "Tangent of a given slope or through an outside point (c = a/m, contact (a/m^2, 2a/m))",
+   "deciding_idea": "y = mx + c touches y^2 = 4ax exactly when c = a/m (shift the origin for (y-k)^2 = 4a(x-h)), touching at (a/m^2, 2a/m); get m from a slope, a perpendicular line, an angle with a line, or a point the tangent must pass through.",
+   "trap": "Using c = a/m without shifting for y^2 = 4(x - 9); an angle with a line gives two slopes; keeping the root in the wrong quadrant.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Tangents and chord of contact",
+   "subtopic": "Equation of a tangent: point, slope and parametric form",
+   "variants": [
+    "L2: tangent perpendicular to a given line, a point not on it or the contact point's distance from a circle's centre (2021, 2024)",
+    "L3: tangent through an outside point touching in the first quadrant, then the region with the x-axis (2025, area part from Area under curves)",
+    "L4 (hard): tangents making pi/4 with a line touch at A, B, then a condition with the focus (2022)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.377,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-25-s1-mat-A09",
+    "pyq-jm-2022-06-29-s2-mat-10",
+    "jee-hostserver001-lv9s20p5",
+    "jee-hostserver001-m9fnuskg"
+   ],
+   "bhokal_topic": "Tangents and chord of contact",
+   "bhokal_subtopic": "Equation of a tangent: point, slope and parametric form",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-m9fnuskg",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv9s20p5",
+    "hard": "jee-hostserver001-m9fnuskg"
+   }
+  },
+  {
+   "id": "PX09",
+   "name": "Tangent at a given point (T = 0, ty = x + at^2) with intercepts, directrix or a circle",
+   "deciding_idea": "Use T=0 / the tangent at (x1,y1) (tangent to y^2=4ax at P(t) is ty=x+at^2) and combine with a line, circle centre or directrix",
+   "trap": "Using the polar at a point not on the curve; arithmetic with the directrix intersection",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Tangents and chord of contact",
+   "subtopic": "Equation of a tangent: point, slope and parametric form",
+   "variants": [
+    "L2: tangent at a point of a shifted curve meets the y-axis, combined with a second line (2023)",
+    "L3: tangent at P(a, b) passes through a circle's centre, products of the possible a and b (2022)",
+    "L4 (hard): tangent and normal at P meet the directrix at A, B, fourth vertex of square AQBP (2021)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.249,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-27-s1-q70",
+    "pyq-jm-2022-07-27-s1-mat-11",
+    "pyq-jm-2023-04-06-s1-q28"
+   ],
+   "bhokal_topic": "Tangents and chord of contact",
+   "bhokal_subtopic": "Equation of a tangent: point, slope and parametric form",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2023-04-06-s1-q28",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/parabola/anchor_imgs/pyq-jm-2023-04-06-s1-q28.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2023-04-06-s1-q28",
+    "hard": "pyq-jm-2021-08-27-s1-q70"
+   }
+  },
+  {
+   "id": "PX10",
+   "name": "Perpendicular tangents meet on the directrix",
+   "deciding_idea": "Tangents from P are perpendicular exactly when P lies on the directrix (shifted for a shifted parabola)",
+   "trap": "Writing the director circle of a circle/ellipse; forgetting the shift (x-3)",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Tangents and chord of contact",
+   "subtopic": "Tangents from an external point and perpendicular tangents",
+   "variants": [
+    "L1: locus of the point from which tangents to y^2 = 4x or y^2 = 16(x-3) are at right angles (2010, 2021)",
+    "L2: given tangent y = x + 2 of y^2 = 8x, point on it from which the other tangent is perpendicular (AIEEE 2007); tangents at the ends of a focal chord meet at right angles on the directrix"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2010": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.356,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-QFprF6TCLSKFhBp8",
+    "jee-hostserver001-1ktfzhxju"
+   ],
+   "bhokal_topic": "Tangents and chord of contact",
+   "bhokal_subtopic": "Tangents from an external point and perpendicular tangents",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktfzhxju",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ktfzhxju"
+   }
+  },
+  {
+   "id": "PX11",
+   "name": "Two tangents from an outside point: slopes as roots (sum, product, ratio) or locus",
+   "deciding_idea": "The tangent y = mx + a/m through (h, k) gives hm^2 - km + a = 0; use m1 + m2 = k/h and m1 m2 = a/h with the stated relation (ratio, angle, triangle shape) to find the point or its locus.",
+   "trap": "Dividing by h when the point is on the y-axis; for a shifted or x^2-type parabola, rewriting the tangent condition first; an isosceles right triangle condition is about the angle between the tangents, not equal slopes.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Tangents and chord of contact",
+   "subtopic": "Tangents from an external point and perpendicular tangents",
+   "variants": [
+    "L3: slope of one tangent is k times the other, point lies on a given curve (2022); locus of P when the tangents make a given angle",
+    "L4 (hard): tangents from P(0, 1) to a shifted x^2-type parabola, isosceles right triangle PQR (2024)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.05,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-24-s1-mat-28",
+    "jee-hostserver001-lvc583gl"
+   ],
+   "bhokal_topic": "Tangents and chord of contact",
+   "bhokal_subtopic": "Tangents from an external point and perpendicular tangents",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lvc583gl",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-lvc583gl"
+   }
+  },
+  {
+   "id": "PX12",
+   "name": "Chord of contact and the pole: triangle formed by two tangents and their chord",
+   "deciding_idea": "Chord of contact from an external point is T=0; find its endpoints then use focus, areas, midpoints or orthocentre",
+   "trap": "Using T=S1 instead of T=0; algebra for orthocentre; area signs",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Tangents and chord of contact",
+   "subtopic": "Chord of contact, polar of a point and pair of tangents",
+   "variants": [
+    "L2: tangents at two given points of a shifted parabola meet at P, area of PAB (2022)",
+    "L3: tangents from an outside point, area of the triangle with the focus or the origin (2018, 2021)",
+    "L4 (hard): tangents at P, Q meet at R(0, 1) on y^2 = 2x - 3, orthocentre of PQR (2022)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2018": 1,
+    "2021": 1,
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 1.315,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-hrCdUD5PJzdt0puJ8q5I7",
+    "pyq-jm-2021-07-25-s1-q68",
+    "pyq-jm-2022-07-25-s2-mat-13",
+    "pyq-jm-2022-07-28-s1-mat-11"
+   ],
+   "bhokal_topic": "Tangents and chord of contact",
+   "bhokal_subtopic": "Chord of contact, polar of a point and pair of tangents",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-07-28-s1-mat-11",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/parabola/anchor_imgs/pyq-jm-2022-07-28-s1-mat-11.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-07-25-s2-mat-13",
+    "hard": "pyq-jm-2022-07-28-s1-mat-11"
+   }
+  },
+  {
+   "id": "PX13",
+   "name": "Common tangent to parabola and another curve",
+   "deciding_idea": "Write the tangent as y=mx+a/m (or at the contact point) and impose the tangency condition for the circle/ellipse (distance = radius, c^2=a^2m^2+b^2)",
+   "trap": "Choosing the wrong quadrant; not rejecting the extra root of m; parabola-parabola case needs equating tangent forms",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Tangents and chord of contact",
+   "subtopic": "Common tangents and circles or conics touching a parabola",
+   "variants": [
+    "L2: tangent at a given point is also tangent to a circle or ellipse, find the constant (2021)",
+    "L3: common tangent of two parabolas y = x^2 and y = -(x-2)^2 (2022); tangents from a point also touch a circle (2022)",
+    "L4 (hard): common tangents of a circle and a parabola, contact points in the first quadrant or 8|m1 m2| (2021, 2022)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 3,
+    "2022": 3
+   },
+   "last": 2022,
+   "importance": 2.212,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-25-s2-q89",
+    "pyq-jm-2021-03-17-s2-q80",
+    "pyq-jm-2021-08-31-s2-q89",
+    "pyq-jm-2022-06-25-s1-mat-16",
+    "pyq-jm-2022-07-26-s2-mat-12",
+    "pyq-jm-2022-07-28-s2-mat-25"
+   ],
+   "bhokal_topic": "Tangents and chord of contact",
+   "bhokal_subtopic": "Common tangents and circles or conics touching a parabola",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2022-06-25-s1-mat-16",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/parabola/anchor_imgs/pyq-jm-2022-06-25-s1-mat-16.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-07-26-s2-mat-12",
+    "hard": "pyq-jm-2022-06-25-s1-mat-16"
+   }
+  },
+  {
+   "id": "PX14",
+   "name": "Circle touching the parabola at a given point (centre on the normal)",
+   "deciding_idea": "The centre lies on the normal at the point of contact; add a second condition (passes through a point / touches an axis / given radius) to fix it",
+   "trap": "Using tangent line direction instead of normal; assuming the circle is unique when two exist",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Tangents and chord of contact",
+   "subtopic": "Common tangents and circles or conics touching a parabola",
+   "variants": [
+    "L3: circle through a given point and touching y = x^2 at (2, 4): centre or A + C (2020, 2022)",
+    "L4 (hard): circle touching the parabola at a point and an axis, sum of diameters or radius (2022, 2025); circle through vertex and focus touching a second parabola (2022)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2020": 1,
+    "2022": 3,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.491,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-06-s2-q65",
+    "pyq-jm-2022-06-24-s1-mat-05",
+    "pyq-jm-2022-06-27-s1-mat-29",
+    "pyq-jm-2022-07-25-s1-mat-29",
+    "jee-hostserver001-m9dmw7e0"
+   ],
+   "bhokal_topic": "Tangents and chord of contact",
+   "bhokal_subtopic": "Common tangents and circles or conics touching a parabola",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-m9dmw7e0",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-24-s1-mat-05",
+    "hard": "jee-hostserver001-m9dmw7e0"
+   }
+  },
+  {
+   "id": "PX15",
+   "name": "Normal at a given point and where it meets the curve or the directrix",
+   "deciding_idea": "Normal at (x1,y1) has slope -y1/(2a); normal at t meets curve again at t2=-t-2/t",
+   "trap": "Using tangent slope; sign of the second parameter",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Normals",
+   "subtopic": "Equation of a normal: point, slope and parametric form",
+   "variants": [
+    "L2: normal at t meets the parabola again at t2 = -t - 2/t (AIEEE 2003)",
+    "L3: tangent and normal at P with the x-axis and the curve, area of PQR (2021); normal through an outside point, then tangent meets the directrix (2022)",
+    "L4 (hard): parabola from vertex and directrix y = 1/2, normal at a point meets the curve again (2021)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.065,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-20-s1-mat-15",
+    "pyq-jm-2021-09-01-s2-q72",
+    "pyq-jm-2022-06-26-s1-mat-13"
+   ],
+   "bhokal_topic": "Normals",
+   "bhokal_subtopic": "Equation of a normal: point, slope and parametric form",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-26-s1-mat-13",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/parabola/anchor_imgs/pyq-jm-2022-06-26-s1-mat-13.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-26-s1-mat-13",
+    "hard": "pyq-jm-2021-09-01-s2-q72"
+   }
+  },
+  {
+   "id": "PX16",
+   "name": "Shortest distance between a parabola and a line (tangent parallel to the line)",
+   "deciding_idea": "The nearest point of the curve to a line is where the tangent is parallel to the line; two curves that are mirror images in y = x are nearest across that line, so double the curve-to-line distance.",
+   "trap": "Measuring from the vertex or an intersection point; for y = x^2 + 2 and x = y^2 + 2 missing the symmetry about y = x.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Normals",
+   "subtopic": "Shortest distance from a point, line or circle to a parabola",
+   "variants": [
+    "L2: shortest distance from x - y = 1 to x^2 = 2y, or the point of y = x^2 + 4 nearest to y = 4x - 1 (2021; AIEEE 2011 similar)",
+    "L4 (hard): smallest circle touching y = x^2 + 2 and x = y^2 + 2, using symmetry about y = x (2025)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-CA3h2nvK6MgPA2sGlp1klt7a0gw",
+    "jee-hostserver001-ir2l5yqzikZtHZQSfz1klrlp86w",
+    "jee-hostserver001-m9fnuqoh"
+   ],
+   "bhokal_topic": "Normals",
+   "bhokal_subtopic": "Shortest distance from a point, line or circle to a parabola",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-CA3h2nvK6MgPA2sGlp1klt7a0gw",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-CA3h2nvK6MgPA2sGlp1klt7a0gw",
+    "hard": "jee-hostserver001-m9fnuqoh"
+   }
+  },
+  {
+   "id": "PX17",
+   "name": "Shortest distance from a point or a circle to a parabola (normal through the point)",
+   "deciding_idea": "The nearest point has its normal through the given point; for a circle, use the centre and subtract the radius",
+   "trap": "Minimising a quartic wrongly; forgetting nearest point may be vertex when point is on the axis close to the vertex; subtracting radius",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Normals",
+   "subtopic": "Shortest distance from a point, line or circle to a parabola",
+   "variants": [
+    "L2: point of y^2 = 6x nearest to (3, 3/2), or d^2 from a circle's centre (2021, 2024)",
+    "L3: point of y^2 = 8x nearest to a circle's centre, circle with centre at that point (JEE Main 2016)",
+    "L4 (hard): shortest distance from (a, 0) is 4, then a circle through it and the focus (2025); circle-to-parabola minimum, abscissa interval (2022)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.377,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-20-s2-mat-26",
+    "jee-hostserver001-1l6hxz4yr",
+    "jee-hostserver001-lsbki99q",
+    "jee2025-jee_main_2025_2301_s2_q05"
+   ],
+   "bhokal_topic": "Normals",
+   "bhokal_subtopic": "Shortest distance from a point, line or circle to a parabola",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "jee2025-jee_main_2025_2301_s2_q05",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/parabola/anchor_imgs/jee2025-jee_main_2025_2301_s2_q05.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lsbki99q",
+    "hard": "jee2025-jee_main_2025_2301_s2_q05"
+   }
+  },
+  {
+   "id": "PX18",
+   "name": "Focal chord via parameters: t1 t2 = -1 and ends",
+   "deciding_idea": "A focal chord has parameters t and -1/t; length a(t+1/t)^2 = x1+x2+2a and 1/SP+1/SQ=1/a",
+   "trap": "Using the ratio division of the focus wrongly; mixing x- and y- parameters",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Position of a point and chords",
+   "subtopic": "Focal chord: length, parameters and focal distances",
+   "variants": [
+    "L2: one end of a focal chord given, length or the ratio in which the focus divides it (2019, 2025)",
+    "L3: feet of perpendiculars from the ends on the directrix, trapezium area; circle on PS as diameter touches the tangent at the vertex (2025); point dividing a focal chord (2026)",
+    "L4 (hard): focal chord of given length with PM:MQ = 3:1 (2023); SP.SQ given, circle on PQ as diameter (2025); directrix foot, slope of AB and a focal chord BC, area (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2019": 1,
+    "2023": 1,
+    "2025": 4,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 7.222,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-rtn4tbqmzmPGU6Czgf18hoxe66ijvwpvxez",
+    "jee-hostserver001-1lgpxl5r8",
+    "jee-hostserver001-m6rp5uj1",
+    "jee-hostserver001-m9e5j0z4",
+    "jee2025-jee_main_2025_02apr_s1_q13",
+    "jee2025-jee_main_2025_2901_s2_q25",
+    "pyq-jm-2026-01-21-s2-q13",
+    "pyq-jm-2026-04-05-s2-q12"
+   ],
+   "bhokal_topic": "Position of a point and chords",
+   "bhokal_subtopic": "Focal chord: length, parameters and focal distances",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 2,
+    "medium": 3,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-21-s2-q13",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/parabola/anchor_imgs/pyq-jm-2026-01-21-s2-q13.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9e5j0z4",
+    "medium": "pyq-jm-2026-01-21-s2-q13",
+    "hard": "pyq-jm-2026-04-05-s2-q12"
+   }
+  },
+  {
+   "id": "PX19",
+   "name": "Focal chord as a line through the focus with unknown slope",
+   "deciding_idea": "Write y=m(x-a) (focus form), intersect with the parabola and impose a second condition (tangent to a circle/hyperbola, subtends an angle, x-intercept, length 15, distance from origin)",
+   "trap": "Slope sign errors; mixing the chord length formula 4a/sin^2(theta)",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Position of a point and chords",
+   "subtopic": "Focal chord: length, parameters and focal distances",
+   "variants": [
+    "L2: length l = 4a cosec^2(theta) and distance from the vertex a sin(theta): l d^2, 10p^2 (2024)",
+    "L3: x-intercept of a focal chord of a shifted parabola, its length (2023)",
+    "L4 (hard): focal chord tangent to a circle or a hyperbola (2021, 2022); focal chord subtends 90 deg at (3, 0) and is a focal chord of an ellipse (2022)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 1,
+    "2022": 2,
+    "2023": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.939,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-20-s1-mat-29",
+    "jee-hostserver001-1l6p2o6sm",
+    "pyq-jm-2022-06-29-s1-mat-18",
+    "jee-hostserver001-1ldo71096",
+    "jee-hostserver001-lv0vxdso",
+    "jee-hostserver001-lv7v3k4p"
+   ],
+   "bhokal_topic": "Position of a point and chords",
+   "bhokal_subtopic": "Focal chord: length, parameters and focal distances",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-lv0vxdso",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv0vxdso",
+    "hard": "jee-hostserver001-1l6p2o6sm"
+   }
+  },
+  {
+   "id": "PX20",
+   "name": "Chord through two parametric points: slope 2/(t1 + t2), sum of ordinates, length",
+   "deciding_idea": "The chord joining P(t1), Q(t2) of y^2 = 4ax is 2x - (t1 + t2)y + 2a t1 t2 = 0 with slope 2/(t1 + t2), so a chord of slope m has y1 + y2 = 4a/m; fix the parameters from the given slope, ratio or length.",
+   "trap": "Writing y1 + y2 = 2a/m; not seeing that |z - 3| = Re z is the parabola y^2 = 6x - 9; using the focal-chord relation t1 t2 = -1 for a chord not through the focus.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Position of a point and chords",
+   "subtopic": "Chord joining two points and chords through the vertex",
+   "variants": [
+    "L2: length of the chord cut by a given line (JEE Main 2019)",
+    "L3: chord of slope 1 of a parabola given as a complex-number locus, sum of ordinates (2021)",
+    "L4 (hard): ordinates in ratio 1:2 with a given chord length, angle at the focus (2026); three points with feet of perpendiculars on a line parallel to the axis (2024)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.218,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-27-s2-q81",
+    "jee-hostserver001-luxwclgg",
+    "pyq-jm-2026-04-06-s1-q12"
+   ],
+   "bhokal_topic": "Position of a point and chords",
+   "bhokal_subtopic": "Chord joining two points and chords through the vertex",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-06-s1-q12",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/parabola/anchor_imgs/pyq-jm-2026-04-06-s1-q12.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-06-s1-q12"
+   }
+  },
+  {
+   "id": "PX29",
+   "name": "Chord subtending an angle at the vertex (right angle: t1 t2 = -4, chord through (4a, 0))",
+   "deciding_idea": "The angle at the vertex comes from the slopes of OP and OQ (2/t1 and 2/t2); for a right angle t1 t2 = -4, so x1 x2 = 16a^2, y1 y2 = -16a^2 and the chord passes through (4a, 0).",
+   "trap": "Using the focus instead of the vertex; sign of y1 y2 (it is -16a^2); giving the obtuse angle.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Position of a point and chords",
+   "subtopic": "Chord joining two points and chords through the vertex",
+   "variants": [
+    "L2: a line cuts the parabola at A, B, angle AOB at the vertex (2025)",
+    "L2: right angle at the vertex, x1 x2 - y1 y2 or the fixed point of the chord (2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m6srn3qb",
+    "pyq-jm-2026-01-22-s1-q05"
+   ],
+   "bhokal_topic": "Position of a point and chords",
+   "bhokal_subtopic": "Chord joining two points and chords through the vertex",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s1-q05",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/parabola/anchor_imgs/pyq-jm-2026-01-22-s1-q05.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s1-q05"
+   }
+  },
+  {
+   "id": "PX21",
+   "name": "Chord with a given midpoint (T = S1)",
+   "deciding_idea": "Chord with midpoint (h,k) is T=S1; slope 2a/k; for a circle bisected by a parabola intersect T=S1 of the circle with the parabola",
+   "trap": "Taking midpoint as a point on the curve; mixing which conic's T=S1 to use",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Position of a point and chords",
+   "subtopic": "Chord with a given midpoint and chord length",
+   "variants": [
+    "L2: chord of y^2 = 12x bisected at (4, 1), a point on it (2024)",
+    "L3: chord of x^2 = 8y bisected at (1, 5/4) meets another parabola (2024)",
+    "L4 (hard): centroid of the focus and the chord ends given -> chord midpoint -> T = S1 -> (PQ)^2 (2023, 2026); three chords of a circle bisected by a parabola (2024)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2023": 1,
+    "2024": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.682,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgzyfu4u",
+    "jee-hostserver001-jaoe38c1lsfl7tt9",
+    "jee-hostserver001-luxwdx79",
+    "jee-hostserver001-lv2er40w",
+    "pyq-jm-2026-01-28-s2-q11"
+   ],
+   "bhokal_topic": "Position of a point and chords",
+   "bhokal_subtopic": "Chord with a given midpoint and chord length",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-28-s2-q11",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/parabola/anchor_imgs/pyq-jm-2026-01-28-s2-q11.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv2er40w",
+    "hard": "pyq-jm-2026-01-28-s2-q11"
+   }
+  },
+  {
+   "id": "PX22",
+   "name": "Points of intersection of a parabola with another curve, then a line or circle through them",
+   "deciding_idea": "Solve simultaneously (substitution) and use the resulting points: lines through them, common focus, circle intersection and a tangent line",
+   "trap": "Missing the origin/other roots; setting two parabolas with the same focus requires finding both equations from the definition",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Parabola with other curves",
+   "subtopic": "Intersection of a parabola with another parabola, circle or hyperbola",
+   "variants": [
+    "L3: line through the intersection points of y^2 = 4ax and x^2 = 4ay (AIEEE 2004)",
+    "L4 (hard): two parabolas with the same focus and perpendicular directrices, (AB)^2 (2025); circle and parabola meet at P, line through P touches two circles (2024); two parabolas meet on y = 1 with a G.P. condition (2023)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2004": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.159,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-7YsDSgdMqevO5bt7",
+    "jee-hostserver001-ldqwyq2x",
+    "jee-hostserver001-lsaq1mxh",
+    "jee-hostserver001-m6qh1xtj",
+    "jee2025-jee_main_2025_2901_s1_q19"
+   ],
+   "bhokal_topic": "Parabola with other curves",
+   "bhokal_subtopic": "Intersection of a parabola with another parabola, circle or hyperbola",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-m6qh1xtj",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-m6qh1xtj"
+   }
+  },
+  {
+   "id": "PX23",
+   "name": "Angle between a parabola and another curve at their intersection",
+   "deciding_idea": "At the intersection point take both tangent slopes (dy/dx) and use tan(theta) = |(m1 - m2)/(1 + m1 m2)|.",
+   "trap": "Using the slope of the line joining the intersection points; giving the obtuse angle.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Parabola with other curves",
+   "subtopic": "Intersection of a parabola with another parabola, circle or hyperbola",
+   "variants": [
+    "y=10-x^2 and y=2+x^2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-F5sELRdLShJaMlbMoRhND"
+   ],
+   "bhokal_topic": "Parabola with other curves",
+   "bhokal_subtopic": "Intersection of a parabola with another parabola, circle or hyperbola",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-F5sELRdLShJaMlbMoRhND",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-F5sELRdLShJaMlbMoRhND"
+   }
+  },
+  {
+   "id": "PX24",
+   "name": "Mirror image of a parabola in a line",
+   "deciding_idea": "Reflect the vertex and focus (or swap x and y for line y=x, or use the reflection formula for x+y+4=0) and rebuild the parabola",
+   "trap": "Reflection formula mistakes; keeping the old direction of opening",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Parabola with other curves",
+   "subtopic": "Mirror image of a parabola in a line",
+   "variants": [
+    "L2: image in y = x (swap x, y), tangent at a point (2021); image of x^2 = 4y in x - y = 1 written as (y + a)^2 = b(x - c) (2026)",
+    "L3: reflect vertex and focus in x + 2y = 6, the new directrix (2022)",
+    "L4 (hard): image of y^2 = 4x in x + y + 4 = 0 meets y + 5 = 0, distance AB and an area (2025)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.987,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-16-s2-q66",
+    "jee-hostserver001-1l5bbcbco",
+    "jee-hostserver001-m6rj1w5a",
+    "jee2025-jee_main_2025_2801_s2_q24",
+    "pyq-jm-2026-01-24-s2-q20"
+   ],
+   "bhokal_topic": "Parabola with other curves",
+   "bhokal_subtopic": "Mirror image of a parabola in a line",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-24-s2-q20",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/parabola/anchor_imgs/pyq-jm-2026-01-24-s2-q20.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s2-q20",
+    "hard": "jee-hostserver001-m6rj1w5a"
+   }
+  },
+  {
+   "id": "PX25",
+   "name": "Maximum-area triangle inscribed on an arc of a parabola",
+   "deciding_idea": "The third vertex of the maximum area triangle is where the tangent is parallel to the chord (tangent slope = chord slope); then area formula",
+   "trap": "Maximising with calculus for full expression; picking the wrong arc",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Parabola with other curves",
+   "subtopic": "Area and shapes inscribed in a parabola: triangles, trapezium, rectangle, maximum area",
+   "variants": [
+    "A(4,-4), B(9,6) on y^2=4x, arc AOB"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 2
+   },
+   "last": 2019,
+   "importance": 0.419,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-AspiOe4ZyUJUoiRTgB09N",
+    "jee-hostserver001-INEmnq65GsBAbnWypAlve"
+   ],
+   "bhokal_topic": "Parabola with other curves",
+   "bhokal_subtopic": "Area and shapes inscribed in a parabola: triangles, trapezium, rectangle, maximum area",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-AspiOe4ZyUJUoiRTgB09N",
+   "anchor_level": "hard",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-AspiOe4ZyUJUoiRTgB09N"
+   }
+  },
+  {
+   "id": "PX26",
+   "name": "Symmetric figures inscribed in a parabola (triangle, rectangle, trapezium)",
+   "deciding_idea": "Use symmetry about the axis to write vertices as (x,+-y) and set area/side conditions; optimise by calculus for the rectangle",
+   "trap": "Forgetting symmetry gives a factor of 2; maximising area without domain",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Parabola with other curves",
+   "subtopic": "Area and shapes inscribed in a parabola: triangles, trapezium, rectangle, maximum area",
+   "variants": [
+    "L2: triangle with one vertex at the vertex and two on the y-axis, area given (2019)",
+    "L3: equilateral triangle with a vertex at the vertex: area (2020) or the circle on AB as diameter (2026); maximum rectangle under y = 12 - x^2 (2019)",
+    "L4 (hard): trapezium with sides parallel to the y-axis, a diagonal given (2025)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 2,
+    "2020": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.932,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ElZ6UyxucQlC2uTZyf0kk",
+    "jee-hostserver001-aqj3lPSrYhSaqBB1SDp7y",
+    "jee-hostserver001-b93Qm4pBuW9a6iMQF5jgy2xukez5j28t",
+    "jee-hostserver001-m6w9o119",
+    "pyq-jm-2026-01-23-s2-q04"
+   ],
+   "bhokal_topic": "Parabola with other curves",
+   "bhokal_subtopic": "Area and shapes inscribed in a parabola: triangles, trapezium, rectangle, maximum area",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-b93Qm4pBuW9a6iMQF5jgy2xukez5j28t",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-b93Qm4pBuW9a6iMQF5jgy2xukez5j28t",
+    "hard": "pyq-jm-2026-01-23-s2-q04"
+   }
+  },
+  {
+   "id": "PX28",
+   "name": "Normals in slope form: normals from a point, co-normal feet, common normal",
+   "deciding_idea": "The normal of slope m to y^2 = 4ax is y = mx - 2am - am^3; through (h, k) it gives a cubic in m (slopes add to 0, so the feet's ordinates add to 0 and their centroid is on the axis); a common normal of two coaxial parabolas comes from equating the two slope forms.",
+   "trap": "Using the tangent form a/m; forgetting the shift in y^2 = 4b(x - c); three real normals from (h, 0) need h > 2a; the axis (m = 0) is always one normal.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Normals",
+   "subtopic": "Equation of a normal: point, slope and parametric form",
+   "variants": [
+    "L3: common normal (other than the axis) of y^2 = 4b(x - c) and y^2 = 8ax, a valid (a, b, c) (JEE Main 2019)",
+    "L3: number of normals from a point on the axis (h > 2a)",
+    "L4 (hard): three normals from a point, centroid of the feet or area of the feet's triangle"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2019 (9 Jan): parabolas y^2 = 4b(x - c) and y^2 = 8ax have a common normal, choose (a, b, c); not in Bhokal",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 99,
+  "real_mix": {
+   "easy": 7,
+   "medium": 38,
+   "hard": 55
+  },
+  "real_pic_share": 0,
+  "anchor_mix": {
+   "easy": 4,
+   "medium": 40,
+   "hard": 56
+  },
+  "n_anchors": 25,
+  "types_in_scope": 26,
+  "types_test_count_2": 15,
+  "questions_if_all_asked": 41,
+  "types_picture_yes": 0,
+  "types_picture_depends": 0
+ }
+}

@@ -1,0 +1,447 @@
+{
+"Q001": {
+"id": "jee-hostserver001-UpdYGwyWWDYrcvXF",
+"year": "2004",
+"skill": "Directrices of an ellipse and their distance from centre and focus"
+},
+"Q002": {
+"id": "jee-hostserver001-fqgR73iD6te7y31I",
+"year": "2005",
+"skill": "Eccentricity from axis lengths and focus data"
+},
+"Q003": {
+"id": "jee-hostserver001-h1jmOU3BvKJGrV5A",
+"year": "2006",
+"skill": "Eccentricity from axis lengths and focus data"
+},
+"Q004": {
+"id": "jee-hostserver001-YPUS6uIIDYQa7Fw1",
+"year": "2008",
+"skill": "Directrices of an ellipse and their distance from centre and focus"
+},
+"Q005": {
+"id": "jee-hostserver001-8BGB4L5m1YJ9F01b",
+"year": "2009",
+"skill": "Writing the equation of an ellipse from given conditions"
+},
+"Q006": {
+"id": "jee-hostserver001-nDHwUJAI71QHUK6u",
+"year": "2012",
+"skill": "Writing the equation of an ellipse from given conditions"
+},
+"Q007": {
+"id": "jee-hostserver001-rlmIdLEuDAejugVr",
+"year": "2013",
+"skill": "Triangles, rectangles and circles built on points of an ellipse"
+},
+"Q008": {
+"id": "jee-hostserver001-lhi1qU8ZF8dwtl0X",
+"year": "2014",
+"skill": "Locus from tangents and normals: foot of perpendicular and intersection points"
+},
+"Q009": {
+"id": "jee-hostserver001-3EgKRF0Qam0Y2DwppaMvV",
+"year": "2017",
+"skill": "Triangles, rectangles and circles built on points of an ellipse"
+},
+"Q010": {
+"id": "jee-hostserver001-pH7BEcGlUt4jdIi97WFap",
+"year": "2017",
+"skill": "Writing the equation of an ellipse from given conditions"
+},
+"Q011": {
+"id": "jee-hostserver001-47Y6lsuqMl34l2lIwhhip",
+"year": "2018",
+"skill": "Latus rectum of an ellipse: length, ends and related conditions"
+},
+"Q012": {
+"id": "jee-hostserver001-N4CHAkYaudXunJ9Heb9Zh",
+"year": "2019",
+"skill": "Latus rectum of an ellipse: length, ends and related conditions"
+},
+"Q013": {
+"id": "jee-hostserver001-i63vRXUpIdgaQSbeWRu0J",
+"year": "2019",
+"skill": "Latus rectum of an ellipse: length, ends and related conditions"
+},
+"Q014": {
+"id": "jee-hostserver001-iduWy6AjPu6GT3dkEG3rsa0w2w9jxb09lba",
+"year": "2019",
+"skill": "Writing the equation of an ellipse from given conditions"
+},
+"Q015": {
+"id": "jee-hostserver001-2oTqNMY0qPaZCT9gEHjgy2xukfjjqpjo",
+"year": "2020",
+"skill": "Ellipse as a locus: sum of focal distances and focus-directrix definition"
+},
+"Q016": {
+"id": "jee-hostserver001-8tth7ZaouyPxK54n7Djgy2xukf7fuiug",
+"year": "2020",
+"skill": "Latus rectum of an ellipse: length, ends and related conditions"
+},
+"Q017": {
+"id": "jee-hostserver001-S0LExgr96l5oy2q8S87k9k2k5e2uho9",
+"year": "2020",
+"skill": "Directrices of an ellipse and their distance from centre and focus"
+},
+"Q018": {
+"id": "pyq-jm-2020-09-04-s2-q66",
+"year": "2020",
+"skill": "Normal to an ellipse: equation at a point, slope form and conditions"
+},
+"Q019": {
+"id": "pyq-jm-2020-09-06-s1-q65",
+"year": "2020",
+"skill": "Locus from tangents and normals: foot of perpendicular and intersection points"
+},
+"Q020": {
+"id": "pyq-jm-2020-09-06-s2-q66",
+"year": "2020",
+"skill": "Normal to an ellipse: equation at a point, slope form and conditions"
+},
+"Q021": {
+"id": "jee-hostserver001-1krua9jnn",
+"year": "2021",
+"skill": "Ellipse combined with a circle, parabola or hyperbola"
+},
+"Q022": {
+"id": "jee-hostserver001-1ktenjau8",
+"year": "2021",
+"skill": "Ellipse with centre not at the origin: completing the square"
+},
+"Q023": {
+"id": "jee-hostserver001-BcheBfrZmexesZ4Um71klt9cr9j",
+"year": "2021",
+"skill": "Chords through the origin or subtending a given angle: perpendicular chords, circle on a chord"
+},
+"Q024": {
+"id": "pyq-jm-2021-02-26-s2-mat-05",
+"year": "2021",
+"skill": "Ellipse combined with a circle, parabola or hyperbola"
+},
+"Q025": {
+"id": "pyq-jm-2021-03-16-s2-q65",
+"year": "2021",
+"skill": "Ellipse combined with a circle, parabola or hyperbola"
+},
+"Q026": {
+"id": "pyq-jm-2021-07-25-s1-q61",
+"year": "2021",
+"skill": "Ellipse combined with a circle, parabola or hyperbola"
+},
+"Q027": {
+"id": "pyq-jm-2021-07-25-s2-q76",
+"year": "2021",
+"skill": "Tangent to an ellipse: point, slope and parametric forms"
+},
+"Q028": {
+"id": "pyq-jm-2021-07-27-s1-mat-A10",
+"year": "2021",
+"skill": "Directrices of an ellipse and their distance from centre and focus"
+},
+"Q029": {
+"id": "pyq-jm-2021-07-27-s2-mat-01",
+"year": "2021",
+"skill": "Tangent to an ellipse: point, slope and parametric forms"
+},
+"Q030": {
+"id": "pyq-jm-2021-08-26-s1-q74",
+"year": "2021",
+"skill": "Tangent to an ellipse: point, slope and parametric forms"
+},
+"Q031": {
+"id": "pyq-jm-2021-08-31-s1-q75",
+"year": "2021",
+"skill": "Tangent to an ellipse: point, slope and parametric forms"
+},
+"Q032": {
+"id": "pyq-jm-2021-08-31-s2-q73",
+"year": "2021",
+"skill": "Locus of midpoint or dividing point of a segment from a fixed point to the ellipse"
+},
+"Q033": {
+"id": "pyq-jm-2021-09-01-s2-q78",
+"year": "2021",
+"skill": "Ellipse combined with a circle, parabola or hyperbola"
+},
+"Q034": {
+"id": "jee-hostserver001-1l58g1v33",
+"year": "2022",
+"skill": "Locus of midpoint or dividing point of a segment from a fixed point to the ellipse"
+},
+"Q035": {
+"id": "jee-hostserver001-1l59l0lop",
+"year": "2022",
+"skill": "Length of a chord, chord with given midpoint and focal chord"
+},
+"Q036": {
+"id": "jee-hostserver001-1l5b88py5",
+"year": "2022",
+"skill": "Triangles, rectangles and circles built on points of an ellipse"
+},
+"Q037": {
+"id": "jee-hostserver001-1l5w08jcr",
+"year": "2022",
+"skill": "Ellipse combined with a circle, parabola or hyperbola"
+},
+"Q038": {
+"id": "jee-hostserver001-1l6f1l1fg",
+"year": "2022",
+"skill": "Writing the equation of an ellipse from given conditions"
+},
+"Q039": {
+"id": "jee-hostserver001-1l6jem0yd",
+"year": "2022",
+"skill": "Ellipse with centre not at the origin: completing the square"
+},
+"Q040": {
+"id": "jee-hostserver001-1l6p1xv5r",
+"year": "2022",
+"skill": "Eccentricity from axis lengths and focus data"
+},
+"Q041": {
+"id": "pyq-jm-2022-06-26-s1-mat-23",
+"year": "2022",
+"skill": "Latus rectum of an ellipse: length, ends and related conditions"
+},
+"Q042": {
+"id": "pyq-jm-2022-06-26-s2-mat-11",
+"year": "2022",
+"skill": "Ellipse combined with a circle, parabola or hyperbola"
+},
+"Q043": {
+"id": "pyq-jm-2022-06-27-s1-mat-13",
+"year": "2022",
+"skill": "Writing the equation of an ellipse from given conditions"
+},
+"Q044": {
+"id": "pyq-jm-2022-07-26-s2-mat-11",
+"year": "2022",
+"skill": "Director circle, perpendiculars from foci on tangents and pair of tangents"
+},
+"Q045": {
+"id": "pyq-jm-2022-07-27-s2-mat-29",
+"year": "2022",
+"skill": "Ellipse combined with a circle, parabola or hyperbola"
+},
+"Q046": {
+"id": "pyq-jm-2022-07-28-s2-mat-23",
+"year": "2022",
+"skill": "Tangent to an ellipse: point, slope and parametric forms"
+},
+"Q047": {
+"id": "jee-hostserver001-1ldyc1pa5",
+"year": "2023",
+"skill": "Ellipse combined with a circle, parabola or hyperbola"
+},
+"Q048": {
+"id": "jee-hostserver001-1lgrg5nwu",
+"year": "2023",
+"skill": "Chords through the origin or subtending a given angle: perpendicular chords, circle on a chord"
+},
+"Q049": {
+"id": "jee-hostserver001-1lguvb7is",
+"year": "2023",
+"skill": "Triangles, rectangles and circles built on points of an ellipse"
+},
+"Q050": {
+"id": "jee-hostserver001-1lgxh2jrz",
+"year": "2023",
+"skill": "Ellipse combined with a circle, parabola or hyperbola"
+},
+"Q051": {
+"id": "jee-hostserver001-1lh2yedyt",
+"year": "2023",
+"skill": "Eccentricity from axis lengths and focus data"
+},
+"Q052": {
+"id": "jee-hostserver001-lgnyuzc0",
+"year": "2023",
+"skill": "Latus rectum of an ellipse: length, ends and related conditions"
+},
+"Q053": {
+"id": "pyq-jm-2023-04-10-s2-q13",
+"year": "2023",
+"skill": "Ellipse combined with a circle, parabola or hyperbola"
+},
+"Q054": {
+"id": "jee-hostserver001-1lsgaam1v",
+"year": "2024",
+"skill": "Eccentricity from axis lengths and focus data"
+},
+"Q055": {
+"id": "jee-hostserver001-jaoe38c1lsd4d0vp",
+"year": "2024",
+"skill": "Ellipse combined with a circle, parabola or hyperbola"
+},
+"Q056": {
+"id": "jee-hostserver001-lsamf0th",
+"year": "2024",
+"skill": "Locus of midpoint or dividing point of a segment from a fixed point to the ellipse"
+},
+"Q057": {
+"id": "jee-hostserver001-lsapbol9",
+"year": "2024",
+"skill": "Latus rectum of an ellipse: length, ends and related conditions"
+},
+"Q058": {
+"id": "jee-hostserver001-lsbkn1ul",
+"year": "2024",
+"skill": "Length of a chord, chord with given midpoint and focal chord"
+},
+"Q059": {
+"id": "jee-hostserver001-luy6z5ey",
+"year": "2024",
+"skill": "Latus rectum of an ellipse: length, ends and related conditions"
+},
+"Q060": {
+"id": "jee-hostserver001-lv7v4g1l",
+"year": "2024",
+"skill": "Latus rectum of an ellipse: length, ends and related conditions"
+},
+"Q061": {
+"id": "pyq-jm-2024-01-30-s2-q15",
+"year": "2024",
+"skill": "Directrices of an ellipse and their distance from centre and focus"
+},
+"Q062": {
+"id": "jee-hostserver001-m6qhlnbk",
+"year": "2025",
+"skill": "Length of a chord, chord with given midpoint and focal chord"
+},
+"Q063": {
+"id": "jee-hostserver001-m6ri5130",
+"year": "2025",
+"skill": "Length of a chord, chord with given midpoint and focal chord"
+},
+"Q064": {
+"id": "jee-hostserver001-m6t9xqsj",
+"year": "2025",
+"skill": "Length of a chord, chord with given midpoint and focal chord"
+},
+"Q065": {
+"id": "jee-hostserver001-m6ulvdli",
+"year": "2025",
+"skill": "Ellipse as a locus: sum of focal distances and focus-directrix definition"
+},
+"Q066": {
+"id": "jee-hostserver001-m6w9nlja",
+"year": "2025",
+"skill": "Eccentricity from axis lengths and focus data"
+},
+"Q067": {
+"id": "jee-hostserver001-m9dm4ezs",
+"year": "2025",
+"skill": "Ellipse as a locus: sum of focal distances and focus-directrix definition"
+},
+"Q068": {
+"id": "jee-hostserver001-m9dqgj28",
+"year": "2025",
+"skill": "Latus rectum of an ellipse: length, ends and related conditions"
+},
+"Q069": {
+"id": "jee-hostserver001-m9dw2wd1",
+"year": "2025",
+"skill": "Eccentricity from axis lengths and focus data"
+},
+"Q070": {
+"id": "jee-hostserver001-m9e5j1td",
+"year": "2025",
+"skill": "Eccentricity from axis lengths and focus data"
+},
+"Q071": {
+"id": "jee-hostserver001-m9fnuqu6",
+"year": "2025",
+"skill": "Length of a chord, chord with given midpoint and focal chord"
+},
+"Q072": {
+"id": "jee-hostserver001-m9fnusiy",
+"year": "2025",
+"skill": "Tangent to an ellipse: point, slope and parametric forms"
+},
+"Q073": {
+"id": "jee-hostserver001-m9fnusju",
+"year": "2025",
+"skill": "Triangles, rectangles and circles built on points of an ellipse"
+},
+"Q074": {
+"id": "jee-hostserver001-m9ghxlfp",
+"year": "2025",
+"skill": "Latus rectum of an ellipse: length, ends and related conditions"
+},
+"Q075": {
+"id": "jee-hostserver001-m9gxgb5u",
+"year": "2025",
+"skill": "Triangles, rectangles and circles built on points of an ellipse"
+},
+"Q076": {
+"id": "jee2025-jee_main_2025_2401_s2_q06",
+"year": "2025",
+"skill": "Length of a chord, chord with given midpoint and focal chord"
+},
+"Q077": {
+"id": "jee2025-jee_main_2025_2801_s2_q14",
+"year": "2025",
+"skill": "Length of a chord, chord with given midpoint and focal chord"
+},
+"Q078": {
+"id": "pyq-jm-2025-01-29-s1-mat-05",
+"year": "2025",
+"skill": "Ellipse combined with a circle, parabola or hyperbola"
+},
+"Q079": {
+"id": "pyq-jm-2026-01-21-s2-q04",
+"year": "2026",
+"skill": "Tangent to an ellipse: point, slope and parametric forms"
+},
+"Q080": {
+"id": "pyq-jm-2026-01-22-s2-q20",
+"year": "2026",
+"skill": "Ellipse as a locus: sum of focal distances and focus-directrix definition"
+},
+"Q081": {
+"id": "pyq-jm-2026-01-23-s1-q01",
+"year": "2026",
+"skill": "Chords through the origin or subtending a given angle: perpendicular chords, circle on a chord"
+},
+"Q082": {
+"id": "pyq-jm-2026-01-24-s1-q08",
+"year": "2026",
+"skill": "Latus rectum of an ellipse: length, ends and related conditions"
+},
+"Q083": {
+"id": "pyq-jm-2026-01-24-s2-q10",
+"year": "2026",
+"skill": "Latus rectum of an ellipse: length, ends and related conditions"
+},
+"Q084": {
+"id": "pyq-jm-2026-01-24-s2-q23",
+"year": "2026",
+"skill": "Eccentricity from axis lengths and focus data"
+},
+"Q085": {
+"id": "pyq-jm-2026-01-28-s2-q08",
+"year": "2026",
+"skill": "Latus rectum of an ellipse: length, ends and related conditions"
+},
+"Q086": {
+"id": "pyq-jm-2026-04-02-s1-q10",
+"year": "2026",
+"skill": "Writing the equation of an ellipse from given conditions"
+},
+"Q087": {
+"id": "pyq-jm-2026-04-02-s2-q23",
+"year": "2026",
+"skill": "Ellipse as a locus: sum of focal distances and focus-directrix definition"
+},
+"Q088": {
+"id": "pyq-jm-2026-04-04-s1-q22",
+"year": "2026",
+"skill": "Ellipse combined with a circle, parabola or hyperbola"
+},
+"Q089": {
+"id": "pyq-jm-2026-04-05-s1-q09",
+"year": "2026",
+"skill": "Writing the equation of an ellipse from given conditions"
+}
+}

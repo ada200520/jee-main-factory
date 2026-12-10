@@ -1,0 +1,1109 @@
+{
+ "chapter": "Determinants",
+ "subject": "Mathematics",
+ "slug": "determinants",
+ "source": "type_maps/determinants/types.json (final map, unchanged)",
+ "T_in_scope": 37,
+ "N": 30,
+ "duration_minutes": 120,
+ "class_": "12",
+ "N_rule": "nearest ten of 37/1.25 = 29.6 -> 30 (120 min)",
+ "combos": [
+  [
+   "DT24c",
+   "DT25"
+  ],
+  [
+   "DT27",
+   "DT28"
+  ],
+  [
+   "DT20",
+   "DT19"
+  ],
+  [
+   "DT02",
+   "DT05"
+  ],
+  [
+   "DT04",
+   "DT03"
+  ],
+  [
+   "DT33",
+   "DT15"
+  ],
+  [
+   "DT09",
+   "DT16"
+  ]
+ ],
+ "out_of_test": [],
+ "dropped": [
+  {
+   "id": "DT01",
+   "name": "Matrix algebra: commuting and symmetric products",
+   "reason": "the reviewer's first \"drop first\" type: a Matrices-chapter idea (commuting / symmetric products; the Matrices chapter gets its own later map), 0 questions in 2019-26 (last 2011), importance 0.047; keeping it would need an 8th combo, and every natural partner (DT35) made its idea non-deciding"
+  }
+ ],
+ "changes_to_map": [],
+ "types": [
+  {
+   "id": "DT21",
+   "name": "Determinant of an adjoint expression: |adj A| = |A|^(n-1)",
+   "deciding_idea": "Apply |adj A| = |A|^(n-1) and |kA| = k^n |A| layer by layer to a nested adj(...) expression (n = 3: |adj A| = |A|^2, |adj adj A| = |A|^4, |adj(kA)| = k^6 |A|^2), including products, inverses and transposes inside.",
+   "trap": "Using |A|^n or the wrong exponent on a layer; losing the k^(n(n-1)) factor of a scalar inside adj; sign of a negative scalar; exponent bookkeeping in long chains.",
+   "level": "3-4",
+   "shape": "chain",
+   "n_all": 16,
+   "n_2019_26": 16,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 2,
+    "2024": 5,
+    "2025": 4,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 12.711,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-26-s2-q82",
+    "pyq-jm-2022-07-27-s2-mat-21",
+    "jee-hostserver001-1lgpy4kyx",
+    "jee-hostserver001-1lgzxiiqh",
+    "jee-hostserver001-jaoe38c1lsd58dpi",
+    "jee-hostserver001-luy9cloc",
+    "jee-hostserver001-lv0vxbzn",
+    "jee-hostserver001-lv7v3k3w",
+    "jee-hostserver001-lvb294f8",
+    "jee-hostserver001-m9e5j6e1",
+    "jee-hostserver001-m9fnur0v",
+    "jee2025-jee_main_2025_02apr_s1_q01",
+    "jee2025-jee_main_2025_2201_s1_q25",
+    "pyq-jm-2026-01-23-s1-q25",
+    "pyq-jm-2026-01-24-s2-q03",
+    "pyq-jm-2026-01-24-s2-q17"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 23
+  },
+  {
+   "id": "DT24a",
+   "name": "Infinitely many solutions: one unknown coefficient and one unknown constant",
+   "deciding_idea": "Delta = 0 fixes the unknown coefficient (lambda); then one more determinant (Delta_z = 0) or 'third equation = combination of the other two' fixes the unknown constant (mu); the pair is then used in a sum, a line, a distance or a circle.",
+   "trap": "Stopping at Delta = 0 and guessing mu; choosing the Delta_i whose column holds lambda, which gives 0 = 0; arithmetic with awkward numbers like 97, 155, 189.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 22,
+   "n_2019_26": 22,
+   "years": {
+    "2019": 1,
+    "2020": 3,
+    "2021": 1,
+    "2022": 5,
+    "2023": 4,
+    "2024": 6,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 11.51,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-yYEy0R19J8dgQnc40R3rsa0w2w9jwy0m9v1",
+    "jee-hostserver001-9Mw6Lbj0gcskJSXlCAjgy2xukfaju0ka",
+    "jee-hostserver001-dWw9wkzgDfk71NagXfjgy2xukf8zx58k",
+    "jee-hostserver001-zkhEzaGYQ1BJMqDNbnjgy2xukfuvc6zl",
+    "jee-hostserver001-mwbm36x3PoBzX7mXxC1kls5owix",
+    "jee-hostserver001-1l544wdkc",
+    "jee-hostserver001-1l55j68za",
+    "jee-hostserver001-1l58ez9zk",
+    "jee-hostserver001-1l6ggh9jg",
+    "jee-hostserver001-1l6rdwkbl",
+    "jee-hostserver001-1ldwwf3hd",
+    "jee-hostserver001-1lgoxgbmt",
+    "jee-hostserver001-1lgsuczop",
+    "jee-hostserver001-ldqv7zxq",
+    "jee-hostserver001-jaoe38c1lsfl56cy",
+    "jee-hostserver001-lsam7nu4",
+    "jee-hostserver001-luy6z5o7",
+    "jee-hostserver001-lv3ve3w9",
+    "jee-hostserver001-lv7v3k8u",
+    "jee-hostserver001-lv9s2037",
+    "jee-hostserver001-m9e5j6lr",
+    "pyq-jm-2026-04-02-s2-q03"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 29
+  },
+  {
+   "id": "DT24b",
+   "name": "Infinitely many solutions: two unknown coefficients, constants known",
+   "deciding_idea": "Both unknowns sit in the coefficient matrix, so Delta = 0 gives only one relation between them: write the third equation as p(first) + q(second), find p and q from the known coefficients AND the constants, then read both unknowns (or use Delta = 0 together with Delta_x = 0).",
+   "trap": "Treating Delta = 0 as enough and getting one equation in alpha and beta; picking a Delta_i that still contains both unknowns in a product.",
+   "level": "3-4",
+   "shape": "single",
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2024": 2,
+    "2025": 3
+   },
+   "last": 2025,
+   "importance": 4.28,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lse5aryy",
+    "jee-hostserver001-lsaorfpq",
+    "jee-hostserver001-m9e5j11j",
+    "jee2025-jee_main_2025_02apr_s1_q09",
+    "jee2025-jee_main_2025_2401_s2_q20"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 15
+  },
+  {
+   "id": "DT12a",
+   "name": "sin^2 x, cos^2 x, g(x) columns with shifted constants: row differences give A + B g(x)",
+   "deciding_idea": "When the three rows share sin^2 x, cos^2 x and a third function g(x) and differ only by added constants, R1 - R2 and R2 - R3 leave constant rows and C1 + C2 uses sin^2 + cos^2 = 1, so the determinant is A + B g(x) (g = sin 2x, cos 2x, sin 4x); its range, roots or derivative answer the question.",
+   "trap": "Expanding the trig products; taking max/min over all real x when an interval is given (or the reverse); missing that the result is a constant.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2020": 2,
+    "2021": 3,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 4.147,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-hqjDMffUsigfBYiX0jjgy2xukfuvg3xv",
+    "jee-hostserver001-iTnghvwMsdwXFONHFgjgy2xukfg6qaw0",
+    "jee-hostserver001-1ks0ch3dj",
+    "pyq-jm-2021-03-16-s2-q77",
+    "pyq-jm-2024-01-30-s1-q09",
+    "jee-hostserver001-0v6oV602XmCfWdoQV31kmli3lt0",
+    "jee-hostserver001-m6qi3cne",
+    "jee2025-jee_main_2025_2901_s1_q07"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 10
+  },
+  {
+   "id": "DT05",
+   "name": "Counting 2x2 matrices by a determinant condition",
+   "deciding_idea": "Turn the condition into ad - bc (singular: ad = bc; |A| = k; A = A^-1 means A^2 = I, i.e. a + d = 0 with a^2 + bc = 1, or A = +/-I; the distribution of |A| for a variance) and count by cases on the products of entries from the given finite set.",
+   "trap": "Missing zero or negative-entry cases, missing A = +/-I, double counting equal products.",
+   "level": "3",
+   "shape": "numerical",
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.999,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Awf3Xo25ZkDyIfzHoijgy2xukewq8sg6",
+    "pyq-jm-2021-07-25-s1-q88",
+    "jee-hostserver001-1l6i06330",
+    "jee-hostserver001-m6qh7imc",
+    "jee-hostserver001-m9e5j7aw"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 25
+  },
+  {
+   "id": "DT03",
+   "name": "Powers of a matrix: find the relation that collapses A^n",
+   "deciding_idea": "Find the small relation that makes powers easy (A^2 = kA for a rank-one matrix, A^m = I from a period, A = I + N with N^2 = 0, or A^2 - tA + dI = 0 from trace and determinant) and reduce A^n, or a sum of powers, with it.",
+   "trap": "Multiplying out term by term, an index slip in the period, or forgetting that negative powers follow the same pattern.",
+   "level": "3-4",
+   "shape": "chain",
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2024": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.87,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-VLRXTfvhfMWdTaSlS37k9k2k5e2emb4",
+    "jee-hostserver001-C4InkmGv7kT3bDLA8n1kmhx159q",
+    "jee-hostserver001-lv2eryn4",
+    "jee-hostserver001-lv5grwjl",
+    "jee-hostserver001-m6qignoq"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 4
+  },
+  {
+   "id": "DT13",
+   "name": "Plain expansion of a determinant with symbolic entries (no pattern), then solve or judge",
+   "deciding_idea": "With no usable pattern, expand the 3x3 (or the determinant of a matrix expression such as |AB| for a 2x3 times 3x2 product) carefully into a polynomial or trig expression in the unknown, then use it: roots, Vieta sum, an interval for the roots, or a true/false statement about its value.",
+   "trap": "Sign slips in the cofactor expansion; dropping complex roots when the unknown is complex; accepting a stated identity (such as sum of cos^2 = 3/2) without expanding both sides.",
+   "level": "2-3",
+   "shape": "single or statements",
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.837,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-72ZcOZKf5Yr1mCFPHU3rsa0w2w9jx23i3gx",
+    "pyq-jm-2021-03-17-s1-q63",
+    "jee-hostserver001-1l5vzbklz",
+    "jee-hostserver001-jaoe38c1lscntluu",
+    "pyq-jm-2026-01-23-s1-q08"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 12
+  },
+  {
+   "id": "DT15",
+   "name": "Determinant as a function of x: derivative and limit",
+   "deciding_idea": "Reduce the determinant to an explicit function first (row/column operations) and then differentiate, or differentiate row by row at the point (product rule), or pass the limit inside the entries (sin x / x -> 1) before expanding.",
+   "trap": "Differentiating the whole determinant entry by entry; forgetting the limit of each entry; derivative of an identically constant determinant.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-01-31-s1-q06",
+    "jee-hostserver001-m6v42mf9",
+    "pyq-jm-2025-04-03-s1-mat-12"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 22
+  },
+  {
+   "id": "DT04",
+   "name": "Characteristic equation |A - xI| = 0: trace and determinant (Cayley-Hamilton)",
+   "deciding_idea": "A matrix satisfies its own characteristic equation: for order 2, A^2 - (tr A)A + |A| I = 0, and for order 3 the x^2 coefficient is tr A and the constant is |A| (with sign); so a given polynomial relation or given roots fix tr A and |A|, from which entries, tr(A^2) or |adj(...)| follow.",
+   "trap": "Writing tr(A^2) as (tr A)^2; wrong sign of |A| in the order-3 polynomial; comparing entries of A^3 by brute force.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.53,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lv5grw76",
+    "pyq-jm-2024-01-27-s2-mat-23",
+    "pyq-jm-2026-01-21-s1-q23"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 4
+  },
+  {
+   "id": "DT25",
+   "name": "No solution: singular coefficients with inconsistent constants",
+   "deciding_idea": "No solution means Δ = 0 but the constants break the dependence (some Δx, Δy or Δz != 0): find the parameter values from Δ = 0, then discard those that give infinitely many solutions; for two variables compare a1/a2 = b1/b2 != c1/c2.",
+   "trap": "Counting every root of Δ = 0 as 'no solution' (some give infinitely many); stating the condition with only one of the two requirements.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 7,
+   "n_2019_26": 4,
+   "years": {
+    "2010": 1,
+    "2013": 1,
+    "2018": 1,
+    "2020": 1,
+    "2021": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.481,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xbDxrjEriuFOr9Rq",
+    "jee-hostserver001-DNXywk8s38SOeEaA",
+    "jee-hostserver001-MtVekwWI8fkPYsMPN0LRs",
+    "jee-hostserver001-xYS1FKI11Dse7mNmPOjgy2xukewnbkm1",
+    "jee-hostserver001-1ktnzxwbq",
+    "jee-hostserver001-1lsga8e3h",
+    "jee2025-jee_main_2025_2301_s2_q18"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 16
+  },
+  {
+   "id": "DT18",
+   "name": "Determinant of products, scalar multiples, powers and inverses",
+   "deciding_idea": "Use |AB| = |A||B|, |kA| = k^n |A|, |A^T| = |A|, |A^-1| = 1/|A| and |P^-1 X P| = |X| to reduce a compound matrix expression to one or two numerical determinants.",
+   "trap": "Writing |kA| = k|A| instead of k^n|A|; sign when the inverse or a given sum like |A| + 1 = 0 is involved.",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2024": 3
+   },
+   "last": 2024,
+   "importance": 2.13,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-NvW5EmQOQ4vTpvOt9L3rsa0w2w9jx65olji",
+    "jee-hostserver001-jaoe38c1lseyky4c",
+    "jee-hostserver001-jaoe38c1lsfkynmn",
+    "jee-hostserver001-lsaob5vy"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 24
+  },
+  {
+   "id": "DT27",
+   "name": "Homogeneous system: non-trivial solution iff Δ = 0 (find the parameter)",
+   "deciding_idea": "A homogeneous system always has the trivial solution and has a non-trivial (infinitely many) solution iff Δ = 0, so set Δ = 0 and solve for the parameter (count, sum, greatest value, or option), including (A - λI)x = 0 forms and trig parameters.",
+   "trap": "Expecting 'no solution' for a homogeneous system; miscounting distinct parameter values; slip in the determinant.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 9,
+   "n_2019_26": 5,
+   "years": {
+    "2011": 1,
+    "2015": 1,
+    "2016": 1,
+    "2017": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.13,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-XGQveL8rrGXCZ8eT",
+    "jee-hostserver001-brxKL055e9VwbMXT",
+    "jee-hostserver001-cZjTe4dWg3qrDPLQ",
+    "jee-hostserver001-xcycrqfea8aJoM29XdHeA",
+    "jee-hostserver001-V1GwSMBgU8TtzC3pJZMkz",
+    "jee-hostserver001-Ms4TVcCbnqYMke09ANjgy2xukg4mzvbh",
+    "jee-hostserver001-1ktk3cn98",
+    "pyq-jm-2021-03-18-s2-q75",
+    "jee-hostserver001-lv0vxd86"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 18
+  },
+  {
+   "id": "DT20",
+   "name": "Cofactor identity: sum of a_ik A_jk = |A| delta_ij",
+   "deciding_idea": "The sum of products of the entries of row i with the cofactors of row j is |A| when i = j and 0 when i != j, so C = A (adj A) = |A| I and |C| = |A|^n.",
+   "trap": "Computing all cofactors by hand, or reading C as A itself.",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m6qgpzs8",
+    "jee2025-jee_main_2025_2901_s1_q10"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 2
+  },
+  {
+   "id": "DT22",
+   "name": "Matrix identities for the adjoint: adj(adj A) = |A|^(n-2) A",
+   "deciding_idea": "adj(adj A) = |A|^(n-2) A, adj(kA) = k^(n-1) adj A, A (adj A) = |A| I and adj(AB) = adj B adj A turn a nested adjoint into a multiple of A or A^-1, so trace, inverse and entries (not just the determinant) can be read off.",
+   "trap": "Using determinant-only formulas when the trace or an entry is needed; wrong power of |A| in adj(adj A).",
+   "level": "3-4",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m6rp6a28",
+    "jee-hostserver001-m9gxgbx3"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 1
+  },
+  {
+   "id": "DT23",
+   "name": "Unique solution iff the determinant is non-zero (parameter set, option check, Cramer)",
+   "deciding_idea": "A square system has a unique solution iff Δ != 0: find the excluded parameter values from Δ = 0, or test option pairs by computing Δ; Cramer's rule or elimination then gives the solution.",
+   "trap": "Treating roots of Δ = 0 as valid values; arithmetic slips in the 3x3 determinant.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2018": 1,
+    "2019": 1,
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.955,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Kd4je4zs0Nem9nzKX70N6",
+    "jee-hostserver001-1wm32XZzhcGEpKn931wYK",
+    "jee-hostserver001-7FjcmuhVR7Bug874By1klt9gxr2",
+    "pyq-jm-2026-01-22-s2-q02"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 14
+  },
+  {
+   "id": "DT26",
+   "name": "Consistency condition on the right-hand-side constants of a singular system",
+   "deciding_idea": "When the coefficient determinant is zero for the given numbers, the system is consistent only if the constants obey the same row dependence as the left sides (R3 = pR1 + qR2 gives c = pa + qb); find the dependence and apply it to the constants, which may themselves be m, m^2.",
+   "trap": "Trying to get the condition from Delta alone (it is already 0); sign slip in the row combination; calling the consistent case 'unique solution'.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 2,
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.747,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-HeOmh2hQUK6GpkFIn8YAj",
+    "jee-hostserver001-SQdlZGDAX2v9SsT2dj0Rf",
+    "jee-hostserver001-GHIxtxm7Vb75iE0fjX1kluvwlfb",
+    "jee2025-jee_main_2025_2901_s2_q16"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 17
+  },
+  {
+   "id": "DT24c",
+   "name": "Infinitely many solutions: the same parameter in a coefficient and in a constant",
+   "deciding_idea": "When one parameter appears both on the left and on the right (lambda y - lambda z = lambda - 2, az = a + 1), Delta = 0 gives one or more candidate values and each must be put back: some give infinitely many solutions, others give no solution.",
+   "trap": "Accepting every root of Delta = 0; cancelling the parameter across the equation; forgetting to carry the found value into the second part of a chained question.",
+   "level": "3-4",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.722,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-JZwkUYQ4zq6QEqebXY3rsa0w2w9jx236oa3",
+    "jee-hostserver001-1ldr6t8zm",
+    "jee2025-jee_main_2025_2201_s2_q09"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 16
+  },
+  {
+   "id": "DT31",
+   "name": "Solution set of a singular system under extra conditions",
+   "deciding_idea": "A singular consistent system has a one-parameter family of solutions (a line): a unit-norm condition leaves exactly two solutions (+/-), and integer or range conditions on x + y + z are solved by parametrising the family and counting admissible parameter values.",
+   "trap": "Counting one solution instead of two for the norm condition; ignoring that all of x, y, z must be integers.",
+   "level": "4",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-sSAYfOA3tsGReJtLHNjgy2xukezelwq7",
+    "jee-hostserver001-m9dw9f23"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 21
+  },
+  {
+   "id": "DT32",
+   "name": "Sum of determinants over n: only one row/column depends on n",
+   "deciding_idea": "If only one column (row) of Delta_n contains n, the sum over n = 1..k is the same determinant with that column replaced by its sums (sum n, sum n^2, sum n^3); the summed column is then often proportional to another one, or the determinant expands to a short equation in k.",
+   "trap": "Summing entries of the fixed columns as well; wrong formula for sum n^2 or sum n^3; expanding f(n) fully when the column sum makes it collapse.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (held-out Q148); the classic 'sum of Delta_r from r = 1 to n' form was also asked in JEE Main 2014 (online).",
+   "question_ids": [
+    "pyq-jm-2026-04-05-s2-q03"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 30
+  },
+  {
+   "id": "DT08",
+   "name": "Determinants with cube roots of unity",
+   "deciding_idea": "Use 1 + ω + ω^2 = 0 and ω^3 = 1 (add the columns, or the circulant form a^3 + b^3 + c^3 - 3abc) to collapse the determinant to 0 or to y^3 (z^3), then use that result.",
+   "trap": "Forgetting the case where n is a multiple of 3, or leaving powers of ω unreduced.",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2003": 1,
+    "2019": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.216,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-tULOO1HXFB32hWVY",
+    "jee-hostserver001-MGCkKbAWU9TkkCJ1F318hoxe66ijvwp7qik",
+    "jee2025-jee_main_2025_2901_s2_q23"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 8
+  },
+  {
+   "id": "DT10",
+   "name": "Diagonal plus a common row/column (algebraic): subtract rows",
+   "deciding_idea": "When every row is the same vector plus one diagonal term (entries x, x, x with x + d_i on the diagonal, or a, b, c with alpha, beta, gamma on the diagonal), subtract one row from the others so only diagonal differences remain: det = (product of d_i)(1 + sum of v_i/d_i).",
+   "trap": "Expanding the full 3x3; wrong d_i after subtracting; a sign slip when the asked expression is a/(alpha-a) + ... and one term has a different numerator.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.152,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgsverwb",
+    "jee-hostserver001-lv3ve470"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 9
+  },
+  {
+   "id": "DT30",
+   "name": "Disguised non-trivial solution: (A - I)B = 0, dependent vectors",
+   "deciding_idea": "A relation such as AB = B with B != 0 (so (A - I)B = 0), or x v1 + y v2 + z v3 = 0 with xyz != 0, is a non-trivial solution of a homogeneous system, so det(A - I) = 0 or det[v1 v2 v3] = 0; expand it in the quantity asked (trace, a given product).",
+   "trap": "Not recognising the matrix/vector form of a homogeneous system; sign slip in the expansion.",
+   "level": "3",
+   "shape": "numerical",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.968,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-KxeIvsh9BKSv7d6i4Q1kmknlkg7",
+    "jee-hostserver001-lvc57b1q"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 20
+  },
+  {
+   "id": "DT09",
+   "name": "Equal row/column sums: pull out a common factor",
+   "deciding_idea": "When every column (row) has the same sum, add all columns (rows) to take the common factor out; the (a, b, b) pattern gives (a + 2b)(a - b)^2, and the factors are then solved or matched (trig roots in an interval, or coefficient matching).",
+   "trap": "Losing the repeated factor (a - b)^2 or the second factor's roots; interval end-points.",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 4,
+   "n_2019_26": 2,
+   "years": {
+    "2016": 1,
+    "2018": 1,
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.813,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-RS4yHNVUSJJseZvzGSGiK",
+    "jee-hostserver001-jgExl7kan7jrpclX",
+    "jee-hostserver001-o5MdSV4OLnSSysFVE1ztM",
+    "jee-hostserver001-1krzmszlz"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 26
+  },
+  {
+   "id": "DT16",
+   "name": "Largest or smallest determinant under a constraint on the entries",
+   "deciding_idea": "Use the constraint (fixed row sums, non-negative entries, entries from a small set) to bound the determinant: a common row sum factors out by C1 + C2 + C3, and the extreme is reached at a diagonal/permutation-like matrix.",
+   "trap": "Trying to optimise all nine entries freely; forgetting that the minimum is the negative of the maximum after a row swap.",
+   "level": "4",
+   "shape": "numerical",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lv0vxdmu"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 26
+  },
+  {
+   "id": "DT29",
+   "name": "Singular homogeneous system: the solution ratios x:y:z",
+   "deciding_idea": "For a homogeneous system with Δ = 0, take the two equations that do not contain the parameter to get x:y:z (cross product), find the parameter from the third, and evaluate the requested expression, which depends only on the ratios.",
+   "trap": "Trying to solve for the parameter first and then guessing the ratios; arithmetic in the cross product.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2018": 1,
+    "2019": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jz7BmhJjLuRJkhaJ",
+    "jee-hostserver001-HMsP8Zu83OwHy7SXri18hoxe66ijvwu7iyt",
+    "jee-hostserver001-BSQX3YXOf0Mdbfeyjgjgy2xukfqda872"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 19
+  },
+  {
+   "id": "DT12b",
+   "name": "Trig or exponential determinant: expand, then simplify by an identity",
+   "deciding_idea": "Take out common factors (e^t, e^-t) and expand; the theta terms combine through sin^2 + cos^2 = 1 into a constant or a simple function such as 2(1 + sin^2 theta), giving 'independent of theta', 'never zero', or a range on the stated interval.",
+   "trap": "Range end-points on an interval where sin^2 is not monotonic; sign slips in a skew-looking determinant; not factoring the exponentials first.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 3
+   },
+   "last": 2019,
+   "importance": 0.629,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2QtHVXivwg1Ceho7jC3rsa0w2w9jwxkqlfg",
+    "jee-hostserver001-FIXxORXt1C1lR1l1ZhxXD",
+    "jee-hostserver001-fP5s0hXTeIEiyzNQRTlYJ"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 11
+  },
+  {
+   "id": "DT02",
+   "name": "Orthogonal-type matrix: A A^T = kI",
+   "deciding_idea": "A A^T = kI (or A^T A = kI) means the rows (columns) are pairwise orthogonal and each has squared length k; write the dot-product equations and solve for the unknown entries.",
+   "trap": "Matching only the lengths and forgetting the orthogonality equations, or missing sign choices when counting the matrices.",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2015": 1,
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.623,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-amsDpowk5keRB2xC",
+    "jee-hostserver001-K7MM9Pd6ljHdsVeV1i18hoxe66ijvwvdh35",
+    "jee-hostserver001-Be5SSizFcRv9rQls9P1klt99nb8"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 25
+  },
+  {
+   "id": "DT11",
+   "name": "Vandermonde and power-sum determinants",
+   "deciding_idea": "Recognise rows (1, x, x^2) (possibly after C1 + C2, or power sums = V V^T): the determinant is the product of the differences (or its square); then apply the given condition (A.P., consecutive terms).",
+   "trap": "Sign or order of the factors; solving the final inequality for c.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2014": 1,
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.606,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-r4Fv71k1mBq9dYh2",
+    "jee-hostserver001-JRTEaKMvpR1dXBveR2RUC",
+    "jee-hostserver001-5wV2M9p2j0ePQcEpT21klugwy2o"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 27
+  },
+  {
+   "id": "DT28",
+   "name": "Homogeneous system: Δ = 0 gives a relation among the coefficients or roots",
+   "deciding_idea": "Δ = 0 for a homogeneous system whose rows contain a, b, c simplifies (column operations) to a recognisable relation such as 2/b = 1/a + 1/c (H.P.) or a, b, c in A.P.; for a circulant system on the roots of a cubic, (sum)(sum of squares - sum of products) = 0 forces the roots equal.",
+   "trap": "Misreading the relation as A.P./G.P./H.P.; missing that the second circulant factor is the one that must vanish when the sum is non-zero.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2003": 1,
+    "2020": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.596,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jlh0quVNcdwOiEkm",
+    "jee-hostserver001-ZCZ7Gft603uNCE9sQX7k9k2k5e3cqx9",
+    "jee-hostserver001-852vLD8DVyX1VNm4W01kmli9o9n"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 18
+  },
+  {
+   "id": "DT19",
+   "name": "Adjoint and inverse of a given matrix by formula",
+   "deciding_idea": "adj A is the transpose of the cofactor matrix (order 2: swap the diagonal, negate the off-diagonal) and A^-1 = adj A / |A|; if B is the inverse of A then AB = I fixes an unknown entry (one row-by-column product); triangular structure keeps diagonals in powers.",
+   "trap": "Forgetting the transpose or the sign pattern, or dividing by |A|; computing the wrong matrix before taking adj.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2004": 1,
+    "2017": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.469,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-L5OkUKHe1Wo61y8B",
+    "jee-hostserver001-2bwNHWvvDdm8rsiP",
+    "pyq-jm-2021-03-17-s1-q82"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 2
+  },
+  {
+   "id": "DT17",
+   "name": "Area of a triangle, collinear points and concurrent lines by a determinant",
+   "deciding_idea": "Area = half of |x1 y1 1; x2 y2 1; x3 y3 1| in absolute value; three points are collinear (three lines a_i x + b_i y + c_i = 0 are concurrent) iff the 3x3 determinant is zero; set it up and solve for the parameter.",
+   "trap": "Forgetting the absolute value (two values of the parameter for a given area); forgetting the factor 1/2; for concurrency, not excluding parallel lines.",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5b7v78i"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 13
+  },
+  {
+   "id": "DT07",
+   "name": "Dependent rows/columns make the determinant zero",
+   "deciding_idea": "If one row or column is a combination of the others (G.P. terms give proportional rows; logs of G.P. terms are in A.P., so C1 - 2C2 + C3 = 0), the determinant is zero without expanding.",
+   "trap": "Expanding by brute force; not seeing which option expression itself equals zero.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2005": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.337,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-GpuKipzHONqFXg6t",
+    "jee-hostserver001-1ktirfw8s"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 7
+  },
+  {
+   "id": "DT14",
+   "name": "Determinant with greatest-integer entries",
+   "deciding_idea": "For an integer n, [x + n] = [x] + n, so row/column differences turn the entries into integers and the determinant becomes a polynomial in [x]; solve for the integer [x] and write x in [m, m + 1).",
+   "trap": "Answering x = integer instead of the interval; sign slip in the reduced determinant.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktfw40qs"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 28
+  },
+  {
+   "id": "DT06",
+   "name": "Properties of determinants: transpose, interchange, factoring, given relations",
+   "deciding_idea": "Use transpose invariance, sign change on interchange (a cyclic shuffle of three columns is even), taking a factor (-1)^n out of a column, and row/column additions together with the given relation among the entries to relate two determinants or reduce one to a closed form.",
+   "trap": "Sign errors from interchanges; concluding the sum is zero without noting the base determinant is non-zero.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2009": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.285,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2Zr5gIOJoHIbdmBP",
+    "jee-hostserver001-ySPeAUbfr63EfeVlQdjgy2xukfqb5abj"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 5
+  },
+  {
+   "id": "DT33",
+   "name": "Determinant given as a polynomial identity in x: get a coefficient by x = 0 or by differentiating",
+   "deciding_idea": "If Delta(x) = a x^4 + b x^3 + ... + e is an identity, the constant term is Delta(0), the coefficient of x is Delta'(0) (differentiate one row at a time), and the top coefficient comes from the highest-power terms only; never expand fully.",
+   "trap": "Expanding the whole determinant; differentiating all rows at once; taking the leading coefficient from one diagonal product only.",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus / standard textbook type; coefficient-matching forms were asked (Q020, Q036 in this set), the x = 0 form not seen in Bhokal. Unsure of an exact year.",
+   "question_ids": [],
+   "beyond_nta_text": false,
+   "test_q": 22
+  },
+  {
+   "id": "DT34",
+   "name": "Skew-symmetric matrix of odd order has determinant zero",
+   "deciding_idea": "A^T = -A gives |A| = |A^T| = (-1)^n |A|, so for odd n the determinant is 0 (the matrix is singular, adj and system consequences follow); for even n the determinant is a perfect square and need not vanish.",
+   "trap": "Applying the result to an even-order matrix; not recognising the skew pattern (zero diagonal, a_ij = -a_ji) when entries are written as differences.",
+   "level": "2",
+   "shape": "single or statements",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (symmetric and skew-symmetric matrices + properties of determinants); asked in statement form in AIEEE/JEE Main papers, exact year unsure.",
+   "question_ids": [],
+   "beyond_nta_text": false,
+   "test_q": 6
+  },
+  {
+   "id": "DT35",
+   "name": "A matrix relation forces a determinant to be zero or fixes its value",
+   "deciding_idea": "Factor the given relation into (non-zero matrix)(wanted matrix) = O, e.g. A^3 = B^3 and A^2 B = B^2 A give (A^2 + B^2)(A - B) = O with A != B, so |A^2 + B^2| = 0; or take determinants of both sides of a relation such as A^2 = kA, AB = -BA (odd order) or A A^T = I with |A - I|.",
+   "trap": "Cancelling a matrix that may be singular; concluding A = B or the factor is O; forgetting (-1)^n when taking the determinant of -BA.",
+   "level": "3-4",
+   "shape": "single",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2021 (A^3 = B^3, A^2 B = B^2 A, find det(A^2 + B^2)) and earlier IIT/AIEEE papers; not in the Bhokal set for this chapter.",
+   "question_ids": [],
+   "beyond_nta_text": false,
+   "test_q": 3
+  }
+ ]
+}

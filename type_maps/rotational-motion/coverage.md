@@ -1,0 +1,41 @@
+# System of Particles and Rotational Motion: coverage of every topic > subtopic JEE Main asked (Bhokal tags)
+
+Subtopics asked: 37. Covered by an in-syllabus type: 37. REAL GAPS (asked 2024-26 or a question placed nowhere): 0. Out of syllabus, not asked since 2024 (fine): 0
+
+- Angular Momentum > Angular momentum of a particle: 17 / 16 (2019-26) / 10 (2024-26) -> RM31b x7, RM31a x7, RM33 x2, RM31c x1
+- Angular Momentum > Angular momentum of a rigid body and τ = dL/dt: 3 / 3 (2019-26) / 1 (2024-26) -> RM37a x1, RM33 x1, RM36b x1
+- Angular Momentum > Central forces and constant angular momentum: 3 / 2 (2019-26) / 1 (2024-26) -> RM32 x3
+- Angular Momentum > Conditions for conservation of momentum and angular momentum: 2 / 1 (2019-26) / 0 (2024-26) -> RM32 x1, RM33 x1
+- Angular Momentum > Conservation of angular momentum with changing moment of inertia: 14 / 12 (2019-26) / 3 (2024-26) -> RM35 x7, RM34 x7
+- Angular Momentum > Particle striking a rigid body: 4 / 4 (2019-26) / 1 (2024-26) -> RM36b x2, RM36a x2
+- Centre of Mass > Centre of mass of a system of particles: 8 / 8 (2019-26) / 3 (2024-26) -> RM01a x6, RM01b x2
+- Centre of Mass > Centre of mass of composite bodies and bodies with a cavity: 10 / 8 (2019-26) / 2 (2024-26) -> RM03 x6, RM02 x4
+- Centre of Mass > Centre of mass of continuous bodies by integration: 6 / 5 (2019-26) / 1 (2024-26) -> RM05 x3, RM04 x3
+- Centre of Mass > Motion of the centre of mass under external forces: 3 / 2 (2019-26) / 2 (2024-26) -> RM01b x3
+- Collisions > Coefficient of restitution: 2 / 1 (2019-26) / 0 (2024-26) -> RM11 x2
+- Collisions > Collision followed by projectile or pendulum motion: 8 / 8 (2019-26) / 2 (2024-26) -> RM09b x4, RM08 x2, RM10 x2
+- Collisions > Collisions in two dimensions: 10 / 8 (2019-26) / 0 (2024-26) -> RM13 x5, RM12 x5
+- Collisions > Elastic collisions in one dimension: 9 / 9 (2019-26) / 1 (2024-26) -> RM10 x9
+- Collisions > Perfectly inelastic collisions and loss of kinetic energy: 10 / 9 (2019-26) / 2 (2024-26) -> RM09a x7, RM09b x2, RM12 x1
+- Linear Momentum and Impulse > Conservation of linear momentum: explosions and recoil: 9 / 8 (2019-26) / 2 (2024-26) -> RM08 x6, RM12 x3
+- Linear Momentum and Impulse > Impulse and the impulse-momentum theorem: 12 / 10 (2019-26) / 1 (2024-26) -> RM06a x9, RM06b x3
+- Linear Momentum and Impulse > Momentum and energy together in spring and wedge systems: 4 / 4 (2019-26) / 1 (2024-26) -> RM14 x4
+- Linear Momentum and Impulse > Momentum and kinetic energy relations: 10 / 10 (2019-26) / 4 (2024-26) -> RM07 x8, RM42 x1, RM08 x1
+- Moment of Inertia > Moment of inertia by integration for non-uniform bodies: 6 / 5 (2019-26) / 0 (2024-26) -> RM26 x4, RM27 x2
+- Moment of Inertia > Moment of inertia of bodies with a cut-out: 4 / 3 (2019-26) / 1 (2024-26) -> RM25 x4
+- Moment of Inertia > Moment of inertia of standard bodies: 21 / 18 (2019-26) / 6 (2024-26) -> RM19 x11, RM18 x6, RM20 x4
+- Moment of Inertia > Moment of inertia of systems of particles and joined bodies: 17 / 17 (2019-26) / 8 (2024-26) -> RM24 x11, RM23 x6
+- Moment of Inertia > Parallel axis theorem: 16 / 14 (2019-26) / 3 (2024-26) -> RM22 x10, RM24 x6
+- Moment of Inertia > Perpendicular axis theorem: 1 / 0 (2019-26) / 0 (2024-26) -> RM18 x1
+- Moment of Inertia > Radius of gyration: 7 / 7 (2019-26) / 2 (2024-26) -> RM21 x7
+- Rolling Motion > Friction and the start of pure rolling: 2 / 1 (2019-26) / 1 (2024-26) -> RM37b x2
+- Rolling Motion > Kinetic energy of rolling bodies: 10 / 10 (2019-26) / 3 (2024-26) -> RM38 x10
+- Rolling Motion > Pure rolling condition and velocity of points: 1 / 1 (2019-26) / 0 (2024-26) -> RM15c x1
+- Rolling Motion > Rolling down an incline: 13 / 11 (2019-26) / 6 (2024-26) -> RM39a x8, RM39b x4, RM40 x1
+- Rolling Motion > Rolling under an external force: pulled wheel, spool and yo-yo: 5 / 5 (2019-26) / 2 (2024-26) -> RM41 x5
+- Rolling Motion > Rolling up an incline and energy methods: 5 / 5 (2019-26) / 3 (2024-26) -> RM39b x3, RM40 x1, RM39a x1
+- Rotational Equilibrium > Equilibrium of rods and beams: torque and force balance: 6 / 5 (2019-26) / 2 (2024-26) -> RM17 x6
+- Rotational Kinematics and Torque > Rotational kinematics and linear-angular relations: 8 / 7 (2019-26) / 2 (2024-26) -> RM15a x5, RM15b x2, NO TYPE (not placed) x1
+- Rotational Kinematics and Torque > Torque and angular acceleration: τ = Iα: 18 / 16 (2019-26) / 8 (2024-26) -> RM28a x8, RM29 x5, RM28c x3, RM28b x2
+- Rotational Kinematics and Torque > Torque as the vector product r × F: 14 / 13 (2019-26) / 4 (2024-26) -> RM16a x7, RM16b x4, RM16c x2, RM17 x1
+- Rotational Kinematics and Torque > Work, power and energy in rotation: 12 / 11 (2019-26) / 3 (2024-26) -> RM30b x5, RM30a x4, RM29 x3

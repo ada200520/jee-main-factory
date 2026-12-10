@@ -1,0 +1,822 @@
+{
+"Q001": {
+"id": "jee-hostserver001-3fVsM8OaomHwGegB",
+"year": "2002",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q002": {
+"id": "jee-hostserver001-jLY8ENtJBMUyc3cU",
+"year": "2002",
+"skill": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA"
+},
+"Q003": {
+"id": "jee-hostserver001-BuZAVzF2vqhRzkUr",
+"year": "2003",
+"skill": "Cellulose: beta links, properties, digestion and uses"
+},
+"Q004": {
+"id": "jee-hostserver001-jL6YYBoCzBT9Mnuy",
+"year": "2003",
+"skill": "DNA double helix: base pairing and hydrogen bond count"
+},
+"Q005": {
+"id": "jee-hostserver001-66NHlZF5ZVy4XoJz",
+"year": "2004",
+"skill": "Enzymes: catalytic action, specificity, cofactors and common examples"
+},
+"Q006": {
+"id": "jee-hostserver001-MbSqitW9IUkfMgCz",
+"year": "2004",
+"skill": "Hormones: types, examples and functions"
+},
+"Q007": {
+"id": "jee-hostserver001-TBPo9VJBXPkzOCYZ",
+"year": "2004",
+"skill": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA"
+},
+"Q008": {
+"id": "jee-hostserver001-Ufmrx2EyxtqgD60p",
+"year": "2005",
+"skill": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA"
+},
+"Q009": {
+"id": "jee-hostserver001-ieUYfKfGPDdWCryW",
+"year": "2006",
+"skill": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers"
+},
+"Q010": {
+"id": "jee-hostserver001-k4ew6C8Q43Mw3sAj",
+"year": "2006",
+"skill": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA"
+},
+"Q011": {
+"id": "pyq-aieee-2007-04-29-chem-p713c1n038",
+"year": "2007",
+"skill": "Levels of protein structure and the forces that stabilise them"
+},
+"Q012": {
+"id": "jee-hostserver001-dFYewtGhC4QqZPCA",
+"year": "2008",
+"skill": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers"
+},
+"Q013": {
+"id": "pyq-aieee-2009-04-26-chem-p709c0n031",
+"year": "2009",
+"skill": "Classification of carbohydrates: aldoses, ketoses, sugars and polysaccharides"
+},
+"Q014": {
+"id": "jee-hostserver001-UjS12aJLafFvBDdT",
+"year": "2010",
+"skill": "Reactions and colour tests of amino acids and proteins"
+},
+"Q015": {
+"id": "pyq-aieee-2011-05-01-chem-p715c0n005",
+"year": "2011",
+"skill": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA"
+},
+"Q016": {
+"id": "jee-hostserver001-kKFos6LA4lSK8VZN",
+"year": "2012",
+"skill": "Classification of carbohydrates: aldoses, ketoses, sugars and polysaccharides"
+},
+"Q017": {
+"id": "jee-hostserver001-vGuKG40v1hU3iNIA",
+"year": "2012",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q018": {
+"id": "pyq-jm-2013-04-07-chem-p711c1n005",
+"year": "2013",
+"skill": "Peptide bond and peptides: formation, ends and number of peptides"
+},
+"Q019": {
+"id": "jee-hostserver001-Ync0jVKYZTR6amAnjUMGZ",
+"year": "2016",
+"skill": "Reactions and colour tests of amino acids and proteins"
+},
+"Q020": {
+"id": "jee-hostserver001-joVTXbxTEZBU5iAeTql4A",
+"year": "2017",
+"skill": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers"
+},
+"Q021": {
+"id": "jee-hostserver001-qGVXiPGs5uKY8fUJN5smr",
+"year": "2017",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q022": {
+"id": "jee-hostserver001-4dNqKkyWU49a4qqoijv8L",
+"year": "2018",
+"skill": "Maltose, lactose and cellobiose: monomers and glycosidic links"
+},
+"Q023": {
+"id": "jee-hostserver001-fbTtGOhzwsOJq36I",
+"year": "2018",
+"skill": "Reactions of glucose with HI, HCN, NH2OH, Br2 water, HNO3 and acetic anhydride"
+},
+"Q024": {
+"id": "jee-hostserver001-6vtDB7CTzoMoJOL3oO3rsa0w2w9jx0uhb35",
+"year": "2019",
+"skill": "Open-chain structure of glucose and fructose: functional groups and chiral centres"
+},
+"Q025": {
+"id": "jee-hostserver001-HW1ukj6b1j368xnL1Hg2d",
+"year": "2019",
+"skill": "Biological roles of metal ions and minerals in the body"
+},
+"Q026": {
+"id": "jee-hostserver001-NdGJwR0pyAPFLpqg3e3rsa0w2w9jwuoj7tc",
+"year": "2019",
+"skill": "Starch and glycogen: amylose, amylopectin, branching and alpha links"
+},
+"Q027": {
+"id": "jee-hostserver001-YraQEL0Ofcu85dbCjs3rsa0w2w9jx4y5gk5",
+"year": "2019",
+"skill": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers"
+},
+"Q028": {
+"id": "jee-hostserver001-iJqmxfLizA998lW0mZ3rsa0w2w9jx8566pb",
+"year": "2019",
+"skill": "Starch and glycogen: amylose, amylopectin, branching and alpha links"
+},
+"Q029": {
+"id": "pyq-jm-2019-01-09-s2-che-08",
+"year": "2019",
+"skill": "Peptide bond and peptides: formation, ends and number of peptides"
+},
+"Q030": {
+"id": "pyq-jm-2019-01-12-s1-che-23",
+"year": "2019",
+"skill": "Rubber, copolymers and biodegradable polymers"
+},
+"Q031": {
+"id": "pyq-jm-2019-01-12-s1-che-27",
+"year": "2019",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q032": {
+"id": "pyq-jm-2019-01-12-s2-che-19",
+"year": "2019",
+"skill": "Zwitterion and isoelectric point of amino acids"
+},
+"Q033": {
+"id": "pyq-jm-2019-01-12-s2-che-26",
+"year": "2019",
+"skill": "Condensation polymers and their monomers (nylons, terylene, bakelite)"
+},
+"Q034": {
+"id": "jee-hostserver001-5mmfxVtbZtr0qF7NUE7k9k2k5dz920k",
+"year": "2020",
+"skill": "Vitamin sources, chemical names and deficiency diseases"
+},
+"Q035": {
+"id": "jee-hostserver001-8GyteLImln8kPPouTpjgy2xukfcgjnbd",
+"year": "2020",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q036": {
+"id": "jee-hostserver001-931LtLVZBBbpfVSHyc7k9k2k5hlpczl",
+"year": "2020",
+"skill": "Maltose, lactose and cellobiose: monomers and glycosidic links"
+},
+"Q037": {
+"id": "jee-hostserver001-NYCi0MnMQgDtLE6Aesjgy2xukfqa1du2",
+"year": "2020",
+"skill": "Sucrose: glycosidic link, hydrolysis and invert sugar"
+},
+"Q038": {
+"id": "jee-hostserver001-SOQXP2liM2JGAoOtptjgy2xukfjfvesv",
+"year": "2020",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q039": {
+"id": "jee-hostserver001-gV2GC1RoAGl8RiZOWyjgy2xukf7swod4",
+"year": "2020",
+"skill": "Reactions and colour tests of amino acids and proteins"
+},
+"Q040": {
+"id": "jee-hostserver001-kmM8LnBf6Z55XpJT4ljgy2xukf7t0ok8",
+"year": "2020",
+"skill": "Maltose, lactose and cellobiose: monomers and glycosidic links"
+},
+"Q041": {
+"id": "jee-hostserver001-xn9nIBoi2hl0RxspRb7k9k2k5h6f056",
+"year": "2020",
+"skill": "Cyclic pyranose and furanose structures and mutarotation of glucose"
+},
+"Q042": {
+"id": "pyq-jm-2020-09-02-s1-q45",
+"year": "2020",
+"skill": "Reactions of glucose with HI, HCN, NH2OH, Br2 water, HNO3 and acetic anhydride"
+},
+"Q043": {
+"id": "pyq-jm-2020-09-02-s2-q41",
+"year": "2020",
+"skill": "Sucrose: glycosidic link, hydrolysis and invert sugar"
+},
+"Q044": {
+"id": "pyq-jm-2020-09-03-s2-che-25",
+"year": "2020",
+"skill": "Peptide bond and peptides: formation, ends and number of peptides"
+},
+"Q045": {
+"id": "pyq-jm-2020-09-05-s1-che-03",
+"year": "2020",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q046": {
+"id": "jee-hostserver001-1krri516o",
+"year": "2021",
+"skill": "Enzymes: catalytic action, specificity, cofactors and common examples"
+},
+"Q047": {
+"id": "jee-hostserver001-1krt57bdl",
+"year": "2021",
+"skill": "Vitamin sources, chemical names and deficiency diseases"
+},
+"Q048": {
+"id": "jee-hostserver001-1kruryaji",
+"year": "2021",
+"skill": "Fibrous and globular proteins: classification and functions"
+},
+"Q049": {
+"id": "jee-hostserver001-1krz0znag",
+"year": "2021",
+"skill": "Reducing and non-reducing sugars: Tollens', Fehling's and Benedict's tests"
+},
+"Q050": {
+"id": "jee-hostserver001-1krz1bm1o",
+"year": "2021",
+"skill": "DNA double helix: base pairing and hydrogen bond count"
+},
+"Q051": {
+"id": "jee-hostserver001-1ks1i2aoh",
+"year": "2021",
+"skill": "Maltose, lactose and cellobiose: monomers and glycosidic links"
+},
+"Q052": {
+"id": "jee-hostserver001-1ktb7f54j",
+"year": "2021",
+"skill": "Zwitterion and isoelectric point of amino acids"
+},
+"Q053": {
+"id": "jee-hostserver001-1ktco1160",
+"year": "2021",
+"skill": "Sucrose: glycosidic link, hydrolysis and invert sugar"
+},
+"Q054": {
+"id": "jee-hostserver001-1ktfsnmdl",
+"year": "2021",
+"skill": "Sucrose: glycosidic link, hydrolysis and invert sugar"
+},
+"Q055": {
+"id": "jee-hostserver001-1ktiab4nh",
+"year": "2021",
+"skill": "Maltose, lactose and cellobiose: monomers and glycosidic links"
+},
+"Q056": {
+"id": "jee-hostserver001-1ktjvf3ck",
+"year": "2021",
+"skill": "Fibrous and globular proteins: classification and functions"
+},
+"Q057": {
+"id": "jee-hostserver001-1ktn3e844",
+"year": "2021",
+"skill": "Peptide bond and peptides: formation, ends and number of peptides"
+},
+"Q058": {
+"id": "jee-hostserver001-8HAgYyyXLFIMJAalcd1kmlmg8x6",
+"year": "2021",
+"skill": "Sucrose: glycosidic link, hydrolysis and invert sugar"
+},
+"Q059": {
+"id": "jee-hostserver001-GX3vCjablV4iSUWTmP1kls919p2",
+"year": "2021",
+"skill": "Maltose, lactose and cellobiose: monomers and glycosidic links"
+},
+"Q060": {
+"id": "jee-hostserver001-JOH5zQORaQTWcrss1O1klrecuw2",
+"year": "2021",
+"skill": "Levels of protein structure and the forces that stabilise them"
+},
+"Q061": {
+"id": "jee-hostserver001-UACK82Cmm2rR7QsgIA1kmkj7wz5",
+"year": "2021",
+"skill": "Classification of carbohydrates: aldoses, ketoses, sugars and polysaccharides"
+},
+"Q062": {
+"id": "jee-hostserver001-dFwKahA2nUbtH4lwFC1kmki21jj",
+"year": "2021",
+"skill": "Enzymes: catalytic action, specificity, cofactors and common examples"
+},
+"Q063": {
+"id": "jee-hostserver001-dLhOspn1sdHgGaLu5z1kmitr5g6",
+"year": "2021",
+"skill": "Levels of protein structure and the forces that stabilise them"
+},
+"Q064": {
+"id": "jee-hostserver001-eMkBQqrHHud2tzfoyx1kmhtnuq9",
+"year": "2021",
+"skill": "Vitamins: fat-soluble and water-soluble, storage in the body"
+},
+"Q065": {
+"id": "jee-hostserver001-rrI6YXMGjiI2fxj2Qc1kmm0d75c",
+"year": "2021",
+"skill": "Vitamin sources, chemical names and deficiency diseases"
+},
+"Q066": {
+"id": "pyq-jm-2021-02-24-s2-q48",
+"year": "2021",
+"skill": "Rubber, copolymers and biodegradable polymers"
+},
+"Q067": {
+"id": "pyq-jm-2021-02-26-s2-che-A06",
+"year": "2021",
+"skill": "Maltose, lactose and cellobiose: monomers and glycosidic links"
+},
+"Q068": {
+"id": "pyq-jm-2021-03-17-s1-q49",
+"year": "2021",
+"skill": "Enzymes: catalytic action, specificity, cofactors and common examples"
+},
+"Q069": {
+"id": "pyq-jm-2021-03-17-s1-q50",
+"year": "2021",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q070": {
+"id": "pyq-jm-2021-07-20-s1-che-11",
+"year": "2021",
+"skill": "Classification of polymers and addition polymers (polythene, PVC, Teflon)"
+},
+"Q071": {
+"id": "pyq-jm-2021-07-20-s1-che-15",
+"year": "2021",
+"skill": "Starch and glycogen: amylose, amylopectin, branching and alpha links"
+},
+"Q072": {
+"id": "pyq-jm-2021-07-20-s1-che-16",
+"year": "2021",
+"skill": "Reactions and colour tests of amino acids and proteins"
+},
+"Q073": {
+"id": "pyq-jm-2021-07-25-s2-q48",
+"year": "2021",
+"skill": "Rubber, copolymers and biodegradable polymers"
+},
+"Q074": {
+"id": "pyq-jm-2021-07-25-s2-q49",
+"year": "2021",
+"skill": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA"
+},
+"Q075": {
+"id": "pyq-jm-2021-08-27-s1-q49",
+"year": "2021",
+"skill": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA"
+},
+"Q076": {
+"id": "pyq-jm-2021-09-01-s2-q49",
+"year": "2021",
+"skill": "Condensation polymers and their monomers (nylons, terylene, bakelite)"
+},
+"Q077": {
+"id": "jee-hostserver001-1l549r7g9",
+"year": "2022",
+"skill": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA"
+},
+"Q078": {
+"id": "jee-hostserver001-1l54yuu6n",
+"year": "2022",
+"skill": "Denaturation of proteins: native protein and what is lost"
+},
+"Q079": {
+"id": "jee-hostserver001-1l55nq14v",
+"year": "2022",
+"skill": "Sucrose: glycosidic link, hydrolysis and invert sugar"
+},
+"Q080": {
+"id": "jee-hostserver001-1l56b8jyd",
+"year": "2022",
+"skill": "Levels of protein structure and the forces that stabilise them"
+},
+"Q081": {
+"id": "jee-hostserver001-1l56y9in6",
+"year": "2022",
+"skill": "Maltose, lactose and cellobiose: monomers and glycosidic links"
+},
+"Q082": {
+"id": "jee-hostserver001-1l58er8vx",
+"year": "2022",
+"skill": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA"
+},
+"Q083": {
+"id": "jee-hostserver001-1l58iw1xa",
+"year": "2022",
+"skill": "Enzymes: catalytic action, specificity, cofactors and common examples"
+},
+"Q084": {
+"id": "jee-hostserver001-1l58jz7v2",
+"year": "2022",
+"skill": "Vitamins: fat-soluble and water-soluble, storage in the body"
+},
+"Q085": {
+"id": "jee-hostserver001-1l59rqg69",
+"year": "2022",
+"skill": "Reactions and colour tests of amino acids and proteins"
+},
+"Q086": {
+"id": "jee-hostserver001-1l5be68he",
+"year": "2022",
+"skill": "Peptide bond and peptides: formation, ends and number of peptides"
+},
+"Q087": {
+"id": "jee-hostserver001-1l5c6wjl4",
+"year": "2022",
+"skill": "Cellulose: beta links, properties, digestion and uses"
+},
+"Q088": {
+"id": "jee-hostserver001-1l5w6evbk",
+"year": "2022",
+"skill": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA"
+},
+"Q089": {
+"id": "jee-hostserver001-1l6e1qe0j",
+"year": "2022",
+"skill": "Denaturation of proteins: native protein and what is lost"
+},
+"Q090": {
+"id": "jee-hostserver001-1l6f7f5u7",
+"year": "2022",
+"skill": "Sucrose: glycosidic link, hydrolysis and invert sugar"
+},
+"Q091": {
+"id": "jee-hostserver001-1l6i5nzqq",
+"year": "2022",
+"skill": "Starch and glycogen: amylose, amylopectin, branching and alpha links"
+},
+"Q092": {
+"id": "jee-hostserver001-1l6jm1e8m",
+"year": "2022",
+"skill": "Classification of carbohydrates: aldoses, ketoses, sugars and polysaccharides"
+},
+"Q093": {
+"id": "jee-hostserver001-1l6p93iym",
+"year": "2022",
+"skill": "Peptide bond and peptides: formation, ends and number of peptides"
+},
+"Q094": {
+"id": "jee-hostserver001-1l6rl2ubr",
+"year": "2022",
+"skill": "Starch and glycogen: amylose, amylopectin, branching and alpha links"
+},
+"Q095": {
+"id": "pyq-jm-2022-06-24-s2-che-18",
+"year": "2022",
+"skill": "Condensation polymers and their monomers (nylons, terylene, bakelite)"
+},
+"Q096": {
+"id": "pyq-jm-2022-06-25-s2-che-05",
+"year": "2022",
+"skill": "Enzymes: catalytic action, specificity, cofactors and common examples"
+},
+"Q097": {
+"id": "pyq-jm-2022-07-27-s1-che-16",
+"year": "2022",
+"skill": "Condensation polymers and their monomers (nylons, terylene, bakelite)"
+},
+"Q098": {
+"id": "pyq-jm-2022-07-28-s1-che-17",
+"year": "2022",
+"skill": "Condensation polymers and their monomers (nylons, terylene, bakelite)"
+},
+"Q099": {
+"id": "pyq-jm-2022-07-28-s1-che-18",
+"year": "2022",
+"skill": "Cyclic pyranose and furanose structures and mutarotation of glucose"
+},
+"Q100": {
+"id": "pyq-jm-2022-07-28-s2-che-16",
+"year": "2022",
+"skill": "Classification of polymers and addition polymers (polythene, PVC, Teflon)"
+},
+"Q101": {
+"id": "pyq-jm-2022-07-28-s2-che-17",
+"year": "2022",
+"skill": "Enzymes: catalytic action, specificity, cofactors and common examples"
+},
+"Q102": {
+"id": "jee-hostserver001-1ldo25rd6",
+"year": "2023",
+"skill": "Zwitterion and isoelectric point of amino acids"
+},
+"Q103": {
+"id": "jee-hostserver001-1ldojeb80",
+"year": "2023",
+"skill": "Reactions and colour tests of amino acids and proteins"
+},
+"Q104": {
+"id": "jee-hostserver001-1ldwvd0a2",
+"year": "2023",
+"skill": "Peptide bond and peptides: formation, ends and number of peptides"
+},
+"Q105": {
+"id": "jee-hostserver001-1lgp2jfq1",
+"year": "2023",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q106": {
+"id": "jee-hostserver001-1lgsz5bwm",
+"year": "2023",
+"skill": "Reducing and non-reducing sugars: Tollens', Fehling's and Benedict's tests"
+},
+"Q107": {
+"id": "jee-hostserver001-1lgyg5fos",
+"year": "2023",
+"skill": "Levels of protein structure and the forces that stabilise them"
+},
+"Q108": {
+"id": "jee-hostserver001-1lgysfdkf",
+"year": "2023",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q109": {
+"id": "jee-hostserver001-1lh03ehcq",
+"year": "2023",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q110": {
+"id": "jee-hostserver001-1lh28w6g2",
+"year": "2023",
+"skill": "Enzymes: catalytic action, specificity, cofactors and common examples"
+},
+"Q111": {
+"id": "jee-hostserver001-1lh32d6j3",
+"year": "2023",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q112": {
+"id": "jee-hostserver001-ldqxz2fs",
+"year": "2023",
+"skill": "Peptide bond and peptides: formation, ends and number of peptides"
+},
+"Q113": {
+"id": "jee-hostserver001-lgnzgm5p",
+"year": "2023",
+"skill": "Zwitterion and isoelectric point of amino acids"
+},
+"Q114": {
+"id": "pyq-jm-2023-04-11-s1-q79",
+"year": "2023",
+"skill": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers"
+},
+"Q115": {
+"id": "jee-hostserver001-1lsgy8oql",
+"year": "2024",
+"skill": "Reducing and non-reducing sugars: Tollens', Fehling's and Benedict's tests"
+},
+"Q116": {
+"id": "jee-hostserver001-jaoe38c1lsc4rx0p",
+"year": "2024",
+"skill": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA"
+},
+"Q117": {
+"id": "jee-hostserver001-jaoe38c1lscqhxvw",
+"year": "2024",
+"skill": "Denaturation of proteins: native protein and what is lost"
+},
+"Q118": {
+"id": "jee-hostserver001-jaoe38c1lsd9yf4l",
+"year": "2024",
+"skill": "Vitamins: fat-soluble and water-soluble, storage in the body"
+},
+"Q119": {
+"id": "jee-hostserver001-jaoe38c1lsfjihy9",
+"year": "2024",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q120": {
+"id": "jee-hostserver001-lsap25qp",
+"year": "2024",
+"skill": "Peptide bond and peptides: formation, ends and number of peptides"
+},
+"Q121": {
+"id": "jee-hostserver001-lsbmnxvx",
+"year": "2024",
+"skill": "DNA double helix: base pairing and hydrogen bond count"
+},
+"Q122": {
+"id": "jee-hostserver001-luxzq693",
+"year": "2024",
+"skill": "Cyclic pyranose and furanose structures and mutarotation of glucose"
+},
+"Q123": {
+"id": "jee-hostserver001-luz2uu5m",
+"year": "2024",
+"skill": "Biological roles of metal ions and minerals in the body"
+},
+"Q124": {
+"id": "jee-hostserver001-lv2eryxe",
+"year": "2024",
+"skill": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers"
+},
+"Q125": {
+"id": "jee-hostserver001-lv40v8vs",
+"year": "2024",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q126": {
+"id": "jee-hostserver001-lv7v3yxk",
+"year": "2024",
+"skill": "Reactions and colour tests of amino acids and proteins"
+},
+"Q127": {
+"id": "jee-hostserver001-lv9s2lk7",
+"year": "2024",
+"skill": "Denaturation of proteins: native protein and what is lost"
+},
+"Q128": {
+"id": "pyq-jm-2024-01-30-s2-che-24",
+"year": "2024",
+"skill": "Functions of DNA and RNA: replication, transcription and translation"
+},
+"Q129": {
+"id": "pyq-jm-2024-01-31-s1-che-18",
+"year": "2024",
+"skill": "Reactions of glucose with HI, HCN, NH2OH, Br2 water, HNO3 and acetic anhydride"
+},
+"Q130": {
+"id": "pyq-jm-2024-04-04-s1-che-14",
+"year": "2024",
+"skill": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers"
+},
+"Q131": {
+"id": "pyq-jm-2024-04-08-s1-che-11",
+"year": "2024",
+"skill": "Reactions of glucose with HI, HCN, NH2OH, Br2 water, HNO3 and acetic anhydride"
+},
+"Q132": {
+"id": "jee-hostserver001-m6qvbrfa",
+"year": "2025",
+"skill": "Vitamin sources, chemical names and deficiency diseases"
+},
+"Q133": {
+"id": "jee-hostserver001-m6srmyge",
+"year": "2025",
+"skill": "Reducing and non-reducing sugars: Tollens', Fehling's and Benedict's tests"
+},
+"Q134": {
+"id": "jee-hostserver001-m6t9xwyg",
+"year": "2025",
+"skill": "Levels of protein structure and the forces that stabilise them"
+},
+"Q135": {
+"id": "jee-hostserver001-m9dunnwm",
+"year": "2025",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q136": {
+"id": "jee-hostserver001-m9e5j4cy",
+"year": "2025",
+"skill": "Peptide bond and peptides: formation, ends and number of peptides"
+},
+"Q137": {
+"id": "jee-hostserver001-m9e5ja7r",
+"year": "2025",
+"skill": "Sucrose: glycosidic link, hydrolysis and invert sugar"
+},
+"Q138": {
+"id": "jee-hostserver001-m9elqyz2",
+"year": "2025",
+"skill": "Denaturation of proteins: native protein and what is lost"
+},
+"Q139": {
+"id": "jee-hostserver001-m9ghxnwx",
+"year": "2025",
+"skill": "DNA double helix: base pairing and hydrogen bond count"
+},
+"Q140": {
+"id": "jee-hostserver001-m9gxgbtk",
+"year": "2025",
+"skill": "Vitamins: fat-soluble and water-soluble, storage in the body"
+},
+"Q141": {
+"id": "jee2025-jee_main_2025_2201_s2_q66",
+"year": "2025",
+"skill": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers"
+},
+"Q142": {
+"id": "jee2025-jee_main_2025_2401_s1_q53",
+"year": "2025",
+"skill": "Cyclic pyranose and furanose structures and mutarotation of glucose"
+},
+"Q143": {
+"id": "pyq-jm-2025-04-03-s1-che-12",
+"year": "2025",
+"skill": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers"
+},
+"Q144": {
+"id": "pyq-jm-2025-04-04-s1-che-01",
+"year": "2025",
+"skill": "Peptide bond and peptides: formation, ends and number of peptides"
+},
+"Q145": {
+"id": "pyq-jm-2025-04-04-s2-che-06",
+"year": "2025",
+"skill": "Peptide bond and peptides: formation, ends and number of peptides"
+},
+"Q146": {
+"id": "pyq-jm-2026-01-21-s1-q68",
+"year": "2026",
+"skill": "Structure and classification of alpha-amino acids"
+},
+"Q147": {
+"id": "pyq-jm-2026-01-21-s2-q54",
+"year": "2026",
+"skill": "Levels of protein structure and the forces that stabilise them"
+},
+"Q148": {
+"id": "pyq-jm-2026-01-22-s1-q67",
+"year": "2026",
+"skill": "Sucrose: glycosidic link, hydrolysis and invert sugar"
+},
+"Q149": {
+"id": "pyq-jm-2026-01-22-s2-q62",
+"year": "2026",
+"skill": "Reactions of glucose with HI, HCN, NH2OH, Br2 water, HNO3 and acetic anhydride"
+},
+"Q150": {
+"id": "pyq-jm-2026-01-23-s1-q62",
+"year": "2026",
+"skill": "Reducing and non-reducing sugars: Tollens', Fehling's and Benedict's tests"
+},
+"Q151": {
+"id": "pyq-jm-2026-01-23-s2-q62",
+"year": "2026",
+"skill": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA"
+},
+"Q152": {
+"id": "pyq-jm-2026-01-24-s2-q56",
+"year": "2026",
+"skill": "Peptide bond and peptides: formation, ends and number of peptides"
+},
+"Q153": {
+"id": "pyq-jm-2026-01-28-s1-q70",
+"year": "2026",
+"skill": "Peptide bond and peptides: formation, ends and number of peptides"
+},
+"Q154": {
+"id": "pyq-jm-2026-01-28-s2-q68",
+"year": "2026",
+"skill": "Reducing and non-reducing sugars: Tollens', Fehling's and Benedict's tests"
+},
+"Q155": {
+"id": "pyq-jm-2026-04-02-s1-q69",
+"year": "2026",
+"skill": "Vitamin sources, chemical names and deficiency diseases"
+},
+"Q156": {
+"id": "pyq-jm-2026-04-02-s2-q69",
+"year": "2026",
+"skill": "Hormones: types, examples and functions"
+},
+"Q157": {
+"id": "pyq-jm-2026-04-04-s1-q68",
+"year": "2026",
+"skill": "Reducing and non-reducing sugars: Tollens', Fehling's and Benedict's tests"
+},
+"Q158": {
+"id": "pyq-jm-2026-04-04-s2-q68",
+"year": "2026",
+"skill": "Reactions of glucose with HI, HCN, NH2OH, Br2 water, HNO3 and acetic anhydride"
+},
+"Q159": {
+"id": "pyq-jm-2026-04-05-s1-q69",
+"year": "2026",
+"skill": "Cyclic pyranose and furanose structures and mutarotation of glucose"
+},
+"Q160": {
+"id": "pyq-jm-2026-04-05-s2-q68",
+"year": "2026",
+"skill": "Levels of protein structure and the forces that stabilise them"
+},
+"Q161": {
+"id": "pyq-jm-2026-04-05-s2-q69",
+"year": "2026",
+"skill": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers"
+},
+"Q162": {
+"id": "pyq-jm-2026-04-06-s1-q69",
+"year": "2026",
+"skill": "Vitamin sources, chemical names and deficiency diseases"
+},
+"Q163": {
+"id": "pyq-jm-2026-04-08-s2-che-69",
+"year": "2026",
+"skill": "Classification of carbohydrates: aldoses, ketoses, sugars and polysaccharides"
+},
+"Q164": {
+"id": "pyq-jm-2026-04-08-s2-che-70",
+"year": "2026",
+"skill": "Reactions and colour tests of amino acids and proteins"
+}
+}

@@ -1,0 +1,2895 @@
+{
+ "chapter": "Probability",
+ "subject": "Mathematics",
+ "slug": "probability",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Draft lumped different ideas; 7 splits (three events, dice, selection vs board geometry, distribution vs derangement, AP/GP vs sorted position, Bayes hidden step vs unknown composition, variance build vs solve unknowns), 15 questions moved. Added P38 position-matters sequences (2019, 2020, 2026) and P39 exact-score tosses (2026). P35 (np, npq) out: binomial distribution dropped in 2024, none asked 2024-26; P40 Poisson out. Unsure: P34 (equated terms, last 2023), P36 waiting time and P37 geometrical kept; repeated trials still asked (2024, 2026): word them as tosses/draws, not B(n, p). Teacher check: Q118 key, P29b equal-prior assumption, P24 'at least two hits' has no Bhokal anchor. Bhokal binomial tags on P24 are mis-tags.",
+ "held_out_fit": "13/13 = 100% (Q184 and Q185 are a stretch: coin-sequence counting placed under the single-experiment type)",
+ "n_types": 47,
+ "n_questions_placed": 189,
+ "warnings": [],
+ "types": [
+  {
+   "id": "P01",
+   "name": "Classify events: mutually exclusive, independent or equally likely (check by definition)",
+   "deciding_idea": "List or compute P(A), P(B) and P(A∩B) and test each label by its definition: A∩B empty = mutually exclusive, P(A∩B) = P(A)P(B) = independent, P(A) = P(B) = equally likely.",
+   "trap": "Calling mutually exclusive events independent; calling three events independent when they are only pairwise independent (the triple product fails).",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Sample space and events",
+   "subtopic": "Types of events and algebra of events",
+   "variants": [
+    "events on two dice: which statement is true (count a compound event, check exclusive / independent) (medium)",
+    "three events on two dice: pairwise independent but not independent together (medium)",
+    "P(A'), P(A∩B), P((A∪B)') given: independent but not equally likely (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2005": 1,
+    "2016": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.629,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldo6jbm8",
+    "jee-hostserver001-kJkLQp3LNsJbLPI9",
+    "jee-hostserver001-IEceFTmzpblWyxmi"
+   ],
+   "bhokal_topic": "Conditional probability and independence",
+   "bhokal_subtopic": "Independent events: testing independence and its properties",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldo6jbm8",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldo6jbm8"
+   }
+  },
+  {
+   "id": "P02",
+   "name": "Valid probabilities: range of an unknown, statements on P = 0 and P = 1",
+   "deciding_idea": "Every probability lies in [0, 1] and the probabilities of mutually exclusive events add to at most 1 (exactly 1 if exhaustive): intersect all these conditions to get the allowed values of the unknown.",
+   "trap": "Checking only 0 ≤ P ≤ 1 for each event and forgetting the sum ≤ 1 condition; mixing up 'impossible event' with 'probability zero'.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Axioms and the addition theorem",
+   "subtopic": "Range of an unknown so that given probabilities are valid",
+   "variants": [
+    "three mutually exclusive events with probabilities linear in p: largest + smallest p (medium)",
+    "two statements: P(A) = 0 means A is empty, P(A) = 1 means A is the sample space (easy; official key disputed, teacher to check)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldyb4hyp",
+    "jee-hostserver001-1l6givpji"
+   ],
+   "bhokal_topic": "Axioms and the addition theorem",
+   "bhokal_subtopic": "Axioms of probability and assigning probabilities to outcomes",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6givpji",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldyb4hyp",
+    "medium": "jee-hostserver001-1l6givpji"
+   }
+  },
+  {
+   "id": "P03",
+   "name": "Addition theorem for two events",
+   "deciding_idea": "Use P(A or B)=P(A)+P(B)-P(A and B) with complements, neither and exactly-one forms.",
+   "trap": "Forgetting to subtract the overlap; using the 'at least one' formula when 'exactly one' (P(A)+P(B)−2P(A∩B)) is asked.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Axioms and the addition theorem",
+   "subtopic": "Addition theorem for two events: union, complement, neither, exactly one",
+   "variants": [
+    "P(A'∩B) from the union, the intersection and P(A') (easy)",
+    "class counts: student opted for neither activity (easy)",
+    "'exactly one' and 'A or B' given: find 'both' (easy)",
+    "worded events (A will not appear, both appear): only one appears (easy)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2002": 1,
+    "2008": 1,
+    "2019": 1,
+    "2020": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.135,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Inc63WUwWyWr1GZE",
+    "jee-hostserver001-5g0YZMGZ3okC9vsb",
+    "jee-hostserver001-dGx2Muc10197ojWmZcE9D",
+    "jee-hostserver001-QkHi8fNAnBXDglkK9K7k9k2k5hjz0pp",
+    "jee-hostserver001-lsamdflq"
+   ],
+   "bhokal_topic": "Axioms and the addition theorem",
+   "bhokal_subtopic": "Addition theorem for two events: union, complement, neither, exactly one",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsamdflq",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsamdflq"
+   }
+  },
+  {
+   "id": "P04a",
+   "name": "Three sets: inclusion-exclusion counts and Venn regions",
+   "deciding_idea": "Use n(A∪B∪C) = Σn(A) − Σn(A∩B) + n(A∩B∩C) (or fill the Venn regions) to get at least one / exactly one / all three.",
+   "trap": "Leaving out the triple-overlap term; reading 'at most' data as exact when a maximum is asked.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Axioms and the addition theorem",
+   "subtopic": "Three events: inclusion-exclusion and Venn regions",
+   "variants": [
+    "integer from 1..n is a multiple of at least one of three numbers (medium)",
+    "students in 3 subjects with 'at most' pair data: greatest number who passed all three (hard)",
+    "P(A), P(B), P(C) and some overlaps given, union between two bounds: interval for the unknown overlap (medium; JEE Main Sept 2020)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.28,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lsgb3d4o",
+    "jee-hostserver001-jaoe38c1lsfkotb7"
+   ],
+   "bhokal_topic": "Axioms and the addition theorem",
+   "bhokal_subtopic": "Three events: inclusion-exclusion and Venn regions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lsgb3d4o",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lsfkotb7",
+    "hard": "jee-hostserver001-1lsgb3d4o"
+   }
+  },
+  {
+   "id": "P04b",
+   "name": "Three events: 'exactly one of each pair' data gives P(at least one)",
+   "deciding_idea": "Write P(exactly one of A, B) = P(A) + P(B) − 2P(A∩B) for each pair, add the three equations to get ΣP(A) − ΣP(A∩B), then add P(A∩B∩C).",
+   "trap": "Using P(A) + P(B) − P(A∩B) (at least one) for 'exactly one'; forgetting to halve the sum of the three equations.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Axioms and the addition theorem",
+   "subtopic": "Three events: inclusion-exclusion and Venn regions",
+   "variants": [
+    "all three pair values equal, triple overlap given (medium)",
+    "pair values in terms of k with triple overlap k²: answer as a range (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2017": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.462,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-CvljnrLZQyp22oGR",
+    "jee-hostserver001-1krrr6wf1"
+   ],
+   "bhokal_topic": "Axioms and the addition theorem",
+   "bhokal_subtopic": "Three events: inclusion-exclusion and Venn regions",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krrr6wf1",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1krrr6wf1"
+   }
+  },
+  {
+   "id": "P05",
+   "name": "One simple experiment (n coin tosses, one die, children in a family): favourable over total by the complement",
+   "deciding_idea": "Count the equally likely outcomes (2^n, 6, ...) and get 'at least one' by removing the few unwanted outcomes from the total.",
+   "trap": "Counting favourable cases one by one instead of removing all-heads and all-tails; removing only one of the two extremes.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Classical probability",
+   "subtopic": "Coins, a single die and families with children: favourable over total",
+   "variants": [
+    "n tosses: at least one head and at least one tail (easy)",
+    "family of n children: at least one boy and one girl (easy)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2017": 1
+   },
+   "last": 2017,
+   "importance": 0.134,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-QRIX9P2KGdebyvwez5VFA"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Coins, a single die and families with children: favourable over total",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-QRIX9P2KGdebyvwez5VFA",
+   "anchor_level": "easy",
+   "anchor_year": "2017",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-QRIX9P2KGdebyvwez5VFA"
+   }
+  },
+  {
+   "id": "P06",
+   "name": "Two fair dice: 36 ordered pairs with a condition on the sum or product",
+   "deciding_idea": "Write the distribution of the sum N over the 36 ordered pairs and count the pairs for which the stated condition on N holds.",
+   "trap": "Treating (a, b) and (b, a) as one outcome; solving the condition on N wrongly (missing a value of N or keeping one that breaks the G.P. / inequality).",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Classical probability",
+   "subtopic": "Two dice: sum, product, difference and comparison of faces",
+   "variants": [
+    "sum N satisfies an inequality such as 2^N < N! (medium)",
+    "N−2, √(3N), N+2 in G.P. (medium)",
+    "plain sum / product / difference condition (easy)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.024,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldu4fpco",
+    "jee-hostserver001-1lgxt6jpu"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Two dice: sum, product, difference and comparison of faces",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldu4fpco",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldu4fpco"
+   }
+  },
+  {
+   "id": "P07a",
+   "name": "Non-standard or biased dice and unequal outcome weights",
+   "deciding_idea": "When faces are unusual, repeated or biased the outcomes are not equally likely: first fix each face's probability (weights add to 1), then add the probabilities of the favourable combinations.",
+   "trap": "Dividing favourable by total as if all faces were equally likely; forgetting that a repeated face counts twice.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Classical probability",
+   "subtopic": "Three or more dice and unusual dice: counting outcomes with a given sum",
+   "variants": [
+    "two fair dice with unusual numbers (1, 2, 3, 5, 7, 11): sum condition (medium)",
+    "dice with repeated faces: probability of a given sum (medium)",
+    "die biased by a rule (prime : composite : 1), then a mean over two throws (hard)",
+    "opposite faces 1/6 ± x: find x from a given two-dice probability (hard)",
+    "face n has probability 1/n, thrown thrice, given sum (hard)",
+    "sample points with weights n/36 (or weights in G.P.): count / add the events meeting a bound (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 2,
+    "2022": 3,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.884,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-sgzSQk4kJbYhlNtQ1e1kmjazetr",
+    "jee-hostserver001-1l59kq3cf",
+    "jee-hostserver001-m6srn26y",
+    "jee-hostserver001-1l56uaobr",
+    "pyq-jm-2022-07-27-s2-mat-17",
+    "jee-hostserver001-1ktend64o"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Three or more dice and unusual dice: counting outcomes with a given sum",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: two fair dice with unusual numbers (1, 2, 3, 5, 7, 11): sum condition (medium); dice with repeated faces: probability of a given sum (medium); die biased by a rule (prime : composite : 1), then a mean over two throws (hard); opposite faces 1/6 ± x: find x from a given two-dice probability (hard)",
+   "anchor": "jee-hostserver001-1l59kq3cf",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6srn26y",
+    "hard": "jee-hostserver001-1l59kq3cf"
+   }
+  },
+  {
+   "id": "P07b",
+   "name": "Three or more throws of a die: all different, increasing, largest / smallest, sign of product",
+   "deciding_idea": "Total is 6^n ordered outcomes; count the favourable ones by choosing which values appear (C(6,3) for strictly increasing, 6·5·4 for all different) or by cases on signs and zeros.",
+   "trap": "Counting one increasing triple 3! times; forgetting that a zero face kills a 'product positive' case.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Classical probability",
+   "subtopic": "Three or more dice and unusual dice: counting outcomes with a given sum",
+   "variants": [
+    "three dice show different numbers (easy)",
+    "each roll greater than the one before (medium)",
+    "largest / smallest number in n throws is k (medium)",
+    "die marked −2 to 3 thrown five times: product positive (hard, cases on the number of negatives)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2023": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.664,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldr7mspf",
+    "jee-hostserver001-1lh2ygb1d",
+    "jee-hostserver001-luxwcbol"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Three or more dice and unusual dice: counting outcomes with a given sum",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-luxwcbol",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lh2ygb1d",
+    "medium": "jee-hostserver001-luxwcbol",
+    "hard": "jee-hostserver001-1ldr7mspf"
+   }
+  },
+  {
+   "id": "P08a",
+   "name": "Drawing a group together: product of combinations",
+   "deciding_idea": "Total = C(N, r); favourable = product of C(group size, number taken from that group), added over the allowed cases (or 1 − complement for 'at least').",
+   "trap": "Ordered count on top with unordered count below; missing a case in 'at least' / 'more than'.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Classical probability",
+   "subtopic": "Drawing cards, balls and tickets together using combinations",
+   "variants": [
+    "balls of three colours: all of different colours (easy)",
+    "one particular item is among those chosen (easy)",
+    "cards from a pack: suits / face cards (easy)",
+    "committee with at least k of one kind, or more women than men (medium)",
+    "the probability is given: find the unknown group size n (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 1,
+   "years": {
+    "2003": 1,
+    "2010": 1,
+    "2017": 1,
+    "2018": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.336,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-gj3cfkAKO4sn1XEq",
+    "jee-hostserver001-8pKDwjndu91hVdqw",
+    "jee-hostserver001-hb12DaeYWQTsDI7quf0Na",
+    "jee-hostserver001-NAV5RgX2pFLPU0hYcWpBO",
+    "jee-hostserver001-m9ghxlpj"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Drawing cards, balls and tickets together using combinations",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9ghxlpj",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9ghxlpj"
+   }
+  },
+  {
+   "id": "P08b",
+   "name": "Choosing squares or vertices at random: count the geometric configurations",
+   "deciding_idea": "Total is C(n, 2) or C(n, 3); the favourable count comes from the figure itself (adjacent pairs of squares counted row by row and column by column, special triangles from the vertices).",
+   "trap": "Counting each adjacent pair twice or forgetting the vertical pairs; counting only one of the two equilateral triangles of a hexagon.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Classical probability",
+   "subtopic": "Drawing cards, balls and tickets together using combinations",
+   "variants": [
+    "three vertices of a regular hexagon form an equilateral triangle (easy)",
+    "two squares of a chessboard share a side (medium)",
+    "two squares of a 4×4 board have no side in common (medium; JEE Main Jan 2025, drawn)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "the plain board of squares (8×8 chessboard or 4×4 grid) when squares are chosen; nothing for polygon vertices"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.537,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ZjWD3HbNe8roavEsKs3rsa0w2w9jx6gohcx",
+    "pyq-jm-2021-09-01-s2-q77"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Drawing cards, balls and tickets together using combinations",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-09-01-s2-q77",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/probability/anchor_imgs/pyq-jm-2021-09-01-s2-q77-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-ZjWD3HbNe8roavEsKs3rsa0w2w9jx6gohcx",
+    "medium": "pyq-jm-2021-09-01-s2-q77"
+   }
+  },
+  {
+   "id": "P09a",
+   "name": "Each object independently picks a place (n^r outcomes)",
+   "deciding_idea": "Distinct objects each choose one of n places, so total = n^r; favourable = choose which objects / places, then count the rest.",
+   "trap": "Using combinations of identical objects for the total; for 'exactly two places used' forgetting to remove the one-place cases.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Classical probability",
+   "subtopic": "Distributing objects: birthdays, balls into boxes, letters into envelopes",
+   "variants": [
+    "three persons apply for three houses: all for the same house (easy)",
+    "r letters to n addresses: exactly two addresses used (medium)",
+    "9 distinct balls in 4 boxes: a named box gets exactly 3, answer as k(3/4)^9 (medium)",
+    "two of the boxes get exactly 2 and 3 balls (medium; JEE Main Jan 2020)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2005": 1,
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.977,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-4KumFwAAvt6eWfbO",
+    "jee-hostserver001-1krw0yts1",
+    "jee-hostserver001-lvb294g8"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Distributing objects: birthdays, balls into boxes, letters into envelopes",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lvb294g8",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lvb294g8"
+   }
+  },
+  {
+   "id": "P09b",
+   "name": "Matching problem: objects handed back at random (derangements)",
+   "deciding_idea": "Exactly k correct matches = C(n, k) × D(n−k) out of n!, where D(m) = m!(1 − 1/1! + 1/2! − ...); 'at least k' = 1 − (cases 0 to k−1).",
+   "trap": "Arranging the other n−k items freely ((n−k)!) instead of deranging them; forgetting D(1) = 0.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Classical probability",
+   "subtopic": "Distributing objects: birthdays, balls into boxes, letters into envelopes",
+   "variants": [
+    "n players pick up named T-shirts at random: at least 3 correct (hard)",
+    "4 or 5 letters into envelopes: none / exactly one in the right envelope (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldsuemqy"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Distributing objects: birthdays, balls into boxes, letters into envelopes",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldsuemqy",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ldsuemqy"
+   }
+  },
+  {
+   "id": "P10",
+   "name": "Random arrangement of letters or persons: position, together or order condition",
+   "deciding_idea": "Total = arrangements of all items (divide by repeats); favourable = fix the required position, tie the block, or use the symmetry of order.",
+   "trap": "Ignoring repeated letters in the total or the favourable count; not using the symmetry that k chosen letters are in one given order in 1/k! of the arrangements.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Classical probability",
+   "subtopic": "Random arrangements of letters, objects and persons in a row",
+   "variants": [
+    "a given letter at a given place in a word with repeated letters (easy)",
+    "vowels NOT in alphabetical order (easy, symmetry)",
+    "two particular persons sit together / apart in a row (easy)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krpzjgtr",
+    "jee-hostserver001-m6rib8zy"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Random arrangements of letters, objects and persons in a row",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6rib8zy",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6rib8zy"
+   }
+  },
+  {
+   "id": "P11",
+   "name": "Random number formed from digits: divisibility or digit condition",
+   "deciding_idea": "Count the numbers slot by slot (total and favourable), with the divisibility rule deciding the last digit(s) or the digit sum, and never let 0 lead.",
+   "trap": "Letting 0 take the leading place; using the wrong test (3 = digit sum, 4 = last two digits, 11 = alternating sum).",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Classical probability",
+   "subtopic": "Forming numbers from digits: divisibility and digit conditions",
+   "variants": [
+    "3-digit number with at least two odd digits (medium)",
+    "digits with repeats arranged: divisible by 2 (medium)",
+    "6-digit number from 0-6 without repetition divisible by 3: which digit is left out (medium)",
+    "4-digit numbers with exactly one 7: remainder 2 on division by 5 (hard)",
+    "6-digit numbers of digits 1 and 8 only: multiple of 21 (hard)",
+    "5-digit number made of exactly two different digits (hard; JEE Main Sept 2020)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 3,
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 1.802,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-BKJKsH0G7if3cZd50d1klt7nltg",
+    "jee-hostserver001-GJ1zE8RkCmDVd30zIh1kluxtvqr",
+    "jee-hostserver001-UBXmKU6xOGiAcbU8No1kmiyynw3",
+    "jee-hostserver001-1l56744uu",
+    "jee-hostserver001-1l58h8xsg"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Forming numbers from digits: divisibility and digit conditions",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l56744uu",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l56744uu",
+    "hard": "jee-hostserver001-1l58h8xsg"
+   }
+  },
+  {
+   "id": "P12",
+   "name": "One integer chosen from a range: count those with a divisibility, coprime or periodic property",
+   "deciding_idea": "Favourable = how many integers in the range have the property, counted by floor division, inclusion-exclusion over the prime factors, or the period of the pattern (mod 2, 3, 4).",
+   "trap": "Off-by-one at the ends of the range; subtracting the multiples of a product twice or not at all.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Classical probability",
+   "subtopic": "Choosing numbers or subsets at random from a set",
+   "variants": [
+    "2-digit n with 2^n − 2 a multiple of 3 (medium, parity pattern)",
+    "5-digit number: multiple of 7 but not of 5 (medium)",
+    "n ≤ 2022 with HCF(n, 2022) = 1 (medium, inclusion-exclusion)",
+    "i^k1 + i^k2 ≠ 0 for two random natural numbers (medium, residues mod 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.147,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ks0ai6ce",
+    "jee-hostserver001-1l6jc7ci7",
+    "jee-hostserver001-1l6p2wf0h",
+    "jee-hostserver001-m6w9nlhy"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Choosing numbers or subsets at random from a set",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6w9nlhy",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6w9nlhy"
+   }
+  },
+  {
+   "id": "P13",
+   "name": "Two numbers chosen from a set: condition on sum, difference or product",
+   "deciding_idea": "Fix the total first (C(n,2) unordered, n(n−1) ordered, n² with replacement), then count the favourable pairs by residue classes, by the gap, or through the complement.",
+   "trap": "Unordered total with ordered favourable pairs; ignoring 'with replacement' (equal pair allowed); counting 'product divisible by 3' directly instead of 1 − (neither divisible).",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Classical probability",
+   "subtopic": "Choosing numbers or subsets at random from a set",
+   "variants": [
+    "sum and |difference| both multiples of 4 (medium)",
+    "with replacement: |x − y| > k (medium)",
+    "product divisible by 3 (medium, complement)",
+    "first a then b without replacement: a − b ≥ 10 (hard, ordered count is the sum of an A.P.)",
+    "two positive integers with a fixed sum: product ≥ a fraction of the greatest product (hard, quadratic inequality)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2017": 1,
+    "2023": 1,
+    "2024": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 4.426,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-K13pUy0l2sZ1pymP",
+    "jee-hostserver001-1ldv1kqtg",
+    "jee-hostserver001-1lsgadxd6",
+    "pyq-jm-2024-04-08-s1-mat-10",
+    "pyq-jm-2026-01-22-s1-q01",
+    "pyq-jm-2026-01-23-s1-q24"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Choosing numbers or subsets at random from a set",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: sum and |difference| both multiples of 4 (medium); with replacement: |x − y| > k (medium); product divisible by 3 (medium, complement); first a then b without replacement: a − b ≥ 10 (hard, ordered count is the sum of an A.P.)",
+   "anchor": "pyq-jm-2026-01-22-s1-q01",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/probability/anchor_imgs/pyq-jm-2026-01-22-s1-q01.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s1-q01",
+    "hard": "pyq-jm-2026-01-23-s1-q24"
+   }
+  },
+  {
+   "id": "P14a",
+   "name": "Three chosen numbers are in A.P. or G.P.",
+   "deciding_idea": "Total = C(n, 3); an A.P. is fixed by its two ends (same parity) or its common difference, a G.P. by its first term and ratio (whole and fractional ratios).",
+   "trap": "Counting ordered triples against C(n, 3); for G.P. missing ratios such as 3/2 or 4/3; for A.P. forgetting the two ends must have the same parity.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Classical probability",
+   "subtopic": "Choosing numbers or subsets at random from a set",
+   "variants": [
+    "three of 11 consecutive numbers, or three of 31 dates, in A.P. (medium to hard)",
+    "three of 1..40 in increasing G.P., fractional ratios included (hard)",
+    "four numbers from 1..20 form an A.P. (medium; AIEEE 2010)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2gXd4NRSYBvLj2D1oajgy2xukfuvqwpi",
+    "pyq-jm-2025-04-02-s1-mat-25",
+    "pyq-jm-2026-04-04-s2-q21"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Choosing numbers or subsets at random from a set",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: three of 11 consecutive numbers, or three of 31 dates, in A.P. (medium to hard); three of 1..40 in increasing G.P., fractional ratios included (hard); four numbers from 1..20 form an A.P. (medium; AIEEE 2010)",
+   "anchor": "pyq-jm-2026-04-04-s2-q21",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/probability/anchor_imgs/pyq-jm-2026-04-04-s2-q21.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-2gXd4NRSYBvLj2D1oajgy2xukfuvqwpi",
+    "hard": "pyq-jm-2026-04-04-s2-q21"
+   }
+  },
+  {
+   "id": "P14b",
+   "name": "Sorted sample: a given value sits at a given position (smallest, largest, k-th)",
+   "deciding_idea": "If the k-th smallest chosen number must equal v, choose k−1 numbers below v and the rest above v (between two fixed positions choose from the gap).",
+   "trap": "Choosing the other numbers from the whole set instead of only below / between / above the fixed values.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Classical probability",
+   "subtopic": "Choosing numbers or subsets at random from a set",
+   "variants": [
+    "five numbers from 1..18 sorted: x2 = 7 and x4 = 11 (medium)",
+    "three numbers chosen: smallest is a and largest is b (easy to medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l57onrrd"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Choosing numbers or subsets at random from a set",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l57onrrd",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l57onrrd"
+   }
+  },
+  {
+   "id": "P15",
+   "name": "Randomly chosen subset(s) of a set",
+   "deciding_idea": "Each element is in or out, so one subset has 2^n choices (a pair of subsets 4^n); count the favourable ones element by element or through the small sum that is left out.",
+   "trap": "For a large required sum counting directly instead of counting the left-out sum; treating the two subsets as an unordered pair.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Classical probability",
+   "subtopic": "Choosing numbers or subsets at random from a set",
+   "variants": [
+    "subset of {1..20} with element sum 203: count subsets with left-out sum 7 (hard)",
+    "two subsets of a 5-element set with exactly two common elements (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.537,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-miWACwbOxOgzdWPOMnhck",
+    "jee-hostserver001-JvSQmAt1Odx2wCs08v1klrlyrob"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Choosing numbers or subsets at random from a set",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-JvSQmAt1Odx2wCs08v1klrlyrob",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-JvSQmAt1Odx2wCs08v1klrlyrob"
+   }
+  },
+  {
+   "id": "P16",
+   "name": "Quadratic with random coefficients: discriminant condition",
+   "deciding_idea": "Turn the root condition into a discriminant inequality (real: ≥ 0, equal: = 0, distinct: > 0, positive for all x: < 0) and count the coefficient pairs or triples that satisfy it.",
+   "trap": "Strict vs non-strict inequality (equal roots counted or not); missing an (a, c) pair when listing b² = 4ac or b² ≥ 4ac cases.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Classical probability",
+   "subtopic": "Algebraic conditions on randomly chosen coefficients, matrices and functions",
+   "variants": [
+    "two dice give α, β: x² + αx + β > 0 for all x (medium)",
+    "three dice, a 4-faced die or the set 1..8 give a, b, c: equal / real / distinct roots (medium)",
+    "integer a in an interval: quadratic in x positive for all x (medium)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2024": 3
+   },
+   "last": 2024,
+   "importance": 2.985,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krpzo9s2",
+    "jee-hostserver001-yV5PXKqTuDnpvTD1Mr1kls5afdp",
+    "jee-hostserver001-1l6dwn5ao",
+    "jee-hostserver001-luy9clq6",
+    "jee-hostserver001-lv7v4fz3",
+    "jee-hostserver001-lv9s209z"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Algebraic conditions on randomly chosen coefficients, matrices and functions",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 6,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: two dice give α, β: x² + αx + β > 0 for all x (medium); three dice, a 4-faced die or the set 1..8 give a, b, c: equal / real / distinct roots (medium); integer a in an interval: quadratic in x positive for all x (medium)",
+   "anchor": "jee-hostserver001-luy9clq6",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-luy9clq6"
+   }
+  },
+  {
+   "id": "P17",
+   "name": "Linear system with random coefficients: unique, no or infinitely many solutions",
+   "deciding_idea": "Unique solution ⇔ coefficient determinant ≠ 0; when it is 0 check consistency to separate 'no solution' from 'infinitely many', then count the dice outcomes.",
+   "trap": "Stopping at determinant = 0 without checking consistency; counting the pair (λ, μ) out of 6 instead of 36.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Classical probability",
+   "subtopic": "Algebraic conditions on randomly chosen coefficients, matrices and functions",
+   "variants": [
+    "one die value N in a 3×3 system: unique solution (medium)",
+    "two dice give λ and μ: probability of a unique solution and of no solution (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktd0dr87",
+    "jee-hostserver001-1ldyaqkkl"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Algebraic conditions on randomly chosen coefficients, matrices and functions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktd0dr87",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldyaqkkl",
+    "hard": "jee-hostserver001-1ktd0dr87"
+   }
+  },
+  {
+   "id": "P18",
+   "name": "Random 2×2 matrix: singular or invertible",
+   "deciding_idea": "Total = (number of allowed entries)^4; singular ⇔ ad = bc, so count the ordered (a, b, c, d) with ad = bc and subtract for invertible.",
+   "trap": "Counting patterns instead of ordered matrices (ad = bc has many ordered solutions); forgetting the cases with zero entries.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Classical probability",
+   "subtopic": "Algebraic conditions on randomly chosen coefficients, matrices and functions",
+   "variants": [
+    "entries 0 or 1: invertible (medium)",
+    "entries 0, 1, 2: invertible (medium)",
+    "entries from the first 10 primes: singular (hard)",
+    "four dice fill the matrix: all entries different and non-singular (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.249,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krtcgdaz",
+    "pyq-jm-2022-06-29-s1-mat-A01",
+    "pyq-jm-2023-04-11-s1-q17",
+    "pyq-jm-2025-01-24-s2-q17"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Algebraic conditions on randomly chosen coefficients, matrices and functions",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-01-24-s2-q17",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/probability/anchor_imgs/pyq-jm-2025-01-24-s2-q17.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-01-24-s2-q17",
+    "hard": "pyq-jm-2022-06-29-s1-mat-A01"
+   }
+  },
+  {
+   "id": "P19",
+   "name": "Random function or relation with a property",
+   "deciding_idea": "Total = number of all functions of the stated kind (n^m, n!, P(n, m)) or of all relations (2^(mn)); count those meeting the condition by listing the allowed value sets.",
+   "trap": "Wrong total (all functions vs one-one vs onto; onto from S to S is n!); for relations forgetting that the empty relation is symmetric and transitive.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Classical probability",
+   "subtopic": "Algebraic conditions on randomly chosen coefficients, matrices and functions",
+   "variants": [
+    "onto g from S to S with g(3) = 2g(1) (medium)",
+    "one-one f with a linear condition on its values (hard)",
+    "relation on a 2-element set both symmetric and transitive (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 1.147,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktk4uzqz",
+    "jee-hostserver001-1l54tbhne",
+    "jee-hostserver001-1l55iov0n"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Algebraic conditions on randomly chosen coefficients, matrices and functions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l54tbhne",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ktk4uzqz",
+    "hard": "jee-hostserver001-1l54tbhne"
+   }
+  },
+  {
+   "id": "P20",
+   "name": "Conditional probability by counting inside the given event (reduced sample space)",
+   "deciding_idea": "Restrict the sample space to the given condition and count favourable inside it: P(A|B)=n(A∩B)/n(B).",
+   "trap": "Dividing by the whole sample space; counting the 'given' set wrongly (for example 'at least two girls' among 16 outcomes).",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Conditional probability and independence",
+   "subtopic": "Conditional probability by reducing the sample space",
+   "variants": [
+    "two dice: a 4 appeared, given the sum is a multiple of 4 (medium)",
+    "two families: all girls given at least two girls (medium)",
+    "numbers chosen: both even given the sum is even; minimum given the maximum (medium)",
+    "ticket 00-49: digit sum 8 given digit product 0 (medium)",
+    "percent data (female / male qualifiers): chosen from the qualified (medium)",
+    "distribution table: P(a < X < b | X ≤ c) (easy-medium)",
+    "two balls one by one: first black given the second is black (medium)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 7,
+   "years": {
+    "2009": 1,
+    "2012": 1,
+    "2019": 2,
+    "2020": 1,
+    "2021": 1,
+    "2022": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.895,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-UnpNoXVqt1E3GNHO",
+    "jee-hostserver001-DAR08l7NWYHC4QVf",
+    "jee-hostserver001-0lS1ulEsuyoAXjx4Pr3rsa0w2w9jwxkwc5u",
+    "jee-hostserver001-8U4m3K6A2fQNMMmrULIuQ",
+    "jee-hostserver001-bsMRfGHLGyb32Fe3n2jgy2xukezlxh5x",
+    "jee-hostserver001-1l6m5ors7",
+    "jee2025-jee_main_2025_2201_s1_q14",
+    "pyq-jm-2021-08-27-s2-q88",
+    "jee-hostserver001-1l5babc18"
+   ],
+   "bhokal_topic": "Conditional probability and independence",
+   "bhokal_subtopic": "Conditional probability by reducing the sample space",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 1,
+    "medium": 6,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 7)",
+   "anchor": "jee2025-jee_main_2025_2201_s1_q14",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/probability/anchor_imgs/jee2025-jee_main_2025_2201_s1_q14.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l5babc18",
+    "medium": "jee2025-jee_main_2025_2201_s1_q14"
+   }
+  },
+  {
+   "id": "P21",
+   "name": "Conditional probability from given P(A), P(B), P(A∩B) (set identities)",
+   "deciding_idea": "P(A|B) = P(A∩B)/P(B): first simplify the compound events with set identities and the addition theorem, then divide.",
+   "trap": "Swapping P(A|B) and P(B|A); expanding the compound event wrongly (A ∩ (A'∪B') is A ∩ B').",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Conditional probability and independence",
+   "subtopic": "Conditional probability from given probabilities of events",
+   "variants": [
+    "A ⊂ B: which inequality on P(A|B) is always true (easy)",
+    "P(A | A'∪B') or P(B | A∪B') from P(A), P(B), P(A∩B) (medium)",
+    "P(A|B), P(B|A) and P(A∩B) given (or as roots of a quadratic): find union / complements, check statements (medium)",
+    "pairwise independent events with P(A∩B∩C) = 0: P(A'∩B' | C) as an expression (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 10,
+   "n_2019_26": 7,
+   "years": {
+    "2011": 1,
+    "2016": 1,
+    "2018": 1,
+    "2019": 1,
+    "2020": 1,
+    "2022": 3,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 4.011,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-29tfdggsNkdMWL3J",
+    "jee-hostserver001-PTFEW83CW5cQQ7CvoX4Zl",
+    "jee-hostserver001-pKPACm03fi1d3b1OacMOk",
+    "jee-hostserver001-zrFBvUWrqtdjgdeYy5zha",
+    "jee-hostserver001-1YfQyWb3UUUTNEknDmjgy2xukezeh1np",
+    "jee-hostserver001-1l5aie7xz",
+    "jee-hostserver001-1l6f12wqy",
+    "jee-hostserver001-1l6no0j1z",
+    "jee-hostserver001-m9dmnfmy",
+    "jee2025-jee_main_2025_2201_s2_q15"
+   ],
+   "bhokal_topic": "Conditional probability and independence",
+   "bhokal_subtopic": "Conditional probability from given probabilities of events",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 1,
+    "medium": 5,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 7)",
+   "anchor": "jee-hostserver001-m9dmnfmy",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-zrFBvUWrqtdjgdeYy5zha",
+    "medium": "jee-hostserver001-m9dmnfmy",
+    "hard": "jee-hostserver001-1YfQyWb3UUUTNEknDmjgy2xukezeh1np"
+   }
+  },
+  {
+   "id": "P22",
+   "name": "Independent events given: the product rule gives equations",
+   "deciding_idea": "For independent events P(A∩B) = P(A)P(B) and their complements are independent too: turn the 'both', 'neither', 'only one' data into product equations and solve.",
+   "trap": "Using the add-up rule of mutually exclusive events; forgetting P(neither) = (1−a)(1−b); keeping the wrong root.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Conditional probability and independence",
+   "subtopic": "Independent events: testing independence and its properties",
+   "variants": [
+    "P(both) and P(neither) given: find P(E)/P(F) (medium)",
+    "P(A) = p, P(B) = 2p, P(exactly one) given: largest p (medium)",
+    "P(A), P(B) given: which conditional statement is true (medium)",
+    "three independent events with 'only one occurs' probabilities α, β, γ and relations between them: ratio of two probabilities (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2017": 1,
+    "2020": 1,
+    "2021": 3
+   },
+   "last": 2021,
+   "importance": 1.379,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-GzgdjCK46V8fjwqTu9deK",
+    "jee-hostserver001-wcFmUM2A9VVSs7CPqj7k9k2k5gz74fk",
+    "jee-hostserver001-1ktbbtchx",
+    "jee-hostserver001-Hlrmx8ls5tFwjNNkM61klrk41dk",
+    "pyq-jm-2021-03-17-s1-q88"
+   ],
+   "bhokal_topic": "Conditional probability and independence",
+   "bhokal_subtopic": "Independent events: testing independence and its properties",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktbbtchx",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ktbbtchx",
+    "hard": "jee-hostserver001-Hlrmx8ls5tFwjNNkM61klrk41dk"
+   }
+  },
+  {
+   "id": "P23",
+   "name": "Independent attempts: at least one succeeds / exactly which ones succeed",
+   "deciding_idea": "Multiply independent probabilities; at least one = 1 minus all fail; series/parallel units.",
+   "trap": "Adding the probabilities instead of 1 − product of the failures; for 'contradict each other' taking only one of the two cases.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Conditional probability and independence",
+   "subtopic": "Independent attempts: at least one success and system reliability",
+   "variants": [
+    "problem solved by at least one of three students (easy)",
+    "target hit by at least one of four persons (easy)",
+    "A and B contradict each other (easy)",
+    "hit by P or Q but not by R (medium)",
+    "each missile must escape interception and then hit; three fired (easy)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 2,
+   "years": {
+    "2002": 1,
+    "2004": 1,
+    "2017": 1,
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.684,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-q6vgte5MQsjwFa1v",
+    "jee-hostserver001-9sHWR6rtY5FcXa4Y",
+    "jee-hostserver001-yaHW5wRBHJjSQGuLekwWw",
+    "jee-hostserver001-FtUibW67JlXKrCLOmU18hoxe66ijvwpbb2e",
+    "jee-hostserver001-aXHQRXYYpHINc0geBR1kls3ppy8"
+   ],
+   "bhokal_topic": "Conditional probability and independence",
+   "bhokal_subtopic": "Independent attempts: at least one success and system reliability",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-aXHQRXYYpHINc0geBR1kls3ppy8",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-aXHQRXYYpHINc0geBR1kls3ppy8"
+   }
+  },
+  {
+   "id": "P24",
+   "name": "Least number of trials (or range of p) for 'at least one success' to reach a target",
+   "deciding_idea": "P(at least one success) = 1 − q^n: set it against the target and solve the inequality for the smallest whole n (or for p).",
+   "trap": "Rounding n the wrong way; mixing 'more than' with 'at least' when q^n equals the bound; for 'at least two hits' forgetting to remove the one-hit term as well.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Conditional probability and independence",
+   "subtopic": "Independent attempts: at least one success and system reliability",
+   "variants": [
+    "fair coin: at least one head with probability ≥ 90% or > 99% (easy)",
+    "hit chance 1/10: least shots for probability > 1/4 (medium)",
+    "5 trials, P(at least one failure) ≥ 31/32: interval for p (medium; AIEEE 2011)",
+    "at least TWO hits needed with 99% chance: least number of bombs (hard; JEE Main Sept 2020, no Bhokal anchor)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 2,
+    "2020": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 1.009,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-9n3LPHYPclxu3TKzKw3rsa0w2w9jx22oarv",
+    "jee-hostserver001-m2nwnLqVyIMJTL11MZrgl",
+    "jee-hostserver001-TlVWYzrt0ahn22L9h7jgy2xukf901fr4",
+    "jee-hostserver001-1krzrj7ab"
+   ],
+   "bhokal_topic": "Binomial and repeated trials",
+   "bhokal_subtopic": "Mean, variance and parameters of a binomial distribution",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-TlVWYzrt0ahn22L9h7jgy2xukf901fr4",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krzrj7ab",
+    "medium": "jee-hostserver001-TlVWYzrt0ahn22L9h7jgy2xukf901fr4"
+   }
+  },
+  {
+   "id": "P25",
+   "name": "Successive draws: multiplication theorem with / without replacement",
+   "deciding_idea": "P(first then second) = P(first) × P(second | first): without replacement the bag changes after each draw, with replacement it does not.",
+   "trap": "Keeping the same denominators when the draw is without replacement; multiplying by an order factor when the order is already fixed.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Conditional probability and independence",
+   "subtopic": "Multiplication theorem: successive draws with and without replacement",
+   "variants": [
+    "two marbles in succession with replacement: first red, second white (easy)",
+    "two successive draws of 4 balls without replacement: all white, then all black (medium)",
+    "string of 0s and 1s with different chances at odd and even places: a given pattern (medium; JEE Main Mar 2021)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.28,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lscn159w",
+    "jee-hostserver001-jaoe38c1lse58eei"
+   ],
+   "bhokal_topic": "Conditional probability and independence",
+   "bhokal_subtopic": "Multiplication theorem: successive draws with and without replacement",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lscn159w",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lse58eei",
+    "medium": "jee-hostserver001-jaoe38c1lscn159w"
+   }
+  },
+  {
+   "id": "P26",
+   "name": "Turn-taking games and 'first success on an even / odd throw': infinite G.P.",
+   "deciding_idea": "The wanted event can happen on turn 1, 3, 5, ... so its probability is an infinite G.P. a/(1−r), with r = probability that one full round passes with no result.",
+   "trap": "Taking r as one player's failure instead of the product of both failures; starting the series with the wrong player's term.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Conditional probability and independence",
+   "subtopic": "Turn-taking games and infinite series of independent trials",
+   "variants": [
+    "A and B throw two dice in turn: A needs a total of 6 before B gets 7 (hard)",
+    "X has a biased coin, Y a fair coin, equal chances of winning: find p (hard)",
+    "die thrown until a 2 appears: it appears on an even-numbered throw (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2018": 1,
+    "2020": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.07,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-QpF3mzdVaPsLYadpaz830",
+    "jee-hostserver001-WIVZ5wahzNzL3rDRF2jgy2xukfajvp4w",
+    "jee-hostserver001-jaoe38c1lseygjua"
+   ],
+   "bhokal_topic": "Conditional probability and independence",
+   "bhokal_subtopic": "Turn-taking games and infinite series of independent trials",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lseygjua",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-jaoe38c1lseygjua"
+   }
+  },
+  {
+   "id": "P27",
+   "name": "Total probability: add over every first-stage result",
+   "deciding_idea": "Split on every possible first-stage result B_i and add P(B_i) × P(E | B_i).",
+   "trap": "Leaving out the first-stage weights or one branch; not updating the second bag's count after a transfer.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Total probability and Bayes' theorem",
+   "subtopic": "Total probability: bags, urns, machines and transition tables",
+   "variants": [
+    "captain A or B is chosen, then the team wins (easy)",
+    "ball moved from one bag to another, then a draw (medium)",
+    "drawn ball returned with extra balls of the same / other colour, then a second draw (medium)",
+    "a die or coin decides how many balls are drawn or which experiment is done (medium)",
+    "the probability is given: find the unknown number of balls or coins (medium)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 7,
+   "years": {
+    "2018": 1,
+    "2019": 2,
+    "2023": 1,
+    "2025": 1,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 5.849,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-NlmoqFBur2q2cMiy",
+    "jee-hostserver001-YsZBablbi4cftZyZiVjNo",
+    "jee-hostserver001-bvonEScgOPynV9McufeFA",
+    "jee-hostserver001-lgnxp7gc",
+    "jee2025-jee_main_2025_2901_s2_q11",
+    "pyq-jm-2026-01-23-s2-q09",
+    "pyq-jm-2026-04-05-s2-q08",
+    "pyq-jm-2026-04-06-s1-q10"
+   ],
+   "bhokal_topic": "Total probability and Bayes' theorem",
+   "bhokal_subtopic": "Total probability: bags, urns, machines and transition tables",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 1,
+    "medium": 6,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-04-05-s2-q08",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/probability/anchor_imgs/pyq-jm-2026-04-05-s2-q08.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-05-s2-q08",
+    "medium": "pyq-jm-2026-01-23-s2-q09"
+   }
+  },
+  {
+   "id": "P28",
+   "name": "Bayes' theorem: which source, given the result",
+   "deciding_idea": "P(source | result) = P(source) × P(result | source) ÷ the sum of the same product over all sources.",
+   "trap": "Answering with P(result | source) or with the total probability; forgetting unequal priors (20% / 30% / 50%).",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Total probability and Bayes' theorem",
+   "subtopic": "Bayes' theorem: finding the cause from the observed outcome",
+   "variants": [
+    "two or three bags, one ball drawn: which bag (easy)",
+    "machines or plants with output shares and defect rates (easy)",
+    "likelihood found by counting: two balls drawn, a non-prime card, letters 'AN' visible on an envelope (medium)",
+    "one double-headed coin among fair coins (medium)",
+    "'27 times more likely' ratio data, groups with disease rates (medium)",
+    "posterior given: find the unknown number of balls n (hard)",
+    "two-unit instrument has failed: probability that only the first unit failed (hard)",
+    "a witness who speaks the truth 3 times in 4 reports the result (medium, NCERT standard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 15,
+   "n_2019_26": 14,
+   "years": {
+    "2018": 1,
+    "2020": 1,
+    "2021": 2,
+    "2022": 1,
+    "2023": 2,
+    "2024": 4,
+    "2025": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 9.329,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ys2abeQH99za49tLBzsHL",
+    "jee-hostserver001-ddcEu6sJsoUFV2yTjBjgy2xukewmw2ol",
+    "jee-hostserver001-1ktit2n77",
+    "jee-hostserver001-RTeG7N1NMdtZ3ITnFI1klt88cer",
+    "jee-hostserver001-1l5c0v06l",
+    "jee-hostserver001-1ldu5z45j",
+    "jee-hostserver001-1lgzyazug",
+    "jee-hostserver001-1lsg4n319",
+    "jee-hostserver001-lv0vxct6",
+    "jee-hostserver001-lv3ve61j",
+    "jee-hostserver001-lvc586ak",
+    "jee-hostserver001-m6ri1a07",
+    "jee-hostserver001-m9dp2a0d",
+    "jee-hostserver001-m9e5j22y",
+    "pyq-jm-2026-04-05-s1-q07"
+   ],
+   "bhokal_topic": "Total probability and Bayes' theorem",
+   "bhokal_subtopic": "Bayes' theorem: finding the cause from the observed outcome",
+   "topic_source": "model",
+   "n_real_19_26": 14,
+   "real_levels": {
+    "easy": 6,
+    "medium": 6,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 14 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-04-05-s1-q07",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/probability/anchor_imgs/pyq-jm-2026-04-05-s1-q07.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6ri1a07",
+    "medium": "pyq-jm-2026-04-05-s1-q07",
+    "hard": "jee-hostserver001-1l5c0v06l"
+   }
+  },
+  {
+   "id": "P29a",
+   "name": "Bayes for a hidden first step: lost card or transferred ball",
+   "deciding_idea": "The unseen first step (which card was lost, which ball was moved) is the cause: take each possibility with its prior, find the chance of what was then observed, and apply Bayes.",
+   "trap": "Using the full-pack chance (13/52) for the later draws as if nothing was lost; answering with the total probability instead of the posterior.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Total probability and Bayes' theorem",
+   "subtopic": "Bayes' theorem: finding the cause from the observed outcome",
+   "variants": [
+    "ball moved from bag I to bag II, drawn ball is black: the moved ball was red (medium)",
+    "one card lost, two drawn cards are spades: lost card is not a spade (hard)",
+    "lost card, n drawn cards are spades, posterior given: find n (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lNV17llKqZw6mSaHaj1kmhz6wk9",
+    "jee-hostserver001-m9fnuszk",
+    "jee-hostserver001-1l6rev2p3"
+   ],
+   "bhokal_topic": "Total probability and Bayes' theorem",
+   "bhokal_subtopic": "Bayes' theorem: finding the cause from the observed outcome",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9fnuszk",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6rev2p3",
+    "hard": "jee-hostserver001-m9fnuszk"
+   }
+  },
+  {
+   "id": "P29b",
+   "name": "Bayes with unknown composition: every possible count equally likely",
+   "deciding_idea": "When the bag's make-up is not told, take each possible number of black balls as equally likely, weight each by the chance of the observed draw, and apply Bayes.",
+   "trap": "Leaving out a composition that is still possible or keeping an impossible one; dropping the C(k, r) weight of each composition.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Total probability and Bayes' theorem",
+   "subtopic": "Bayes' theorem: finding the cause from the observed outcome",
+   "variants": [
+    "6 balls, two drawn are both black: bag has at least 5 black (hard)",
+    "10 balls with k red, three drawn are all black: exactly 1 red (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.762,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldprftih",
+    "pyq-jm-2026-01-28-s1-q06"
+   ],
+   "bhokal_topic": "Total probability and Bayes' theorem",
+   "bhokal_subtopic": "Bayes' theorem: finding the cause from the observed outcome",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s1-q06",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/probability/anchor_imgs/pyq-jm-2026-01-28-s1-q06.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-28-s1-q06"
+   }
+  },
+  {
+   "id": "P30",
+   "name": "Probability distribution with a constant: all probabilities add to 1",
+   "deciding_idea": "Σp = 1 fixes the constant k (reject the negative root; for an infinite list sum the series), then add the asked probabilities.",
+   "trap": "Keeping the negative root of the quadratic in k; summing the arithmetico-geometric series wrongly; misreading strict and non-strict bounds such as 3 < X ≤ 6.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Random variables and distributions",
+   "subtopic": "Building and checking a probability distribution table",
+   "variants": [
+    "table with k and k² entries: P(X > 2) or P(3 < X ≤ 6) (medium)",
+    "P(X = x) = k(x+1)3^(−x), x = 0, 1, 2, ...: P(X ≥ 2) (medium, A.G.P. sum)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2023": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.024,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-F1meBFGPVyGyNy1nKL7k9k2k5kh288t",
+    "jee-hostserver001-1lgyl9ba2",
+    "jee-hostserver001-m9gxgeou",
+    "pyq-jm-2026-01-22-s1-q02"
+   ],
+   "bhokal_topic": "Random variables and distributions",
+   "bhokal_subtopic": "Building and checking a probability distribution table",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s1-q02",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/probability/anchor_imgs/pyq-jm-2026-01-22-s1-q02.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s1-q02"
+   }
+  },
+  {
+   "id": "P31",
+   "name": "Mean of a random variable built from an experiment",
+   "deciding_idea": "List every value of X with its probability from the experiment, then E(X) = Σ x·p.",
+   "trap": "Missing a value of X or using probabilities that do not add to 1; in 'stop at a head or after 3 tosses' forgetting that the last count covers two outcomes.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Random variables and distributions",
+   "subtopic": "Mean (expectation) of a discrete random variable",
+   "variants": [
+    "biased coin tossed until a head or three tails: mean number of tosses (medium)",
+    "blue and yellow balls in a draw of three: combination of the two means (medium)",
+    "P(X = j) = 1/3^j, infinite list: mean and P(X is positive and even) (medium)",
+    "X = k for a run of k heads in 5 tosses, otherwise −1: expected value (hard)",
+    "money game with dice: expected gain or loss, also with a 'stop after 3 throws' rule (medium; JEE Main 2019)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.742,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-FxEzwiF0BbebQgJ2yf7k9k2k5e2z1s8",
+    "jee-hostserver001-1krzncxyp",
+    "jee-hostserver001-1lgpxw3jh",
+    "jee-hostserver001-lv5gs180"
+   ],
+   "bhokal_topic": "Random variables and distributions",
+   "bhokal_subtopic": "Mean (expectation) of a discrete random variable",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv5gs180",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv5gs180",
+    "hard": "jee-hostserver001-FxEzwiF0BbebQgJ2yf7k9k2k5e2z1s8"
+   }
+  },
+  {
+   "id": "P32a",
+   "name": "Variance of a random variable built from an experiment (defectives in a sample)",
+   "deciding_idea": "Build the table of X (number of defectives = C(d, x)·C(g, n−x)/C(N, n), or by listing outcomes), then Var(X) = Σx²p − (Σxp)².",
+   "trap": "Giving Σx²p as the variance (not subtracting the square of the mean); using with-replacement probabilities for a sample drawn without replacement.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Random variables and distributions",
+   "subtopic": "Variance and standard deviation of a random variable",
+   "variants": [
+    "2 drawn from 10 with 3 defective: variance (medium)",
+    "3 drawn from 4 white + 6 black: 100σ² (medium)",
+    "sample of 5 from 10 or 12 items with 3 defective: four values of X (medium to hard)",
+    "variance of α − β for two dice (medium)",
+    "number of times a tail follows a head in 3 tosses: mean + variance (medium)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 9,
+   "years": {
+    "2022": 1,
+    "2023": 1,
+    "2024": 3,
+    "2025": 4
+   },
+   "last": 2025,
+   "importance": 6.842,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6npi0xr",
+    "jee-hostserver001-1lgre62ht",
+    "jee-hostserver001-jaoe38c1lse553je",
+    "jee-hostserver001-lv7v3quo",
+    "jee-hostserver001-lvb2954k",
+    "jee-hostserver001-m6w9o4pz",
+    "jee-hostserver001-m9ghxlr4",
+    "jee2025-jee_main_2025_2201_s1_q06",
+    "jee2025-jee_main_2025_2801_s1_q08"
+   ],
+   "bhokal_topic": "Random variables and distributions",
+   "bhokal_subtopic": "Variance and standard deviation of a random variable",
+   "topic_source": "model",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 0,
+    "medium": 8,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 7)",
+   "anchor": "jee-hostserver001-m6w9o4pz",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6w9o4pz",
+    "hard": "jee-hostserver001-lvb2954k"
+   }
+  },
+  {
+   "id": "P32b",
+   "name": "Distribution table with unknown entries: solve them from Σp = 1 and the given mean / variance relation",
+   "deciding_idea": "Two unknowns need two equations: Σp = 1 and the given moment condition (mean, E(X²) = 2E(X), σ² + μ² = 2, σ − μ = ...); solve, then compute the asked variance or ratio.",
+   "trap": "Not seeing that σ² + μ² is simply E(X²); keeping a root that makes a probability negative.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Random variables and distributions",
+   "subtopic": "Variance and standard deviation of a random variable",
+   "variants": [
+    "mean given, entries a and b unknown: find the variance (medium)",
+    "E(X²) = 2E(X) with probabilities in terms of p (medium)",
+    "unknown value α in the X row with σ − μ given (hard)",
+    "σ² + μ² = 2 with entries in a and b: find a/b (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 1,
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.858,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-09-01-s2-q88",
+    "jee-hostserver001-lv2ergyt",
+    "pyq-jm-2024-04-05-s2-mat-21",
+    "pyq-jm-2026-01-21-s2-q16",
+    "jee-hostserver001-m9dw6pfo"
+   ],
+   "bhokal_topic": "Random variables and distributions",
+   "bhokal_subtopic": "Variance and standard deviation of a random variable",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9dw6pfo",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9dw6pfo",
+    "hard": "pyq-jm-2026-01-21-s2-q16"
+   }
+  },
+  {
+   "id": "P33",
+   "name": "Repeated independent trials: exactly / at least r successes in n",
+   "deciding_idea": "P(exactly r successes in n independent trials) = C(n, r) p^r q^(n−r); translate the condition into the allowed values of r and add.",
+   "trap": "Dropping C(n, r) (taking one order only); wrong p for a biased coin (2 : 1 means 2/3); adding the wrong tail for 'at least'.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Binomial and repeated trials",
+   "subtopic": "Binomial probability P(X = r) in Bernoulli trials",
+   "variants": [
+    "biased coin tossed 3 times: two tails and one head (easy)",
+    "8 draws with replacement: at least 7 defective (medium)",
+    "10 matches, |wins − losses| ≤ 2: which r are allowed (medium)",
+    "8 true-false guesses: smallest n with P(at least n correct) < 1/2 (medium)",
+    "two groups of questions with different p: exactly 8 of 10 correct (hard)",
+    "A and B each toss three coins: same number of heads (medium; JEE Main Aug 2021)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.267,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-27-s2-mat-15",
+    "pyq-jm-2022-06-24-s2-mat-28",
+    "jee-hostserver001-jaoe38c1lsd3atnw",
+    "jee-hostserver001-lv2er9nl",
+    "pyq-jm-2026-01-24-s1-q15"
+   ],
+   "bhokal_topic": "Binomial and repeated trials",
+   "bhokal_subtopic": "Binomial probability P(X = r) in Bernoulli trials",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: biased coin tossed 3 times: two tails and one head (easy); 8 draws with replacement: at least 7 defective (medium); 10 matches, |wins − losses| ≤ 2: which r are allowed (medium); 8 true-false guesses: smallest n with P(at least n correct) < 1/2 (medium)",
+   "anchor": "pyq-jm-2026-01-24-s1-q15",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/probability/anchor_imgs/pyq-jm-2026-01-24-s1-q15.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsd3atnw",
+    "medium": "pyq-jm-2026-01-24-s1-q15",
+    "hard": "pyq-jm-2022-06-24-s2-mat-28"
+   }
+  },
+  {
+   "id": "P34",
+   "name": "Two repeated-trial probabilities equated or in a ratio: find n or p first",
+   "deciding_idea": "Write both terms as C(n, r) p^r q^(n−r), divide so the powers cancel, get n or p, then compute what is asked.",
+   "trap": "Cancelling the C(n, r) factors as if they were equal; forgetting q = 1 − p after finding p/q.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Binomial and repeated trials",
+   "subtopic": "Comparing binomial probabilities: terms in A.P., most likely number of successes",
+   "variants": [
+    "fair coin: P(7 heads) = P(9 heads) gives n; find P(2 heads) (medium)",
+    "biased coin, 5 tosses: P(4 heads) = P(5 heads); find P(at most 2 heads) (medium)",
+    "P(exactly 1) and P(exactly 2) given for 5 trials: find P(exactly 3) (medium)",
+    "3P(X = 0) = P(X = 1) with n = 33: value of a ratio of terms (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 2,
+    "2022": 3
+   },
+   "last": 2022,
+   "importance": 1.884,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-26-s1-mat-17",
+    "pyq-jm-2022-06-24-s1-mat-17",
+    "pyq-jm-2022-06-26-s1-mat-17",
+    "pyq-jm-2022-06-27-s1-mat-17",
+    "pyq-jm-2021-03-18-s2-q65"
+   ],
+   "bhokal_topic": "Binomial and repeated trials",
+   "bhokal_subtopic": "Comparing binomial probabilities: terms in A.P., most likely number of successes",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-26-s1-mat-17",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/probability/anchor_imgs/pyq-jm-2022-06-26-s1-mat-17.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-26-s1-mat-17",
+    "hard": "pyq-jm-2022-06-24-s1-mat-17"
+   }
+  },
+  {
+   "id": "P35",
+   "name": "Binomial mean and variance",
+   "deciding_idea": "Use np and npq to find n, p, then compute P or a given expression.",
+   "trap": "Forgetting q=1-p when solving.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Binomial and repeated trials",
+   "subtopic": "Mean, variance and parameters of a binomial distribution",
+   "variants": [
+    "sum and product of mean and variance (hard)",
+    "mean 4, variance 4/3",
+    "mean alpha, variance alpha/3 (hard)"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2022": 4,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 2.15,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Mean np and variance npq of a binomial distribution: 'Bernoulli trials and binomial distribution' was removed from the NTA JEE Main syllabus from 2024; none asked in 2024-26 (last Jan 2023).",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-07-25-s1-mat-16",
+    "pyq-jm-2022-07-26-s1-mat-16",
+    "pyq-jm-2022-07-26-s2-mat-18",
+    "pyq-jm-2022-07-27-s2-mat-16",
+    "pyq-jm-2023-04-13-s2-q19"
+   ],
+   "bhokal_topic": "Binomial and repeated trials",
+   "bhokal_subtopic": "Mean, variance and parameters of a binomial distribution",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "P36",
+   "name": "Trials until the first success (waiting time)",
+   "deciding_idea": "First success on trial k has probability q^(k−1) p and P(X > k) = q^k; 'given X > m' simply restarts the count; mean number of trials = 1/p.",
+   "trap": "Using q^k p (off by one); working out P(X ≥ 5 | X > 2) the long way and not seeing it equals P(X ≥ 3) = q².",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Binomial and repeated trials",
+   "subtopic": "Geometric distribution: trials until the first success",
+   "variants": [
+    "die until a six: P(X ≥ 5 | X > 2) (medium)",
+    "a = P(X = 3), b = P(X ≥ 3), c = P(X ≥ 6 | X > 3): (b + c)/a (medium)",
+    "n-faced die, mean number of throws given: find n (easy)",
+    "number of tosses N until a head decides a quadratic's roots: P(no real root) (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2023": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.992,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktd01kjf",
+    "jee-hostserver001-1lgrgkm6x",
+    "jee-hostserver001-1lgsw8nze",
+    "jee-hostserver001-lsblkyym"
+   ],
+   "bhokal_topic": "Binomial and repeated trials",
+   "bhokal_subtopic": "Geometric distribution: trials until the first success",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgrgkm6x",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgrgkm6x",
+    "medium": "jee-hostserver001-lsblkyym"
+   }
+  },
+  {
+   "id": "P37",
+   "name": "Geometrical probability: favourable length or area over total",
+   "deciding_idea": "For a point or real numbers chosen at random, probability = length or area of the favourable region ÷ that of the whole region; for two numbers use the square and the band |x − y| ≤ a.",
+   "trap": "Wrong corner points of the region; taking the band |x − y| ≤ a as area 2aL instead of L² − (L − a)².",
+   "level": "2-3",
+   "shape": "graph",
+   "topic": "Geometrical probability",
+   "subtopic": "Geometrical probability with lengths, areas and random points",
+   "variants": [
+    "point in a triangle bounded by given lines: P(y < 1) as an area ratio (medium)",
+    "two real numbers in [0, 60] differ by at most a, probability given: find a (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l56rh8nv",
+    "jee-hostserver001-ldoatpci"
+   ],
+   "bhokal_topic": "Geometrical probability",
+   "bhokal_subtopic": "Geometrical probability with lengths, areas and random points",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ldoatpci",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-ldoatpci"
+   }
+  },
+  {
+   "id": "P38",
+   "name": "Toss or draw sequences where position matters: ends exactly on the n-th trial, runs, overlapping blocks",
+   "deciding_idea": "Fix what the deciding trials must show (the last one or two, or the tosses shared by both blocks) and count the allowed patterns of the remaining trials.",
+   "trap": "Using a plain 'r successes in n' count that ignores where they fall; letting the stopping pattern occur earlier; not splitting on the shared tosses.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Conditional probability and independence",
+   "subtopic": "Multiplication theorem: successive draws with and without replacement",
+   "variants": [
+    "die rolled until two fours in a row: experiment ends on the 5th throw (hard)",
+    "cards with replacement: the second A comes before the third B (hard)",
+    "8 tosses: exactly 4 heads in the first six and exactly 3 heads in the last five (hard, cases on the shared tosses)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.722,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2019 (Q034), 2020 (Q047), 2026 held-out (Q185)",
+   "question_ids": [
+    "pyq-jm-2026-04-04-s1-q21",
+    "jee-hostserver001-e5HmDrCrJDgX09wpKD5Po",
+    "jee-hostserver001-lNy86hckKMSF39JnDJ7k9k2k5ip6e44"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Coins, a single die and families with children: favourable over total",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s1-q21",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/probability/anchor_imgs/pyq-jm-2026-04-04-s1-q21.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-04-s1-q21"
+   }
+  },
+  {
+   "id": "P39",
+   "name": "Reaching an exact total score with repeated tosses (sequences of different lengths)",
+   "deciding_idea": "The number of tosses is not fixed: list every mix of heads and tails that gives the exact total and add (number of orders) × (1/2)^(number of tosses) for each mix.",
+   "trap": "Dividing by one fixed 2^n; forgetting the orders within a mix; missing the all-tails route.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Classical probability",
+   "subtopic": "Coins, a single die and families with children: favourable over total",
+   "variants": [
+    "10 points per head, 5 per tail: exactly 30 points (hard; also by p(n) = ½p(n−1) + ½p(n−2))"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 held-out (Q184)",
+   "question_ids": [
+    "pyq-jm-2026-04-02-s2-q08"
+   ],
+   "bhokal_topic": "Classical probability",
+   "bhokal_subtopic": "Coins, a single die and families with children: favourable over total",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-02-s2-q08",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/probability/anchor_imgs/pyq-jm-2026-04-02-s2-q08.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-02-s2-q08"
+   }
+  },
+  {
+   "id": "P40",
+   "name": "Poisson distribution probabilities",
+   "deciding_idea": "P(X = r) = e^(−m) m^r / r! for a count with mean m.",
+   "trap": "Forgetting the r = 0 term in 'at most one'.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Binomial and repeated trials",
+   "subtopic": "Binomial probability P(X = r) in Bernoulli trials",
+   "variants": [
+    "at most one call in an interval (easy)"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2006": 1
+   },
+   "last": 2006,
+   "importance": 0.012,
+   "asked_2019_26": false,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Poisson distribution is not in the NTA JEE Main syllabus (asked only in AIEEE 2006).",
+   "evidence": "AIEEE 2006 (Q007) only",
+   "question_ids": [
+    "jee-hostserver001-ZjpgMVecKoOHSSxa"
+   ],
+   "bhokal_topic": "Binomial and repeated trials",
+   "bhokal_subtopic": "Binomial probability P(X = r) in Bernoulli trials",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 164,
+  "real_mix": {
+   "easy": 15,
+   "medium": 57,
+   "hard": 28
+  },
+  "real_pic_share": 1,
+  "anchor_mix": {
+   "easy": 13,
+   "medium": 58,
+   "hard": 29
+  },
+  "n_anchors": 45,
+  "types_in_scope": 45,
+  "types_test_count_2": 10,
+  "questions_if_all_asked": 55,
+  "types_picture_yes": 0,
+  "types_picture_depends": 1
+ }
+}

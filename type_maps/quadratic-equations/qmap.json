@@ -1,0 +1,917 @@
+{
+"Q001": {
+"id": "jee-hostserver001-3YsoBigo1uuZD4hJ",
+"year": "2002",
+"skill": "Conditions linking the roots: ratio, multiple, power and difference"
+},
+"Q002": {
+"id": "jee-hostserver001-6tmOFTAoGjVrDmnk",
+"year": "2002",
+"skill": "Forming an equation from given roots or transformed roots"
+},
+"Q003": {
+"id": "jee-hostserver001-GvxG3TohU0ETSsR9",
+"year": "2002",
+"skill": "Counting real solutions using graphs and range arguments"
+},
+"Q004": {
+"id": "jee-hostserver001-WCMl8h2haO23S7FT",
+"year": "2002",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q005": {
+"id": "jee-hostserver001-QaXT2TPJqyZ9tKIE",
+"year": "2003",
+"skill": "Conditions linking the roots: ratio, multiple, power and difference"
+},
+"Q006": {
+"id": "jee-hostserver001-nDip6hROBe7bOvoK",
+"year": "2003",
+"skill": "Signs of roots and roots by inspection of the coefficients"
+},
+"Q007": {
+"id": "jee-hostserver001-eS6pxDZE0UywetZu",
+"year": "2004",
+"skill": "Solving a quadratic equation: factorisation, formula and completing the square"
+},
+"Q008": {
+"id": "jee-hostserver001-i4NFcZin92dKvntr",
+"year": "2004",
+"skill": "Discriminant and nature of roots"
+},
+"Q009": {
+"id": "jee-hostserver001-yQOuJuXRcD24ppfE",
+"year": "2004",
+"skill": "Forming an equation from given roots or transformed roots"
+},
+"Q010": {
+"id": "jee-hostserver001-Jkj398nu3J6NteP2",
+"year": "2005",
+"skill": "Both roots greater than or less than a given number"
+},
+"Q011": {
+"id": "jee-hostserver001-vg7MAc99xWYqkfya",
+"year": "2005",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q012": {
+"id": "jee-hostserver001-JPyMtvr5Uy9w4a1n",
+"year": "2006",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q013": {
+"id": "jee-hostserver001-pQ8kOFxyh1NO0kIK",
+"year": "2006",
+"skill": "Both roots in a given interval"
+},
+"Q014": {
+"id": "jee-hostserver001-TpLwVDBYA4fxcyBw",
+"year": "2007",
+"skill": "Conditions linking the roots: ratio, multiple, power and difference"
+},
+"Q015": {
+"id": "jee-hostserver001-Y1ywUGSBBkETN6q8",
+"year": "2008",
+"skill": "Common roots of two quadratic equations"
+},
+"Q016": {
+"id": "jee-hostserver001-46LMmx62v4YiGyce",
+"year": "2009",
+"skill": "Maximum and minimum value of a quadratic expression"
+},
+"Q017": {
+"id": "jee-hostserver001-hpSOJ5blAQVflwER",
+"year": "2013",
+"skill": "Common roots of two quadratic equations"
+},
+"Q018": {
+"id": "jee-hostserver001-GyCCDYFP4RhqNHz9",
+"year": "2014",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q019": {
+"id": "jee-hostserver001-RL48R3LIbXTYoq2f",
+"year": "2015",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q020": {
+"id": "jee-hostserver001-0unmlbvFhbWLTnKlsl7ae",
+"year": "2016",
+"skill": "Radical (irrational) equations and extraneous roots"
+},
+"Q021": {
+"id": "jee-hostserver001-pHnNgwGeazDuA1PHdH1JN",
+"year": "2016",
+"skill": "Common roots of two quadratic equations"
+},
+"Q022": {
+"id": "jee-hostserver001-0pxENP4lfSOmWKuYrR5Mm",
+"year": "2017",
+"skill": "Finding a quadratic from given conditions"
+},
+"Q023": {
+"id": "jee-hostserver001-Fl2e9gnl2jKIkobMZcMni",
+"year": "2017",
+"skill": "Exponential and logarithmic equations"
+},
+"Q024": {
+"id": "jee-hostserver001-8zfNJ8kRVBDzRMei",
+"year": "2018",
+"skill": "Modulus (absolute value) equations"
+},
+"Q025": {
+"id": "jee-hostserver001-DCEEzNPGePYIxhKKzY7yv",
+"year": "2018",
+"skill": "Solving a quadratic equation: factorisation, formula and completing the square"
+},
+"Q026": {
+"id": "jee-hostserver001-PVuqvBx83lZ1nES9eOeNX",
+"year": "2018",
+"skill": "Finding a quadratic from given conditions"
+},
+"Q027": {
+"id": "jee-hostserver001-Vi5B6NQIKaeP2PUAHr7rQ",
+"year": "2018",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q028": {
+"id": "jee-hostserver001-XAqhFZbkmjsfKVvXYMvuA",
+"year": "2018",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q029": {
+"id": "jee-hostserver001-nmugPDXgqKsFPiI0tLcu4",
+"year": "2018",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q030": {
+"id": "jee-hostserver001-2ZbFQGhj0vnf1RUxo53rsa0w2w9jxaoprqa",
+"year": "2019",
+"skill": "Common roots of two quadratic equations"
+},
+"Q031": {
+"id": "jee-hostserver001-YIRrhh126EC0R8efYDcTv",
+"year": "2019",
+"skill": "Conditions linking the roots: ratio, multiple, power and difference"
+},
+"Q032": {
+"id": "jee-hostserver001-ZaQAnwZJq0uaay0nM43rsa0w2w9jx1ywhvd",
+"year": "2019",
+"skill": "Modulus (absolute value) equations"
+},
+"Q033": {
+"id": "jee-hostserver001-cSCA6jlUnOtHa6FTlPLZK",
+"year": "2019",
+"skill": "Conditions linking the roots: ratio, multiple, power and difference"
+},
+"Q034": {
+"id": "jee-hostserver001-o19HmX9Z6V1iojIJW4fqh",
+"year": "2019",
+"skill": "Quadratic expression always positive or always negative"
+},
+"Q035": {
+"id": "jee-hostserver001-pX6k4PzHt3u5DKh2xhfDB",
+"year": "2019",
+"skill": "Both roots in a given interval"
+},
+"Q036": {
+"id": "jee-hostserver001-r4cRgmuaQNaqnCyfRN18hoxe66ijvwvt235",
+"year": "2019",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q037": {
+"id": "jee-hostserver001-2VBumVZIDcyB2i8HAGjgy2xukg0cjhh6",
+"year": "2020",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q038": {
+"id": "jee-hostserver001-8XBpeSuAbU3N3i9RH5jgy2xukf0x1fao",
+"year": "2020",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q039": {
+"id": "jee-hostserver001-ADtDSoqLJjuj5nPt5Zjgy2xukfqcls6x",
+"year": "2020",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q040": {
+"id": "jee-hostserver001-B9WR7JawEEY279wmzL7k9k2k5e2h7g2",
+"year": "2020",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q041": {
+"id": "jee-hostserver001-NjnfwqqKfFebUKmJODjgy2xukf44aor4",
+"year": "2020",
+"skill": "Roots on opposite sides of a number and exactly one root in an interval"
+},
+"Q042": {
+"id": "jee-hostserver001-PAZAL0qE1kEzLNFYmvjgy2xukfak9s9b",
+"year": "2020",
+"skill": "Common roots of two quadratic equations"
+},
+"Q043": {
+"id": "jee-hostserver001-RcJaa2kkStUK6mm6FBjgy2xukfg6wcxg",
+"year": "2020",
+"skill": "Modulus (absolute value) equations"
+},
+"Q044": {
+"id": "jee-hostserver001-V6ZrAEdn5TU3mCjJcDjgy2xukez5rybs",
+"year": "2020",
+"skill": "Finding a quadratic from given conditions"
+},
+"Q045": {
+"id": "jee-hostserver001-fpfAhxHaFIjNWVXwdijgy2xukfw0t2zw",
+"year": "2020",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q046": {
+"id": "jee-hostserver001-jDnLrPSQv7zEMajD7o7k9k2k5flw7xw",
+"year": "2020",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q047": {
+"id": "jee-hostserver001-oXLFdyeUzYjCQopsqF7k9k2k5hk5f09",
+"year": "2020",
+"skill": "Cube roots and nth roots of unity"
+},
+"Q048": {
+"id": "jee-hostserver001-sz85xbGPliuKueJlPT7k9k2k5irbfkf",
+"year": "2020",
+"skill": "Equations reducible to a quadratic by substitution"
+},
+"Q049": {
+"id": "jee-hostserver001-t5TJfuWEpRBw5JFGnLjgy2xukf7fkxwm",
+"year": "2020",
+"skill": "Greatest integer and fractional part equations"
+},
+"Q050": {
+"id": "jee-hostserver001-tLULgaIgrnpDTGKEEF7k9k2k5hk1kck",
+"year": "2020",
+"skill": "Modulus (absolute value) equations"
+},
+"Q051": {
+"id": "jee-hostserver001-vQfn0SPLSnaGH8uZOkjgy2xukewro3a6",
+"year": "2020",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q052": {
+"id": "jee-hostserver001-zmYqIAqG6Q4t0K97bk7k9k2k5k7hec6",
+"year": "2020",
+"skill": "Common roots of two quadratic equations"
+},
+"Q053": {
+"id": "jee-hostserver001-1krpth9pg",
+"year": "2021",
+"skill": "Cube roots and nth roots of unity"
+},
+"Q054": {
+"id": "jee-hostserver001-1kru42urc",
+"year": "2021",
+"skill": "Greatest integer and fractional part equations"
+},
+"Q055": {
+"id": "jee-hostserver001-1krw18wj6",
+"year": "2021",
+"skill": "Counting real solutions using graphs and range arguments"
+},
+"Q056": {
+"id": "jee-hostserver001-1krxkxou6",
+"year": "2021",
+"skill": "Counting real solutions using graphs and range arguments"
+},
+"Q057": {
+"id": "jee-hostserver001-1krygctud",
+"year": "2021",
+"skill": "Equations reducible to a quadratic by substitution"
+},
+"Q058": {
+"id": "jee-hostserver001-1krzmnrse",
+"year": "2021",
+"skill": "Greatest integer and fractional part equations"
+},
+"Q059": {
+"id": "jee-hostserver001-1krzn03g8",
+"year": "2021",
+"skill": "Modulus (absolute value) equations"
+},
+"Q060": {
+"id": "jee-hostserver001-1krzrgqrk",
+"year": "2021",
+"skill": "Roots and coefficients of cubic and higher degree equations"
+},
+"Q061": {
+"id": "jee-hostserver001-1ks09h31j",
+"year": "2021",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q062": {
+"id": "jee-hostserver001-1ktbh3q6c",
+"year": "2021",
+"skill": "Discriminant and nature of roots"
+},
+"Q063": {
+"id": "jee-hostserver001-1ktiq58td",
+"year": "2021",
+"skill": "Forming an equation from given roots or transformed roots"
+},
+"Q064": {
+"id": "jee-hostserver001-1ktk93082",
+"year": "2021",
+"skill": "Exponential and logarithmic equations"
+},
+"Q065": {
+"id": "jee-hostserver001-1kto6yf27",
+"year": "2021",
+"skill": "Conditions linking the roots: ratio, multiple, power and difference"
+},
+"Q066": {
+"id": "jee-hostserver001-5gwO0y8VqkWaKc4sGK1kmjavirx",
+"year": "2021",
+"skill": "Solving a quadratic equation: factorisation, formula and completing the square"
+},
+"Q067": {
+"id": "jee-hostserver001-ABe8PX8aWeMsgSLkwa1kls48put",
+"year": "2021",
+"skill": "Quadratic expression always positive or always negative"
+},
+"Q068": {
+"id": "jee-hostserver001-APggZAnowmhcpBCqH71kluy92o5",
+"year": "2021",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q069": {
+"id": "jee-hostserver001-Y7qXRAQT5BMwMqf4Iw1kmlj8n1j",
+"year": "2021",
+"skill": "Equations reducible to a quadratic by substitution"
+},
+"Q070": {
+"id": "jee-hostserver001-YmhKJLqLfmHUC0KJZD1klrmwr0o",
+"year": "2021",
+"skill": "Modulus (absolute value) equations"
+},
+"Q071": {
+"id": "pyq-jm-2021-02-24-s2-q62",
+"year": "2021",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q072": {
+"id": "pyq-jm-2021-02-25-s2-q66",
+"year": "2021",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q073": {
+"id": "pyq-jm-2021-02-26-s1-mat-09",
+"year": "2021",
+"skill": "Cube roots and nth roots of unity"
+},
+"Q074": {
+"id": "pyq-jm-2021-03-16-s2-q72",
+"year": "2021",
+"skill": "Finding a quadratic from given conditions"
+},
+"Q075": {
+"id": "pyq-jm-2021-03-18-s2-q81",
+"year": "2021",
+"skill": "Cube roots and nth roots of unity"
+},
+"Q076": {
+"id": "pyq-jm-2021-07-20-s2-mat-28",
+"year": "2021",
+"skill": "Exponential and logarithmic equations"
+},
+"Q077": {
+"id": "pyq-jm-2021-07-25-s1-q90",
+"year": "2021",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q078": {
+"id": "pyq-jm-2021-08-26-s2-q81",
+"year": "2021",
+"skill": "Common roots of two quadratic equations"
+},
+"Q079": {
+"id": "pyq-jm-2021-08-27-s2-q62",
+"year": "2021",
+"skill": "Equations reducible to a quadratic by substitution"
+},
+"Q080": {
+"id": "jee-hostserver001-1l54aj2cv",
+"year": "2022",
+"skill": "Cube roots and nth roots of unity"
+},
+"Q081": {
+"id": "jee-hostserver001-1l55h39ss",
+"year": "2022",
+"skill": "Finding a quadratic from given conditions"
+},
+"Q082": {
+"id": "jee-hostserver001-1l567jtfa",
+"year": "2022",
+"skill": "Equations reducible to a quadratic by substitution"
+},
+"Q083": {
+"id": "jee-hostserver001-1l56rw4ul",
+"year": "2022",
+"skill": "Common roots of two quadratic equations"
+},
+"Q084": {
+"id": "jee-hostserver001-1l57o4z2c",
+"year": "2022",
+"skill": "Number of real roots of a polynomial equation"
+},
+"Q085": {
+"id": "jee-hostserver001-1l57oztwx",
+"year": "2022",
+"skill": "Exponential and logarithmic equations"
+},
+"Q086": {
+"id": "jee-hostserver001-1l58advm7",
+"year": "2022",
+"skill": "Roots and coefficients of cubic and higher degree equations"
+},
+"Q087": {
+"id": "jee-hostserver001-1l58gxgm4",
+"year": "2022",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q088": {
+"id": "jee-hostserver001-1l59jocof",
+"year": "2022",
+"skill": "Modulus inequalities"
+},
+"Q089": {
+"id": "jee-hostserver001-1l59jpipu",
+"year": "2022",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q090": {
+"id": "jee-hostserver001-1l5b7s8ay",
+"year": "2022",
+"skill": "Exponential and logarithmic equations"
+},
+"Q091": {
+"id": "jee-hostserver001-1l5b8b8oc",
+"year": "2022",
+"skill": "Number of real roots of a polynomial equation"
+},
+"Q092": {
+"id": "jee-hostserver001-1l5c0zzpy",
+"year": "2022",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q093": {
+"id": "jee-hostserver001-1l5vz0zg9",
+"year": "2022",
+"skill": "Rational (fractional) inequalities"
+},
+"Q094": {
+"id": "jee-hostserver001-1l6duvpmp",
+"year": "2022",
+"skill": "Cube roots and nth roots of unity"
+},
+"Q095": {
+"id": "jee-hostserver001-1l6gje0t4",
+"year": "2022",
+"skill": "Number of real roots of a polynomial equation"
+},
+"Q096": {
+"id": "jee-hostserver001-1l6hxh4o8",
+"year": "2022",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q097": {
+"id": "jee-hostserver001-1l6nl1la8",
+"year": "2022",
+"skill": "Modulus inequalities"
+},
+"Q098": {
+"id": "jee-hostserver001-1l6nl5cn4",
+"year": "2022",
+"skill": "Forming an equation from given roots or transformed roots"
+},
+"Q099": {
+"id": "jee-hostserver001-1l6p0or7p",
+"year": "2022",
+"skill": "Solving a quadratic equation: factorisation, formula and completing the square"
+},
+"Q100": {
+"id": "jee-hostserver001-1l6rfi0r3",
+"year": "2022",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q101": {
+"id": "pyq-jm-2022-06-25-s2-mat-18",
+"year": "2022",
+"skill": "Discriminant and nature of roots"
+},
+"Q102": {
+"id": "pyq-jm-2022-07-28-s1-mat-30",
+"year": "2022",
+"skill": "Factor theorem, rational roots and solving cubic and quartic equations"
+},
+"Q103": {
+"id": "jee-hostserver001-1ldo68yjn",
+"year": "2023",
+"skill": "Roots on opposite sides of a number and exactly one root in an interval"
+},
+"Q104": {
+"id": "jee-hostserver001-1ldomtn4p",
+"year": "2023",
+"skill": "Exponential and logarithmic equations"
+},
+"Q105": {
+"id": "jee-hostserver001-1ldpre7c6",
+"year": "2023",
+"skill": "Radical (irrational) equations and extraneous roots"
+},
+"Q106": {
+"id": "jee-hostserver001-1ldsgawzn",
+"year": "2023",
+"skill": "Factor theorem, rational roots and solving cubic and quartic equations"
+},
+"Q107": {
+"id": "jee-hostserver001-1ldsu3cx2",
+"year": "2023",
+"skill": "Common roots of two quadratic equations"
+},
+"Q108": {
+"id": "jee-hostserver001-1ldww04sg",
+"year": "2023",
+"skill": "Equations reducible to a quadratic by substitution"
+},
+"Q109": {
+"id": "jee-hostserver001-1ldybvfxu",
+"year": "2023",
+"skill": "Modulus (absolute value) equations"
+},
+"Q110": {
+"id": "jee-hostserver001-1lgowfari",
+"year": "2023",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q111": {
+"id": "jee-hostserver001-1lgoy6y4d",
+"year": "2023",
+"skill": "Greatest integer and fractional part equations"
+},
+"Q112": {
+"id": "jee-hostserver001-1lgpxzk6k",
+"year": "2023",
+"skill": "Modulus (absolute value) equations"
+},
+"Q113": {
+"id": "jee-hostserver001-1lgrg43qz",
+"year": "2023",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q114": {
+"id": "jee-hostserver001-1lgswd6s1",
+"year": "2023",
+"skill": "Equations reducible to a quadratic by substitution"
+},
+"Q115": {
+"id": "jee-hostserver001-1lguwygfx",
+"year": "2023",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q116": {
+"id": "jee-hostserver001-1lgyonh22",
+"year": "2023",
+"skill": "Greatest integer and fractional part equations"
+},
+"Q117": {
+"id": "jee-hostserver001-1lgzzo8pe",
+"year": "2023",
+"skill": "Roots and coefficients of cubic and higher degree equations"
+},
+"Q118": {
+"id": "jee-hostserver001-1lh23bm1u",
+"year": "2023",
+"skill": "Modulus (absolute value) equations"
+},
+"Q119": {
+"id": "jee-hostserver001-ldo7nrak",
+"year": "2023",
+"skill": "Equations reducible to a quadratic by substitution"
+},
+"Q120": {
+"id": "jee-hostserver001-ldr04kaw",
+"year": "2023",
+"skill": "Common roots of two quadratic equations"
+},
+"Q121": {
+"id": "jee-hostserver001-lgnxyz9u",
+"year": "2023",
+"skill": "Modulus (absolute value) equations"
+},
+"Q122": {
+"id": "jee-hostserver001-1lsg52jkv",
+"year": "2024",
+"skill": "Modulus (absolute value) equations"
+},
+"Q123": {
+"id": "jee-hostserver001-jaoe38c1lscn5p78",
+"year": "2024",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q124": {
+"id": "jee-hostserver001-jaoe38c1lsd52291",
+"year": "2024",
+"skill": "Quadratic inequalities and their parameter conditions"
+},
+"Q125": {
+"id": "jee-hostserver001-jaoe38c1lse4uha6",
+"year": "2024",
+"skill": "Quadratic expression always positive or always negative"
+},
+"Q126": {
+"id": "jee-hostserver001-jaoe38c1lsfl1j5e",
+"year": "2024",
+"skill": "Exponential and logarithmic equations"
+},
+"Q127": {
+"id": "jee-hostserver001-lsamarl9",
+"year": "2024",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q128": {
+"id": "jee-hostserver001-lsaolop2",
+"year": "2024",
+"skill": "Exponential and logarithmic equations"
+},
+"Q129": {
+"id": "jee-hostserver001-luxwdj41",
+"year": "2024",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q130": {
+"id": "jee-hostserver001-luy6z57u",
+"year": "2024",
+"skill": "Forming an equation from given roots or transformed roots"
+},
+"Q131": {
+"id": "jee-hostserver001-lv0vxd39",
+"year": "2024",
+"skill": "Forming an equation from given roots or transformed roots"
+},
+"Q132": {
+"id": "jee-hostserver001-lv3ve4b4",
+"year": "2024",
+"skill": "Modulus (absolute value) equations"
+},
+"Q133": {
+"id": "jee-hostserver001-lv5gst25",
+"year": "2024",
+"skill": "Exponential and logarithmic equations"
+},
+"Q134": {
+"id": "jee-hostserver001-lv7v4o4e",
+"year": "2024",
+"skill": "Modulus (absolute value) equations"
+},
+"Q135": {
+"id": "jee-hostserver001-lv9s20ns",
+"year": "2024",
+"skill": "Modulus (absolute value) equations"
+},
+"Q136": {
+"id": "jee-hostserver001-lvb2952b",
+"year": "2024",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q137": {
+"id": "jee-hostserver001-lvc57aw6",
+"year": "2024",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q138": {
+"id": "jee-hostserver001-lvc57nwy",
+"year": "2024",
+"skill": "Roots and coefficients of cubic and higher degree equations"
+},
+"Q139": {
+"id": "pyq-jm-2024-01-29-s2-q26",
+"year": "2024",
+"skill": "Argument, polar form and De Moivre's theorem"
+},
+"Q140": {
+"id": "pyq-jm-2024-01-30-s1-q28",
+"year": "2024",
+"skill": "Rational, irrational and integer roots"
+},
+"Q141": {
+"id": "pyq-jm-2024-01-31-s1-q01",
+"year": "2024",
+"skill": "Common roots of two quadratic equations"
+},
+"Q142": {
+"id": "jee-hostserver001-m6qhg3al",
+"year": "2025",
+"skill": "Discriminant and nature of roots"
+},
+"Q143": {
+"id": "jee-hostserver001-m6ri9eax",
+"year": "2025",
+"skill": "Finding a quadratic from given conditions"
+},
+"Q144": {
+"id": "jee-hostserver001-m6ulvpd0",
+"year": "2025",
+"skill": "Equations reducible to a quadratic by substitution"
+},
+"Q145": {
+"id": "jee-hostserver001-m6w9oa13",
+"year": "2025",
+"skill": "Modulus (absolute value) equations"
+},
+"Q146": {
+"id": "jee-hostserver001-m9dqeg50",
+"year": "2025",
+"skill": "Modulus (absolute value) equations"
+},
+"Q147": {
+"id": "jee-hostserver001-m9e5j6oa",
+"year": "2025",
+"skill": "Both roots greater than or less than a given number"
+},
+"Q148": {
+"id": "jee-hostserver001-m9fnuqr0",
+"year": "2025",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q149": {
+"id": "jee-hostserver001-m9ghxlgu",
+"year": "2025",
+"skill": "Rational, irrational and integer roots"
+},
+"Q150": {
+"id": "jee-hostserver001-m9gxgbsg",
+"year": "2025",
+"skill": "Discriminant and nature of roots"
+},
+"Q151": {
+"id": "jee2025-jee_main_2025_02apr_s1_q02",
+"year": "2025",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q152": {
+"id": "jee2025-jee_main_2025_2201_s2_q18",
+"year": "2025",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q153": {
+"id": "jee2025-jee_main_2025_2301_s1_q24",
+"year": "2025",
+"skill": "Discriminant and nature of roots"
+},
+"Q154": {
+"id": "jee2025-jee_main_2025_2301_s2_q24",
+"year": "2025",
+"skill": "Power sums \u03b1\u207f+\u03b2\u207f and recurrence relations"
+},
+"Q155": {
+"id": "jee2025-jee_main_2025_2401_s2_q15",
+"year": "2025",
+"skill": "Modulus (absolute value) equations"
+},
+"Q156": {
+"id": "jee2025-jee_main_2025_2901_s1_q15",
+"year": "2025",
+"skill": "Equations reducible to a quadratic by substitution"
+},
+"Q157": {
+"id": "jee2025-jee_main_2025_2901_s2_q20",
+"year": "2025",
+"skill": "Discriminant and nature of roots"
+},
+"Q158": {
+"id": "pyq-jm-2025-04-02-s2-mat-24",
+"year": "2025",
+"skill": "Both roots greater than or less than a given number"
+},
+"Q159": {
+"id": "pyq-jm-2026-01-21-s1-q13",
+"year": "2026",
+"skill": "Modulus (absolute value) equations"
+},
+"Q160": {
+"id": "pyq-jm-2026-01-21-s2-q03",
+"year": "2026",
+"skill": "Roots on opposite sides of a number and exactly one root in an interval"
+},
+"Q161": {
+"id": "pyq-jm-2026-01-21-s2-q15",
+"year": "2026",
+"skill": "Conditions linking the roots: ratio, multiple, power and difference"
+},
+"Q162": {
+"id": "pyq-jm-2026-01-22-s1-q19",
+"year": "2026",
+"skill": "Modulus (absolute value) equations"
+},
+"Q163": {
+"id": "pyq-jm-2026-01-22-s2-q10",
+"year": "2026",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q164": {
+"id": "pyq-jm-2026-01-22-s2-q13",
+"year": "2026",
+"skill": "Greatest integer and fractional part equations"
+},
+"Q165": {
+"id": "pyq-jm-2026-01-23-s1-q06",
+"year": "2026",
+"skill": "Equations reducible to a quadratic by substitution"
+},
+"Q166": {
+"id": "pyq-jm-2026-01-23-s1-q12",
+"year": "2026",
+"skill": "Solving a quadratic equation: factorisation, formula and completing the square"
+},
+"Q167": {
+"id": "pyq-jm-2026-01-23-s2-q05",
+"year": "2026",
+"skill": "Exponential and logarithmic equations"
+},
+"Q168": {
+"id": "pyq-jm-2026-01-24-s1-q04",
+"year": "2026",
+"skill": "Modulus (absolute value) equations"
+},
+"Q169": {
+"id": "pyq-jm-2026-01-24-s2-q14",
+"year": "2026",
+"skill": "Equations reducible to a quadratic by substitution"
+},
+"Q170": {
+"id": "pyq-jm-2026-01-28-s1-q15",
+"year": "2026",
+"skill": "Conditions linking the roots: ratio, multiple, power and difference"
+},
+"Q171": {
+"id": "pyq-jm-2026-01-28-s2-q05",
+"year": "2026",
+"skill": "Solving a quadratic equation: factorisation, formula and completing the square"
+},
+"Q172": {
+"id": "pyq-jm-2026-04-02-s1-q01",
+"year": "2026",
+"skill": "Conditions linking the roots: ratio, multiple, power and difference"
+},
+"Q173": {
+"id": "pyq-jm-2026-04-02-s1-q02",
+"year": "2026",
+"skill": "Powers of i and algebra of complex numbers"
+},
+"Q174": {
+"id": "pyq-jm-2026-04-02-s1-q23",
+"year": "2026",
+"skill": "Quadratic expression always positive or always negative"
+},
+"Q175": {
+"id": "pyq-jm-2026-04-02-s2-q01",
+"year": "2026",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q176": {
+"id": "pyq-jm-2026-04-02-s2-q02",
+"year": "2026",
+"skill": "Locus and geometry in the complex plane"
+},
+"Q177": {
+"id": "pyq-jm-2026-04-04-s1-q02",
+"year": "2026",
+"skill": "Modulus (absolute value) equations"
+},
+"Q178": {
+"id": "pyq-jm-2026-04-04-s2-q04",
+"year": "2026",
+"skill": "Conjugate roots of equations with real or rational coefficients"
+},
+"Q179": {
+"id": "pyq-jm-2026-04-04-s2-q05",
+"year": "2026",
+"skill": "Both roots greater than or less than a given number"
+},
+"Q180": {
+"id": "pyq-jm-2026-04-05-s1-q01",
+"year": "2026",
+"skill": "Sum and product of roots and symmetric expressions of the roots"
+},
+"Q181": {
+"id": "pyq-jm-2026-04-06-s1-q02",
+"year": "2026",
+"skill": "Conditions linking the roots: ratio, multiple, power and difference"
+},
+"Q182": {
+"id": "pyq-jm-2026-04-06-s1-q03",
+"year": "2026",
+"skill": "Both roots greater than or less than a given number"
+},
+"Q183": {
+"id": "pyq-jm-2026-04-06-s1-q04",
+"year": "2026",
+"skill": "Equations in a complex variable"
+}
+}

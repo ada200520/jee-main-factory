@@ -1,0 +1,41 @@
+# Integrals: coverage of every topic > subtopic JEE Main asked (Bhokal tags)
+
+Subtopics asked: 37. Covered by an in-syllabus type: 37. REAL GAPS (asked 2024-26 or a question placed nowhere): 0. Out of syllabus, not asked since 2024 (fine): 0
+
+- Definite integral as a limit of a sum and as area > Definite integral as signed area and geometric evaluation: 3 / 3 (2019-26) / 1 (2024-26) -> IN43b x2, IN44 x1
+- Definite integral as a limit of a sum and as area > Limits of sums and products turned into integrals: 10 / 10 (2019-26) / 2 (2024-26) -> IN33 x9, NO TYPE (not placed) x1
+- Definite integrals: evaluation and special functions > Changing the variable and the limits: 9 / 9 (2019-26) / 4 (2024-26) -> IN03a x5, IN03b x2, IN41 x1, IN06 x1
+- Definite integrals: evaluation and special functions > Evaluating a definite integral from its antiderivative: 7 / 7 (2019-26) / 2 (2024-26) -> IN20 x6, IN01 x1
+- Definite integrals: evaluation and special functions > Greatest integer and fractional part functions in integrals: 39 / 36 (2019-26) / 9 (2024-26) -> IN30 x17, IN31 x15, IN27 x3, IN32 x3, IN36b x1
+- Definite integrals: evaluation and special functions > Perfect-square radicals turned into a modulus: 4 / 2 (2019-26) / 1 (2024-26) -> IN15 x4
+- Definite integrals: evaluation and special functions > Splitting the interval: modulus, piecewise, min and max functions: 21 / 20 (2019-26) / 4 (2024-26) -> IN28a x11, IN28b x5, IN29 x3, IN28c x1, IN36b x1
+- Fundamental theorem, integral functions and integral equations > Integral equations with fixed limits and functional relations: 10 / 9 (2019-26) / 2 (2024-26) -> IN40 x6, IN24 x2, IN41 x2
+- Fundamental theorem, integral functions and integral equations > Integral equations with variable limits: 21 / 20 (2019-26) / 11 (2024-26) -> IN39 x13, IN38 x7, IN36a x1
+- Fundamental theorem, integral functions and integral equations > Leibniz rule: derivative of an integral with variable limits: 6 / 5 (2019-26) / 1 (2024-26) -> IN36a x3, IN38 x1, IN41 x1, IN36b x1
+- Fundamental theorem, integral functions and integral equations > Limits involving integrals: 10 / 9 (2019-26) / 5 (2024-26) -> IN37 x10
+- Fundamental theorem, integral functions and integral equations > Monotonicity and extrema of F(x) = ∫_a^x f(t)dt: 7 / 7 (2019-26) / 4 (2024-26) -> IN42 x6, IN36b x1
+- Indefinite integrals: parts, partial fractions and special forms > Cyclic parts: integrals that reproduce themselves: 1 / 1 (2019-26) / 0 (2024-26) -> IN16 x1
+- Indefinite integrals: parts, partial fractions and special forms > Integration by parts: 13 / 10 (2019-26) / 5 (2024-26) -> IN17a x5, IN17b x4, IN16 x4
+- Indefinite integrals: parts, partial fractions and special forms > Partial fractions: 6 / 6 (2019-26) / 2 (2024-26) -> IN14 x6
+- Indefinite integrals: parts, partial fractions and special forms > Quadratic expressions: completing the square: 3 / 3 (2019-26) / 2 (2024-26) -> IN13 x2, IN12 x1
+- Indefinite integrals: parts, partial fractions and special forms > Rational functions of x^2 and x^n: 5 / 5 (2019-26) / 1 (2024-26) -> IN04b x3, IN14 x2
+- Indefinite integrals: parts, partial fractions and special forms > Standard special integrals with a^2 ± x^2: 1 / 1 (2019-26) / 0 (2024-26) -> IN01 x1
+- Indefinite integrals: parts, partial fractions and special forms > e^x[f(x) + f'(x)] and exact product forms: 12 / 11 (2019-26) / 3 (2024-26) -> IN18a x11, IN18b x1
+- Indefinite integrals: standard forms and substitution > Exponential and logarithmic substitution: 6 / 6 (2019-26) / 2 (2024-26) -> IN14 x2, IN18b x2, IN10 x1, IN07 x1
+- Indefinite integrals: standard forms and substitution > Inverse trigonometric functions inside the integrand: 7 / 6 (2019-26) / 3 (2024-26) -> IN19 x7
+- Indefinite integrals: standard forms and substitution > Linear ratios of sin x and cos x: 8 / 3 (2019-26) / 3 (2024-26) -> IN07 x5, IN08 x2, IN06 x1
+- Indefinite integrals: standard forms and substitution > Powers of sin x, cos x, tan x and sec x: 9 / 7 (2019-26) / 5 (2024-26) -> IN05 x7, IN35 x1, IN14 x1
+- Indefinite integrals: standard forms and substitution > Standard integrals and rewriting the integrand: 2 / 0 (2019-26) / 0 (2024-26) -> IN01 x2
+- Indefinite integrals: standard forms and substitution > Substitution for fractional powers and radicals: 18 / 16 (2019-26) / 8 (2024-26) -> IN10 x9, IN11 x5, IN09 x3, IN13 x1
+- Indefinite integrals: standard forms and substitution > Substitution u = f(x) when f'(x) is present: 19 / 18 (2019-26) / 5 (2024-26) -> IN04a x6, IN03a x4, IN06 x2, IN05 x2, IN03b x2, NO TYPE (not placed) x1, IN18b x1, IN04b x1
+- Indefinite integrals: standard forms and substitution > Trigonometric identities used before integrating: 7 / 6 (2019-26) / 1 (2024-26) -> IN02 x7
+- Indefinite integrals: standard forms and substitution > Trigonometric substitution for sqrt(a^2 ± x^2) and sqrt(x^2 − a^2): 3 / 2 (2019-26) / 0 (2024-26) -> IN12 x3
+- Indefinite integrals: standard forms and substitution > Weierstrass substitution t = tan(x/2): 3 / 3 (2019-26) / 1 (2024-26) -> IN08 x3
+- Properties of definite integrals > Bounds and inequalities for definite integrals: 3 / 1 (2019-26) / 0 (2024-26) -> IN43a x3
+- Properties of definite integrals > Even and odd functions on symmetric limits: 12 / 10 (2019-26) / 5 (2024-26) -> IN21 x11, IN22 x1
+- Properties of definite integrals > Integrals from 0 to 2a: f(x) and f(2a−x): 1 / 1 (2019-26) / 0 (2024-26) -> IN32 x1
+- Properties of definite integrals > Integrals of x·f(sin x) from 0 to π: 7 / 4 (2019-26) / 4 (2024-26) -> IN25 x7
+- Properties of definite integrals > King property: replacing x by a+b−x: 26 / 20 (2019-26) / 8 (2024-26) -> IN23 x8, IN24 x8, IN25 x7, IN22 x3
+- Properties of definite integrals > Periodic functions and integrals over many periods: 10 / 9 (2019-26) / 3 (2024-26) -> IN27 x9, IN25 x1
+- Properties of definite integrals > Reduction formulas and Beta-type integrals: 16 / 13 (2019-26) / 4 (2024-26) -> IN34 x9, IN35 x7
+- Properties of definite integrals > f(x)/(1 + k^x) type integrals on symmetric limits: 11 / 11 (2019-26) / 5 (2024-26) -> IN22 x11

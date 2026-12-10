@@ -1,0 +1,13 @@
+# Amines map notes
+- 22 types (hint was 15): the chapter has many reaction families; each keeps a distinct deciding idea.
+- Held-out 2026: 18 of 19 placed (94.7%). Q113 unplaced (alkene + HCl chirality then amine identification).
+- Unsure types:
+  - AON22 multi-step conversions: 12 train questions, possibly too coarse (order-of-steps idea); reviewer may split by route (Sandmeyer chains vs identification of unknown).
+  - AON03 aromatic basicity: includes nucleophilicity (Q20) and a numerical HCl salt mass (Q106); may need split.
+  - AON14/AON15 split of diazotisation vs aliphatic/stability: AON15 is small (2 q), maybe merge.
+  - AON12/AON13 and AON16/AON17 were split by shape (product vs numerical mass count): could be merged into one type each.
+- Q128 (2026) is a mixed statements question; placed under Gabriel (AON07) as main idea.
+- Q60 and Q67 are placed in AON01 (classification); Q60 statement mentions Gabriel but the item is a general fact check.
+- Level tags follow Bhokal; test_count 2 given for types with 4+ questions in 2019-26.
+- Nitro compounds (nitroalkanes) and cyanides beyond JEE-level (cyanohydrin chain Q72) kept in scope; nothing put out_of_scope.
+- All train questions placed, none unplaced. All topic > subtopic pairs covered.

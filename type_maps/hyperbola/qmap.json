@@ -1,0 +1,397 @@
+{
+"Q001": {
+"id": "jee-hostserver001-p6VqpFyaPpNleFFg",
+"year": "2003",
+"skill": "Hyperbola and ellipse sharing the same foci"
+},
+"Q002": {
+"id": "jee-hostserver001-8CXP96he2JPl6kqXEpCMi",
+"year": "2016",
+"skill": "Equation from foci, vertices, directrix or eccentricity"
+},
+"Q003": {
+"id": "jee-hostserver001-LPJEFjsEwH1i9kZv",
+"year": "2016",
+"skill": "Eccentricity and latus rectum of a hyperbola"
+},
+"Q004": {
+"id": "jee-hostserver001-wTrhrAus7jXGW0OMPsaAA",
+"year": "2016",
+"skill": "Hyperbola and ellipse sharing the same foci"
+},
+"Q005": {
+"id": "jee-hostserver001-Z3V5G1McOharWAOJoJmAb",
+"year": "2017",
+"skill": "Locus of the intersection of two lines with a parameter"
+},
+"Q006": {
+"id": "jee-hostserver001-Q6AKcTjpG375yPdeFFUqx",
+"year": "2018",
+"skill": "Locus of midpoints of chords and of intercepts of a tangent"
+},
+"Q007": {
+"id": "jee-hostserver001-eAGN1CCOclwn4x0jehdMT",
+"year": "2018",
+"skill": "Locus of the intersection of two lines with a parameter"
+},
+"Q008": {
+"id": "jee-hostserver001-7NBZ9LCV3YKefkvN211Fe",
+"year": "2019",
+"skill": "Equation from foci, vertices, directrix or eccentricity"
+},
+"Q009": {
+"id": "jee-hostserver001-c5COgvW6rHjsd2dmukCP2",
+"year": "2019",
+"skill": "Hyperbolas whose equation contains a trigonometric parameter \u03b8"
+},
+"Q010": {
+"id": "jee-hostserver001-jnsfPBe0KmkT0ZCwSQ3rsa0w2w9jx24zm31",
+"year": "2019",
+"skill": "Elements of the standard hyperbola x\u00b2/a\u00b2 \u2212 y\u00b2/b\u00b2 = 1"
+},
+"Q011": {
+"id": "jee-hostserver001-kh3oFVUOUj5Bwo7LP4i2O",
+"year": "2019",
+"skill": "Hyperbola through a given point with a given axis length"
+},
+"Q012": {
+"id": "jee-hostserver001-sCkkVj9Lsm6OEcTclf3rsa0w2w9jwxs6pli",
+"year": "2019",
+"skill": "Hyperbola through a given point with a given axis length"
+},
+"Q013": {
+"id": "jee-hostserver001-udGNmB5egVI3TF1a5s5Vu",
+"year": "2019",
+"skill": "Eccentricity and latus rectum of a hyperbola"
+},
+"Q014": {
+"id": "jee-hostserver001-GmH9VlfoYhBOK87JlK7k9k2k5it6e9b",
+"year": "2020",
+"skill": "Ellipse and hyperbola linked by eccentricity, latus rectum or common points"
+},
+"Q015": {
+"id": "jee-hostserver001-SAyayGIQQef05hoXTRjgy2xukezmfbtw",
+"year": "2020",
+"skill": "Hyperbola and ellipse sharing the same foci"
+},
+"Q016": {
+"id": "jee-hostserver001-cKUyQMOGtgxolaNvzyjgy2xukezb2lny",
+"year": "2020",
+"skill": "Ellipse and hyperbola linked by eccentricity, latus rectum or common points"
+},
+"Q017": {
+"id": "jee-hostserver001-yxkRQU9lhUVkEZFF71jgy2xukf418vtf",
+"year": "2020",
+"skill": "Ellipse and hyperbola linked by eccentricity, latus rectum or common points"
+},
+"Q018": {
+"id": "pyq-jm-2020-09-02-s1-q65",
+"year": "2020",
+"skill": "Tangent in point form and slope form"
+},
+"Q019": {
+"id": "pyq-jm-2020-09-04-s1-q66",
+"year": "2020",
+"skill": "Normal to a hyperbola"
+},
+"Q020": {
+"id": "jee-hostserver001-1krvscm6d",
+"year": "2021",
+"skill": "Hyperbola not centred at the origin: completing squares"
+},
+"Q021": {
+"id": "jee-hostserver001-1ktd0j2lu",
+"year": "2021",
+"skill": "Locus of midpoints of chords and of intercepts of a tangent"
+},
+"Q022": {
+"id": "jee-hostserver001-iii96ZkKaJJmJnFmw61klt9jx19",
+"year": "2021",
+"skill": "Ellipse and hyperbola linked by eccentricity, latus rectum or common points"
+},
+"Q023": {
+"id": "jee-hostserver001-mhXzw5ULbGC8X7A7vQ1kls5f8bf",
+"year": "2021",
+"skill": "Locus of the intersection of two lines with a parameter"
+},
+"Q024": {
+"id": "pyq-jm-2021-03-16-s1-q78",
+"year": "2021",
+"skill": "Locus of midpoints of chords and of intercepts of a tangent"
+},
+"Q025": {
+"id": "pyq-jm-2021-03-18-s2-q79",
+"year": "2021",
+"skill": "Tangent in point form and slope form"
+},
+"Q026": {
+"id": "pyq-jm-2021-07-22-s2-q68",
+"year": "2021",
+"skill": "Tangent in point form and slope form"
+},
+"Q027": {
+"id": "pyq-jm-2021-08-26-s2-q72",
+"year": "2021",
+"skill": "Normal to a hyperbola"
+},
+"Q028": {
+"id": "jee-hostserver001-1l55hrsqt",
+"year": "2022",
+"skill": "Conjugate hyperbola"
+},
+"Q029": {
+"id": "jee-hostserver001-1l5bbaufk",
+"year": "2022",
+"skill": "Ellipse and hyperbola linked by eccentricity, latus rectum or common points"
+},
+"Q030": {
+"id": "jee-hostserver001-1l6f2jnb6",
+"year": "2022",
+"skill": "Hyperbola and ellipse sharing the same foci"
+},
+"Q031": {
+"id": "jee-hostserver001-1l6hyxly9",
+"year": "2022",
+"skill": "Equation from foci, vertices, directrix or eccentricity"
+},
+"Q032": {
+"id": "jee-hostserver001-1l6je3gl6",
+"year": "2022",
+"skill": "Ellipse and hyperbola linked by eccentricity, latus rectum or common points"
+},
+"Q033": {
+"id": "jee-hostserver001-1l6nni0or",
+"year": "2022",
+"skill": "Hyperbola with a parabola or a circle"
+},
+"Q034": {
+"id": "pyq-jm-2022-06-24-s1-mat-15",
+"year": "2022",
+"skill": "Tangent in point form and slope form"
+},
+"Q035": {
+"id": "pyq-jm-2022-06-25-s2-mat-29",
+"year": "2022",
+"skill": "Normal to a hyperbola"
+},
+"Q036": {
+"id": "pyq-jm-2022-06-26-s2-mat-13",
+"year": "2022",
+"skill": "Normal to a hyperbola"
+},
+"Q037": {
+"id": "pyq-jm-2022-06-26-s2-mat-29",
+"year": "2022",
+"skill": "Locus of the intersection of two lines with a parameter"
+},
+"Q038": {
+"id": "pyq-jm-2022-06-29-s1-mat-08",
+"year": "2022",
+"skill": "Eccentricity and latus rectum of a hyperbola"
+},
+"Q039": {
+"id": "pyq-jm-2022-07-26-s1-mat-13",
+"year": "2022",
+"skill": "Normal to a hyperbola"
+},
+"Q040": {
+"id": "pyq-jm-2022-07-28-s1-mat-27",
+"year": "2022",
+"skill": "Ellipse and hyperbola linked by eccentricity, latus rectum or common points"
+},
+"Q041": {
+"id": "jee-hostserver001-1ldu5514a",
+"year": "2023",
+"skill": "Hyperbola with a parabola or a circle"
+},
+"Q042": {
+"id": "jee-hostserver001-1lgutulh7",
+"year": "2023",
+"skill": "Locus of midpoints of chords and of intercepts of a tangent"
+},
+"Q043": {
+"id": "jee-hostserver001-1lguwg2ap",
+"year": "2023",
+"skill": "Eccentricity and latus rectum of a hyperbola"
+},
+"Q044": {
+"id": "jee-hostserver001-1lh2yqxxv",
+"year": "2023",
+"skill": "Ellipse and hyperbola linked by eccentricity, latus rectum or common points"
+},
+"Q045": {
+"id": "jee-hostserver001-ldo9yx82",
+"year": "2023",
+"skill": "Eccentricity and latus rectum of a hyperbola"
+},
+"Q046": {
+"id": "pyq-jm-2023-04-13-s2-q28",
+"year": "2023",
+"skill": "Tangent in point form and slope form"
+},
+"Q047": {
+"id": "jee-hostserver001-1lsg4ewgx",
+"year": "2024",
+"skill": "Focal distances of a point on the hyperbola"
+},
+"Q048": {
+"id": "jee-hostserver001-1lsgckxsg",
+"year": "2024",
+"skill": "Latus rectum as a chord through a focus"
+},
+"Q049": {
+"id": "jee-hostserver001-jaoe38c1lscn7o5t",
+"year": "2024",
+"skill": "Ellipse and hyperbola linked by eccentricity, latus rectum or common points"
+},
+"Q050": {
+"id": "jee-hostserver001-jaoe38c1lse5pw17",
+"year": "2024",
+"skill": "Focal distances of a point on the hyperbola"
+},
+"Q051": {
+"id": "jee-hostserver001-jaoe38c1lse5xrza",
+"year": "2024",
+"skill": "Ellipse and hyperbola linked by eccentricity, latus rectum or common points"
+},
+"Q052": {
+"id": "jee-hostserver001-lsaosyr4",
+"year": "2024",
+"skill": "Hyperbolas whose equation contains a trigonometric parameter \u03b8"
+},
+"Q053": {
+"id": "jee-hostserver001-luxwe7n5",
+"year": "2024",
+"skill": "Hyperbola and ellipse sharing the same foci"
+},
+"Q054": {
+"id": "jee-hostserver001-lv2er3wn",
+"year": "2024",
+"skill": "Hyperbola with a parabola or a circle"
+},
+"Q055": {
+"id": "jee-hostserver001-lv3vef1a",
+"year": "2024",
+"skill": "Hyperbola with a parabola or a circle"
+},
+"Q056": {
+"id": "jee-hostserver001-lv5grwkp",
+"year": "2024",
+"skill": "Focal distances of a point on the hyperbola"
+},
+"Q057": {
+"id": "jee-hostserver001-m6qvbvyp",
+"year": "2025",
+"skill": "Focal distances of a point on the hyperbola"
+},
+"Q058": {
+"id": "jee-hostserver001-m6v42lco",
+"year": "2025",
+"skill": "Eccentricity and latus rectum of a hyperbola"
+},
+"Q059": {
+"id": "jee-hostserver001-m9dqjioi",
+"year": "2025",
+"skill": "Ellipse and hyperbola linked by eccentricity, latus rectum or common points"
+},
+"Q060": {
+"id": "jee-hostserver001-m9dunpl9",
+"year": "2025",
+"skill": "Equation from foci, vertices, directrix or eccentricity"
+},
+"Q061": {
+"id": "jee-hostserver001-m9dwmd9t",
+"year": "2025",
+"skill": "Focal distances of a point on the hyperbola"
+},
+"Q062": {
+"id": "jee-hostserver001-m9e5j7ik",
+"year": "2025",
+"skill": "Latus rectum as a chord through a focus"
+},
+"Q063": {
+"id": "jee-hostserver001-m9fnusev",
+"year": "2025",
+"skill": "Focal distances of a point on the hyperbola"
+},
+"Q064": {
+"id": "jee-hostserver001-m9gxgbcx",
+"year": "2025",
+"skill": "Equation from foci, vertices, directrix or eccentricity"
+},
+"Q065": {
+"id": "jee2025-jee_main_2025_02apr_s1_q18",
+"year": "2025",
+"skill": "Equation from foci, vertices, directrix or eccentricity"
+},
+"Q066": {
+"id": "jee2025-jee_main_2025_2201_s2_q16",
+"year": "2025",
+"skill": "Hyperbola and ellipse sharing the same foci"
+},
+"Q067": {
+"id": "jee2025-jee_main_2025_2401_s2_q23",
+"year": "2025",
+"skill": "Eccentricity and latus rectum of a hyperbola"
+},
+"Q068": {
+"id": "pyq-jm-2025-04-03-s1-mat-22",
+"year": "2025",
+"skill": "Focal distances of a point on the hyperbola"
+},
+"Q069": {
+"id": "pyq-jm-2026-01-21-s1-q12",
+"year": "2026",
+"skill": "Hyperbola and ellipse sharing the same foci"
+},
+"Q070": {
+"id": "pyq-jm-2026-01-22-s1-q20",
+"year": "2026",
+"skill": "Tangent in point form and slope form"
+},
+"Q071": {
+"id": "pyq-jm-2026-01-22-s2-q06",
+"year": "2026",
+"skill": "Focal distances of a point on the hyperbola"
+},
+"Q072": {
+"id": "pyq-jm-2026-01-23-s1-q10",
+"year": "2026",
+"skill": "Eccentricity and latus rectum of a hyperbola"
+},
+"Q073": {
+"id": "pyq-jm-2026-01-23-s2-q14",
+"year": "2026",
+"skill": "Eccentricity and latus rectum of a hyperbola"
+},
+"Q074": {
+"id": "pyq-jm-2026-01-28-s1-q23",
+"year": "2026",
+"skill": "Hyperbolas whose equation contains a trigonometric parameter \u03b8"
+},
+"Q075": {
+"id": "pyq-jm-2026-01-28-s2-q04",
+"year": "2026",
+"skill": "Hyperbola and ellipse sharing the same foci"
+},
+"Q076": {
+"id": "pyq-jm-2026-04-02-s2-q11",
+"year": "2026",
+"skill": "Rectangular hyperbola x\u00b2 \u2212 y\u00b2 = a\u00b2 and xy = c\u00b2"
+},
+"Q077": {
+"id": "pyq-jm-2026-04-04-s2-q11",
+"year": "2026",
+"skill": "Equation from foci, vertices, directrix or eccentricity"
+},
+"Q078": {
+"id": "pyq-jm-2026-04-05-s2-q13",
+"year": "2026",
+"skill": "Eccentricity and latus rectum of a hyperbola"
+},
+"Q079": {
+"id": "pyq-jm-2026-04-06-s1-q11",
+"year": "2026",
+"skill": "Hyperbola through a given point with a given axis length"
+}
+}

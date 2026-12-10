@@ -1,0 +1,1552 @@
+{
+"Q001": {
+"id": "jee-hostserver001-JtkUq44cynQYPh0c",
+"year": "2002",
+"skill": "Perpendicular axis theorem"
+},
+"Q002": {
+"id": "jee-hostserver001-atNumTaIjE3kMyJr",
+"year": "2002",
+"skill": "Rolling down an incline"
+},
+"Q003": {
+"id": "jee-hostserver001-pgWvSIEXyKTkCNra",
+"year": "2002",
+"skill": "Motion of the centre of mass under external forces"
+},
+"Q004": {
+"id": "jee-hostserver001-CIUadGcAS8eenG8f",
+"year": "2003",
+"skill": "Torque as the vector product r \u00d7 F"
+},
+"Q005": {
+"id": "jee-hostserver001-KZnaV6RylgRhrevz",
+"year": "2003",
+"skill": "Angular momentum of a particle"
+},
+"Q006": {
+"id": "jee-hostserver001-V3JegbNrsTWtXNtV",
+"year": "2003",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q007": {
+"id": "jee-hostserver001-2yrP77y91dEoBdH3",
+"year": "2004",
+"skill": "Conservation of angular momentum with changing moment of inertia"
+},
+"Q008": {
+"id": "jee-hostserver001-gnHchs5vfh53bMk9",
+"year": "2004",
+"skill": "Impulse and the impulse-momentum theorem"
+},
+"Q009": {
+"id": "jee-hostserver001-vnOj5CKUn7CTtjDi",
+"year": "2004",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q010": {
+"id": "jee-hostserver001-HTjKEbH5uWpwYOVP",
+"year": "2005",
+"skill": "Centre of mass of composite bodies and bodies with a cavity"
+},
+"Q011": {
+"id": "jee-hostserver001-0vCAeFI4lhK6kSEF",
+"year": "2006",
+"skill": "Conservation of linear momentum: explosions and recoil"
+},
+"Q012": {
+"id": "jee-hostserver001-amEaHEve22kHcp18",
+"year": "2006",
+"skill": "Impulse and the impulse-momentum theorem"
+},
+"Q013": {
+"id": "jee-hostserver001-KQJHwKrZeCnzHTDE",
+"year": "2007",
+"skill": "Rolling down an incline"
+},
+"Q014": {
+"id": "jee-hostserver001-QQ11TAciudDuQhyM",
+"year": "2007",
+"skill": "Central forces and constant angular momentum"
+},
+"Q015": {
+"id": "jee-hostserver001-Ze1uZpWlVA7Tw6eN",
+"year": "2007",
+"skill": "Centre of mass of composite bodies and bodies with a cavity"
+},
+"Q016": {
+"id": "jee-hostserver001-ZTrPc4vdtmcrBxoR",
+"year": "2008",
+"skill": "Parallel axis theorem"
+},
+"Q017": {
+"id": "jee-hostserver001-22tooMeZBtDgsgfY",
+"year": "2009",
+"skill": "Work, power and energy in rotation"
+},
+"Q018": {
+"id": "jee-hostserver001-0P1oWpeepv5X83HE",
+"year": "2011",
+"skill": "Conservation of angular momentum with changing moment of inertia"
+},
+"Q019": {
+"id": "jee-hostserver001-SkXe9OycfhSpUpyH",
+"year": "2011",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q020": {
+"id": "jee-hostserver001-xmtiN91wgRQTentL",
+"year": "2011",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q021": {
+"id": "jee-hostserver001-pArPnFOcPLv5DIR5",
+"year": "2013",
+"skill": "Friction and the start of pure rolling"
+},
+"Q022": {
+"id": "jee-hostserver001-2KZ8qDYvVby0twN7",
+"year": "2014",
+"skill": "Conditions for conservation of momentum and angular momentum"
+},
+"Q023": {
+"id": "jee-hostserver001-a6lKQHUSUq7mYL0t",
+"year": "2015",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q024": {
+"id": "jee-hostserver001-xgq9perk5vcVZ7Xu",
+"year": "2015",
+"skill": "Centre of mass of continuous bodies by integration"
+},
+"Q025": {
+"id": "jee-hostserver001-zAeid4s9T1Uzjbdo",
+"year": "2015",
+"skill": "Collisions in two dimensions"
+},
+"Q026": {
+"id": "jee-hostserver001-a1h7IOVtcxppkBerBLJqC",
+"year": "2016",
+"skill": "Perfectly inelastic collisions and loss of kinetic energy"
+},
+"Q027": {
+"id": "jee-hostserver001-5tyvIw22Ag2R0T7I22GXL",
+"year": "2017",
+"skill": "Rotational kinematics and linear-angular relations"
+},
+"Q028": {
+"id": "jee-hostserver001-MJRqack07GUqVV3WcQzZQ",
+"year": "2017",
+"skill": "Equilibrium of rods and beams: torque and force balance"
+},
+"Q029": {
+"id": "jee-hostserver001-vZk3cBXR23HJs2Pg",
+"year": "2017",
+"skill": "Moment of inertia by integration for non-uniform bodies"
+},
+"Q030": {
+"id": "jee-hostserver001-1jKxr2kiGFuwVxRZ",
+"year": "2018",
+"skill": "Moment of inertia of bodies with a cut-out"
+},
+"Q031": {
+"id": "jee-hostserver001-6ZE9CfSVinM7H5g2",
+"year": "2018",
+"skill": "Coefficient of restitution"
+},
+"Q032": {
+"id": "jee-hostserver001-F7lnlRb4qhAX6Utl",
+"year": "2018",
+"skill": "Parallel axis theorem"
+},
+"Q033": {
+"id": "jee-hostserver001-MX7f8MTbmBWWmGKZdy3BO",
+"year": "2018",
+"skill": "Collisions in two dimensions"
+},
+"Q034": {
+"id": "jee-hostserver001-0jF0u1j47RGMUIQmtSBcR",
+"year": "2019",
+"skill": "Central forces and constant angular momentum"
+},
+"Q035": {
+"id": "jee-hostserver001-13Mw2X2WaU5MnrKO4acsn",
+"year": "2019",
+"skill": "Centre of mass of composite bodies and bodies with a cavity"
+},
+"Q036": {
+"id": "jee-hostserver001-1uFXUrAa9gukbiy84h4lE",
+"year": "2019",
+"skill": "Parallel axis theorem"
+},
+"Q037": {
+"id": "jee-hostserver001-7IgcOr0hYSrQ4geKwMzue",
+"year": "2019",
+"skill": "Torque as the vector product r \u00d7 F"
+},
+"Q038": {
+"id": "jee-hostserver001-8yqzWUAQ844P7o6At6Iif",
+"year": "2019",
+"skill": "Moment of inertia by integration for non-uniform bodies"
+},
+"Q039": {
+"id": "jee-hostserver001-ANiozDvSSiYK3aYNBxrC5",
+"year": "2019",
+"skill": "Work, power and energy in rotation"
+},
+"Q040": {
+"id": "jee-hostserver001-BQVxm3CHxJjC3vPE0HQaI",
+"year": "2019",
+"skill": "Elastic collisions in one dimension"
+},
+"Q041": {
+"id": "jee-hostserver001-EZjw0xKukrq96OTweT4Ds",
+"year": "2019",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q042": {
+"id": "jee-hostserver001-IV0U97rDEiJcSEdkhLKlq",
+"year": "2019",
+"skill": "Rolling under an external force: pulled wheel, spool and yo-yo"
+},
+"Q043": {
+"id": "jee-hostserver001-J4UGaA7Sbv6AC8krkWEm0",
+"year": "2019",
+"skill": "Torque as the vector product r \u00d7 F"
+},
+"Q044": {
+"id": "jee-hostserver001-KNqMILrsamP2z6oBIv3rsa0w2w9jwzhlt2a",
+"year": "2019",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q045": {
+"id": "jee-hostserver001-OcTjHmAdk2nhPme9embPM",
+"year": "2019",
+"skill": "Conservation of angular momentum with changing moment of inertia"
+},
+"Q046": {
+"id": "jee-hostserver001-RdT8iUaE0q90yW6aBNDmT",
+"year": "2019",
+"skill": "Collisions in two dimensions"
+},
+"Q047": {
+"id": "jee-hostserver001-STSXzsJAOJzP7YaPPt3rsa0w2w9jx7p3q1v",
+"year": "2019",
+"skill": "Centre of mass of a system of particles"
+},
+"Q048": {
+"id": "jee-hostserver001-TXtHJA41WkRrlyAFFuWkc",
+"year": "2019",
+"skill": "Angular momentum of a particle"
+},
+"Q049": {
+"id": "jee-hostserver001-VK6Sm9R4lqQmcdH1T63rsa0w2w9jx3mfm29",
+"year": "2019",
+"skill": "Conservation of angular momentum with changing moment of inertia"
+},
+"Q050": {
+"id": "jee-hostserver001-VQNAfJ0JwW46dhyKi6RYv",
+"year": "2019",
+"skill": "Impulse and the impulse-momentum theorem"
+},
+"Q051": {
+"id": "jee-hostserver001-Xzv5EQELrubBDoHCOLTW1",
+"year": "2019",
+"skill": "Momentum and energy together in spring and wedge systems"
+},
+"Q052": {
+"id": "jee-hostserver001-Z4MHHZFbApzENkdU3nzvi",
+"year": "2019",
+"skill": "Moment of inertia of bodies with a cut-out"
+},
+"Q053": {
+"id": "jee-hostserver001-ZOH7x2AfDxczHnGbiP3rsa0w2w9jx3arxgq",
+"year": "2019",
+"skill": "Moment of inertia by integration for non-uniform bodies"
+},
+"Q054": {
+"id": "jee-hostserver001-bx5j2aS78IdEAxCatbPUM",
+"year": "2019",
+"skill": "Impulse and the impulse-momentum theorem"
+},
+"Q055": {
+"id": "jee-hostserver001-byPYPbwFgB0CXsY4IZ18hoxe66ijvzn0x28",
+"year": "2019",
+"skill": "Moment of inertia by integration for non-uniform bodies"
+},
+"Q056": {
+"id": "jee-hostserver001-kIjnqKIosJlYQlKYU63rsa0w2w9jx3pnzgb",
+"year": "2019",
+"skill": "Conservation of linear momentum: explosions and recoil"
+},
+"Q057": {
+"id": "jee-hostserver001-lIeeCoZEUWeWBWBfNL18hoxe66ijvzncp98",
+"year": "2019",
+"skill": "Torque as the vector product r \u00d7 F"
+},
+"Q058": {
+"id": "jee-hostserver001-n2loNcUjIP1k2lGyy23rsa0w2w9jwzk8ih4",
+"year": "2019",
+"skill": "Angular momentum of a particle"
+},
+"Q059": {
+"id": "jee-hostserver001-oZMeF2P5AgHl84kp3cyQY",
+"year": "2019",
+"skill": "Work, power and energy in rotation"
+},
+"Q060": {
+"id": "jee-hostserver001-q0YU7wqrVKQpxnGph0LZi",
+"year": "2019",
+"skill": "Rolling up an incline and energy methods"
+},
+"Q061": {
+"id": "jee-hostserver001-wW3kVUyxGg3tvpW4RzL2B",
+"year": "2019",
+"skill": "Rotational kinematics and linear-angular relations"
+},
+"Q062": {
+"id": "jee-hostserver001-xOFjq4w5TNhYpRHQdk7JK",
+"year": "2019",
+"skill": "Collision followed by projectile or pendulum motion"
+},
+"Q063": {
+"id": "jee-hostserver001-yOqMeIm73bAqkicZ6LtId",
+"year": "2019",
+"skill": "Perfectly inelastic collisions and loss of kinetic energy"
+},
+"Q064": {
+"id": "jee-hostserver001-ysXBZyKjbUp7UJb3f0DUM",
+"year": "2019",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q065": {
+"id": "jee-hostserver001-z1qdq6HCwPf3AM1IfK3rsa0w2w9jwzjh440",
+"year": "2019",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q066": {
+"id": "pyq-jm-2019-01-09-s1-phy-08",
+"year": "2019",
+"skill": "Perfectly inelastic collisions and loss of kinetic energy"
+},
+"Q067": {
+"id": "pyq-jm-2019-01-09-s1-phy-16",
+"year": "2019",
+"skill": "Centre of mass of composite bodies and bodies with a cavity"
+},
+"Q068": {
+"id": "pyq-jm-2019-01-09-s2-phy-02",
+"year": "2019",
+"skill": "Work, power and energy in rotation"
+},
+"Q069": {
+"id": "pyq-jm-2019-01-10-s2-phy-11",
+"year": "2019",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q070": {
+"id": "pyq-jm-2019-01-10-s2-phy-25",
+"year": "2019",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q071": {
+"id": "pyq-jm-2019-01-12-s2-phy-20",
+"year": "2019",
+"skill": "Elastic collisions in one dimension"
+},
+"Q072": {
+"id": "pyq-jm-2019-01-12-s2-phy-22",
+"year": "2019",
+"skill": "Parallel axis theorem"
+},
+"Q073": {
+"id": "jee-hostserver001-2p0E2TIZzrOYy5YhX67k9k2k5djt7ib",
+"year": "2020",
+"skill": "Radius of gyration"
+},
+"Q074": {
+"id": "jee-hostserver001-33inOzJ8YfmxkOUeU87k9k2k5gy7hvp",
+"year": "2020",
+"skill": "Collisions in two dimensions"
+},
+"Q075": {
+"id": "jee-hostserver001-387eAeopEkCP9blfALjgy2xukfaw5rij",
+"year": "2020",
+"skill": "Parallel axis theorem"
+},
+"Q076": {
+"id": "jee-hostserver001-3we6V8BsX7efGEzb5rjgy2xukfrmar8l",
+"year": "2020",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q077": {
+"id": "jee-hostserver001-5rx54d66X0ne3oXiZz7k9k2k5l9guhg",
+"year": "2020",
+"skill": "Collision followed by projectile or pendulum motion"
+},
+"Q078": {
+"id": "jee-hostserver001-60q1AvE0F7mWohQowPjgy2xukfhqolwj",
+"year": "2020",
+"skill": "Torque as the vector product r \u00d7 F"
+},
+"Q079": {
+"id": "jee-hostserver001-63epoaj6Pbm53RjYHOjgy2xukev2td6f",
+"year": "2020",
+"skill": "Collisions in two dimensions"
+},
+"Q080": {
+"id": "jee-hostserver001-9Dk8wkdWL3DydwK85Ajgy2xukg0j85o7",
+"year": "2020",
+"skill": "Centre of mass of continuous bodies by integration"
+},
+"Q081": {
+"id": "jee-hostserver001-9jCyQhEAs6eWjkTr4Q7k9k2k5hhldlt",
+"year": "2020",
+"skill": "Kinetic energy of rolling bodies"
+},
+"Q082": {
+"id": "jee-hostserver001-9nLXMWfGmnJhXCL0uDjgy2xukf23ezdn",
+"year": "2020",
+"skill": "Particle striking a rigid body"
+},
+"Q083": {
+"id": "jee-hostserver001-A1UXoiLznn3BR7xzfR7k9k2k5in4qlp",
+"year": "2020",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q084": {
+"id": "jee-hostserver001-BE7hgZymN0E2d9uhFNjgy2xukf6jrqfg",
+"year": "2020",
+"skill": "Conservation of angular momentum with changing moment of inertia"
+},
+"Q085": {
+"id": "jee-hostserver001-IQCSaFT4VQpb0jBksd7k9k2k5hgj558",
+"year": "2020",
+"skill": "Centre of mass of composite bodies and bodies with a cavity"
+},
+"Q086": {
+"id": "jee-hostserver001-JrssBZ51hSXvZY2mV2jgy2xukev12neo",
+"year": "2020",
+"skill": "Equilibrium of rods and beams: torque and force balance"
+},
+"Q087": {
+"id": "jee-hostserver001-NMunNWfWOtf3IRdAgWjgy2xukf3u81sh",
+"year": "2020",
+"skill": "Angular momentum of a rigid body and \u03c4 = dL/dt"
+},
+"Q088": {
+"id": "jee-hostserver001-OzEomHPTUr4lVTB0hqjgy2xukf6igngo",
+"year": "2020",
+"skill": "Perfectly inelastic collisions and loss of kinetic energy"
+},
+"Q089": {
+"id": "jee-hostserver001-P83tb12mV8X5UKg6k47k9k2k5ietaoz",
+"year": "2020",
+"skill": "Perfectly inelastic collisions and loss of kinetic energy"
+},
+"Q090": {
+"id": "jee-hostserver001-VNPKX8Peju0Jhnpzopjgy2xukg0bmoa7",
+"year": "2020",
+"skill": "Moment of inertia by integration for non-uniform bodies"
+},
+"Q091": {
+"id": "jee-hostserver001-Z1v8NC8U95YrjXGxT6jgy2xukexxod6m",
+"year": "2020",
+"skill": "Conservation of angular momentum with changing moment of inertia"
+},
+"Q092": {
+"id": "jee-hostserver001-ZS4gWWYemjATkd9Cr9jgy2xukfrtrg65",
+"year": "2020",
+"skill": "Collisions in two dimensions"
+},
+"Q093": {
+"id": "jee-hostserver001-bEtWbedAMiaQUiRiUYjgy2xukf258opx",
+"year": "2020",
+"skill": "Conservation of angular momentum with changing moment of inertia"
+},
+"Q094": {
+"id": "jee-hostserver001-kMziWJoYrtTekb2JBj7k9k2k5hhc2hz",
+"year": "2020",
+"skill": "Perfectly inelastic collisions and loss of kinetic energy"
+},
+"Q095": {
+"id": "jee-hostserver001-l13Df72BzP6e5PtSKUjgy2xukfyy8d0f",
+"year": "2020",
+"skill": "Collisions in two dimensions"
+},
+"Q096": {
+"id": "jee-hostserver001-lbTUQbol9VveYn7cut7k9k2k5dmi7d7",
+"year": "2020",
+"skill": "Work, power and energy in rotation"
+},
+"Q097": {
+"id": "jee-hostserver001-oXr1x48VLDRKi13kts7k9k2k5lbu1m2",
+"year": "2020",
+"skill": "Work, power and energy in rotation"
+},
+"Q098": {
+"id": "jee-hostserver001-oyneWIET0DZ1OgQbK57k9k2k5gw6mci",
+"year": "2020",
+"skill": "Centre of mass of composite bodies and bodies with a cavity"
+},
+"Q099": {
+"id": "jee-hostserver001-qgdOpGBjkYAFKHd8zUjgy2xukfaj3opk",
+"year": "2020",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q100": {
+"id": "jee-hostserver001-u9CwJJkzFTx8gwZ5IU7k9k2k5kv9tjp",
+"year": "2020",
+"skill": "Centre of mass of continuous bodies by integration"
+},
+"Q101": {
+"id": "jee-hostserver001-uR7FEcBbUtA0FRhi44jgy2xukff3xry6",
+"year": "2020",
+"skill": "Conservation of angular momentum with changing moment of inertia"
+},
+"Q102": {
+"id": "jee-hostserver001-wXxeYhCfgk1xEq5wzGjgy2xukev0ufcj",
+"year": "2020",
+"skill": "Equilibrium of rods and beams: torque and force balance"
+},
+"Q103": {
+"id": "jee-hostserver001-xgguUJAR2MMkuQ4aev7k9k2k5gveqgd",
+"year": "2020",
+"skill": "Particle striking a rigid body"
+},
+"Q104": {
+"id": "jee-hostserver001-zT4AYz1QoP2zM4t8cfjgy2xukfl1siq0",
+"year": "2020",
+"skill": "Parallel axis theorem"
+},
+"Q105": {
+"id": "jee-hostserver001-zTlAV3WQ2y9aq5LyEf7k9k2k5dp58vh",
+"year": "2020",
+"skill": "Centre of mass of a system of particles"
+},
+"Q106": {
+"id": "pyq-jm-2020-09-02-s2-q21",
+"year": "2020",
+"skill": "Collisions in two dimensions"
+},
+"Q107": {
+"id": "pyq-jm-2020-09-02-s2-q22",
+"year": "2020",
+"skill": "Centre of mass of composite bodies and bodies with a cavity"
+},
+"Q108": {
+"id": "pyq-jm-2020-09-03-s1-phy-12",
+"year": "2020",
+"skill": "Moment of inertia by integration for non-uniform bodies"
+},
+"Q109": {
+"id": "pyq-jm-2020-09-03-s2-phy-10",
+"year": "2020",
+"skill": "Collision followed by projectile or pendulum motion"
+},
+"Q110": {
+"id": "pyq-jm-2020-09-03-s2-phy-22",
+"year": "2020",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q111": {
+"id": "pyq-jm-2020-09-04-s1-q21",
+"year": "2020",
+"skill": "Moment of inertia of bodies with a cut-out"
+},
+"Q112": {
+"id": "jee-hostserver001-16kFcexlMjLkKgTlXA1kmj3ys5s",
+"year": "2021",
+"skill": "Rotational kinematics and linear-angular relations"
+},
+"Q113": {
+"id": "jee-hostserver001-1krpq8sv4",
+"year": "2021",
+"skill": "Rolling down an incline"
+},
+"Q114": {
+"id": "jee-hostserver001-1krpqef5y",
+"year": "2021",
+"skill": "Particle striking a rigid body"
+},
+"Q115": {
+"id": "jee-hostserver001-1krqchuow",
+"year": "2021",
+"skill": "Kinetic energy of rolling bodies"
+},
+"Q116": {
+"id": "jee-hostserver001-1krqf0jpc",
+"year": "2021",
+"skill": "Rolling down an incline"
+},
+"Q117": {
+"id": "jee-hostserver001-1krqfvxc1",
+"year": "2021",
+"skill": "Rotational kinematics and linear-angular relations"
+},
+"Q118": {
+"id": "jee-hostserver001-1krsu72qd",
+"year": "2021",
+"skill": "Rolling down an incline"
+},
+"Q119": {
+"id": "jee-hostserver001-1krsuvhom",
+"year": "2021",
+"skill": "Conservation of linear momentum: explosions and recoil"
+},
+"Q120": {
+"id": "jee-hostserver001-1krsxosyr",
+"year": "2021",
+"skill": "Centre of mass of continuous bodies by integration"
+},
+"Q121": {
+"id": "jee-hostserver001-1krsy2kia",
+"year": "2021",
+"skill": "Pure rolling condition and velocity of points"
+},
+"Q122": {
+"id": "jee-hostserver001-1krudvskt",
+"year": "2021",
+"skill": "Radius of gyration"
+},
+"Q123": {
+"id": "jee-hostserver001-1krumn9t7",
+"year": "2021",
+"skill": "Elastic collisions in one dimension"
+},
+"Q124": {
+"id": "jee-hostserver001-1krunysm5",
+"year": "2021",
+"skill": "Angular momentum of a particle"
+},
+"Q125": {
+"id": "jee-hostserver001-1krwcrwzr",
+"year": "2021",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q126": {
+"id": "jee-hostserver001-1krytrx69",
+"year": "2021",
+"skill": "Elastic collisions in one dimension"
+},
+"Q127": {
+"id": "jee-hostserver001-1ktbo6v5p",
+"year": "2021",
+"skill": "Parallel axis theorem"
+},
+"Q128": {
+"id": "jee-hostserver001-1kte0gtvo",
+"year": "2021",
+"skill": "Parallel axis theorem"
+},
+"Q129": {
+"id": "jee-hostserver001-1ktfjwrjv",
+"year": "2021",
+"skill": "Conservation of angular momentum with changing moment of inertia"
+},
+"Q130": {
+"id": "jee-hostserver001-1kth2w92x",
+"year": "2021",
+"skill": "Collisions in two dimensions"
+},
+"Q131": {
+"id": "jee-hostserver001-1kth5aj8v",
+"year": "2021",
+"skill": "Angular momentum of a particle"
+},
+"Q132": {
+"id": "jee-hostserver001-1ktjn2zdu",
+"year": "2021",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q133": {
+"id": "jee-hostserver001-1ktmwpjl2",
+"year": "2021",
+"skill": "Work, power and energy in rotation"
+},
+"Q134": {
+"id": "jee-hostserver001-6nZNN9AOHV44hCapKn1kmhnzy6b",
+"year": "2021",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q135": {
+"id": "jee-hostserver001-Aejy47VGdRb9oO108b1kmkaney0",
+"year": "2021",
+"skill": "Rolling up an incline and energy methods"
+},
+"Q136": {
+"id": "jee-hostserver001-D69V8gdvhXmgTfrdPW1klrifuhg",
+"year": "2021",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q137": {
+"id": "jee-hostserver001-EBY84tAudUadnrGYPm1kmiq73xb",
+"year": "2021",
+"skill": "Torque as the vector product r \u00d7 F"
+},
+"Q138": {
+"id": "jee-hostserver001-GggYuVILuLH4LnAfDQ1kmlvtyoe",
+"year": "2021",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q139": {
+"id": "jee-hostserver001-IerYEirovFn3oJiZwY1kmkr269n",
+"year": "2021",
+"skill": "Conservation of angular momentum with changing moment of inertia"
+},
+"Q140": {
+"id": "jee-hostserver001-LF4awbZatQIQqlimkF1klthd0p0",
+"year": "2021",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q141": {
+"id": "jee-hostserver001-LJLtggkvzeGoqA59qc1kltj841t",
+"year": "2021",
+"skill": "Elastic collisions in one dimension"
+},
+"Q142": {
+"id": "jee-hostserver001-Ow5QPa9CPracEp8nxT1klrijx54",
+"year": "2021",
+"skill": "Collisions in two dimensions"
+},
+"Q143": {
+"id": "jee-hostserver001-T09mnlLnVs7w7irjhv1klt3s3yq",
+"year": "2021",
+"skill": "Momentum and kinetic energy relations"
+},
+"Q144": {
+"id": "jee-hostserver001-WuHXW7gUgdMYj1BN9V1kluncx9i",
+"year": "2021",
+"skill": "Work, power and energy in rotation"
+},
+"Q145": {
+"id": "jee-hostserver001-eQjN0E1T8XZN1OX0PR1klrouc8s",
+"year": "2021",
+"skill": "Momentum and kinetic energy relations"
+},
+"Q146": {
+"id": "jee-hostserver001-lyk0mQOQje3YjZEInA1kmiou8ta",
+"year": "2021",
+"skill": "Collision followed by projectile or pendulum motion"
+},
+"Q147": {
+"id": "jee-hostserver001-umi1KK6mmaGVfwcv5z1klrp546p",
+"year": "2021",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q148": {
+"id": "jee-hostserver001-wQEYxGZIs3cHnLxTc61kmlw4y83",
+"year": "2021",
+"skill": "Rolling under an external force: pulled wheel, spool and yo-yo"
+},
+"Q149": {
+"id": "pyq-jm-2021-02-24-s2-q03",
+"year": "2021",
+"skill": "Centre of mass of composite bodies and bodies with a cavity"
+},
+"Q150": {
+"id": "pyq-jm-2021-03-16-s1-q25",
+"year": "2021",
+"skill": "Conservation of linear momentum: explosions and recoil"
+},
+"Q151": {
+"id": "pyq-jm-2021-03-16-s1-q26",
+"year": "2021",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q152": {
+"id": "pyq-jm-2021-03-17-s1-q06",
+"year": "2021",
+"skill": "Angular momentum of a particle"
+},
+"Q153": {
+"id": "pyq-jm-2021-03-17-s1-q10",
+"year": "2021",
+"skill": "Torque as the vector product r \u00d7 F"
+},
+"Q154": {
+"id": "pyq-jm-2021-03-17-s1-q29",
+"year": "2021",
+"skill": "Rolling down an incline"
+},
+"Q155": {
+"id": "pyq-jm-2021-03-17-s2-q05",
+"year": "2021",
+"skill": "Momentum and energy together in spring and wedge systems"
+},
+"Q156": {
+"id": "pyq-jm-2021-03-18-s2-q02",
+"year": "2021",
+"skill": "Elastic collisions in one dimension"
+},
+"Q157": {
+"id": "pyq-jm-2021-07-20-s2-phy-18",
+"year": "2021",
+"skill": "Momentum and kinetic energy relations"
+},
+"Q158": {
+"id": "pyq-jm-2021-07-25-s1-q16",
+"year": "2021",
+"skill": "Impulse and the impulse-momentum theorem"
+},
+"Q159": {
+"id": "pyq-jm-2021-07-27-s1-phy-12",
+"year": "2021",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q160": {
+"id": "pyq-jm-2021-07-27-s2-phy-07",
+"year": "2021",
+"skill": "Rotational kinematics and linear-angular relations"
+},
+"Q161": {
+"id": "pyq-jm-2021-08-26-s1-q22",
+"year": "2021",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q162": {
+"id": "pyq-jm-2021-08-27-s2-q23",
+"year": "2021",
+"skill": "Collision followed by projectile or pendulum motion"
+},
+"Q163": {
+"id": "pyq-jm-2021-08-31-s2-q08",
+"year": "2021",
+"skill": "Conservation of linear momentum: explosions and recoil"
+},
+"Q164": {
+"id": "jee-hostserver001-1l546u8pk",
+"year": "2022",
+"skill": "Conservation of linear momentum: explosions and recoil"
+},
+"Q165": {
+"id": "jee-hostserver001-1l54vvmmr",
+"year": "2022",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q166": {
+"id": "jee-hostserver001-1l55joigw",
+"year": "2022",
+"skill": "Rotational kinematics and linear-angular relations"
+},
+"Q167": {
+"id": "jee-hostserver001-1l56a962e",
+"year": "2022",
+"skill": "Angular momentum of a particle"
+},
+"Q168": {
+"id": "jee-hostserver001-1l56aadtz",
+"year": "2022",
+"skill": "Perfectly inelastic collisions and loss of kinetic energy"
+},
+"Q169": {
+"id": "jee-hostserver001-1l57pqga0",
+"year": "2022",
+"skill": "Centre of mass of a system of particles"
+},
+"Q170": {
+"id": "jee-hostserver001-1l57pusel",
+"year": "2022",
+"skill": "Elastic collisions in one dimension"
+},
+"Q171": {
+"id": "jee-hostserver001-1l58bgm1n",
+"year": "2022",
+"skill": "Conservation of angular momentum with changing moment of inertia"
+},
+"Q172": {
+"id": "jee-hostserver001-1l58hgpl0",
+"year": "2022",
+"skill": "Kinetic energy of rolling bodies"
+},
+"Q173": {
+"id": "jee-hostserver001-1l58idx58",
+"year": "2022",
+"skill": "Impulse and the impulse-momentum theorem"
+},
+"Q174": {
+"id": "jee-hostserver001-1l59pv08s",
+"year": "2022",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q175": {
+"id": "jee-hostserver001-1l5ak88g7",
+"year": "2022",
+"skill": "Torque as the vector product r \u00d7 F"
+},
+"Q176": {
+"id": "jee-hostserver001-1l5c4u6zp",
+"year": "2022",
+"skill": "Equilibrium of rods and beams: torque and force balance"
+},
+"Q177": {
+"id": "jee-hostserver001-1l6dxzpz1",
+"year": "2022",
+"skill": "Rolling down an incline"
+},
+"Q178": {
+"id": "jee-hostserver001-1l6f4foje",
+"year": "2022",
+"skill": "Impulse and the impulse-momentum theorem"
+},
+"Q179": {
+"id": "jee-hostserver001-1l6f5hcxe",
+"year": "2022",
+"skill": "Centre of mass of a system of particles"
+},
+"Q180": {
+"id": "jee-hostserver001-1l6gnhwwx",
+"year": "2022",
+"skill": "Work, power and energy in rotation"
+},
+"Q181": {
+"id": "jee-hostserver001-1l6i0cv9h",
+"year": "2022",
+"skill": "Impulse and the impulse-momentum theorem"
+},
+"Q182": {
+"id": "jee-hostserver001-1l6i21mj2",
+"year": "2022",
+"skill": "Radius of gyration"
+},
+"Q183": {
+"id": "jee-hostserver001-1l6jk2emh",
+"year": "2022",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q184": {
+"id": "jee-hostserver001-1l6m9py5f",
+"year": "2022",
+"skill": "Impulse and the impulse-momentum theorem"
+},
+"Q185": {
+"id": "jee-hostserver001-1l6ntkra9",
+"year": "2022",
+"skill": "Centre of mass of continuous bodies by integration"
+},
+"Q186": {
+"id": "jee-hostserver001-1l6p4a8py",
+"year": "2022",
+"skill": "Centre of mass of a system of particles"
+},
+"Q187": {
+"id": "jee-hostserver001-1l6rhg0hg",
+"year": "2022",
+"skill": "Momentum and kinetic energy relations"
+},
+"Q188": {
+"id": "jee-hostserver001-1l6rhk51x",
+"year": "2022",
+"skill": "Torque as the vector product r \u00d7 F"
+},
+"Q189": {
+"id": "pyq-jm-2022-06-28-s2-phy-29",
+"year": "2022",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q190": {
+"id": "pyq-jm-2022-06-29-s1-phy-04",
+"year": "2022",
+"skill": "Angular momentum of a rigid body and \u03c4 = dL/dt"
+},
+"Q191": {
+"id": "pyq-jm-2022-07-26-s1-phy-17",
+"year": "2022",
+"skill": "Momentum and energy together in spring and wedge systems"
+},
+"Q192": {
+"id": "pyq-jm-2022-07-27-s2-phy-29",
+"year": "2022",
+"skill": "Rolling under an external force: pulled wheel, spool and yo-yo"
+},
+"Q193": {
+"id": "pyq-jm-2022-07-28-s1-phy-30",
+"year": "2022",
+"skill": "Parallel axis theorem"
+},
+"Q194": {
+"id": "jee-hostserver001-1ldnz6bcx",
+"year": "2023",
+"skill": "Parallel axis theorem"
+},
+"Q195": {
+"id": "jee-hostserver001-1ldpkmvgy",
+"year": "2023",
+"skill": "Impulse and the impulse-momentum theorem"
+},
+"Q196": {
+"id": "jee-hostserver001-1ldpmwopd",
+"year": "2023",
+"skill": "Kinetic energy of rolling bodies"
+},
+"Q197": {
+"id": "jee-hostserver001-1ldr2fn46",
+"year": "2023",
+"skill": "Collision followed by projectile or pendulum motion"
+},
+"Q198": {
+"id": "jee-hostserver001-1ldr31zsc",
+"year": "2023",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q199": {
+"id": "jee-hostserver001-1ldsq2v76",
+"year": "2023",
+"skill": "Kinetic energy of rolling bodies"
+},
+"Q200": {
+"id": "jee-hostserver001-1ldtzxyz7",
+"year": "2023",
+"skill": "Parallel axis theorem"
+},
+"Q201": {
+"id": "jee-hostserver001-1ldu00t6f",
+"year": "2023",
+"skill": "Elastic collisions in one dimension"
+},
+"Q202": {
+"id": "jee-hostserver001-1ldws2rrh",
+"year": "2023",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q203": {
+"id": "jee-hostserver001-1lgp0utju",
+"year": "2023",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q204": {
+"id": "jee-hostserver001-1lgq1a943",
+"year": "2023",
+"skill": "Conservation of linear momentum: explosions and recoil"
+},
+"Q205": {
+"id": "jee-hostserver001-1lgq3lykk",
+"year": "2023",
+"skill": "Kinetic energy of rolling bodies"
+},
+"Q206": {
+"id": "jee-hostserver001-1lgrjp53g",
+"year": "2023",
+"skill": "Kinetic energy of rolling bodies"
+},
+"Q207": {
+"id": "jee-hostserver001-1lguxz2s9",
+"year": "2023",
+"skill": "Impulse and the impulse-momentum theorem"
+},
+"Q208": {
+"id": "jee-hostserver001-1lguyo8ek",
+"year": "2023",
+"skill": "Parallel axis theorem"
+},
+"Q209": {
+"id": "jee-hostserver001-1lgvr89zh",
+"year": "2023",
+"skill": "Conditions for conservation of momentum and angular momentum"
+},
+"Q210": {
+"id": "jee-hostserver001-1lgyff41o",
+"year": "2023",
+"skill": "Perfectly inelastic collisions and loss of kinetic energy"
+},
+"Q211": {
+"id": "jee-hostserver001-1lh02ipzk",
+"year": "2023",
+"skill": "Momentum and kinetic energy relations"
+},
+"Q212": {
+"id": "jee-hostserver001-1lh02pimk",
+"year": "2023",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q213": {
+"id": "jee-hostserver001-1lh25v73h",
+"year": "2023",
+"skill": "Parallel axis theorem"
+},
+"Q214": {
+"id": "jee-hostserver001-1lh31p7nb",
+"year": "2023",
+"skill": "Radius of gyration"
+},
+"Q215": {
+"id": "jee-hostserver001-ldo7la9t",
+"year": "2023",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q216": {
+"id": "jee-hostserver001-ldo7mp7p",
+"year": "2023",
+"skill": "Coefficient of restitution"
+},
+"Q217": {
+"id": "jee-hostserver001-lgnz71sz",
+"year": "2023",
+"skill": "Radius of gyration"
+},
+"Q218": {
+"id": "pyq-jm-2023-04-10-s2-q53",
+"year": "2023",
+"skill": "Torque as the vector product r \u00d7 F"
+},
+"Q219": {
+"id": "pyq-jm-2023-04-13-s1-q34",
+"year": "2023",
+"skill": "Momentum and kinetic energy relations"
+},
+"Q220": {
+"id": "jee-hostserver001-1lsg70wif",
+"year": "2024",
+"skill": "Conservation of angular momentum with changing moment of inertia"
+},
+"Q221": {
+"id": "jee-hostserver001-1lsgd0f2p",
+"year": "2024",
+"skill": "Angular momentum of a particle"
+},
+"Q222": {
+"id": "jee-hostserver001-1lsgx468k",
+"year": "2024",
+"skill": "Impulse and the impulse-momentum theorem"
+},
+"Q223": {
+"id": "jee-hostserver001-jaoe38c1lsc3p10j",
+"year": "2024",
+"skill": "Perfectly inelastic collisions and loss of kinetic energy"
+},
+"Q224": {
+"id": "jee-hostserver001-jaoe38c1lsd8digo",
+"year": "2024",
+"skill": "Angular momentum of a particle"
+},
+"Q225": {
+"id": "jee-hostserver001-jaoe38c1lsd8itby",
+"year": "2024",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q226": {
+"id": "jee-hostserver001-jaoe38c1lse684ye",
+"year": "2024",
+"skill": "Momentum and kinetic energy relations"
+},
+"Q227": {
+"id": "jee-hostserver001-jaoe38c1lse6pfvb",
+"year": "2024",
+"skill": "Kinetic energy of rolling bodies"
+},
+"Q228": {
+"id": "jee-hostserver001-jaoe38c1lsf22kej",
+"year": "2024",
+"skill": "Rolling down an incline"
+},
+"Q229": {
+"id": "jee-hostserver001-jaoe38c1lsfm7qam",
+"year": "2024",
+"skill": "Angular momentum of a particle"
+},
+"Q230": {
+"id": "jee-hostserver001-lsanle50",
+"year": "2024",
+"skill": "Angular momentum of a rigid body and \u03c4 = dL/dt"
+},
+"Q231": {
+"id": "jee-hostserver001-lsblm9u6",
+"year": "2024",
+"skill": "Centre of mass of a system of particles"
+},
+"Q232": {
+"id": "jee-hostserver001-luxwdn7o",
+"year": "2024",
+"skill": "Rolling down an incline"
+},
+"Q233": {
+"id": "jee-hostserver001-luz2uzm2",
+"year": "2024",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q234": {
+"id": "jee-hostserver001-lv0vy02i",
+"year": "2024",
+"skill": "Rolling up an incline and energy methods"
+},
+"Q235": {
+"id": "jee-hostserver001-lv2eryu7",
+"year": "2024",
+"skill": "Centre of mass of a system of particles"
+},
+"Q236": {
+"id": "jee-hostserver001-lv3vefxa",
+"year": "2024",
+"skill": "Conservation of angular momentum with changing moment of inertia"
+},
+"Q237": {
+"id": "jee-hostserver001-lv9s25k9",
+"year": "2024",
+"skill": "Kinetic energy of rolling bodies"
+},
+"Q238": {
+"id": "jee-hostserver001-lvb29eoa",
+"year": "2024",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q239": {
+"id": "pyq-jm-2024-01-27-s1-phy-39",
+"year": "2024",
+"skill": "Momentum and kinetic energy relations"
+},
+"Q240": {
+"id": "pyq-jm-2024-01-27-s1-phy-60",
+"year": "2024",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q241": {
+"id": "pyq-jm-2024-01-30-s1-phy-28",
+"year": "2024",
+"skill": "Conservation of angular momentum with changing moment of inertia"
+},
+"Q242": {
+"id": "pyq-jm-2024-02-01-s1-phy-16",
+"year": "2024",
+"skill": "Collision followed by projectile or pendulum motion"
+},
+"Q243": {
+"id": "pyq-jm-2024-02-01-s2-phy-05",
+"year": "2024",
+"skill": "Rolling up an incline and energy methods"
+},
+"Q244": {
+"id": "pyq-jm-2024-04-05-s1-phy-11",
+"year": "2024",
+"skill": "Radius of gyration"
+},
+"Q245": {
+"id": "pyq-jm-2024-04-08-s1-phy-01",
+"year": "2024",
+"skill": "Momentum and kinetic energy relations"
+},
+"Q246": {
+"id": "pyq-jm-2024-04-08-s1-phy-18",
+"year": "2024",
+"skill": "Conservation of linear momentum: explosions and recoil"
+},
+"Q247": {
+"id": "pyq-jm-2024-04-08-s1-phy-21",
+"year": "2024",
+"skill": "Centre of mass of composite bodies and bodies with a cavity"
+},
+"Q248": {
+"id": "pyq-jm-2024-04-09-s1-phy-16",
+"year": "2024",
+"skill": "Equilibrium of rods and beams: torque and force balance"
+},
+"Q249": {
+"id": "jee-hostserver001-m6qvblt7",
+"year": "2025",
+"skill": "Angular momentum of a particle"
+},
+"Q250": {
+"id": "jee-hostserver001-m6rja0g8",
+"year": "2025",
+"skill": "Equilibrium of rods and beams: torque and force balance"
+},
+"Q251": {
+"id": "jee-hostserver001-m6rp5u2s",
+"year": "2025",
+"skill": "Torque as the vector product r \u00d7 F"
+},
+"Q252": {
+"id": "jee-hostserver001-m6srmy4o",
+"year": "2025",
+"skill": "Centre of mass of composite bodies and bodies with a cavity"
+},
+"Q253": {
+"id": "jee-hostserver001-m6t9xvoz",
+"year": "2025",
+"skill": "Work, power and energy in rotation"
+},
+"Q254": {
+"id": "jee-hostserver001-m6ulvpn1",
+"year": "2025",
+"skill": "Rolling down an incline"
+},
+"Q255": {
+"id": "jee-hostserver001-m6v426tx",
+"year": "2025",
+"skill": "Kinetic energy of rolling bodies"
+},
+"Q256": {
+"id": "jee-hostserver001-m6v42h24",
+"year": "2025",
+"skill": "Rolling down an incline"
+},
+"Q257": {
+"id": "jee-hostserver001-m9dnmwcl",
+"year": "2025",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q258": {
+"id": "jee-hostserver001-m9dunp8m",
+"year": "2025",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q259": {
+"id": "jee-hostserver001-m9e5j2f6",
+"year": "2025",
+"skill": "Parallel axis theorem"
+},
+"Q260": {
+"id": "jee-hostserver001-m9ghxmvv",
+"year": "2025",
+"skill": "Central forces and constant angular momentum"
+},
+"Q261": {
+"id": "jee-hostserver001-m9ghxmzt",
+"year": "2025",
+"skill": "Rolling down an incline"
+},
+"Q262": {
+"id": "jee2025-jee_main_2025_02apr_s1_q44",
+"year": "2025",
+"skill": "Work, power and energy in rotation"
+},
+"Q263": {
+"id": "jee2025-jee_main_2025_2201_s1_q46",
+"year": "2025",
+"skill": "Angular momentum of a particle"
+},
+"Q264": {
+"id": "jee2025-jee_main_2025_2301_s1_q26",
+"year": "2025",
+"skill": "Rolling down an incline"
+},
+"Q265": {
+"id": "jee2025-jee_main_2025_2401_s1_q37",
+"year": "2025",
+"skill": "Angular momentum of a particle"
+},
+"Q266": {
+"id": "jee2025-jee_main_2025_2801_s1_q47",
+"year": "2025",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q267": {
+"id": "jee2025-jee_main_2025_2801_s1_q49",
+"year": "2025",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q268": {
+"id": "jee2025-jee_main_2025_2901_s1_q49",
+"year": "2025",
+"skill": "Torque as the vector product r \u00d7 F"
+},
+"Q269": {
+"id": "pyq-jm-2025-01-22-s1-phy-15",
+"year": "2025",
+"skill": "Moment of inertia of bodies with a cut-out"
+},
+"Q270": {
+"id": "pyq-jm-2025-01-28-s1-phy-19",
+"year": "2025",
+"skill": "Centre of mass of continuous bodies by integration"
+},
+"Q271": {
+"id": "pyq-jm-2025-01-29-s2-phy-09",
+"year": "2025",
+"skill": "Angular momentum of a particle"
+},
+"Q272": {
+"id": "pyq-jm-2025-01-29-s2-phy-14",
+"year": "2025",
+"skill": "Elastic collisions in one dimension"
+},
+"Q273": {
+"id": "pyq-jm-2025-04-02-s1-phy-03",
+"year": "2025",
+"skill": "Torque as the vector product r \u00d7 F"
+},
+"Q274": {
+"id": "pyq-jm-2025-04-02-s2-phy-22",
+"year": "2025",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q275": {
+"id": "pyq-jm-2025-04-03-s1-phy-19",
+"year": "2025",
+"skill": "Rolling under an external force: pulled wheel, spool and yo-yo"
+},
+"Q276": {
+"id": "pyq-jm-2025-04-03-s2-phy-07",
+"year": "2025",
+"skill": "Momentum and energy together in spring and wedge systems"
+},
+"Q277": {
+"id": "pyq-jm-2025-04-04-s1-phy-12",
+"year": "2025",
+"skill": "Torque as the vector product r \u00d7 F"
+},
+"Q278": {
+"id": "pyq-jm-2025-04-07-s1-phy-25",
+"year": "2025",
+"skill": "Parallel axis theorem"
+},
+"Q279": {
+"id": "pyq-jm-2025-04-08-s2-phy-25",
+"year": "2025",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q280": {
+"id": "pyq-jm-2026-01-21-s1-q34",
+"year": "2026",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q281": {
+"id": "pyq-jm-2026-01-21-s1-q46",
+"year": "2026",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q282": {
+"id": "pyq-jm-2026-01-21-s2-q30",
+"year": "2026",
+"skill": "Angular momentum of a particle"
+},
+"Q283": {
+"id": "pyq-jm-2026-01-21-s2-q45",
+"year": "2026",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q284": {
+"id": "pyq-jm-2026-01-22-s1-q44",
+"year": "2026",
+"skill": "Parallel axis theorem"
+},
+"Q285": {
+"id": "pyq-jm-2026-01-22-s1-q46",
+"year": "2026",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q286": {
+"id": "pyq-jm-2026-01-22-s2-q36",
+"year": "2026",
+"skill": "Momentum and kinetic energy relations"
+},
+"Q287": {
+"id": "pyq-jm-2026-01-22-s2-q42",
+"year": "2026",
+"skill": "Particle striking a rigid body"
+},
+"Q288": {
+"id": "pyq-jm-2026-01-22-s2-q49",
+"year": "2026",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q289": {
+"id": "pyq-jm-2026-01-23-s1-q28",
+"year": "2026",
+"skill": "Collision followed by projectile or pendulum motion"
+},
+"Q290": {
+"id": "pyq-jm-2026-01-23-s1-q32",
+"year": "2026",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q291": {
+"id": "pyq-jm-2026-01-23-s1-q33",
+"year": "2026",
+"skill": "Perfectly inelastic collisions and loss of kinetic energy"
+},
+"Q292": {
+"id": "pyq-jm-2026-01-23-s1-q34",
+"year": "2026",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q293": {
+"id": "pyq-jm-2026-01-23-s2-q30",
+"year": "2026",
+"skill": "Conservation of linear momentum: explosions and recoil"
+},
+"Q294": {
+"id": "pyq-jm-2026-01-24-s1-q37",
+"year": "2026",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q295": {
+"id": "pyq-jm-2026-01-24-s2-q44",
+"year": "2026",
+"skill": "Work, power and energy in rotation"
+},
+"Q296": {
+"id": "pyq-jm-2026-01-24-s2-q47",
+"year": "2026",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q297": {
+"id": "pyq-jm-2026-01-28-s1-q36",
+"year": "2026",
+"skill": "Moment of inertia of systems of particles and joined bodies"
+},
+"Q298": {
+"id": "pyq-jm-2026-01-28-s1-q47",
+"year": "2026",
+"skill": "Radius of gyration"
+},
+"Q299": {
+"id": "pyq-jm-2026-01-28-s2-q43",
+"year": "2026",
+"skill": "Angular momentum of a particle"
+},
+"Q300": {
+"id": "pyq-jm-2026-04-02-s1-q29",
+"year": "2026",
+"skill": "Angular momentum of a particle"
+},
+"Q301": {
+"id": "pyq-jm-2026-04-02-s1-q31",
+"year": "2026",
+"skill": "Rotational kinematics and linear-angular relations"
+},
+"Q302": {
+"id": "pyq-jm-2026-04-02-s2-q28",
+"year": "2026",
+"skill": "Motion of the centre of mass under external forces"
+},
+"Q303": {
+"id": "pyq-jm-2026-04-04-s1-q30",
+"year": "2026",
+"skill": "Moment of inertia of standard bodies"
+},
+"Q304": {
+"id": "pyq-jm-2026-04-05-s2-q30",
+"year": "2026",
+"skill": "Rotational kinematics and linear-angular relations"
+},
+"Q305": {
+"id": "pyq-jm-2026-04-05-s2-q31",
+"year": "2026",
+"skill": "Rolling up an incline and energy methods"
+},
+"Q306": {
+"id": "pyq-jm-2026-04-06-s1-q31",
+"year": "2026",
+"skill": "Torque and angular acceleration: \u03c4 = I\u03b1"
+},
+"Q307": {
+"id": "pyq-jm-2026-04-06-s1-q33",
+"year": "2026",
+"skill": "Centre of mass of a system of particles"
+},
+"Q308": {
+"id": "pyq-jm-2026-04-06-s2-phy-28",
+"year": "2026",
+"skill": "Rolling under an external force: pulled wheel, spool and yo-yo"
+},
+"Q309": {
+"id": "pyq-jm-2026-04-06-s2-phy-32",
+"year": "2026",
+"skill": "Motion of the centre of mass under external forces"
+},
+"Q310": {
+"id": "pyq-jm-2026-04-08-s2-phy-32",
+"year": "2026",
+"skill": "Friction and the start of pure rolling"
+}
+}

@@ -1,0 +1,58 @@
+# Complex Numbers: toughness and pictures
+
+Real JEE Main 2019-26: 144 questions, easy/medium/hard 7/46/46 %, pictures 0%. Anchors (48 types): 8/46/46 %. In scope 49 types, 6 asked twice -> 55 questions if every type is asked; pictures: yes 0 types, depends 0.
+
+Bhokal levels: easy = 1-2, medium = 3, hard = 4-5 (= our L1-2 / L3 / L4). Write each question EXACTLY AS HARD AS its anchor.
+
+| type | topic > subtopic | map level | real E/M/H | picture | x | anchor (level, year, picture) |
+|---|---|---|---|---|---|---|
+| CN01 Powers of i and of (1+i)/(1-i): period 4 | Algebra of complex numbers > Powers of i and sums of powers of i | 1-4 | 0/3/1 | no 0% | 1 | jee-hostserver001-lv5gsy4m (medium, 2024, no fig) |
+| CN02 Reduce to a + ib and use the two parts | Algebra of complex numbers > Sum, product and quotient of complex numbers in a+ | 2-4 | 0/1/2 | no 0% | 1 | jee-hostserver001-m9fnuslc (hard, 2025, no fig) |
+| CN03 Conjugate and its properties | Algebra of complex numbers > Conjugate of a complex number and its properties | 1-3 | 0/1/0 | no 0% | 1 | jee-hostserver001-1l6p0k7zx (medium, 2022, no fig) |
+| CN04 Ratio with sin t or cos t purely imaginary (or real part giv | Algebra of complex numbers > Equality of complex numbers and finding unknown co | 2-4 | 0/5/1 | no 0% | 2 | jee-hostserver001-m9dm9zkg (medium, 2025, no fig) |
+| CN05 Equate real and imaginary parts to find unknown real constan | Algebra of complex numbers > Equality of complex numbers and finding unknown co | 2-4 | 0/2/1 | no 0% | 1 | jee-hostserver001-jaoe38c1lsf02zvt (medium, 2024, no fig) |
+| CN06 Linear equation mixing z and a modulus: |z + a| = z + c | Algebra of complex numbers > Equations mixing z, its modulus and its conjugate | 2-3 | 1/1/0 | no 0% | 1 | jee-hostserver001-ogP6rmBUumLbGPZQG5z8i (easy, 2019, no fig) |
+| CN07 Nonlinear equation in z and conj z: find ALL solutions | Algebra of complex numbers > Equations mixing z, its modulus and its conjugate | 3-4 | 0/4/6 | no 0% | 2 | pyq-jm-2026-01-22-s2-q14 (hard, 2026, no fig) |
+| CN08 Square root of a complex number; quadratic with complex coef | Algebra of complex numbers > Square root of a complex number | 3-4 | 0/2/1 | no 0% | 1 | pyq-jm-2026-04-05-s2-q02 (medium, 2026, no fig) |
+| CN09 Modulus of a product, quotient or power without expanding | Modulus and argument > Modulus of a complex number and its properties | 1-4 | 1/2/1 | no 0% | 1 | pyq-jm-2026-01-24-s2-q22 (medium, 2026, no fig) |
+| CN10 Modulus and argument conditions on two numbers: write z in t | Modulus and argument > Argument of a complex number and its properties | 2-4 | 0/0/1 | no 0% | 1 | pyq-jm-2021-07-20-s1-mat-11 (hard, 2021, no fig) |
+| CN11 Polar form and principal argument | Modulus and argument > Polar form and Euler form | 2-4 | 0/1/1 | no 0% | 1 | jee-hostserver001-jaoe38c1lsfkvcni (hard, 2024, no fig) |
+| CN12 Equality case of the triangle inequality | Modulus and argument > Triangle inequality and greatest and least values  | 1-4 | 0/0/1 | no 0% | 1 | pyq-jm-2024-04-05-s1-mat-14 (hard, 2024, no fig) |
+| CN13 Greatest / least |z - a| over a disc, circle or ring | Modulus and argument > Triangle inequality and greatest and least values  | 1-3 | 1/2/0 | no 0% | 1 | jee-hostserver001-lsam3k7w (easy, 2024, no fig) |
+| CN14 Extreme |z| given |z - k/z| = c | Modulus and argument > Triangle inequality and greatest and least values  | 3-4 | 0/1/0 | no 0% | 1 | jee-hostserver001-1l6rdnyvc (medium, 2022, no fig) |
+| CN15 Range of |z| on the diamond |Re z| + |Im z| = k | Modulus and argument > Triangle inequality and greatest and least values  | 2-3 | 0/1/0 | no 0% | 1 | jee-hostserver001-lOLmjWCdgMiaiJ2BWW7k9k2k5khn9k5 (medium, 2020, no fig) |
+| CN16 Least value of |z - a| + |z - b| | Modulus and argument > Triangle inequality and greatest and least values  | 2-3 | 0/1/0 | no 0% | 1 | jee-hostserver001-1l6f0l8mz (medium, 2022, no fig) |
+| CN17a Square the modulus: |w|^2 = w conj w to factorise a conditio | Modulus and argument > Identities on |z1+z2| and |z1-z2| and unit-modulus | 3-4 | 0/0/1 | no 0% | 1 | pyq-jm-2024-04-06-s2-mat-09 (hard, 2024, no fig) |
+| CN17b Numbers of modulus 1: conj z = 1/z and z = cos t + i sin t | Modulus and argument > Identities on |z1+z2| and |z1-z2| and unit-modulus | 2-4 | 0/3/2 | no 0% | 1 | jee-hostserver001-m6qvbw1f (medium, 2025, no fig) |
+| CN18 Cube roots of unity: 1 + w + w^2 = 0 and w^3 = 1 to reduce a | De Moivre's theorem and roots of unity > Cube roots of unity: properties of omega | 1-4 | 0/2/2 | no 0% | 1 | pyq-jm-2026-01-22-s1-q22 (hard, 2026, no fig) |
+| CN19 High powers and block sums with w (roots of z^2 + z + 1 or z | De Moivre's theorem and roots of unity > High powers and series of omega and roots of z^2+z | 2-4 | 1/4/1 | no 0% | 2 | pyq-jm-2026-01-21-s1-q02 (medium, 2026, no fig) |
+| CN20 De Moivre: a high power through polar form | De Moivre's theorem and roots of unity > De Moivre's theorem for powers of complex numbers | 2-4 | 0/4/4 | no 0% | 2 | jee-hostserver001-1ldyaoer4 (hard, 2023, no fig) |
+| CN21 Unit-modulus shortcut (1 + w)/(1 + conj w) = w, then De Moiv | De Moivre's theorem and roots of unity > De Moivre's theorem for powers of complex numbers | 2-4 | 0/0/1 | no 0% | 1 | jee-hostserver001-LLy49LlJXzSsk8gnfijgy2xukewspm3b (hard, 2020, no fig) |
+| CN22 nth roots of unity: sum zero, product and factor form | De Moivre's theorem and roots of unity > nth roots of unity: sum, product and factorisation | 2-3 | 0/1/0 | no 0% | 1 | jee-hostserver001-Ppy3N7ZDNZ9Ix0Av (medium, 2006, no fig) |
+| CN23 Real-coefficient quadratic with non-real roots: a conjugate  | Quadratic equations > Quadratic equations with complex roots | 1-4 | 2/0/1 | no 0% | 1 | pyq-jm-2026-04-04-s2-q02 (easy, 2026, no fig) |
+| CN24 Symmetric functions and power sums of the roots (Vieta / rec | Quadratic equations > Sum and product of roots, symmetric functions and  | 3-4 | 0/2/2 | no 0% | 1 | jee-hostserver001-m6ulv94k (hard, 2025, no fig) |
+| CN25a Inequality in |z| alone: put |z| = t >= 0 | Modulus and argument > Modulus of a complex number and its properties | 3-4 | 0/0/1 | no 0% | 1 | jee-hostserver001-ye1emd881Y8Z3i9nuW1kmiwzsy1 (hard, 2021, no fig) |
+| CN25b Range of a real rational function by the discriminant (not a | Quadratic equations > Quadratic expressions and quadratic inequalities | 3-4 | 0/0/1 | no 0% | 0 | - (, , no fig) |
+| CN26 Locus |z - z1| = k |z - z2|: bisector line (k = 1) or circle | Locus and regions in the Argand plane > Locus |z-z1| = k|z-z2|: line or circle | 1-4 | 2/4/2 | no 0% | 2 | jee-hostserver001-1ldomvcuf (medium, 2023, no fig) |
+| CN27 Ratio (z - a)/(z - b) real or purely imaginary: line through | Locus and regions in the Argand plane > Locus from an argument condition | 2-4 | 0/4/3 | no 0% | 2 | jee-hostserver001-1lgvpa470 (medium, 2023, no fig) |
+| CN28 Locus arg((z-a)/(z-b)) = constant (arc of a circle) | Locus and regions in the Argand plane > Locus from an argument condition | 3-4 | 0/0/4 | no 0% | 1 | pyq-jm-2026-04-04-s1-q03 (hard, 2026, no fig) |
+| CN29a Re or Im of (az + b)/(cz + d) equal to a constant: circle or | Locus and regions in the Argand plane > Complex equation of a line and of a circle | 3-4 | 0/1/1 | no 0% | 1 | jee-hostserver001-TBLslHD22EPp6lLBJjjgy2xukf8z8vmo (hard, 2020, no fig) |
+| CN29b Lines and circles written with z and conj z: centre, radius, | Locus and regions in the Argand plane > Complex equation of a line and of a circle | 3-4 | 0/2/2 | no 0% | 1 | jee-hostserver001-1lh2z0axk (hard, 2023, no fig) |
+| CN30a Sum or difference of distances from two fixed points: ellips | Locus and regions in the Argand plane > Ellipse and hyperbola loci from sums and differenc | 3-4 | 0/0/1 | no 0% | 1 | pyq-jm-2026-01-28-s2-q18 (hard, 2026, no fig) |
+| CN30b Image curve: locus of w = f(z) while z moves on a circle | Locus and regions in the Argand plane > Ellipse and hyperbola loci from sums and differenc | 2-4 | 0/0/1 | no 0% | 1 | jee-hostserver001-1ldpswr3h (hard, 2023, no fig) |
+| CN31 Simple region defined by one inequality | Locus and regions in the Argand plane > Regions defined by inequalities, intersection of s | 1-3 | 0/1/0 | no 0% | 1 | pyq-jm-2020-09-06-s1-q51 (medium, 2020, no fig) |
+| CN32 Disc cut by a half-plane: nearest / farthest point from a gi | Locus and regions in the Argand plane > Regions defined by inequalities, intersection of s | 3-4 | 0/0/5 | no 0% | 1 | jee-hostserver001-lsaq2wp0 (hard, 2024, no fig) |
+| CN33a Area of a region cut from a disc by lines or rays | Locus and regions in the Argand plane > Regions defined by inequalities, intersection of s | 3-4 | 0/0/3 | no 0% | 1 | jee-hostserver001-m6rp5p3h (hard, 2025, no fig) |
+| CN33b How many points satisfy all the conditions: none, one, two o | Locus and regions in the Argand plane > Regions defined by inequalities, intersection of s | 3-4 | 0/1/1 | no 0% | 1 | jee-hostserver001-tYCQViOYWriDal2fUG1kmklebtf (medium, 2021, no fig) |
+| CN34 Lattice points in a region (integer coordinates) | Locus and regions in the Argand plane > Regions defined by inequalities, intersection of s | 2-3 | 0/2/0 | no 0% | 1 | jee-hostserver001-luy9clkm (medium, 2024, no fig) |
+| CN35 Least / greatest distance between two discs or circles (or a | Locus and regions in the Argand plane > Intersection and shortest distance between two loc | 1-3 | 2/1/0 | no 0% | 1 | jee-hostserver001-m6qhjxh1 (easy, 2025, no fig) |
+| CN36 Do two loci meet? Count the common points (circle with an ar | Locus and regions in the Argand plane > Intersection and shortest distance between two loc | 3-4 | 0/0/4 | no 0% | 1 | jee-hostserver001-1l54akox4 (hard, 2022, no fig) |
+| CN37 Find the common point(s) of two loci and compute with them | Locus and regions in the Argand plane > Intersection and shortest distance between two loc | 3-4 | 0/2/2 | no 0% | 1 | pyq-jm-2026-01-28-s1-q12 (medium, 2026, no fig) |
+| CN38 Equilateral triangle from complex numbers | Geometry of complex numbers > Triangles and quadrilaterals from complex numbers | 2-4 | 0/1/0 | no 0% | 1 | pyq-jm-2025-04-03-s2-mat-15 (medium, 2025, no fig) |
+| CN39 Triangle or square from complex numbers: sides, angle at a v | Geometry of complex numbers > Triangles and quadrilaterals from complex numbers | 2-4 | 0/3/1 | no 0% | 1 | jee-hostserver001-ACZzZlXbS3L9a3R9ns1kmm2z0b8 (medium, 2021, no fig) |
+| CN40 Rotation and angle between lines | Geometry of complex numbers > Rotation and angle between lines using complex num | 3-4 | 0/2/2 | no 0% | 1 | jee-hostserver001-1lgutz71b (medium, 2023, no fig) |
+| CN41a Least value of a sum of squared distances |z - a|^2 + |z - b | Geometry of complex numbers > Points, distance, section formula and collinearity | 3-4 | 0/0/1 | no 0% | 1 | jee-hostserver001-1l6jb3png (hard, 2022, no fig) |
+| CN41b Point on a line through z0: z = z0 + t(z1 - z0), with a leng | Geometry of complex numbers > Points, distance, section formula and collinearity | 2-4 | 0/0/1 | no 0% | 1 | jee-hostserver001-1lgrehu31 (hard, 2023, no fig) |
+| CN42 Greatest / least argument of z on a disc: tangent from the o | Modulus and argument > Argument of a complex number and its properties | 3-4 | 0/0/1 | no 0% | 1 | pyq-jm-2026-01-21-s2-q02 (hard, 2026, no fig) |
+| CN43 Polynomial divisible by a quadratic with non-real roots | Polynomial equations > Polynomial division, remainder and factors using c | 2-3 | 0/1/0 | no 0% | 1 | pyq-jm-2026-01-28-s1-q03 (medium, 2026, no fig) |
+| CN44 arg(z - z0) = alpha: a ray from z0 (direction of the join) | Locus and regions in the Argand plane > Locus from an argument condition | 2-4 | 0/0/0 | no 0% | 1 | - (, , no fig) |

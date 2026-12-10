@@ -1,0 +1,847 @@
+{
+"Q001": {
+"id": "jee-hostserver001-6qtmLybxMm3QFvTz",
+"year": "2002",
+"skill": "Argument of a complex number and its properties"
+},
+"Q002": {
+"id": "jee-hostserver001-xG2EPTYG5Tf9yrpg",
+"year": "2002",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q003": {
+"id": "jee-hostserver001-zfiW9PrjVIHHJFRs",
+"year": "2002",
+"skill": "Ellipse and hyperbola loci from sums and differences of distances"
+},
+"Q004": {
+"id": "jee-hostserver001-EwK1sFRumluyqFqZ",
+"year": "2003",
+"skill": "Triangles and quadrilaterals from complex numbers"
+},
+"Q005": {
+"id": "jee-hostserver001-WOIIo6OF6hpOrGnb",
+"year": "2003",
+"skill": "Argument of a complex number and its properties"
+},
+"Q006": {
+"id": "jee-hostserver001-ZDaEWjLQBunSbbEG",
+"year": "2003",
+"skill": "Powers of i and sums of powers of i"
+},
+"Q007": {
+"id": "jee-hostserver001-9qdSyFDNne1uVHsv",
+"year": "2004",
+"skill": "Argument of a complex number and its properties"
+},
+"Q008": {
+"id": "jee-hostserver001-UC6Gh9o9Zew8zAns",
+"year": "2004",
+"skill": "Triangle inequality and greatest and least values of a modulus"
+},
+"Q009": {
+"id": "jee-hostserver001-HB8aSQvg51aWaI5u",
+"year": "2005",
+"skill": "Triangle inequality and greatest and least values of a modulus"
+},
+"Q010": {
+"id": "jee-hostserver001-b3Gq6JEgA0LBu57T",
+"year": "2005",
+"skill": "Cube roots of unity: properties of omega"
+},
+"Q011": {
+"id": "jee-hostserver001-de5FYCyGl5T5tbGQ",
+"year": "2005",
+"skill": "Locus |z-z1| = k|z-z2|: line or circle"
+},
+"Q012": {
+"id": "jee-hostserver001-Ppy3N7ZDNZ9Ix0Av",
+"year": "2006",
+"skill": "nth roots of unity: sum, product and factorisation"
+},
+"Q013": {
+"id": "jee-hostserver001-dBRnY1IywoUv56wj",
+"year": "2006",
+"skill": "High powers and series of omega and roots of z^2+z+1=0 or z^2-z+1=0"
+},
+"Q014": {
+"id": "jee-hostserver001-dTNQj6NpNJcqoBXF",
+"year": "2007",
+"skill": "Triangle inequality and greatest and least values of a modulus"
+},
+"Q015": {
+"id": "jee-hostserver001-PM4qMlStSHAcQdgu",
+"year": "2008",
+"skill": "Conjugate of a complex number and its properties"
+},
+"Q016": {
+"id": "jee-hostserver001-LhUeHRBHKbPCLuNY",
+"year": "2009",
+"skill": "Triangle inequality and greatest and least values of a modulus"
+},
+"Q017": {
+"id": "jee-hostserver001-0Bf9X9z2dXZJuQpg",
+"year": "2011",
+"skill": "Quadratic equations with complex roots"
+},
+"Q018": {
+"id": "jee-hostserver001-4T8jQpKN8qkvEKvH",
+"year": "2011",
+"skill": "Cube roots of unity: properties of omega"
+},
+"Q019": {
+"id": "jee-hostserver001-zrx1He6H0PulM6MQ",
+"year": "2012",
+"skill": "Locus from an argument condition"
+},
+"Q020": {
+"id": "jee-hostserver001-pqnhDHvUErLFbUUw",
+"year": "2016",
+"skill": "Equality of complex numbers and finding unknown constants"
+},
+"Q021": {
+"id": "jee-hostserver001-9MmkhQB3ccxn864L",
+"year": "2017",
+"skill": "Cube roots of unity: properties of omega"
+},
+"Q022": {
+"id": "jee-hostserver001-qbXThOdgWHTXG1fujwjj9",
+"year": "2017",
+"skill": "Locus |z-z1| = k|z-z2|: line or circle"
+},
+"Q023": {
+"id": "jee-hostserver001-r2VEe8qSKWNdEek63f6ds",
+"year": "2017",
+"skill": "Complex equation of a line and of a circle"
+},
+"Q024": {
+"id": "jee-hostserver001-15Ymvfe9vqnI6Ico",
+"year": "2018",
+"skill": "High powers and series of omega and roots of z^2+z+1=0 or z^2-z+1=0"
+},
+"Q025": {
+"id": "jee-hostserver001-iKRTnQicxSDJmfsnrrpYO",
+"year": "2018",
+"skill": "De Moivre's theorem for powers of complex numbers"
+},
+"Q026": {
+"id": "jee-hostserver001-2kgwaW5saoEQDxFpBDSmf",
+"year": "2019",
+"skill": "Equality of complex numbers and finding unknown constants"
+},
+"Q027": {
+"id": "jee-hostserver001-3MeWrbrvU6nSZ6rQ0zoop",
+"year": "2019",
+"skill": "De Moivre's theorem for powers of complex numbers"
+},
+"Q028": {
+"id": "jee-hostserver001-BSbow338TPfoEJmZ5O7Hf",
+"year": "2019",
+"skill": "Modulus of a complex number and its properties"
+},
+"Q029": {
+"id": "jee-hostserver001-GpTWf3x6bsc54rlvWQCvy",
+"year": "2019",
+"skill": "Sum, product and quotient of complex numbers in a+ib form"
+},
+"Q030": {
+"id": "jee-hostserver001-LrLuK5pVFXqE5Ymzxn9Vn",
+"year": "2019",
+"skill": "Intersection and shortest distance between two loci"
+},
+"Q031": {
+"id": "jee-hostserver001-QOeM4OKvohAunsfuxvotj",
+"year": "2019",
+"skill": "Equality of complex numbers and finding unknown constants"
+},
+"Q032": {
+"id": "jee-hostserver001-gKYuo8JqpDeuA0UDsG3rsa0w2w9jxb3ta1h",
+"year": "2019",
+"skill": "Sum, product and quotient of complex numbers in a+ib form"
+},
+"Q033": {
+"id": "jee-hostserver001-noAYQK9TnN7SiKwnAIFy2",
+"year": "2019",
+"skill": "Powers of i and sums of powers of i"
+},
+"Q034": {
+"id": "jee-hostserver001-ogP6rmBUumLbGPZQG5z8i",
+"year": "2019",
+"skill": "Equations mixing z, its modulus and its conjugate"
+},
+"Q035": {
+"id": "jee-hostserver001-tVlWLwS9cygf8yUxA83rsa0w2w9jx5d7bm9",
+"year": "2019",
+"skill": "Locus |z-z1| = k|z-z2|: line or circle"
+},
+"Q036": {
+"id": "jee-hostserver001-xAltR1yM4WVfFWDJ7KLTZ",
+"year": "2019",
+"skill": "High powers and series of omega and roots of z^2+z+1=0 or z^2-z+1=0"
+},
+"Q037": {
+"id": "jee-hostserver001-5MdWZd7KqONKCwZmNrjgy2xukfagwe44",
+"year": "2020",
+"skill": "Cube roots of unity: properties of omega"
+},
+"Q038": {
+"id": "jee-hostserver001-5XxcQkY9Tu2ZkHWYwQ7k9k2k5ip2n7v",
+"year": "2020",
+"skill": "Locus |z-z1| = k|z-z2|: line or circle"
+},
+"Q039": {
+"id": "jee-hostserver001-DLDIcZtF5DiyreYTGnjgy2xukf0zyu08",
+"year": "2020",
+"skill": "Powers of i and sums of powers of i"
+},
+"Q040": {
+"id": "jee-hostserver001-KD70hRFZdAQ2A6EDwzjgy2xukg3931gx",
+"year": "2020",
+"skill": "Equations mixing z, its modulus and its conjugate"
+},
+"Q041": {
+"id": "jee-hostserver001-LLy49LlJXzSsk8gnfijgy2xukewspm3b",
+"year": "2020",
+"skill": "De Moivre's theorem for powers of complex numbers"
+},
+"Q042": {
+"id": "jee-hostserver001-LNvcjihjOACPdCzciI7k9k2k5grsymq",
+"year": "2020",
+"skill": "Quadratic equations with complex roots"
+},
+"Q043": {
+"id": "jee-hostserver001-TBLslHD22EPp6lLBJjjgy2xukf8z8vmo",
+"year": "2020",
+"skill": "Complex equation of a line and of a circle"
+},
+"Q044": {
+"id": "jee-hostserver001-jO4bSQV4DP64o4Ji8Ljgy2xukezaaujn",
+"year": "2020",
+"skill": "Square root of a complex number"
+},
+"Q045": {
+"id": "jee-hostserver001-jZ7ETjEkx74JNPhvsujgy2xukfqax1w7",
+"year": "2020",
+"skill": "De Moivre's theorem for powers of complex numbers"
+},
+"Q046": {
+"id": "jee-hostserver001-lOLmjWCdgMiaiJ2BWW7k9k2k5khn9k5",
+"year": "2020",
+"skill": "Triangle inequality and greatest and least values of a modulus"
+},
+"Q047": {
+"id": "jee-hostserver001-sDfdRhll5oVpjbpMGu7k9k2k5e2q3wg",
+"year": "2020",
+"skill": "Complex equation of a line and of a circle"
+},
+"Q048": {
+"id": "jee-hostserver001-yuHYXrHeBUXqF0AGxgjgy2xukfg7cet7",
+"year": "2020",
+"skill": "Triangles and quadrilaterals from complex numbers"
+},
+"Q049": {
+"id": "pyq-jm-2020-09-06-s1-q51",
+"year": "2020",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q050": {
+"id": "jee-hostserver001-1kru4nljk",
+"year": "2021",
+"skill": "Equations mixing z, its modulus and its conjugate"
+},
+"Q051": {
+"id": "jee-hostserver001-1krw3pbyy",
+"year": "2021",
+"skill": "Powers of i and sums of powers of i"
+},
+"Q052": {
+"id": "jee-hostserver001-1ktbe0f2q",
+"year": "2021",
+"skill": "Locus from an argument condition"
+},
+"Q053": {
+"id": "jee-hostserver001-1ktbgurkn",
+"year": "2021",
+"skill": "High powers and series of omega and roots of z^2+z+1=0 or z^2-z+1=0"
+},
+"Q054": {
+"id": "jee-hostserver001-1ktd1lmo6",
+"year": "2021",
+"skill": "De Moivre's theorem for powers of complex numbers"
+},
+"Q055": {
+"id": "jee-hostserver001-1ktd50jva",
+"year": "2021",
+"skill": "De Moivre's theorem for powers of complex numbers"
+},
+"Q056": {
+"id": "jee-hostserver001-1kteil093",
+"year": "2021",
+"skill": "Locus from an argument condition"
+},
+"Q057": {
+"id": "jee-hostserver001-1ktirzvls",
+"year": "2021",
+"skill": "Locus from an argument condition"
+},
+"Q058": {
+"id": "jee-hostserver001-1ktk9aapu",
+"year": "2021",
+"skill": "Locus from an argument condition"
+},
+"Q059": {
+"id": "jee-hostserver001-1ktoaywlm",
+"year": "2021",
+"skill": "Triangle inequality and greatest and least values of a modulus"
+},
+"Q060": {
+"id": "jee-hostserver001-ACZzZlXbS3L9a3R9ns1kmm2z0b8",
+"year": "2021",
+"skill": "Triangles and quadrilaterals from complex numbers"
+},
+"Q061": {
+"id": "jee-hostserver001-Y5JJ3LyDE1P4FfE39O1kmjbgw76",
+"year": "2021",
+"skill": "Triangles and quadrilaterals from complex numbers"
+},
+"Q062": {
+"id": "jee-hostserver001-ZH8p2PoFt0hgYa1xTs1klrms6yw",
+"year": "2021",
+"skill": "De Moivre's theorem for powers of complex numbers"
+},
+"Q063": {
+"id": "jee-hostserver001-krFSobiivVYaEzRzw11kmlinglj",
+"year": "2021",
+"skill": "Complex equation of a line and of a circle"
+},
+"Q064": {
+"id": "jee-hostserver001-mhVOjrFE4VXwW6yfRE1kls4xtsd",
+"year": "2021",
+"skill": "Complex equation of a line and of a circle"
+},
+"Q065": {
+"id": "jee-hostserver001-t3QY3WP7FQprViAD1n1kluybz0d",
+"year": "2021",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q066": {
+"id": "jee-hostserver001-tYCQViOYWriDal2fUG1kmklebtf",
+"year": "2021",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q067": {
+"id": "jee-hostserver001-ye1emd881Y8Z3i9nuW1kmiwzsy1",
+"year": "2021",
+"skill": "Quadratic expressions and quadratic inequalities"
+},
+"Q068": {
+"id": "jee-hostserver001-zRF8sEwtoachGxzvEr1klt7y6a1",
+"year": "2021",
+"skill": "Quadratic equations with complex roots"
+},
+"Q069": {
+"id": "pyq-jm-2021-03-16-s1-q67",
+"year": "2021",
+"skill": "Rotation and angle between lines using complex numbers"
+},
+"Q070": {
+"id": "pyq-jm-2021-03-16-s1-q81",
+"year": "2021",
+"skill": "De Moivre's theorem for powers of complex numbers"
+},
+"Q071": {
+"id": "pyq-jm-2021-07-20-s1-mat-11",
+"year": "2021",
+"skill": "Argument of a complex number and its properties"
+},
+"Q072": {
+"id": "pyq-jm-2021-07-25-s2-q81",
+"year": "2021",
+"skill": "Complex equation of a line and of a circle"
+},
+"Q073": {
+"id": "pyq-jm-2021-07-27-s1-mat-13",
+"year": "2021",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q074": {
+"id": "pyq-jm-2021-07-27-s2-mat-02",
+"year": "2021",
+"skill": "Equality of complex numbers and finding unknown constants"
+},
+"Q075": {
+"id": "pyq-jm-2021-07-27-s2-mat-A07",
+"year": "2021",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q076": {
+"id": "jee-hostserver001-1l544xjnb",
+"year": "2022",
+"skill": "Modulus of a complex number and its properties"
+},
+"Q077": {
+"id": "jee-hostserver001-1l545wee0",
+"year": "2022",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q078": {
+"id": "jee-hostserver001-1l54akox4",
+"year": "2022",
+"skill": "Intersection and shortest distance between two loci"
+},
+"Q079": {
+"id": "jee-hostserver001-1l55j8k9n",
+"year": "2022",
+"skill": "Equations mixing z, its modulus and its conjugate"
+},
+"Q080": {
+"id": "jee-hostserver001-1l567v516",
+"year": "2022",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q081": {
+"id": "jee-hostserver001-1l56q2sx0",
+"year": "2022",
+"skill": "Intersection and shortest distance between two loci"
+},
+"Q082": {
+"id": "jee-hostserver001-1l57ntha9",
+"year": "2022",
+"skill": "Equations mixing z, its modulus and its conjugate"
+},
+"Q083": {
+"id": "jee-hostserver001-1l587df22",
+"year": "2022",
+"skill": "Locus from an argument condition"
+},
+"Q084": {
+"id": "jee-hostserver001-1l58gy62s",
+"year": "2022",
+"skill": "High powers and series of omega and roots of z^2+z+1=0 or z^2-z+1=0"
+},
+"Q085": {
+"id": "jee-hostserver001-1l5aj6yrj",
+"year": "2022",
+"skill": "Rotation and angle between lines using complex numbers"
+},
+"Q086": {
+"id": "jee-hostserver001-1l5bay6xr",
+"year": "2022",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q087": {
+"id": "jee-hostserver001-1l5c0riod",
+"year": "2022",
+"skill": "Intersection and shortest distance between two loci"
+},
+"Q088": {
+"id": "jee-hostserver001-1l6f0l8mz",
+"year": "2022",
+"skill": "Triangle inequality and greatest and least values of a modulus"
+},
+"Q089": {
+"id": "jee-hostserver001-1l6ggfmy6",
+"year": "2022",
+"skill": "Rotation and angle between lines using complex numbers"
+},
+"Q090": {
+"id": "jee-hostserver001-1l6hxiqss",
+"year": "2022",
+"skill": "Locus |z-z1| = k|z-z2|: line or circle"
+},
+"Q091": {
+"id": "jee-hostserver001-1l6jb3png",
+"year": "2022",
+"skill": "Points, distance, section formula and collinearity"
+},
+"Q092": {
+"id": "jee-hostserver001-1l6jennth",
+"year": "2022",
+"skill": "Equations mixing z, its modulus and its conjugate"
+},
+"Q093": {
+"id": "jee-hostserver001-1l6m60fcu",
+"year": "2022",
+"skill": "Intersection and shortest distance between two loci"
+},
+"Q094": {
+"id": "jee-hostserver001-1l6p0k7zx",
+"year": "2022",
+"skill": "Conjugate of a complex number and its properties"
+},
+"Q095": {
+"id": "jee-hostserver001-1l6rdnyvc",
+"year": "2022",
+"skill": "Triangle inequality and greatest and least values of a modulus"
+},
+"Q096": {
+"id": "pyq-jm-2022-07-27-s2-mat-02",
+"year": "2022",
+"skill": "Equality of complex numbers and finding unknown constants"
+},
+"Q097": {
+"id": "pyq-jm-2022-07-28-s2-mat-28",
+"year": "2022",
+"skill": "Equations mixing z, its modulus and its conjugate"
+},
+"Q098": {
+"id": "jee-hostserver001-1ldo6c5al",
+"year": "2023",
+"skill": "Modulus of a complex number and its properties"
+},
+"Q099": {
+"id": "jee-hostserver001-1ldomvcuf",
+"year": "2023",
+"skill": "Locus |z-z1| = k|z-z2|: line or circle"
+},
+"Q100": {
+"id": "jee-hostserver001-1ldpswr3h",
+"year": "2023",
+"skill": "Intersection and shortest distance between two loci"
+},
+"Q101": {
+"id": "jee-hostserver001-1ldsg85m1",
+"year": "2023",
+"skill": "Intersection and shortest distance between two loci"
+},
+"Q102": {
+"id": "jee-hostserver001-1ldu5cviu",
+"year": "2023",
+"skill": "Locus |z-z1| = k|z-z2|: line or circle"
+},
+"Q103": {
+"id": "jee-hostserver001-1ldyaoer4",
+"year": "2023",
+"skill": "De Moivre's theorem for powers of complex numbers"
+},
+"Q104": {
+"id": "jee-hostserver001-1lgow71ev",
+"year": "2023",
+"skill": "Equations mixing z, its modulus and its conjugate"
+},
+"Q105": {
+"id": "jee-hostserver001-1lgrehu31",
+"year": "2023",
+"skill": "Points, distance, section formula and collinearity"
+},
+"Q106": {
+"id": "jee-hostserver001-1lgswb5vn",
+"year": "2023",
+"skill": "Equality of complex numbers and finding unknown constants"
+},
+"Q107": {
+"id": "jee-hostserver001-1lgutz71b",
+"year": "2023",
+"skill": "Rotation and angle between lines using complex numbers"
+},
+"Q108": {
+"id": "jee-hostserver001-1lgvpa470",
+"year": "2023",
+"skill": "Locus from an argument condition"
+},
+"Q109": {
+"id": "jee-hostserver001-1lgxw4now",
+"year": "2023",
+"skill": "Equality of complex numbers and finding unknown constants"
+},
+"Q110": {
+"id": "jee-hostserver001-1lgyl12p4",
+"year": "2023",
+"skill": "Equality of complex numbers and finding unknown constants"
+},
+"Q111": {
+"id": "jee-hostserver001-1lgzzx8yo",
+"year": "2023",
+"skill": "Equations mixing z, its modulus and its conjugate"
+},
+"Q112": {
+"id": "jee-hostserver001-1lh2z0axk",
+"year": "2023",
+"skill": "Complex equation of a line and of a circle"
+},
+"Q113": {
+"id": "jee-hostserver001-ldo8iriz",
+"year": "2023",
+"skill": "Polar form and Euler form"
+},
+"Q114": {
+"id": "jee-hostserver001-1lsg3wb0w",
+"year": "2024",
+"skill": "High powers and series of omega and roots of z^2+z+1=0 or z^2-z+1=0"
+},
+"Q115": {
+"id": "jee-hostserver001-1lsgajjz4",
+"year": "2024",
+"skill": "Equations mixing z, its modulus and its conjugate"
+},
+"Q116": {
+"id": "jee-hostserver001-jaoe38c1lse5qzoe",
+"year": "2024",
+"skill": "Sum, product and quotient of complex numbers in a+ib form"
+},
+"Q117": {
+"id": "jee-hostserver001-jaoe38c1lsf02zvt",
+"year": "2024",
+"skill": "Equality of complex numbers and finding unknown constants"
+},
+"Q118": {
+"id": "jee-hostserver001-jaoe38c1lsf0qr88",
+"year": "2024",
+"skill": "Sum and product of roots, symmetric functions and new equations"
+},
+"Q119": {
+"id": "jee-hostserver001-jaoe38c1lsfkvcni",
+"year": "2024",
+"skill": "Argument of a complex number and its properties"
+},
+"Q120": {
+"id": "jee-hostserver001-lsam3k7w",
+"year": "2024",
+"skill": "Triangle inequality and greatest and least values of a modulus"
+},
+"Q121": {
+"id": "jee-hostserver001-lsaognvr",
+"year": "2024",
+"skill": "Intersection and shortest distance between two loci"
+},
+"Q122": {
+"id": "jee-hostserver001-lsaq2wp0",
+"year": "2024",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q123": {
+"id": "jee-hostserver001-lsbkg21j",
+"year": "2024",
+"skill": "Points, distance, section formula and collinearity"
+},
+"Q124": {
+"id": "jee-hostserver001-lsblk2wv",
+"year": "2024",
+"skill": "Cube roots of unity: properties of omega"
+},
+"Q125": {
+"id": "jee-hostserver001-luxwe3b8",
+"year": "2024",
+"skill": "Locus from an argument condition"
+},
+"Q126": {
+"id": "jee-hostserver001-luy9clkm",
+"year": "2024",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q127": {
+"id": "jee-hostserver001-lv0vxdau",
+"year": "2024",
+"skill": "Equations mixing z, its modulus and its conjugate"
+},
+"Q128": {
+"id": "jee-hostserver001-lv2er3qp",
+"year": "2024",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q129": {
+"id": "jee-hostserver001-lv3ve9bf",
+"year": "2024",
+"skill": "Equality of complex numbers and finding unknown constants"
+},
+"Q130": {
+"id": "jee-hostserver001-lv5gsxx4",
+"year": "2024",
+"skill": "Modulus of a complex number and its properties"
+},
+"Q131": {
+"id": "jee-hostserver001-lv5gsy4m",
+"year": "2024",
+"skill": "Powers of i and sums of powers of i"
+},
+"Q132": {
+"id": "jee-hostserver001-lv9s1zxt",
+"year": "2024",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q133": {
+"id": "pyq-jm-2024-01-31-s2-q15",
+"year": "2024",
+"skill": "Sum and product of roots, symmetric functions and new equations"
+},
+"Q134": {
+"id": "pyq-jm-2024-04-04-s1-mat-05",
+"year": "2024",
+"skill": "Quadratic expressions and quadratic inequalities"
+},
+"Q135": {
+"id": "pyq-jm-2024-04-05-s1-mat-14",
+"year": "2024",
+"skill": "Triangle inequality and greatest and least values of a modulus"
+},
+"Q136": {
+"id": "pyq-jm-2024-04-06-s2-mat-09",
+"year": "2024",
+"skill": "Identities on |z1+z2| and |z1-z2| and unit-modulus numbers"
+},
+"Q137": {
+"id": "jee-hostserver001-m6qhjxh1",
+"year": "2025",
+"skill": "Intersection and shortest distance between two loci"
+},
+"Q138": {
+"id": "jee-hostserver001-m6qi9jn4",
+"year": "2025",
+"skill": "Cube roots of unity: properties of omega"
+},
+"Q139": {
+"id": "jee-hostserver001-m6qvbw1f",
+"year": "2025",
+"skill": "Identities on |z1+z2| and |z1-z2| and unit-modulus numbers"
+},
+"Q140": {
+"id": "jee-hostserver001-m6rp5p3h",
+"year": "2025",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q141": {
+"id": "jee-hostserver001-m6srn68u",
+"year": "2025",
+"skill": "Locus |z-z1| = k|z-z2|: line or circle"
+},
+"Q142": {
+"id": "jee-hostserver001-m6ulv94k",
+"year": "2025",
+"skill": "Sum and product of roots, symmetric functions and new equations"
+},
+"Q143": {
+"id": "jee-hostserver001-m9dm9zkg",
+"year": "2025",
+"skill": "Sum, product and quotient of complex numbers in a+ib form"
+},
+"Q144": {
+"id": "jee-hostserver001-m9e5j6r9",
+"year": "2025",
+"skill": "Locus from an argument condition"
+},
+"Q145": {
+"id": "jee-hostserver001-m9fnuqyc",
+"year": "2025",
+"skill": "Sum and product of roots, symmetric functions and new equations"
+},
+"Q146": {
+"id": "jee-hostserver001-m9fnuslc",
+"year": "2025",
+"skill": "Sum, product and quotient of complex numbers in a+ib form"
+},
+"Q147": {
+"id": "jee-hostserver001-m9fnut0f",
+"year": "2025",
+"skill": "High powers and series of omega and roots of z^2+z+1=0 or z^2-z+1=0"
+},
+"Q148": {
+"id": "jee-hostserver001-m9ghxm5j",
+"year": "2025",
+"skill": "Intersection and shortest distance between two loci"
+},
+"Q149": {
+"id": "jee2025-jee_main_2025_02apr_s1_q19",
+"year": "2025",
+"skill": "Equations mixing z, its modulus and its conjugate"
+},
+"Q150": {
+"id": "jee2025-jee_main_2025_2201_s1_q11",
+"year": "2025",
+"skill": "Polar form and Euler form"
+},
+"Q151": {
+"id": "jee2025-jee_main_2025_2301_s2_q13",
+"year": "2025",
+"skill": "Identities on |z1+z2| and |z1-z2| and unit-modulus numbers"
+},
+"Q152": {
+"id": "jee2025-jee_main_2025_2801_s1_q07",
+"year": "2025",
+"skill": "Triangles and quadrilaterals from complex numbers"
+},
+"Q153": {
+"id": "jee2025-jee_main_2025_2801_s2_q07",
+"year": "2025",
+"skill": "Quadratic equations with complex roots"
+},
+"Q154": {
+"id": "jee2025-jee_main_2025_2901_s1_q09",
+"year": "2025",
+"skill": "Intersection and shortest distance between two loci"
+},
+"Q155": {
+"id": "pyq-jm-2025-04-03-s2-mat-15",
+"year": "2025",
+"skill": "Triangles and quadrilaterals from complex numbers"
+},
+"Q156": {
+"id": "pyq-jm-2026-01-21-s1-q02",
+"year": "2026",
+"skill": "High powers and series of omega and roots of z^2+z+1=0 or z^2-z+1=0"
+},
+"Q157": {
+"id": "pyq-jm-2026-01-21-s2-q02",
+"year": "2026",
+"skill": "Regions defined by inequalities, intersection of sets and areas"
+},
+"Q158": {
+"id": "pyq-jm-2026-01-22-s1-q22",
+"year": "2026",
+"skill": "High powers and series of omega and roots of z^2+z+1=0 or z^2-z+1=0"
+},
+"Q159": {
+"id": "pyq-jm-2026-01-22-s2-q14",
+"year": "2026",
+"skill": "Equations mixing z, its modulus and its conjugate"
+},
+"Q160": {
+"id": "pyq-jm-2026-01-23-s1-q18",
+"year": "2026",
+"skill": "Triangle inequality and greatest and least values of a modulus"
+},
+"Q161": {
+"id": "pyq-jm-2026-01-23-s2-q16",
+"year": "2026",
+"skill": "De Moivre's theorem for powers of complex numbers"
+},
+"Q162": {
+"id": "pyq-jm-2026-01-24-s1-q09",
+"year": "2026",
+"skill": "Locus |z-z1| = k|z-z2|: line or circle"
+},
+"Q163": {
+"id": "pyq-jm-2026-01-24-s2-q22",
+"year": "2026",
+"skill": "Modulus of a complex number and its properties"
+},
+"Q164": {
+"id": "pyq-jm-2026-01-28-s1-q03",
+"year": "2026",
+"skill": "Polynomial division, remainder and factors using complex roots"
+},
+"Q165": {
+"id": "pyq-jm-2026-01-28-s1-q12",
+"year": "2026",
+"skill": "Intersection and shortest distance between two loci"
+},
+"Q166": {
+"id": "pyq-jm-2026-01-28-s2-q18",
+"year": "2026",
+"skill": "Intersection and shortest distance between two loci"
+},
+"Q167": {
+"id": "pyq-jm-2026-04-04-s1-q03",
+"year": "2026",
+"skill": "Locus from an argument condition"
+},
+"Q168": {
+"id": "pyq-jm-2026-04-04-s2-q02",
+"year": "2026",
+"skill": "Quadratic equations with complex roots"
+},
+"Q169": {
+"id": "pyq-jm-2026-04-05-s2-q02",
+"year": "2026",
+"skill": "Quadratic equations with complex roots"
+}
+}

@@ -1,0 +1,1364 @@
+{
+ "header": {
+  "title": "JEE Main Chapter Test: Chemical Bonding and Molecular Structure",
+  "section": "JEE Main",
+  "class": "12",
+  "subject": "Chemistry",
+  "chapter": "Chemical Bonding and Molecular Structure",
+  "exam_target": "jee_main",
+  "duration_minutes": 150,
+  "marks": {
+   "correct": 4,
+   "wrong": -1,
+   "blank": 0
+  },
+  "author": "claude",
+  "date": "2026-11-28",
+  "note": "40 new questions covering 48 types (types.json), each type once; numerical answers are integers, wrong = -1."
+ },
+ "questions": [
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "KL04"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "formal charge = V - L - S/2"
+   ],
+   "question": "In the Lewis structure of $\\mathrm{N_2O}$ written as $\\mathrm{N{\\equiv}N{-}O}$ (the terminal N triply bonded to the central N, the central N singly bonded to O, every atom with an octet), the formal charges on the terminal N, the central N and the O atom are, respectively",
+   "options": {
+    "A": "$-3,\\ -3,\\ -2$",
+    "B": "$0,\\ -1,\\ +1$",
+    "C": "$0,\\ +1,\\ -1$",
+    "D": "$+1,\\ +1,\\ +2$"
+   },
+   "answer": "C",
+   "worked_solution": "1. Lone pairs: terminal N has one, central N none, O has three ($16$ valence electrons, $8$ in the four bonds). 2. Terminal N: $5 - 2 - \\frac{6}{2} = 0$. Central N: $5 - 0 - \\frac{8}{2} = +1$. O: $6 - 6 - \\frac{2}{2} = -1$. 3. Answer $0, +1, -1$ (the charges add up to $0$, as they must for a neutral molecule).",
+   "option_ideas": {
+    "A": "subtracted all the shared electrons instead of half of them",
+    "B": "reversed the sign of the formula (L + S/2 - V)",
+    "D": "subtracted the number of lone PAIRS and the number of bonds instead of lone-pair electrons and half the shared electrons"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4: formal charge on an atom = total valence electrons in the free atom - non-bonding (lone pair) electrons - (1/2) bonding (shared) electrons.",
+   "id": "cb-ct-01",
+   "number": 1,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "KL04",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "KL05"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "an odd total of valence electrons leaves one atom without an octet"
+   ],
+   "question": "Which one of the following sets contains only odd-electron molecules?",
+   "options": {
+    "A": "$\\mathrm{NO,\\ N_2O,\\ ClO_2}$",
+    "B": "$\\mathrm{NO_2,\\ N_2O_4,\\ ClO_2}$",
+    "C": "$\\mathrm{Cl_2O,\\ NO,\\ NO_2}$",
+    "D": "$\\mathrm{NO,\\ NO_2,\\ ClO_2}$"
+   },
+   "answer": "D",
+   "worked_solution": "1. Count valence electrons: $\\mathrm{NO}$ $5+6 = 11$, $\\mathrm{NO_2}$ $5+12 = 17$, $\\mathrm{ClO_2}$ $7+12 = 19$: all odd. 2. $\\mathrm{N_2O}$ $10+6 = 16$, $\\mathrm{N_2O_4}$ $34$, $\\mathrm{Cl_2O}$ $14+6 = 20$: even. 3. Only set D is all odd.",
+   "option_ideas": {
+    "A": "took N2O as odd because N has an odd number of valence electrons (two N atoms make it even)",
+    "B": "took the dimer N2O4 as odd like NO2",
+    "C": "took Cl2O as odd like ClO2"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 (limitations of the octet rule): odd-electron molecules such as nitric oxide (NO) and nitrogen dioxide (NO2) cannot satisfy the octet rule for all atoms.",
+   "id": "cb-ct-02",
+   "number": 2,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "KL05",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "KL06"
+   ],
+   "level": 1,
+   "shape": "single",
+   "ideas": [
+    "electron-deficient centres (Be, B, Al) have fewer than eight electrons"
+   ],
+   "question": "In which one of the following molecules does the central atom have fewer than eight electrons in its valence shell?",
+   "options": {
+    "A": "$\\mathrm{NCl_3}$",
+    "B": "$\\mathrm{BCl_3}$",
+    "C": "$\\mathrm{PCl_5}$",
+    "D": "$\\mathrm{SCl_2}$"
+   },
+   "answer": "B",
+   "worked_solution": "1. B has 3 valence electrons; in $\\mathrm{BCl_3}$ it forms three bonds and holds only $6$ electrons: incomplete octet. 2. $\\mathrm{NCl_3}$: 3 bond pairs + 1 lone pair = 8; $\\mathrm{SCl_2}$: 2 bond pairs + 2 lone pairs = 8; $\\mathrm{PCl_5}$: 10 (expanded, not incomplete).",
+   "option_ideas": {
+    "A": "counted only the three bond pairs of N and forgot its lone pair",
+    "C": "confused an expanded octet (10 electrons) with an incomplete one",
+    "D": "counted only the two bond pairs of S and forgot its two lone pairs"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4: incomplete octet of the central atom: in some compounds the number of electrons around the central atom is less than eight, as in LiCl, BeH2 and BCl3.",
+   "id": "cb-ct-03",
+   "number": 3,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "KL06",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "KL07"
+   ],
+   "level": 1,
+   "shape": "single",
+   "ideas": [
+    "expanded octet needs vacant d orbitals: only from period 3 onwards"
+   ],
+   "question": "Which one of the following molecules does NOT exist?",
+   "options": {
+    "A": "$\\mathrm{NF_5}$",
+    "B": "$\\mathrm{PF_5}$",
+    "C": "$\\mathrm{SF_4}$",
+    "D": "$\\mathrm{XeF_4}$"
+   },
+   "answer": "A",
+   "worked_solution": "1. Five bonds need ten electrons on the central atom, an expanded octet, which needs vacant d orbitals. 2. N is in period 2: it has no 2d orbitals, so $\\mathrm{NF_5}$ cannot form. 3. P, S and Xe (period 3 and beyond) can expand: $\\mathrm{PF_5}$, $\\mathrm{SF_4}$, $\\mathrm{XeF_4}$ are known.",
+   "option_ideas": {
+    "B": "thought P, like N, cannot go beyond an octet",
+    "C": "thought S cannot hold 10 electrons",
+    "D": "thought noble gases form no compounds"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 (expanded octet): elements in and beyond the third period have 3d orbitals available for bonding besides 3s and 3p, e.g. PF5, SF6, H2SO4.",
+   "id": "cb-ct-04",
+   "number": 4,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "KL07",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "KL08",
+    "BP02"
+   ],
+   "level": 3,
+   "shape": "side_by_side",
+   "ideas": [
+    "resonance: bond order of equivalent bonds = total bond order / number of equivalent bonds (HCOO- 3/2, CO3^2- 4/3)",
+    "higher bond order = shorter bond"
+   ],
+   "question": "Which one of the following is the correct increasing order of the carbon-oxygen bond length in $\\mathrm{CO}$, $\\mathrm{CO_2}$, $\\mathrm{HCOO^-}$ (formate ion), $\\mathrm{CO_3^{2-}}$ and $\\mathrm{CH_3OH}$?",
+   "options": {
+    "A": "$\\mathrm{CO < CO_2 < HCOO^- < CO_3^{2-} < CH_3OH}$",
+    "B": "$\\mathrm{CO < CO_2 < CO_3^{2-} < HCOO^- < CH_3OH}$",
+    "C": "$\\mathrm{CH_3OH < CO_3^{2-} < HCOO^- < CO_2 < CO}$",
+    "D": "$\\mathrm{CO_2 < CO < HCOO^- < CO_3^{2-} < CH_3OH}$"
+   },
+   "answer": "A",
+   "worked_solution": "1. Bond orders: $\\mathrm{CO}$ triple bond, $3$; $\\mathrm{CO_2}$ two C=O, $2$. 2. Resonance: in $\\mathrm{HCOO^-}$ one C=O and one C$-$O$^-$ are shared by two equivalent C$-$O bonds, bond order $(2+1)/2 = 1.5$; in $\\mathrm{CO_3^{2-}}$ one C=O and two C$-$O$^-$ spread over three bonds, $(2+1+1)/3 = 4/3$. 3. $\\mathrm{CH_3OH}$: single bond, $1$. 4. Higher bond order, shorter bond: $3 > 2 > 1.5 > 1.33 > 1$ gives $\\mathrm{CO < CO_2 < HCOO^- < CO_3^{2-} < CH_3OH}$.",
+   "option_ideas": {
+    "B": "resonance step failed: took the carbonate bond as the stronger one (more equivalent structures read as more double-bond character)",
+    "C": "bond-length rule failed: thought a higher bond order gives a longer bond (order reversed)",
+    "D": "Lewis step failed: took CO as a double bond like CO2 (missed the triple bond of CO)"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 (resonance): CO3^2- and CO2 are resonance hybrids, all equivalent bonds identical and intermediate; NCERT Class 11 Ch. 4 (bond order): with increase in bond order, bond length decreases (CO triple bond, CO2 double bonds).",
+   "id": "cb-ct-05",
+   "number": 5,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "KL08",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "CC01"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "Fajans: a larger anion, a smaller cation and a higher cation charge all raise covalent character"
+   ],
+   "question": "Consider the following statements. I. $\\mathrm{LiI}$ has more covalent character than $\\mathrm{LiF}$. II. $\\mathrm{NaCl}$ has more covalent character than $\\mathrm{AlCl_3}$. III. $\\mathrm{SnCl_4}$ has more covalent character than $\\mathrm{SnCl_2}$. The correct statements are",
+   "options": {
+    "A": "I and III only",
+    "B": "I and II only",
+    "C": "III only",
+    "D": "I only"
+   },
+   "answer": "A",
+   "worked_solution": "1. I: the same cation $\\mathrm{Li^+}$ distorts the large, soft $\\mathrm{I^-}$ far more than the small $\\mathrm{F^-}$: $\\mathrm{LiI}$ is more covalent (true). 2. II: $\\mathrm{Al^{3+}}$ is smaller and more highly charged than $\\mathrm{Na^+}$, so it polarises $\\mathrm{Cl^-}$ much more: $\\mathrm{AlCl_3}$ is the more covalent (false). 3. III: $\\mathrm{Sn^{4+}}$ carries a higher charge (and is smaller) than $\\mathrm{Sn^{2+}}$: more polarising, $\\mathrm{SnCl_4}$ more covalent (true). 4. I and III only.",
+   "option_ideas": {
+    "B": "reversed the cation-charge side of the rule: judged II true and III false",
+    "C": "reversed the anion side of the rule: judged I false (thought the smaller anion gives more covalent character)",
+    "D": "thought the oxidation state of the same metal does not change its polarising power (judged III false)"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 (polarity of bonds, Fajans): the smaller the size of the cation and the larger the size of the anion, the greater the covalent character; the greater the charge on the cation, the greater the covalent character.",
+   "id": "cb-ct-06",
+   "number": 6,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "CC01",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "BP01"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "energy minimum of the H2 curve = bond length and bond enthalpy; energy is released"
+   ],
+   "question": "Two hydrogen atoms approach each other from a large distance. Which statement about the potential energy curve of the system is correct?",
+   "options": {
+    "A": "At $74\\ \\mathrm{pm}$ the energy is zero, because attraction and repulsion cancel there; $435.8\\ \\mathrm{kJ\\,mol^{-1}}$ is released when $1$ mol of $\\mathrm{H_2}$ forms.",
+    "B": "The energy keeps falling as the nuclei come closer than $74\\ \\mathrm{pm}$, so the full $435.8\\ \\mathrm{kJ\\,mol^{-1}}$ is released only when the nuclei are as close as they can get.",
+    "C": "At $74\\ \\mathrm{pm}$ the energy is minimum, but $435.8\\ \\mathrm{kJ\\,mol^{-1}}$ must be supplied to the atoms to bring them to this minimum.",
+    "D": "At $74\\ \\mathrm{pm}$ the energy is minimum; $435.8\\ \\mathrm{kJ\\,mol^{-1}}$ is released when $1$ mol of $\\mathrm{H_2}$ forms, which is its bond enthalpy."
+   },
+   "answer": "D",
+   "worked_solution": "1. As the atoms approach, attraction (electron-nucleus) first wins and the energy falls. 2. At $74\\ \\mathrm{pm}$ attraction balances repulsion: energy minimum, the bond length. 3. Energy is RELEASED in reaching the minimum ($435.8\\ \\mathrm{kJ\\,mol^{-1}}$), equal to the bond dissociation enthalpy; closer than $74\\ \\mathrm{pm}$ the energy rises steeply.",
+   "option_ideas": {
+    "A": "took the zero of energy (separated atoms) as the bond-length point instead of the minimum",
+    "B": "forgot that nucleus-nucleus repulsion makes the energy rise steeply at short distance",
+    "C": "thought bond formation absorbs energy"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 (orbital overlap concept, H2): at 74 pm the net force of attraction balances the repulsion and the system has minimum energy; 435.8 kJ/mol of energy is released, and the same is the bond enthalpy of H2.",
+   "id": "cb-ct-07",
+   "number": 7,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "BP01",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "BP04",
+    "BP03"
+   ],
+   "level": 3,
+   "shape": "side_by_side",
+   "ideas": [
+    "F2 bond enthalpy is below Cl2 (lone-pair repulsion in small F2)",
+    "C-X bond enthalpy falls from C-F to C-I (larger atom, longer bond)"
+   ],
+   "question": "Given below are two statements. Statement I: The bond dissociation enthalpy of $\\mathrm{Cl_2}$ is greater than that of $\\mathrm{F_2}$. Statement II: The bond enthalpy of carbon-halogen bonds increases from C$-$F to C$-$I, because a larger halogen atom forms a longer bond. In the light of the above statements, choose the correct answer.",
+   "options": {
+    "A": "Both Statement I and Statement II are correct",
+    "B": "Both Statement I and Statement II are incorrect",
+    "C": "Statement I is correct but Statement II is incorrect",
+    "D": "Statement I is incorrect but Statement II is correct"
+   },
+   "answer": "C",
+   "worked_solution": "1. Statement I: F atoms are very small; the lone pairs on the two F atoms repel strongly, weakening F$-$F, so $\\mathrm{Cl_2} > \\mathrm{F_2}$ (NCERT order $\\mathrm{Cl_2 > Br_2 > F_2 > I_2}$): correct. 2. Statement II: a larger atom gives a longer bond with poorer overlap, hence a WEAKER bond: C$-$F $>$ C$-$Cl $>$ C$-$Br $>$ C$-$I: incorrect. 3. I correct, II incorrect.",
+   "option_ideas": {
+    "A": "judged Statement II correct: thought a longer bond is stronger",
+    "B": "failed both ideas",
+    "D": "judged Statement I wrong: applied the size rule to F2 and missed its lone-pair repulsion exception"
+   },
+   "ncert_line": "NCERT Class 12 p-block (group 17): bond dissociation enthalpy order Cl2 > Br2 > F2 > I2; the smaller enthalpy of F2 is due to large electron-electron repulsion among the lone pairs; NCERT Class 11 Ch. 4: bond length increases and bond enthalpy decreases with atomic size.",
+   "id": "cb-ct-08",
+   "number": 8,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "BP04",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "VS01"
+   ],
+   "level": 3,
+   "shape": "single",
+   "ideas": [
+    "the shape names only atom positions; lone pairs take positions of the electron geometry"
+   ],
+   "question": "Among $\\mathrm{H_2O,\\ NH_3,\\ BF_3,\\ PCl_3,\\ SCl_2,\\ SiH_4}$ and $\\mathrm{AsH_3}$, the numbers of molecules that are trigonal pyramidal and bent are, respectively",
+   "options": {
+    "A": "$0$ and $0$",
+    "B": "$3$ and $2$",
+    "C": "$4$ and $2$",
+    "D": "$5$ and $0$"
+   },
+   "answer": "B",
+   "worked_solution": "1. Electron pairs on the centre: $\\mathrm{H_2O}$ 2 bp + 2 lp (bent); $\\mathrm{NH_3}$, $\\mathrm{PCl_3}$, $\\mathrm{AsH_3}$ 3 bp + 1 lp (trigonal pyramidal); $\\mathrm{BF_3}$ 3 bp, no lone pair (trigonal planar); $\\mathrm{SCl_2}$ 2 bp + 2 lp (bent); $\\mathrm{SiH_4}$ 4 bp (tetrahedral). 2. Pyramidal $3$, bent $2$.",
+   "option_ideas": {
+    "A": "named the electron-pair geometry (tetrahedral) instead of the shape, so nothing is pyramidal or bent",
+    "C": "took every AB3 molecule as pyramidal (missed that B in BF3 has no lone pair)",
+    "D": "called every molecule with a lone pair on the centre pyramidal (missed that two lone pairs give a bent shape)"
+   },
+   "ncert_line": "NCERT Table 4.7: AB3E (NH3) trigonal pyramidal, AB2E2 (H2O) bent; NCERT Table 4.6: AB3 (BF3) trigonal planar, AB4 (CH4) tetrahedral; the shape describes the positions of the atoms only.",
+   "id": "cb-ct-09",
+   "number": 9,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "VS01",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "VS03"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "six electron pairs: two lone pairs sit trans, square planar"
+   ],
+   "question": "In $\\mathrm{XeF_4}$ the two lone pairs on Xe occupy positions that are",
+   "options": {
+    "A": "opposite each other ($180^\\circ$ apart), leaving the four F atoms in a square plane",
+    "B": "adjacent ($90^\\circ$ apart), giving a see-saw shape",
+    "C": "in the equatorial plane of a trigonal bipyramid ($120^\\circ$ apart)",
+    "D": "$109.5^\\circ$ apart, in a tetrahedral arrangement"
+   },
+   "answer": "A",
+   "worked_solution": "1. Xe: $8$ valence electrons, $4$ used in Xe$-$F bonds, $2$ lone pairs: $6$ electron pairs, octahedral arrangement. 2. Two lone pairs repel least when trans ($180^\\circ$). 3. The four F atoms lie in a square plane: square planar.",
+   "option_ideas": {
+    "B": "placed the lone pairs cis (90 degrees), where lone pair-lone pair repulsion is largest",
+    "C": "used five electron pairs (trigonal bipyramid) instead of six",
+    "D": "used four electron pairs (tetrahedron)"
+   },
+   "ncert_line": "NCERT Class 12 p-block (group 18) and NCERT Table 4.7: XeF4 (AB4E2) has square planar shape.",
+   "id": "cb-ct-10",
+   "number": 10,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "VS03",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "VS05"
+   ],
+   "level": 3,
+   "shape": "single",
+   "ideas": [
+    "add the anion charge / subtract the cation charge before counting lone pairs"
+   ],
+   "question": "The shapes of $\\mathrm{ClF_2^+}$, $\\mathrm{H_3O^+}$ and $\\mathrm{IF_6^+}$ are, respectively",
+   "options": {
+    "A": "bent, trigonal planar, octahedral",
+    "B": "linear, T-shaped, distorted octahedral",
+    "C": "bent, trigonal pyramidal, octahedral",
+    "D": "tetrahedral, tetrahedral, octahedral"
+   },
+   "answer": "C",
+   "worked_solution": "1. $\\mathrm{ClF_2^+}$: Cl has $7 - 1 = 6$ electrons, $2$ in bonds, $2$ lone pairs: 4 pairs, bent. 2. $\\mathrm{H_3O^+}$: O has $6 - 1 = 5$, $3$ in bonds, $1$ lone pair: 4 pairs, trigonal pyramidal. 3. $\\mathrm{IF_6^+}$: $7 - 1 = 6$, all $6$ in bonds, no lone pair: octahedral.",
+   "option_ideas": {
+    "B": "added the cation charges instead of subtracting them",
+    "A": "named H3O+ from its three H atoms and missed the lone pair on O",
+    "D": "named the electron-pair geometry instead of the shape"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 (Lewis structures): for cations one electron is subtracted for each positive charge; NCERT Table 4.7: AB2E2 bent, AB3E trigonal pyramidal; NCERT Table 4.6: AB6 octahedral.",
+   "id": "cb-ct-11",
+   "number": 11,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "VS05",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "VS06"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "seven electron pairs: IF7 pentagonal bipyramidal; XeF6 (six F + one lone pair) distorted octahedral"
+   ],
+   "question": "The shapes of $\\mathrm{IF_7}$ and $\\mathrm{XeF_6}$ are, respectively",
+   "options": {
+    "A": "pentagonal bipyramidal, distorted octahedral",
+    "B": "pentagonal bipyramidal, regular octahedral",
+    "C": "distorted octahedral, pentagonal bipyramidal",
+    "D": "pentagonal planar, distorted octahedral"
+   },
+   "answer": "A",
+   "worked_solution": "1. $\\mathrm{IF_7}$: 7 bond pairs, no lone pair: pentagonal bipyramidal. 2. $\\mathrm{XeF_6}$: 6 bond pairs + 1 lone pair = 7 pairs; the lone pair distorts the octahedron: distorted octahedral.",
+   "option_ideas": {
+    "B": "ignored the lone pair on Xe in XeF6",
+    "C": "swapped the two shapes",
+    "D": "used the shape of XeF5^- (five F + two lone pairs) for IF7"
+   },
+   "ncert_line": "NCERT Class 12 p-block: IF7 is pentagonal bipyramidal (interhalogen table); XeF6 has seven electron pairs (6 bonding + 1 lone pair) and a distorted octahedral structure.",
+   "id": "cb-ct-12",
+   "number": 12,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "VS06",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "VS07"
+   ],
+   "level": 3,
+   "shape": "single",
+   "ideas": [
+    "same number of atoms and same total valence electrons = same shape"
+   ],
+   "question": "How many of the following pairs consist of two species with the same shape? $(\\mathrm{CO_3^{2-}},\\ \\mathrm{NO_3^-})$, $(\\mathrm{NH_3},\\ \\mathrm{BF_3})$, $(\\mathrm{CH_4},\\ \\mathrm{NH_4^+})$, $(\\mathrm{CO_2},\\ \\mathrm{N_2O})$, $(\\mathrm{SO_2},\\ \\mathrm{CO_2})$, $(\\mathrm{H_3O^+},\\ \\mathrm{NH_3})$",
+   "options": {
+    "A": "$1$",
+    "B": "$3$",
+    "C": "$4$",
+    "D": "$6$"
+   },
+   "answer": "C",
+   "worked_solution": "1. Count atoms and total valence electrons: $\\mathrm{CO_3^{2-}}$, $\\mathrm{NO_3^-}$ 4 atoms, 24 e (both trigonal planar); $\\mathrm{CH_4}$, $\\mathrm{NH_4^+}$ 5 atoms, 8 e (tetrahedral); $\\mathrm{CO_2}$, $\\mathrm{N_2O}$ 3 atoms, 16 e (linear); $\\mathrm{H_3O^+}$, $\\mathrm{NH_3}$ 4 atoms, 8 e (pyramidal). 2. $\\mathrm{NH_3}$ (8 e) vs $\\mathrm{BF_3}$ (24 e): pyramidal vs planar; $\\mathrm{SO_2}$ (18 e) vs $\\mathrm{CO_2}$ (16 e): bent vs linear. 3. Four pairs.",
+   "option_ideas": {
+    "A": "rejected every pair whose charges differ (kept only CO2 and N2O)",
+    "B": "missed that N2O (16 electrons, like CO2) is linear",
+    "D": "judged by the formula type alone (counted NH3/BF3 and SO2/CO2 as well)"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4: CO3^2- and NO3^- are trigonal planar, CH4 and NH4+ tetrahedral, NH3 pyramidal, CO2 linear, SO2 angular; species with the same number of atoms and valence electrons have similar Lewis structures.",
+   "id": "cb-ct-13",
+   "number": 13,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "VS07",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "VS08"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "in a trigonal bipyramid each axial bond pair has three bond pairs at 90 degrees, each equatorial only two: axial bonds are longer"
+   ],
+   "question": "Which statement about the P$-$Cl bonds in a $\\mathrm{PCl_5}$ molecule (gas phase) is correct?",
+   "options": {
+    "A": "All five P$-$Cl bonds are equal in length.",
+    "B": "The three equatorial P$-$Cl bonds are longer than the two axial ones.",
+    "C": "The two axial P$-$Cl bonds are longer because they have a higher bond order than the equatorial bonds.",
+    "D": "The two axial P$-$Cl bonds are longer because each axial bond pair has three bond pairs at $90^\\circ$, while each equatorial bond pair has only two."
+   },
+   "answer": "D",
+   "worked_solution": "1. $\\mathrm{PCl_5}$ is trigonal bipyramidal: three equatorial bonds at $120^\\circ$ in a plane, two axial bonds perpendicular to it. 2. Each axial bond pair is at $90^\\circ$ to the three equatorial pairs; each equatorial pair is at $90^\\circ$ to only the two axial pairs. 3. More repulsion pushes the axial bonds out: they are slightly longer. All bonds are single (same bond order).",
+   "option_ideas": {
+    "A": "ignored the axial-equatorial difference of a trigonal bipyramid",
+    "B": "reversed the repulsion argument (thought equatorial bond pairs feel more repulsion)",
+    "C": "gave the right fact with a bond-order reason (all P-Cl bonds are single)"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 (hybridisation, PCl5): the two axial bonds suffer more repulsion from the equatorial bond pairs and are therefore slightly longer and weaker than the equatorial bonds.",
+   "id": "cb-ct-14",
+   "number": 14,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "VS08",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "VS10",
+    "VS12"
+   ],
+   "level": 2,
+   "shape": "side_by_side",
+   "ideas": [
+    "lone-pair rule (CH4 > NH3 > H2O)",
+    "centre atom down the group (NH3 > PH3)"
+   ],
+   "question": "Consider the following statements about bond angles. I. The H$-$C$-$H angle in $\\mathrm{CH_4}$ is larger than the H$-$N$-$H angle in $\\mathrm{NH_3}$. II. The H$-$O$-$H angle in $\\mathrm{H_2O}$ is larger than the H$-$N$-$H angle in $\\mathrm{NH_3}$. III. The H$-$N$-$H angle in $\\mathrm{NH_3}$ is larger than the H$-$P$-$H angle in $\\mathrm{PH_3}$. The correct statements are",
+   "options": {
+    "A": "II and III only",
+    "B": "I and III only",
+    "C": "I only",
+    "D": "II only"
+   },
+   "answer": "B",
+   "worked_solution": "1. I and II (lone-pair rule, four electron pairs each): $\\mathrm{CH_4}$ no lone pair ($109.5^\\circ$) $>$ $\\mathrm{NH_3}$ one ($107.8^\\circ$) $>$ $\\mathrm{H_2O}$ two ($104.5^\\circ$): I true, II false. 2. III (centre atom down the group): the larger, less electronegative P holds the bond pairs farther apart, $\\mathrm{NH_3}$ $107.8^\\circ$ $>$ $\\mathrm{PH_3}$ $93.6^\\circ$: true. 3. I and III only.",
+   "option_ideas": {
+    "A": "reversed the lone-pair rule (judged I false and II true)",
+    "C": "reversed the centre-atom rule (judged III false)",
+    "D": "reversed both rules (two failed ideas: the house \"both wrong\" option)"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 (VSEPR): lone pair-lone pair > lone pair-bond pair > bond pair-bond pair repulsion; CH4 109.5 deg, H2O 104.5 deg; NCERT Class 12 p-block (group 15 hydrides): H-M-H angle NH3 107.8 deg, PH3 93.6 deg.",
+   "id": "cb-ct-15",
+   "number": 15,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "VS10",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "VS13"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "compare the base angle of the electron geometry first (180 > 120 > 109.5 > 90)"
+   ],
+   "question": "Which one of the following is the correct decreasing order of bond angle: O$-$C$-$O in $\\mathrm{CO_2}$, O$-$S$-$O in $\\mathrm{SO_2}$, H$-$C$-$H in $\\mathrm{CH_4}$, and the smallest F$-$S$-$F angle in $\\mathrm{SF_6}$?",
+   "options": {
+    "A": "$\\mathrm{CO_2 > CH_4 > SO_2 > SF_6}$",
+    "B": "$\\mathrm{CO_2 > SO_2 > CH_4 > SF_6}$",
+    "C": "$\\mathrm{SO_2 > CO_2 > CH_4 > SF_6}$",
+    "D": "$\\mathrm{CO_2 = SF_6 > SO_2 > CH_4}$"
+   },
+   "answer": "B",
+   "worked_solution": "1. Electron geometries: $\\mathrm{CO_2}$ linear ($180^\\circ$), $\\mathrm{SO_2}$ trigonal planar arrangement (base $120^\\circ$; the lone pair closes it only slightly, about $119^\\circ$), $\\mathrm{CH_4}$ tetrahedral ($109.5^\\circ$), $\\mathrm{SF_6}$ octahedral ($90^\\circ$). 2. A lone pair trims a few degrees; it cannot carry $\\mathrm{SO_2}$ from the $120^\\circ$ family below the $109.5^\\circ$ family. 3. $\\mathrm{CO_2 > SO_2 > CH_4 > SF_6}$.",
+   "option_ideas": {
+    "A": "ranked by lone pairs across different electron geometries (put SO2 below CH4 because of its lone pair)",
+    "C": "put bent SO2 above linear CO2 (thought the lone pair opens the angle)",
+    "D": "took the 180 degree trans angle of the octahedron for SF6"
+   },
+   "ncert_line": "NCERT Table 4.6/4.7: BeCl2 linear 180 deg, BF3 trigonal planar 120 deg, CH4 109.5 deg, SF6 octahedral 90 deg; NCERT Class 12 p-block: SO2 angular, O-S-O 119.5 deg.",
+   "id": "cb-ct-16",
+   "number": 16,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "VS13",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "HY01"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "hybrid orbitals = sigma bonds + lone pairs on the atom; pi bonds do not count"
+   ],
+   "question": "In which one of the following sets is every named atom $sp^2$ hybridised?",
+   "options": {
+    "A": "$\\mathrm{BCl_3}$ (B), $\\mathrm{NH_3}$ (N), $\\mathrm{C_2H_4}$ (each C)",
+    "B": "$\\mathrm{BCl_3}$ (B), $\\mathrm{C_2H_4}$ (each C), $\\mathrm{HCHO}$ (C)",
+    "C": "$\\mathrm{BF_3}$ (B), $\\mathrm{C_2H_4}$ (each C), $\\mathrm{C_2H_2}$ (each C)",
+    "D": "$\\mathrm{BCl_3}$ (B), $\\mathrm{C_2H_4}$ (each C), $\\mathrm{H_2O}$ (O)"
+   },
+   "answer": "B",
+   "worked_solution": "1. Steric number = sigma bonds + lone pairs: B in $\\mathrm{BCl_3}$/$\\mathrm{BF_3}$ $3 + 0$; each C of $\\mathrm{C_2H_4}$ $3 + 0$; C of HCHO $3 + 0$: all $sp^2$. 2. N in $\\mathrm{NH_3}$ $3 + 1$ ($sp^3$); C of $\\mathrm{C_2H_2}$ $2 + 0$ ($sp$); O in $\\mathrm{H_2O}$ $2 + 2$ ($sp^3$).",
+   "option_ideas": {
+    "A": "counted the attached atoms only and missed the lone pair on N",
+    "C": "counted the pi bond of ethyne as a third domain (pi bonds take no hybrid orbital)",
+    "D": "took the bent shape of H2O as sp2 (missed that its two lone pairs make four pairs)"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 (hybridisation): sp2 in BCl3 and C2H4, sp in C2H2, sp3 in NH3 and H2O (lone pairs occupy hybrid orbitals); pi bonds are formed by unhybridised p orbitals.",
+   "id": "cb-ct-17",
+   "number": 17,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "HY01",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "HY02"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "steric number 5 = sp3d, 6 = sp3d2; lone pairs count"
+   ],
+   "question": "The hybridisations of the central atoms in $\\mathrm{ClF_3}$ and $\\mathrm{BrF_5}$ are, respectively",
+   "options": {
+    "A": "$sp^2$ and $sp^3d^2$",
+    "B": "$sp^3d$ and $sp^3d$",
+    "C": "$sp^3d$ and $sp^3d^2$",
+    "D": "$sp^3d^2$ and $sp^3d^2$"
+   },
+   "answer": "C",
+   "worked_solution": "1. $\\mathrm{ClF_3}$: Cl has $7$ valence electrons, $3$ in bonds, $2$ lone pairs: $3 + 2 = 5$ pairs, $sp^3d$. 2. $\\mathrm{BrF_5}$: $7 - 5 = 2$ electrons, $1$ lone pair: $5 + 1 = 6$ pairs, $sp^3d^2$.",
+   "option_ideas": {
+    "A": "ignored the two lone pairs of Cl in ClF3",
+    "B": "ignored the lone pair of Br in BrF5",
+    "D": "put three lone pairs on Cl (treated ClF3 like a six-pair molecule)"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 (hybridisation involving d orbitals): five pairs sp3d (PCl5), six pairs sp3d2 (SF6); lone pairs occupy hybrid orbitals as in NH3 and H2O.",
+   "id": "cb-ct-18",
+   "number": 18,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "HY02",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "HY03"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "a new sigma bond to an electron-deficient centre changes its hybridisation; a lone pair turned into a bond pair does not"
+   ],
+   "question": "In which one of the following changes does the hybridisation of the atom named in brackets remain the same? (Take $\\mathrm{BeCl_2}$ as the gaseous, monomeric molecule.)",
+   "options": {
+    "A": "$\\mathrm{BF_3 + NH_3 \\to F_3B{-}NH_3}$ (B)",
+    "B": "$\\mathrm{BeCl_2(g) + 2Cl^- \\to BeCl_4^{2-}}$ (Be)",
+    "C": "$\\mathrm{SiF_4 + 2F^- \\to SiF_6^{2-}}$ (Si)",
+    "D": "$\\mathrm{H_2O + H^+ \\to H_3O^+}$ (O)"
+   },
+   "answer": "D",
+   "worked_solution": "1. O in $\\mathrm{H_2O}$: 2 bond pairs + 2 lone pairs ($sp^3$); in $\\mathrm{H_3O^+}$: 3 bond pairs + 1 lone pair ($sp^3$): a lone pair became a bond pair, the count stays $4$. 2. B: $sp^2 \\to sp^3$; Be: $sp \\to sp^3$; Si: $sp^3 \\to sp^3d^2$: a new bond is added in each.",
+   "option_ideas": {
+    "A": "thought accepting a lone pair leaves B unchanged (looked at the donor N instead)",
+    "B": "thought anion addition does not alter Be",
+    "C": "thought Si stays sp3 because it keeps four of its old bonds"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 (hybridisation): the number of hybrid orbitals on an atom equals its electron pairs (bond pairs + lone pairs); each reaction is written in the question.",
+   "id": "cb-ct-19",
+   "number": 19,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "HY03",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "VB02"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "positive (in-phase) end-on overlap gives sigma; zero overlap = wrong symmetry; sigma stronger than pi"
+   ],
+   "question": "Which statement about the overlap of atomic orbitals is correct ($z$ = internuclear axis)?",
+   "options": {
+    "A": "End-on overlap of a $1s$ orbital with a $2p_z$ orbital along the $z$ axis, with lobes of the same sign facing each other, is a positive (in-phase) overlap and gives a $\\sigma$ bond.",
+    "B": "Zero overlap means that the two orbitals overlap with opposite phases.",
+    "C": "Sideways overlap of two $2p_x$ orbitals gives a $\\sigma$ bond.",
+    "D": "A $\\pi$ bond is stronger than a $\\sigma$ bond because it has two regions of overlap."
+   },
+   "answer": "A",
+   "worked_solution": "1. $s$ with $p_z$ along $z$: same sign lobes meet head-on, positive overlap: $\\sigma$ bond (true). 2. Opposite phases = negative overlap; zero overlap is no net overlap (wrong orientation/symmetry). 3. Sideways $p_x$-$p_x$ overlap gives a $\\pi$ bond. 4. $\\pi$ overlap is smaller, so $\\pi$ bonds are weaker than $\\sigma$.",
+   "option_ideas": {
+    "B": "confused zero overlap with negative (out-of-phase) overlap",
+    "C": "confused sideways (pi) with end-on (sigma) overlap",
+    "D": "reversed sigma and pi strength"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 and Fig. 4.9: positive, negative and zero overlaps of s and p orbitals; NCERT Class 11 Ch. 4: sigma bond is formed by head-on overlap and is stronger than a pi bond, where overlap is to a smaller extent.",
+   "id": "cb-ct-20",
+   "number": 20,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "VB02",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "MO02"
+   ],
+   "level": 3,
+   "shape": "single",
+   "ideas": [
+    "heteronuclear diatomic: bond order of the homonuclear species with the same total electrons"
+   ],
+   "question": "Assume each heteronuclear species has the MO energy order and bond order of the homonuclear second-period species with the same total number of electrons. Which one of the following pairs contains two species with the same bond order?",
+   "options": {
+    "A": "$\\mathrm{CN^-}$ and $\\mathrm{NO}$",
+    "B": "$\\mathrm{CO^+}$ and $\\mathrm{NO}$",
+    "C": "$\\mathrm{NO^+}$ and $\\mathrm{NO}$",
+    "D": "$\\mathrm{CO}$ and $\\mathrm{NO^-}$"
+   },
+   "answer": "B",
+   "worked_solution": "1. Total electrons: $\\mathrm{CN^-}$ $14$, $\\mathrm{NO}$ $15$, $\\mathrm{CO^+}$ $13$, $\\mathrm{NO^+}$ $14$, $\\mathrm{CO}$ $14$, $\\mathrm{NO^-}$ $16$. 2. Bond orders like the homonuclear species with the same count: $13 \\to 2.5$ (like $\\mathrm{N_2^+}$), $14 \\to 3$ ($\\mathrm{N_2}$), $15 \\to 2.5$ ($\\mathrm{O_2^+}$), $16 \\to 2$ ($\\mathrm{O_2}$). 3. $\\mathrm{CO^+}$ and $\\mathrm{NO}$: both $2.5$.",
+   "option_ideas": {
+    "A": "ignored the charge of CN^- (took 13 electrons, bond order 2.5)",
+    "C": "thought removing an electron does not change the bond order",
+    "D": "added the charge of NO^- the wrong way (took 14 electrons, bond order 3)"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 (MOT): bond order = (Nb - Na)/2 with the energy order of the second-period homonuclear diatomics; the heteronuclear assumption is given in the question.",
+   "id": "cb-ct-21",
+   "number": 21,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "MO02",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "MO04"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "up to 14 electrons pi2p lies below sigma2p_z: B2 two unpaired pi electrons, C2 none"
+   ],
+   "question": "Which of the molecules $\\mathrm{B_2}$, $\\mathrm{C_2}$, $\\mathrm{N_2}$ and $\\mathrm{O_2}$ are paramagnetic?",
+   "options": {
+    "A": "$\\mathrm{O_2}$ only",
+    "B": "$\\mathrm{C_2}$ and $\\mathrm{O_2}$",
+    "C": "$\\mathrm{B_2}$, $\\mathrm{C_2}$ and $\\mathrm{O_2}$",
+    "D": "$\\mathrm{B_2}$ and $\\mathrm{O_2}$"
+   },
+   "answer": "D",
+   "worked_solution": "1. Up to $\\mathrm{N_2}$ the order is $\\sigma_{2s}, \\sigma^*_{2s}, (\\pi_{2p_x} = \\pi_{2p_y}), \\sigma_{2p_z}$. 2. $\\mathrm{B_2}$ (6 valence e): $\\ldots\\pi^1_{2p_x}\\pi^1_{2p_y}$: 2 unpaired, paramagnetic. $\\mathrm{C_2}$ (8): $\\pi^2\\pi^2$: diamagnetic. $\\mathrm{N_2}$: diamagnetic. 3. $\\mathrm{O_2}$: $\\pi^{*1}_{2p_x}\\pi^{*1}_{2p_y}$: paramagnetic. Answer $\\mathrm{B_2}$ and $\\mathrm{O_2}$.",
+   "option_ideas": {
+    "A": "forgot the two unpaired pi electrons of B2",
+    "B": "used the O2-type order (sigma2p_z below pi2p) for B2 and C2",
+    "C": "thought C2 also has unpaired electrons"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4: for B2, C2, N2 the energy order is sigma2s < sigma*2s < (pi2px = pi2py) < sigma2pz; NCERT Class 11 Ch. 4: C2 is diamagnetic, O2 is paramagnetic.",
+   "id": "cb-ct-22",
+   "number": 22,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "MO04",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "VS11"
+   ],
+   "level": 1,
+   "shape": "single",
+   "ideas": [
+    "same centre and lone pairs: more electronegative end atoms close the angle"
+   ],
+   "question": "With the same central atom and the same number of lone pairs, more electronegative end atoms pull the bond pairs away from the central atom, so the bond pairs repel less and the bond angle closes. Using this rule (Pauling electronegativity: H $2.1$, F $4.0$), the correct pair of BOND ANGLE comparisons (F$-$N$-$F vs H$-$N$-$H, and F$-$O$-$F vs H$-$O$-$H) is",
+   "options": {
+    "A": "bond angle $\\mathrm{NF_3 > NH_3}$ and bond angle $\\mathrm{OF_2 > H_2O}$",
+    "B": "bond angle $\\mathrm{NH_3 > NF_3}$ and bond angle $\\mathrm{OF_2 > H_2O}$",
+    "C": "bond angle $\\mathrm{NH_3 > NF_3}$ and bond angle $\\mathrm{H_2O > OF_2}$",
+    "D": "bond angle $\\mathrm{NH_3 = NF_3}$ and bond angle $\\mathrm{H_2O = OF_2}$"
+   },
+   "answer": "C",
+   "worked_solution": "1. $\\mathrm{NH_3}$ and $\\mathrm{NF_3}$: same centre N with one lone pair; F ($4.0$) is far more electronegative than H ($2.1$), so the F$-$N$-$F angle is smaller: $\\mathrm{NH_3 > NF_3}$. 2. $\\mathrm{H_2O}$ and $\\mathrm{OF_2}$: same centre O with two lone pairs; by the same rule $\\mathrm{H_2O > OF_2}$.",
+   "option_ideas": {
+    "A": "used the rule backwards (thought electronegative end atoms widen the angle)",
+    "B": "applied the rule to the one-lone-pair centre only (thought the two lone pairs on O reverse it)",
+    "D": "thought the same central atom with the same lone pairs fixes the angle"
+   },
+   "ncert_line": "Rule given in the question; NCERT Class 11 Ch. 4 (VSEPR): the bond angle is set by the repulsion between electron pairs on the central atom; NCERT Pauling electronegativities H 2.1, F 4.0. (Real values agree: NH3 107 > NF3 102 deg, H2O 104.5 > OF2 103 deg.)",
+   "id": "cb-ct-23",
+   "number": 23,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "VS11",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "MO06"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "LCAO: similar energy, same symmetry about the axis; n AOs give n MOs"
+   ],
+   "question": "Consider the statements ($z$ = internuclear axis). I. A $2p_x$ orbital of one atom and a $2p_y$ orbital of the other atom do not combine to form a molecular orbital. II. From the $2s$ and $2p$ orbitals of two identical atoms, $8$ molecular orbitals are formed, of which $4$ are of $\\pi$ type. III. Atomic orbitals of very different energies combine most effectively. The correct statements are",
+   "options": {
+    "A": "I and II only",
+    "B": "I, II and III",
+    "C": "II only",
+    "D": "I only"
+   },
+   "answer": "A",
+   "worked_solution": "1. I: $p_x$ and $p_y$ have different symmetry about $z$: zero net overlap, no MO (true). 2. II: $2 \\times 4 = 8$ AOs give $8$ MOs: $\\sigma_{2s}, \\sigma^*_{2s}, \\sigma_{2p_z}, \\sigma^*_{2p_z}$ and $\\pi_{2p_x}, \\pi_{2p_y}, \\pi^*_{2p_x}, \\pi^*_{2p_y}$: four of $\\pi$ type (true). 3. III: AOs must have the same or nearly the same energy (false).",
+   "option_ideas": {
+    "B": "thought a large energy gap helps combination",
+    "C": "thought px and py of the two atoms combine",
+    "D": "counted only the two bonding pi MOs (forgot pi*)"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4: conditions for combination: same or nearly the same energy, same symmetry about the molecular axis, maximum overlap; the number of MOs formed equals the number of combining AOs.",
+   "id": "cb-ct-24",
+   "number": 24,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "MO06",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "MO07"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "sigma = psiA + psiB, sigma* = psiA - psiB (node between nuclei); pi density above and below the axis"
+   ],
+   "question": "Which statement about molecular orbitals is correct ($z$ = internuclear axis)?",
+   "options": {
+    "A": "$\\sigma^*_{1s}$ has its greatest electron density between the two nuclei.",
+    "B": "The $\\pi_{2p_x}$ bonding MO has zero electron density on the internuclear axis; its density lies above and below the axis.",
+    "C": "The bonding MO $\\sigma$ is represented by $\\psi_A - \\psi_B$.",
+    "D": "The $\\pi^*_{2p_x}$ MO has no nodal plane perpendicular to the internuclear axis."
+   },
+   "answer": "B",
+   "worked_solution": "1. $\\pi_{2p_x}$ comes from sideways overlap of $p_x$ orbitals; the internuclear axis lies in their nodal plane, so density is above and below it (true). 2. $\\sigma^*$ has a node between the nuclei; $\\sigma = \\psi_A + \\psi_B$; $\\pi^*$ has an extra nodal plane between the nuclei, perpendicular to the axis.",
+   "option_ideas": {
+    "A": "put antibonding density between the nuclei",
+    "C": "swapped the signs of the bonding and antibonding combinations",
+    "D": "missed the extra node of an antibonding pi MO"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4: sigma = psiA + psiB, sigma* = psiA - psiB; pi bonding MO has electron density above and below the internuclear axis; antibonding MOs have a node between the nuclei.",
+   "id": "cb-ct-25",
+   "number": 25,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "MO07",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "PO02"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "lone-pair moment adds to bond moments in NH3, opposes them when bond moments point away from the centre (NF3)"
+   ],
+   "question": "In which one of the following molecules does the lone-pair moment on the central atom point in the SAME direction as the resultant of the bond moments?",
+   "options": {
+    "A": "$\\mathrm{NF_3}$",
+    "B": "$\\mathrm{BF_3}$",
+    "C": "$\\mathrm{PCl_3}$",
+    "D": "$\\mathrm{NH_3}$"
+   },
+   "answer": "D",
+   "worked_solution": "1. The lone-pair moment points from the central atom towards the lone pair. 2. $\\mathrm{NH_3}$: N is more electronegative than H, so each N$-$H moment points towards N, and their resultant points the same way as the lone pair: they add ($\\mu = 4.90\\times10^{-30}$ C m). 3. $\\mathrm{NF_3}$, $\\mathrm{PCl_3}$: the halogen is more electronegative, bond moments point away from the centre and oppose the lone pair. $\\mathrm{BF_3}$ has no lone pair.",
+   "option_ideas": {
+    "A": "used electronegativity alone (F most electronegative) and missed that NF3's bond moments point away from N",
+    "B": "thought B carries a lone pair",
+    "C": "thought a lone pair always adds to the bond moments"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 (dipole moment): in NH3 the orbital dipole due to the lone pair is in the same direction as the resultant dipole of the N-H bonds, whereas in NF3 it is in the opposite direction; NH3 4.90e-30 C m, NF3 0.80e-30 C m.",
+   "id": "cb-ct-26",
+   "number": 26,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "PO02",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "HB02"
+   ],
+   "level": 1,
+   "shape": "single",
+   "ideas": [
+    "an intramolecular H-bond stops association (o-nitrophenol); para isomer bonds intermolecularly"
+   ],
+   "question": "Of 2-nitrophenol and 4-nitrophenol, the one with the higher boiling point and the kind of hydrogen bonding responsible are, respectively",
+   "options": {
+    "A": "2-nitrophenol; intramolecular",
+    "B": "2-nitrophenol; intermolecular",
+    "C": "4-nitrophenol; intermolecular",
+    "D": "4-nitrophenol; intramolecular"
+   },
+   "answer": "C",
+   "worked_solution": "1. In 2-nitrophenol the OH and $\\mathrm{NO_2}$ groups are neighbours and form an H-bond inside the molecule; the molecules do not associate: lower boiling point. 2. In 4-nitrophenol the groups are far apart, so H-bonds form between molecules: association, higher boiling point.",
+   "option_ideas": {
+    "A": "thought an intramolecular H-bond raises the boiling point",
+    "B": "thought the ortho isomer H-bonds with neighbouring molecules",
+    "D": "gave the para isomer an H-bond within the molecule (its groups are too far apart)"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4: intramolecular hydrogen bond, e.g. in o-nitrophenol, H is in between the two oxygen atoms; intermolecular H-bonding (association) raises the boiling point.",
+   "id": "cb-ct-27",
+   "number": 27,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "HB02",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "HB03"
+   ],
+   "level": 1,
+   "shape": "single",
+   "ideas": [
+    "the more electronegative the atom bonded to H (more polar X-H bond), the stronger the H-bond"
+   ],
+   "question": "A hydrogen bond X$-$H$\\cdots$X between two molecules of the same compound becomes stronger as X, the atom to which H is covalently bonded, becomes more electronegative, because the X$-$H bond becomes more polar. On this basis, in which liquid is a single hydrogen bond between neighbouring molecules the strongest?",
+   "options": {
+    "A": "$\\mathrm{HF}$",
+    "B": "$\\mathrm{H_2O}$",
+    "C": "$\\mathrm{NH_3}$",
+    "D": "$\\mathrm{H_2S}$"
+   },
+   "answer": "A",
+   "worked_solution": "1. Electronegativity (Pauling, NCERT): F $4.0$ $>$ O $3.5$ $>$ N $3.0$ $>$ S $2.5$. 2. The most polar X$-$H bond is H$-$F, so $\\mathrm{F{-}H\\cdots F}$ is the strongest single H-bond.",
+   "option_ideas": {
+    "B": "confused the number of H-bonds per molecule (water forms more) with the strength of one bond",
+    "C": "ordered by atom size or basicity instead of electronegativity",
+    "D": "thought the larger S atom gives a stronger H-bond"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4 (hydrogen bonding): when H is attached to a highly electronegative atom the electron pair is displaced towards that atom and H acquires a partial positive charge, which attracts the electronegative atom of another molecule; NCERT Pauling values F 4.0, O 3.5, N 3.0.",
+   "id": "cb-ct-28",
+   "number": 28,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "HB03",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "HB04"
+   ],
+   "level": 1,
+   "shape": "single",
+   "ideas": [
+    "H-bonding is maximum in the solid and minimum in the gas"
+   ],
+   "question": "The correct decreasing order of the extent of hydrogen bonding is",
+   "options": {
+    "A": "liquid water at $373\\ \\mathrm{K}$ $>$ ice at $273\\ \\mathrm{K}$ $>$ water vapour at $373\\ \\mathrm{K}$",
+    "B": "ice at $273\\ \\mathrm{K}$ $>$ liquid water at $373\\ \\mathrm{K}$ $>$ water vapour at $373\\ \\mathrm{K}$",
+    "C": "water vapour at $373\\ \\mathrm{K}$ $>$ liquid water at $373\\ \\mathrm{K}$ $>$ ice at $273\\ \\mathrm{K}$",
+    "D": "ice at $273\\ \\mathrm{K}$ $>$ water vapour at $373\\ \\mathrm{K}$ $>$ liquid water at $373\\ \\mathrm{K}$"
+   },
+   "answer": "B",
+   "worked_solution": "1. In ice every molecule is H-bonded in a fixed network: maximum. 2. On melting part of the network breaks; at $373\\ \\mathrm{K}$ even more. 3. In the vapour the molecules are far apart: minimum.",
+   "option_ideas": {
+    "A": "thought liquid water, being denser, has more H-bonds than ice",
+    "C": "reversed the order",
+    "D": "thought the vapour keeps more H-bonded pairs than the hot liquid"
+   },
+   "ncert_line": "NCERT Class 11 Ch. 4: the magnitude of H-bonding depends on the physical state of the compound: it is maximum in the solid state and minimum in the gaseous state.",
+   "id": "cb-ct-29",
+   "number": 29,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "HB04",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "mcq",
+   "type_ids": [
+    "IM01",
+    "HB01"
+   ],
+   "level": 2,
+   "shape": "side_by_side",
+   "ideas": [
+    "dispersion forces grow with molecular size (HCl < HBr < HI)",
+    "H-bonding (H on F, O, N) raises the boiling point far above heavier analogues"
+   ],
+   "question": "London (dispersion) forces between similar molecules grow with molecular size. Given below are two statements. Statement I: The boiling points of the hydrogen halides $\\mathrm{HCl}$, $\\mathrm{HBr}$ and $\\mathrm{HI}$ decrease in that order ($\\mathrm{HCl > HBr > HI}$). Statement II: $\\mathrm{H_2O}$ boils far above $\\mathrm{H_2Se}$ although $\\mathrm{H_2Se}$ is heavier, because of intermolecular hydrogen bonding in water. In the light of the above statements, choose the correct answer.",
+   "options": {
+    "A": "Both Statement I and Statement II are correct",
+    "B": "Both Statement I and Statement II are incorrect",
+    "C": "Statement I is correct but Statement II is incorrect",
+    "D": "Statement I is incorrect but Statement II is correct"
+   },
+   "answer": "D",
+   "worked_solution": "1. Statement I: HCl, HBr, HI do not H-bond significantly; London forces grow with molecular size, so boiling points RISE: $\\mathrm{HCl < HBr < HI}$: incorrect. 2. Statement II: O$-$H bonds make intermolecular H-bonds, absent in $\\mathrm{H_2Se}$: correct. 3. I incorrect, II correct.",
+   "option_ideas": {
+    "A": "judged Statement I correct: thought the boiling point falls as the molecule gets larger",
+    "B": "judged Statement II wrong: used molar mass alone and missed H-bonding in water",
+    "C": "failed both ideas"
+   },
+   "ncert_line": "NCERT Class 12 p-block (group 17 hydrogen halides table): boiling points HCl 189 K < HBr 206 K < HI 238 K, HF highest by H-bonding; the London-force rule is given in the question; NCERT Class 11 Ch. 4: H-bonding raises the boiling points of HF, H2O, NH3.",
+   "id": "cb-ct-30",
+   "number": 30,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "IM01",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "numerical",
+   "type_ids": [
+    "KL01"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "valence electrons = 8 - |lowest oxidation number|: Lewis symbol dots"
+   ],
+   "question": "Two p-block elements Q and R form the ionic compounds $\\mathrm{CaQ_2}$ and $\\mathrm{Na_2R}$, in which Q and R show their lowest oxidation numbers. The total number of dots in the Lewis symbols of one Q atom and one R atom is ______.",
+   "answer_int": 13,
+   "worked_solution": "1. In $\\mathrm{CaQ_2}$, $\\mathrm{Ca^{2+}}$ needs two $\\mathrm{Q^-}$: lowest oxidation number $-1$, so the p-block element Q (a halogen) has $8 - 1 = 7$ valence electrons. 2. In $\\mathrm{Na_2R}$, $\\mathrm{R^{2-}}$: $8 - 2 = 6$ valence electrons. 3. Dots $= 7 + 6 = 13$.",
+   "slip_answers": [
+    {
+     "value": 3,
+     "idea": "took the size of the oxidation number (1 and 2) as the number of valence electrons"
+    },
+    {
+     "value": 16,
+     "idea": "counted the electrons of the ions Q^- and R^2- (8 each) instead of the atoms"
+    }
+   ],
+   "ncert_line": "NCERT Class 11 Ch. 4 (Kossel-Lewis approach): the number of dots in a Lewis symbol equals the number of valence electrons; the common valence is 8 minus the number of dots.",
+   "id": "cb-ct-31",
+   "number": 31,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "KL01",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "numerical",
+   "type_ids": [
+    "KL02"
+   ],
+   "level": 3,
+   "shape": "single",
+   "ideas": [
+    "full Lewis structure (charge in the electron total); count non-bonded electrons on every atom"
+   ],
+   "question": "The total number of non-bonded (lone-pair) electrons on all the atoms in the Lewis structures of $\\mathrm{CO_3^{2-}}$ and $\\mathrm{CN^-}$ taken together is ______.",
+   "answer_int": 20,
+   "worked_solution": "1. $\\mathrm{CO_3^{2-}}$: $4 + 18 + 2 = 24$ valence electrons; one C=O and two C$-$O$^-$ use $8$, leaving $16$ non-bonded (C none; O: $4 + 6 + 6$). 2. $\\mathrm{CN^-}$: $4 + 5 + 1 = 10$; the triple bond uses $6$, leaving $4$ (one lone pair on C, one on N). 3. $16 + 4 = 20$.",
+   "slip_answers": [
+    {
+     "value": 10,
+     "idea": "counted lone PAIRS instead of electrons"
+    },
+    {
+     "value": 34,
+     "idea": "counted all the valence electrons, bonding ones included"
+    }
+   ],
+   "ncert_line": "NCERT Class 11 Ch. 4 (Lewis structures): total valence electrons (add for negative charge), single bonds first, then lone pairs to complete octets, multiple bonds where needed (CO3^2- and CN- shown in NCERT).",
+   "id": "cb-ct-32",
+   "number": 32,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "KL02",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "numerical",
+   "type_ids": [
+    "VS04"
+   ],
+   "level": 3,
+   "shape": "single",
+   "ideas": [
+    "a doubly bonded O uses 2 electrons of the centre; lone pairs = (valence e - electrons used in bonds)/2"
+   ],
+   "question": "The number of molecules from the following in which the central atom carries exactly ONE lone pair of electrons is ______. $\\mathrm{SO_2,\\ SO_3,\\ SOCl_2,\\ SO_2Cl_2,\\ XeO_4,\\ XeO_2F_2,\\ POCl_3,\\ ClO_2F}$",
+   "answer_int": 4,
+   "worked_solution": "1. Electrons used by the centre: 2 for each =O, 1 for each Cl or F. 2. $\\mathrm{SO_2}$ $6-4 = 2$ (1 lp); $\\mathrm{SO_3}$ $0$; $\\mathrm{SOCl_2}$ $6-2-2 = 2$ (1 lp); $\\mathrm{SO_2Cl_2}$ $0$; $\\mathrm{XeO_4}$ $0$; $\\mathrm{XeO_2F_2}$ $8-4-2 = 2$ (1 lp); $\\mathrm{POCl_3}$ $5-2-3 = 0$; $\\mathrm{ClO_2F}$ $7-4-1 = 2$ (1 lp). 3. Four molecules.",
+   "slip_answers": [
+    {
+     "value": 1,
+     "idea": "counted each =O as using only one electron of the centre (like Cl or F)"
+    }
+   ],
+   "ncert_line": "NCERT Class 11 Ch. 4 (VSEPR): the shape depends on the number of valence shell electron pairs (bonded or non-bonded) around the central atom; a multiple bond is treated as a single super pair.",
+   "id": "cb-ct-33",
+   "number": 33,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "VS04",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "numerical",
+   "type_ids": [
+    "HY04"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "every hybridised atom contributes all its hybrid orbitals"
+   ],
+   "question": "The total number of hybrid orbitals on all the carbon atoms of but-1-en-3-yne, $\\mathrm{CH_2{=}CH{-}C{\\equiv}CH}$, is ______.",
+   "answer_int": 10,
+   "worked_solution": "1. The two $=$C atoms are $sp^2$: $3 + 3$ hybrid orbitals. 2. The two $\\equiv$C atoms are $sp$: $2 + 2$. 3. Total $10$.",
+   "slip_answers": [
+    {
+     "value": 7,
+     "idea": "counted sigma bonds (7) instead of hybrid orbitals"
+    },
+    {
+     "value": 4,
+     "idea": "counted hybridised atoms instead of orbitals"
+    },
+    {
+     "value": 16,
+     "idea": "counted all four valence orbitals of each carbon, unhybridised p orbitals included"
+    }
+   ],
+   "ncert_line": "NCERT Class 11 Ch. 4: sp hybridisation gives two and sp2 three hybrid orbitals (ethyne, ethene); the number of hybrid orbitals equals the number of atomic orbitals that mix.",
+   "id": "cb-ct-34",
+   "number": 34,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "HY04",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "numerical",
+   "type_ids": [
+    "VB01"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "single = 1 sigma; double = 1 sigma + 1 pi; triple = 1 sigma + 2 pi; C-H bonds count"
+   ],
+   "question": "The total number of $\\sigma$ and $\\pi$ bonds in the molecule $\\mathrm{CH_2{=}C(C{\\equiv}N){-}CH{=}O}$ is ______.",
+   "answer_int": 12,
+   "worked_solution": "1. $\\sigma$: C$-$H $3$; C=C $1$; C$-$CN $1$; C$\\equiv$N $1$; C$-$CHO $1$; C=O $1$: $8$. 2. $\\pi$: C=C $1$, C$\\equiv$N $2$, C=O $1$: $4$. 3. $8 + 4 = 12$.",
+   "slip_answers": [
+    {
+     "value": 8,
+     "idea": "counted only sigma bonds"
+    },
+    {
+     "value": 4,
+     "idea": "counted only pi bonds"
+    },
+    {
+     "value": 9,
+     "idea": "forgot the three C-H sigma bonds"
+    }
+   ],
+   "ncert_line": "NCERT Class 11 Ch. 4: a single bond is a sigma bond; a double bond has one sigma and one pi, a triple bond one sigma and two pi bonds.",
+   "id": "cb-ct-35",
+   "number": 35,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "VB01",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "numerical",
+   "type_ids": [
+    "MO01"
+   ],
+   "level": 3,
+   "shape": "single",
+   "ideas": [
+    "bond order = (Nb - Na)/2; bond order zero means the molecule does not exist, any positive value (even 0.5) means it can exist"
+   ],
+   "question": "The number of species from the following that have a bond order of zero is ______. $\\mathrm{He_2,\\ He_2^+,\\ H_2^-,\\ Be_2,\\ Li_2,\\ Ne_2,\\ B_2,\\ Be_2^+}$",
+   "answer_int": 3,
+   "worked_solution": "1. Bond orders $(N_b - N_a)/2$: $\\mathrm{He_2}$ $(2-2)/2 = 0$; $\\mathrm{He_2^+}$ $(2-1)/2 = 0.5$; $\\mathrm{H_2^-}$ $(2-1)/2 = 0.5$; $\\mathrm{Be_2}$ $(4-4)/2 = 0$; $\\mathrm{Li_2}$ $1$; $\\mathrm{Ne_2}$ $(10-10)/2 = 0$; $\\mathrm{B_2}$ $1$; $\\mathrm{Be_2^+}$ $(4-3)/2 = 0.5$. 2. Zero: $\\mathrm{He_2}$, $\\mathrm{Be_2}$, $\\mathrm{Ne_2}$: $3$.",
+   "slip_answers": [
+    {
+     "value": 6,
+     "idea": "also counted the species with bond order 0.5 (He2+, H2-, Be2+), taking one antibonding electron as cancelling the bond"
+    },
+    {
+     "value": 2,
+     "idea": "gave Ne2 a non-zero bond order (counted only its bonding 2p electrons)"
+    }
+   ],
+   "ncert_line": "NCERT Class 11 Ch. 4 (MOT, bond order): a positive bond order means a stable molecule, a negative or zero bond order means an unstable molecule; He2 and Be2 have bond order zero and do not exist.",
+   "id": "cb-ct-36",
+   "number": 36,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "MO01",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "numerical",
+   "type_ids": [
+    "IB01"
+   ],
+   "level": 2,
+   "shape": "single",
+   "ideas": [
+    "the lattice enthalpy released pays for ionisation; electron gain releases energy"
+   ],
+   "question": "For $\\mathrm{Na(g) + Cl(g) \\to NaCl(s)}$: ionisation enthalpy of Na $= 496\\ \\mathrm{kJ\\,mol^{-1}}$, electron gain enthalpy of Cl $= -349\\ \\mathrm{kJ\\,mol^{-1}}$, lattice enthalpy of NaCl $= 788\\ \\mathrm{kJ\\,mol^{-1}}$. The energy released per mole of $\\mathrm{NaCl(s)}$ formed is ______ kJ (nearest integer).",
+   "answer_int": 641,
+   "worked_solution": "1. Steps: $\\mathrm{Na(g) \\to Na^+(g)}$ absorbs $496$; $\\mathrm{Cl(g) \\to Cl^-(g)}$ releases $349$; $\\mathrm{Na^+(g) + Cl^-(g) \\to NaCl(s)}$ releases the lattice enthalpy $788$. 2. Net released $= 788 + 349 - 496 = 641$ kJ.",
+   "slip_answers": [
+    {
+     "value": 292,
+     "idea": "left out the electron gain step"
+    },
+    {
+     "value": 1633,
+     "idea": "added all three values as energy released"
+    },
+    {
+     "value": 57,
+     "idea": "took the electron gain step as absorbed (|788 - 496 - 349|)"
+    }
+   ],
+   "ncert_line": "NCERT Class 11 Ch. 4 (ionic bond): the energy released in forming the crystal lattice (lattice enthalpy, NaCl 788 kJ/mol) pays for the ionisation enthalpy, and electron gain enthalpy may release energy.",
+   "id": "cb-ct-37",
+   "number": 37,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "IB01",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "numerical",
+   "type_ids": [
+    "MO03",
+    "MO08"
+   ],
+   "level": 3,
+   "shape": "chain",
+   "ideas": [
+    "pi* electrons: O2 2, O2+ 1, O2- 1, O2^2- 0 unpaired",
+    "spin-only mu = sqrt(n(n+2)) BM"
+   ],
+   "question": "The sum of the spin-only magnetic moments of $\\mathrm{O_2}$, $\\mathrm{O_2^+}$, $\\mathrm{O_2^-}$ and $\\mathrm{O_2^{2-}}$ is $x\\times10^{-1}$ BM. The value of $x$ (nearest integer) is ______. (Spin-only moment $\\mu = \\sqrt{n(n+2)}$ BM, where $n$ = number of unpaired electrons; given $\\sqrt2 = 1.414$, $\\sqrt3 = 1.732$)",
+   "answer_int": 63,
+   "worked_solution": "1. Electrons in $\\pi^*_{2p}$: $\\mathrm{O_2}$ $2$ (one in each, unpaired), $\\mathrm{O_2^+}$ $1$, $\\mathrm{O_2^-}$ $3$ (one unpaired), $\\mathrm{O_2^{2-}}$ $4$ (paired): $n = 2, 1, 1, 0$. 2. $\\mu = \\sqrt{n(n+2)}$: $\\sqrt8 = 2.828$, $\\sqrt3 = 1.732$, $1.732$, $0$. 3. Sum $6.292$ BM $= 62.9\\times10^{-1}$ BM, $x = 63$.",
+   "slip_answers": [
+    {
+     "value": 40,
+     "idea": "used mu = n instead of sqrt(n(n+2))"
+    },
+    {
+     "value": 35,
+     "idea": "paired the two pi* electrons of O2"
+    },
+    {
+     "value": 91,
+     "idea": "gave O2^2- two unpaired electrons"
+    }
+   ],
+   "ncert_line": "NCERT Class 11 Ch. 4: O2 has two unpaired electrons in pi*2px and pi*2py (paramagnetic); spin-only formula mu = sqrt(n(n+2)) BM (NCERT Class 12 d- and f-block).",
+   "id": "cb-ct-38",
+   "number": 38,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "MO03",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "numerical",
+   "type_ids": [
+    "VS02",
+    "PO01"
+   ],
+   "level": 4,
+   "shape": "chain",
+   "ideas": [
+    "steric number 5: lone pairs equatorial (XeF2 linear, ClF3 and BrF3 T-shaped, SF4 see-saw)",
+    "symmetric shapes (linear, trigonal bipyramidal with identical atoms) are non-polar"
+   ],
+   "question": "The number of polar molecules among the following is ______. $\\mathrm{XeF_2,\\ ClF_3,\\ SF_4,\\ PCl_5,\\ PF_5,\\ BrF_3}$",
+   "answer_int": 3,
+   "worked_solution": "1. Shapes (lone pairs equatorial): $\\mathrm{XeF_2}$ AB$_2$E$_3$ linear; $\\mathrm{ClF_3}$, $\\mathrm{BrF_3}$ AB$_3$E$_2$ T-shaped; $\\mathrm{SF_4}$ AB$_4$E see-saw; $\\mathrm{PCl_5}$, $\\mathrm{PF_5}$ trigonal bipyramidal. 2. Linear XeF$_2$ and the trigonal bipyramids (identical atoms; axial and equatorial moments cancel separately) are non-polar. 3. Polar: $\\mathrm{ClF_3}$, $\\mathrm{SF_4}$, $\\mathrm{BrF_3}$: $3$.",
+   "slip_answers": [
+    {
+     "value": 2,
+     "idea": "put the lone pairs axial: XeF2 bent (polar), ClF3 and BrF3 trigonal planar (non-polar)"
+    },
+    {
+     "value": 4,
+     "idea": "thought every molecule with lone pairs on the centre is polar (counted XeF2)"
+    },
+    {
+     "value": 5,
+     "idea": "thought unequal axial and equatorial bonds make PCl5 and PF5 polar"
+    }
+   ],
+   "ncert_line": "NCERT Table 4.7: AB2E3 linear (XeF2), AB3E2 T-shape (ClF3), AB4E see-saw (SF4); NCERT Class 11 Ch. 4 dipole moment: symmetrical molecules have zero dipole moment as bond dipoles cancel.",
+   "id": "cb-ct-39",
+   "number": 39,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "VS02",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  },
+  {
+   "kind": "numerical",
+   "type_ids": [
+    "PO03"
+   ],
+   "level": 3,
+   "shape": "single",
+   "ideas": [
+    "bond moment = q x d for each bond",
+    "net moment = vector sum: two equal moments at 120 degrees give one moment along their bisector, opposite to the third bond"
+   ],
+   "question": "A hypothetical planar molecule $\\mathrm{XY_2Z}$ has all three bond angles equal to $120^\\circ$. Each X$-$Y bond carries partial charges $\\pm0.20e$ separated by $150\\ \\mathrm{pm}$; the X$-$Z bond carries $\\pm0.40e$ separated by $125\\ \\mathrm{pm}$; in every bond the outer atom carries the negative charge. Taking each bond moment as $q\\times d$, the magnitude of the net dipole moment of the molecule is ______ $\\times10^{-31}$ C m (nearest integer). ($e = 1.6\\times10^{-19}$ C)",
+   "answer_int": 32,
+   "worked_solution": "1. X$-$Y moment $= 0.20\\times1.6\\times10^{-19}\\times1.50\\times10^{-10} = 4.8\\times10^{-30}$ C m; X$-$Z moment $= 0.40\\times1.6\\times10^{-19}\\times1.25\\times10^{-10} = 8.0\\times10^{-30}$ C m. 2. The two X$-$Y moments at $120^\\circ$ add to $2\\times4.8\\times\\cos60^\\circ = 4.8\\times10^{-30}$ C m along their bisector, which points exactly opposite to X$-$Z. 3. Net $= 8.0 - 4.8 = 3.2\\times10^{-30}$ C m $= 32\\times10^{-31}$ C m.",
+   "slip_answers": [
+    {
+     "value": 176,
+     "idea": "added the three bond moments as numbers"
+    },
+    {
+     "value": 80,
+     "idea": "thought the two X-Y moments cancel each other"
+    },
+    {
+     "value": 16,
+     "idea": "took the two X-Y moments as adding to 2 x 4.8 along the bisector (ignored the 120 degree angle)"
+    }
+   ],
+   "ncert_line": "NCERT Class 11 Ch. 4 (polarity of bonds): dipole moment = charge x distance of separation (C m); in a polyatomic molecule the dipole moment is the vector sum of the bond dipoles (BF3 zero by cancellation).",
+   "id": "cb-ct-40",
+   "number": 40,
+   "subject": "Chemistry",
+   "chapter": "Chemical Bonding and Molecular Structure",
+   "type": "PO03",
+   "inspired_by": [],
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ."
+  }
+ ]
+}

@@ -1,0 +1,1920 @@
+{
+ "chapter": "Amines and Other Nitrogen Compounds",
+ "subject": "Chemistry",
+ "slug": "amines",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Splits: AON01 (naming / H-bonding / isomer counting), AON03 (hybridisation-aromaticity basicity Q016, Q022 confirmed from solutions), AON05 (nitro reduction by medium), AON12 (semicarbazone), AON21 (isocyanide vs nitrile chains vs Bhopal fact, out of scope), AON22 (position planning vs plain chain). AON17 merged into AON16. Added unknown-identification type (Q025, Q113, Q118) and Hofmann elimination (only a 2022 match item; unsure). Q059 moved to AON15 (aliphatic HNO2 carbocation), Q127 to AON22. Levels deflated for AON11, AON14; hard bands added for AON03, AON07, AON08, AON19. Unsure: cyanides/isocyanides and histamine (Q021) sit outside NCERT/NTA wording but 2026 still asked RCN/RNC (Q122), so kept. Q030 semicarbazone is a carbonyl-chapter tag. Teacher: check Q058/Q061 figures and AON32's syllabus status.",
+ "held_out_fit": "18/19 = 94.7%",
+ "n_types": 31,
+ "n_questions_placed": 131,
+ "warnings": [],
+ "types": [
+  {
+   "id": "AON01",
+   "name": "Name to structure: naming, 1/2/3 class, formula and N% of amines",
+   "deciding_idea": "Turn the name of an amine (aniline = benzenamine = aminobenzene, N-alkyl names, a named amine such as histamine) into its structure, classify it by the number of carbons on N, and read off formula, N count or N%.",
+   "trap": "Classifying by the carbon that carries N (as for alcohols) instead of the number of C atoms on N; treating two names of one compound as different.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Classification, structure and physical properties",
+   "subtopic": "Classification, structure and physical properties of amines",
+   "variants": [
+    "aminobenzene and aniline are one compound (statements)",
+    "class of tert-butylamine vs trimethylamine",
+    "N mass percent of a named amine (numerical)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.902,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-19aprmiysO3gtOfcsO7k9k2k5idtar7",
+    "jee-hostserver001-lsbmt320"
+   ],
+   "bhokal_topic": "Classification, structure and physical properties",
+   "bhokal_subtopic": "Classification, structure and physical properties of amines",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-19aprmiysO3gtOfcsO7k9k2k5idtar7",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsbmt320",
+    "medium": "jee-hostserver001-19aprmiysO3gtOfcsO7k9k2k5idtar7"
+   }
+  },
+  {
+   "id": "AON24",
+   "name": "Physical properties of amines: H-bonding, boiling point, solubility",
+   "deciding_idea": "1 and 2 amines H-bond through N-H, so association and boiling point go 1 > 2 > 3 for isomers, amines boil below alcohols of similar mass, lower amines dissolve in water and aryl amines darken in air.",
+   "trap": "Thinking 3 amines associate most, or that N-H bonds are as strong H-bond donors as O-H.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Classification, structure and physical properties",
+   "subtopic": "Classification, structure and physical properties of amines",
+   "variants": [
+    "statement check on intermolecular association of 1 vs 2 amines",
+    "boiling point order of isomeric C4H11N amines",
+    "amine vs alcohol vs alkane of similar mass"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-27-s1-q47"
+   ],
+   "bhokal_topic": "Classification, structure and physical properties",
+   "bhokal_subtopic": "Classification, structure and physical properties of amines",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-08-27-s1-q47",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2021-08-27-s1-q47.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-08-27-s1-q47"
+   }
+  },
+  {
+   "id": "AON25",
+   "name": "Counting isomers of amines and amino-benzenes",
+   "deciding_idea": "List the structural isomers of an amine formula by class (1/2/3, chain, position) or the ring positions of substituted anilines and diamines, and see which isomers give the same product.",
+   "trap": "Missing N-alkyl isomers, or counting one ring pattern twice (2,3- and 3,4-diaminobenzoic acids both give o-phenylenediamine).",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Classification, structure and physical properties",
+   "subtopic": "Classification, structure and physical properties of amines",
+   "variants": [
+    "number of 1, 2, 3 isomers of C4H11N",
+    "aromatic amines of C7H9N or C8H11N by class",
+    "decarboxylation of the six diaminobenzoic acids: which diamine forms from only one acid (para, highest m.p.)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l56y55q4"
+   ],
+   "bhokal_topic": "Classification, structure and physical properties",
+   "bhokal_subtopic": "Classification, structure and physical properties of amines",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l56y55q4",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l56y55q4"
+   }
+  },
+  {
+   "id": "AON02",
+   "name": "Basic strength of aliphatic amines: order in water",
+   "deciding_idea": "in water the order is set by +I effect AND solvation: 2 deg > 1 deg > 3 deg (for methyl) and amines > NH3 > hydrazine/aryl",
+   "trap": "Ranking by +I alone and putting 3 deg amine first",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Basic and acidic character of amines",
+   "subtopic": "Basic strength of aliphatic amines: inductive effect and solvation",
+   "variants": [
+    "order of NH3, MeNH2, Me2NH in water",
+    "strongest base / smallest pKb among methyl amines and aniline",
+    "ethyl series with hydrazine: (C2H5)2NH > (C2H5)3N > C2H5NH2 > NH3 > N2H4 (methyl and ethyl orders differ)",
+    "gas phase (+I only: 3 > 2 > 1 > NH3) against aqueous order (statement)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 1,
+   "years": {
+    "2003": 1,
+    "2007": 1,
+    "2014": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.089,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-bM7SUYNwptnDi0Fz",
+    "jee-hostserver001-hke6MPMCXaonrXTi",
+    "jee-hostserver001-OW5Yew1POHLRleED",
+    "jee-hostserver001-m9dunrnc"
+   ],
+   "bhokal_topic": "Basic and acidic character of amines",
+   "bhokal_subtopic": "Basic strength of aliphatic amines: inductive effect and solvation",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9dunrnc",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9dunrnc"
+   }
+  },
+  {
+   "id": "AON03",
+   "name": "Basicity of aryl amines: ring substituents, N-alkyl groups, benzyl vs aryl",
+   "deciding_idea": "In aniline the N lone pair is shared with the ring: EDG at o/p (OMe, Me, NR2) raise and EWG (NO2, CN, C=O) lower basicity, benzylamine (N off the ring) beats any aniline, and the same order sets nucleophilicity towards alkyl halides.",
+   "trap": "Forgetting that -OMe/-OH at meta acts only by -I (lowers basicity), or the ortho effect that makes o-substituted anilines weaker.",
+   "level": "2-4",
+   "shape": "graph",
+   "topic": "Basic and acidic character of amines",
+   "subtopic": "Basic strength of aromatic amines and delocalised nitrogen",
+   "variants": [
+    "most basic among benzylamine, aniline, acetanilide, p-nitroaniline",
+    "order of benzylamine, N,N-dimethylaniline, N-methylaniline, aniline",
+    "pKb order of drawn m-/p-substituted N-methyl/N,N-dimethyl anilines (hard: meta -I vs para +R)",
+    "reactivity towards alkyl halides of benzamide, phthalimide, o-cyanoaniline, aniline (hard)",
+    "mg of HCl taken by 1 g of the most basic compound (numerical)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 75,
+    "what": "drawn substituted anilines/amines to be ranked"
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2005": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.809,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-QfrV4a6kSjevrzbq",
+    "pyq-jm-2019-01-12-s1-che-02",
+    "jee-hostserver001-z23SrcXjtoeb27s5vQjgy2xukft5g2f3",
+    "jee-hostserver001-NReYmPyrooo4Ow5dgV1klurhdy6",
+    "jee2025-jee_main_2025_2901_s1_q72"
+   ],
+   "bhokal_topic": "Basic and acidic character of amines",
+   "bhokal_subtopic": "Basic strength of aromatic amines and delocalised nitrogen",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 75,
+   "test_count_model": 2,
+   "test_count_reason": "variety: most basic among benzylamine, aniline, acetanilide, p-nitroaniline; order of benzylamine, N,N-dimethylaniline, N-methylaniline, aniline; pKb order of drawn m-/p-substituted N-methyl/N,N-dimethyl anilines (hard: meta -I vs para +R); reactivity towards alkyl halides of benzamide, phthalimide, o-cyanoaniline, aniline (hard)",
+   "anchor": "jee-hostserver001-z23SrcXjtoeb27s5vQjgy2xukft5g2f3",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/amines/anchor_imgs/jee-hostserver001-z23SrcXjtoeb27s5vQjgy2xukft5g2f3-stem.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2901_s1_q72",
+    "hard": "jee-hostserver001-z23SrcXjtoeb27s5vQjgy2xukft5g2f3"
+   }
+  },
+  {
+   "id": "AON23",
+   "name": "Basicity from N hybridisation and aromaticity: imines, pyridine, pyrrole, amidines",
+   "deciding_idea": "More s-character holds the lone pair tighter (sp3 > sp2 > sp N); a lone pair that is part of an aromatic sextet (pyrrole) is not basic; amidines and guanidines are the strongest because their protonated form is resonance stabilised.",
+   "trap": "Calling pyrrole basic like pyridine, or ranking an amidine below an alkylamine.",
+   "level": "3-4",
+   "shape": "graph",
+   "topic": "Basic and acidic character of amines",
+   "subtopic": "Basic strength of aromatic amines and delocalised nitrogen",
+   "variants": [
+    "order of allylamine, propanimine, acetamidine and a 2 amine (2018)",
+    "order of pyridine, pyrrole, pyrrolidine, imidazole (2020)",
+    "guanidine as the strongest neutral N base; nitrile N least basic"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "drawn N compounds (heterocycles, imine, amidine) to be ranked"
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2018": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.43,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-B9RemIihTHRDJ7fS",
+    "jee-hostserver001-KfpWZam4pbxLkBtIVXjgy2xukfjbr0ts"
+   ],
+   "bhokal_topic": "Basic and acidic character of amines",
+   "bhokal_subtopic": "Basic strength of aromatic amines and delocalised nitrogen",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-KfpWZam4pbxLkBtIVXjgy2xukfjbr0ts",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/amines/anchor_imgs/jee-hostserver001-KfpWZam4pbxLkBtIVXjgy2xukfjbr0ts-stem.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-KfpWZam4pbxLkBtIVXjgy2xukfjbr0ts"
+   }
+  },
+  {
+   "id": "AON04",
+   "name": "Amides and imides are non-basic: lone pair delocalised into C=O",
+   "deciding_idea": "the N lone pair of an amide/imide is delocalised into C=O so it is nearly non-basic; compare it with amines",
+   "trap": "Treating an amide N as basic like an amine",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Basic and acidic character of amines",
+   "subtopic": "Basic strength of aromatic amines and delocalised nitrogen",
+   "variants": [
+    "least basic among amide, imide, amine",
+    "statement: aniline vs acetamide basic strength"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krz0c21g",
+    "jee-hostserver001-fVsnuiPkKHTkWjuYUc1kmitlhyd"
+   ],
+   "bhokal_topic": "Basic and acidic character of amines",
+   "bhokal_subtopic": "Basic strength of aromatic amines and delocalised nitrogen",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krz0c21g",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krz0c21g"
+   }
+  },
+  {
+   "id": "AON05",
+   "name": "Reducing nitriles, amides and nitro groups to amines: reagent choice and carbon count",
+   "deciding_idea": "LiAlH4 or H2/Ni turn RCN into RCH2NH2 (one C more than the RX used), amides into amines with the same C, and NO2 into NH2; NaBH4 and CaH2 do not reduce CN or amides, and a listed method must really make or separate amines.",
+   "trap": "Choosing NaBH4, or a reagent that stops a nitrile at the aldehyde (SnCl2/HCl), or Wurtz as an amine method.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Preparation of amines",
+   "subtopic": "Preparation of amines by reduction and ammonolysis; choosing the route",
+   "variants": [
+    "best reagent for C2H5CN to propylamine",
+    "wrong route for benzylamine from benzonitrile",
+    "propan-1-ol to n-butylamine via SOCl2, KCN, reduction (one C up)",
+    "benzoylation (PhCOCl/NaOH) then LiAlH4 gives a 2 amine (2026)",
+    "which named method neither makes nor separates amines (Wurtz)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2005": 1,
+    "2019": 1,
+    "2020": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.141,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1wuw1ZJYf4CjXzFL",
+    "jee-hostserver001-59BJhaBiyFUZMKkVX83rsa0w2w9jx0tyhjc",
+    "jee-hostserver001-rkxCXZW1PjLQ7qUzSJjgy2xukfjah2zh",
+    "jee-hostserver001-1l5bdlh0b",
+    "pyq-jm-2026-01-22-s2-q61"
+   ],
+   "bhokal_topic": "Preparation of amines",
+   "bhokal_subtopic": "Preparation of amines by reduction and ammonolysis; choosing the route",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "test_count_model": 2,
+   "test_count_reason": "variety: best reagent for C2H5CN to propylamine; wrong route for benzylamine from benzonitrile; propan-1-ol to n-butylamine via SOCl2, KCN, reduction (one C up); benzoylation (PhCOCl/NaOH) then LiAlH4 gives a 2 amine (2026)",
+   "anchor": "jee-hostserver001-59BJhaBiyFUZMKkVX83rsa0w2w9jx0tyhjc",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l5bdlh0b",
+    "medium": "jee-hostserver001-59BJhaBiyFUZMKkVX83rsa0w2w9jx0tyhjc"
+   }
+  },
+  {
+   "id": "AON26",
+   "name": "Reduction of nitrobenzene depends on the medium",
+   "deciding_idea": "Metal + HCl (Sn, Fe, Zn) and catalytic H2 give aniline; neutral Zn/NH4Cl stops at N-phenylhydroxylamine; alkaline metals or LiAlH4 give azoxy, azo or hydrazobenzene; Fe/HCl needs little acid because FeCl2 hydrolyses.",
+   "trap": "Counting Sn/NH4OH, Zn/NaOH or LiAlH4 as reagents that give aniline.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Preparation of amines",
+   "subtopic": "Preparation of amines by reduction and ammonolysis; choosing the route",
+   "variants": [
+    "count reagents in a list that give aniline",
+    "product of nitrobenzene with Zn/NH4Cl or with LiAlH4",
+    "why Fe/HCl is preferred industrially"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktih5mqn"
+   ],
+   "bhokal_topic": "Preparation of amines",
+   "bhokal_subtopic": "Preparation of amines by reduction and ammonolysis; choosing the route",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktih5mqn",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ktih5mqn"
+   }
+  },
+  {
+   "id": "AON06",
+   "name": "Ammonolysis of alkyl halides: mixtures of 1,2,3 amines",
+   "deciding_idea": "NH3 + RX gives a mixture (1,2,3 amine and quaternary salt) and NaOH frees the amine from its salt",
+   "trap": "Thinking it stops cleanly at the primary amine",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Preparation of amines",
+   "subtopic": "Preparation of amines by reduction and ammonolysis; choosing the route",
+   "variants": [
+    "which reaction is ammonolysis",
+    "role of NaOH"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-7NudWE0Pd6VRZKz21W1kmj8cx36",
+    "jee-hostserver001-DmrPZdbthdot2aUXpD1kmitq92x"
+   ],
+   "bhokal_topic": "Preparation of amines",
+   "bhokal_subtopic": "Preparation of amines by reduction and ammonolysis; choosing the route",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-7NudWE0Pd6VRZKz21W1kmj8cx36",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-7NudWE0Pd6VRZKz21W1kmj8cx36"
+   }
+  },
+  {
+   "id": "AON07",
+   "name": "Gabriel phthalimide synthesis: scope and product",
+   "deciding_idea": "Gabriel gives only primary ALIPHATIC amines (SN2 on RX by phthalimide anion); aryl halides and 2/3 halides fail",
+   "trap": "Trying aryl halide, or secondary halide, or expecting a secondary amine",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Preparation of amines",
+   "subtopic": "Gabriel phthalimide synthesis of primary amines",
+   "variants": [
+    "which amine can be made in good yield (only 1 aliphatic/benzylic)",
+    "count amines in a list makeable by Gabriel",
+    "assertion: aromatic 1 amines cannot be made (aryl halide does not do SN2)",
+    "product from benzyl bromide; phthalic anhydride to phthalimide to amine sequence",
+    "pi bonds in N-benzylphthalimide (numerical)",
+    "count isomeric aromatic amines C8H11N makeable by Gabriel (hard: isomers plus 1-alkyl-halide rule)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 62,
+    "what": "structure of the product / reagents drawn"
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2020": 1,
+    "2021": 3,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.057,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-06-s2-q28",
+    "pyq-jm-2021-02-24-s2-q59",
+    "pyq-jm-2021-07-25-s1-q47",
+    "pyq-jm-2021-07-27-s2-che-12",
+    "pyq-jm-2022-07-25-s1-che-16",
+    "jee-hostserver001-1lh32v2jd",
+    "pyq-jm-2024-04-04-s2-che-26",
+    "pyq-jm-2026-04-05-s1-q68"
+   ],
+   "bhokal_topic": "Preparation of amines",
+   "bhokal_subtopic": "Gabriel phthalimide synthesis of primary amines",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 5,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 62,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-04-05-s1-q68",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2026-04-05-s1-q68-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-02-24-s2-q59",
+    "medium": "pyq-jm-2026-04-05-s1-q68",
+    "hard": "jee-hostserver001-1lh32v2jd"
+   }
+  },
+  {
+   "id": "AON08",
+   "name": "Hofmann bromamide: product with one carbon less",
+   "deciding_idea": "RCONH2 + Br2/KOH gives RNH2 with the carbonyl carbon lost as carbonate; identify amide/chain from the product, often inside a sequence",
+   "trap": "Keeping the same carbon count or giving an alcohol/nitrile",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Preparation of amines",
+   "subtopic": "Hofmann bromamide degradation of amides",
+   "variants": [
+    "propanamide to ethylamine (one C less)",
+    "work back: A + NH3, heat, Br2/KOH gives ethylamine; find A",
+    "benzamide to aniline then carbylamine",
+    "acid to amide to amine multi-step from a Grignard/CO2 start (hard)",
+    "which drawn reaction does not involve Hofmann (hard)",
+    "work back from cyclohexyl isocyanide to the amide and acid (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 78,
+    "what": "reaction scheme drawn with structures"
+   },
+   "n_all": 10,
+   "n_2019_26": 9,
+   "years": {
+    "2013": 1,
+    "2019": 1,
+    "2021": 2,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 6.822,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2013-04-07-chem-p649c1n014",
+    "pyq-jm-2019-01-10-s2-che-13",
+    "pyq-jm-2021-03-16-s1-q48",
+    "pyq-jm-2021-03-17-s1-q46",
+    "jee-hostserver001-1ldscxm1g",
+    "pyq-jm-2024-01-30-s1-che-12",
+    "jee2025-jee_main_2025_2801_s1_q70",
+    "pyq-jm-2026-01-21-s1-q61",
+    "pyq-jm-2026-01-23-s1-q61",
+    "pyq-jm-2026-01-28-s1-q65"
+   ],
+   "bhokal_topic": "Preparation of amines",
+   "bhokal_subtopic": "Hofmann bromamide degradation of amides",
+   "topic_source": "model",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 2,
+    "medium": 4,
+    "hard": 3
+   },
+   "pic_share": 78,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-28-s1-q65",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2026-01-28-s1-q65-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-21-s1-q61",
+    "medium": "pyq-jm-2026-01-23-s1-q61",
+    "hard": "pyq-jm-2026-01-28-s1-q65"
+   }
+  },
+  {
+   "id": "AON09",
+   "name": "Hofmann bromamide: reagent ratio and mechanism facts",
+   "deciding_idea": "Hofmann uses 4 NaOH and 1 Br2 per amide, goes by isocyanate, and the migrating group (alkyl or aryl) moves with retention while carbon is lost as carbonate",
+   "trap": "Saying only alkyl groups migrate or that CO2 is lost",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Preparation of amines",
+   "subtopic": "Hofmann bromamide degradation of amides",
+   "variants": [
+    "moles of NaOH and Br2",
+    "form in which carbonyl C is lost",
+    "statement on migration of group"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2016": 1,
+    "2021": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.095,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-FgWsiOBla9Dqi6ph",
+    "jee-hostserver001-vLAfMdDZwU0wZaX6gq1kmm0yfvt",
+    "jee-hostserver001-1l57selme",
+    "pyq-jm-2026-04-08-s2-che-68"
+   ],
+   "bhokal_topic": "Preparation of amines",
+   "bhokal_subtopic": "Hofmann bromamide degradation of amides",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l57selme",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l57selme",
+    "medium": "pyq-jm-2026-04-08-s2-che-68"
+   }
+  },
+  {
+   "id": "AON10",
+   "name": "Carbylamine reaction: only primary amines give isocyanide",
+   "deciding_idea": "primary amine + CHCl3 + KOH gives foul isocyanide (R-NC); 2 and 3 amines do not",
+   "trap": "Naming the product as a cyanide or applying it to secondary amines",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Reactions and tests of amines",
+   "subtopic": "Carbylamine reaction: isocyanide test for primary amines",
+   "variants": [
+    "product of RNH2 + CHCl3 + KOH",
+    "identify A,B,C",
+    "product with aniline"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "structure of aniline product"
+   },
+   "n_all": 4,
+   "n_2019_26": 2,
+   "years": {
+    "2002": 1,
+    "2007": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.674,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-7SzlK7SuRz7ZUhsP",
+    "jee-hostserver001-xd31OYquU0O1dgA1",
+    "jee-hostserver001-1krq637r5",
+    "pyq-jm-2021-02-25-s2-q48"
+   ],
+   "bhokal_topic": "Reactions and tests of amines",
+   "bhokal_subtopic": "Carbylamine reaction: isocyanide test for primary amines",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-25-s2-q48",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2021-02-25-s2-q48-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-02-25-s2-q48"
+   }
+  },
+  {
+   "id": "AON11",
+   "name": "Hinsberg test: which amines react and solubility of the product",
+   "deciding_idea": "Hinsberg reagent PhSO2Cl: 1 deg gives sulphonamide soluble in alkali, 2 deg gives insoluble, 3 deg does not react (or no stable sulphonamide)",
+   "trap": "Mixing up primary/secondary solubility and wrongly using tosyl chloride or benzoyl chloride as the reagent",
+   "level": "1-4",
+   "shape": "statements",
+   "topic": "Reactions and tests of amines",
+   "subtopic": "Hinsberg's test and distinguishing primary, secondary and tertiary amines",
+   "variants": [
+    "name of Hinsberg's reagent / test that separates 1, 2, 3 amines",
+    "compound A whose sulphonamide dissolves in NaOH",
+    "statements on p-toluenesulphonyl chloride with PhNH2, Ph2NH, Ph3N",
+    "count compounds that react / alkali-insoluble sulphonamides in a list (numerical)",
+    "match list of amine tests",
+    "which product of a set of reactions (LiAlH4 etc.) has no N-H and fails to give a sulphonamide (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 30,
+    "what": "drawn amines whose reactivity must be judged"
+   },
+   "n_all": 11,
+   "n_2019_26": 10,
+   "years": {
+    "2016": 1,
+    "2019": 1,
+    "2021": 3,
+    "2022": 2,
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.649,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2GYzQ9iPnqF8sJJmBAeQ4",
+    "jee-hostserver001-IraPHZmXOikPwDmCaphaf",
+    "jee-hostserver001-lXqqqlAxX4ZbbG6NXt1kmkisrv9",
+    "pyq-jm-2021-03-18-s2-q47",
+    "pyq-jm-2021-07-25-s1-q46",
+    "pyq-jm-2022-06-26-s2-che-17",
+    "pyq-jm-2022-07-27-s1-che-20",
+    "jee-hostserver001-lv3xmb83",
+    "pyq-jm-2024-02-01-s2-che-24",
+    "pyq-jm-2025-01-23-s1-che-11",
+    "pyq-jm-2026-01-28-s2-q57"
+   ],
+   "bhokal_topic": "Reactions and tests of amines",
+   "bhokal_subtopic": "Hinsberg's test and distinguishing primary, secondary and tertiary amines",
+   "topic_source": "model",
+   "n_real_19_26": 10,
+   "real_levels": {
+    "easy": 6,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 30,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 10 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-28-s2-q57",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2026-01-28-s2-q57.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-06-26-s2-che-17",
+    "medium": "pyq-jm-2026-01-28-s2-q57",
+    "hard": "pyq-jm-2021-07-25-s1-q46"
+   }
+  },
+  {
+   "id": "AON12",
+   "name": "Acylation and benzoylation of amines: which N or O gets acylated",
+   "deciding_idea": "RCOCl, (RCO)2O or PhCOCl/NaOH (Schotten-Baumann) acylate the free N-H of 1 and 2 amines, which out-competes a phenolic OH and an amide N; 3 amines (no N-H) are not acylated.",
+   "trap": "Acylating the phenolic OH or the amide nitrogen first, or acylating a tertiary amine.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Reactions and tests of amines",
+   "subtopic": "Acylation of amines and Schiff base formation",
+   "variants": [
+    "4-nitrophenol, H2/Pd, then 1 eq Ac2O gives paracetamol (N-acetyl)",
+    "benzylic NH2 vs CONH2 with Ac2O",
+    "benzoylation of a 1 amine with PhCOCl/NaOH"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "substrate with two N/O sites drawn; structures as options"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-26-s2-q47",
+    "pyq-jm-2021-08-27-s2-q47"
+   ],
+   "bhokal_topic": "Reactions and tests of amines",
+   "bhokal_subtopic": "Acylation of amines and Schiff base formation",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-08-26-s2-q47",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2021-08-26-s2-q47-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-08-26-s2-q47"
+   }
+  },
+  {
+   "id": "AON27",
+   "name": "Condensation of NH2 compounds with C=O: imine, oxime, semicarbazone",
+   "deciding_idea": "A 1 amine or NH2-Z (NH2OH, NH2NH2, semicarbazide) loses water with a C=O to give C=N-Z; read atoms and bonds from that product.",
+   "trap": "Condensing through the amide N of semicarbazide, or losing a nitrogen in the product.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Reactions and tests of amines",
+   "subtopic": "Acylation of amines and Schiff base formation",
+   "variants": [
+    "number of N atoms in acetone semicarbazone",
+    "Schiff base from aniline and benzaldehyde"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krq6tmqs"
+   ],
+   "bhokal_topic": "Reactions and tests of amines",
+   "bhokal_subtopic": "Acylation of amines and Schiff base formation",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krq6tmqs",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krq6tmqs"
+   }
+  },
+  {
+   "id": "AON13",
+   "name": "Counting NH2 groups from the mass change on acetylation",
+   "deciding_idea": "each acetylation replaces H by COCH3 and adds 42 g/mol, so groups = mass gain / 42",
+   "trap": "Using 43 or 44, or forgetting that H is lost",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Reactions and tests of amines",
+   "subtopic": "Acylation of amines and Schiff base formation",
+   "variants": [
+    "mass 180 to 390",
+    "mass 108 to 192"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2013": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.695,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-GSEYOeCPTrIA1uLw",
+    "jee-hostserver001-jaoe38c1lsda4ppj"
+   ],
+   "bhokal_topic": "Reactions and tests of amines",
+   "bhokal_subtopic": "Acylation of amines and Schiff base formation",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsda4ppj",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lsda4ppj"
+   }
+  },
+  {
+   "id": "AON14",
+   "name": "Replacing the diazonium group: reagent to product (Sandmeyer, Gattermann, KI, HBF4, H3PO2, warm water)",
+   "deciding_idea": "ArNH2 + NaNO2/HCl at 273-278 K gives ArN2+ Cl-, and the reagent decides what replaces N2: CuCl/CuBr/CuCN (Sandmeyer) or Cu/HX (Gattermann), KI (no Cu), HBF4 then heat (F), H3PO2 or ethanol (H), warm water (OH).",
+   "trap": "Using Cu with KI, heating the salt above 278 K before the replacement, or giving OH where H3PO2/ethanol gives H.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Diazonium salts",
+   "subtopic": "Diazotisation and replacement of the diazonium group",
+   "variants": [
+    "A and B from aniline: diazotisation then CuCN/CuBr",
+    "conditions for fluorination with HBF4",
+    "reagent that turns the diazonium salt into phenol",
+    "H3PO2 and ethanol reduce ArN2+ to ArH (anisyl diazonium + EtOH gives anisole, N2, CH3CHO, HCl)",
+    "product of a drawn substituted diazonium with one reagent"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "reaction scheme: the aryl amine/diazonium drawn with reagent arrows, products as structures"
+   },
+   "n_all": 7,
+   "n_2019_26": 5,
+   "years": {
+    "2010": 1,
+    "2016": 1,
+    "2020": 1,
+    "2021": 3,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.021,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2010-04-25-chem-p586c0n007",
+    "jee-hostserver001-O9PF9AzPPibDyUmMwkS2V",
+    "pyq-jm-2020-09-04-s2-q42",
+    "pyq-jm-2021-03-16-s1-q47",
+    "pyq-jm-2021-03-17-s2-q47",
+    "pyq-jm-2021-07-22-s2-q47",
+    "pyq-jm-2024-01-29-s2-q68"
+   ],
+   "bhokal_topic": "Diazonium salts",
+   "bhokal_subtopic": "Diazotisation and replacement of the diazonium group",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 3,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2024-01-29-s2-q68",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2024-01-29-s2-q68-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-29-s2-q68",
+    "medium": "pyq-jm-2021-03-17-s2-q47"
+   }
+  },
+  {
+   "id": "AON15",
+   "name": "Nitrous acid with amines by class: stable aryl diazonium, aliphatic ones lose N2",
+   "deciding_idea": "Aromatic 1 amines give diazonium salts stable at 273-278 K (resonance); aliphatic 1 amines lose N2 at once and the carbocation gives an alcohol (and can rearrange); 2 amines give yellow oily N-nitrosamines; 3 aliphatic amines only form salts.",
+   "trap": "Expecting a stable salt from an aliphatic amine, or giving the unrearranged alcohol when a hydride shift makes a more stable carbocation.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Diazonium salts",
+   "subtopic": "Diazotisation and replacement of the diazonium group",
+   "variants": [
+    "which amine gives the most stable diazonium salt (aryl 1 only; N-methylaniline gives N-nitroso)",
+    "moles of ethanamine from the HCl neutralised or N2 set free (numerical)",
+    "acid chloride to amide, Hofmann, then HNO2: alcohol after carbocation shift (hard)",
+    "yellow oily N-nitrosamine identifies a 2 amine"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "drawn diazonium salts"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.295,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-09-01-s2-q48",
+    "pyq-jm-2024-04-05-s2-che-23",
+    "pyq-jm-2021-08-27-s1-q46"
+   ],
+   "bhokal_topic": "Diazonium salts",
+   "bhokal_subtopic": "Diazotisation and replacement of the diazonium group",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 67,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-08-27-s1-q46",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2021-08-27-s1-q46-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-09-01-s2-q48",
+    "medium": "pyq-jm-2024-04-05-s2-che-23",
+    "hard": "pyq-jm-2021-08-27-s1-q46"
+   }
+  },
+  {
+   "id": "AON16",
+   "name": "Azo coupling: which sequence gives the dye, its structure and its mass",
+   "deciding_idea": "An aryl diazonium ion (a weak electrophile) couples para to an activating OH (mildly alkaline) or NH2 (weakly acidic) group to give a coloured Ar-N=N-Ar' dye; 1 mol of amine gives 1 mol of dye, so its mass follows from the dye's formula.",
+   "trap": "Coupling onto an unactivated ring or from an aliphatic diazonium, the wrong pH, or using the amine's molar mass instead of the dye's.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Diazonium salts",
+   "subtopic": "Azo coupling of diazonium salts: dyes and their colours",
+   "variants": [
+    "which sequence gives an azo dye / which route does not give p-aminoazobenzene",
+    "diazonium + beta-naphthol in NaOH (orange-red dye)",
+    "sulphanilic acid + naphthylamine/N,N-dimethylaniline (methyl orange type)",
+    "confirmatory dye test for aromatic 1 amines",
+    "sp3 carbons in the dye (numerical)",
+    "mass of dye from grams of aniline (orange dye, aniline yellow; numerical)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 75,
+    "what": "reaction scheme and dye structures; the mass numericals are in words"
+   },
+   "n_all": 12,
+   "n_2019_26": 12,
+   "years": {
+    "2021": 4,
+    "2024": 4,
+    "2025": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 8.121,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-OQLKCrFpifIF1WUlhA1klsblv1b",
+    "pyq-jm-2021-02-24-s2-q42",
+    "pyq-jm-2021-07-20-s2-che-20",
+    "pyq-jm-2021-07-25-s2-q47",
+    "jee-hostserver001-lvc57ud6",
+    "pyq-jm-2024-01-30-s1-che-18",
+    "pyq-jm-2024-01-31-s2-che-09",
+    "pyq-jm-2024-04-08-s1-che-27",
+    "jee-hostserver001-m9e5j4rt",
+    "jee2025-jee_main_2025_2301_s2_q74",
+    "pyq-jm-2025-01-29-s2-che-13",
+    "pyq-jm-2026-04-06-s1-q72"
+   ],
+   "bhokal_topic": "Diazonium salts",
+   "bhokal_subtopic": "Azo coupling of diazonium salts: dyes and their colours",
+   "topic_source": "model",
+   "n_real_19_26": 12,
+   "real_levels": {
+    "easy": 2,
+    "medium": 10,
+    "hard": 0
+   },
+   "pic_share": 75,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 12 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2024-01-30-s1-che-18",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2024-01-30-s1-che-18-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-30-s1-che-18",
+    "medium": "pyq-jm-2026-04-06-s1-q72"
+   }
+  },
+  {
+   "id": "AON18",
+   "name": "Direct bromination, nitration and sulphonation of aniline",
+   "deciding_idea": "Br2/water gives 2,4,6-tribromoaniline; nitration in acid gives mostly meta (anilinium ion) plus para; sulphonation gives sulphanilic acid (zwitterion)",
+   "trap": "Expecting ortho/para only in acid nitration or mono-bromo in water",
+   "level": "2-3",
+   "shape": "statements",
+   "topic": "Electrophilic substitution in aniline and nitro compounds",
+   "subtopic": "Direct bromination, nitration and sulphonation of aniline",
+   "variants": [
+    "assertion on nitration giving meta",
+    "bromine water product (yield from 9.3 g)",
+    "sulphonation with conc H2SO4 at 453 K",
+    "percentage yield order",
+    "which reaction does not occur"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 43,
+    "what": "reaction schemes drawn"
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 2,
+    "2022": 2,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.005,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-d4FaJ5Ftcr2BmdeFjo1kmm0fgi5",
+    "pyq-jm-2021-07-22-s2-q48",
+    "jee-hostserver001-1l6nwylpp",
+    "pyq-jm-2022-06-28-s2-che-17",
+    "jee-hostserver001-jaoe38c1lsd9uetm",
+    "jee-hostserver001-lv7v4nzz",
+    "pyq-jm-2026-04-05-s2-q67"
+   ],
+   "bhokal_topic": "Electrophilic substitution in aniline and nitro compounds",
+   "bhokal_subtopic": "Direct bromination, nitration and sulphonation of aniline",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 1,
+    "medium": 6,
+    "hard": 0
+   },
+   "pic_share": 43,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-1l6nwylpp",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6nwylpp",
+    "medium": "pyq-jm-2026-04-05-s2-q67"
+   }
+  },
+  {
+   "id": "AON19",
+   "name": "Protecting NH2 as acetanilide",
+   "deciding_idea": "acetylation lowers the activation of NH2 so only mono para (or ortho) substitution occurs, then hydrolysis restores the amine",
+   "trap": "Skipping protection and getting poly or oxidised product",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Electrophilic substitution in aniline and nitro compounds",
+   "subtopic": "Protecting the amino group: acetanilide route",
+   "variants": [
+    "Ac2O then Br2 or HNO3, then hydrolysis: mono para product",
+    "reagent order for o-bromoaniline (block para with SO3H, protect, brominate, remove)",
+    "two-step A and B on a substituted aniline (NHAc beats CH3 as director)",
+    "numerical on the product: N% of T, mg of B from 137 mg 4-nitrotoluene (2026)",
+    "Carius AgBr mass from the bromo product (hard, 2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "reaction sequence with structures"
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2025": 1,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 5.749,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-05-s2-che-11",
+    "pyq-jm-2021-08-31-s2-q47",
+    "pyq-jm-2022-06-29-s1-che-16",
+    "pyq-jm-2025-01-24-s2-q70",
+    "pyq-jm-2026-01-21-s1-q74",
+    "pyq-jm-2026-01-23-s1-q57",
+    "pyq-jm-2026-04-02-s2-q75"
+   ],
+   "bhokal_topic": "Electrophilic substitution in aniline and nitro compounds",
+   "bhokal_subtopic": "Protecting the amino group: acetanilide route",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 6,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-21-s1-q74",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2026-01-21-s1-q74-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s1-q74",
+    "hard": "pyq-jm-2026-04-02-s2-q75"
+   }
+  },
+  {
+   "id": "AON20",
+   "name": "Nitro compounds, Friedel-Crafts limits and directing effect",
+   "deciding_idea": "NH2, NO2 groups kill Friedel-Crafts (AlCl3 binds the NH2 or ring is deactivated); NH2 is o/p directing and NO2 is meta directing",
+   "trap": "Expecting Friedel-Crafts alkylation of aniline",
+   "level": "1-3",
+   "shape": "statements",
+   "topic": "Electrophilic substitution in aniline and nitro compounds",
+   "subtopic": "Nitro compounds: ring substitution, Friedel-Crafts limits and nitroalkanes",
+   "variants": [
+    "FC alkylation of aniline",
+    "assertion on nitroalkane/nitrobenzene",
+    "count compounds that do not undergo FC"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 20,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2022": 2,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.349,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l54yqd21",
+    "jee-hostserver001-1l6gr5n2c",
+    "jee-hostserver001-lsbmht85",
+    "jee-hostserver001-luy1mwwn",
+    "pyq-jm-2026-01-22-s1-q57"
+   ],
+   "bhokal_topic": "Electrophilic substitution in aniline and nitro compounds",
+   "bhokal_subtopic": "Nitro compounds: ring substitution, Friedel-Crafts limits and nitroalkanes",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 3,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 20,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-lsbmht85",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsbmht85",
+    "medium": "jee-hostserver001-luy1mwwn"
+   }
+  },
+  {
+   "id": "AON21",
+   "name": "Cyanide vs isocyanide: structure, dipole and hydrolysis products",
+   "deciding_idea": "R-C≡N hydrolyses (acid or base) to RCOOH + NH3 with the same carbons; R-N≡C is hydrolysed only by acid, to R-NH2 + HCOOH; RCN has the larger dipole; KCN gives nitriles and AgCN or the carbylamine reaction gives isocyanides.",
+   "trap": "Hydrolysing an isocyanide to a carboxylic acid of its own chain.",
+   "level": "1-3",
+   "shape": "statements",
+   "topic": "Cyanides, isocyanides and synthetic conversions",
+   "subtopic": "Cyanides and isocyanides: structure, preparation and reactions",
+   "variants": [
+    "products of acid hydrolysis of ethyl isocyanide",
+    "statements: dipole of RCN vs RNC, hydrolysis, RCN to acid to amide (2026)",
+    "KCN vs AgCN with an alkyl halide"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2003": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.256,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-hJHWVnlI9CBG7k1X",
+    "pyq-jm-2026-01-24-s2-q52"
+   ],
+   "bhokal_topic": "Cyanides, isocyanides and synthetic conversions",
+   "bhokal_subtopic": "Cyanides and isocyanides: structure, preparation and reactions",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s2-q52",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2026-01-24-s2-q52.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s2-q52"
+   }
+  },
+  {
+   "id": "AON28",
+   "name": "Nitriles in synthesis: Grignard to ketone, reduction to CH2NH2, hydrolysis, alpha-carbanion",
+   "deciding_idea": "The C≡N carbon is attacked by RMgX (ketone after hydrolysis), reduced by LiAlH4 or H2/Ni to CH2NH2 and hydrolysed to COOH; an H alpha to CN (and aryl) is acidic enough for its carbanion to add to a ketone.",
+   "trap": "Getting an amine or acid from RCN + RMgX, or letting LiAlH4/H3O+ touch the OH of a cyanohydrin.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Cyanides, isocyanides and synthetic conversions",
+   "subtopic": "Cyanides and isocyanides: structure, preparation and reactions",
+   "variants": [
+    "PhCN + CH3MgBr then H3O+ gives acetophenone (iodoform positive)",
+    "cyanohydrin: LiAlH4 gives the amino alcohol, H3O+ the hydroxy acid (hard)",
+    "ArCH2Br, NaCN, OH-, cyclohexanone, H2/Ni gives an amino alcohol (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "reaction scheme with the substrate drawn"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.065,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krx604we",
+    "pyq-jm-2021-08-31-s1-q48",
+    "pyq-jm-2022-06-24-s1-che-16"
+   ],
+   "bhokal_topic": "Cyanides, isocyanides and synthetic conversions",
+   "bhokal_subtopic": "Cyanides and isocyanides: structure, preparation and reactions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 67,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-24-s1-che-16",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2022-06-24-s1-che-16-stem.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1krx604we",
+    "hard": "pyq-jm-2022-06-24-s1-che-16"
+   }
+  },
+  {
+   "id": "AON29",
+   "name": "Methyl isocyanate was the Bhopal gas (fact)",
+   "deciding_idea": "Recall that methyl isocyanate, CH3-N=C=O, leaked at Bhopal in 1984.",
+   "trap": "Choosing phosgene or methylamine.",
+   "level": "1",
+   "shape": "single",
+   "topic": "Cyanides, isocyanides and synthetic conversions",
+   "subtopic": "Cyanides and isocyanides: structure, preparation and reactions",
+   "variants": [],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2013": 1
+   },
+   "last": 2013,
+   "importance": 0.055,
+   "asked_2019_26": false,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Bhopal gas is an environmental-disaster fact; Environmental Chemistry is not in the NTA JEE Main 2024+ syllabus.",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-vCJ0ZXKZ9SArXNQF"
+   ],
+   "bhokal_topic": "Cyanides, isocyanides and synthetic conversions",
+   "bhokal_subtopic": "Cyanides and isocyanides: structure, preparation and reactions",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "AON22",
+   "name": "Directing-effect planning in nitro, amino and diazonium sequences",
+   "deciding_idea": "Use NO2 (meta) and NH2/NHAc (strong o/p) to place groups, then replace or remove the N group (Sandmeyer, KI, H3PO2) to reach a pattern no direct substitution gives; the ORDER of steps decides every position.",
+   "trap": "Reducing before substituting (or the reverse) so the group lands o/p instead of meta, or forgetting that Br2/H2O on an aniline fills every free o/p position.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Cyanides, isocyanides and synthetic conversions",
+   "subtopic": "Multi-step conversions through nitro, amino and diazonium compounds",
+   "variants": [
+    "reagent order: nitrobenzene to m-dibromobenzene; p-nitroaniline to 4-iodophenol",
+    "3,4,5-tribromoaniline or 1,3,5-tribromobenzene via NH2 then removal (hard)",
+    "count Br atoms or molar mass of the final product (numerical)",
+    "two ring groups whose directing effects agree or clash (2026, hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "reaction sequence with structures and reagent arrows"
+   },
+   "n_all": 9,
+   "n_2019_26": 9,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2025": 3,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 7.815,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s2-q47",
+    "pyq-jm-2021-08-31-s2-q46",
+    "pyq-jm-2022-07-26-s2-che-17",
+    "jee2025-jee_main_2025_2301_s1_q72",
+    "pyq-jm-2025-01-22-s1-che-09",
+    "pyq-jm-2025-04-03-s2-che-08",
+    "pyq-jm-2026-01-21-s2-q64",
+    "pyq-jm-2026-04-02-s2-q68",
+    "pyq-jm-2026-04-04-s1-q67"
+   ],
+   "bhokal_topic": "Cyanides, isocyanides and synthetic conversions",
+   "bhokal_subtopic": "Multi-step conversions through nitro, amino and diazonium compounds",
+   "topic_source": "model",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 0,
+    "medium": 6,
+    "hard": 3
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-21-s2-q64",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2026-01-21-s2-q64-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s2-q64",
+    "hard": "pyq-jm-2026-04-02-s2-q68"
+   }
+  },
+  {
+   "id": "AON30",
+   "name": "Follow a reagent chain through nitro, amine and diazonium compounds",
+   "deciding_idea": "Track one group step by step: Sn/HCl turns NO2 into NH2, NaNO2/HCl at 273-278 K gives ArN2+, then the named step (CuX, KI, warm water, coupling, Dow NaOH/623 K, Fittig Na/ether) fixes the product.",
+   "trap": "Diazotising a nitro compound, or mixing up the Sandmeyer chloride with the phenol from warm water.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Cyanides, isocyanides and synthetic conversions",
+   "subtopic": "Multi-step conversions through nitro, amino and diazonium compounds",
+   "variants": [
+    "benzene to nitro to aniline to diazonium to phenol or beta-naphthol dye",
+    "identify A, B, C through KI and other replacements",
+    "chlorobenzene then Dow (NaOH, 623 K) or Fittig (Na/ether): product or molar mass (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the reagent sequence drawn, products as structures"
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2022": 1,
+    "2024": 2,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.69,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-26-s2-che-18",
+    "pyq-jm-2024-01-30-s2-che-08",
+    "pyq-jm-2024-04-06-s2-che-13",
+    "jee2025-jee_main_2025_2201_s1_q75",
+    "pyq-jm-2025-04-03-s1-che-19"
+   ],
+   "bhokal_topic": "Cyanides, isocyanides and synthetic conversions",
+   "bhokal_subtopic": "Multi-step conversions through nitro, amino and diazonium compounds",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2022-06-26-s2-che-18",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2022-06-26-s2-che-18-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-04-03-s1-che-19",
+    "medium": "pyq-jm-2022-06-26-s2-che-18",
+    "hard": "jee2025-jee_main_2025_2201_s1_q75"
+   }
+  },
+  {
+   "id": "AON31",
+   "name": "Identify an unknown N compound from its formula and reaction clues",
+   "deciding_idea": "Use the formula (C count, degree of unsaturation), solubility in acid or alkali, N2 evolution, diazotisation and oxidation products to fix the class (amide, aryl or benzylic 1 amine) and ring positions, then check every clue.",
+   "trap": "Stopping at a structure that fits one clue: a benzylic amine (N2 + alcohol) taken for an aryl amine, or missing that optical activity puts Cl on C-2.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Cyanides, isocyanides and synthetic conversions",
+   "subtopic": "Multi-step conversions through nitro, amino and diazonium compounds",
+   "variants": [
+    "three isomers C8H11N told apart by diazotisation and KMnO4 oxidation (2020)",
+    "neutral C8H9ON: Br2/OH- to amine, Sandmeyer CN, acid also from hydrolysis of A (2026)",
+    "C4H8 + HCl gives an optically active chloride, then NH3, then HNO2: P, Q, R, S (2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "clues in words; options drawn as structures"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 2.762,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "2020 (Q025), 2026 Jan and Apr (Q113, Q118)",
+   "question_ids": [
+    "pyq-jm-2020-09-03-s2-che-18",
+    "pyq-jm-2026-01-21-s1-q60",
+    "pyq-jm-2026-01-22-s1-q70"
+   ],
+   "bhokal_topic": "Cyanides, isocyanides and synthetic conversions",
+   "bhokal_subtopic": "Multi-step conversions through nitro, amino and diazonium compounds",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s1-q60",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/amines/anchor_imgs/pyq-jm-2026-01-21-s1-q60-option-a.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-21-s1-q60"
+   }
+  },
+  {
+   "id": "AON32",
+   "name": "Quaternary ammonium salts and Hofmann elimination (anti-Saytzeff)",
+   "deciding_idea": "Excess CH3I turns any amine into R-NMe3+ I-; with moist Ag2O and heat the hydroxide eliminates to the LESS substituted alkene (Hofmann orientation) plus Me3N.",
+   "trap": "Giving the Saytzeff (more substituted) alkene, or stopping alkylation at the 3 amine.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Reactions and tests of amines",
+   "subtopic": "Alkylation of amines: quaternary salts and Hofmann elimination",
+   "variants": [
+    "match Hoffmann orientation with anti-Saytzeff",
+    "major alkene from exhaustive methylation and heating of butan-2-amine",
+    "moles of CH3I a 1 amine takes"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "2022 June match list (Q079 item D: Hoffmann orientation = anti-Saytzeff); beyond NCERT, unsure",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 115,
+  "real_mix": {
+   "easy": 34,
+   "medium": 50,
+   "hard": 16
+  },
+  "real_pic_share": 60,
+  "anchor_mix": {
+   "easy": 31,
+   "medium": 52,
+   "hard": 17
+  },
+  "n_anchors": 29,
+  "types_in_scope": 30,
+  "types_test_count_2": 12,
+  "questions_if_all_asked": 42,
+  "types_picture_yes": 13,
+  "types_picture_depends": 5
+ }
+}

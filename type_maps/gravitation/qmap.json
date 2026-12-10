@@ -1,0 +1,897 @@
+{
+"Q001": {
+"id": "jee-hostserver001-6qCaJGywpVm4aQ1h",
+"year": "2002",
+"skill": "Weightlessness and conceptual facts about a satellite in circular orbit"
+},
+"Q002": {
+"id": "jee-hostserver001-FDLqTQutEYbfE6Rf",
+"year": "2002",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q003": {
+"id": "jee-hostserver001-w3I1CXletGh0mbjL",
+"year": "2002",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q004": {
+"id": "jee-hostserver001-KtUWn2cwiqkCwKsv",
+"year": "2003",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q005": {
+"id": "jee-hostserver001-R4pcXzy0527zrAzT",
+"year": "2003",
+"skill": "Two bodies attracting each other alone: relative motion and momentum conservation"
+},
+"Q006": {
+"id": "jee-hostserver001-ZgE0IquZtHg5OwIe",
+"year": "2003",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q007": {
+"id": "jee-hostserver001-3doGoWyeohUWtqgf",
+"year": "2004",
+"skill": "Change in potential energy and work done in lifting a body to a height"
+},
+"Q008": {
+"id": "jee-hostserver001-ZcBvISXpJculBaNl",
+"year": "2004",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q009": {
+"id": "jee-hostserver001-xEphVcFhVVV7FQnG",
+"year": "2004",
+"skill": "Modified force law: orbit when force varies as the nth power of distance"
+},
+"Q010": {
+"id": "jee-hostserver001-HX17M0EaT8QqzrLp",
+"year": "2005",
+"skill": "Surface gravity g = GM/R^2: dependence on mass, radius and density of a planet"
+},
+"Q011": {
+"id": "jee-hostserver001-NwEGmO4A7wagMLmX",
+"year": "2005",
+"skill": "Variation of g with depth inside the Earth"
+},
+"Q012": {
+"id": "jee-hostserver001-rNwgmKFOSSQgCzZV",
+"year": "2005",
+"skill": "Change in potential energy and work done in lifting a body to a height"
+},
+"Q013": {
+"id": "jee-hostserver001-RjMWoBxj4sK6AiG6",
+"year": "2008",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q014": {
+"id": "jee-hostserver001-DJA6gakv8s78Q6bP",
+"year": "2009",
+"skill": "Variation of g with height above the surface"
+},
+"Q015": {
+"id": "jee-hostserver001-PHJa0snc3xgjrE0U",
+"year": "2011",
+"skill": "Gravitational potential of point masses and systems of particles"
+},
+"Q016": {
+"id": "jee-hostserver001-HRdYbt32HlVxvYeW",
+"year": "2012",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q017": {
+"id": "jee-hostserver001-ahlnTnaPo4XNBFY8",
+"year": "2014",
+"skill": "Two masses in circular motion about their common centre: binary stars"
+},
+"Q018": {
+"id": "jee-hostserver001-D1B7JPA4oRHdibvJyjLN7",
+"year": "2016",
+"skill": "Kepler's first and second laws: elliptical orbit, areal velocity and angular momentum"
+},
+"Q019": {
+"id": "jee-hostserver001-Dy8gMv06swuzNAoE",
+"year": "2016",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q020": {
+"id": "jee-hostserver001-cHKCIlto0NLtWaegyU28r",
+"year": "2017",
+"skill": "Effect of Earth's rotation on g: latitude, poles, equator and apparent weight"
+},
+"Q021": {
+"id": "jee-hostserver001-OSuATH4nBcRDsemOQm5yS",
+"year": "2018",
+"skill": "Effect of Earth's rotation on g: latitude, poles, equator and apparent weight"
+},
+"Q022": {
+"id": "jee-hostserver001-eyOAI1M2PavCgFN5",
+"year": "2018",
+"skill": "Modified force law: orbit when force varies as the nth power of distance"
+},
+"Q023": {
+"id": "jee-hostserver001-ny8ocbFf8QMDPlOwFsttQ",
+"year": "2018",
+"skill": "Energy of a satellite: kinetic, potential, total and binding energy"
+},
+"Q024": {
+"id": "jee-hostserver001-HLuqiuPqmYocjJR4xL18hoxe66ijvztpv00",
+"year": "2019",
+"skill": "Variation of g with height above the surface"
+},
+"Q025": {
+"id": "jee-hostserver001-IjovubYYBDXwSEvtJk3rsa0w2w9jwzj35e6",
+"year": "2019",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q026": {
+"id": "jee-hostserver001-JElfsLqhtqVj9cMxPNpU8",
+"year": "2019",
+"skill": "Gravitational potential of point masses and systems of particles"
+},
+"Q027": {
+"id": "jee-hostserver001-TnF55Ef2X7TMdSZf9id5Q",
+"year": "2019",
+"skill": "Energy of a satellite: kinetic, potential, total and binding energy"
+},
+"Q028": {
+"id": "jee-hostserver001-fymKG3IhXIFlVqb7wfnK1",
+"year": "2019",
+"skill": "Gravitational force due to extended bodies: ring, rod, arc and touching spheres"
+},
+"Q029": {
+"id": "jee-hostserver001-i78V2HeDkRD8DPxXHN4Cx",
+"year": "2019",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q030": {
+"id": "jee-hostserver001-joGNcYCzUBeyp3MYtJaGG",
+"year": "2019",
+"skill": "Energy of a satellite: kinetic, potential, total and binding energy"
+},
+"Q031": {
+"id": "jee-hostserver001-nHZUU19s7VE7hQMCgSDac",
+"year": "2019",
+"skill": "Modified force law: orbit when force varies as the nth power of distance"
+},
+"Q032": {
+"id": "jee-hostserver001-ryG1T8AvwxBtSwbdbFL25",
+"year": "2019",
+"skill": "Energy of a satellite: kinetic, potential, total and binding energy"
+},
+"Q033": {
+"id": "jee-hostserver001-zgvITvPSQFNCof3MzzwaR",
+"year": "2019",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q034": {
+"id": "jee-hostserver001-1o6C7Qu4KDyhQmZQQ6jgy2xukev1eaty",
+"year": "2020",
+"skill": "Field in a sphere with a cavity or non-uniform density"
+},
+"Q035": {
+"id": "jee-hostserver001-97LU0e1lqmdn5gpKEK7k9k2k5lc1lci",
+"year": "2020",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q036": {
+"id": "jee-hostserver001-EwYQGoScQ3F4Q9ebqu7k9k2k5fb2gev",
+"year": "2020",
+"skill": "Effect of Earth's rotation on g: latitude, poles, equator and apparent weight"
+},
+"Q037": {
+"id": "jee-hostserver001-JZM1W6Nb01kbMNm2T7jgy2xukf6hcdq6",
+"year": "2020",
+"skill": "Relation between field and potential: E = -dV/dr and graphs"
+},
+"Q038": {
+"id": "jee-hostserver001-LIfiREm7HD14hnjG9cjgy2xukfl43bnp",
+"year": "2020",
+"skill": "Effect of Earth's rotation on g: latitude, poles, equator and apparent weight"
+},
+"Q039": {
+"id": "jee-hostserver001-NLt4siTZCUeim2398ojgy2xukg0hqiet",
+"year": "2020",
+"skill": "Gravitational potential of point masses and systems of particles"
+},
+"Q040": {
+"id": "jee-hostserver001-VHcy9CkWpZG6nMnj4Ajgy2xukfak8dx2",
+"year": "2020",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q041": {
+"id": "jee-hostserver001-VnTbssCTwNkSY0QC9M7k9k2k5hi3kw8",
+"year": "2020",
+"skill": "Vertical projection from a planet by energy conservation: maximum height and speed at a height"
+},
+"Q042": {
+"id": "jee-hostserver001-jMy0gsVS8L9Ul6e15Zjgy2xukf16efbg",
+"year": "2020",
+"skill": "Speed and energy at different points of an elliptical orbit"
+},
+"Q043": {
+"id": "jee-hostserver001-mYzxw4TiukOxKfgLep7k9k2k5i769zr",
+"year": "2020",
+"skill": "Speed and energy at different points of an elliptical orbit"
+},
+"Q044": {
+"id": "jee-hostserver001-tVvLTC6iX4v2OZy4rjjgy2xukf3qy45t",
+"year": "2020",
+"skill": "Field in a sphere with a cavity or non-uniform density"
+},
+"Q045": {
+"id": "jee-hostserver001-uieo9M9hxL3WUNSGk1jgy2xukfg7aaur",
+"year": "2020",
+"skill": "Variation of g with depth inside the Earth"
+},
+"Q046": {
+"id": "jee-hostserver001-v73vAqbrjACDGVn0Xijgy2xukexxbbjs",
+"year": "2020",
+"skill": "Variation of g with height above the surface"
+},
+"Q047": {
+"id": "pyq-jm-2020-09-06-s1-q05",
+"year": "2020",
+"skill": "Speed and energy at different points of an elliptical orbit"
+},
+"Q048": {
+"id": "jee-hostserver001-1krpo0kkb",
+"year": "2021",
+"skill": "Gravitational field strength of point masses and the neutral point"
+},
+"Q049": {
+"id": "jee-hostserver001-1krqauf83",
+"year": "2021",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q050": {
+"id": "jee-hostserver001-1krqd0iy8",
+"year": "2021",
+"skill": "Two masses in circular motion about their common centre: binary stars"
+},
+"Q051": {
+"id": "jee-hostserver001-1krsuid2y",
+"year": "2021",
+"skill": "Vertical projection from a planet by energy conservation: maximum height and speed at a height"
+},
+"Q052": {
+"id": "jee-hostserver001-1krumgywu",
+"year": "2021",
+"skill": "Speed and energy at different points of an elliptical orbit"
+},
+"Q053": {
+"id": "jee-hostserver001-1krw97dzk",
+"year": "2021",
+"skill": "Surface gravity g = GM/R^2: dependence on mass, radius and density of a planet"
+},
+"Q054": {
+"id": "jee-hostserver001-1ks18gqcx",
+"year": "2021",
+"skill": "Two masses in circular motion about their common centre: binary stars"
+},
+"Q055": {
+"id": "jee-hostserver001-1ks198ixv",
+"year": "2021",
+"skill": "Mass and density of the central body from orbital data"
+},
+"Q056": {
+"id": "jee-hostserver001-1kta8w9bm",
+"year": "2021",
+"skill": "Field of a spherical shell and solid sphere: inside, on the surface and outside"
+},
+"Q057": {
+"id": "jee-hostserver001-1ktfm4sii",
+"year": "2021",
+"skill": "Gravitational potential of a shell and solid sphere: inside, surface and outside"
+},
+"Q058": {
+"id": "jee-hostserver001-1kth3u9z1",
+"year": "2021",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q059": {
+"id": "jee-hostserver001-1ktjq4l8a",
+"year": "2021",
+"skill": "Variation of g with depth inside the Earth"
+},
+"Q060": {
+"id": "jee-hostserver001-1ktmuaixh",
+"year": "2021",
+"skill": "Kepler's third law: T^2 proportional to a^3 and comparing planets or moons"
+},
+"Q061": {
+"id": "jee-hostserver001-56WBuMrdtHRvDxZhIW1kmkbsz5z",
+"year": "2021",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q062": {
+"id": "jee-hostserver001-7JnEoGPaIoBFxShumE1klri98sn",
+"year": "2021",
+"skill": "Two masses in circular motion about their common centre: binary stars"
+},
+"Q063": {
+"id": "jee-hostserver001-7SlPrQN46cTFTLyekk1kmlvpws3",
+"year": "2021",
+"skill": "Kepler's first and second laws: elliptical orbit, areal velocity and angular momentum"
+},
+"Q064": {
+"id": "jee-hostserver001-DTg56QR7gdFJEwDrmI1klrnrxks",
+"year": "2021",
+"skill": "Effect of Earth's rotation on g: latitude, poles, equator and apparent weight"
+},
+"Q065": {
+"id": "jee-hostserver001-R3koN9GdIiZHtOapbr1kmipx3uy",
+"year": "2021",
+"skill": "Gravitational potential energy of a system of particles and work to rearrange it"
+},
+"Q066": {
+"id": "jee-hostserver001-UKrdZK6HTkDJS4Z1Kz1kmlvfe2f",
+"year": "2021",
+"skill": "Effect of Earth's rotation on g: latitude, poles, equator and apparent weight"
+},
+"Q067": {
+"id": "jee-hostserver001-doA9Yy306JJCrcWKTC1kmkrmejs",
+"year": "2021",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q068": {
+"id": "jee-hostserver001-gsljhrfY7zIYTCsx3S1kltj103i",
+"year": "2021",
+"skill": "Kepler's first and second laws: elliptical orbit, areal velocity and angular momentum"
+},
+"Q069": {
+"id": "jee-hostserver001-ikQPxx5wpz4uPOxaba1klrholsa",
+"year": "2021",
+"skill": "Two masses in circular motion about their common centre: binary stars"
+},
+"Q070": {
+"id": "jee-hostserver001-ocXJ2ZZEAXgwGZ0Unp1klt3inpo",
+"year": "2021",
+"skill": "Vertical projection from a planet by energy conservation: maximum height and speed at a height"
+},
+"Q071": {
+"id": "jee-hostserver001-pCTHnMPcSwrLyRajNb1kmj3xssq",
+"year": "2021",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q072": {
+"id": "jee-hostserver001-sxZy0kS8uRzbdMJOWj1kltjgndt",
+"year": "2021",
+"skill": "Gravitational force due to extended bodies: ring, rod, arc and touching spheres"
+},
+"Q073": {
+"id": "jee-hostserver001-tRpFJfRFsTl5EOSBbL1klrwwvqy",
+"year": "2021",
+"skill": "Field in a sphere with a cavity or non-uniform density"
+},
+"Q074": {
+"id": "jee-hostserver001-uB8v7xxObniWZRhlP31kmhonmay",
+"year": "2021",
+"skill": "Speed and energy at different points of an elliptical orbit"
+},
+"Q075": {
+"id": "pyq-jm-2021-02-24-s1-q05",
+"year": "2021",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q076": {
+"id": "pyq-jm-2021-02-25-s1-phy-17",
+"year": "2021",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q077": {
+"id": "pyq-jm-2021-02-25-s1-phy-A07",
+"year": "2021",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q078": {
+"id": "pyq-jm-2021-02-26-s2-phy-07",
+"year": "2021",
+"skill": "Variation of g with depth inside the Earth"
+},
+"Q079": {
+"id": "pyq-jm-2021-03-18-s2-q03",
+"year": "2021",
+"skill": "Orbital speed of a satellite and its dependence on orbit radius"
+},
+"Q080": {
+"id": "pyq-jm-2021-07-27-s1-phy-05",
+"year": "2021",
+"skill": "Gravitational potential of point masses and systems of particles"
+},
+"Q081": {
+"id": "jee-hostserver001-1l547jjt6",
+"year": "2022",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q082": {
+"id": "jee-hostserver001-1l54v1rrr",
+"year": "2022",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q083": {
+"id": "jee-hostserver001-1l55juo36",
+"year": "2022",
+"skill": "Change in potential energy and work done in lifting a body to a height"
+},
+"Q084": {
+"id": "jee-hostserver001-1l55jw5xz",
+"year": "2022",
+"skill": "Force between two point masses: F = Gm1m2/r^2"
+},
+"Q085": {
+"id": "jee-hostserver001-1l568yvnp",
+"year": "2022",
+"skill": "Kepler's third law: T^2 proportional to a^3 and comparing planets or moons"
+},
+"Q086": {
+"id": "jee-hostserver001-1l57ptkmv",
+"year": "2022",
+"skill": "Variation of g with depth inside the Earth"
+},
+"Q087": {
+"id": "jee-hostserver001-1l58hk8w7",
+"year": "2022",
+"skill": "Effect of Earth's rotation on g: latitude, poles, equator and apparent weight"
+},
+"Q088": {
+"id": "jee-hostserver001-1l59q5z2l",
+"year": "2022",
+"skill": "Orbital speed of a satellite and its dependence on orbit radius"
+},
+"Q089": {
+"id": "jee-hostserver001-1l5ak9ev3",
+"year": "2022",
+"skill": "Variation of g with height above the surface"
+},
+"Q090": {
+"id": "jee-hostserver001-1l5bbgmzz",
+"year": "2022",
+"skill": "Kepler's third law: T^2 proportional to a^3 and comparing planets or moons"
+},
+"Q091": {
+"id": "jee-hostserver001-1l5c3sj2c",
+"year": "2022",
+"skill": "Variation of g with height above the surface"
+},
+"Q092": {
+"id": "jee-hostserver001-1l6dy2uti",
+"year": "2022",
+"skill": "Net gravitational force on a mass by superposition of point masses"
+},
+"Q093": {
+"id": "jee-hostserver001-1l6f509ec",
+"year": "2022",
+"skill": "Variation of g with height above the surface"
+},
+"Q094": {
+"id": "jee-hostserver001-1l6f55tlh",
+"year": "2022",
+"skill": "Variation of g with height above the surface"
+},
+"Q095": {
+"id": "jee-hostserver001-1l6gmz34p",
+"year": "2022",
+"skill": "Variation of g with height above the surface"
+},
+"Q096": {
+"id": "jee-hostserver001-1l6kmozat",
+"year": "2022",
+"skill": "Vertical projection from a planet by energy conservation: maximum height and speed at a height"
+},
+"Q097": {
+"id": "jee-hostserver001-1l6m9tn6b",
+"year": "2022",
+"skill": "Surface gravity g = GM/R^2: dependence on mass, radius and density of a planet"
+},
+"Q098": {
+"id": "jee-hostserver001-1l6p5yz0a",
+"year": "2022",
+"skill": "Variation of g with depth inside the Earth"
+},
+"Q099": {
+"id": "jee-hostserver001-1l6rh9ui9",
+"year": "2022",
+"skill": "Change in potential energy and work done in lifting a body to a height"
+},
+"Q100": {
+"id": "pyq-jm-2022-06-25-s1-phy-05",
+"year": "2022",
+"skill": "Variation of g with height above the surface"
+},
+"Q101": {
+"id": "pyq-jm-2022-06-26-s1-phy-06",
+"year": "2022",
+"skill": "Field of a spherical shell and solid sphere: inside, on the surface and outside"
+},
+"Q102": {
+"id": "pyq-jm-2022-07-26-s2-phy-A08",
+"year": "2022",
+"skill": "Vertical projection from a planet by energy conservation: maximum height and speed at a height"
+},
+"Q103": {
+"id": "jee-hostserver001-1ldnw3vyn",
+"year": "2023",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q104": {
+"id": "jee-hostserver001-1ldoff4pr",
+"year": "2023",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q105": {
+"id": "jee-hostserver001-1ldofuwj7",
+"year": "2023",
+"skill": "Variation of g with depth inside the Earth"
+},
+"Q106": {
+"id": "jee-hostserver001-1ldpkdljv",
+"year": "2023",
+"skill": "Variation of g with depth inside the Earth"
+},
+"Q107": {
+"id": "jee-hostserver001-1ldr2al1l",
+"year": "2023",
+"skill": "Relation between field and potential: E = -dV/dr and graphs"
+},
+"Q108": {
+"id": "jee-hostserver001-1ldsamjxf",
+"year": "2023",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q109": {
+"id": "jee-hostserver001-1ldsnu25e",
+"year": "2023",
+"skill": "Two masses in circular motion about their common centre: binary stars"
+},
+"Q110": {
+"id": "jee-hostserver001-1ldtyi5sp",
+"year": "2023",
+"skill": "Kepler's third law: T^2 proportional to a^3 and comparing planets or moons"
+},
+"Q111": {
+"id": "jee-hostserver001-1lduhejk2",
+"year": "2023",
+"skill": "Motion of a body in a tunnel through the Earth"
+},
+"Q112": {
+"id": "jee-hostserver001-1ldwqz3lt",
+"year": "2023",
+"skill": "Variation of g with height above the surface"
+},
+"Q113": {
+"id": "jee-hostserver001-1ldwrgknp",
+"year": "2023",
+"skill": "Kepler's third law: T^2 proportional to a^3 and comparing planets or moons"
+},
+"Q114": {
+"id": "jee-hostserver001-1ldwrlc96",
+"year": "2023",
+"skill": "Variation of g with depth inside the Earth"
+},
+"Q115": {
+"id": "jee-hostserver001-1ldyd2c7x",
+"year": "2023",
+"skill": "Variation of g with height above the surface"
+},
+"Q116": {
+"id": "jee-hostserver001-1lgoyfzdm",
+"year": "2023",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q117": {
+"id": "jee-hostserver001-1lgq1c0ah",
+"year": "2023",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q118": {
+"id": "jee-hostserver001-1lgrhjnmi",
+"year": "2023",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q119": {
+"id": "jee-hostserver001-1lgrhl0d6",
+"year": "2023",
+"skill": "Weightlessness and conceptual facts about a satellite in circular orbit"
+},
+"Q120": {
+"id": "jee-hostserver001-1lgsx75tb",
+"year": "2023",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q121": {
+"id": "jee-hostserver001-1lgsxaxnl",
+"year": "2023",
+"skill": "Gravitational potential of a shell and solid sphere: inside, surface and outside"
+},
+"Q122": {
+"id": "jee-hostserver001-1lgvrp2gw",
+"year": "2023",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q123": {
+"id": "jee-hostserver001-1lgvrxzo1",
+"year": "2023",
+"skill": "Effect of Earth's rotation on g: latitude, poles, equator and apparent weight"
+},
+"Q124": {
+"id": "jee-hostserver001-1lgyfbw5p",
+"year": "2023",
+"skill": "Variation of g with depth inside the Earth"
+},
+"Q125": {
+"id": "jee-hostserver001-1lgyqka47",
+"year": "2023",
+"skill": "Variation of g with height above the surface"
+},
+"Q126": {
+"id": "jee-hostserver001-1lh00x86h",
+"year": "2023",
+"skill": "Energy of a satellite: kinetic, potential, total and binding energy"
+},
+"Q127": {
+"id": "jee-hostserver001-1lh02a7gd",
+"year": "2023",
+"skill": "Variation of g with depth inside the Earth"
+},
+"Q128": {
+"id": "jee-hostserver001-1lh24ku0k",
+"year": "2023",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q129": {
+"id": "jee-hostserver001-1lh252xti",
+"year": "2023",
+"skill": "Surface gravity g = GM/R^2: dependence on mass, radius and density of a planet"
+},
+"Q130": {
+"id": "jee-hostserver001-1lh30uw1f",
+"year": "2023",
+"skill": "Kepler's first and second laws: elliptical orbit, areal velocity and angular momentum"
+},
+"Q131": {
+"id": "jee-hostserver001-ldo6n798",
+"year": "2023",
+"skill": "Variation of g with height above the surface"
+},
+"Q132": {
+"id": "jee-hostserver001-ldquud7t",
+"year": "2023",
+"skill": "Vertical projection from a planet by energy conservation: maximum height and speed at a height"
+},
+"Q133": {
+"id": "jee-hostserver001-lgny675b",
+"year": "2023",
+"skill": "Two masses in circular motion about their common centre: binary stars"
+},
+"Q134": {
+"id": "jee-hostserver001-lgnybh2l",
+"year": "2023",
+"skill": "Vertical projection from a planet by energy conservation: maximum height and speed at a height"
+},
+"Q135": {
+"id": "pyq-jm-2023-04-06-s2-q36",
+"year": "2023",
+"skill": "Variation of g with height above the surface"
+},
+"Q136": {
+"id": "pyq-jm-2023-04-11-s1-q46",
+"year": "2023",
+"skill": "Surface gravity g = GM/R^2: dependence on mass, radius and density of a planet"
+},
+"Q137": {
+"id": "jee-hostserver001-1lsg6odx4",
+"year": "2024",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q138": {
+"id": "jee-hostserver001-1lsg75mte",
+"year": "2024",
+"skill": "Variation of g with height above the surface"
+},
+"Q139": {
+"id": "jee-hostserver001-1lsgx6elh",
+"year": "2024",
+"skill": "Gravitational potential of point masses and systems of particles"
+},
+"Q140": {
+"id": "jee-hostserver001-jaoe38c1lsc33oqz",
+"year": "2024",
+"skill": "Surface gravity g = GM/R^2: dependence on mass, radius and density of a planet"
+},
+"Q141": {
+"id": "jee-hostserver001-jaoe38c1lscp51wv",
+"year": "2024",
+"skill": "Kepler's third law: T^2 proportional to a^3 and comparing planets or moons"
+},
+"Q142": {
+"id": "jee-hostserver001-jaoe38c1lsd83bit",
+"year": "2024",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q143": {
+"id": "jee-hostserver001-jaoe38c1lse61sz2",
+"year": "2024",
+"skill": "Net gravitational force on a mass by superposition of point masses"
+},
+"Q144": {
+"id": "jee-hostserver001-jaoe38c1lsf1734z",
+"year": "2024",
+"skill": "Variation of g with height above the surface"
+},
+"Q145": {
+"id": "jee-hostserver001-jaoe38c1lsflq7rh",
+"year": "2024",
+"skill": "Kepler's third law: T^2 proportional to a^3 and comparing planets or moons"
+},
+"Q146": {
+"id": "jee-hostserver001-lsamy2vh",
+"year": "2024",
+"skill": "Modified force law: orbit when force varies as the nth power of distance"
+},
+"Q147": {
+"id": "jee-hostserver001-luxweb2z",
+"year": "2024",
+"skill": "Energy of a satellite: kinetic, potential, total and binding energy"
+},
+"Q148": {
+"id": "jee-hostserver001-luz2u3w3",
+"year": "2024",
+"skill": "Energy of a satellite: kinetic, potential, total and binding energy"
+},
+"Q149": {
+"id": "jee-hostserver001-lv0vxkbr",
+"year": "2024",
+"skill": "Gravitational force due to extended bodies: ring, rod, arc and touching spheres"
+},
+"Q150": {
+"id": "jee-hostserver001-lv2er9jv",
+"year": "2024",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q151": {
+"id": "jee-hostserver001-lv2erys9",
+"year": "2024",
+"skill": "Variation of g with height above the surface"
+},
+"Q152": {
+"id": "jee-hostserver001-lv3vefj4",
+"year": "2024",
+"skill": "Orbital speed of a satellite and its dependence on orbit radius"
+},
+"Q153": {
+"id": "jee-hostserver001-lv5gse0c",
+"year": "2024",
+"skill": "Angular momentum of a satellite and effect of air drag on its orbit"
+},
+"Q154": {
+"id": "jee-hostserver001-lv7v3v9l",
+"year": "2024",
+"skill": "Energy of a satellite: kinetic, potential, total and binding energy"
+},
+"Q155": {
+"id": "jee-hostserver001-lv9s213g",
+"year": "2024",
+"skill": "Geostationary and polar satellites"
+},
+"Q156": {
+"id": "jee-hostserver001-lvb29ej7",
+"year": "2024",
+"skill": "Variation of g with depth inside the Earth"
+},
+"Q157": {
+"id": "jee-hostserver001-lvc57pmu",
+"year": "2024",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q158": {
+"id": "jee-hostserver001-m6rk3fqa",
+"year": "2025",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q159": {
+"id": "jee-hostserver001-m9e4iu4s",
+"year": "2025",
+"skill": "Kepler's first and second laws: elliptical orbit, areal velocity and angular momentum"
+},
+"Q160": {
+"id": "jee-hostserver001-m9e5j416",
+"year": "2025",
+"skill": "Energy of a satellite: kinetic, potential, total and binding energy"
+},
+"Q161": {
+"id": "jee-hostserver001-m9fnurp1",
+"year": "2025",
+"skill": "Net gravitational force on a mass by superposition of point masses"
+},
+"Q162": {
+"id": "jee-hostserver001-m9fnut7x",
+"year": "2025",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q163": {
+"id": "jee-hostserver001-m9ghxmqo",
+"year": "2025",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q164": {
+"id": "jee2025-jee_main_2025_2201_s1_q42",
+"year": "2025",
+"skill": "Field in a sphere with a cavity or non-uniform density"
+},
+"Q165": {
+"id": "jee2025-jee_main_2025_2301_s2_q38",
+"year": "2025",
+"skill": "Kepler's third law: T^2 proportional to a^3 and comparing planets or moons"
+},
+"Q166": {
+"id": "jee2025-jee_main_2025_2301_s2_q48",
+"year": "2025",
+"skill": "Angular momentum of a satellite and effect of air drag on its orbit"
+},
+"Q167": {
+"id": "jee2025-jee_main_2025_2401_s1_q29",
+"year": "2025",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q168": {
+"id": "jee2025-jee_main_2025_2401_s2_q48",
+"year": "2025",
+"skill": "Surface gravity g = GM/R^2: dependence on mass, radius and density of a planet"
+},
+"Q169": {
+"id": "jee2025-jee_main_2025_2901_s2_q46",
+"year": "2025",
+"skill": "Angular momentum of a satellite and effect of air drag on its orbit"
+},
+"Q170": {
+"id": "pyq-jm-2026-01-21-s1-q41",
+"year": "2026",
+"skill": "Energy of a satellite: kinetic, potential, total and binding energy"
+},
+"Q171": {
+"id": "pyq-jm-2026-01-22-s1-q33",
+"year": "2026",
+"skill": "Net gravitational force on a mass by superposition of point masses"
+},
+"Q172": {
+"id": "pyq-jm-2026-01-22-s1-q35",
+"year": "2026",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q173": {
+"id": "pyq-jm-2026-01-22-s2-q39",
+"year": "2026",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q174": {
+"id": "pyq-jm-2026-01-24-s1-q42",
+"year": "2026",
+"skill": "Gravitational potential energy of a system of particles and work to rearrange it"
+},
+"Q175": {
+"id": "pyq-jm-2026-04-02-s1-q30",
+"year": "2026",
+"skill": "Time period of a satellite and comparing orbits"
+},
+"Q176": {
+"id": "pyq-jm-2026-04-02-s2-q31",
+"year": "2026",
+"skill": "Escape speed: formula, dependence on planet and launch conditions"
+},
+"Q177": {
+"id": "pyq-jm-2026-04-04-s2-q30",
+"year": "2026",
+"skill": "Variation of g with height above the surface"
+},
+"Q178": {
+"id": "pyq-jm-2026-04-05-s1-q28",
+"year": "2026",
+"skill": "Variation of g with depth inside the Earth"
+},
+"Q179": {
+"id": "pyq-jm-2026-04-05-s2-q32",
+"year": "2026",
+"skill": "Change in potential energy and work done in lifting a body to a height"
+}
+}

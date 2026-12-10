@@ -1,0 +1,2372 @@
+{
+ "chapter": "Alternating Current",
+ "subject": "Physics",
+ "slug": "alternating-current",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Merged LR/RC into series LCR (AC10->AC12), heating into off-resonance power (AC24->AC23), steady LR energy into growth (AC36->AC35). Moved resonance-power Q031/051/053 to AC19 (Z = R), Q136 to AC02, Q077 to AC12, Q061 (equal power -> equal |X|) to AC23. AC16 rebuilt as parallel branches: I believe Q087's answer is 0 A (R in series with an LC tank); teacher should check the figures of Q037/Q087/Q061. Added AC41 (rms by integration, Q145) and AC42 (transformer losses, syllabus). Unsure on syllabus: LC oscillations, Q-factor/bandwidth, damped analogy, LR/RC transients and parallel circuits are not in the 2024+ NTA text but are still asked (LC and LR in 2026), so kept. Transient tags may belong to EMI/capacitor chapters. Figures were not visible.",
+ "held_out_fit": "6/7 = 86%",
+ "n_types": 39,
+ "n_questions_placed": 148,
+ "warnings": [],
+ "types": [
+  {
+   "id": "AC01",
+   "name": "Time for an AC to go between two instantaneous values",
+   "deciding_idea": "Write i = I0 sin(wt), turn each instantaneous value into a phase angle (rms = pi/4 from the peak, half-peak = pi/6 from zero) and divide the phase change by w; peak to rms is T/8, zero to peak is T/4.",
+   "trap": "Taking the 100*pi in the equation as the frequency in Hz; using T/4 for peak-to-rms; measuring from zero when the question starts at the maximum.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "AC voltage, current and rms values",
+   "subtopic": "Equation of an alternating current: peak, frequency, phase and time to reach a value",
+   "variants": [
+    "maximum to rms value (T/8) for a 50 Hz supply",
+    "zero to peak (T/4) from i = I0 sin(wt)",
+    "half of the peak to the peak (T/6)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 2,
+    "2022": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.115,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krw8vbh1",
+    "jee-hostserver001-gQhRMzmtxQbTm9HQHU1kmkrijd1",
+    "jee-hostserver001-1l57q0r56",
+    "jee-hostserver001-1l5c3toi9",
+    "jee-hostserver001-1lsg5jie1"
+   ],
+   "bhokal_topic": "AC voltage, current and rms values",
+   "bhokal_subtopic": "Equation of an alternating current: peak, frequency, phase and time to reach a value",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 3,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: maximum to rms value (T/8) for a 50 Hz supply; zero to peak (T/4) from i = I0 sin(wt); half of the peak to the peak (T/6)",
+   "anchor": "jee-hostserver001-1lsg5jie1",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l57q0r56",
+    "medium": "jee-hostserver001-1lsg5jie1"
+   }
+  },
+  {
+   "id": "AC02",
+   "name": "Peak, rms, mean and frequency of a sinusoidal AC; meter and rating values",
+   "deciding_idea": "For a sinusoid rms = peak/sqrt2 and f = w/2pi; ratings and AC meters give rms; the mean over a full cycle is zero, which is why a DC (moving-coil) meter cannot read AC.",
+   "trap": "Treating the rated 220 V as the peak; reading w as f; thinking a DC ammeter shows the rms value.",
+   "level": "1",
+   "shape": "single",
+   "topic": "AC voltage, current and rms values",
+   "subtopic": "Average and rms value of a sinusoidal current or voltage",
+   "variants": [
+    "rms value and frequency read from i = I0 sin(wt)",
+    "peak current of a bulb rated P watt, V volt",
+    "why a DC ammeter cannot measure AC"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2004": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.007,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-oi26w9o1iXOCTXgv",
+    "jee-hostserver001-m9gxgeik",
+    "jee-hostserver001-m9ghxmda"
+   ],
+   "bhokal_topic": "AC voltage, current and rms values",
+   "bhokal_subtopic": "Average and rms value of a sinusoidal current or voltage",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9gxgeik",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9gxgeik"
+   }
+  },
+  {
+   "id": "AC03",
+   "name": "RMS of DC plus sine",
+   "deciding_idea": "For i = I_dc + I1 sin(wt): I_rms^2 = I_dc^2 + I1^2/2 (cross term averages to zero)",
+   "trap": "Adding rms values directly, or taking I_dc + I1/sqrt2",
+   "level": "2",
+   "shape": "single",
+   "topic": "AC voltage, current and rms values",
+   "subtopic": "RMS value of mixed and non-sinusoidal waveforms",
+   "variants": [
+    "DC offset + sine",
+    "offset given as sqrt number, answer a whole number"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.968,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-27-s1-q28",
+    "jee-hostserver001-lv0vy1s1",
+    "jee-hostserver001-m9e5j7v1"
+   ],
+   "bhokal_topic": "AC voltage, current and rms values",
+   "bhokal_subtopic": "RMS value of mixed and non-sinusoidal waveforms",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9e5j7v1",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv0vy1s1",
+    "medium": "jee-hostserver001-m9e5j7v1"
+   }
+  },
+  {
+   "id": "AC04",
+   "name": "RMS or amplitude of two same-frequency sinusoids added (sin + cos, phase-shifted emfs)",
+   "deciding_idea": "Same-frequency sinusoids add as phasors: I1 sin wt + I2 cos wt is one sinusoid of amplitude sqrt(I1^2 + I2^2), so I_rms = sqrt((I1^2 + I2^2)/2); two emfs with phase difference phi give amplitude sqrt(E1^2 + E2^2 + 2E1E2 cos phi).",
+   "trap": "Adding amplitudes, (I1 + I2)/sqrt2, or dropping the factor 1/2.",
+   "level": "2",
+   "shape": "single",
+   "topic": "AC voltage, current and rms values",
+   "subtopic": "RMS value of mixed and non-sinusoidal waveforms",
+   "variants": [
+    "i = I1 sin wt + I2 cos wt: rms current or hot-wire ammeter reading",
+    "two emfs of the same frequency and a phase difference in series: resultant peak or rms"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-MPaJt6x2pBRCtKDVY91kmj28zdc",
+    "jee-hostserver001-azQBwvklhqtxqqn4pP1kltha5wu",
+    "jee-hostserver001-m6ulvdsr"
+   ],
+   "bhokal_topic": "AC voltage, current and rms values",
+   "bhokal_subtopic": "RMS value of mixed and non-sinusoidal waveforms",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6ulvdsr",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-MPaJt6x2pBRCtKDVY91kmj28zdc",
+    "medium": "jee-hostserver001-m6ulvdsr"
+   }
+  },
+  {
+   "id": "AC05",
+   "name": "Phase of V and I in R, L, C: which element, which leads",
+   "deciding_idea": "R: in phase; L: current lags V by pi/2; C: current leads V by pi/2; match a phase or phasor picture to the element",
+   "trap": "Reversing lead and lag (ELI the ICE man)",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Reactance and phase relations",
+   "subtopic": "Phase of current and voltage, and phasor diagrams",
+   "variants": [
+    "match list of phase differences",
+    "phasor diagram for a capacitor",
+    "which elements cannot give a pi/2 phase",
+    "instantaneous i = 0 when v is max"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "phasor diagram drawn in options"
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2005": 1,
+    "2021": 3,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.632,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-uRbFUgJGpog2DiZu",
+    "pyq-jm-2021-03-17-s2-q07",
+    "pyq-jm-2021-07-22-s2-q04",
+    "pyq-jm-2021-07-22-s2-q16",
+    "jee-hostserver001-lv0vxltl"
+   ],
+   "bhokal_topic": "Reactance and phase relations",
+   "bhokal_subtopic": "Phase of current and voltage, and phasor diagrams",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "test_count_model": 2,
+   "test_count_reason": "variety: match list of phase differences; phasor diagram for a capacitor; which elements cannot give a pi/2 phase; instantaneous i = 0 when v is max",
+   "anchor": "jee-hostserver001-lv0vxltl",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-03-17-s2-q07",
+    "medium": "jee-hostserver001-lv0vxltl"
+   }
+  },
+  {
+   "id": "AC06",
+   "name": "Reactance of a pure L or C: X, current, effect of f",
+   "deciding_idea": "X_L = wL rises with f, X_C = 1/(wC) falls with f; I = V/X with V and I both peak or both rms; in a pure L the current lags by pi/2, in a pure C it leads, so i(t) or v(t) is the other written with a pi/2 shift.",
+   "trap": "Using f instead of w; confusing peak and rms; halving f gives the wrong direction for X_C",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Reactance and phase relations",
+   "subtopic": "Inductive and capacitive reactance in a purely inductive or capacitive circuit",
+   "variants": [
+    "peak or rms current from the emf equation and L or C",
+    "given V across L, find the current",
+    "effect of halving f, or of a dielectric in the capacitor, on the current or the glow of a series bulb",
+    "write v(t) across L from i(t) (phase +pi/2)",
+    "source voltage is zero when the current is at its peak",
+    "graph of X_L or X_C against f (line vs hyperbola)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "AC source with a single inductor or capacitor (decorative: values are in the text)"
+   },
+   "n_all": 9,
+   "n_2019_26": 9,
+   "years": {
+    "2021": 1,
+    "2022": 3,
+    "2023": 2,
+    "2024": 3
+   },
+   "last": 2024,
+   "importance": 4.5,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-17-s2-q08",
+    "jee-hostserver001-1l6p51yr7",
+    "pyq-jm-2022-06-24-s1-phy-24",
+    "jee-hostserver001-1lh2zyj8b",
+    "jee-hostserver001-ldo77jpr",
+    "jee-hostserver001-luz2u3rd",
+    "jee-hostserver001-lv3veaqd",
+    "pyq-jm-2024-04-05-s2-phy-10",
+    "jee-hostserver001-1l6mao9vk"
+   ],
+   "bhokal_topic": "Reactance and phase relations",
+   "bhokal_subtopic": "Inductive and capacitive reactance in a purely inductive or capacitive circuit",
+   "topic_source": "model",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 7,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 67,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2022-06-24-s1-phy-24",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/pyq-jm-2022-06-24-s1-phy-24-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv3veaqd",
+    "medium": "pyq-jm-2022-06-24-s1-phy-24"
+   }
+  },
+  {
+   "id": "AC07",
+   "name": "Dimensions of L/R, RC, sqrt(LC), X/R",
+   "deciding_idea": "L/R and RC are times, sqrt(LC) is time, X_L/R and X_C/R are dimensionless, L/C is (resistance)^2",
+   "trap": "Treating L/C as time",
+   "level": "1",
+   "shape": "single",
+   "topic": "Reactance and phase relations",
+   "subtopic": "Dimensions of L/R, RC, sqrt(LC) and reactance ratios",
+   "variants": [
+    "which expression is not a time",
+    "which ratio is dimensionless"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l56v40l0",
+    "jee-hostserver001-1ldpm229z"
+   ],
+   "bhokal_topic": "Induction and transient currents",
+   "bhokal_subtopic": "Growth of current in an LR circuit",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldpm229z",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldpm229z"
+   }
+  },
+  {
+   "id": "AC08",
+   "name": "Phase difference between two points of an RC/bridge network",
+   "deciding_idea": "Find the phase of each branch voltage (tan phi = 1/(wRC) etc.); the phase between two nodes is the difference of those phases",
+   "trap": "Taking the phase across the whole branch instead of the node-to-node potential",
+   "level": "4",
+   "shape": "single",
+   "topic": "Reactance and phase relations",
+   "subtopic": "Phase of current and voltage, and phasor diagrams",
+   "variants": [
+    "V_B - V_A in an RC bridge, find the frequency for 90 deg"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the bridge circuit shown with R and C"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2025-04-07-s1-phy-21"
+   ],
+   "bhokal_topic": "Reactance and phase relations",
+   "bhokal_subtopic": "Phase of current and voltage, and phasor diagrams",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-04-07-s1-phy-21",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/pyq-jm-2025-04-07-s1-phy-21-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2025-04-07-s1-phy-21"
+   }
+  },
+  {
+   "id": "AC09",
+   "name": "Voltmeter readings: V_R, V_L, V_C and the unknown component",
+   "deciding_idea": "Component voltages add as phasors: V = sqrt(V_R^2 + (V_L - V_C)^2); a voltmeter reads rms; use V_R to get I",
+   "trap": "Adding V_R + V_L + V_C arithmetically; V_L and V_C are opposite so they subtract",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Series LCR circuit",
+   "subtopic": "Voltages across R, L and C: voltmeter readings and unknown components",
+   "variants": [
+    "equal V on L, C, R then V across LC",
+    "given V_R find L",
+    "V across C in a given circuit"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "circuit with voltmeters/values"
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2004": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.287,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lydY8ehUtKC26aZ0",
+    "jee-hostserver001-lv3ve9g6",
+    "pyq-jm-2024-04-05-s1-phy-28"
+   ],
+   "bhokal_topic": "Series LCR circuit",
+   "bhokal_subtopic": "Voltages across R, L and C: voltmeter readings and unknown components",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-05-s1-phy-28",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/pyq-jm-2024-04-05-s1-phy-28-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-05-s1-phy-28"
+   }
+  },
+  {
+   "id": "AC12",
+   "name": "Series LCR, LR or RC circuit: impedance, current amplitude and phase angle",
+   "deciding_idea": "Z = sqrt(R^2 + (X_L - X_C)^2), dropping the missing reactance for LR or RC; I = V/Z; tan phi = (X_L - X_C)/R and its sign says whether the current lags (inductive) or leads (capacitive).",
+   "trap": "Adding R + X or X_L + X_C; using f for w; mixing peak and rms; getting lead and lag the wrong way; missing that X_L = X_C leaves Z = R.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Series LCR circuit",
+   "subtopic": "Series LCR circuit: impedance, current amplitude and phase angle",
+   "variants": [
+    "current and phase for given R, L, C, w (peak or rms source)",
+    "LR or RC only: current and phase; pick the circuit that gives phi = pi/4",
+    "find C (or L) for a stated phase such as current leading by 45 deg",
+    "current amplitude at a stated fraction of w0 (find w0 first)",
+    "element X in phase and element Y lagging by pi/2 on the same source: current with both in series",
+    "LC with no R: current equation with the pi/2 shift",
+    "peak current and resonant frequency of a circuit given only in a figure"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 69,
+    "what": "series circuit with values written only on the figure, or circuit options for the pi/4 question"
+   },
+   "n_all": 13,
+   "n_2019_26": 13,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 5,
+    "2022": 4,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 5.261,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-qfDj6DNEGPaAx4oS19SbE",
+    "jee-hostserver001-qefVorS2uEXC7q9z647k9k2k5l5yars",
+    "jee-hostserver001-1krpqcms4",
+    "jee-hostserver001-1krqbc8pz",
+    "jee-hostserver001-1kryx1618",
+    "jee-hostserver001-8vt2YCngI2nQxFRMNo1klukf8rq",
+    "pyq-jm-2021-08-31-s1-q08",
+    "jee-hostserver001-1l59p78c8",
+    "jee-hostserver001-1l6rgzf86",
+    "pyq-jm-2022-06-25-s2-phy-29",
+    "jee-hostserver001-ldo7gfpq",
+    "pyq-jm-2025-04-04-s2-phy-23",
+    "jee-hostserver001-1l6knirm5"
+   ],
+   "bhokal_topic": "Series LCR circuit",
+   "bhokal_subtopic": "Series LCR circuit: impedance, current amplitude and phase angle",
+   "topic_source": "model",
+   "n_real_19_26": 13,
+   "real_levels": {
+    "easy": 5,
+    "medium": 8,
+    "hard": 0
+   },
+   "pic_share": 69,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 13 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2022-06-25-s2-phy-29",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/pyq-jm-2022-06-25-s2-phy-29.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-04-04-s2-phy-23",
+    "medium": "pyq-jm-2022-06-25-s2-phy-29"
+   }
+  },
+  {
+   "id": "AC11",
+   "name": "Real coil: R from DC, L from AC",
+   "deciding_idea": "DC current gives R = V/I; AC current gives Z = V/I; then X_L = sqrt(Z^2 - R^2) and L = X_L/w, or P = I^2 R",
+   "trap": "Using AC Z as R; forgetting that the coil resistance dissipates the power",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Series LCR circuit",
+   "subtopic": "Series LR and RC circuits in AC: impedance, current and phase angle",
+   "variants": [
+    "DC and AC readings to find L",
+    "DC then AC to find power dissipated"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 50,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.28,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-luz2umql",
+    "jee-hostserver001-lvc57i2g"
+   ],
+   "bhokal_topic": "Series LCR circuit",
+   "bhokal_subtopic": "Series LR and RC circuits in AC: impedance, current and phase angle",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lvc57i2g",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lvc57i2g"
+   }
+  },
+  {
+   "id": "AC13",
+   "name": "Device rated for low V and I run through a series dropper",
+   "deciding_idea": "Device R = V_rated^2/P, I_rated = P/V; the dropper must take V_supply minus V_device in the right phase: capacitor/inductor need Z = sqrt(Z_total^2 - R^2) so the voltage drops add as phasors",
+   "trap": "Subtracting voltages arithmetically for a capacitor dropper",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Series LCR circuit",
+   "subtopic": "Series LR and RC circuits in AC: impedance, current and phase angle",
+   "variants": [
+    "arc lamp on 220 V via a series choke: find L",
+    "hard: lamp rated P, V on a 200 V supply through a series capacitor; V_lamp and V_C add as phasors, find C (answer in x)",
+    "series resistor vs choke: which wastes power"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2016": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.517,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-h17MQANUOWM7bVSn9Bq9s",
+    "jee-hostserver001-1l6jj63xi"
+   ],
+   "bhokal_topic": "Series LCR circuit",
+   "bhokal_subtopic": "Series LR and RC circuits in AC: impedance, current and phase angle",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6jj63xi",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l6jj63xi"
+   }
+  },
+  {
+   "id": "AC14",
+   "name": "Series circuit behaviour at very low or very high frequency",
+   "deciding_idea": "At w -> infinity an inductor is open and a capacitor is short; at w -> 0 a capacitor is open, an inductor is short; reduce the figure circuit with these limits",
+   "trap": "Treating L as short at high frequency",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Series LCR circuit",
+   "subtopic": "Effect of source frequency on impedance, current and nature of a series circuit",
+   "variants": [
+    "effective impedance of a multi-branch network at very high frequency",
+    "hard: current from the source in a multi-branch network at very high frequency (C shorts, L opens)",
+    "very low frequency or DC: C open, L short"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "circuit with several L, C, R branches"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-31-s2-q28",
+    "pyq-jm-2022-07-26-s1-phy-27"
+   ],
+   "bhokal_topic": "Series LCR circuit",
+   "bhokal_subtopic": "Effect of source frequency on impedance, current and nature of a series circuit",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-08-31-s2-q28",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/pyq-jm-2021-08-31-s2-q28-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-08-31-s2-q28",
+    "hard": "pyq-jm-2022-07-26-s1-phy-27"
+   }
+  },
+  {
+   "id": "AC15",
+   "name": "Nature of a series LCR circuit below and above resonance (I or Z against w)",
+   "deciding_idea": "Below w0, X_C > X_L so the circuit is capacitive (current leads); above w0 it is inductive; as w rises the current rises, peaks at w0 and falls, and Z is least (= R, never zero) at w0.",
+   "trap": "Swapping which side of w0 is capacitive; saying Z = 0 or power factor 0 at resonance.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Series LCR circuit",
+   "subtopic": "Effect of source frequency on impedance, current and nature of a series circuit",
+   "variants": [
+    "statements on the I vs w resonance curve",
+    "two statements on current vs frequency and power factor at resonance",
+    "Z vs w graph is U-shaped with minimum R"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "I vs w resonance curve"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-29-s1-phy-10",
+    "jee-hostserver001-1lgrjkmq5"
+   ],
+   "bhokal_topic": "Series LCR circuit",
+   "bhokal_subtopic": "Effect of source frequency on impedance, current and nature of a series circuit",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgrjkmq5",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": true,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgrjkmq5"
+   }
+  },
+  {
+   "id": "AC16",
+   "name": "Parallel AC branches: phasor sum of branch currents; parallel LC at resonance",
+   "deciding_idea": "In parallel branches the voltage is common and the branch currents add as phasors (ideal I_L and I_C are opposite, I_R is at 90 deg to both); at parallel L-C resonance the tank draws no current, so a resistor in series with it carries none.",
+   "trap": "Adding branch currents arithmetically; treating a parallel LC at resonance like a series one (I = V/R) instead of zero current.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Series LCR circuit",
+   "subtopic": "Parallel branches and parallel LC resonance",
+   "variants": [
+    "hard: R in series with a parallel L-C tank at resonance: current through R is zero",
+    "hard: R-C and R-L (or ideal L and C) branches in parallel on one source: line current from the phasor sum"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the parallel network with element values"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktbriwma",
+    "pyq-jm-2022-06-26-s1-phy-29"
+   ],
+   "bhokal_topic": "Series LCR circuit",
+   "bhokal_subtopic": "Series LCR circuit: impedance, current amplitude and phase angle",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-26-s1-phy-29",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/pyq-jm-2022-06-26-s1-phy-29-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2022-06-26-s1-phy-29"
+   }
+  },
+  {
+   "id": "AC17",
+   "name": "Resonance condition: find missing L, C or f for maximum current/power",
+   "deciding_idea": "At resonance X_L = X_C so w0 = 1/sqrt(LC); 'maximum current', 'maximum power', 'current in phase with emf', 'minimum impedance' all mean this",
+   "trap": "Using f for w; units (mH, microF); asking R for the answer",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Resonance in series LCR circuits",
+   "subtopic": "Resonant frequency and tuning: ω0=1/√(LC)",
+   "variants": [
+    "find C for given L and f (maximum current or maximum average power)",
+    "find f or w0 for given L and C",
+    "find L for minimum impedance (telegraph line: capacitance per km x length)",
+    "how f0 changes when L and C are scaled, or when a capacitor is added in series",
+    "keep f0 fixed when C changes",
+    "X_L (= X_C = sqrt(L/C)) at resonance",
+    "w of the source read from V = V0 sin(wt) at maximum current, then C"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 40,
+    "what": "series LCR with some values written only on the figure"
+   },
+   "n_all": 16,
+   "n_2019_26": 15,
+   "years": {
+    "2005": 1,
+    "2021": 2,
+    "2022": 4,
+    "2023": 4,
+    "2024": 2,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 9.131,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-YEww4HpdQL4O8otA",
+    "jee-hostserver001-1ks17s7bk",
+    "jee-hostserver001-1ktabwe96",
+    "jee-hostserver001-1l54x17ph",
+    "jee-hostserver001-1l56afv0x",
+    "jee-hostserver001-1l5w3onnm",
+    "jee-hostserver001-1ldohdscu",
+    "jee-hostserver001-1ldsbiyqa",
+    "jee-hostserver001-1ldujqk2f",
+    "pyq-jm-2024-04-06-s2-phy-22",
+    "jee2025-jee_main_2025_2301_s2_q47",
+    "pyq-jm-2022-07-25-s1-phy-12",
+    "jee-hostserver001-1ldui18qn",
+    "jee-hostserver001-lsbl8966",
+    "pyq-jm-2026-01-23-s1-q47",
+    "pyq-jm-2026-04-05-s2-q48"
+   ],
+   "bhokal_topic": "Resonance in series LCR circuits",
+   "bhokal_subtopic": "Resonant frequency and tuning: ω0=1/√(LC)",
+   "topic_source": "model",
+   "n_real_19_26": 15,
+   "real_levels": {
+    "easy": 11,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 40,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 15 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-04-05-s2-q48",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/pyq-jm-2026-04-05-s2-q48.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-05-s2-q48",
+    "medium": "jee-hostserver001-1l56afv0x"
+   }
+  },
+  {
+   "id": "AC18",
+   "name": "Tuning and applications of resonance (radio wavelength, metal detector)",
+   "deciding_idea": "Tuning = matching w0 to the wave f = c/lambda; metal detectors and radios work by resonance",
+   "trap": "Using wavelength directly as frequency",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Resonance in series LCR circuits",
+   "subtopic": "Resonant frequency and tuning: ω0=1/√(LC)",
+   "variants": [
+    "radio tuned to lambda, find L",
+    "metal detector principle"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-rZe3uUOxwxTFT9b0EE1klrz9r98",
+    "jee-hostserver001-1l6f4u1ke"
+   ],
+   "bhokal_topic": "Resonance in series LCR circuits",
+   "bhokal_subtopic": "Resonant frequency and tuning: ω0=1/√(LC)",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6f4u1ke",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6f4u1ke",
+    "medium": "jee-hostserver001-rZe3uUOxwxTFT9b0EE1klrz9r98"
+   }
+  },
+  {
+   "id": "AC19",
+   "name": "Series LCR at resonance: Z = R, so I = V/R and P = V^2/R",
+   "deciding_idea": "At resonance X_L and X_C cancel: Z = R, the current is in phase with the emf and is largest (V/R), the power factor is 1 and the power is V_rms^2/R; R sets the height of the peak, not its position.",
+   "trap": "Building Z from the given L and C at resonance; using peak V in V^2/R; thinking R shifts w0 or that the current becomes infinite.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Resonance in series LCR circuits",
+   "subtopic": "At resonance: Z = R, maximum current and power",
+   "variants": [
+    "power at resonance from V (peak given) and R, with L and C as distractors",
+    "R from the power drawn at resonance",
+    "R doubled or halved: new current amplitude",
+    "current in phase with the emf: amplitude V0/R",
+    "statements: maximum current and power at resonance; a resistor alone never draws less current than the LCR"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "series LCR circuit sketch (decorative: values are in the text)"
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2021": 3,
+    "2023": 2,
+    "2024": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 4.287,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldpng9k5",
+    "jee-hostserver001-1lgyf3l3z",
+    "jee-hostserver001-lv5gst30",
+    "jee-hostserver001-lvc57cv4",
+    "jee-hostserver001-m6rp63n1",
+    "jee-hostserver001-1krqf6xhj",
+    "jee-hostserver001-sllZCVBCjsoJIpQFaK1kmhpj37e",
+    "pyq-jm-2021-02-24-s2-q28"
+   ],
+   "bhokal_topic": "Resonance in series LCR circuits",
+   "bhokal_subtopic": "Resonant frequency and tuning: ω0=1/√(LC)",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 7,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-m6rp63n1",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6rp63n1",
+    "medium": "jee-hostserver001-1ldpng9k5"
+   }
+  },
+  {
+   "id": "AC20",
+   "name": "Voltage across L or C at resonance; quality factor Q",
+   "deciding_idea": "Q = w0 L/R = 1/(w0 R C) = V_L/V_R; V_L = V_C = Q V at resonance; Q scales with L and 1/R",
+   "trap": "Taking V_L = V_R; not using the resonant w",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Resonance in series LCR circuits",
+   "subtopic": "Voltages at resonance and quality factor Q",
+   "variants": [
+    "V across L from V_R",
+    "Q from R, L, C",
+    "Q when L and R change"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "series LCR circuit with values (also given in the text)"
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2006": 1,
+    "2020": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.929,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ASzIjiBCgAA6c2TN",
+    "pyq-jm-2020-09-06-s1-q14",
+    "jee-hostserver001-SqC8mex5Z0YEMvwrZ81kltjmg8c",
+    "pyq-jm-2021-02-24-s1-q26"
+   ],
+   "bhokal_topic": "Resonance in series LCR circuits",
+   "bhokal_subtopic": "Voltages at resonance and quality factor Q",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-24-s1-q26",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/pyq-jm-2021-02-24-s1-q26.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-02-24-s1-q26",
+    "medium": "jee-hostserver001-SqC8mex5Z0YEMvwrZ81kltjmg8c"
+   }
+  },
+  {
+   "id": "AC21",
+   "name": "Bandwidth and sharpness of resonance",
+   "deciding_idea": "Half-power frequencies where I = I_max/sqrt2; bandwidth = w2 - w1 = R/L; larger R means broader, less sharp",
+   "trap": "Thinking bandwidth narrows with larger R",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Resonance in series LCR circuits",
+   "subtopic": "Bandwidth, half-power frequencies and sharpness of resonance",
+   "variants": [
+    "bandwidth from the two half-power frequencies, find R/L or Q",
+    "effect of increasing R on bandwidth"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 50,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-VF3xHLQMu4uzx3s5Dr1kmkrhkv9",
+    "jee-hostserver001-1l6mbcsqo"
+   ],
+   "bhokal_topic": "Resonance in series LCR circuits",
+   "bhokal_subtopic": "Bandwidth, half-power frequencies and sharpness of resonance",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6mbcsqo",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6mbcsqo"
+   }
+  },
+  {
+   "id": "AC22",
+   "name": "Average power from instantaneous v(t) and i(t)",
+   "deciding_idea": "P_avg = (V0 I0 / 2) cos phi with phi the phase between the two given equations; average over a cycle",
+   "trap": "Using peak product without the half; using sin instead of cos; mA units",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Power in AC circuits",
+   "subtopic": "Average power in a series AC circuit: P=Vrms Irms cosφ",
+   "variants": [
+    "V = V0 sin wt, I = I0 sin(wt + phi): average power",
+    "power in one cycle for given e and i (mA units)",
+    "wattless component I_rms sin phi from the same two equations"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2018": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.448,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-wfr9c3vxd7eO8KhD",
+    "jee-hostserver001-jaoe38c1lsd7vbge",
+    "jee-hostserver001-jaoe38c1lsflvkm7"
+   ],
+   "bhokal_topic": "Power in AC circuits",
+   "bhokal_subtopic": "Average power in a series AC circuit: P=Vrms Irms cosφ",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsd7vbge",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsd7vbge"
+   }
+  },
+  {
+   "id": "AC23",
+   "name": "Average power in a series circuit off resonance: P = I_rms^2 R; energy and heating over time",
+   "deciding_idea": "Only R dissipates: find Z, then P = I_rms^2 R = V_rms^2 R/Z^2; energy in time t is P t and heats the resistor (m s dT = P t); two circuits on the same source draw equal power when their Z (so their |X|) are equal.",
+   "trap": "Using V^2/R when the circuit is not at resonance; using peak values; using V I without cos phi.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Power in AC circuits",
+   "subtopic": "Average power in a series AC circuit: P=Vrms Irms cosφ",
+   "variants": [
+    "P from R, X_L, X_C and a peak or rms source",
+    "energy dissipated in a given time",
+    "time for the resistor to heat by a given dT",
+    "hard: two circuits (RC and RL) draw equal average power: equal |X|, solve for w"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 80,
+    "what": "two circuits drawn side by side (equal-power form); otherwise the values are in words"
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.44,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-kOvprkYFwIeXUlt3fP03J",
+    "jee-hostserver001-44MzeCC1nuPxzqf3q5jgy2xukf15pezu",
+    "jee-hostserver001-luxwco8e",
+    "jee-hostserver001-m9ej4rlu",
+    "pyq-jm-2021-07-25-s2-q25"
+   ],
+   "bhokal_topic": "Power in AC circuits",
+   "bhokal_subtopic": "Heat produced by an AC source in a resistor",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 1
+   },
+   "pic_share": 80,
+   "test_count_model": 2,
+   "test_count_reason": "variety: P from R, X_L, X_C and a peak or rms source; energy dissipated in a given time; time for the resistor to heat by a given dT; hard: two circuits (RC and RL) draw equal average power: equal |X|, solve for w",
+   "anchor": "jee-hostserver001-m9ej4rlu",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9ej4rlu",
+    "hard": "pyq-jm-2021-07-25-s2-q25"
+   }
+  },
+  {
+   "id": "AC25",
+   "name": "Power factor: cos phi = R/Z",
+   "deciding_idea": "Power factor = R/Z = R/sqrt(R^2+(X_L-X_C)^2); depends on w; lagging or leading",
+   "trap": "Using X/R; ignoring that w changes with f",
+   "level": "2",
+   "shape": "numerical",
+   "topic": "Power in AC circuits",
+   "subtopic": "Power factor and wattless current",
+   "variants": [
+    "R and L series PF in terms of w",
+    "PF from X_L, X_C, R",
+    "frequency changed, new PF",
+    "PF at resonance",
+    "given P, V, PF find ..."
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "series circuit values"
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2002": 1,
+    "2021": 1,
+    "2024": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 4.112,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-nPwDAPpBUUrYKsRB",
+    "jee-hostserver001-drcpQeI6nE0zuYmBRD1kmlvm9lc",
+    "jee-hostserver001-1lsgd2r5a",
+    "pyq-jm-2024-01-27-s2-phy-60",
+    "pyq-jm-2026-01-24-s1-q28",
+    "pyq-jm-2026-04-06-s1-q45"
+   ],
+   "bhokal_topic": "Power in AC circuits",
+   "bhokal_subtopic": "Power factor and wattless current",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 4,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s1-q28",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/pyq-jm-2026-01-24-s1-q28-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-24-s1-q28",
+    "medium": "jee-hostserver001-1lsgd2r5a"
+   }
+  },
+  {
+   "id": "AC26",
+   "name": "Add or remove an element: new power factor, current or phase",
+   "deciding_idea": "State the old Z and phi, then recompute with the new element; removal of C or L leaves an LR or RC circuit whose phase gives X in terms of R",
+   "trap": "Keeping the old Z; mis-reading the 45 deg phase as X = 0",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Series LCR circuit",
+   "subtopic": "Changing, adding or removing a component: new current, impedance and phase",
+   "variants": [
+    "LR with X_L = R, add C so X_C = X_L: ratio of power factors",
+    "X_L = 3R then add C with X_C = 2R: new/old power factor",
+    "remove C (45 deg lag) or remove L (45 deg lead): find the current",
+    "capacitor that brings the power factor to 1, from P, V and the old power factor"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "series circuit before and after the element is added or removed (values in the text)"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2021": 2,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.327,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktfodray",
+    "pyq-jm-2021-02-25-s2-q12",
+    "pyq-jm-2022-07-26-s1-phy-07",
+    "jee-hostserver001-ftYWCKEbBX1ANDU6Gijgy2xukg0kk5t5"
+   ],
+   "bhokal_topic": "Power in AC circuits",
+   "bhokal_subtopic": "Power factor and wattless current",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "variety: LR with X_L = R, add C so X_C = X_L: ratio of power factors; X_L = 3R then add C with X_C = 2R: new/old power factor; remove C (45 deg lag) or remove L (45 deg lead): find the current; capacitor that brings the power factor to 1, from P, V and the old power factor",
+   "anchor": "pyq-jm-2022-07-26-s1-phy-07",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/pyq-jm-2022-07-26-s1-phy-07.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-07-26-s1-phy-07"
+   }
+  },
+  {
+   "id": "AC27",
+   "name": "Wattless current: when average power is zero",
+   "deciding_idea": "Pure L or C (phi = 90 deg): cos phi = 0, I is wattless, average power zero; resonance does not need both an L and a C 'only'",
+   "trap": "Confusing zero reactance with zero power; thinking resonance happens with one reactive element",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Power in AC circuits",
+   "subtopic": "Power factor and wattless current",
+   "variants": [
+    "wattless current means a pure L or C",
+    "statements on reactance zero / average power",
+    "pure capacitor and resonance statements"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "simple AC circuit sketch with a pure L or C (statement form)"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.331,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5aknwm4",
+    "jee-hostserver001-1l5bbu66y",
+    "jee-hostserver001-1lgp0cep6"
+   ],
+   "bhokal_topic": "Power in AC circuits",
+   "bhokal_subtopic": "Power factor and wattless current",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 67,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l5aknwm4",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l5aknwm4"
+   }
+  },
+  {
+   "id": "AC28",
+   "name": "Ideal transformer: turns ratio, voltages, currents, power",
+   "deciding_idea": "V_s/V_p = N_s/N_p, I_s/I_p = N_p/N_s, P_in = P_out for ideal; a load's power gives currents; secondary voltage drop across series resistors by the divider",
+   "trap": "Inverting the ratio; using DC; ignoring the divider in the secondary",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Transformers, generators and AC devices",
+   "subtopic": "Ideal transformer: turns ratio, voltage and current",
+   "variants": [
+    "V, N, and output power to find I",
+    "number of houses/loads on the secondary",
+    "rectifier source DC output",
+    "secondary resistors give a divider output"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 17,
+    "what": "transformer drawn with load/resistors"
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.739,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2kCrUXgD1yzCfozAGg18hoxe66ijvzt10aj",
+    "jee-hostserver001-8CPmBDixfWDFHXnbW51klriszba",
+    "jee-hostserver001-1l6nsrt1d",
+    "jee-hostserver001-1lh26dblz",
+    "jee-hostserver001-jaoe38c1lscp19dg",
+    "pyq-jm-2024-01-30-s1-phy-11"
+   ],
+   "bhokal_topic": "Transformers, generators and AC devices",
+   "bhokal_subtopic": "Ideal transformer: turns ratio, voltage and current",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 5,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 17,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-jaoe38c1lscp19dg",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lscp19dg",
+    "medium": "pyq-jm-2024-01-30-s1-phy-11"
+   }
+  },
+  {
+   "id": "AC29",
+   "name": "Real transformer: efficiency and transmission losses",
+   "deciding_idea": "eta = P_out/P_in = V_s I_s/(V_p I_p); use it to get the missing current",
+   "trap": "Taking efficiency as 100%",
+   "level": "2",
+   "shape": "numerical",
+   "topic": "Transformers, generators and AC devices",
+   "subtopic": "Efficiency and energy losses of a real transformer",
+   "variants": [
+    "input V, N, I_p, eta given find I_s"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.85,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-09-s2-phy-23",
+    "jee-hostserver001-1lsg6y28g"
+   ],
+   "bhokal_topic": "Transformers, generators and AC devices",
+   "bhokal_subtopic": "Efficiency and energy losses of a real transformer",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lsg6y28g",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lsg6y28g"
+   }
+  },
+  {
+   "id": "AC30",
+   "name": "AC generator: emf of a rotating coil",
+   "deciding_idea": "e = N B A w sin(wt), peak = NBAw (w = 2 pi n); instantaneous value uses the angle between B and the normal, not the plane",
+   "trap": "Using the angle with the plane (cos instead of sin); revolutions per minute to rad/s",
+   "level": "2",
+   "shape": "numerical",
+   "topic": "Transformers, generators and AC devices",
+   "subtopic": "AC generator: emf of a rotating coil",
+   "variants": [
+    "maximum emf N B A w with rev/min converted to rad/s",
+    "instantaneous emf when the plane makes a given angle with B",
+    "peak current with the coil resistance",
+    "emf is zero when the flux is maximum; doubling the speed doubles both peak emf and frequency"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2006": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.036,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-miSvleiDv9GBrw0o",
+    "jee-hostserver001-1ldnybebc",
+    "jee-hostserver001-ldqw2z2d"
+   ],
+   "bhokal_topic": "Transformers, generators and AC devices",
+   "bhokal_subtopic": "AC generator: emf of a rotating coil",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ldqw2z2d",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-ldqw2z2d",
+    "medium": "jee-hostserver001-1ldnybebc"
+   }
+  },
+  {
+   "id": "AC31",
+   "name": "AC devices: choke coil, rectifier, transformer type",
+   "deciding_idea": "A choke reduces current with no power loss (large L, small R); rectifier converts AC to DC; identify step-up, step-down or auto transformers",
+   "trap": "Believing a choke wastes power like a resistor",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Transformers, generators and AC devices",
+   "subtopic": "AC devices: choke coil, rectifier and stabilizer",
+   "variants": [
+    "match list of devices and uses",
+    "assertion-reason on a choke coil",
+    "type of transformer from the figure"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "transformer symbol/figure"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-8OGOKavxUO7OfLwZaI1klt2p82o",
+    "jee-hostserver001-bjXPIxd9tlzVZDL10y1kmipnmkp",
+    "pyq-jm-2025-01-29-s1-phy-07"
+   ],
+   "bhokal_topic": "Transformers, generators and AC devices",
+   "bhokal_subtopic": "AC devices: choke coil, rectifier and stabilizer",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-8OGOKavxUO7OfLwZaI1klt2p82o",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-8OGOKavxUO7OfLwZaI1klt2p82o",
+    "medium": "pyq-jm-2025-01-29-s1-phy-07"
+   }
+  },
+  {
+   "id": "AC32",
+   "name": "LC oscillation: energy sharing between C and L",
+   "deciding_idea": "Total energy fixed: U = Q^2/2C = L I^2/2 + q^2/2C; equal sharing at q = Q/sqrt2; time from the phase of q = Q cos wt",
+   "trap": "Using q = Q/2; mixing the time with T/4",
+   "level": "2",
+   "shape": "single",
+   "topic": "LC and damped oscillations",
+   "subtopic": "Energy in LC oscillations: exchange between electric and magnetic fields",
+   "variants": [
+    "charge when energy is equally shared",
+    "time at which energy is equally shared",
+    "current when V across C is half"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 1,
+   "years": {
+    "2003": 1,
+    "2011": 1,
+    "2018": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.459,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-8CMiNsI8xNXYas3C",
+    "jee-hostserver001-qbVVQJ5xx7tlSAN0",
+    "jee-hostserver001-LErmRAs7aPfk9kZnjbEJN",
+    "pyq-jm-2026-01-21-s2-q39"
+   ],
+   "bhokal_topic": "LC and damped oscillations",
+   "bhokal_subtopic": "Energy in LC oscillations: exchange between electric and magnetic fields",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s2-q39",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/pyq-jm-2026-01-21-s2-q39.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s2-q39"
+   }
+  },
+  {
+   "id": "AC33",
+   "name": "LC oscillation: frequency, maximum current and charge",
+   "deciding_idea": "w = 1/sqrt(LC); I_max = Q w = V sqrt(C/L); q = Q cos wt",
+   "trap": "Using f for w; units micro/milli",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "LC and damped oscillations",
+   "subtopic": "LC oscillations: charge, current and frequency",
+   "variants": [
+    "maximum current from a charged C and an L",
+    "frequency or period of oscillation",
+    "maximum current from maximum charge",
+    "q and i are pi/2 apart (q-t and i-t graphs)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "charged capacitor connected across an inductor (values in the text)"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.562,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6rj1imr",
+    "jee-hostserver001-1lh02oh0z",
+    "jee-hostserver001-jaoe38c1lsf15ms4"
+   ],
+   "bhokal_topic": "LC and damped oscillations",
+   "bhokal_subtopic": "LC oscillations: charge, current and frequency",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 67,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsf15ms4",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsf15ms4"
+   }
+  },
+  {
+   "id": "AC34",
+   "name": "Damped and driven LCR oscillator analogy",
+   "deciding_idea": "LCR = mass-spring: L - m, R - b, 1/C - k; damping makes amplitude decay; resonance is driven oscillation at w0",
+   "trap": "Confusing which element plays the damping role",
+   "level": "1",
+   "shape": "single",
+   "topic": "LC and damped oscillations",
+   "subtopic": "Damped and forced oscillations: damping, amplitude decay and driven resonance",
+   "variants": [
+    "which of R, L, C matches the damping constant"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-daWQCwZz5379riDFnM7k9k2k5dolaqg"
+   ],
+   "bhokal_topic": "LC and damped oscillations",
+   "bhokal_subtopic": "Damped and forced oscillations: damping, amplitude decay and driven resonance",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-daWQCwZz5379riDFnM7k9k2k5dolaqg",
+   "anchor_level": "easy",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-daWQCwZz5379riDFnM7k9k2k5dolaqg"
+   }
+  },
+  {
+   "id": "AC35",
+   "name": "LR circuit on a DC source: growth of current, time constant and energy stored",
+   "deciding_idea": "I = (E/R_total)(1 - e^(-t/tau)) with tau = L/R_total; V_L = E e^(-t/tau); after a long time L is a plain wire so I = E/R and U = L I^2/2; an energy fraction 1/n needs I = I_max/sqrt(n).",
+   "trap": "Leaving the battery or coil resistance out of tau; using the current fraction for an energy fraction; using the growth formula when 'after a long time' is asked.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Induction and transient currents",
+   "subtopic": "Growth of current in an LR circuit",
+   "variants": [
+    "time to reach 50% or 80% of the final current",
+    "time for the stored energy to reach 1/n of its maximum",
+    "V_L at a given current or time; ratio of V_L at two currents",
+    "energy stored at the steady current",
+    "inductor in a two-resistor network: current at a time"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 60,
+    "what": "LR circuit with switch and resistors (needed for the multi-resistor form)"
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2009": 1,
+    "2019": 1,
+    "2020": 1,
+    "2022": 1,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.666,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-9dRlbRiHU2IJPiTo",
+    "jee-hostserver001-K5I4kHCDK9VBY64KG53rsa0w2w9jwzhfdkz",
+    "jee-hostserver001-wMxJsw83Tk4t09PURnjgy2xukfajdg43",
+    "jee-hostserver001-1l6p56ir0",
+    "jee-hostserver001-1lgsxsb8o",
+    "pyq-jm-2026-04-06-s1-q43"
+   ],
+   "bhokal_topic": "Induction and transient currents",
+   "bhokal_subtopic": "Growth of current in an LR circuit",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 60,
+   "test_count_model": 2,
+   "test_count_reason": "variety: time to reach 50% or 80% of the final current; time for the stored energy to reach 1/n of its maximum; V_L at a given current or time; ratio of V_L at two currents; energy stored at the steady current",
+   "anchor": "jee-hostserver001-1lgsxsb8o",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgsxsb8o",
+    "medium": "pyq-jm-2026-04-06-s1-q43"
+   }
+  },
+  {
+   "id": "AC37",
+   "name": "LR decay after the source is removed",
+   "deciding_idea": "I = I0 e^{-t/tau}; just after switching, inductor current continues and the voltage on R equals the current x R",
+   "trap": "Using the growth formula; sign of V across L",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Induction and transient currents",
+   "subtopic": "Decay of current in an LR circuit",
+   "variants": [
+    "ratio of V_R to V_L at t = L/R",
+    "current after a given time"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "switch moved between points A, B, C"
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2014": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.396,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-z6vlUAAY4ivffbsW",
+    "jee-hostserver001-1krumw6ux"
+   ],
+   "bhokal_topic": "Induction and transient currents",
+   "bhokal_subtopic": "Decay of current in an LR circuit",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krumw6ux",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krumw6ux"
+   }
+  },
+  {
+   "id": "AC38",
+   "name": "RC charging and discharging: time constant and charge",
+   "deciding_idea": "q = CV(1 - e^{-t/RC}) charging, q = q0 e^{-t/RC} discharging; I = (q0/RC) e^{-t/RC}; time to a given voltage uses ln",
+   "trap": "tau = RC read as time to full charge; mixing log base",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Induction and transient currents",
+   "subtopic": "Charging and discharging of a capacitor through a resistor (RC circuit)",
+   "variants": [
+    "R for a neon bulb to light after 5 s",
+    "charge at t = 2 tau",
+    "current through R at t = 0",
+    "energy statements about the battery work and heat"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "RC circuit with switch"
+   },
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2011": 1,
+    "2013": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.418,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2QQCcZVecU4BTX9W",
+    "jee-hostserver001-77IfQmGHKpIKU2PC",
+    "pyq-jm-2021-03-18-s1-q26"
+   ],
+   "bhokal_topic": "Induction and transient currents",
+   "bhokal_subtopic": "Charging and discharging of a capacitor through a resistor (RC circuit)",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-03-18-s1-q26",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/pyq-jm-2021-03-18-s1-q26-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-03-18-s1-q26"
+   }
+  },
+  {
+   "id": "AC39",
+   "name": "RC differentiator/integrator: output wave for a square-wave input",
+   "deciding_idea": "Charge and discharge exponentials across C produce a curved wave shape that depends on tau compared with the period",
+   "trap": "Picking a perfect square output",
+   "level": "2-3",
+   "shape": "graph",
+   "topic": "Induction and transient currents",
+   "subtopic": "Charging and discharging of a capacitor through a resistor (RC circuit)",
+   "variants": [
+    "output wave across R or C for a square-wave input"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "input and output wave patterns in options"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-16-s1-q08"
+   ],
+   "bhokal_topic": "Induction and transient currents",
+   "bhokal_subtopic": "Charging and discharging of a capacitor through a resistor (RC circuit)",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-03-16-s1-q08",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/pyq-jm-2021-03-16-s1-q08-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-03-16-s1-q08"
+   }
+  },
+  {
+   "id": "AC40",
+   "name": "Switching moments: current at t = 0 and t = infinity",
+   "deciding_idea": "At t = 0 an inductor is an open circuit (current stays as it was) and a capacitor a short; at t = infinity the inductor is a short and the capacitor an open circuit; reduce the network",
+   "trap": "Applying the steady-state rules at t = 0",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Induction and transient currents",
+   "subtopic": "Initial and final behaviour of circuits with inductors and capacitors on switching",
+   "variants": [
+    "i at t = 0 and infinity for a given network",
+    "key closed: current through battery",
+    "potential drop right after the switch is thrown to the other terminal"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the circuit with switch and resistors"
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2010": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.684,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-99RX6CCpD5rzXB9z",
+    "jee-hostserver001-nH2aE2MWNH3oD5egKk1klrymbpp",
+    "pyq-jm-2021-07-27-s1-phy-02"
+   ],
+   "bhokal_topic": "Induction and transient currents",
+   "bhokal_subtopic": "Initial and final behaviour of circuits with inductors and capacitors on switching",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-nH2aE2MWNH3oD5egKk1klrymbpp",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/jee-hostserver001-nH2aE2MWNH3oD5egKk1klrymbpp-stem.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-nH2aE2MWNH3oD5egKk1klrymbpp"
+   }
+  },
+  {
+   "id": "AC41",
+   "name": "RMS or mean of a non-sinusoidal waveform by integrating over its period",
+   "deciding_idea": "I_rms = sqrt((1/T) x integral of i^2 dt) over the stated interval (mean = (1/T) x integral of i dt); for a piecewise wave add i^2 x duration of each piece; peak/sqrt2 holds only for a full sinusoid.",
+   "trap": "Using peak/sqrt2 for a ramp or square wave; averaging i instead of i^2; forgetting the zero half of a half-wave rectified wave.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "AC voltage, current and rms values",
+   "subtopic": "RMS value of mixed and non-sinusoidal waveforms",
+   "variants": [
+    "ramp i = i0 t/T from 0 to T: i0/sqrt3",
+    "square or piecewise-constant wave read from a graph",
+    "half-wave rectified sine: rms I0/2, mean I0/pi",
+    "mean of a sine over half a cycle 2I0/pi (zero over a full cycle)",
+    "triangular wave: i0/sqrt3"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "current-time graph of the waveform (ramp, square, triangular, rectified)"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (Q145, ramp); graph-based rms of square/triangular waves in older papers (year unsure)",
+   "question_ids": [
+    "pyq-jm-2026-01-28-s1-q26"
+   ],
+   "bhokal_topic": "AC voltage, current and rms values",
+   "bhokal_subtopic": "RMS value of mixed and non-sinusoidal waveforms",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s1-q26",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/alternating-current/anchor_imgs/pyq-jm-2026-01-28-s1-q26.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-28-s1-q26"
+   }
+  },
+  {
+   "id": "AC42",
+   "name": "Energy losses in a real transformer and power transmission at high voltage",
+   "deciding_idea": "Each loss has its own cause and cure: copper (I^2 R) loss - thick wires; eddy currents - laminated core; hysteresis - soft-iron core; flux leakage - windings on one another; sending power at high V makes I small, so line loss I^2 R falls as 1/V^2.",
+   "trap": "Saying lamination cuts hysteresis loss; thinking a step-up transformer increases power; taking line loss as growing with V.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Transformers, generators and AC devices",
+   "subtopic": "Efficiency and energy losses of a real transformer",
+   "variants": [
+    "match each loss to its cure (laminated core = eddy currents)",
+    "line-loss ratio when the transmission voltage is raised n times",
+    "why step up for transmission and step down for use"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (NTA 2024+ 'transformer'; NCERT 7.9 lists the losses); asked as statements in older papers (year unsure)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 131,
+  "real_mix": {
+   "easy": 59,
+   "medium": 37,
+   "hard": 5
+  },
+  "real_pic_share": 48,
+  "anchor_mix": {
+   "easy": 55,
+   "medium": 37,
+   "hard": 8
+  },
+  "n_anchors": 38,
+  "types_in_scope": 39,
+  "types_test_count_2": 10,
+  "questions_if_all_asked": 49,
+  "types_picture_yes": 13,
+  "types_picture_depends": 10
+ }
+}

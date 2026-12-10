@@ -1,0 +1,647 @@
+{
+"Q001": {
+"id": "jee-hostserver001-DaO8lQ0ROBSNJEVc",
+"year": "2003",
+"skill": "Second law statements and reversibility"
+},
+"Q002": {
+"id": "jee-hostserver001-VbcbsEYA92IvPgf7",
+"year": "2003",
+"skill": "State variables, state functions and path functions"
+},
+"Q003": {
+"id": "jee-hostserver001-Jmxp9s6IgC7sI2V0",
+"year": "2004",
+"skill": "State variables, state functions and path functions"
+},
+"Q004": {
+"id": "jee-hostserver001-H1YqT9KTqfN91dLZ",
+"year": "2005",
+"skill": "Heat engine: work, heat and efficiency"
+},
+"Q005": {
+"id": "jee-hostserver001-seRcS8mEhAdmW7ja",
+"year": "2005",
+"skill": "Different paths between the same two states"
+},
+"Q006": {
+"id": "jee-hostserver001-cQ7bgxuWcaSB1sYG",
+"year": "2006",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q007": {
+"id": "jee-hostserver001-YWGOIEt58Pw4FQSH",
+"year": "2009",
+"skill": "Isothermal process of an ideal gas"
+},
+"Q008": {
+"id": "jee-hostserver001-3YZYD3TTq3QaD6mB",
+"year": "2011",
+"skill": "Internal energy of an ideal gas and degrees of freedom"
+},
+"Q009": {
+"id": "jee-hostserver001-fcs8i3JM6xyXAx18",
+"year": "2011",
+"skill": "First law for liquids and phase change"
+},
+"Q010": {
+"id": "jee-hostserver001-qZb3efdEollnE0p1",
+"year": "2014",
+"skill": "Internal energy of an ideal gas and degrees of freedom"
+},
+"Q011": {
+"id": "jee-hostserver001-37LVjsorAZZAURzCyuJRO",
+"year": "2016",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q012": {
+"id": "jee-hostserver001-73fG3Emr0PyubcHvpDd5u",
+"year": "2016",
+"skill": "First law for liquids and phase change"
+},
+"Q013": {
+"id": "jee-hostserver001-9fYG3EF9zUCYN3zW",
+"year": "2016",
+"skill": "Polytropic process PV^n = constant"
+},
+"Q014": {
+"id": "jee-hostserver001-eHuZq3Bejv3eD1dq",
+"year": "2018",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q015": {
+"id": "jee-hostserver001-SiUiqscAgq9DjtfucRX02",
+"year": "2019",
+"skill": "Isobaric and isochoric processes"
+},
+"Q016": {
+"id": "jee-hostserver001-TlvR0hlvkD43IJNRYfvW6",
+"year": "2019",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q017": {
+"id": "jee-hostserver001-XxHabjszhMGgkvqJRC3rsa0w2w9jx3nw01t",
+"year": "2019",
+"skill": "Different paths between the same two states"
+},
+"Q018": {
+"id": "jee-hostserver001-aAVEJjHVxfZv6fLGg53rsa0w2w9jx7f8ml3",
+"year": "2019",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q019": {
+"id": "jee-hostserver001-db2z1YbN0RodtG5y4i18hoxe66ijvztlnmy",
+"year": "2019",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q020": {
+"id": "pyq-jm-2019-01-09-s1-phy-24",
+"year": "2019",
+"skill": "Different paths between the same two states"
+},
+"Q021": {
+"id": "pyq-jm-2019-01-09-s2-phy-01",
+"year": "2019",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q022": {
+"id": "jee-hostserver001-23BdQWEDHcd9ZwMZljjgy2xukfg6tbnz",
+"year": "2020",
+"skill": "Internal energy of an ideal gas and degrees of freedom"
+},
+"Q023": {
+"id": "jee-hostserver001-6z2uwDk0IqiA27WtDHjgy2xukf169bn6",
+"year": "2020",
+"skill": "Free expansion and insulated containers"
+},
+"Q024": {
+"id": "jee-hostserver001-JFRS6Oi3mT4XfdvGVi7k9k2k5ldlbd5",
+"year": "2020",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q025": {
+"id": "jee-hostserver001-JPEYJc3DN0sgCEnH4djgy2xukev3hx9u",
+"year": "2020",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q026": {
+"id": "jee-hostserver001-vbAyya031H3KKQdbIm7k9k2k5dtnp2f",
+"year": "2020",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q027": {
+"id": "jee-hostserver001-xO2KAckBRKc7N6yJvsjgy2xukfl3wcwy",
+"year": "2020",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q028": {
+"id": "jee-hostserver001-yw27ZfrN1jXuiyVJNNjgy2xukfahogtq",
+"year": "2020",
+"skill": "Heat, work and the first law of thermodynamics"
+},
+"Q029": {
+"id": "pyq-jm-2020-09-02-s2-q08",
+"year": "2020",
+"skill": "Heat engine: work, heat and efficiency"
+},
+"Q030": {
+"id": "pyq-jm-2020-09-03-s2-phy-21",
+"year": "2020",
+"skill": "Refrigerator and heat pump: coefficient of performance"
+},
+"Q031": {
+"id": "jee-hostserver001-1kryvqhj8",
+"year": "2021",
+"skill": "Cyclic process on a P-V diagram: net work and net heat"
+},
+"Q032": {
+"id": "jee-hostserver001-1ktabqj29",
+"year": "2021",
+"skill": "Heat, work and the first law of thermodynamics"
+},
+"Q033": {
+"id": "jee-hostserver001-1ktms90wo",
+"year": "2021",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q034": {
+"id": "jee-hostserver001-3L4Q827tOxhWqGHdNu1kmhod4hp",
+"year": "2021",
+"skill": "State variables, state functions and path functions"
+},
+"Q035": {
+"id": "jee-hostserver001-807Tx8PLagOu2pPq951kluljren",
+"year": "2021",
+"skill": "Internal energy of an ideal gas and degrees of freedom"
+},
+"Q036": {
+"id": "jee-hostserver001-ENeG2yFWa6drdsi2WH1kmlwacmy",
+"year": "2021",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q037": {
+"id": "jee-hostserver001-LvGVRLRmXskV7IQLhp1kmkr66f2",
+"year": "2021",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q038": {
+"id": "jee-hostserver001-R0fjEpIjLlBYS4EGun1klunkp9k",
+"year": "2021",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q039": {
+"id": "jee-hostserver001-St00Xw55JXUjgYKxKw1klrz73r5",
+"year": "2021",
+"skill": "Polytropic process PV^n = constant"
+},
+"Q040": {
+"id": "jee-hostserver001-pTZsZT5pD2FitHc8y91klt2t99p",
+"year": "2021",
+"skill": "Polytropic process PV^n = constant"
+},
+"Q041": {
+"id": "pyq-jm-2021-02-24-s1-q09",
+"year": "2021",
+"skill": "Cyclic process on a P-V diagram: net work and net heat"
+},
+"Q042": {
+"id": "pyq-jm-2021-02-24-s2-q05",
+"year": "2021",
+"skill": "Cyclic process on a P-V diagram: net work and net heat"
+},
+"Q043": {
+"id": "pyq-jm-2021-02-25-s1-phy-A04",
+"year": "2021",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q044": {
+"id": "pyq-jm-2021-02-25-s2-q25",
+"year": "2021",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q045": {
+"id": "pyq-jm-2021-03-17-s1-q03",
+"year": "2021",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q046": {
+"id": "pyq-jm-2021-03-17-s2-q19",
+"year": "2021",
+"skill": "Isothermal versus adiabatic: comparing the two"
+},
+"Q047": {
+"id": "pyq-jm-2021-07-20-s1-phy-30",
+"year": "2021",
+"skill": "Cyclic process on a P-V diagram: net work and net heat"
+},
+"Q048": {
+"id": "pyq-jm-2021-07-25-s2-q09",
+"year": "2021",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q049": {
+"id": "pyq-jm-2021-07-27-s2-phy-14",
+"year": "2021",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q050": {
+"id": "pyq-jm-2021-08-27-s2-q26",
+"year": "2021",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q051": {
+"id": "jee-hostserver001-1l54uy534",
+"year": "2022",
+"skill": "Work done by a gas: area under the P-V curve"
+},
+"Q052": {
+"id": "jee-hostserver001-1l5693oxw",
+"year": "2022",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q053": {
+"id": "jee-hostserver001-1l56w4ypt",
+"year": "2022",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q054": {
+"id": "jee-hostserver001-1l5w2lv8a",
+"year": "2022",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q055": {
+"id": "jee-hostserver001-1l6dy5qp6",
+"year": "2022",
+"skill": "Isothermal versus adiabatic: comparing the two"
+},
+"Q056": {
+"id": "jee-hostserver001-1l6gmsotu",
+"year": "2022",
+"skill": "Internal energy of an ideal gas and degrees of freedom"
+},
+"Q057": {
+"id": "jee-hostserver001-1l6gmtw8s",
+"year": "2022",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q058": {
+"id": "jee-hostserver001-1l6jhlhju",
+"year": "2022",
+"skill": "Molecular speeds and kinetic energy of a gas"
+},
+"Q059": {
+"id": "jee-hostserver001-1l6ntrlhg",
+"year": "2022",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q060": {
+"id": "jee-hostserver001-1l6p60sh7",
+"year": "2022",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q061": {
+"id": "pyq-jm-2022-06-24-s1-phy-17",
+"year": "2022",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q062": {
+"id": "pyq-jm-2022-06-24-s2-phy-05",
+"year": "2022",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q063": {
+"id": "pyq-jm-2022-06-26-s1-phy-07",
+"year": "2022",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q064": {
+"id": "pyq-jm-2022-06-26-s2-phy-25",
+"year": "2022",
+"skill": "Carnot cycle: four stages and its properties"
+},
+"Q065": {
+"id": "pyq-jm-2022-06-27-s1-phy-21",
+"year": "2022",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q066": {
+"id": "pyq-jm-2022-06-28-s2-phy-08",
+"year": "2022",
+"skill": "Cyclic process on a P-V diagram: net work and net heat"
+},
+"Q067": {
+"id": "pyq-jm-2022-06-29-s1-phy-26",
+"year": "2022",
+"skill": "Carnot cycle: four stages and its properties"
+},
+"Q068": {
+"id": "pyq-jm-2022-07-25-s2-phy-15",
+"year": "2022",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q069": {
+"id": "pyq-jm-2022-07-28-s1-phy-07",
+"year": "2022",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q070": {
+"id": "jee-hostserver001-1ldofz995",
+"year": "2023",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q071": {
+"id": "jee-hostserver001-1ldr10ozk",
+"year": "2023",
+"skill": "Gas-law graphs: isotherms, isobars and isochores"
+},
+"Q072": {
+"id": "jee-hostserver001-1ldr1avjg",
+"year": "2023",
+"skill": "Isothermal process of an ideal gas"
+},
+"Q073": {
+"id": "jee-hostserver001-1ldso98ll",
+"year": "2023",
+"skill": "Heat, work and the first law of thermodynamics"
+},
+"Q074": {
+"id": "jee-hostserver001-1ldtxm3m5",
+"year": "2023",
+"skill": "Heat, work and the first law of thermodynamics"
+},
+"Q075": {
+"id": "jee-hostserver001-1ldydw41j",
+"year": "2023",
+"skill": "First law for liquids and phase change"
+},
+"Q076": {
+"id": "jee-hostserver001-1lgozkn8g",
+"year": "2023",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q077": {
+"id": "jee-hostserver001-1lgswlsgn",
+"year": "2023",
+"skill": "Isothermal process of an ideal gas"
+},
+"Q078": {
+"id": "jee-hostserver001-1lgvrk9lj",
+"year": "2023",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q079": {
+"id": "jee-hostserver001-1lgxx0jl0",
+"year": "2023",
+"skill": "Isothermal versus adiabatic: comparing the two"
+},
+"Q080": {
+"id": "jee-hostserver001-1lh011ing",
+"year": "2023",
+"skill": "Heat, work and the first law of thermodynamics"
+},
+"Q081": {
+"id": "jee-hostserver001-1lh24e1qg",
+"year": "2023",
+"skill": "Heat, work and the first law of thermodynamics"
+},
+"Q082": {
+"id": "jee-hostserver001-ldo65oa8",
+"year": "2023",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q083": {
+"id": "pyq-jm-2023-04-08-s2-q34",
+"year": "2023",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q084": {
+"id": "pyq-jm-2023-04-11-s1-q44",
+"year": "2023",
+"skill": "First law for liquids and phase change"
+},
+"Q085": {
+"id": "pyq-jm-2023-04-12-s1-q38",
+"year": "2023",
+"skill": "Carnot cycle: four stages and its properties"
+},
+"Q086": {
+"id": "jee-hostserver001-jaoe38c1lsc3f7nf",
+"year": "2024",
+"skill": "Isobaric and isochoric processes"
+},
+"Q087": {
+"id": "jee-hostserver001-lsamui7s",
+"year": "2024",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q088": {
+"id": "jee-hostserver001-lsbl72nk",
+"year": "2024",
+"skill": "Polytropic process PV^n = constant"
+},
+"Q089": {
+"id": "jee-hostserver001-luy9cm2x",
+"year": "2024",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q090": {
+"id": "jee-hostserver001-luyit8ee",
+"year": "2024",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q091": {
+"id": "jee-hostserver001-lv2ersc0",
+"year": "2024",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q092": {
+"id": "jee-hostserver001-lv3vec1d",
+"year": "2024",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q093": {
+"id": "jee-hostserver001-lvb29efa",
+"year": "2024",
+"skill": "Heat, work and the first law of thermodynamics"
+},
+"Q094": {
+"id": "jee-hostserver001-lvc57cty",
+"year": "2024",
+"skill": "Molar specific heats Cp and Cv, Mayer's relation and \u03b3"
+},
+"Q095": {
+"id": "pyq-jm-2024-01-31-s1-phy-08",
+"year": "2024",
+"skill": "Gas-law graphs: isotherms, isobars and isochores"
+},
+"Q096": {
+"id": "pyq-jm-2024-04-04-s1-phy-18",
+"year": "2024",
+"skill": "Gas-law graphs: isotherms, isobars and isochores"
+},
+"Q097": {
+"id": "pyq-jm-2024-04-08-s1-phy-11",
+"year": "2024",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q098": {
+"id": "jee-hostserver001-m6qmywrj",
+"year": "2025",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q099": {
+"id": "jee-hostserver001-m6ulv987",
+"year": "2025",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q100": {
+"id": "jee-hostserver001-m6ulvdpp",
+"year": "2025",
+"skill": "Isobaric and isochoric processes"
+},
+"Q101": {
+"id": "jee-hostserver001-m6v426sm",
+"year": "2025",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q102": {
+"id": "jee-hostserver001-m6w9ob5c",
+"year": "2025",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q103": {
+"id": "jee-hostserver001-m9dn10o7",
+"year": "2025",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q104": {
+"id": "jee-hostserver001-m9dunq50",
+"year": "2025",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q105": {
+"id": "jee-hostserver001-m9e5j3yu",
+"year": "2025",
+"skill": "Internal energy of an ideal gas and degrees of freedom"
+},
+"Q106": {
+"id": "jee-hostserver001-m9fnur4a",
+"year": "2025",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q107": {
+"id": "jee-hostserver001-m9fnurdj",
+"year": "2025",
+"skill": "First law for liquids and phase change"
+},
+"Q108": {
+"id": "jee-hostserver001-m9gxgbe1",
+"year": "2025",
+"skill": "Cyclic process on a P-V diagram: net work and net heat"
+},
+"Q109": {
+"id": "jee2025-jee_main_2025_2301_s1_q47",
+"year": "2025",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q110": {
+"id": "jee2025-jee_main_2025_2401_s1_q49",
+"year": "2025",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q111": {
+"id": "jee2025-jee_main_2025_2401_s2_q31",
+"year": "2025",
+"skill": "Cyclic process on a P-V diagram: net work and net heat"
+},
+"Q112": {
+"id": "jee2025-jee_main_2025_2801_s1_q31",
+"year": "2025",
+"skill": "Carnot engine efficiency: source and sink temperatures"
+},
+"Q113": {
+"id": "jee2025-jee_main_2025_2901_s2_q33",
+"year": "2025",
+"skill": "Isothermal versus adiabatic: comparing the two"
+},
+"Q114": {
+"id": "jee2025-jee_main_2025_2901_s2_q38",
+"year": "2025",
+"skill": "Isothermal process of an ideal gas"
+},
+"Q115": {
+"id": "pyq-jm-2025-04-07-s1-phy-23",
+"year": "2025",
+"skill": "Cyclic process on a P-V diagram: net work and net heat"
+},
+"Q116": {
+"id": "pyq-jm-2026-01-21-s1-q50",
+"year": "2026",
+"skill": "Molar specific heats Cp and Cv, Mayer's relation and \u03b3"
+},
+"Q117": {
+"id": "pyq-jm-2026-01-21-s2-q47",
+"year": "2026",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q118": {
+"id": "pyq-jm-2026-01-22-s1-q31",
+"year": "2026",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q119": {
+"id": "pyq-jm-2026-01-23-s2-q34",
+"year": "2026",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q120": {
+"id": "pyq-jm-2026-01-23-s2-q38",
+"year": "2026",
+"skill": "Isothermal versus adiabatic: comparing the two"
+},
+"Q121": {
+"id": "pyq-jm-2026-01-24-s2-q34",
+"year": "2026",
+"skill": "Isobaric and isochoric processes"
+},
+"Q122": {
+"id": "pyq-jm-2026-01-28-s1-q41",
+"year": "2026",
+"skill": "Cyclic process on a P-V diagram: net work and net heat"
+},
+"Q123": {
+"id": "pyq-jm-2026-01-28-s2-q50",
+"year": "2026",
+"skill": "Cyclic process on a P-V diagram: net work and net heat"
+},
+"Q124": {
+"id": "pyq-jm-2026-04-02-s1-q33",
+"year": "2026",
+"skill": "How heat is shared between \u0394U and work at constant pressure"
+},
+"Q125": {
+"id": "pyq-jm-2026-04-02-s1-q47",
+"year": "2026",
+"skill": "Adiabatic process of an ideal gas"
+},
+"Q126": {
+"id": "pyq-jm-2026-04-02-s2-q48",
+"year": "2026",
+"skill": "Molar specific heats Cp and Cv, Mayer's relation and \u03b3"
+},
+"Q127": {
+"id": "pyq-jm-2026-04-05-s1-q32",
+"year": "2026",
+"skill": "Molar specific heats Cp and Cv, Mayer's relation and \u03b3"
+},
+"Q128": {
+"id": "pyq-jm-2026-04-05-s1-q33",
+"year": "2026",
+"skill": "State variables, state functions and path functions"
+},
+"Q129": {
+"id": "pyq-jm-2026-04-08-s2-phy-36",
+"year": "2026",
+"skill": "Adiabatic process of an ideal gas"
+}
+}

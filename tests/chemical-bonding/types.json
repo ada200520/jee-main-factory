@@ -1,0 +1,803 @@
+{
+ "chapter": "Chemical Bonding and Molecular Structure",
+ "source": "Bhokal JEE Main Chemistry: Chemical Bonding and Molecular Structure",
+ "types": [
+  {
+   "id": "VS04",
+   "name": "Lone pairs when the ligands are oxygen (=O) atoms",
+   "deciding_idea": "a doubly bonded O uses 2 electrons of the centre but is one electron domain: XeO3 AB3E, XeO2F2 AB4E, XeOF4 AB5E, ClO3^- AB3E",
+   "trap": "counting O like F (one electron) or as two domains",
+   "n_all": 19,
+   "n_2019_26": 18,
+   "years": {
+    "2011": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 3,
+    "2022": 4,
+    "2023": 5,
+    "2024": 1,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 9.828,
+   "asked_2019_26": true
+  },
+  {
+   "id": "MO01",
+   "name": "MO bond order from electron count (and existence)",
+   "deciding_idea": "BO = (N_b - N_a)/2 with the MO filling order; BO = 0 means the molecule does not exist (He2, Be2, Ne2)",
+   "trap": "using 2p electrons only, or Nb and Na swapped",
+   "n_all": 23,
+   "n_2019_26": 17,
+   "years": {
+    "2008": 2,
+    "2013": 2,
+    "2018": 2,
+    "2019": 5,
+    "2021": 5,
+    "2022": 2,
+    "2023": 1,
+    "2024": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 8.28,
+   "asked_2019_26": true
+  },
+  {
+   "id": "PO01",
+   "name": "Zero or non-zero dipole moment from symmetry",
+   "deciding_idea": "bond dipoles cancel in symmetric shapes (linear AB2, trigonal planar AB3, tetrahedral AB4, square planar, octahedral); any lone pair shape or mixed ligands is polar",
+   "trap": "calling CO2 or BF3 polar, or CHCl3 non-polar",
+   "n_all": 11,
+   "n_2019_26": 9,
+   "years": {
+    "2003": 1,
+    "2014": 1,
+    "2020": 1,
+    "2022": 1,
+    "2024": 5,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 5.946,
+   "asked_2019_26": true
+  },
+  {
+   "id": "MO03",
+   "name": "Magnetism of O2-type species (pi* electrons)",
+   "deciding_idea": "for O2, F2 and their ions count electrons in the two pi*2p orbitals (Hund): O2 2, O2+ and O2- 1, O2^2- 0 unpaired; includes oxide / peroxide / superoxide magnetism (old MO09 merged here, audit 28 Nov)",
+   "trap": "pairing the two pi* electrons of O2",
+   "n_all": 13,
+   "n_2019_26": 10,
+   "years": {
+    "2005": 1,
+    "2007": 1,
+    "2017": 1,
+    "2019": 1,
+    "2021": 2,
+    "2022": 2,
+    "2023": 2,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 5.506,
+   "asked_2019_26": true
+  },
+  {
+   "id": "PO02",
+   "name": "Dipole moment exception: NH3 vs NF3 (lone-pair moment)",
+   "deciding_idea": "in NH3 the lone-pair moment adds to the bond moments (4.90e-30 C m), in NF3 it opposes them (0.80e-30 C m), although F is more electronegative",
+   "trap": "using electronegativity alone: NF3 > NH3",
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2024": 2,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 4.78,
+   "asked_2019_26": true
+  },
+  {
+   "id": "KL02",
+   "name": "Lewis structure: count bonds, lone pairs or non-bonded electrons on all atoms",
+   "deciding_idea": "draw the full Lewis structure (octets on every atom, charge in the total) and count what is asked",
+   "trap": "counting only the central atom, or forgetting the ion charge",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2020": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.664,
+   "asked_2019_26": true
+  },
+  {
+   "id": "VS08",
+   "name": "Axial vs equatorial bonds in a trigonal bipyramid",
+   "deciding_idea": "axial bonds feel three 90 degree bond-pair repulsions, equatorial only two: axial P-Cl bonds in PCl5 are longer; SF4 and ClF3 have unequal bonds",
+   "trap": "thinking all five P-Cl bonds are equal",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.267,
+   "asked_2019_26": true
+  },
+  {
+   "id": "VS02",
+   "name": "Steric number 5: lone pairs go equatorial (see-saw, T-shape, linear)",
+   "deciding_idea": "in a trigonal bipyramid lone pairs take equatorial positions: AB4E see-saw, AB3E2 T-shaped, AB2E3 linear",
+   "trap": "putting a lone pair axial and calling SF4 pyramidal or ClF3 trigonal planar",
+   "n_all": 9,
+   "n_2019_26": 9,
+   "years": {
+    "2020": 1,
+    "2021": 3,
+    "2022": 2,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 4.216,
+   "asked_2019_26": true
+  },
+  {
+   "id": "HY01",
+   "name": "Hybridisation from steric number 2-4 (sp, sp2, sp3)",
+   "deciding_idea": "hybrid orbitals = sigma bonds + lone pairs on the atom: 2 sp, 3 sp2, 4 sp3 (pi bonds do not count)",
+   "trap": "counting pi bonds, or using the number of atoms only",
+   "n_all": 10,
+   "n_2019_26": 6,
+   "years": {
+    "2002": 1,
+    "2004": 1,
+    "2011": 1,
+    "2018": 1,
+    "2021": 1,
+    "2024": 4,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 4.103,
+   "asked_2019_26": true
+  },
+  {
+   "id": "VS03",
+   "name": "Steric number 6: square pyramidal and square planar",
+   "deciding_idea": "octahedral arrangement: AB5E square pyramidal, AB4E2 square planar (lone pairs trans)",
+   "trap": "calling XeF4 tetrahedral or BrF5 trigonal bipyramidal",
+   "n_all": 7,
+   "n_2019_26": 4,
+   "years": {
+    "2006": 1,
+    "2016": 1,
+    "2018": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.689,
+   "asked_2019_26": true
+  },
+  {
+   "id": "MO02",
+   "name": "Heteronuclear diatomic handled by the homonuclear MO order (CO, NO+, CN-); the question must state this assumption (not in NCERT)",
+   "deciding_idea": "a heteronuclear diatomic has the bond order of the homonuclear species with the same total electrons (CO, CN-, NO+ like N2: 3; NO like O2+: 2.5)",
+   "trap": "using the electron count of one atom only",
+   "n_all": 10,
+   "n_2019_26": 8,
+   "years": {
+    "2002": 1,
+    "2009": 1,
+    "2020": 2,
+    "2021": 1,
+    "2022": 1,
+    "2023": 3,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 3.465,
+   "asked_2019_26": true
+  },
+  {
+   "id": "VS07",
+   "name": "Isoelectronic species are isostructural",
+   "deciding_idea": "same number of atoms + same total valence electrons = same Lewis structure and shape (CH4, NH4+, BH4-; CO, CN-; CO3^2-, NO3^-)",
+   "trap": "judging by the central atom or the charge",
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2005": 1,
+    "2021": 1,
+    "2022": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.247,
+   "asked_2019_26": true
+  },
+  {
+   "id": "MO06",
+   "name": "LCAO conditions and number of MOs",
+   "deciding_idea": "combining AOs need similar energy, the same symmetry about the axis and good overlap; n AOs give n MOs, half antibonding (2s, 2p of two atoms: 8 MOs, 4 antibonding)",
+   "trap": "thinking 2p_x mixes with 2p_z, or counting 4 MOs",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2024": 3,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.92,
+   "asked_2019_26": true
+  },
+  {
+   "id": "KL08",
+   "name": "Resonance: equal, intermediate bond lengths and fractional bond order",
+   "deciding_idea": "the real structure is a hybrid: equivalent bonds are equal and between single and double (O3, CO3^2-: bond order 4/3)",
+   "trap": "thinking resonance forms interconvert or bonds alternate",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.578,
+   "asked_2019_26": true
+  },
+  {
+   "id": "MO07",
+   "name": "MO wave functions and electron density",
+   "deciding_idea": "sigma = psi_A + psi_B (density between nuclei), sigma* = psi_A - psi_B (node between nuclei); pi has density above and below the axis, pi* has an extra node",
+   "trap": "thinking a pi bonding MO has density on the axis",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.53,
+   "asked_2019_26": true
+  },
+  {
+   "id": "VS01",
+   "name": "VSEPR shape with steric number 3-4 (lone pairs change the shape name)",
+   "deciding_idea": "electron pairs (bond pairs + lone pairs) fix the geometry; the shape names only atom positions: AB3E pyramidal, AB2E2 bent, AB2E bent",
+   "trap": "naming the electron geometry instead of the shape",
+   "n_all": 8,
+   "n_2019_26": 4,
+   "years": {
+    "2003": 1,
+    "2004": 1,
+    "2017": 1,
+    "2018": 1,
+    "2022": 1,
+    "2023": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.389,
+   "asked_2019_26": true
+  },
+  {
+   "id": "HY02",
+   "name": "Hybridisation with d orbitals (sp3d, sp3d2, sp3d3)",
+   "deciding_idea": "steric number 5 = sp3d (dz2), 6 = sp3d2 (dz2 and dx2-y2), 7 = sp3d3",
+   "trap": "ignoring lone pairs (SF4 as sp3) or using the wrong d orbitals",
+   "n_all": 7,
+   "n_2019_26": 4,
+   "years": {
+    "2002": 1,
+    "2004": 1,
+    "2017": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.343,
+   "asked_2019_26": true
+  },
+  {
+   "id": "VS06",
+   "name": "Seven electron domains",
+   "deciding_idea": "steric number 7: IF7 pentagonal bipyramidal, XeF5^- pentagonal planar, XeF6 distorted octahedral (NCERT)",
+   "trap": "calling XeF6 a regular octahedron",
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2011": 1,
+    "2022": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.335,
+   "asked_2019_26": true
+  },
+  {
+   "id": "KL05",
+   "name": "Octet exception: odd-electron molecules",
+   "deciding_idea": "an odd total of valence electrons (NO, NO2, ClO2) leaves one atom without an octet",
+   "trap": "treating NO2 or ClO2 as octet molecules",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 2,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.331,
+   "asked_2019_26": true
+  },
+  {
+   "id": "VB01",
+   "name": "Counting sigma and pi bonds",
+   "deciding_idea": "every single bond 1 sigma; double 1 sigma + 1 pi; triple 1 sigma + 2 pi; count C-H bonds too",
+   "trap": "forgetting C-H sigma bonds or counting a double bond as 2 sigma",
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2011": 1,
+    "2024": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.315,
+   "asked_2019_26": true
+  },
+  {
+   "id": "VS05",
+   "name": "Charged species: the charge changes the electron count",
+   "deciding_idea": "add the anion charge / subtract the cation charge before counting lone pairs: I3^- linear but I3^+ bent, ICl4^- square planar, IF4^+ see-saw",
+   "trap": "ignoring the charge",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 2,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.167,
+   "asked_2019_26": true
+  },
+  {
+   "id": "MO04",
+   "name": "Magnetism exception: B2 and C2 (N2-type ordering)",
+   "deciding_idea": "up to 14 electrons pi2p lies below sigma2p_z: B2 has two unpaired pi electrons (paramagnetic), C2 is diamagnetic",
+   "trap": "using the O2 ordering, which makes B2 diamagnetic and C2 paramagnetic",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2022": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.899,
+   "asked_2019_26": true
+  },
+  {
+   "id": "HB01",
+   "name": "Hydrogen bonding raises boiling point (H on F, O, N)",
+   "deciding_idea": "H-bonding needs H on F, O or N; it makes HF, H2O, NH3 boil far higher than the next hydrides (HCl, H2S, PH3)",
+   "trap": "putting H2S above H2O or using molar mass",
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2007": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.782,
+   "asked_2019_26": true
+  },
+  {
+   "id": "BP04",
+   "name": "Halogen bond enthalpy exception: F2 weaker than Cl2 and Br2",
+   "deciding_idea": "small F atoms: lone pair - lone pair repulsion weakens F-F; order Cl2 > Br2 > F2 > I2 (NCERT)",
+   "trap": "applying the size rule and putting F2 first",
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2005": 1,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.771,
+   "asked_2019_26": true
+  },
+  {
+   "id": "VS10",
+   "name": "Bond angle: lone-pair rule",
+   "deciding_idea": "same steric number: each extra lone pair squeezes the angle (lp-lp > lp-bp > bp-bp): CH4 109.5 > NH3 107 > H2O 104.5",
+   "trap": "thinking lone pairs widen angles",
+   "n_all": 6,
+   "n_2019_26": 3,
+   "years": {
+    "2003": 1,
+    "2006": 1,
+    "2016": 1,
+    "2020": 1,
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.715,
+   "asked_2019_26": true
+  },
+  {
+   "id": "HY03",
+   "name": "Change of hybridisation in a reaction",
+   "deciding_idea": "adding a new sigma bond to an electron-deficient centre changes its hybridisation (BF3 sp2 -> BF4- sp3); a lone pair turning into a bond pair (NH3 -> NH4+) does not",
+   "trap": "thinking protonation changes hybridisation",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.512,
+   "asked_2019_26": true
+  },
+  {
+   "id": "VS13",
+   "name": "Bond angle across different electron geometries",
+   "deciding_idea": "compare the base angle of the electron geometry first (180 > 120 > 109.5 > 90): SO2 (about 119) > H2O; BF3 120 > PF3 > ClF3",
+   "trap": "ranking only by lone-pair count across different steric numbers",
+   "n_all": 4,
+   "n_2019_26": 2,
+   "years": {
+    "2004": 1,
+    "2018": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.327,
+   "asked_2019_26": true
+  },
+  {
+   "id": "KL04",
+   "name": "Formal charge",
+   "deciding_idea": "FC = V - L - S/2 (valence e - lone-pair e - half the shared e)",
+   "trap": "counting all shared electrons instead of half",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true
+  },
+  {
+   "id": "VS11",
+   "name": "Bond angle: end-atom electronegativity",
+   "deciding_idea": "same centre and lone pairs: more electronegative end atoms pull bond pairs away from the centre, less repulsion, smaller angle: NH3 107 > NF3 102, H2O > F2O",
+   "trap": "thinking bigger end atoms or more electronegative ones widen the angle",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true
+  },
+  {
+   "id": "IM01",
+   "name": "Dispersion forces grow with molecular size (kept as a NCERT Class 12 data trend; ranking of force types stays OUT_SOM)",
+   "deciding_idea": "among similar non-H-bonded molecules London forces grow with size: HCl < HBr < HI in boiling point (HF above all by H-bonding)",
+   "trap": "putting HF lowest",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true
+  },
+  {
+   "id": "CC01",
+   "name": "Fajans' rules: covalent character of an ionic bond",
+   "deciding_idea": "smaller, more highly charged cation polarises more; larger anion is more polarisable: CaI2 more covalent than CaF2, BeCl2 most covalent of the alkaline-earth chlorides",
+   "trap": "thinking a larger anion gives more ionic character",
+   "n_all": 6,
+   "n_2019_26": 3,
+   "years": {
+    "2006": 1,
+    "2007": 1,
+    "2011": 1,
+    "2019": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.192,
+   "asked_2019_26": true
+  },
+  {
+   "id": "PO03",
+   "name": "Net dipole moment as a vector sum of bond moments",
+   "deciding_idea": "resultant of bond moments at angle theta: mu = sqrt(mu1^2 + mu2^2 + 2 mu1 mu2 cos theta); also mu = q x d",
+   "trap": "adding bond moments as numbers",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.152,
+   "asked_2019_26": true
+  },
+  {
+   "id": "KL06",
+   "name": "Octet exception: incomplete octet (electron-deficient centre)",
+   "deciding_idea": "Be, B, Al compounds (BeCl2, BF3, AlCl3) have fewer than 8 electrons on the centre",
+   "trap": "calling SiF4 or CCl4 an exception",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.05,
+   "asked_2019_26": true
+  },
+  {
+   "id": "KL01",
+   "name": "Kossel: valence electrons from group / lowest oxidation state",
+   "deciding_idea": "valence electrons = 8 - |lowest (most negative) oxidation number| for p-block elements",
+   "trap": "taking the oxidation number itself as the valence electron count",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true
+  },
+  {
+   "id": "HB02",
+   "name": "Intramolecular vs intermolecular H-bond",
+   "deciding_idea": "an intramolecular H-bond (o-nitrophenol) stops association: lower boiling point, more volatile than the para isomer",
+   "trap": "thinking the ortho isomer is more associated",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true
+  },
+  {
+   "id": "MO08",
+   "name": "Spin-only magnetic moment of a diatomic species",
+   "deciding_idea": "mu = sqrt(n(n+2)) BM with n = unpaired electrons from the MO configuration (1.73 BM = 1 unpaired)",
+   "trap": "using n instead of sqrt(n(n+2))",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.59,
+   "asked_2019_26": true
+  },
+  {
+   "id": "HB04",
+   "name": "Extent of H-bonding in solid, liquid, gas",
+   "deciding_idea": "H-bonding is maximum in the solid, less in the liquid, minimum in the gas (NCERT)",
+   "trap": "thinking the liquid has more H-bonds than ice",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true
+  },
+  {
+   "id": "VB02",
+   "name": "Orbital overlap: positive, negative, zero; sigma vs pi",
+   "deciding_idea": "in-phase overlap bonds, out-of-phase (negative) overlap does not, zero overlap = wrong symmetry/orientation; sigma by end-on overlap, stronger than pi (sideways)",
+   "trap": "calling zero overlap an out-of-phase overlap",
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2006": 1,
+    "2008": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.439,
+   "asked_2019_26": true
+  },
+  {
+   "id": "KL07",
+   "name": "Octet exception: expanded octet only from period 3 onwards",
+   "deciding_idea": "an expanded octet needs vacant d orbitals: P, S, Cl, Xe can (PCl5, SF6), N, O, F cannot (no NCl5, no OF6)",
+   "trap": "thinking electronegativity or size alone forbids NCl5",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true
+  },
+  {
+   "id": "HB03",
+   "name": "Strength of hydrogen bonds by electronegativity",
+   "deciding_idea": "the more electronegative the atom holding H and accepting it, the stronger the H-bond: F-H...F > O-H...O > N-H...N",
+   "trap": "ordering by atom size",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true
+  },
+  {
+   "id": "IB01",
+   "name": "Ionic bond formation and lattice enthalpy",
+   "deciding_idea": "ionic bond favoured by low ionisation enthalpy of the metal, more negative electron gain enthalpy of the non-metal and a large lattice enthalpy that pays for both",
+   "trap": "thinking a positive electron gain step forbids ionic bonding",
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2005": 2,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.346,
+   "asked_2019_26": true
+  },
+  {
+   "id": "BP01",
+   "name": "Potential energy curve of bond formation (H2)",
+   "deciding_idea": "energy falls as atoms approach until attraction = repulsion; the minimum gives bond length (74 pm) and bond enthalpy (435.8 kJ/mol); closer = steep rise",
+   "trap": "putting the bond length at zero energy or at the steep part",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true
+  },
+  {
+   "id": "BP03",
+   "name": "Bond length and bond enthalpy down a group (normal rule)",
+   "deciding_idea": "larger atom = longer, weaker bond: C-F > C-Cl > C-Br > C-I in bond enthalpy",
+   "trap": "ordering by electronegativity in the wrong direction",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true
+  },
+  {
+   "id": "HY04",
+   "name": "Counting hybrid orbitals in a molecule",
+   "deciding_idea": "every hybridised atom contributes all its hybrid orbitals (used and lone-pair): benzene 6 C x 3 = 18 sp2",
+   "trap": "counting only the bonds formed",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true
+  },
+  {
+   "id": "BP02",
+   "name": "Bond order decides bond length and bond enthalpy",
+   "deciding_idea": "higher bond order = shorter and stronger bond (C-C > C=C > C triple bond in length)",
+   "trap": "thinking a higher bond order lengthens the bond",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false
+  },
+  {
+   "id": "VS12",
+   "name": "Bond angle: centre atom down a group",
+   "deciding_idea": "same shape: a larger, less electronegative centre holds bond pairs farther apart, smaller angle: NH3 107.8 > PH3 93.6 (NCERT), H2O > H2S",
+   "trap": "thinking the larger centre gives the larger angle",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false
+  }
+ ],
+ "out_of_test": [
+  {
+   "id": "OUT_PBLOCK",
+   "reason": "p-block chapter fact about one compound (solid PCl5 ionic, aqueous Al3+ octahedral, B2H6 adducts, N-oxide bond types, P-O-P counts, ClF5 state): goes in the p-block test",
+   "n_all": 7,
+   "n_2019_26": 6
+  },
+  {
+   "id": "OUT_SBLOCK",
+   "reason": "hydration / ionic mobility of alkaline-earth ions, and finding oxide / peroxide / superoxide from a formula: s-block chapter",
+   "n_all": 1,
+   "n_2019_26": 1
+  },
+  {
+   "id": "OUT_COORD",
+   "reason": "needs coordination chemistry (CuSO4.5H2O, d-ion paramagnetism): outside this test by the brief",
+   "n_all": 2,
+   "n_2019_26": 2
+  },
+  {
+   "id": "OUT_GOC",
+   "reason": "organic resonance, carbocation shape or packing (GOC): outside this test by the brief",
+   "n_all": 4,
+   "n_2019_26": 4
+  },
+  {
+   "id": "OUT_SOM",
+   "reason": "distance dependence and ranking of intermolecular forces: States of Matter, not in the NTA 2024+ syllabus (last asked 2021)",
+   "n_all": 4,
+   "n_2019_26": 4
+  },
+  {
+   "id": "OUT_NOTNCERT",
+   "reason": "not stated in NCERT Class 11 (back-bonding in BX3, H2O2 vs O2F2 bond lengths, ice coordination number 4, cellulose vs nylon drying, dipole-moment rankings that need values outside NCERT Table 4.5 such as HBr, H2S, CHCl3 vs NF3)",
+   "n_all": 5,
+   "n_2019_26": 4
+  }
+ ],
+ "unclassified": 0
+}

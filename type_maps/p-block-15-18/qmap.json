@@ -1,0 +1,487 @@
+{
+"Q001": {
+"id": "jee-hostserver001-9LasynDnRjTSq5LU",
+"year": "2003",
+"skill": "Hydrides of group 15: basicity, bond angle, boiling point and reducing power"
+},
+"Q002": {
+"id": "pyq-aieee-2005-05-08-chem-p499c1n083",
+"year": "2005",
+"skill": "Oxoacids of phosphorus: structure, basicity and reducing character"
+},
+"Q003": {
+"id": "jee-hostserver001-RlatqLtie51tfsoJ",
+"year": "2007",
+"skill": "Ammonia: preparation, drying and reactions"
+},
+"Q004": {
+"id": "pyq-aieee-2007-04-29-chem-p249c1n026",
+"year": "2007",
+"skill": "Oxidation states, inert pair effect and variable valency in p-block elements"
+},
+"Q005": {
+"id": "pyq-aieee-2009-04-26-chem-p507c1n016",
+"year": "2009",
+"skill": "Xenon fluorides: preparation, structure and reactions"
+},
+"Q006": {
+"id": "jee-hostserver001-jHp4xGIzjwmEpdkG",
+"year": "2011",
+"skill": "Group 15 trends and the anomalous behaviour of nitrogen"
+},
+"Q007": {
+"id": "jee-hostserver001-mkBnXGogUTYq8ycE",
+"year": "2011",
+"skill": "Allotropes of sulphur: rhombic, monoclinic and S8 ring"
+},
+"Q008": {
+"id": "jee-hostserver001-A3mCPKshMHixEWNJ",
+"year": "2012",
+"skill": "Bond length, bond order and bond angle comparisons in p-block species"
+},
+"Q009": {
+"id": "jee-hostserver001-KY82dAZgEvXWviOs",
+"year": "2014",
+"skill": "Interhalogen compounds and polyhalide ions"
+},
+"Q010": {
+"id": "jee-hostserver001-kwY9Syty88M5QITK",
+"year": "2014",
+"skill": "Oxides of nitrogen: structure, preparation and nature"
+},
+"Q011": {
+"id": "pyq-jm-2014-04-06-chem-p503c0n001",
+"year": "2014",
+"skill": "Oxoacids of halogens: structure, acid strength and oxidising power"
+},
+"Q012": {
+"id": "jee-hostserver001-Fkyt13wViFAxUzyK",
+"year": "2015",
+"skill": "Dinitrogen and nitrides: preparation and reactions"
+},
+"Q013": {
+"id": "jee-hostserver001-Ut5uj1dVpqLXtlWr",
+"year": "2015",
+"skill": "Noble gases: properties, occurrence and uses"
+},
+"Q014": {
+"id": "jee-hostserver001-fEIuz17rr6XPqPBBuX2nZ",
+"year": "2016",
+"skill": "Noble gases: properties, occurrence and uses"
+},
+"Q015": {
+"id": "jee-hostserver001-QNJhOxqVGyg3czDJWfoj1",
+"year": "2017",
+"skill": "Dinitrogen and nitrides: preparation and reactions"
+},
+"Q016": {
+"id": "jee-hostserver001-178I7rci04rGxd9T",
+"year": "2018",
+"skill": "Dinitrogen and nitrides: preparation and reactions"
+},
+"Q017": {
+"id": "jee-hostserver001-KSVWysahybEDSogYTHXlu",
+"year": "2018",
+"skill": "Dioxygen and oxides: preparation and classification"
+},
+"Q018": {
+"id": "pyq-jm-2019-01-09-s2-che-17",
+"year": "2019",
+"skill": "Oxoacids of phosphorus: structure, basicity and reducing character"
+},
+"Q019": {
+"id": "pyq-jm-2019-01-10-s2-che-08",
+"year": "2019",
+"skill": "Oxoacids of phosphorus: structure, basicity and reducing character"
+},
+"Q020": {
+"id": "pyq-jm-2019-01-12-s1-che-25",
+"year": "2019",
+"skill": "Nitric acid: manufacture and oxidising reactions"
+},
+"Q021": {
+"id": "pyq-jm-2019-01-12-s2-che-12",
+"year": "2019",
+"skill": "Chlorine: preparation, reactions and bleaching action"
+},
+"Q022": {
+"id": "jee-hostserver001-6VwjX0BZ6jok6Cp1MWjgy2xukfte5gjk",
+"year": "2020",
+"skill": "Dinitrogen and nitrides: preparation and reactions"
+},
+"Q023": {
+"id": "jee-hostserver001-A2m7JRQYhDBKsgWl7L7k9k2k5hlej38",
+"year": "2020",
+"skill": "Dinitrogen and nitrides: preparation and reactions"
+},
+"Q024": {
+"id": "pyq-jm-2020-09-03-s1-che-07",
+"year": "2020",
+"skill": "Nitric acid: manufacture and oxidising reactions"
+},
+"Q025": {
+"id": "pyq-jm-2020-09-03-s1-che-20",
+"year": "2020",
+"skill": "Oxoacids of phosphorus: structure, basicity and reducing character"
+},
+"Q026": {
+"id": "pyq-jm-2020-09-05-s2-che-14",
+"year": "2020",
+"skill": "Ammonia: preparation, drying and reactions"
+},
+"Q027": {
+"id": "pyq-jm-2020-09-06-s2-q36",
+"year": "2020",
+"skill": "Oxides of nitrogen: structure, preparation and nature"
+},
+"Q028": {
+"id": "pyq-jm-2020-09-06-s2-q37",
+"year": "2020",
+"skill": "Sulphur dioxide: preparation, properties and structure"
+},
+"Q029": {
+"id": "jee-hostserver001-1krt4w7z2",
+"year": "2021",
+"skill": "Hydrides of group 15: basicity, bond angle, boiling point and reducing power"
+},
+"Q030": {
+"id": "jee-hostserver001-1ktecrru0",
+"year": "2021",
+"skill": "Oxoacids of sulphur: structures and linkages"
+},
+"Q031": {
+"id": "jee-hostserver001-7WCoZ43jUqQDISg2wd1kmht9z0m",
+"year": "2021",
+"skill": "Hydrides of group 15: basicity, bond angle, boiling point and reducing power"
+},
+"Q032": {
+"id": "pyq-jm-2021-02-24-s2-q58",
+"year": "2021",
+"skill": "Allotropes of sulphur: rhombic, monoclinic and S8 ring"
+},
+"Q033": {
+"id": "pyq-jm-2021-02-25-s2-q37",
+"year": "2021",
+"skill": "Allotropes of sulphur: rhombic, monoclinic and S8 ring"
+},
+"Q034": {
+"id": "pyq-jm-2021-02-26-s1-che-13",
+"year": "2021",
+"skill": "Sulphur dioxide: preparation, properties and structure"
+},
+"Q035": {
+"id": "pyq-jm-2021-03-16-s1-q37",
+"year": "2021",
+"skill": "Oxoacids of phosphorus: structure, basicity and reducing character"
+},
+"Q036": {
+"id": "pyq-jm-2021-03-17-s2-q38",
+"year": "2021",
+"skill": "Oxides of nitrogen: structure, preparation and nature"
+},
+"Q037": {
+"id": "pyq-jm-2021-07-20-s1-che-18",
+"year": "2021",
+"skill": "Oxides of nitrogen: structure, preparation and nature"
+},
+"Q038": {
+"id": "pyq-jm-2021-07-27-s2-che-19",
+"year": "2021",
+"skill": "Oxoacids of halogens: structure, acid strength and oxidising power"
+},
+"Q039": {
+"id": "pyq-jm-2021-08-26-s1-q38",
+"year": "2021",
+"skill": "Interhalogen compounds and polyhalide ions"
+},
+"Q040": {
+"id": "pyq-jm-2021-08-26-s2-q34",
+"year": "2021",
+"skill": "Group 16 trends and the anomalous behaviour of oxygen"
+},
+"Q041": {
+"id": "pyq-jm-2021-08-26-s2-q38",
+"year": "2021",
+"skill": "Halides of phosphorus and nitrogen: PCl3, PCl5, NCl3, NF3"
+},
+"Q042": {
+"id": "pyq-jm-2021-08-27-s2-q36",
+"year": "2021",
+"skill": "Allotropes of phosphorus: white, red and black phosphorus"
+},
+"Q043": {
+"id": "pyq-jm-2021-08-27-s2-q38",
+"year": "2021",
+"skill": "Oxides of halogens and hypochlorites, chlorates: OF2, Cl2O, ClO2, I2O5"
+},
+"Q044": {
+"id": "pyq-jm-2021-08-31-s1-q57",
+"year": "2021",
+"skill": "Oxoacids of halogens: structure, acid strength and oxidising power"
+},
+"Q045": {
+"id": "pyq-jm-2021-08-31-s2-q33",
+"year": "2021",
+"skill": "Oxides of halogens and hypochlorites, chlorates: OF2, Cl2O, ClO2, I2O5"
+},
+"Q046": {
+"id": "pyq-jm-2021-08-31-s2-q36",
+"year": "2021",
+"skill": "Oxoacids of sulphur: structures and linkages"
+},
+"Q047": {
+"id": "pyq-jm-2021-09-01-s2-q37",
+"year": "2021",
+"skill": "Oxides of nitrogen: structure, preparation and nature"
+},
+"Q048": {
+"id": "jee-hostserver001-1l54yldjx",
+"year": "2022",
+"skill": "Sulphur dioxide: preparation, properties and structure"
+},
+"Q049": {
+"id": "jee-hostserver001-1l56aq6vq",
+"year": "2022",
+"skill": "Dinitrogen and nitrides: preparation and reactions"
+},
+"Q050": {
+"id": "jee-hostserver001-1l56xjz72",
+"year": "2022",
+"skill": "Group 17 trends and the anomalous behaviour of fluorine"
+},
+"Q051": {
+"id": "jee-hostserver001-1l5alxjao",
+"year": "2022",
+"skill": "Ammonia: preparation, drying and reactions"
+},
+"Q052": {
+"id": "jee-hostserver001-1l5c6o6y5",
+"year": "2022",
+"skill": "Halides of phosphorus and nitrogen: PCl3, PCl5, NCl3, NF3"
+},
+"Q053": {
+"id": "jee-hostserver001-1l6nwpyh4",
+"year": "2022",
+"skill": "Dinitrogen and nitrides: preparation and reactions"
+},
+"Q054": {
+"id": "pyq-jm-2022-06-25-s2-che-10",
+"year": "2022",
+"skill": "Oxides of nitrogen: structure, preparation and nature"
+},
+"Q055": {
+"id": "pyq-jm-2022-06-26-s1-che-10",
+"year": "2022",
+"skill": "Hydrides of group 16: acidity, boiling point and stability"
+},
+"Q056": {
+"id": "pyq-jm-2022-06-27-s1-che-10",
+"year": "2022",
+"skill": "Phosphine: preparation, properties and reactions"
+},
+"Q057": {
+"id": "pyq-jm-2022-06-27-s2-che-06",
+"year": "2022",
+"skill": "Dinitrogen and nitrides: preparation and reactions"
+},
+"Q058": {
+"id": "pyq-jm-2022-06-27-s2-che-07",
+"year": "2022",
+"skill": "Group 17 trends and the anomalous behaviour of fluorine"
+},
+"Q059": {
+"id": "pyq-jm-2022-06-28-s2-che-10",
+"year": "2022",
+"skill": "Oxides of nitrogen: structure, preparation and nature"
+},
+"Q060": {
+"id": "pyq-jm-2022-06-29-s1-che-11",
+"year": "2022",
+"skill": "Oxoacids of phosphorus: structure, basicity and reducing character"
+},
+"Q061": {
+"id": "pyq-jm-2022-07-25-s1-che-11",
+"year": "2022",
+"skill": "Interhalogen compounds and polyhalide ions"
+},
+"Q062": {
+"id": "pyq-jm-2022-07-25-s2-che-10",
+"year": "2022",
+"skill": "Dioxygen and oxides: preparation and classification"
+},
+"Q063": {
+"id": "pyq-jm-2022-07-27-s1-che-10",
+"year": "2022",
+"skill": "Oxoacids of phosphorus: structure, basicity and reducing character"
+},
+"Q064": {
+"id": "pyq-jm-2022-07-28-s2-che-06",
+"year": "2022",
+"skill": "Halides of phosphorus and nitrogen: PCl3, PCl5, NCl3, NF3"
+},
+"Q065": {
+"id": "pyq-jm-2022-07-28-s2-che-07",
+"year": "2022",
+"skill": "Nitric acid: manufacture and oxidising reactions"
+},
+"Q066": {
+"id": "jee-hostserver001-1ldu0v1gb",
+"year": "2023",
+"skill": "Ozone: preparation, structure and oxidising action"
+},
+"Q067": {
+"id": "jee-hostserver001-1lgrl2jd4",
+"year": "2023",
+"skill": "Oxides of halogens and hypochlorites, chlorates: OF2, Cl2O, ClO2, I2O5"
+},
+"Q068": {
+"id": "jee-hostserver001-1lgsy0dph",
+"year": "2023",
+"skill": "Shapes and hybridisation of p-block molecules and ions by VSEPR"
+},
+"Q069": {
+"id": "jee-hostserver001-1lgyhrwmm",
+"year": "2023",
+"skill": "Oxides of halogens and hypochlorites, chlorates: OF2, Cl2O, ClO2, I2O5"
+},
+"Q070": {
+"id": "jee-hostserver001-1lsg7qzxc",
+"year": "2024",
+"skill": "Hydrides of group 15: basicity, bond angle, boiling point and reducing power"
+},
+"Q071": {
+"id": "jee-hostserver001-1lsgxplqk",
+"year": "2024",
+"skill": "Hydrides of group 16: acidity, boiling point and stability"
+},
+"Q072": {
+"id": "jee-hostserver001-jaoe38c1lsc4tvpg",
+"year": "2024",
+"skill": "Group 17 trends and the anomalous behaviour of fluorine"
+},
+"Q073": {
+"id": "jee-hostserver001-jaoe38c1lsc6yfr5",
+"year": "2024",
+"skill": "Oxidation states, inert pair effect and variable valency in p-block elements"
+},
+"Q074": {
+"id": "jee-hostserver001-jaoe38c1lscqftga",
+"year": "2024",
+"skill": "Group 16 trends and the anomalous behaviour of oxygen"
+},
+"Q075": {
+"id": "jee-hostserver001-jaoe38c1lscs2ec1",
+"year": "2024",
+"skill": "Ozone: preparation, structure and oxidising action"
+},
+"Q076": {
+"id": "jee-hostserver001-jaoe38c1lsd93acx",
+"year": "2024",
+"skill": "Group 16 trends and the anomalous behaviour of oxygen"
+},
+"Q077": {
+"id": "jee-hostserver001-jaoe38c1lse755kb",
+"year": "2024",
+"skill": "Noble gases: properties, occurrence and uses"
+},
+"Q078": {
+"id": "jee-hostserver001-jaoe38c1lsfmftc2",
+"year": "2024",
+"skill": "Ammonia: preparation, drying and reactions"
+},
+"Q079": {
+"id": "jee-hostserver001-lsbn0i1b",
+"year": "2024",
+"skill": "Comparing acidic strength of oxides and oxoacids across p-block groups"
+},
+"Q080": {
+"id": "jee-hostserver001-luy1mx0u",
+"year": "2024",
+"skill": "Sulphuric acid: contact process and reactions"
+},
+"Q081": {
+"id": "jee-hostserver001-lv40v8yq",
+"year": "2024",
+"skill": "Oxoacids of phosphorus: structure, basicity and reducing character"
+},
+"Q082": {
+"id": "pyq-jm-2024-01-31-s2-che-04",
+"year": "2024",
+"skill": "Disproportionation and redox reactions of p-block species"
+},
+"Q083": {
+"id": "pyq-jm-2024-02-01-s2-che-06",
+"year": "2024",
+"skill": "Hydrides of group 15: basicity, bond angle, boiling point and reducing power"
+},
+"Q084": {
+"id": "pyq-jm-2024-04-09-s1-che-18",
+"year": "2024",
+"skill": "Nitric acid: manufacture and oxidising reactions"
+},
+"Q085": {
+"id": "jee-hostserver001-m6srn6bj",
+"year": "2025",
+"skill": "Sulphur dioxide: preparation, properties and structure"
+},
+"Q086": {
+"id": "jee-hostserver001-m6ulvj98",
+"year": "2025",
+"skill": "Group 16 trends and the anomalous behaviour of oxygen"
+},
+"Q087": {
+"id": "jee-hostserver001-m9e5j54k",
+"year": "2025",
+"skill": "Hydrides of group 16: acidity, boiling point and stability"
+},
+"Q088": {
+"id": "jee-hostserver001-m9ghxnjx",
+"year": "2025",
+"skill": "Group 15 trends and the anomalous behaviour of nitrogen"
+},
+"Q089": {
+"id": "jee2025-jee_main_2025_2201_s2_q69",
+"year": "2025",
+"skill": "Group 15 trends and the anomalous behaviour of nitrogen"
+},
+"Q090": {
+"id": "jee2025-jee_main_2025_2801_s2_q74",
+"year": "2025",
+"skill": "Hydrides of group 15: basicity, bond angle, boiling point and reducing power"
+},
+"Q091": {
+"id": "pyq-jm-2026-01-22-s1-q64",
+"year": "2026",
+"skill": "Hydrides of group 15: basicity, bond angle, boiling point and reducing power"
+},
+"Q092": {
+"id": "pyq-jm-2026-01-22-s2-q60",
+"year": "2026",
+"skill": "Comparing acidic strength of oxides and oxoacids across p-block groups"
+},
+"Q093": {
+"id": "pyq-jm-2026-01-28-s1-q58",
+"year": "2026",
+"skill": "Hydrides of group 15: basicity, bond angle, boiling point and reducing power"
+},
+"Q094": {
+"id": "pyq-jm-2026-04-05-s1-q59",
+"year": "2026",
+"skill": "Group 15 trends and the anomalous behaviour of nitrogen"
+},
+"Q095": {
+"id": "pyq-jm-2026-04-05-s2-q70",
+"year": "2026",
+"skill": "Sulphur dioxide: preparation, properties and structure"
+},
+"Q096": {
+"id": "pyq-jm-2026-04-08-s2-che-53",
+"year": "2026",
+"skill": "Shapes and hybridisation of p-block molecules and ions by VSEPR"
+},
+"Q097": {
+"id": "pyq-jm-2026-04-08-s2-che-59",
+"year": "2026",
+"skill": "Hydrides of group 15: basicity, bond angle, boiling point and reducing power"
+}
+}

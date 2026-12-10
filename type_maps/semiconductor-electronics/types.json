@@ -1,0 +1,2037 @@
+{
+ "chapter": "Semiconductor Electronics",
+ "subject": "Physics",
+ "slug": "semiconductor-electronics",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Transistor types SE19-SE25 are out of the 2024+ syllabus (none asked 2023-26). Splits: SE06 (Fermi level -> SE36), SE11 (forward-bias recognition from potentials -> SE35), SE17 (Zener safe-limit design -> SE32). Merges: SE02 into SE01, SE28 into SE27 (same tracing idea). Added SE33 (diode/Zener clipping waveforms, moved Q087, Q034) and SE34 (unequal doping, 2026 Q143); Q139 placed in SE14 (RC time constant is a combo with Current Electricity). Moved Q115 to SE15, Q116/Q027 to SE09 (I-V curves, a named syllabus line), Q118 to SE08, Q100 to SE10. Q119 and Q121 are the same question. Teacher should check: SE36 Fermi level (not in NCERT, unsure in syllabus) and the diode-equation variant in SE13 (year unsure).",
+ "held_out_fit": "15/17 = 88%",
+ "n_types": 34,
+ "n_questions_placed": 145,
+ "warnings": [],
+ "types": [
+  {
+   "id": "SE01",
+   "name": "Energy bands: origin and classification of solids by band gap",
+   "deciding_idea": "Bands form because Pauli exclusion splits the levels of N interacting atoms; overlapping bands, a small gap (about 1 eV) or a large gap (above 3 eV) make a metal, semiconductor or insulator.",
+   "trap": "Calling Si/Ge conductors at 0 K (their conduction band is empty, so they act as insulators), or crediting band formation to Heisenberg or Bohr instead of Pauli.",
+   "level": "1",
+   "shape": "single",
+   "topic": "Energy Bands and Classification of Solids",
+   "subtopic": "Classifying metals, semiconductors and insulators by band gap",
+   "variants": [
+    "order of band gaps (diamond C > Si > Ge)",
+    "Si/Ge at absolute zero",
+    "free carriers in C vs Si vs Ge at room temperature",
+    "bonding type of a solid whose conductivity rises with temperature",
+    "why bands form (Pauli exclusion; band width vs atomic spacing)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 0,
+   "years": {
+    "2002": 2,
+    "2004": 1,
+    "2006": 1,
+    "2007": 1
+   },
+   "last": 2007,
+   "importance": 0.043,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2Ll365INyRjoiOpD",
+    "jee-hostserver001-mujjQqukBDM6jkKE",
+    "jee-hostserver001-U6tsWDrJ7NVU2Xkl",
+    "jee-hostserver001-Uyg4SJDH1WaEMxG9",
+    "jee-hostserver001-7ZH7XpyPcDiA0CDv"
+   ],
+   "bhokal_topic": "Energy Bands and Classification of Solids",
+   "bhokal_subtopic": "Classifying metals, semiconductors and insulators by band gap",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 5,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-7ZH7XpyPcDiA0CDv",
+   "anchor_level": "easy",
+   "anchor_year": "2007",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-7ZH7XpyPcDiA0CDv"
+   }
+  },
+  {
+   "id": "SE03",
+   "name": "Temperature dependence of resistance",
+   "deciding_idea": "Metal resistance rises with temperature (carrier number fixed, more lattice collisions); semiconductor resistance falls with temperature (thermal pairs raise n_e sharply).",
+   "trap": "Giving metal and semiconductor the same trend: on cooling a metal's resistance falls while a semiconductor's rises.",
+   "level": "1",
+   "shape": "single",
+   "topic": "Energy Bands and Classification of Solids",
+   "subtopic": "Effect of temperature on resistance and conductivity of metals and semiconductors",
+   "variants": [
+    "Cu vs Ge cooled to liquid-nitrogen temperature",
+    "specific resistance of conductor and semiconductor on heating",
+    "n_e and resistance of a semiconductor on heating"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2003": 1,
+    "2004": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.53,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-CwzupXnlzhxjZIQe",
+    "jee-hostserver001-gL9KCiEII2AT3bmM",
+    "jee-hostserver001-OE5KoPFX8MX81RjU",
+    "jee-hostserver001-1ldpjvejn"
+   ],
+   "bhokal_topic": "Energy Bands and Classification of Solids",
+   "bhokal_subtopic": "Effect of temperature on resistance and conductivity of metals and semiconductors",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldpjvejn",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldpjvejn"
+   }
+  },
+  {
+   "id": "SE04",
+   "name": "Conductivity and drift current",
+   "deciding_idea": "sigma = e(n_e mu_e + n_h mu_h), I = n e A v_d, with both carriers adding",
+   "trap": "Dropping the hole term (or keeping it when the question says ignore it); inverting the ratio in I = n e A v_d when finding v_e/v_h.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Intrinsic and Extrinsic Semiconductors",
+   "subtopic": "Current and drift in a semiconductor crystal: I = n e A v_d and conductivity",
+   "variants": [
+    "conductivity from n and mobility",
+    "resistivity from mobility",
+    "ratio of currents from ratio of n and v_d (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2006": 1,
+    "2017": 1,
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.355,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-9PHB1DWhe3WP0H5p",
+    "jee-hostserver001-BLQak8nJn2ejQEGlyaQXO",
+    "jee-hostserver001-slYhwAHR6GTNecnIcrAMQ"
+   ],
+   "bhokal_topic": "Intrinsic and Extrinsic Semiconductors",
+   "bhokal_subtopic": "Current and drift in a semiconductor crystal: I = n e A v_d and conductivity",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-slYhwAHR6GTNecnIcrAMQ",
+   "anchor_level": "easy",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-slYhwAHR6GTNecnIcrAMQ"
+   }
+  },
+  {
+   "id": "SE05",
+   "name": "Mass-action law n_e n_h = n_i^2",
+   "deciding_idea": "In doped crystal n_e*n_h = n_i^2; find minority carriers",
+   "trap": "Taking the minority density as n_i, or adding n_i to the dopant density.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Intrinsic and Extrinsic Semiconductors",
+   "subtopic": "Carrier concentrations in doped semiconductors: n_e n_h = n_i^2",
+   "variants": [
+    "minority density from n_i and the majority density",
+    "majority density from the doping level (dopant atoms per m^3 or ppm of Si atoms), then minority by mass-action"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krwcvx69"
+   ],
+   "bhokal_topic": "Intrinsic and Extrinsic Semiconductors",
+   "bhokal_subtopic": "Carrier concentrations in doped semiconductors: n_e n_h = n_i^2",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krwcvx69",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krwcvx69"
+   }
+  },
+  {
+   "id": "SE06",
+   "name": "Doping: donors, acceptors and majority carriers",
+   "deciding_idea": "Pentavalent dopant (P, As, Sb) donates electrons -> n-type; trivalent (B, Al, In, Ga) accepts -> p-type; the doped crystal stays neutral, majority carriers come from the dopant and minority carriers from thermal pairs.",
+   "trap": "Saying an n-type crystal is negatively charged, or swapping donor and acceptor valence.",
+   "level": "1",
+   "shape": "single",
+   "topic": "Intrinsic and Extrinsic Semiconductors",
+   "subtopic": "Doping: n-type and p-type semiconductors, donors and acceptors",
+   "variants": [
+    "statement pair on n-type electron density and net charge",
+    "which dopant makes p-type or n-type",
+    "donor level just below the conduction band, acceptor level just above the valence band"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktafk570"
+   ],
+   "bhokal_topic": "Intrinsic and Extrinsic Semiconductors",
+   "bhokal_subtopic": "Doping: n-type and p-type semiconductors, donors and acceptors",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktafk570",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ktafk570"
+   }
+  },
+  {
+   "id": "SE36",
+   "name": "Fermi level in intrinsic, n-type, p-type semiconductors and metals",
+   "deciding_idea": "The Fermi level is mid-gap for an intrinsic semiconductor, moves toward the conduction band in n-type and toward the valence band in p-type as doping rises (back toward mid-gap as temperature rises), and lies inside the conduction band of a metal.",
+   "trap": "Moving the p-type Fermi level up with doping, or placing a metal's Fermi level in a gap.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Intrinsic and Extrinsic Semiconductors",
+   "subtopic": "Doping: n-type and p-type semiconductors, donors and acceptors",
+   "variants": [
+    "match-the-list of Fermi level positions",
+    "direction of the shift with doping level and temperature"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-UiU9YbKf6soIzmQNQv1klt37dvv",
+    "jee-hostserver001-1ldof5th4"
+   ],
+   "bhokal_topic": "Intrinsic and Extrinsic Semiconductors",
+   "bhokal_subtopic": "Doping: n-type and p-type semiconductors, donors and acceptors",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldof5th4",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldof5th4"
+   }
+  },
+  {
+   "id": "SE07",
+   "name": "Photon energy and wavelength from a gap or level",
+   "deciding_idea": "lambda = hc/E: energy gap (or acceptor/donor level) to wavelength or colour; light is emitted/absorbed only for photon energy at or above the gap",
+   "trap": "Unit slip (use hc = 1240 eV nm, 1 A = 0.1 nm); treating light of energy below the gap as absorbed; mixing colour order with wavelength.",
+   "level": "1",
+   "shape": "single",
+   "topic": "Special-Purpose Diodes",
+   "subtopic": "LED: working, forward bias and colour from the band gap",
+   "variants": [
+    "LED colour/wavelength from gap",
+    "photodiode threshold energy",
+    "acceptor level to maximum wavelength"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2020": 1,
+    "2021": 2,
+    "2022": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.607,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-LnRZ1avI0pLVSq6I8Njgy2xukf3r7m2l",
+    "jee-hostserver001-1krswlx8f",
+    "jee-hostserver001-u8ujECKdBMbuaHpCXw1klthilgm",
+    "jee-hostserver001-1l6e0cyeq",
+    "jee-hostserver001-luy9cm5p",
+    "jee-hostserver001-lvb295bj"
+   ],
+   "bhokal_topic": "Special-Purpose Diodes",
+   "bhokal_subtopic": "LED: working, forward bias and colour from the band gap",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 6,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-luy9cm5p",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-luy9cm5p"
+   }
+  },
+  {
+   "id": "SE08",
+   "name": "Working of LED, photodiode and solar cell: bias, doping, junction area",
+   "deciding_idea": "LED: heavily doped junction that emits only in forward bias, photon energy equal to or slightly less than Eg; photodiode: reverse bias because light changes the small minority current by a large fraction; solar cell: no external bias, large junction area.",
+   "trap": "Running a photodiode forward biased or an LED reverse biased, calling an LED lightly doped, or thinking LED intensity keeps rising with current.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Special-Purpose Diodes",
+   "subtopic": "Photodiode: reverse bias operation and light detection",
+   "variants": [
+    "why a photodiode is reverse biased (assertion-reason)",
+    "LED statements: doping, bias, emitted energy vs Eg",
+    "select-all statements mixing solar cell, LED and photodiode (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 1,
+    "2023": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.434,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5al0nmq",
+    "jee-hostserver001-1ldspis14",
+    "jee-hostserver001-1ldycd6au",
+    "jee-hostserver001-m6ulvizl"
+   ],
+   "bhokal_topic": "Special-Purpose Diodes",
+   "bhokal_subtopic": "Photodiode: reverse bias operation and light detection",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6ulvizl",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldspis14",
+    "medium": "jee-hostserver001-m6ulvizl"
+   }
+  },
+  {
+   "id": "SE09",
+   "name": "I-V curves of diode, Zener, LED, photodiode and solar cell",
+   "deciding_idea": "Name each device by where its working curve lies: ordinary diode forward knee with tiny reverse current, Zener sharp reverse breakdown, photodiode third quadrant with current rising with intensity and nearly flat with reverse voltage, solar cell fourth quadrant (V_oc, I_sc), LED forward knee rising with photon energy.",
+   "trap": "Picking the third-quadrant photodiode curve for a solar cell, or reading the saturated reverse photocurrent as growing with bias.",
+   "level": "1-2",
+   "shape": "graph",
+   "topic": "Special-Purpose Diodes",
+   "subtopic": "Solar cell: photovoltaic action and its I-V characteristic",
+   "variants": [
+    "identify the solar cell curve among four",
+    "name the device from one given I-V curve",
+    "photocurrent vs reverse bias voltage and intensity",
+    "LED knee voltages ordered by colour (red lowest, blue highest)",
+    "four curves (diode, Zener, solar cell, LDR) named in order (JEE Main 2016 form)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "I-V curves: one per option, or one given curve whose device must be named"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.312,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-07-28-s1-phy-19",
+    "pyq-jm-2024-04-09-s2-phy-08",
+    "jee-hostserver001-ICqUWbAOPejxd9Jby2jgy2xukff4sbr7"
+   ],
+   "bhokal_topic": "Special-Purpose Diodes",
+   "bhokal_subtopic": "Solar cell: photovoltaic action and its I-V characteristic",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 67,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-09-s2-phy-08",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2024-04-09-s2-phy-08-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-09-s2-phy-08"
+   }
+  },
+  {
+   "id": "SE10",
+   "name": "Diffusion and drift at a p-n junction",
+   "deciding_idea": "Majority carriers diffuse across and leave immobile ions (depletion layer) whose field drives minority drift; at equilibrium diffusion = drift, forward bias lets diffusion dominate (conventional diffusion current p to n), reverse bias leaves only the small drift current.",
+   "trap": "Saying the diffusion current flows from n to p, or that carriers cross at equilibrium because of an applied field.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "p-n Junction and Diode Characteristics",
+   "subtopic": "Formation of a p-n junction: diffusion, drift and depletion layer",
+   "variants": [
+    "statement pair on how the depletion layer forms",
+    "assertion-reason on diffusion vs drift magnitude and direction under forward bias (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.024,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldtz0elt",
+    "jee-hostserver001-1lh2zx3wy"
+   ],
+   "bhokal_topic": "p-n Junction and Diode Characteristics",
+   "bhokal_subtopic": "Formation of a p-n junction: diffusion, drift and depletion layer",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lh2zx3wy",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldtz0elt",
+    "medium": "jee-hostserver001-1lh2zx3wy"
+   }
+  },
+  {
+   "id": "SE11",
+   "name": "Effect of bias on depletion layer, barrier and current",
+   "deciding_idea": "Forward bias lowers the barrier and narrows the depletion layer so the majority diffusion current rises sharply; reverse bias raises and widens it, leaving a tiny minority-carrier current nearly independent of voltage until breakdown.",
+   "trap": "Mixing up the changes in barrier height and width; crediting the reverse current to majority carriers.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "p-n Junction and Diode Characteristics",
+   "subtopic": "Forward and reverse bias of a p-n junction",
+   "variants": [
+    "what happens to width and barrier in forward bias",
+    "assertion-reason on reverse current and breakdown (2026)",
+    "a diode conducts one way only (multimeter test)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2004": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.667,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-faDTBUTygXo4dUD2",
+    "jee-hostserver001-1l569qy6b",
+    "pyq-jm-2026-04-04-s2-q45"
+   ],
+   "bhokal_topic": "p-n Junction and Diode Characteristics",
+   "bhokal_subtopic": "Forward and reverse bias of a p-n junction",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s2-q45",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2026-04-04-s2-q45.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-04-s2-q45"
+   }
+  },
+  {
+   "id": "SE35",
+   "name": "Is the diode forward biased? Compare the terminal potentials",
+   "deciding_idea": "A diode is forward biased only when its p side is at a higher potential than its n side, whatever the signs of the potentials; measuring dynamic resistance needs the forward-biased connection with the ammeter in series and the voltmeter across the diode.",
+   "trap": "Judging by the sign of a potential (-5 V vs -10 V) or the battery symbol instead of comparing the p and n potentials.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "p-n Junction and Diode Characteristics",
+   "subtopic": "Forward and reverse bias of a p-n junction",
+   "variants": [
+    "pick the forward- (or reverse-) biased diode among four with marked potentials",
+    "pick the correct circuit to measure dynamic resistance"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "four diode circuits with battery polarity or marked terminal potentials as options"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-04-04-s2-phy-04",
+    "pyq-jm-2025-01-22-s1-phy-06"
+   ],
+   "bhokal_topic": "p-n Junction and Diode Characteristics",
+   "bhokal_subtopic": "Forward and reverse bias of a p-n junction",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-01-22-s1-phy-06",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2025-01-22-s1-phy-06-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-01-22-s1-phy-06"
+   }
+  },
+  {
+   "id": "SE12",
+   "name": "Barrier potential: field across the depletion layer and electron energy",
+   "deciding_idea": "Treat the barrier as a potential step V0 over the depletion width d: E = V0/d, and an electron crossing from n to p loses e V0 of kinetic energy (needs at least e V0 to cross).",
+   "trap": "Width left in micrometres; adding e V0 to the electron's energy instead of subtracting it.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "p-n Junction and Diode Characteristics",
+   "subtopic": "Electric field and barrier potential across the depletion layer",
+   "variants": [
+    "field from barrier potential and width",
+    "speed of an electron after crossing the barrier (energy conservation)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 0.819,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l54vrih4",
+    "jee-hostserver001-1l6p6iamg"
+   ],
+   "bhokal_topic": "p-n Junction and Diode Characteristics",
+   "bhokal_subtopic": "Electric field and barrier potential across the depletion layer",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l54vrih4",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6p6iamg",
+    "medium": "jee-hostserver001-1l54vrih4"
+   }
+  },
+  {
+   "id": "SE13",
+   "name": "Dynamic resistance: slope of the diode I-V curve",
+   "deciding_idea": "r_d = dV/dI from the slope of the forward I-V curve (or from I = I0(e^{eV/kT} - 1)), so a small voltage change gives dI = dV/r_d.",
+   "trap": "Using static V/I instead of the slope; forgetting r_d falls as the current rises.",
+   "level": "2-3",
+   "shape": "graph",
+   "topic": "p-n Junction and Diode Characteristics",
+   "subtopic": "I-V characteristic of a diode: knee voltage and dynamic resistance",
+   "variants": [
+    "ratio of dynamic resistances at two points of a given graph",
+    "dynamic resistance from a table of V and I",
+    "harder: change (error) in current for a small change in V from I = I0(e^{eV/kT} - 1) (JEE Main offline era, year unsure)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "forward I-V graph"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-26-s1-phy-19"
+   ],
+   "bhokal_topic": "p-n Junction and Diode Characteristics",
+   "bhokal_subtopic": "I-V characteristic of a diode: knee voltage and dynamic resistance",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-26-s1-phy-19",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2022-06-26-s1-phy-19-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-26-s1-phy-19"
+   }
+  },
+  {
+   "id": "SE14",
+   "name": "Diode network: decide which diodes conduct, then solve",
+   "deciding_idea": "Decide each diode's state from node potentials first (forward = short or its forward resistance r_f, reverse = open, removing that branch), then solve the resistor network.",
+   "trap": "Assuming every diode conducts; judging a diode by its symbol without checking which node is at the higher potential.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "p-n Junction and Diode Characteristics",
+   "subtopic": "Ideal diode in a circuit: deciding whether it conducts and finding the current",
+   "variants": [
+    "single ideal diode with a battery: output voltage or V_AB",
+    "two diodes with forward resistance (30-50 ohm) in parallel branches, one reversed",
+    "equivalent resistance between A and B through ideal diodes",
+    "diode with forward resistance inside an RC circuit: time constant from the conducting branch (2026)",
+    "hard: bridge or mixed network where each diode's state must be found from node potentials before the current"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the diode network with battery and resistors (capacitor when the time constant is asked)"
+   },
+   "n_all": 11,
+   "n_2019_26": 11,
+   "years": {
+    "2019": 1,
+    "2020": 2,
+    "2021": 3,
+    "2022": 2,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.426,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3FCFNUd2nnRYlSLD9uXAl",
+    "jee-hostserver001-NkMK9F3ClpsfmbrBzz7k9k2k5f5gum2",
+    "jee-hostserver001-l5xdYu2f8RSot64rM47k9k2k5l1xcks",
+    "pyq-jm-2021-02-26-s1-phy-03",
+    "pyq-jm-2021-08-27-s1-q21",
+    "pyq-jm-2021-09-01-s2-q03",
+    "pyq-jm-2022-06-26-s1-phy-28",
+    "pyq-jm-2022-07-25-s2-phy-26",
+    "pyq-jm-2024-04-04-s1-phy-17",
+    "pyq-jm-2025-04-08-s2-phy-07",
+    "pyq-jm-2026-04-04-s1-q42"
+   ],
+   "bhokal_topic": "p-n Junction and Diode Characteristics",
+   "bhokal_subtopic": "Ideal diode in a circuit: deciding whether it conducts and finding the current",
+   "topic_source": "model",
+   "n_real_19_26": 11,
+   "real_levels": {
+    "easy": 1,
+    "medium": 8,
+    "hard": 2
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 11 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-04-04-s1-q42",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2026-04-04-s1-q42-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-04-08-s2-phy-07",
+    "medium": "pyq-jm-2026-04-04-s1-q42",
+    "hard": "pyq-jm-2022-06-26-s1-phy-28"
+   }
+  },
+  {
+   "id": "SE15",
+   "name": "Real diode with a fixed forward drop (Si 0.7 V, Ge 0.3 V, LED glow-in)",
+   "deciding_idea": "A conducting diode (or LED) holds a fixed drop: subtract the series drops and solve the rest with resistors; with two diodes in parallel the lower cut-in one conducts and clamps the other.",
+   "trap": "Ignoring the drop, using the same drop for Ge and Si, or letting both parallel diodes conduct.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "p-n Junction and Diode Characteristics",
+   "subtopic": "Circuits with a real diode having a forward voltage drop",
+   "variants": [
+    "ammeter reading with one Si diode",
+    "minimum series resistor for a safe diode current",
+    "identical diodes in a mixed network: current in one diode (2026)",
+    "devices in series need the sum of thresholds (LED glow-in + Zener breakdown) on a potential divider",
+    "hard: Ge and Si diodes in parallel, one reversed: change in output"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "circuit with diode(s), resistor and battery"
+   },
+   "n_all": 8,
+   "n_2019_26": 7,
+   "years": {
+    "2018": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.907,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1KiRxab1D9QG0ICg",
+    "pyq-jm-2019-01-09-s2-phy-18",
+    "jee-hostserver001-PMQIGV1VZ0s4XAiblrjgy2xukf22zwt6",
+    "jee-hostserver001-jIw1z4N6LLwQg21tFN1klryd8n4",
+    "pyq-jm-2022-06-27-s2-phy-30",
+    "pyq-jm-2024-01-30-s2-phy-15",
+    "pyq-jm-2026-01-28-s1-q39",
+    "pyq-jm-2024-04-08-s2-phy-28"
+   ],
+   "bhokal_topic": "p-n Junction and Diode Characteristics",
+   "bhokal_subtopic": "Circuits with a real diode having a forward voltage drop",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 1,
+    "medium": 5,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-28-s1-q39",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2026-01-28-s1-q39-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-PMQIGV1VZ0s4XAiblrjgy2xukf22zwt6",
+    "medium": "pyq-jm-2026-01-28-s1-q39",
+    "hard": "pyq-jm-2019-01-09-s2-phy-18"
+   }
+  },
+  {
+   "id": "SE16",
+   "name": "Rectifier action: conducting diodes, output frequency and filtering",
+   "deciding_idea": "A half-wave rectifier passes one half-cycle (output frequency = input); a full-wave or bridge rectifier uses both halves with opposite diodes conducting each half (ripple frequency = 2 x input); a capacitor across the load (or an inductor in series) smooths the output.",
+   "trap": "Answering the mains frequency for full-wave ripple; putting the filter capacitor in series with the load.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Rectifiers",
+   "subtopic": "Full-wave and bridge rectifiers: conduction path and output",
+   "variants": [
+    "ripple frequency of half-wave vs full-wave",
+    "which diodes conduct in each half-cycle of a bridge",
+    "statements on capacitor or inductor filters"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2005": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.337,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-C3FYWZMsAxsD6Oos",
+    "pyq-jm-2021-08-31-s2-q18"
+   ],
+   "bhokal_topic": "Rectifiers",
+   "bhokal_subtopic": "Full-wave and bridge rectifiers: conduction path and output",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-08-31-s2-q18",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2021-08-31-s2-q18.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-08-31-s2-q18"
+   }
+  },
+  {
+   "id": "SE17",
+   "name": "Zener regulator: currents and power in a given circuit",
+   "deciding_idea": "If the open-circuit load voltage exceeds V_Z the Zener clamps the load at V_Z: I_series = (V_in - V_Z)/R_s, I_L = V_Z/R_L, I_Z = I_series - I_L, P_Z = V_Z I_Z; otherwise the Zener is off and I_Z = 0.",
+   "trap": "Taking I_Z equal to the series current (ignoring the load), or assuming breakdown without checking that the load voltage would exceed V_Z.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Special-Purpose Diodes",
+   "subtopic": "Zener voltage regulator: currents through series resistor, Zener and load",
+   "variants": [
+    "Zener current with a load",
+    "load current and load resistance from I_Z = k I_L",
+    "minimum and maximum Zener current as the input varies",
+    "power dissipated in the Zener",
+    "ammeter reading with a Zener in a mixed network",
+    "hard: extra resistors around the Zener: check breakdown with the open-circuit voltage first, then the power"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 86,
+    "what": "the Zener regulator circuit (series resistor, Zener, load)"
+   },
+   "n_all": 14,
+   "n_2019_26": 14,
+   "years": {
+    "2019": 4,
+    "2021": 5,
+    "2022": 1,
+    "2024": 1,
+    "2025": 3
+   },
+   "last": 2025,
+   "importance": 6.527,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-91pexCA4JxwJr49DQKftG",
+    "jee-hostserver001-HvowV4O87x8yHivlUq3rsa0w2w9jwzgxe4x",
+    "jee-hostserver001-fPj9XXyRDkFr8wbs4hNd6",
+    "pyq-jm-2019-01-10-s2-phy-24",
+    "jee-hostserver001-gto7vHKQZCIJZj9IbI1krplf2eu",
+    "pyq-jm-2021-02-24-s1-q28",
+    "pyq-jm-2021-02-26-s2-phy-06",
+    "pyq-jm-2021-03-16-s1-q24",
+    "pyq-jm-2021-08-26-s2-q22",
+    "pyq-jm-2022-06-24-s2-phy-25",
+    "pyq-jm-2024-01-30-s1-phy-14",
+    "jee-hostserver001-m9dunqgb",
+    "jee2025-jee_main_2025_02apr_s1_q42",
+    "pyq-jm-2025-04-07-s1-phy-10"
+   ],
+   "bhokal_topic": "Special-Purpose Diodes",
+   "bhokal_subtopic": "Zener voltage regulator: currents through series resistor, Zener and load",
+   "topic_source": "model",
+   "n_real_19_26": 14,
+   "real_levels": {
+    "easy": 2,
+    "medium": 11,
+    "hard": 1
+   },
+   "pic_share": 86,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 14 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2025-04-07-s1-phy-10",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2025-04-07-s1-phy-10-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-30-s1-phy-14",
+    "medium": "pyq-jm-2025-04-07-s1-phy-10",
+    "hard": "pyq-jm-2021-03-16-s1-q24"
+   }
+  },
+  {
+   "id": "SE32",
+   "name": "Zener safe operation: series resistor or load range from the rating",
+   "deciding_idea": "The Zener must stay between breakdown and its maximum current I_ZM = P_max/V_Z: use the worst case (highest input, no or largest load) to get the minimum safe series resistor, or the load range that keeps it regulating.",
+   "trap": "Using the lowest input or a loaded case for the safe resistor; forgetting I_max = P/V_Z.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Special-Purpose Diodes",
+   "subtopic": "Zener voltage regulator: currents through series resistor, Zener and load",
+   "variants": [
+    "minimum protective series resistance from V_Z, P_max and the supply (easy, asked twice in 2026)",
+    "safe R_s for a fluctuating input",
+    "hard: ratio of maximum to minimum load resistance with I_ZM given"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 75,
+    "what": "Zener regulator with series resistor and load"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.237,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-27-s2-q30",
+    "pyq-jm-2022-06-28-s2-phy-22",
+    "pyq-jm-2026-01-24-s1-q47",
+    "pyq-jm-2026-04-04-s2-q46"
+   ],
+   "bhokal_topic": "Special-Purpose Diodes",
+   "bhokal_subtopic": "Zener voltage regulator: currents through series resistor, Zener and load",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 75,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-28-s2-phy-22",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2022-06-28-s2-phy-22-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-24-s1-q47",
+    "medium": "pyq-jm-2021-08-27-s2-q30",
+    "hard": "pyq-jm-2022-06-28-s2-phy-22"
+   }
+  },
+  {
+   "id": "SE18",
+   "name": "Zener diode: heavy doping and reverse breakdown",
+   "deciding_idea": "A Zener is heavily doped on both sides, so its depletion layer is thin and the field strong; it works in reverse breakdown, where the voltage stays nearly constant while the current changes, which is why it regulates.",
+   "trap": "Calling it lightly doped, or a forward-biased regulator.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Special-Purpose Diodes",
+   "subtopic": "Zener diode: reverse breakdown and I-V characteristic",
+   "variants": [
+    "doping of the p and n sides for Zener breakdown",
+    "choose the correct statement about a Zener"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s2-q18",
+    "jee-hostserver001-1ldnwyq76"
+   ],
+   "bhokal_topic": "Special-Purpose Diodes",
+   "bhokal_subtopic": "Zener diode: reverse breakdown and I-V characteristic",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldnwyq76",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldnwyq76"
+   }
+  },
+  {
+   "id": "SE19",
+   "name": "Structure of a transistor",
+   "deciding_idea": "Emitter heavily doped, base thin and lightly doped, collector wide; roles of the three regions",
+   "trap": "Confusing which region is largest or most doped",
+   "level": "1",
+   "shape": "single",
+   "topic": "Junction Transistor",
+   "subtopic": "Transistor structure: n-p-n and p-n-p, emitter, base and collector",
+   "variants": [
+    "statements on transistor construction"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Junction transistor removed from the NTA JEE Main syllabus from 2024 (Electronic devices now lists diodes, LED, photodiode, solar cell, Zener and logic gates only); no transistor question 2023-26.",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s2-q19"
+   ],
+   "bhokal_topic": "Junction Transistor",
+   "bhokal_subtopic": "Transistor structure: n-p-n and p-n-p, emitter, base and collector",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "SE20",
+   "name": "Alpha, beta and current relations",
+   "deciding_idea": "alpha = Ic/Ie, beta = Ic/Ib, beta = alpha/(1-alpha), Ie = Ib + Ic",
+   "trap": "Treating change in Ie as change in Ib",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Junction Transistor",
+   "subtopic": "Current gains alpha and beta: beta = alpha/(1 - alpha)",
+   "variants": [
+    "beta from alpha",
+    "alpha from change in currents",
+    "formula recognition"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 4
+   },
+   "last": 2021,
+   "importance": 1.311,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Transistor current gains: transistor removed from the JEE Main syllabus from 2024.",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s1-q16",
+    "pyq-jm-2021-03-18-s2-q15",
+    "pyq-jm-2021-07-27-s1-phy-03",
+    "pyq-jm-2021-08-27-s2-q17"
+   ],
+   "bhokal_topic": "Junction Transistor",
+   "bhokal_subtopic": "Current gains alpha and beta: beta = alpha/(1 - alpha)",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 4,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "SE21",
+   "name": "Transistor operating regions",
+   "deciding_idea": "Active: base-emitter forward, base-collector reverse; cut-off: no base current; saturation: both forward; use Ic = beta Ib and Vce = Vcc - IcRc",
+   "trap": "Applying beta to a saturated transistor",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Junction Transistor",
+   "subtopic": "Regions of operation: cut-off, active and saturation",
+   "variants": [
+    "amplifier needs active region",
+    "find base current and Vce for a given Vbb"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "transistor circuit with Vbb, Vcc, Rb, Rc"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.537,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Transistor operating regions: transistor removed from the JEE Main syllabus from 2024.",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-12-s2-phy-11",
+    "pyq-jm-2021-08-27-s1-q20"
+   ],
+   "bhokal_topic": "Junction Transistor",
+   "bhokal_subtopic": "Regions of operation: cut-off, active and saturation",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "SE22",
+   "name": "Transistor as a switch",
+   "deciding_idea": "Switch uses cut-off (OFF) and saturation (ON) only",
+   "trap": "Choosing the active region",
+   "level": "1",
+   "shape": "single",
+   "topic": "Junction Transistor",
+   "subtopic": "Transistor as a switch: Vin versus Vout and ON-OFF condition",
+   "variants": [
+    "regions used as a switch"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Transistor as a switch: transistor removed from the JEE Main syllabus from 2024.",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-27-s2-phy-19"
+   ],
+   "bhokal_topic": "Junction Transistor",
+   "bhokal_subtopic": "Transistor as a switch: Vin versus Vout and ON-OFF condition",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "SE23",
+   "name": "CE amplifier gains",
+   "deciding_idea": "Current gain beta, voltage gain = beta*Rout/Rin, power gain = product, output is 180 degrees out of phase",
+   "trap": "Ignoring the resistance ratio",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Junction Transistor",
+   "subtopic": "Common-emitter amplifier: voltage gain, power gain and phase",
+   "variants": [
+    "voltage gain from signal and load",
+    "current gain from base change",
+    "transfer characteristic reading",
+    "power gain"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "transfer characteristic graph when asked"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 3
+   },
+   "last": 2022,
+   "importance": 1.229,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "CE amplifier gains: transistor amplifier removed from the JEE Main syllabus from 2024.",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-24-s1-phy-23",
+    "pyq-jm-2022-06-25-s2-phy-30",
+    "pyq-jm-2022-06-29-s1-phy-28"
+   ],
+   "bhokal_topic": "Junction Transistor",
+   "bhokal_subtopic": "Common-emitter amplifier: voltage gain, power gain and phase",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "SE24",
+   "name": "Feedback and oscillator",
+   "deciding_idea": "Positive feedback returns a portion of output to input; oscillator needs it",
+   "trap": "Saying external input is required",
+   "level": "1",
+   "shape": "single",
+   "topic": "Junction Transistor",
+   "subtopic": "Common-emitter amplifier: voltage gain, power gain and phase",
+   "variants": [
+    "meaning of feedback"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Feedback and oscillator: transistor oscillator removed from the JEE Main syllabus from 2024.",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-26-s2-phy-19"
+   ],
+   "bhokal_topic": "Junction Transistor",
+   "bhokal_subtopic": "Common-emitter amplifier: voltage gain, power gain and phase",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "SE25",
+   "name": "CE input and output characteristics",
+   "deciding_idea": "Input resistance = dVbe/dIb, output resistance = dVce/dIc at fixed other variable; gain from graph slopes",
+   "trap": "Using the wrong variable held constant",
+   "level": "2",
+   "shape": "graph",
+   "topic": "Junction Transistor",
+   "subtopic": "Common-emitter characteristics: input and output resistance, ac gain",
+   "variants": [
+    "output resistance from curve",
+    "ac current gain from Ic-Vce lines"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "output characteristic graph"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "CE characteristics: transistor removed from the JEE Main syllabus from 2024.",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-18-s2-q25",
+    "pyq-jm-2022-07-27-s2-phy-19"
+   ],
+   "bhokal_topic": "Junction Transistor",
+   "bhokal_subtopic": "Common-emitter characteristics: input and output resistance, ac gain",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "SE26",
+   "name": "Single gate equivalent to a combination",
+   "deciding_idea": "Reduce a combination of gates (NAND/NOR/NOT) to one gate using De Morgan or truth-table check",
+   "trap": "Forgetting a bubble or treating NAND as AND; mis-reading which inputs are inverted before the last gate.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Digital Electronics and Logic Gates",
+   "subtopic": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit",
+   "variants": [
+    "NAND or NOR with joined inputs = NOT",
+    "NOT gates on the inputs of NAND/NOR give OR/AND (De Morgan)",
+    "three-gate combination (e.g. NAND-only XOR, NOR-only AND)",
+    "pick the circuit with the same output as a given one"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the gate combination"
+   },
+   "n_all": 14,
+   "n_2019_26": 13,
+   "years": {
+    "2010": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 5,
+    "2022": 1,
+    "2024": 2,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 7.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-skiXcQVLCCxbWjaN",
+    "jee-hostserver001-kIaHPpe7UD2cHGNnkgfiE",
+    "jee-hostserver001-HydtyOe5zKb5oswrCajgy2xukfaw9mzj",
+    "jee-hostserver001-1krue19mo",
+    "jee-hostserver001-1ktabxh9e",
+    "jee-hostserver001-4VFas0wAjDFpbGMt8l1kmiolrnz",
+    "jee-hostserver001-POLbelq3lA3PN4CQZN1kmj3sbm7",
+    "pyq-jm-2021-02-24-s2-q20",
+    "pyq-jm-2022-06-25-s2-phy-18",
+    "pyq-jm-2024-01-31-s1-phy-02",
+    "pyq-jm-2024-04-04-s2-phy-06",
+    "pyq-jm-2025-01-28-s1-phy-12",
+    "pyq-jm-2026-01-21-s1-q43",
+    "pyq-jm-2026-04-02-s2-q30"
+   ],
+   "bhokal_topic": "Digital Electronics and Logic Gates",
+   "bhokal_subtopic": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit",
+   "topic_source": "model",
+   "n_real_19_26": 13,
+   "real_levels": {
+    "easy": 3,
+    "medium": 10,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 13 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-21-s1-q43",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2026-01-21-s1-q43-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-31-s1-phy-02",
+    "medium": "pyq-jm-2026-01-21-s1-q43"
+   }
+  },
+  {
+   "id": "SE27",
+   "name": "Trace a gate circuit: truth table or output for given inputs",
+   "deciding_idea": "Push each input combination gate by gate, writing intermediate outputs, to get the full truth table, the output for a given input sequence, or the input that makes the output (LED/bulb) 1.",
+   "trap": "Skipping an inversion in the middle; checking only one LED when both must glow; reading multi-bit inputs as one number instead of bit by bit.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Digital Electronics and Logic Gates",
+   "subtopic": "Output of a combination of gates for given inputs",
+   "variants": [
+    "choose the truth table of a 2-3 gate circuit",
+    "output Y for listed input pairs",
+    "missing entries X, Y in a truth table",
+    "inputs that make a bulb/LED glow, or Y = 0 only when",
+    "4-bit binary inputs applied bit by bit (2026)",
+    "hard: 4-input circuit, find the input word that lights the LED (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the logic circuit (with LED/bulb when asked)"
+   },
+   "n_all": 24,
+   "n_2019_26": 24,
+   "years": {
+    "2019": 1,
+    "2020": 2,
+    "2021": 6,
+    "2024": 6,
+    "2025": 2,
+    "2026": 7
+   },
+   "last": 2026,
+   "importance": 17.29,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3JJSmIMeakj9PeaAVogH8",
+    "jee-hostserver001-MYfBE4uQklII9RvoaWjgy2xukexy21vc",
+    "jee-hostserver001-YUA7ZKVooE2ORZaY9A7k9k2k5hhynu8",
+    "jee-hostserver001-1kth0v03a",
+    "jee-hostserver001-jdWes30fJbnpbXzk2z1kmk7von0",
+    "pyq-jm-2021-02-25-s2-q20",
+    "pyq-jm-2021-03-16-s1-q27",
+    "pyq-jm-2021-07-27-s2-phy-A09",
+    "pyq-jm-2021-08-26-s2-q04",
+    "pyq-jm-2024-01-27-s2-phy-35",
+    "pyq-jm-2024-01-29-s2-q47",
+    "pyq-jm-2024-01-31-s2-phy-19",
+    "pyq-jm-2024-04-05-s1-phy-02",
+    "pyq-jm-2024-04-05-s2-phy-12",
+    "pyq-jm-2024-04-09-s2-phy-20",
+    "pyq-jm-2025-01-29-s2-phy-18",
+    "pyq-jm-2025-04-03-s2-phy-18",
+    "pyq-jm-2026-01-22-s1-q39",
+    "pyq-jm-2026-01-22-s2-q28",
+    "pyq-jm-2026-01-23-s2-q27",
+    "pyq-jm-2026-01-24-s2-q37",
+    "pyq-jm-2026-04-04-s1-q38",
+    "pyq-jm-2026-04-05-s1-q45",
+    "pyq-jm-2026-04-06-s2-phy-43"
+   ],
+   "bhokal_topic": "Digital Electronics and Logic Gates",
+   "bhokal_subtopic": "Output of a combination of gates for given inputs",
+   "topic_source": "model",
+   "n_real_19_26": 24,
+   "real_levels": {
+    "easy": 7,
+    "medium": 16,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 24 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-22-s2-q28",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2026-01-22-s2-q28-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-04-s1-q38",
+    "medium": "pyq-jm-2026-01-22-s2-q28",
+    "hard": "pyq-jm-2026-01-22-s1-q39"
+   }
+  },
+  {
+   "id": "SE29",
+   "name": "Boolean expression of a circuit, or circuit for an expression or truth table",
+   "deciding_idea": "Write the output gate by gate as a Boolean expression and simplify (De Morgan, A.A' = 0), or go backwards from an expression or truth table to the gate set that realises it.",
+   "trap": "Misplacing a bar (A'B' vs (AB)'); not simplifying to the option's form.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Digital Electronics and Logic Gates",
+   "subtopic": "Output of a combination of gates for given inputs",
+   "variants": [
+    "output expression of a circuit that gives XOR (AB' + A'B) (hard)",
+    "simplify a circuit's expression that collapses to 0 or AB",
+    "choose the circuit for a given truth table",
+    "hard: which gate set realises Y = AB'C + A'C' (counting AND/OR/NOT gates)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 75,
+    "what": "the gate circuit, or circuits as options"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.85,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-K4ghSQUMkqxYrQQIz7Xso",
+    "pyq-jm-2024-04-08-s1-phy-14",
+    "jee-hostserver001-m9ghxmry",
+    "pyq-jm-2025-04-03-s1-phy-03"
+   ],
+   "bhokal_topic": "Digital Electronics and Logic Gates",
+   "bhokal_subtopic": "Output of a combination of gates for given inputs",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 75,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-K4ghSQUMkqxYrQQIz7Xso",
+   "anchor_level": "hard",
+   "anchor_year": "2019",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/jee-hostserver001-K4ghSQUMkqxYrQQIz7Xso-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-04-03-s1-phy-03",
+    "hard": "jee-hostserver001-K4ghSQUMkqxYrQQIz7Xso"
+   }
+  },
+  {
+   "id": "SE30",
+   "name": "Gates built from switches and diodes",
+   "deciding_idea": "Diodes from the inputs to a common output with a resistor to ground act as OR; diodes from the output to the inputs with a pull-up act as AND; switches in series = AND, in parallel = OR (bulb/LED on = 1).",
+   "trap": "Swapping OR and AND by misreading diode direction or which side the resistor/supply is on.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Digital Electronics and Logic Gates",
+   "subtopic": "Gate action of switch, diode and LED circuits",
+   "variants": [
+    "two-diode circuit as OR/AND gate (2026)",
+    "diode gate from a table of input/output voltages",
+    "switch and LED gate"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the diode or switch circuit"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.987,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktjo1m3f",
+    "pyq-jm-2022-07-25-s1-phy-20",
+    "pyq-jm-2026-01-28-s2-q32"
+   ],
+   "bhokal_topic": "Digital Electronics and Logic Gates",
+   "bhokal_subtopic": "Gate action of switch, diode and LED circuits",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-07-25-s1-phy-20",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2022-07-25-s1-phy-20-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-28-s2-q32",
+    "medium": "pyq-jm-2022-07-25-s1-phy-20"
+   }
+  },
+  {
+   "id": "SE31",
+   "name": "Output waveform of a gate",
+   "deciding_idea": "Draw output pulse by pulse using the gate's truth table",
+   "trap": "Ignoring intervals where both pulses overlap or switch at the same instant; applying the wrong gate's truth table.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Digital Electronics and Logic Gates",
+   "subtopic": "Output waveform of a gate for given input pulses",
+   "variants": [
+    "output pulse of a gate for input pulses"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the input pulse trains"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.987,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-26-s2-phy-A09",
+    "pyq-jm-2022-06-27-s1-phy-19",
+    "pyq-jm-2026-04-08-s2-phy-45"
+   ],
+   "bhokal_topic": "Digital Electronics and Logic Gates",
+   "bhokal_subtopic": "Output waveform of a gate for given input pulses",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-08-s2-phy-45",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2026-04-08-s2-phy-45-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-08-s2-phy-45"
+   }
+  },
+  {
+   "id": "SE33",
+   "name": "Output waveform of a diode or Zener circuit for a varying input (clipping)",
+   "deciding_idea": "Follow the input through time: the diode (or Zener) is off until the input passes its cut-in (or breakdown) voltage, so the output follows the input there and is clamped at the cut-in (or V_Z) beyond it, separately for each half-cycle.",
+   "trap": "Clipping both halves when only one diode acts; forgetting a Zener conducts at about 0.7 V in forward bias.",
+   "level": "2-3",
+   "shape": "graph",
+   "topic": "p-n Junction and Diode Characteristics",
+   "subtopic": "Circuits with a real diode having a forward voltage drop",
+   "variants": [
+    "two opposite diodes across the output: output clamped at +-0.6 V",
+    "Zener across the output: flat at V_Z on one half-cycle, near 0 on the other",
+    "half-wave output of a diode-resistor circuit"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the circuit and the input waveform; options are output waveforms"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.672,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2020 (Q034), 2022 (Q087); were inside SE18 and SE15",
+   "question_ids": [
+    "pyq-jm-2022-06-28-s2-phy-19",
+    "pyq-jm-2020-09-04-s1-q19"
+   ],
+   "bhokal_topic": "p-n Junction and Diode Characteristics",
+   "bhokal_subtopic": "Circuits with a real diode having a forward voltage drop",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-28-s2-phy-19",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2022-06-28-s2-phy-19-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-28-s2-phy-19"
+   }
+  },
+  {
+   "id": "SE34",
+   "name": "Depletion width with unequal doping",
+   "deciding_idea": "The charge on the two sides is equal (N_A x_p = N_D x_n), so the depletion region extends farther into the lightly doped side; heavier doping overall gives a thinner depletion layer.",
+   "trap": "Saying the widths are equal, or that the region is wider on the heavily doped side.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "p-n Junction and Diode Characteristics",
+   "subtopic": "Formation of a p-n junction: diffusion, drift and depletion layer",
+   "variants": [
+    "which side has the wider depletion region for given N_A and N_D",
+    "ratio x_p/x_n from the doping ratio",
+    "heavy doping gives a thin depletion layer (Zener)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (Q143)",
+   "question_ids": [
+    "pyq-jm-2026-04-05-s2-q45"
+   ],
+   "bhokal_topic": "p-n Junction and Diode Characteristics",
+   "bhokal_subtopic": "Formation of a p-n junction: diffusion, drift and depletion layer",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-05-s2-q45",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/semiconductor-electronics/anchor_imgs/pyq-jm-2026-04-05-s2-q45.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-05-s2-q45"
+   }
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 131,
+  "real_mix": {
+   "easy": 41,
+   "medium": 53,
+   "hard": 6
+  },
+  "real_pic_share": 68,
+  "anchor_mix": {
+   "easy": 44,
+   "medium": 48,
+   "hard": 7
+  },
+  "n_anchors": 27,
+  "types_in_scope": 27,
+  "types_test_count_2": 6,
+  "questions_if_all_asked": 33,
+  "types_picture_yes": 13,
+  "types_picture_depends": 0
+ }
+}

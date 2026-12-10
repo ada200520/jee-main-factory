@@ -1,0 +1,1202 @@
+{
+ "schema": "aftertest.questions.v1",
+ "title": "JEE Main Chapter Test: Modern Physics",
+ "class": "12",
+ "subject": "Physics",
+ "chapter": "Modern Physics",
+ "exam_target": "jee_main",
+ "marks": {
+  "correct": 4,
+  "wrong": -1,
+  "blank": 0
+ },
+ "duration_minutes": 150,
+ "author": {
+  "kind": "claude",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-27"
+ },
+ "rights": "owned",
+ "questions": [
+  {
+   "id": "mp-ct-01",
+   "type": "mcq",
+   "type_id": "DN01",
+   "level": 2,
+   "level_reason": "Tests: photon energy E = hc/lambda; energy bookkeeping adds energies, not wavelengths.",
+   "question_text": "An atom at rest absorbs a photon of wavelength $310\\ \\mathrm{nm}$ and then returns to its original state by emitting two photons one after the other. The first emitted photon has wavelength $496\\ \\mathrm{nm}$. Neglect recoil. The wavelength of the second emitted photon is close to (take $hc = 1240\\ \\mathrm{eV\\,nm}$)",
+   "options": [
+    {
+     "label": "A",
+     "text": "$186\\ \\mathrm{nm}$"
+    },
+    {
+     "label": "B",
+     "text": "$191\\ \\mathrm{nm}$"
+    },
+    {
+     "label": "C",
+     "text": "$806\\ \\mathrm{nm}$"
+    },
+    {
+     "label": "D",
+     "text": "$827\\ \\mathrm{nm}$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Absorbed: $E = 1240/310 = 4.0\\ \\mathrm{eV}$. First emitted: $1240/496 = 2.5\\ \\mathrm{eV}$.",
+    "Energy is conserved, so the second photon carries $4.0 - 2.5 = 1.5\\ \\mathrm{eV}$.",
+    "$\\lambda = 1240/1.5 \\approx 827\\ \\mathrm{nm}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-02",
+   "type": "mcq",
+   "type_id": "DN03",
+   "level": 3,
+   "level_reason": "Tests: force = rate of momentum transfer: P/c for the absorbed part, 2P/c for the reflected part.",
+   "question_text": "A parallel beam of light of power $60\\ \\mathrm{W}$ falls normally on a flat surface. The surface absorbs $40\\%$ of the light and reflects the remaining $60\\%$ straight back. The force exerted by the light on the surface is ($c = 3\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$)",
+   "options": [
+    {
+     "label": "A",
+     "text": "$2.0\\times10^{-7}\\ \\mathrm{N}$"
+    },
+    {
+     "label": "B",
+     "text": "$2.4\\times10^{-7}\\ \\mathrm{N}$"
+    },
+    {
+     "label": "C",
+     "text": "$3.2\\times10^{-7}\\ \\mathrm{N}$"
+    },
+    {
+     "label": "D",
+     "text": "$4.0\\times10^{-7}\\ \\mathrm{N}$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Absorbed part: $0.4\\times60 = 24\\ \\mathrm{W}$ gives $F_1 = P/c = 24/(3\\times10^8) = 0.8\\times10^{-7}\\ \\mathrm{N}$.",
+    "Reflected part: $36\\ \\mathrm{W}$ reverses its momentum, $F_2 = 2P/c = 72/(3\\times10^8) = 2.4\\times10^{-7}\\ \\mathrm{N}$.",
+    "Total $F = 3.2\\times10^{-7}\\ \\mathrm{N}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-03",
+   "type": "mcq",
+   "type_id": "DN06",
+   "level": 3,
+   "level_reason": "Tests: a product of sinusoids = sum of components at (a+b) and (a-b); the highest frequency component sets K_max; E = hbar omega.",
+   "question_text": "The electric field of a light wave falling on a metal surface is $E = E_0 \\sin\\left(4.5\\times10^{15}\\,t\\right)\\cos\\left(3.0\\times10^{15}\\,t\\right)$ (SI units, $t$ in seconds). The work function of the metal is $1.5\\ \\mathrm{eV}$. Take $\\dfrac{h}{2\\pi} = 6.6\\times10^{-16}\\ \\mathrm{eV\\,s}$. The maximum kinetic energy of the emitted photoelectrons is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$0.48\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "B",
+     "text": "$1.47\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "C",
+     "text": "$3.45\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "D",
+     "text": "$29.6\\ \\mathrm{eV}$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "$\\sin a\\cos b = \\frac12[\\sin(a+b) + \\sin(a-b)]$: the light contains $\\omega_1 = 7.5\\times10^{15}$ and $\\omega_2 = 1.5\\times10^{15}\\ \\mathrm{rad\\,s^{-1}}$.",
+    "The fastest electrons come from the highest frequency: $E = \\hbar\\omega_1 = 6.6\\times10^{-16}\\times7.5\\times10^{15} = 4.95\\ \\mathrm{eV}$.",
+    "$K_{max} = 4.95 - 1.5 = 3.45\\ \\mathrm{eV}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-04",
+   "type": "mcq",
+   "type_id": "DN10",
+   "level": 2,
+   "level_reason": "Tests: intensity sets the number of photoelectrons; frequency alone sets K_max and V_0; no time lag.",
+   "question_text": "Light of frequency $1.5\\,\\nu_0$ ($\\nu_0$ = threshold frequency) falls on a photocathode. The intensity is then halved, the frequency staying the same. Consider the statements: I. The saturation photocurrent becomes half. II. The maximum kinetic energy of the photoelectrons becomes half. III. Electrons now leave the surface only after a longer delay. IV. The stopping potential does not change. The correct statements are",
+   "options": [
+    {
+     "label": "A",
+     "text": "I and IV only"
+    },
+    {
+     "label": "B",
+     "text": "I and II only"
+    },
+    {
+     "label": "C",
+     "text": "I, III and IV only"
+    },
+    {
+     "label": "D",
+     "text": "IV only"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "Halving the intensity halves the number of photons per second, so half as many electrons: saturation current halves (I true).",
+    "Each electron still gets one photon of the same energy, so $K_{max}$ and $V_0$ do not change (II false, IV true).",
+    "Emission is instantaneous for any intensity above threshold frequency (III false)."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-05",
+   "type": "mcq",
+   "type_id": "DN22",
+   "level": 2,
+   "level_reason": "Tests: photon (particle) evidence vs wave evidence for light and for electrons.",
+   "question_text": "Consider these observations: I. Light can be polarised. II. Electrons accelerated through $54\\ \\mathrm{V}$ and directed at a nickel crystal give a strong scattered beam at one particular angle. III. Below a certain frequency, light of any intensity ejects no electrons from a given metal. IV. The maximum kinetic energy of the photoelectrons increases linearly with the frequency of the incident light. The observations that need the photon (particle) picture of light are",
+   "options": [
+    {
+     "label": "A",
+     "text": "III only"
+    },
+    {
+     "label": "B",
+     "text": "III and IV only"
+    },
+    {
+     "label": "C",
+     "text": "II and III only"
+    },
+    {
+     "label": "D",
+     "text": "I and II only"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "III: each electron takes the energy of one photon $h\\nu$; if $h\\nu < \\phi$ no amount of light helps: photon picture.",
+    "IV: $K_{max} = h\\nu - \\phi$, linear in $\\nu$ because each electron absorbs one photon of energy $h\\nu$; the wave picture ties the energy to intensity, not frequency: photon picture.",
+    "I is a wave (transverse-wave) property of light; II is the Davisson-Germer result, the wave nature of electrons. So III and IV."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-06",
+   "type": "mcq",
+   "type_id": "DN08",
+   "level": 3,
+   "level_reason": "Tests: K_max = E - phi: halving lambda more than doubles K_max; v_max proportional to sqrt(K_max), not to sqrt(photon energy).",
+   "question_text": "A metal has threshold wavelength $600\\ \\mathrm{nm}$. It is lit first by light of wavelength $400\\ \\mathrm{nm}$ and then by light of wavelength $200\\ \\mathrm{nm}$. The ratios $K_2/K_1$ of the maximum kinetic energies and $v_2/v_1$ of the maximum speeds of the photoelectrons (second light to first) are",
+   "options": [
+    {
+     "label": "A",
+     "text": "$2$ and $\\sqrt{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$4$ and $\\sqrt{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$4$ and $2$"
+    },
+    {
+     "label": "D",
+     "text": "$4$ and $4$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "$K = hc\\left(\\frac{1}{\\lambda} - \\frac{1}{\\lambda_0}\\right)$: $K_1 \\propto \\frac{1}{400} - \\frac{1}{600} = \\frac{1}{1200}$, $K_2 \\propto \\frac{1}{200} - \\frac{1}{600} = \\frac{4}{1200}$, so $K_2/K_1 = 4$.",
+    "$v \\propto \\sqrt{K}$, so $v_2/v_1 = 2$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-07",
+   "type": "mcq",
+   "type_id": "DN05",
+   "level": 4,
+   "level_reason": "Tests: photon energy of a hydrogen transition; Einstein equation K_max = E - phi; radius in a magnetic field r = sqrt(2mK)/(eB).",
+   "question_text": "Light from the $n = 4 \\to n = 2$ transition of hydrogen atoms ($E_n = -13.6/n^2\\ \\mathrm{eV}$) falls on a metal of work function $1.75\\ \\mathrm{eV}$. The fastest photoelectrons enter a uniform magnetic field of $1.0\\times10^{-4}\\ \\mathrm{T}$ perpendicular to their velocity. The radius of their circular path is close to ($m_e = 9.0\\times10^{-31}\\ \\mathrm{kg}$, $e = 1.6\\times10^{-19}\\ \\mathrm{C}$)",
+   "options": [
+    {
+     "label": "A",
+     "text": "$2.1\\ \\mathrm{cm}$"
+    },
+    {
+     "label": "B",
+     "text": "$3.0\\ \\mathrm{cm}$"
+    },
+    {
+     "label": "C",
+     "text": "$4.3\\ \\mathrm{cm}$"
+    },
+    {
+     "label": "D",
+     "text": "$5.4\\ \\mathrm{cm}$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "Photon energy: $13.6\\left(\\frac14 - \\frac1{16}\\right) = 2.55\\ \\mathrm{eV}$.",
+    "$K_{max} = 2.55 - 1.75 = 0.80\\ \\mathrm{eV} = 1.28\\times10^{-19}\\ \\mathrm{J}$.",
+    "$p = \\sqrt{2mK} = \\sqrt{2\\times9.0\\times10^{-31}\\times1.28\\times10^{-19}} = 4.8\\times10^{-25}\\ \\mathrm{kg\\,m\\,s^{-1}}$.",
+    "$r = \\frac{p}{eB} = \\frac{4.8\\times10^{-25}}{1.6\\times10^{-19}\\times10^{-4}} = 0.030\\ \\mathrm{m} = 3.0\\ \\mathrm{cm}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-08",
+   "type": "mcq",
+   "type_id": "DN14",
+   "level": 2,
+   "level_reason": "Tests: lambda proportional to 1/sqrt(K): one third of lambda needs 9 times K.",
+   "question_text": "An electron, initially at rest, is accelerated through a potential difference of $100\\ \\mathrm{V}$; its de Broglie wavelength is then $\\lambda_1$. It is now accelerated further so that its de Broglie wavelength becomes $\\lambda_1/3$. The additional potential difference is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$125\\ \\mathrm{V}$"
+    },
+    {
+     "label": "B",
+     "text": "$200\\ \\mathrm{V}$"
+    },
+    {
+     "label": "C",
+     "text": "$800\\ \\mathrm{V}$"
+    },
+    {
+     "label": "D",
+     "text": "$900\\ \\mathrm{V}$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "$\\lambda = h/\\sqrt{2meV}$, so $\\lambda \\propto 1/\\sqrt{V}$.",
+    "$\\lambda_1/3$ needs $9$ times the energy: total $900\\ \\mathrm{V}$.",
+    "Additional $= 900 - 100 = 800\\ \\mathrm{V}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-09",
+   "type": "mcq",
+   "type_id": "DN15",
+   "level": 4,
+   "level_reason": "Tests: same K: lambda proportional to 1/sqrt(m); same V: K = qV, lambda proportional to 1/sqrt(mq); same lambda: same p, K proportional to 1/m.",
+   "question_text": "A deuteron (mass $2\\,\\mathrm{u}$, charge $+e$) and an alpha particle (mass $4\\,\\mathrm{u}$, charge $+2e$) are compared in three cases: (i) both have the same kinetic energy; (ii) both are accelerated from rest through the same potential difference; (iii) both have the same de Broglie wavelength. The values of $\\lambda_d/\\lambda_\\alpha$ in (i), $\\lambda_d/\\lambda_\\alpha$ in (ii) and $K_d/K_\\alpha$ in (iii) are respectively",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\sqrt{2},\\ 2,\\ 2$"
+    },
+    {
+     "label": "B",
+     "text": "$\\sqrt{2},\\ \\sqrt{2},\\ 2$"
+    },
+    {
+     "label": "C",
+     "text": "$\\sqrt{2},\\ 2,\\ \\frac12$"
+    },
+    {
+     "label": "D",
+     "text": "$2,\\ 4,\\ 2$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "(i) $\\lambda = h/\\sqrt{2mK}$: $\\lambda_d/\\lambda_\\alpha = \\sqrt{m_\\alpha/m_d} = \\sqrt{2}$.",
+    "(ii) $K = qV$: $\\lambda \\propto 1/\\sqrt{mq}$, $\\lambda_d/\\lambda_\\alpha = \\sqrt{(4\\times2)/(2\\times1)} = 2$.",
+    "(iii) equal $\\lambda$ means equal momentum; $K = p^2/2m$: $K_d/K_\\alpha = m_\\alpha/m_d = 2$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-10",
+   "type": "mcq",
+   "type_id": "DN19",
+   "level": 3,
+   "level_reason": "Tests: lambda gives momentum p = h/lambda; momentum is conserved as a vector in the sticking collision.",
+   "question_text": "Two particles move at right angles to each other with de Broglie wavelengths $3.0\\ \\mathrm{pm}$ and $4.0\\ \\mathrm{pm}$. They collide and stick together. The de Broglie wavelength of the combined particle is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$1.71\\ \\mathrm{pm}$"
+    },
+    {
+     "label": "B",
+     "text": "$2.4\\ \\mathrm{pm}$"
+    },
+    {
+     "label": "C",
+     "text": "$3.5\\ \\mathrm{pm}$"
+    },
+    {
+     "label": "D",
+     "text": "$5.0\\ \\mathrm{pm}$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "$p_1 = h/3$, $p_2 = h/4$ (in pm units), at right angles.",
+    "Momentum is conserved: $p = h\\sqrt{\\frac19 + \\frac1{16}} = \\frac{5h}{12}$.",
+    "$\\lambda = h/p = 12/5 = 2.4\\ \\mathrm{pm}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-11",
+   "type": "mcq",
+   "type_id": "DN20",
+   "level": 3,
+   "level_reason": "Tests: thermal (rms) lambda = h/sqrt(3mkT): equal lambda needs equal mT, T in kelvin.",
+   "question_text": "Helium atoms (molar mass $4\\ \\mathrm{g\\,mol^{-1}}$) moving with the rms speed of a gas at $27\\,^{\\circ}\\mathrm{C}$ have the same de Broglie wavelength as neon atoms (molar mass $20\\ \\mathrm{g\\,mol^{-1}}$) moving with the rms speed of a gas at temperature",
+   "options": [
+    {
+     "label": "A",
+     "text": "$-213\\,^{\\circ}\\mathrm{C}$"
+    },
+    {
+     "label": "B",
+     "text": "$5.4\\,^{\\circ}\\mathrm{C}$"
+    },
+    {
+     "label": "C",
+     "text": "$60\\,^{\\circ}\\mathrm{C}$"
+    },
+    {
+     "label": "D",
+     "text": "$1227\\,^{\\circ}\\mathrm{C}$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "$\\lambda = h/\\sqrt{3mkT}$: equal $\\lambda$ needs equal $mT$.",
+    "$T_{Ne} = 300\\times\\frac{4}{20} = 60\\ \\mathrm{K}$.",
+    "$60\\ \\mathrm{K} = -213\\,^{\\circ}\\mathrm{C}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-12",
+   "type": "mcq",
+   "type_id": "DN21a",
+   "level": 3,
+   "level_reason": "Tests: magnetic force does no work: speed and lambda unchanged; electric field changes the speed: lambda(t) = h/(m v(t)), force on an electron is opposite to E.",
+   "question_text": "An electron moving with speed $v_0$ along $+x$ enters, at $t = 0$, one of two regions: (P) a uniform magnetic field along $+z$; (Q) a uniform electric field $E_0$ along $-x$. Ignore gravity. At time $t = \\dfrac{m v_0}{2eE_0}$, the ratio $\\lambda_Q/\\lambda_P$ of its de Broglie wavelengths in the two cases is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$4/9$"
+    },
+    {
+     "label": "B",
+     "text": "$2/3$"
+    },
+    {
+     "label": "C",
+     "text": "$1$"
+    },
+    {
+     "label": "D",
+     "text": "$2$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "(P) The magnetic force is perpendicular to the velocity and does no work: speed stays $v_0$, $\\lambda_P = h/(mv_0)$.",
+    "(Q) Force on the electron $= -e(-E_0\\hat{i}) = +eE_0\\hat{i}$, along its motion: $v = v_0 + \\frac{eE_0}{m}t = 1.5\\,v_0$.",
+    "$\\lambda_Q/\\lambda_P = v_0/(1.5 v_0) = 2/3$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-13",
+   "type": "mcq",
+   "type_id": "AT01a",
+   "level": 3,
+   "level_reason": "Tests: closest approach: K = k(2e)(Ze)/r_0; impact parameter b = (r_0/2) cot(theta/2).",
+   "question_text": "Alpha particles of kinetic energy $6.0\\ \\mathrm{MeV}$ are directed at a thin foil of tin ($Z = 50$). Take $\\dfrac{e^2}{4\\pi\\varepsilon_0} = 1.44\\ \\mathrm{MeV\\,fm}$. The distance of closest approach in a head-on collision, and the impact parameter of an alpha particle scattered through $60^{\\circ}$, are respectively close to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$12\\ \\mathrm{fm}$ and $10.4\\ \\mathrm{fm}$"
+    },
+    {
+     "label": "B",
+     "text": "$24\\ \\mathrm{fm}$ and $6.9\\ \\mathrm{fm}$"
+    },
+    {
+     "label": "C",
+     "text": "$24\\ \\mathrm{fm}$ and $20.8\\ \\mathrm{fm}$"
+    },
+    {
+     "label": "D",
+     "text": "$24\\ \\mathrm{fm}$ and $41.6\\ \\mathrm{fm}$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Head-on: $K = \\frac{(2e)(Ze)}{4\\pi\\varepsilon_0 r_0}$, so $r_0 = \\frac{2\\times50\\times1.44}{6.0} = 24\\ \\mathrm{fm}$.",
+    "$b = \\frac{r_0}{2}\\cot\\frac{\\theta}{2} = 12\\cot30^{\\circ} = 12\\sqrt3 \\approx 20.8\\ \\mathrm{fm}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-14",
+   "type": "mcq",
+   "type_id": "AT02",
+   "level": 2,
+   "level_reason": "Tests: Rutherford: large-angle scattering shows a tiny, massive, positive nucleus; Bohr: photon only on a jump between stationary orbits.",
+   "question_text": "Statement I: The scattering of a few alpha particles through large angles in Rutherford's experiment showed that the positive charge of an atom is spread uniformly over its whole volume. Statement II: In Bohr's model, an atom emits radiation only when its electron jumps from a higher stationary orbit to a lower one, the photon energy being equal to the energy difference of the orbits. In the light of these statements,",
+   "options": [
+    {
+     "label": "A",
+     "text": "both Statement I and Statement II are true"
+    },
+    {
+     "label": "B",
+     "text": "both Statement I and Statement II are false"
+    },
+    {
+     "label": "C",
+     "text": "Statement I is true but Statement II is false"
+    },
+    {
+     "label": "D",
+     "text": "Statement I is false but Statement II is true"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Large-angle scattering needs a strong field from charge packed into a tiny nucleus; a uniform spread (Thomson model) cannot turn alpha particles back. Statement I is false.",
+    "Bohr's third postulate: no radiation in a stationary orbit; a photon $h\\nu = E_i - E_f$ on a jump. Statement II is true."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-15",
+   "type": "mcq",
+   "type_id": "AT06",
+   "level": 4,
+   "level_reason": "Tests: orbit holds n de Broglie wavelengths: 2 pi r = n lambda gives n; r proportional to n^2/Z, v proportional to Z/n; period T = 2 pi r/v (proportional to n^3/Z^2).",
+   "question_text": "In a $\\mathrm{He^{+}}$ ion the electron is in the orbit whose circumference holds exactly three de Broglie wavelengths of the electron. For the ground state of hydrogen take $r_1 = 0.53\\ \\text{\\AA}$ and $v_1 = 2.2\\times10^{6}\\ \\mathrm{m\\,s^{-1}}$. The time taken by the electron for one revolution in this orbit is close to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$3.41\\times10^{-16}\\ \\mathrm{s}$"
+    },
+    {
+     "label": "B",
+     "text": "$1.02\\times10^{-15}\\ \\mathrm{s}$"
+    },
+    {
+     "label": "C",
+     "text": "$2.04\\times10^{-15}\\ \\mathrm{s}$"
+    },
+    {
+     "label": "D",
+     "text": "$4.09\\times10^{-15}\\ \\mathrm{s}$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "$2\\pi r_n = n\\lambda$, three wavelengths, so $n = 3$.",
+    "For $Z = 2$: $r = 0.53\\times\\frac{9}{2} = 2.385\\ \\text{\\AA}$, $v = 2.2\\times10^6\\times\\frac{2}{3} = 1.467\\times10^6\\ \\mathrm{m\\,s^{-1}}$.",
+    "$T = \\frac{2\\pi r}{v} = \\frac{2\\pi\\times2.385\\times10^{-10}}{1.467\\times10^6} \\approx 1.02\\times10^{-15}\\ \\mathrm{s}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-16",
+   "type": "mcq",
+   "type_id": "AT13",
+   "level": 4,
+   "level_reason": "Tests: E_n = -13.6 Z^2/n^2 eV fixes the new level n; L = nh/2 pi; K = -E in a Bohr orbit.",
+   "question_text": "A $\\mathrm{He^{+}}$ ion in its ground state absorbs a photon of energy $48.36\\ \\mathrm{eV}$ (take $E_n = -13.6\\,Z^2/n^2\\ \\mathrm{eV}$). In its new state, the orbital angular momentum and the kinetic energy of the electron are respectively",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\dfrac{3h}{2\\pi}$ and $6.04\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\dfrac{3h}{2\\pi}$ and $12.09\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\dfrac{3h}{2\\pi}$ and $48.36\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "D",
+     "text": "$3h$ and $6.04\\ \\mathrm{eV}$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "Ground state of $\\mathrm{He^+}$: $-54.4\\ \\mathrm{eV}$; after absorption $-54.4 + 48.36 = -6.04\\ \\mathrm{eV} = -54.4/n^2$, so $n = 3$.",
+    "$L = \\frac{nh}{2\\pi} = \\frac{3h}{2\\pi}$.",
+    "In a Bohr orbit $K = -E = 6.04\\ \\mathrm{eV}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-17",
+   "type": "mcq",
+   "type_id": "AT08a",
+   "level": 3,
+   "level_reason": "Tests: force balance from the given U(r); Bohr quantisation mvr = nh/2pi, then E = K + U.",
+   "question_text": "A particle of mass $m$ moves in a circular orbit under a central potential energy $U(r) = k r^{3}$ ($k > 0$). If Bohr's quantisation of angular momentum is applied, the total energy of the particle in the $n$th orbit varies as $n^{y}$, where $y$ is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$-2$"
+    },
+    {
+     "label": "B",
+     "text": "$\\dfrac{2}{5}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\dfrac{6}{5}$"
+    },
+    {
+     "label": "D",
+     "text": "$2$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Force $|dU/dr| = 3kr^2 = \\frac{mv^2}{r}$, so $mv^2 = 3kr^3$.",
+    "$mvr = \\frac{nh}{2\\pi}$: $m^2v^2r^2 = 3kmr^5 \\propto n^2$, so $r \\propto n^{2/5}$.",
+    "$E = \\frac12 mv^2 + kr^3 = \\frac52 kr^3 \\propto n^{6/5}$, $y = \\frac65$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-18",
+   "type": "mcq",
+   "type_id": "AT08b",
+   "level": 2,
+   "level_reason": "Tests: energy levels proportional to the orbiting mass (r proportional to 1/m).",
+   "question_text": "In a muonic hydrogen atom the electron is replaced by a muon, which has the same charge and $207$ times the electron's mass. Treat the proton as infinitely heavy and use $E_n = -13.6/n^2\\ \\mathrm{eV}$ for hydrogen and $hc = 1240\\ \\mathrm{eV\\,nm}$. The wavelength of the photon emitted in the $n = 2 \\to n = 1$ transition of muonic hydrogen is close to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$0.00284\\ \\mathrm{nm}$"
+    },
+    {
+     "label": "B",
+     "text": "$0.59\\ \\mathrm{nm}$"
+    },
+    {
+     "label": "C",
+     "text": "$122\\ \\mathrm{nm}$"
+    },
+    {
+     "label": "D",
+     "text": "$2.5\\times10^{4}\\ \\mathrm{nm}$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "$E_n \\propto m$ (Bohr energy $= -\\frac{me^4}{8\\varepsilon_0^2h^2n^2}$), so every level is $207$ times deeper.",
+    "Photon energy $= 207\\times10.2 = 2111\\ \\mathrm{eV}$.",
+    "$\\lambda = 1240/2111 \\approx 0.59\\ \\mathrm{nm}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-19",
+   "type": "mcq",
+   "type_id": "AT11",
+   "level": 3,
+   "level_reason": "Tests: first line n2 = n1 + 1 gives R; series limit: n2 -> infinity.",
+   "question_text": "The longest wavelength in the Lyman series of hydrogen is $121.5\\ \\mathrm{nm}$. The shortest wavelength in the Paschen series of hydrogen is close to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$91.1\\ \\mathrm{nm}$"
+    },
+    {
+     "label": "B",
+     "text": "$273.4\\ \\mathrm{nm}$"
+    },
+    {
+     "label": "C",
+     "text": "$364.5\\ \\mathrm{nm}$"
+    },
+    {
+     "label": "D",
+     "text": "$820.1\\ \\mathrm{nm}$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Longest Lyman line: $\\frac{1}{121.5} = R\\left(1 - \\frac14\\right)$, so $\\frac1R = \\frac34\\times121.5 = 91.125\\ \\mathrm{nm}$.",
+    "Shortest Paschen line is the series limit: $\\frac{1}{\\lambda} = \\frac{R}{9}$, $\\lambda = 9\\times91.125 \\approx 820.1\\ \\mathrm{nm}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-20",
+   "type": "mcq",
+   "type_id": "AT15",
+   "level": 3,
+   "level_reason": "Tests: an electron can give any part of its energy; a photon must match a gap exactly; a sample excited up to n gives n(n-1)/2 lines.",
+   "question_text": "Two samples of hydrogen atoms are in the ground state ($E_n = -13.6/n^2\\ \\mathrm{eV}$). Sample P is bombarded with electrons of kinetic energy $12.4\\ \\mathrm{eV}$. Sample Q is illuminated with photons of energy $12.4\\ \\mathrm{eV}$. The numbers of different spectral lines emitted afterwards by P and by Q are respectively",
+   "options": [
+    {
+     "label": "A",
+     "text": "$2$ and $0$"
+    },
+    {
+     "label": "B",
+     "text": "$3$ and $0$"
+    },
+    {
+     "label": "C",
+     "text": "$3$ and $3$"
+    },
+    {
+     "label": "D",
+     "text": "$6$ and $0$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "Excitation energies from $n=1$: $n=2$: $10.2\\ \\mathrm{eV}$; $n=3$: $12.09\\ \\mathrm{eV}$; $n=4$: $12.75\\ \\mathrm{eV}$.",
+    "P: an electron can hand over any part of its $12.4\\ \\mathrm{eV}$, so atoms reach levels up to $n = 3$: $\\frac{3\\times2}{2} = 3$ lines.",
+    "Q: a photon is absorbed only if its whole energy matches a gap; $12.4\\ \\mathrm{eV}$ lies between $12.09$ and $12.75\\ \\mathrm{eV}$, matches none and is below $13.6\\ \\mathrm{eV}$, so nothing is absorbed: $0$ lines."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-21",
+   "type": "mcq",
+   "type_id": "AT09",
+   "level": 3,
+   "level_reason": "Tests: ionisation energy from level n = |E_n| = 13.6 Z^2/n^2; excitation energy = difference of the two levels.",
+   "question_text": "The electron of a $\\mathrm{Li^{2+}}$ ion is in the state $n = 2$. The minimum energies needed (i) to ionise the ion from this state and (ii) to excite the electron from this state to $n = 4$ are respectively ($E_n = -13.6\\,Z^2/n^2\\ \\mathrm{eV}$)",
+   "options": [
+    {
+     "label": "A",
+     "text": "$3.4\\ \\mathrm{eV}$ and $2.55\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "B",
+     "text": "$30.6\\ \\mathrm{eV}$ and $22.95\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "C",
+     "text": "$122.4\\ \\mathrm{eV}$ and $22.95\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "D",
+     "text": "$122.4\\ \\mathrm{eV}$ and $114.75\\ \\mathrm{eV}$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "$Z = 3$: $E_2 = -122.4/4 = -30.6\\ \\mathrm{eV}$, $E_4 = -122.4/16 = -7.65\\ \\mathrm{eV}$.",
+    "Ionisation from $n=2$: $30.6\\ \\mathrm{eV}$.",
+    "Excitation $2\\to4$: $30.6 - 7.65 = 22.95\\ \\mathrm{eV}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-22",
+   "type": "mcq",
+   "type_id": "AT18",
+   "level": 2,
+   "level_reason": "Tests: electron capture: photon energy = kinetic energy + binding energy of the level.",
+   "question_text": "A free electron of kinetic energy $2.0\\ \\mathrm{eV}$, far from a proton, is captured by it into the $n = 2$ level of hydrogen ($E_n = -13.6/n^2\\ \\mathrm{eV}$), and a single photon is emitted. The energy of this photon is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$1.4\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "B",
+     "text": "$2.0\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "C",
+     "text": "$3.4\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "D",
+     "text": "$5.4\\ \\mathrm{eV}$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Initial energy of the electron-proton system: $+2.0\\ \\mathrm{eV}$ (zero potential energy far apart).",
+    "Final: $E_2 = -3.4\\ \\mathrm{eV}$.",
+    "Photon $= 2.0 - (-3.4) = 5.4\\ \\mathrm{eV}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-23",
+   "type": "mcq",
+   "type_id": "NU01",
+   "level": 3,
+   "level_reason": "Tests: R proportional to A^(1/3), so A proportional to R^3; nuclear density is the same for all nuclei.",
+   "question_text": "Nucleus X has mass number $27$ and radius $3.6\\ \\mathrm{fm}$. Nucleus Y has radius $7.2\\ \\mathrm{fm}$. The mass number of Y and the ratio $\\rho_X/\\rho_Y$ of the nuclear densities are respectively",
+   "options": [
+    {
+     "label": "A",
+     "text": "$54$ and $1$"
+    },
+    {
+     "label": "B",
+     "text": "$216$ and $\\frac18$"
+    },
+    {
+     "label": "C",
+     "text": "$216$ and $1$"
+    },
+    {
+     "label": "D",
+     "text": "$216$ and $8$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "$R \\propto A^{1/3}$: $A_Y = 27\\times\\left(\\frac{7.2}{3.6}\\right)^3 = 216$.",
+    "Mass $\\propto A$ and volume $\\propto R^3 \\propto A$, so the density is the same: $\\rho_X/\\rho_Y = 1$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-24",
+   "type": "mcq",
+   "type_id": "NU09b",
+   "level": 2,
+   "level_reason": "Tests: BE per nucleon is higher for middle nuclei: splitting a heavy nucleus releases energy.",
+   "question_text": "Assertion (A): Energy is released when a nucleus of mass number about $240$ splits into two nuclei of mass number about $120$. Reason (R): The binding energy per nucleon of nuclei with mass number about $120$ is greater than that of nuclei with mass number about $240$. Choose the correct option.",
+   "options": [
+    {
+     "label": "A",
+     "text": "Both A and R are true and R is the correct explanation of A"
+    },
+    {
+     "label": "B",
+     "text": "Both A and R are true but R is not the correct explanation of A"
+    },
+    {
+     "label": "C",
+     "text": "A is true but R is false"
+    },
+    {
+     "label": "D",
+     "text": "A is false but R is true"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "The binding-energy curve peaks near $A \\approx 60$ and falls slowly: about $8.5\\ \\mathrm{MeV}$ per nucleon at $A \\approx 120$, about $7.6\\ \\mathrm{MeV}$ at $A \\approx 240$.",
+    "The products are more tightly bound, so the extra binding energy is released (fission). R explains A."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-25",
+   "type": "mcq",
+   "type_id": "NU11",
+   "level": 2,
+   "level_reason": "Tests: beta-plus: p -> n + e+ + neutrino; Z falls by 1, A unchanged.",
+   "question_text": "The nucleus ${}^{22}_{11}\\mathrm{Na}$ decays by $\\beta^{+}$ emission. The daughter nucleus and the process taking place inside the nucleus are ($\\nu$: neutrino, $\\bar{\\nu}$: antineutrino)",
+   "options": [
+    {
+     "label": "A",
+     "text": "${}^{22}_{10}\\mathrm{Ne}$; $p \\to n + e^{+} + \\nu$"
+    },
+    {
+     "label": "B",
+     "text": "${}^{22}_{10}\\mathrm{Ne}$; $p \\to n + e^{+} + \\bar{\\nu}$"
+    },
+    {
+     "label": "C",
+     "text": "${}^{22}_{12}\\mathrm{Mg}$; $n \\to p + e^{-} + \\bar{\\nu}$"
+    },
+    {
+     "label": "D",
+     "text": "${}^{21}_{10}\\mathrm{Ne}$; $p \\to n + e^{+} + \\nu$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "In $\\beta^+$ decay a proton changes into a neutron: $Z$ falls by 1, $A$ stays: ${}^{22}_{10}\\mathrm{Ne}$.",
+    "Charge and lepton number: $p \\to n + e^+ + \\nu$ (a positron comes with a neutrino; an electron comes with an antineutrino)."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-26",
+   "type": "mcq",
+   "type_id": "NU13",
+   "level": 4,
+   "level_reason": "Tests: A = lambda N gives the number present, N = A/lambda; mean life tau = T/ln 2 = 1/lambda; decay law run backwards: N_0 = N 2^(t/T); decayed = N_0 - N.",
+   "question_text": "The half-life of a radioactive substance is $6930\\ \\mathrm{s}$ (take $\\ln 2 = 0.693$). A sample of it is prepared at $t = 0$, and at $t = 13860\\ \\mathrm{s}$ its activity is measured to be $5.0\\times10^{8}\\ \\mathrm{Bq}$. The number of nuclei of the sample that have decayed between $t = 0$ and $t = 13860\\ \\mathrm{s}$ is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$5.0\\times10^{12}$"
+    },
+    {
+     "label": "B",
+     "text": "$1.04\\times10^{13}$"
+    },
+    {
+     "label": "C",
+     "text": "$1.5\\times10^{13}$"
+    },
+    {
+     "label": "D",
+     "text": "$2.0\\times10^{13}$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Mean life $\\tau = 1/\\lambda = T/\\ln2 = 6930/0.693 = 1.0\\times10^4\\ \\mathrm{s}$.",
+    "Nuclei present at $13860\\ \\mathrm{s}$: $N = A/\\lambda = A\\tau = 5.0\\times10^{8}\\times10^{4} = 5.0\\times10^{12}$.",
+    "$13860\\ \\mathrm{s} = 2$ half-lives, so $N_0 = 4N = 2.0\\times10^{13}$.",
+    "Decayed $= N_0 - N = 1.5\\times10^{13}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-27",
+   "type": "mcq",
+   "type_id": "AT19",
+   "level": 2,
+   "level_reason": "Tests: a series appears only if atoms reach a level above its lower level: Paschen (lower level 3) needs n = 4.",
+   "question_text": "Hydrogen atoms in the ground state are given energy (by absorbing photons of one fixed energy) so that the light they then emit contains at least one line of the Paschen series. The minimum energy each atom must absorb is ($E_n = -13.6/n^2\\ \\mathrm{eV}$)",
+   "options": [
+    {
+     "label": "A",
+     "text": "$0.66\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "B",
+     "text": "$1.51\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "C",
+     "text": "$12.09\\ \\mathrm{eV}$"
+    },
+    {
+     "label": "D",
+     "text": "$12.75\\ \\mathrm{eV}$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Paschen lines end on $n = 3$, so they start from $n \\ge 4$.",
+    "The atom must be raised from $n = 1$ to $n = 4$: $13.6\\left(1 - \\frac1{16}\\right) = 12.75\\ \\mathrm{eV}$.",
+    "From $n = 4$ it can emit the $4 \\to 3$ Paschen line."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-28",
+   "type": "mcq",
+   "type_id": "NU17",
+   "level": 3,
+   "level_reason": "Tests: successive decay: N_Q rises, peaks when lambda_P N_P = lambda_Q N_Q, then falls; N_R rises to N_0.",
+   "question_text": "A sample initially contains only $N_0$ nuclei of a radioactive substance P. P decays into Q, which is also radioactive and decays into a stable product R. Consider the statements: I. The number of Q nuclei is zero at $t = 0$, rises to a maximum and then falls. II. At the instant the number of Q nuclei is maximum, the activities of P and Q are equal. III. The number of R nuclei keeps increasing and approaches $N_0$. The correct statements are",
+   "options": [
+    {
+     "label": "A",
+     "text": "I and II only"
+    },
+    {
+     "label": "B",
+     "text": "I and III only"
+    },
+    {
+     "label": "C",
+     "text": "II and III only"
+    },
+    {
+     "label": "D",
+     "text": "I, II and III"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "$\\frac{dN_Q}{dt} = \\lambda_P N_P - \\lambda_Q N_Q$: Q starts at zero, grows while P feeds it, and dies away when P is used up (I true).",
+    "At the maximum $\\frac{dN_Q}{dt} = 0$, so $\\lambda_P N_P = \\lambda_Q N_Q$: equal activities (II true).",
+    "R is stable and only gains nuclei, tending to $N_0$ (III true)."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-29",
+   "type": "integer",
+   "type_id": "DN04",
+   "level": 4,
+   "level_reason": "Tests: threshold: only light with lambda < hc/phi ejects electrons; photons per second n = P/E; current i = eta n e.",
+   "question_text": "A lamp sends light of two wavelengths, $310\\ \\mathrm{nm}$ and $620\\ \\mathrm{nm}$, onto a photocathode of work function $2.5\\ \\mathrm{eV}$. The power falling on the cathode is $2.0\\ \\mathrm{mW}$ at each wavelength. Of the photons able to eject electrons, $10\\%$ actually do so. The saturation photocurrent, in $\\mu\\mathrm{A}$, is ______. ($hc = 1240\\ \\mathrm{eV\\,nm}$, $e = 1.6\\times10^{-19}\\ \\mathrm{C}$)",
+   "answer_int": 50,
+   "worked_solution": [
+    "Threshold wavelength $= 1240/2.5 = 496\\ \\mathrm{nm}$: only the $310\\ \\mathrm{nm}$ light ($4.0\\ \\mathrm{eV}$ photons) ejects electrons; the $620\\ \\mathrm{nm}$ light ($2.0\\ \\mathrm{eV}$) does not.",
+    "Photons per second at $310\\ \\mathrm{nm}$: $n = \\frac{2.0\\times10^{-3}}{4.0\\times1.6\\times10^{-19}} = 3.125\\times10^{15}\\ \\mathrm{s^{-1}}$.",
+    "$i = 0.10\\times3.125\\times10^{15}\\times1.6\\times10^{-19} = 5.0\\times10^{-5}\\ \\mathrm{A} = 50\\ \\mu\\mathrm{A}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-30",
+   "type": "integer",
+   "type_id": "DN07",
+   "level": 3,
+   "level_reason": "Tests: two Einstein equations on one metal: eliminate the unknown V_0 to get phi.",
+   "question_text": "When a metal surface is lit by light of wavelength $250\\ \\mathrm{nm}$, the stopping potential is three times the stopping potential obtained with light of wavelength $400\\ \\mathrm{nm}$. The work function of the metal is $x\\times10^{-1}\\ \\mathrm{eV}$. The value of $x$ is ______ (nearest integer). ($hc = 1240\\ \\mathrm{eV\\,nm}$)",
+   "answer_int": 22,
+   "worked_solution": [
+    "Photon energies: $1240/250 = 4.96\\ \\mathrm{eV}$, $1240/400 = 3.10\\ \\mathrm{eV}$.",
+    "$4.96 - \\phi = 3(3.10 - \\phi)$, so $2\\phi = 9.30 - 4.96 = 4.34$, $\\phi = 2.17\\ \\mathrm{eV}$.",
+    "$x = 22$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-31",
+   "type": "integer",
+   "type_id": "DN11",
+   "level": 3,
+   "level_reason": "Tests: slope of every V_0-nu line is h/e (parallel lines); phi = h nu - eV_0 from a point on the line; the nu-intercept is each metal's own threshold.",
+   "question_text": "In photoelectric experiments, the graphs of stopping potential $V_0$ against frequency $\\nu$ for two metals X and Y are straight lines. The line for X has slope $4.125\\times10^{-15}\\ \\mathrm{V\\,s}$ and meets the $\\nu$-axis at $5.0\\times10^{14}\\ \\mathrm{Hz}$. For metal Y, $V_0 = 1.30\\ \\mathrm{V}$ when $\\nu = 8.0\\times10^{14}\\ \\mathrm{Hz}$. Use the slope value given here. The work function of Y is $x\\times10^{-1}\\ \\mathrm{eV}$. The value of $x$ is ______ (nearest integer).",
+   "answer_int": 20,
+   "worked_solution": [
+    "The slope $h/e$ is the same for every metal, so the line for Y also has slope $4.125\\times10^{-15}\\ \\mathrm{V\\,s}$ (parallel to X).",
+    "$\\phi_Y/e = \\frac{h}{e}\\nu - V_0 = 4.125\\times10^{-15}\\times8.0\\times10^{14} - 1.30 = 3.30 - 1.30 = 2.00\\ \\mathrm{V}$.",
+    "$\\phi_Y = 2.00\\ \\mathrm{eV}$, $x = 20$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-32",
+   "type": "integer",
+   "type_id": "DN23",
+   "level": 3,
+   "level_reason": "Tests: X-ray cut-off: eV = hc/lambda_min; de Broglie lambda_e = h/sqrt(2 m eV): ratio = sqrt(2mc^2/eV).",
+   "question_text": "An X-ray tube is operated at $10.22\\ \\mathrm{kV}$. The ratio of the cut-off (minimum) wavelength of the X-rays to the de Broglie wavelength of the electrons striking the target is ______. (Treat the electrons non-relativistically; $m_ec^2 = 511\\ \\mathrm{keV}$.)",
+   "answer_int": 10,
+   "worked_solution": [
+    "Cut-off: the whole electron energy goes into one photon, $\\lambda_{min} = \\frac{hc}{eV}$.",
+    "Electron: $\\lambda_e = \\frac{h}{\\sqrt{2meV}}$.",
+    "$\\frac{\\lambda_{min}}{\\lambda_e} = \\frac{c\\sqrt{2meV}}{eV} = \\sqrt{\\frac{2mc^2}{eV}} = \\sqrt{\\frac{1022}{10.22}} = \\sqrt{100} = 10$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-33",
+   "type": "integer",
+   "type_id": "AT10",
+   "level": 2,
+   "level_reason": "Tests: Rydberg formula 1/lambda = R(1/n1^2 - 1/n2^2) for two members of one series.",
+   "question_text": "In the hydrogen spectrum, the ratio $\\dfrac{\\lambda(\\mathrm{H}_\\beta)}{\\lambda(\\mathrm{H}_\\gamma)}$ of the wavelengths of the Balmer lines $\\mathrm{H}_\\beta$ ($n = 4 \\to 2$) and $\\mathrm{H}_\\gamma$ ($n = 5 \\to 2$) is $\\dfrac{x}{75}$. The value of $x$ is ______.",
+   "answer_int": 84,
+   "worked_solution": [
+    "$\\mathrm{H}_\\beta$: $\\frac1\\lambda = R\\left(\\frac14 - \\frac1{16}\\right) = \\frac{3R}{16}$.",
+    "$\\mathrm{H}_\\gamma$: $\\frac1\\lambda = R\\left(\\frac14 - \\frac1{25}\\right) = \\frac{21R}{100}$.",
+    "$\\frac{\\lambda_\\beta}{\\lambda_\\gamma} = \\frac{21/100}{3/16} = \\frac{28}{25} = \\frac{84}{75}$, $x = 84$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-34",
+   "type": "integer",
+   "type_id": "AT16",
+   "level": 3,
+   "level_reason": "Tests: inelastic collision: momentum kept, so only the energy above the centre-of-mass share can excite: K_min = Delta E (1 + m/M).",
+   "question_text": "A helium atom moving with kinetic energy $K$ collides with a hydrogen atom at rest in its ground state. Only the hydrogen atom can be excited (helium's levels are far higher). Take the helium atom's mass as $4$ times the hydrogen atom's mass and $E_n = -13.6/n^2\\ \\mathrm{eV}$ for hydrogen. The minimum value of $K$, in $\\mathrm{eV}$, for which the hydrogen atom can be excited is ______ (nearest integer).",
+   "answer_int": 51,
+   "worked_solution": [
+    "Most energy is available when the atoms move together after the collision (perfectly inelastic).",
+    "Momentum: $4mv_0 = 5mv$; energy lost $= K - \\frac{4}{5}K = \\frac{K}{5}$.",
+    "It must reach $\\Delta E = 10.2\\ \\mathrm{eV}$: $K = 5\\times10.2 = 51\\ \\mathrm{eV}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-35",
+   "type": "integer",
+   "type_id": "AT17",
+   "level": 2,
+   "level_reason": "Tests: photon momentum E/c is taken up by the atom: v = E/(Mc).",
+   "question_text": "A hydrogen atom at rest emits a photon in the transition $n = 4 \\to n = 1$ ($E_n = -13.6/n^2\\ \\mathrm{eV}$). Mass of the hydrogen atom $= 1.67\\times10^{-27}\\ \\mathrm{kg}$, $e = 1.6\\times10^{-19}\\ \\mathrm{C}$, $c = 3\\times10^{8}\\ \\mathrm{m\\,s^{-1}}$. The recoil speed of the atom is $x\\times10^{-1}\\ \\mathrm{m\\,s^{-1}}$. The value of $x$ is ______ (nearest integer).",
+   "answer_int": 41,
+   "worked_solution": [
+    "Photon energy $= 13.6\\left(1 - \\frac1{16}\\right) = 12.75\\ \\mathrm{eV} = 2.04\\times10^{-18}\\ \\mathrm{J}$.",
+    "Momentum conservation: $Mv = \\frac{E}{c}$, $v = \\frac{2.04\\times10^{-18}}{1.67\\times10^{-27}\\times3\\times10^{8}} = 4.07\\ \\mathrm{m\\,s^{-1}}$.",
+    "$v \\approx 40.7\\times10^{-1}\\ \\mathrm{m\\,s^{-1}}$, $x = 41$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-36",
+   "type": "integer",
+   "type_id": "NU04",
+   "level": 3,
+   "level_reason": "Tests: mass defect = 2 m_p + 2 m_n - M; E = (Delta m) c^2 with 1 u = 931.5 MeV, then divide by A.",
+   "question_text": "Masses: proton $1.007276\\ \\mathrm{u}$, neutron $1.008665\\ \\mathrm{u}$, ${}^{4}\\mathrm{He}$ nucleus $4.001522\\ \\mathrm{u}$; $1\\ \\mathrm{u} = 931.5\\ \\mathrm{MeV}/c^2$. The binding energy per nucleon of ${}^{4}\\mathrm{He}$, in $\\mathrm{MeV}$, is ______ (nearest integer).",
+   "answer_int": 7,
+   "worked_solution": [
+    "Mass defect: $2(1.007276) + 2(1.008665) - 4.001522 = 0.030360\\ \\mathrm{u}$.",
+    "Binding energy $= 0.030360\\times931.5 = 28.28\\ \\mathrm{MeV}$.",
+    "Per nucleon: $28.28/4 = 7.07\\ \\mathrm{MeV}$, so $7$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-37",
+   "type": "integer",
+   "type_id": "NU09a",
+   "level": 4,
+   "level_reason": "Tests: balance A and Z to find the fragment Y; Q = BE(products) - BE(reactants); number of nuclei in the given mass times Q.",
+   "question_text": "In the fission ${}^{235}_{92}\\mathrm{U} + {}^{1}_{0}n \\to {}^{140}_{54}\\mathrm{Xe} + \\mathrm{Y} + 2\\,{}^{1}_{0}n$, take the binding energies per nucleon as ${}^{235}\\mathrm{U}$: $7.6\\ \\mathrm{MeV}$, ${}^{140}\\mathrm{Xe}$: $8.4\\ \\mathrm{MeV}$, Y: $8.6\\ \\mathrm{MeV}$. If all the nuclei in $2.35\\ \\mathrm{mg}$ of ${}^{235}\\mathrm{U}$ undergo this fission, the energy released is $x\\times10^{7}\\ \\mathrm{J}$. Take $N_A = 6.0\\times10^{23}\\ \\mathrm{mol^{-1}}$, $1\\ \\mathrm{MeV} = 1.6\\times10^{-13}\\ \\mathrm{J}$. The value of $x$ is ______ (nearest integer).",
+   "answer_int": 19,
+   "worked_solution": [
+    "Balance: $A_Y = 236 - 140 - 2 = 94$, $Z_Y = 92 - 54 = 38$.",
+    "$Q = 140(8.4) + 94(8.6) - 235(7.6) = 1176 + 808.4 - 1786 = 198.4\\ \\mathrm{MeV}$ (free neutrons have no binding energy).",
+    "Nuclei: $\\frac{2.35\\times10^{-3}}{235}\\times6.0\\times10^{23} = 6.0\\times10^{18}$.",
+    "$E = 6.0\\times10^{18}\\times198.4\\times1.6\\times10^{-13} = 1.90\\times10^{8}\\ \\mathrm{J} = 19.0\\times10^{7}\\ \\mathrm{J}$, $x = 19$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-38",
+   "type": "integer",
+   "type_id": "NU06",
+   "level": 4,
+   "level_reason": "Tests: Q = (mass in - mass out) c^2; decay at rest: equal and opposite momenta, K_alpha = Q (A-4)/A.",
+   "question_text": "A ${}^{226}\\mathrm{Ra}$ nucleus at rest decays as ${}^{226}\\mathrm{Ra} \\to {}^{222}\\mathrm{Rn} + \\alpha$. Atomic masses: ${}^{226}\\mathrm{Ra}$ $226.025410\\ \\mathrm{u}$, ${}^{222}\\mathrm{Rn}$ $222.017570\\ \\mathrm{u}$, ${}^{4}\\mathrm{He}$ $4.002603\\ \\mathrm{u}$; $1\\ \\mathrm{u} = 931.5\\ \\mathrm{MeV}/c^2$. The kinetic energy of the alpha particle is $x\\times10^{-1}\\ \\mathrm{MeV}$. The value of $x$ is ______ (nearest integer).",
+   "answer_int": 48,
+   "worked_solution": [
+    "$Q = (226.025410 - 222.017570 - 4.002603)\\times931.5 = 0.005237\\times931.5 = 4.878\\ \\mathrm{MeV}$.",
+    "Momentum is shared equally and opposite, so $K \\propto 1/m$: $K_\\alpha = Q\\times\\frac{222}{226} = 4.792\\ \\mathrm{MeV}$.",
+    "$x = 48$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-39",
+   "type": "integer",
+   "type_id": "NU10",
+   "level": 3,
+   "level_reason": "Tests: mass number fixes the number of alpha decays; then charge fixes the beta decays.",
+   "question_text": "${}^{237}_{93}\\mathrm{Np}$ decays through a series of alpha and beta-minus decays to ${}^{209}_{83}\\mathrm{Bi}$. The total number of alpha and beta particles emitted is ______.",
+   "answer_int": 11,
+   "worked_solution": [
+    "Only alpha decays change $A$: $(237 - 209)/4 = 7$ alpha decays.",
+    "Seven alphas lower $Z$ by 14, to $79$; reaching $83$ needs $4$ beta-minus decays.",
+    "Total $7 + 4 = 11$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "mp-ct-40",
+   "type": "integer",
+   "type_id": "NU16",
+   "level": 3,
+   "level_reason": "Tests: N_X/N_Y = (N_X0/N_Y0) 2^{-(t/T_X - t/T_Y)}: equal numbers when the factor is undone.",
+   "question_text": "Two radioactive samples X and Y have half-lives $1\\ \\mathrm{h}$ and $3\\ \\mathrm{h}$. At $t = 0$ sample X has $8$ times as many nuclei as sample Y. The numbers of undecayed nuclei of X and Y become equal after ______ minutes.",
+   "answer_int": 270,
+   "worked_solution": [
+    "$N_X = 8N_0\\,2^{-t/1}$, $N_Y = N_0\\,2^{-t/3}$ ($t$ in hours).",
+    "Equal when $8 = 2^{t - t/3} = 2^{2t/3}$, so $\\frac{2t}{3} = 3$, $t = 4.5\\ \\mathrm{h}$.",
+    "$4.5\\ \\mathrm{h} = 270$ minutes."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 27 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  }
+ ]
+}

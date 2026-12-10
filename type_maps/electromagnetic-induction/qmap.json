@@ -1,0 +1,592 @@
+{
+"Q001": {
+"id": "jee-hostserver001-uKfHsKpQPKa8APcC",
+"year": "2003",
+"skill": "Mutual inductance and induced emf in the neighbouring coil"
+},
+"Q002": {
+"id": "jee-hostserver001-vfWyqHhFmRrnwIx4",
+"year": "2003",
+"skill": "Self-inductance and self-induced emf: \u03a6 = LI and \u03b5 = \u2212L dI/dt"
+},
+"Q003": {
+"id": "jee-hostserver001-1jpI7M7Egal8X9QL",
+"year": "2004",
+"skill": "AC generator: emf of a rotating coil"
+},
+"Q004": {
+"id": "jee-hostserver001-BNakOfrO39szUS3t",
+"year": "2004",
+"skill": "Rotating or swinging rod, disc and loop in a magnetic field"
+},
+"Q005": {
+"id": "jee-hostserver001-U0L4kw1ReNaC9PQF",
+"year": "2004",
+"skill": "Induced charge and average emf: q = \u0394\u03a6/R"
+},
+"Q006": {
+"id": "jee-hostserver001-FxlPB9jcTe9N6KcM",
+"year": "2005",
+"skill": "Growth of current in an LR circuit"
+},
+"Q007": {
+"id": "jee-hostserver001-ItdkA2UL44A1iA1b",
+"year": "2006",
+"skill": "Faraday's law with flux given as a function of time or graph"
+},
+"Q008": {
+"id": "jee-hostserver001-ksDZGpPdqa85ZXsA",
+"year": "2006",
+"skill": "Decay of current in an LR circuit"
+},
+"Q009": {
+"id": "jee-hostserver001-xxjSa907za7ZQy9V",
+"year": "2008",
+"skill": "Mutual inductance of coaxial solenoids, loops and coil pairs"
+},
+"Q010": {
+"id": "jee-hostserver001-M5LsMeb48ZYu0c42",
+"year": "2010",
+"skill": "Sliding rod with several resistors or a circuit network"
+},
+"Q011": {
+"id": "jee-hostserver001-8ZYOzABkujn3sdfm",
+"year": "2011",
+"skill": "Motional emf of a straight conductor: \u03b5 = B\u2113v"
+},
+"Q012": {
+"id": "jee-hostserver001-t535UqWrP4k8kuJP",
+"year": "2012",
+"skill": "Eddy currents: cause, effects and uses"
+},
+"Q013": {
+"id": "jee-hostserver001-3vZjqnMh8d7OkCEtKaCgm",
+"year": "2017",
+"skill": "Mutual inductance of coaxial solenoids, loops and coil pairs"
+},
+"Q014": {
+"id": "jee-hostserver001-ALgW7DH8UjJowW2rcQ2Rd",
+"year": "2018",
+"skill": "AC generator: emf of a rotating coil"
+},
+"Q015": {
+"id": "jee-hostserver001-k2z8MsUISoQwokP0YEwmv",
+"year": "2018",
+"skill": "AC generator: emf of a rotating coil"
+},
+"Q016": {
+"id": "jee-hostserver001-CnUgW4A7b5n2YqdytnIvN",
+"year": "2019",
+"skill": "Motional emf of a straight conductor: \u03b5 = B\u2113v"
+},
+"Q017": {
+"id": "jee-hostserver001-G6knEI7jVv54jc1vhHZlm",
+"year": "2019",
+"skill": "Self-inductance of a solenoid, toroid and other coils"
+},
+"Q018": {
+"id": "jee-hostserver001-IcSQGRlXSXy4MRyzYODvD",
+"year": "2019",
+"skill": "Mutual inductance and induced emf in the neighbouring coil"
+},
+"Q019": {
+"id": "jee-hostserver001-Qndw2dUu3JFCJJmegFOuX",
+"year": "2019",
+"skill": "Induced charge and average emf: q = \u0394\u03a6/R"
+},
+"Q020": {
+"id": "jee-hostserver001-UXz0RHVxtrsGZBjzX23rsa0w2w9jx3ncwig",
+"year": "2019",
+"skill": "Loop entering or leaving a magnetic field region"
+},
+"Q021": {
+"id": "jee-hostserver001-cBSvlyrMPPjhU4YyaaDFY",
+"year": "2019",
+"skill": "Mutual inductance of coaxial solenoids, loops and coil pairs"
+},
+"Q022": {
+"id": "jee-hostserver001-seqhEB9BDu57xBsDYsWqi",
+"year": "2019",
+"skill": "Motion of a sliding rod under force, gravity or a capacitor"
+},
+"Q023": {
+"id": "pyq-jm-2019-01-10-s2-phy-09",
+"year": "2019",
+"skill": "Energy stored in an inductor and magnetic energy density"
+},
+"Q024": {
+"id": "pyq-jm-2019-01-12-s1-phy-30",
+"year": "2019",
+"skill": "Inductor at the instant of switching and in steady state"
+},
+"Q025": {
+"id": "jee-hostserver001-1ytEXlOBxQUEHU0EXHjgy2xukf3vcegf",
+"year": "2020",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q026": {
+"id": "jee-hostserver001-Fsz4fAbw2kazUASxfQ7k9k2k5f6q34s",
+"year": "2020",
+"skill": "AC generator: emf of a rotating coil"
+},
+"Q027": {
+"id": "jee-hostserver001-RjoDgmNZ1AdNATxKiz7k9k2k5dglzs4",
+"year": "2020",
+"skill": "Magnetic flux through a loop or coil"
+},
+"Q028": {
+"id": "jee-hostserver001-SdtVDvgJi6waffHOI8jgy2xukf22whdt",
+"year": "2020",
+"skill": "AC generator: emf of a rotating coil"
+},
+"Q029": {
+"id": "jee-hostserver001-UY0mQiu9gQoZ1Uy5rm7k9k2k5djjnvg",
+"year": "2020",
+"skill": "Faraday's law with flux given as a function of time or graph"
+},
+"Q030": {
+"id": "jee-hostserver001-ZOxrrAmB8tJWYzEw3Z7k9k2k5intpa5",
+"year": "2020",
+"skill": "Self-inductance and self-induced emf: \u03a6 = LI and \u03b5 = \u2212L dI/dt"
+},
+"Q031": {
+"id": "jee-hostserver001-mGKZBkNXIoIV2OoGRI7k9k2k5gy10ci",
+"year": "2020",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q032": {
+"id": "jee-hostserver001-ocbK6wJWvZ7prVZIQB7k9k2k5dvsvz6",
+"year": "2020",
+"skill": "Magnetic flux through a loop or coil"
+},
+"Q033": {
+"id": "jee-hostserver001-pPnzZj7VY2K8Ndq4lvjgy2xukev4xa4l",
+"year": "2020",
+"skill": "AC generator: emf of a rotating coil"
+},
+"Q034": {
+"id": "jee-hostserver001-qdJckTjSX35vhgIGYf7k9k2k5hh31x9",
+"year": "2020",
+"skill": "Growth of current in an LR circuit"
+},
+"Q035": {
+"id": "jee-hostserver001-x9a3dtv5JzPJz409Y3jgy2xukfos38cw",
+"year": "2020",
+"skill": "Moving rod or loop in a non-uniform field near a long wire"
+},
+"Q036": {
+"id": "pyq-jm-2020-09-04-s1-q15",
+"year": "2020",
+"skill": "Lenz's law and conservation of energy"
+},
+"Q037": {
+"id": "pyq-jm-2020-09-05-s1-phy-22",
+"year": "2020",
+"skill": "Mutual inductance of coaxial solenoids, loops and coil pairs"
+},
+"Q038": {
+"id": "jee-hostserver001-1krun4u4x",
+"year": "2021",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q039": {
+"id": "jee-hostserver001-1ktabt77x",
+"year": "2021",
+"skill": "Growth of current in an LR circuit"
+},
+"Q040": {
+"id": "jee-hostserver001-1ktbvdl4e",
+"year": "2021",
+"skill": "AC generator: emf of a rotating coil"
+},
+"Q041": {
+"id": "jee-hostserver001-1ktfm1au1",
+"year": "2021",
+"skill": "Loop entering or leaving a magnetic field region"
+},
+"Q042": {
+"id": "jee-hostserver001-1kth3zfh0",
+"year": "2021",
+"skill": "Mutual inductance of coaxial solenoids, loops and coil pairs"
+},
+"Q043": {
+"id": "jee-hostserver001-1ktjpr6q7",
+"year": "2021",
+"skill": "Direction of induced current in loops and coupled circuits"
+},
+"Q044": {
+"id": "jee-hostserver001-3LTmhImqV9RuPxxjym1kmlw2i3l",
+"year": "2021",
+"skill": "Growth of current in an LR circuit"
+},
+"Q045": {
+"id": "jee-hostserver001-QyNV06QndoSPsUZDwN1kmhp6rk2",
+"year": "2021",
+"skill": "Direction of induced current in loops and coupled circuits"
+},
+"Q046": {
+"id": "jee-hostserver001-TOC7q3W8KVUjoKaYLu1kluke710",
+"year": "2021",
+"skill": "Motional emf of a straight conductor: \u03b5 = B\u2113v"
+},
+"Q047": {
+"id": "jee-hostserver001-bFDGWBeDs2KAPlgQGx1krpmlxyu",
+"year": "2021",
+"skill": "Loop entering or leaving a magnetic field region"
+},
+"Q048": {
+"id": "jee-hostserver001-dIPKfRYQ1294ZL58rE1klryvhcd",
+"year": "2021",
+"skill": "Energy stored in an inductor and magnetic energy density"
+},
+"Q049": {
+"id": "pyq-jm-2021-02-24-s2-q11",
+"year": "2021",
+"skill": "Inductor at the instant of switching and in steady state"
+},
+"Q050": {
+"id": "pyq-jm-2021-03-16-s2-q05",
+"year": "2021",
+"skill": "Moving rod or loop in a non-uniform field near a long wire"
+},
+"Q051": {
+"id": "pyq-jm-2021-07-27-s2-phy-06",
+"year": "2021",
+"skill": "Faraday's law with flux given as a function of time or graph"
+},
+"Q052": {
+"id": "pyq-jm-2021-09-01-s2-q04",
+"year": "2021",
+"skill": "Sliding rod with several resistors or a circuit network"
+},
+"Q053": {
+"id": "pyq-jm-2021-09-01-s2-q05",
+"year": "2021",
+"skill": "Inductor at the instant of switching and in steady state"
+},
+"Q054": {
+"id": "jee-hostserver001-1l55kaare",
+"year": "2022",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q055": {
+"id": "jee-hostserver001-1l56wngns",
+"year": "2022",
+"skill": "Motional emf of a straight conductor: \u03b5 = B\u2113v"
+},
+"Q056": {
+"id": "jee-hostserver001-1l58d0pwq",
+"year": "2022",
+"skill": "Self-inductance and self-induced emf: \u03a6 = LI and \u03b5 = \u2212L dI/dt"
+},
+"Q057": {
+"id": "jee-hostserver001-1l58hyygn",
+"year": "2022",
+"skill": "Rotating or swinging rod, disc and loop in a magnetic field"
+},
+"Q058": {
+"id": "jee-hostserver001-1l5algfye",
+"year": "2022",
+"skill": "Energy stored in an inductor and magnetic energy density"
+},
+"Q059": {
+"id": "jee-hostserver001-1l5bcms89",
+"year": "2022",
+"skill": "AC generator: emf of a rotating coil"
+},
+"Q060": {
+"id": "jee-hostserver001-1l6f5xtfr",
+"year": "2022",
+"skill": "Faraday's law with flux given as a function of time or graph"
+},
+"Q061": {
+"id": "jee-hostserver001-1l6i3vj9u",
+"year": "2022",
+"skill": "Faraday's law with flux given as a function of time or graph"
+},
+"Q062": {
+"id": "jee-hostserver001-1l6ko9x70",
+"year": "2022",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q063": {
+"id": "pyq-jm-2022-06-26-s1-phy-12",
+"year": "2022",
+"skill": "Faraday's law with flux given as a function of time or graph"
+},
+"Q064": {
+"id": "pyq-jm-2022-06-26-s2-phy-13",
+"year": "2022",
+"skill": "Inductors in series and parallel"
+},
+"Q065": {
+"id": "pyq-jm-2022-07-28-s2-phy-27",
+"year": "2022",
+"skill": "Inductor at the instant of switching and in steady state"
+},
+"Q066": {
+"id": "jee-hostserver001-1lds9pijm",
+"year": "2023",
+"skill": "Loop entering or leaving a magnetic field region"
+},
+"Q067": {
+"id": "jee-hostserver001-1ldsqdpa1",
+"year": "2023",
+"skill": "Emf from a changing area, shape or orientation of a loop"
+},
+"Q068": {
+"id": "jee-hostserver001-1ldtxnbho",
+"year": "2023",
+"skill": "Motional emf of a straight conductor: \u03b5 = B\u2113v"
+},
+"Q069": {
+"id": "jee-hostserver001-1ldydq30q",
+"year": "2023",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q070": {
+"id": "jee-hostserver001-1lgp13fau",
+"year": "2023",
+"skill": "Induced charge and average emf: q = \u0394\u03a6/R"
+},
+"Q071": {
+"id": "jee-hostserver001-1lgrjzipn",
+"year": "2023",
+"skill": "Emf from a changing area, shape or orientation of a loop"
+},
+"Q072": {
+"id": "jee-hostserver001-1lgswnzlv",
+"year": "2023",
+"skill": "Eddy currents: cause, effects and uses"
+},
+"Q073": {
+"id": "jee-hostserver001-1lgvsfgid",
+"year": "2023",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q074": {
+"id": "jee-hostserver001-1lgyq6f6x",
+"year": "2023",
+"skill": "Motional emf of a straight conductor: \u03b5 = B\u2113v"
+},
+"Q075": {
+"id": "jee-hostserver001-1lh00v92a",
+"year": "2023",
+"skill": "Eddy currents: cause, effects and uses"
+},
+"Q076": {
+"id": "jee-hostserver001-1lh248pml",
+"year": "2023",
+"skill": "Emf from a changing area, shape or orientation of a loop"
+},
+"Q077": {
+"id": "jee-hostserver001-lgnyv190",
+"year": "2023",
+"skill": "Self-inductance and self-induced emf: \u03a6 = LI and \u03b5 = \u2212L dI/dt"
+},
+"Q078": {
+"id": "jee-hostserver001-lgnz3rl2",
+"year": "2023",
+"skill": "Rotating or swinging rod, disc and loop in a magnetic field"
+},
+"Q079": {
+"id": "jee-hostserver001-jaoe38c1lsc3ir9a",
+"year": "2024",
+"skill": "Induced charge and average emf: q = \u0394\u03a6/R"
+},
+"Q080": {
+"id": "jee-hostserver001-jaoe38c1lsc48f9n",
+"year": "2024",
+"skill": "Mutual inductance and induced emf in the neighbouring coil"
+},
+"Q081": {
+"id": "jee-hostserver001-jaoe38c1lsd8o0gk",
+"year": "2024",
+"skill": "Faraday's law with flux given as a function of time or graph"
+},
+"Q082": {
+"id": "jee-hostserver001-jaoe38c1lse6gmkn",
+"year": "2024",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q083": {
+"id": "jee-hostserver001-jaoe38c1lse6wdsx",
+"year": "2024",
+"skill": "Mutual inductance of coaxial solenoids, loops and coil pairs"
+},
+"Q084": {
+"id": "jee-hostserver001-jaoe38c1lsf27ly3",
+"year": "2024",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q085": {
+"id": "jee-hostserver001-jaoe38c1lsfmego3",
+"year": "2024",
+"skill": "Motional emf of a straight conductor: \u03b5 = B\u2113v"
+},
+"Q086": {
+"id": "jee-hostserver001-lsan61ku",
+"year": "2024",
+"skill": "Transformer: turns ratio, voltage, current and losses"
+},
+"Q087": {
+"id": "jee-hostserver001-lsank91r",
+"year": "2024",
+"skill": "AC generator: emf of a rotating coil"
+},
+"Q088": {
+"id": "jee-hostserver001-lsblf9zb",
+"year": "2024",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q089": {
+"id": "jee-hostserver001-lv2erkz0",
+"year": "2024",
+"skill": "Rotating or swinging rod, disc and loop in a magnetic field"
+},
+"Q090": {
+"id": "jee-hostserver001-lv9s25n4",
+"year": "2024",
+"skill": "Self-inductance and self-induced emf: \u03a6 = LI and \u03b5 = \u2212L dI/dt"
+},
+"Q091": {
+"id": "jee-hostserver001-lvb295dx",
+"year": "2024",
+"skill": "Self-inductance and self-induced emf: \u03a6 = LI and \u03b5 = \u2212L dI/dt"
+},
+"Q092": {
+"id": "pyq-jm-2024-01-30-s1-phy-30",
+"year": "2024",
+"skill": "Rotating or swinging rod, disc and loop in a magnetic field"
+},
+"Q093": {
+"id": "pyq-jm-2024-04-05-s1-phy-12",
+"year": "2024",
+"skill": "Mutual inductance of coaxial solenoids, loops and coil pairs"
+},
+"Q094": {
+"id": "pyq-jm-2024-04-09-s2-phy-06",
+"year": "2024",
+"skill": "Loop entering or leaving a magnetic field region"
+},
+"Q095": {
+"id": "jee-hostserver001-m6qkgtpo",
+"year": "2025",
+"skill": "AC generator: emf of a rotating coil"
+},
+"Q096": {
+"id": "jee-hostserver001-m6srn3xq",
+"year": "2025",
+"skill": "Self-inductance and self-induced emf: \u03a6 = LI and \u03b5 = \u2212L dI/dt"
+},
+"Q097": {
+"id": "jee2025-jee_main_2025_2301_s1_q49",
+"year": "2025",
+"skill": "Growth of current in an LR circuit"
+},
+"Q098": {
+"id": "jee2025-jee_main_2025_2801_s2_q33",
+"year": "2025",
+"skill": "Rotating or swinging rod, disc and loop in a magnetic field"
+},
+"Q099": {
+"id": "jee2025-jee_main_2025_2801_s2_q48",
+"year": "2025",
+"skill": "Motional emf of a straight conductor: \u03b5 = B\u2113v"
+},
+"Q100": {
+"id": "pyq-jm-2025-01-22-s2-phy-20",
+"year": "2025",
+"skill": "Loop entering or leaving a magnetic field region"
+},
+"Q101": {
+"id": "pyq-jm-2025-01-29-s1-phy-18",
+"year": "2025",
+"skill": "Mutual inductance and induced emf in the neighbouring coil"
+},
+"Q102": {
+"id": "pyq-jm-2025-04-04-s1-phy-23",
+"year": "2025",
+"skill": "Motional emf of a straight conductor: \u03b5 = B\u2113v"
+},
+"Q103": {
+"id": "pyq-jm-2026-01-21-s1-q39",
+"year": "2026",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q104": {
+"id": "pyq-jm-2026-01-21-s1-q42",
+"year": "2026",
+"skill": "Rod sliding on rails: current, force and power"
+},
+"Q105": {
+"id": "pyq-jm-2026-01-22-s1-q27",
+"year": "2026",
+"skill": "Direction of induced current in loops and coupled circuits"
+},
+"Q106": {
+"id": "pyq-jm-2026-01-22-s2-q34",
+"year": "2026",
+"skill": "Inductor at the instant of switching and in steady state"
+},
+"Q107": {
+"id": "pyq-jm-2026-01-22-s2-q47",
+"year": "2026",
+"skill": "AC generator: emf of a rotating coil"
+},
+"Q108": {
+"id": "pyq-jm-2026-01-23-s1-q38",
+"year": "2026",
+"skill": "Motional emf of a straight conductor: \u03b5 = B\u2113v"
+},
+"Q109": {
+"id": "pyq-jm-2026-01-23-s1-q46",
+"year": "2026",
+"skill": "Rotating or swinging rod, disc and loop in a magnetic field"
+},
+"Q110": {
+"id": "pyq-jm-2026-01-23-s2-q29",
+"year": "2026",
+"skill": "Emf from a changing area, shape or orientation of a loop"
+},
+"Q111": {
+"id": "pyq-jm-2026-01-23-s2-q42",
+"year": "2026",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q112": {
+"id": "pyq-jm-2026-04-02-s1-q38",
+"year": "2026",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q113": {
+"id": "pyq-jm-2026-04-02-s2-q43",
+"year": "2026",
+"skill": "Mutual inductance of coaxial solenoids, loops and coil pairs"
+},
+"Q114": {
+"id": "pyq-jm-2026-04-05-s2-q36",
+"year": "2026",
+"skill": "Rotating or swinging rod, disc and loop in a magnetic field"
+},
+"Q115": {
+"id": "pyq-jm-2026-04-05-s2-q50",
+"year": "2026",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q116": {
+"id": "pyq-jm-2026-04-06-s1-q42",
+"year": "2026",
+"skill": "Energy stored in an inductor and magnetic energy density"
+},
+"Q117": {
+"id": "pyq-jm-2026-04-06-s2-phy-39",
+"year": "2026",
+"skill": "Emf from a changing magnetic field in a fixed loop"
+},
+"Q118": {
+"id": "pyq-jm-2026-04-08-s2-phy-40",
+"year": "2026",
+"skill": "Self-inductance of a solenoid, toroid and other coils"
+}
+}

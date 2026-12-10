@@ -1,0 +1,482 @@
+{
+"Q001": {
+"id": "jee-hostserver001-rktozxqKIS8O2y9i",
+"year": "2004",
+"skill": "Chloroform, CCl4, freons, DDT and iodoform: preparation, reactions, uses and environmental effects"
+},
+"Q002": {
+"id": "jee-hostserver001-GhBslikI5bMiNL8W",
+"year": "2005",
+"skill": "SN2 reactivity of haloalkanes: steric hindrance, substrate type and leaving group"
+},
+"Q003": {
+"id": "jee-hostserver001-QFmlPkcfmI30FWXJ",
+"year": "2005",
+"skill": "Grignard reagent and metal coupling: Wurtz, Wurtz-Fittig and Corey-House reactions"
+},
+"Q004": {
+"id": "jee-hostserver001-wPDTgc0fl8jSpE8V",
+"year": "2005",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q005": {
+"id": "jee-hostserver001-jTckFpJDgkfdLvSi",
+"year": "2006",
+"skill": "Preparation of haloarenes: ring halogenation, Sandmeyer, Gattermann and Balz-Schiemann reactions"
+},
+"Q006": {
+"id": "pyq-aieee-2006-04-30-chem-p583c1n038",
+"year": "2006",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q007": {
+"id": "pyq-aieee-2006-04-30-chem-p583c1n039",
+"year": "2006",
+"skill": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen exchange"
+},
+"Q008": {
+"id": "jee-hostserver001-nuKrwIrs6tRqH8DK",
+"year": "2007",
+"skill": "SN2 reactivity of haloalkanes: steric hindrance, substrate type and leaving group"
+},
+"Q009": {
+"id": "jee-hostserver001-1NDiQGdoBtjRd5jW",
+"year": "2009",
+"skill": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen exchange"
+},
+"Q010": {
+"id": "jee-hostserver001-pt0ngDNZPnGnjyIX",
+"year": "2010",
+"skill": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolysis"
+},
+"Q011": {
+"id": "jee-hostserver001-WRAcl0x7FhcNvp4Z",
+"year": "2012",
+"skill": "Haloform and iodoform reaction: which compounds respond and what forms"
+},
+"Q012": {
+"id": "jee-hostserver001-uvAs196tZzWdZf85",
+"year": "2012",
+"skill": "Chloroform, CCl4, freons, DDT and iodoform: preparation, reactions, uses and environmental effects"
+},
+"Q013": {
+"id": "pyq-jm-2013-04-07-chem-p270c1n004",
+"year": "2013",
+"skill": "Stereochemistry: chiral centres, optical isomers, inversion, retention and racemisation"
+},
+"Q014": {
+"id": "pyq-jm-2013-04-07-chem-p585c1n004",
+"year": "2013",
+"skill": "Nucleophilic reactivity of haloarenes: resonance, nitro-group effect, benzyne, Dow process and AgNO3 test"
+},
+"Q015": {
+"id": "jee-hostserver001-QKjkxVH5bPaZitm7",
+"year": "2014",
+"skill": "Grignard reagent and metal coupling: Wurtz, Wurtz-Fittig and Corey-House reactions"
+},
+"Q016": {
+"id": "pyq-jm-2014-04-06-chem-p581c0n001",
+"year": "2014",
+"skill": "SN2 reactivity of haloalkanes: steric hindrance, substrate type and leaving group"
+},
+"Q017": {
+"id": "jee-hostserver001-7dmKpmZoRmckHRGv",
+"year": "2015",
+"skill": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen exchange"
+},
+"Q018": {
+"id": "jee-hostserver001-ubQhYAu8evYWN8lF",
+"year": "2017",
+"skill": "Addition of HX, X2 and HOX to alkenes: Markovnikov rule, peroxide effect and halohydrins"
+},
+"Q019": {
+"id": "jee-hostserver001-lq85iCEuexDvaQkD2cVT6",
+"year": "2019",
+"skill": "Addition of HX, X2 and HOX to alkenes: Markovnikov rule, peroxide effect and halohydrins"
+},
+"Q020": {
+"id": "jee-hostserver001-yJbMVAdqAXHeDT2BqQ3rsa0w2w9jx97q3kk",
+"year": "2019",
+"skill": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolysis"
+},
+"Q021": {
+"id": "pyq-jm-2019-01-09-s1-che-09",
+"year": "2019",
+"skill": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)"
+},
+"Q022": {
+"id": "pyq-jm-2019-01-11-s1-che-23",
+"year": "2019",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q023": {
+"id": "pyq-jm-2019-01-12-s2-che-30",
+"year": "2019",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q024": {
+"id": "pyq-jm-2020-09-03-s1-che-17",
+"year": "2020",
+"skill": "SN1 and SN2 mechanisms: steps, rate law and conditions that favour each"
+},
+"Q025": {
+"id": "pyq-jm-2020-09-04-s1-q44",
+"year": "2020",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q026": {
+"id": "pyq-jm-2020-09-04-s2-q40",
+"year": "2020",
+"skill": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolysis"
+},
+"Q027": {
+"id": "jee-hostserver001-1ktb4qore",
+"year": "2021",
+"skill": "Nucleophilic reactivity of haloarenes: resonance, nitro-group effect, benzyne, Dow process and AgNO3 test"
+},
+"Q028": {
+"id": "jee-hostserver001-1ktctgwvp",
+"year": "2021",
+"skill": "Naming and classifying haloalkanes and haloarenes"
+},
+"Q029": {
+"id": "jee-hostserver001-RE6l7z2cbCKAixju8T1kmiulz5l",
+"year": "2021",
+"skill": "Free-radical halogenation: alkanes, allylic and benzylic positions, NBS and toluene"
+},
+"Q030": {
+"id": "jee-hostserver001-eYgdeMnpmJqMuzfVFA1kmm0j0rh",
+"year": "2021",
+"skill": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)"
+},
+"Q031": {
+"id": "jee-hostserver001-kEoWBrlhNKzQ3BMs6p1kmj79kkb",
+"year": "2021",
+"skill": "Nucleophilic reactivity of haloarenes: resonance, nitro-group effect, benzyne, Dow process and AgNO3 test"
+},
+"Q032": {
+"id": "pyq-jm-2021-02-24-s1-q43",
+"year": "2021",
+"skill": "Grignard reagent and metal coupling: Wurtz, Wurtz-Fittig and Corey-House reactions"
+},
+"Q033": {
+"id": "pyq-jm-2021-02-24-s2-q45",
+"year": "2021",
+"skill": "Nucleophilic reactivity of haloarenes: resonance, nitro-group effect, benzyne, Dow process and AgNO3 test"
+},
+"Q034": {
+"id": "pyq-jm-2021-02-25-s1-che-18",
+"year": "2021",
+"skill": "Addition of HX, X2 and HOX to alkenes: Markovnikov rule, peroxide effect and halohydrins"
+},
+"Q035": {
+"id": "pyq-jm-2021-02-26-s2-che-A04",
+"year": "2021",
+"skill": "Preparation of haloarenes: ring halogenation, Sandmeyer, Gattermann and Balz-Schiemann reactions"
+},
+"Q036": {
+"id": "pyq-jm-2021-03-16-s1-q44",
+"year": "2021",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q037": {
+"id": "pyq-jm-2021-07-20-s1-che-12",
+"year": "2021",
+"skill": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolysis"
+},
+"Q038": {
+"id": "pyq-jm-2021-07-20-s2-che-11",
+"year": "2021",
+"skill": "Addition of HX, X2 and HOX to alkenes: Markovnikov rule, peroxide effect and halohydrins"
+},
+"Q039": {
+"id": "pyq-jm-2021-07-25-s2-q43",
+"year": "2021",
+"skill": "Physical properties and dipole moment of halogen compounds"
+},
+"Q040": {
+"id": "pyq-jm-2021-08-26-s1-q42",
+"year": "2021",
+"skill": "Free-radical halogenation: alkanes, allylic and benzylic positions, NBS and toluene"
+},
+"Q041": {
+"id": "pyq-jm-2021-08-27-s1-q43",
+"year": "2021",
+"skill": "Grignard reagent and metal coupling: Wurtz, Wurtz-Fittig and Corey-House reactions"
+},
+"Q042": {
+"id": "pyq-jm-2021-08-31-s2-q41",
+"year": "2021",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q043": {
+"id": "pyq-jm-2021-08-31-s2-q43",
+"year": "2021",
+"skill": "Grignard reagent and metal coupling: Wurtz, Wurtz-Fittig and Corey-House reactions"
+},
+"Q044": {
+"id": "jee-hostserver001-1l6gspr6x",
+"year": "2022",
+"skill": "Free-radical halogenation: alkanes, allylic and benzylic positions, NBS and toluene"
+},
+"Q045": {
+"id": "pyq-jm-2022-06-24-s2-che-29",
+"year": "2022",
+"skill": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen exchange"
+},
+"Q046": {
+"id": "pyq-jm-2022-06-26-s2-che-11",
+"year": "2022",
+"skill": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)"
+},
+"Q047": {
+"id": "pyq-jm-2022-06-27-s1-che-15",
+"year": "2022",
+"skill": "SN1 and SN2 mechanisms: steps, rate law and conditions that favour each"
+},
+"Q048": {
+"id": "pyq-jm-2022-06-29-s2-che-15",
+"year": "2022",
+"skill": "Nucleophilic reactivity of haloarenes: resonance, nitro-group effect, benzyne, Dow process and AgNO3 test"
+},
+"Q049": {
+"id": "pyq-jm-2022-07-25-s1-che-14",
+"year": "2022",
+"skill": "Stereochemistry: chiral centres, optical isomers, inversion, retention and racemisation"
+},
+"Q050": {
+"id": "pyq-jm-2022-07-28-s1-che-16",
+"year": "2022",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q051": {
+"id": "jee-hostserver001-1ldu0kss8",
+"year": "2023",
+"skill": "Stereochemistry: chiral centres, optical isomers, inversion, retention and racemisation"
+},
+"Q052": {
+"id": "jee-hostserver001-1ldyfs5ir",
+"year": "2023",
+"skill": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)"
+},
+"Q053": {
+"id": "jee-hostserver001-1lgyhghbp",
+"year": "2023",
+"skill": "Physical properties and dipole moment of halogen compounds"
+},
+"Q054": {
+"id": "jee-hostserver001-ldo9onxy",
+"year": "2023",
+"skill": "Chloroform, CCl4, freons, DDT and iodoform: preparation, reactions, uses and environmental effects"
+},
+"Q055": {
+"id": "pyq-jm-2023-04-08-s2-q73",
+"year": "2023",
+"skill": "Nucleophilic reactivity of haloarenes: resonance, nitro-group effect, benzyne, Dow process and AgNO3 test"
+},
+"Q056": {
+"id": "pyq-jm-2023-04-11-s2-q74",
+"year": "2023",
+"skill": "Nucleophilic reactivity of haloarenes: resonance, nitro-group effect, benzyne, Dow process and AgNO3 test"
+},
+"Q057": {
+"id": "jee-hostserver001-1lsg7n4xi",
+"year": "2024",
+"skill": "SN1 and SN2 mechanisms: steps, rate law and conditions that favour each"
+},
+"Q058": {
+"id": "jee-hostserver001-1lsgygvg4",
+"year": "2024",
+"skill": "Naming and classifying haloalkanes and haloarenes"
+},
+"Q059": {
+"id": "jee-hostserver001-jaoe38c1lse7c0dv",
+"year": "2024",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q060": {
+"id": "jee-hostserver001-jaoe38c1lsfjymym",
+"year": "2024",
+"skill": "Preparation of haloarenes: ring halogenation, Sandmeyer, Gattermann and Balz-Schiemann reactions"
+},
+"Q061": {
+"id": "jee-hostserver001-jaoe38c1lsfpev1i",
+"year": "2024",
+"skill": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)"
+},
+"Q062": {
+"id": "jee-hostserver001-luz2ux53",
+"year": "2024",
+"skill": "SN2 reactivity of haloalkanes: steric hindrance, substrate type and leaving group"
+},
+"Q063": {
+"id": "pyq-jm-2024-01-27-s1-che-01",
+"year": "2024",
+"skill": "Stereochemistry: chiral centres, optical isomers, inversion, retention and racemisation"
+},
+"Q064": {
+"id": "pyq-jm-2024-01-30-s1-che-09",
+"year": "2024",
+"skill": "Naming and classifying haloalkanes and haloarenes"
+},
+"Q065": {
+"id": "pyq-jm-2024-01-30-s1-che-17",
+"year": "2024",
+"skill": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen exchange"
+},
+"Q066": {
+"id": "pyq-jm-2024-01-31-s1-che-26",
+"year": "2024",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q067": {
+"id": "pyq-jm-2024-02-01-s1-che-02",
+"year": "2024",
+"skill": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)"
+},
+"Q068": {
+"id": "pyq-jm-2024-02-01-s2-che-18",
+"year": "2024",
+"skill": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen exchange"
+},
+"Q069": {
+"id": "pyq-jm-2024-04-04-s2-che-09",
+"year": "2024",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q070": {
+"id": "pyq-jm-2024-04-05-s1-che-28",
+"year": "2024",
+"skill": "Preparation of haloarenes: ring halogenation, Sandmeyer, Gattermann and Balz-Schiemann reactions"
+},
+"Q071": {
+"id": "pyq-jm-2024-04-05-s2-che-03",
+"year": "2024",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q072": {
+"id": "pyq-jm-2024-04-06-s2-che-04",
+"year": "2024",
+"skill": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen exchange"
+},
+"Q073": {
+"id": "pyq-jm-2024-04-08-s1-che-02",
+"year": "2024",
+"skill": "SN2 reactivity of haloalkanes: steric hindrance, substrate type and leaving group"
+},
+"Q074": {
+"id": "pyq-jm-2024-04-08-s2-che-06",
+"year": "2024",
+"skill": "Stereochemistry: chiral centres, optical isomers, inversion, retention and racemisation"
+},
+"Q075": {
+"id": "pyq-jm-2024-04-09-s2-che-10",
+"year": "2024",
+"skill": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolysis"
+},
+"Q076": {
+"id": "jee-hostserver001-m9fnuuqd",
+"year": "2025",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q077": {
+"id": "jee2025-jee_main_2025_2201_s2_q52",
+"year": "2025",
+"skill": "Grignard reagent and metal coupling: Wurtz, Wurtz-Fittig and Corey-House reactions"
+},
+"Q078": {
+"id": "jee2025-jee_main_2025_2301_s1_q58",
+"year": "2025",
+"skill": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen exchange"
+},
+"Q079": {
+"id": "jee2025-jee_main_2025_2401_s1_q62",
+"year": "2025",
+"skill": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)"
+},
+"Q080": {
+"id": "jee2025-jee_main_2025_2801_s1_q64",
+"year": "2025",
+"skill": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolysis"
+},
+"Q081": {
+"id": "pyq-jm-2025-01-22-s1-che-11",
+"year": "2025",
+"skill": "SN1 and SN2 mechanisms: steps, rate law and conditions that favour each"
+},
+"Q082": {
+"id": "pyq-jm-2025-01-24-s2-q62",
+"year": "2025",
+"skill": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)"
+},
+"Q083": {
+"id": "pyq-jm-2025-01-28-s1-che-05",
+"year": "2025",
+"skill": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)"
+},
+"Q084": {
+"id": "pyq-jm-2025-01-28-s2-che-17",
+"year": "2025",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q085": {
+"id": "pyq-jm-2025-01-28-s2-che-18",
+"year": "2025",
+"skill": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)"
+},
+"Q086": {
+"id": "pyq-jm-2025-01-29-s1-che-15",
+"year": "2025",
+"skill": "Nucleophilic reactivity of haloarenes: resonance, nitro-group effect, benzyne, Dow process and AgNO3 test"
+},
+"Q087": {
+"id": "pyq-jm-2025-04-02-s2-che-21",
+"year": "2025",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q088": {
+"id": "pyq-jm-2026-01-21-s2-q61",
+"year": "2026",
+"skill": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)"
+},
+"Q089": {
+"id": "pyq-jm-2026-01-21-s2-q65",
+"year": "2026",
+"skill": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolysis"
+},
+"Q090": {
+"id": "pyq-jm-2026-01-22-s1-q51",
+"year": "2026",
+"skill": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)"
+},
+"Q091": {
+"id": "pyq-jm-2026-01-22-s1-q65",
+"year": "2026",
+"skill": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolysis"
+},
+"Q092": {
+"id": "pyq-jm-2026-01-23-s1-q59",
+"year": "2026",
+"skill": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement"
+},
+"Q093": {
+"id": "pyq-jm-2026-04-02-s1-q64",
+"year": "2026",
+"skill": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolysis"
+},
+"Q094": {
+"id": "pyq-jm-2026-04-02-s2-q65",
+"year": "2026",
+"skill": "Naming and classifying haloalkanes and haloarenes"
+},
+"Q095": {
+"id": "pyq-jm-2026-04-04-s1-q65",
+"year": "2026",
+"skill": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen exchange"
+},
+"Q096": {
+"id": "pyq-jm-2026-04-05-s2-q72",
+"year": "2026",
+"skill": "Grignard reagent and metal coupling: Wurtz, Wurtz-Fittig and Corey-House reactions"
+}
+}

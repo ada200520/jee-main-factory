@@ -1,0 +1,882 @@
+{
+"Q001": {
+"id": "jee-hostserver001-5d6Ld5edVvT7r0SH",
+"year": "2002",
+"skill": "Approximations and binomial series for a fractional or negative index"
+},
+"Q002": {
+"id": "jee-hostserver001-v11RSlXUNBj0iZzn",
+"year": "2002",
+"skill": "Identities among binomial coefficients: Pascal's rule and symmetry"
+},
+"Q003": {
+"id": "jee-hostserver001-5xKBLBPPtldLjMPl",
+"year": "2003",
+"skill": "Approximations and binomial series for a fractional or negative index"
+},
+"Q004": {
+"id": "jee-hostserver001-0TpOHs7adCRBwUIj",
+"year": "2004",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q005": {
+"id": "jee-hostserver001-SwstiO1vnflVEJ5e",
+"year": "2004",
+"skill": "Middle term(s) of an expansion"
+},
+"Q006": {
+"id": "jee-hostserver001-cpKuiseKzcfD4PcY",
+"year": "2005",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q007": {
+"id": "jee-hostserver001-rTXLqH9tIJS0LPKw",
+"year": "2005",
+"skill": "Equal coefficients in two different expansions"
+},
+"Q008": {
+"id": "jee-hostserver001-hI198LyRc6DYt2by",
+"year": "2006",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q009": {
+"id": "jee-hostserver001-nV7NCqS5hYaVuBUA",
+"year": "2007",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q010": {
+"id": "jee-hostserver001-PmsYoXcOZSnaCuzH",
+"year": "2009",
+"skill": "Remainder and last digits of a large power"
+},
+"Q011": {
+"id": "jee-hostserver001-MdI6myzXplT0kKOP",
+"year": "2012",
+"skill": "Sum and difference of conjugate expansions (a+b)^n and (a-b)^n"
+},
+"Q012": {
+"id": "jee-hostserver001-3Hpkd6AMmJo5duCX",
+"year": "2013",
+"skill": "Term independent of x (constant term)"
+},
+"Q013": {
+"id": "jee-hostserver001-MegnCy5y6WH4JxsjLHqWr",
+"year": "2017",
+"skill": "Coefficient of a given power of x in one expansion"
+},
+"Q014": {
+"id": "jee-hostserver001-njUyy7DYscXbuI3Jxazra",
+"year": "2017",
+"skill": "Remainder and last digits of a large power"
+},
+"Q015": {
+"id": "jee-hostserver001-3TQ0nlDrlHmOpomuWHpzD",
+"year": "2019",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q016": {
+"id": "jee-hostserver001-AcHYxPg1DlPdQGa51uedV",
+"year": "2019",
+"skill": "Middle term(s) of an expansion"
+},
+"Q017": {
+"id": "jee-hostserver001-PTfHNLUxmzZnbpCIRr3rsa0w2w9jx5ztehd",
+"year": "2019",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q018": {
+"id": "jee-hostserver001-SVFbx781jSVe3AbPjftul",
+"year": "2019",
+"skill": "Rational, integral and irrational terms in an expansion"
+},
+"Q019": {
+"id": "jee-hostserver001-hSlHFjRByfCzOzj87g1j0",
+"year": "2019",
+"skill": "Remainder and last digits of a large power"
+},
+"Q020": {
+"id": "jee-hostserver001-toC7gwkJsULkHFwpDn3rsa0w2w9jxb4rh40",
+"year": "2019",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q021": {
+"id": "jee-hostserver001-yO8G2rHmbJfQTsDYPk3rsa0w2w9jx23emrp",
+"year": "2019",
+"skill": "Coefficient of a given power of x in one expansion"
+},
+"Q022": {
+"id": "jee-hostserver001-57I50P6FMvU7vioAmejgy2xukfjjs70u",
+"year": "2020",
+"skill": "Coefficient of a given power of x in one expansion"
+},
+"Q023": {
+"id": "jee-hostserver001-9JtYhkWW4qfFVXr41hjgy2xukf443l60",
+"year": "2020",
+"skill": "Term independent of x (constant term)"
+},
+"Q024": {
+"id": "jee-hostserver001-dPu5jf9EUPJ9Gi2nwLjgy2xukf0wsoo1",
+"year": "2020",
+"skill": "Rational, integral and irrational terms in an expansion"
+},
+"Q025": {
+"id": "jee-hostserver001-mSr47psylDpWgZwl9xjgy2xukf8zzatb",
+"year": "2020",
+"skill": "Multinomial theorem and trinomial expansions"
+},
+"Q026": {
+"id": "jee-hostserver001-mfa9gcoLNQtl4I0BUejgy2xukg0d0dyo",
+"year": "2020",
+"skill": "Term independent of x (constant term)"
+},
+"Q027": {
+"id": "jee-hostserver001-n2K8x8uBYrxmQfciha7k9k2k5itwjym",
+"year": "2020",
+"skill": "Multinomial theorem and trinomial expansions"
+},
+"Q028": {
+"id": "jee-hostserver001-teMqBnHZQ2oEeeo2dBjgy2xukewmb3vi",
+"year": "2020",
+"skill": "Term independent of x (constant term)"
+},
+"Q029": {
+"id": "jee-hostserver001-whKykbRukRrJZDlsAZ7k9k2k5hjr4v7",
+"year": "2020",
+"skill": "Sum and difference of conjugate expansions (a+b)^n and (a-b)^n"
+},
+"Q030": {
+"id": "jee-hostserver001-y6YAjngUyXiNUzKKBU7k9k2k5e343pn",
+"year": "2020",
+"skill": "Divisibility of expressions by powers of a number"
+},
+"Q031": {
+"id": "pyq-jm-2020-09-02-s2-q71",
+"year": "2020",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q032": {
+"id": "pyq-jm-2020-09-04-s1-q55",
+"year": "2020",
+"skill": "Identities among binomial coefficients: Pascal's rule and symmetry"
+},
+"Q033": {
+"id": "pyq-jm-2020-09-04-s2-q56",
+"year": "2020",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q034": {
+"id": "pyq-jm-2020-09-06-s1-q56",
+"year": "2020",
+"skill": "Remainder and last digits of a large power"
+},
+"Q035": {
+"id": "jee-hostserver001-1krq0nwdb",
+"year": "2021",
+"skill": "Rational, integral and irrational terms in an expansion"
+},
+"Q036": {
+"id": "jee-hostserver001-1krubh7ej",
+"year": "2021",
+"skill": "Term independent of x (constant term)"
+},
+"Q037": {
+"id": "jee-hostserver001-1krvyf364",
+"year": "2021",
+"skill": "Approximations and binomial series for a fractional or negative index"
+},
+"Q038": {
+"id": "jee-hostserver001-1krw2nhf2",
+"year": "2021",
+"skill": "Middle term(s) of an expansion"
+},
+"Q039": {
+"id": "jee-hostserver001-1krw3ge50",
+"year": "2021",
+"skill": "Term independent of x (constant term)"
+},
+"Q040": {
+"id": "jee-hostserver001-1krxgk2ja",
+"year": "2021",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q041": {
+"id": "jee-hostserver001-1krz59pdx",
+"year": "2021",
+"skill": "Rational, integral and irrational terms in an expansion"
+},
+"Q042": {
+"id": "jee-hostserver001-1krzmg688",
+"year": "2021",
+"skill": "Approximations and binomial series for a fractional or negative index"
+},
+"Q043": {
+"id": "jee-hostserver001-1krzrliu5",
+"year": "2021",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q044": {
+"id": "jee-hostserver001-1ks07cgn0",
+"year": "2021",
+"skill": "Equal coefficients in two different expansions"
+},
+"Q045": {
+"id": "jee-hostserver001-1ktisyc5x",
+"year": "2021",
+"skill": "Term independent of x (constant term)"
+},
+"Q046": {
+"id": "jee-hostserver001-1ktkde0y0",
+"year": "2021",
+"skill": "Multinomial theorem and trinomial expansions"
+},
+"Q047": {
+"id": "jee-hostserver001-3EvGB4JDbb7CRrEJIt1kmknn38u",
+"year": "2021",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q048": {
+"id": "jee-hostserver001-H3IeTt4KAIUgRCZ0P31kmjb2rhf",
+"year": "2021",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q049": {
+"id": "jee-hostserver001-YzDnj4t7QGMWPSQlHa1kmm40p2r",
+"year": "2021",
+"skill": "Term independent of x (constant term)"
+},
+"Q050": {
+"id": "jee-hostserver001-jHrylvcW7IqT8Wci3y1kmhx5zo4",
+"year": "2021",
+"skill": "Rational, integral and irrational terms in an expansion"
+},
+"Q051": {
+"id": "pyq-jm-2021-02-24-s1-q64",
+"year": "2021",
+"skill": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)"
+},
+"Q052": {
+"id": "pyq-jm-2021-02-25-s2-q83",
+"year": "2021",
+"skill": "Remainder and last digits of a large power"
+},
+"Q053": {
+"id": "pyq-jm-2021-02-25-s2-q87",
+"year": "2021",
+"skill": "Remainder and last digits of a large power"
+},
+"Q054": {
+"id": "pyq-jm-2021-02-26-s1-mat-03",
+"year": "2021",
+"skill": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)"
+},
+"Q055": {
+"id": "pyq-jm-2021-02-26-s1-mat-A02",
+"year": "2021",
+"skill": "Term independent of x (constant term)"
+},
+"Q056": {
+"id": "pyq-jm-2021-03-16-s1-q72",
+"year": "2021",
+"skill": "Sum of coefficients: putting x = 1, x = -1 or another value"
+},
+"Q057": {
+"id": "pyq-jm-2021-03-16-s2-q87",
+"year": "2021",
+"skill": "Sum of coefficients: putting x = 1, x = -1 or another value"
+},
+"Q058": {
+"id": "pyq-jm-2021-03-17-s1-q83",
+"year": "2021",
+"skill": "Remainder and last digits of a large power"
+},
+"Q059": {
+"id": "pyq-jm-2021-03-17-s2-q76",
+"year": "2021",
+"skill": "Sums of squares and products of binomial coefficients"
+},
+"Q060": {
+"id": "pyq-jm-2021-07-20-s1-mat-14",
+"year": "2021",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q061": {
+"id": "pyq-jm-2021-07-20-s2-mat-05",
+"year": "2021",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q062": {
+"id": "pyq-jm-2021-07-25-s2-q83",
+"year": "2021",
+"skill": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)"
+},
+"Q063": {
+"id": "pyq-jm-2021-08-26-s1-q66",
+"year": "2021",
+"skill": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)"
+},
+"Q064": {
+"id": "pyq-jm-2021-08-26-s2-q83",
+"year": "2021",
+"skill": "Sums of squares and products of binomial coefficients"
+},
+"Q065": {
+"id": "pyq-jm-2021-08-27-s1-q80",
+"year": "2021",
+"skill": "Sums of squares and products of binomial coefficients"
+},
+"Q066": {
+"id": "pyq-jm-2021-08-27-s2-q83",
+"year": "2021",
+"skill": "Remainder and last digits of a large power"
+},
+"Q067": {
+"id": "pyq-jm-2021-09-01-s2-q86",
+"year": "2021",
+"skill": "Greatest term and greatest coefficient"
+},
+"Q068": {
+"id": "jee-hostserver001-1l545j8gt",
+"year": "2022",
+"skill": "Multinomial theorem and trinomial expansions"
+},
+"Q069": {
+"id": "jee-hostserver001-1l54uczwv",
+"year": "2022",
+"skill": "Coefficient of a given power of x in one expansion"
+},
+"Q070": {
+"id": "jee-hostserver001-1l55h6lp9",
+"year": "2022",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q071": {
+"id": "jee-hostserver001-1l57p2f15",
+"year": "2022",
+"skill": "Coefficient of a given power of x in one expansion"
+},
+"Q072": {
+"id": "jee-hostserver001-1l587i0nd",
+"year": "2022",
+"skill": "Remainder and last digits of a large power"
+},
+"Q073": {
+"id": "jee-hostserver001-1l59jwnfk",
+"year": "2022",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q074": {
+"id": "jee-hostserver001-1l59l7q3l",
+"year": "2022",
+"skill": "Sum of coefficients: putting x = 1, x = -1 or another value"
+},
+"Q075": {
+"id": "jee-hostserver001-1l5ai3wa2",
+"year": "2022",
+"skill": "Remainder and last digits of a large power"
+},
+"Q076": {
+"id": "jee-hostserver001-1l5bb3q9d",
+"year": "2022",
+"skill": "Remainder and last digits of a large power"
+},
+"Q077": {
+"id": "jee-hostserver001-1l5c0s15h",
+"year": "2022",
+"skill": "Remainder and last digits of a large power"
+},
+"Q078": {
+"id": "jee-hostserver001-1l5vzfdaf",
+"year": "2022",
+"skill": "Term independent of x (constant term)"
+},
+"Q079": {
+"id": "jee-hostserver001-1l6dx5rjl",
+"year": "2022",
+"skill": "Term independent of x (constant term)"
+},
+"Q080": {
+"id": "jee-hostserver001-1l6f0uwiw",
+"year": "2022",
+"skill": "Remainder and last digits of a large power"
+},
+"Q081": {
+"id": "jee-hostserver001-1l6jb84eh",
+"year": "2022",
+"skill": "Remainder and last digits of a large power"
+},
+"Q082": {
+"id": "jee-hostserver001-1l6m5vk3w",
+"year": "2022",
+"skill": "Remainder and last digits of a large power"
+},
+"Q083": {
+"id": "jee-hostserver001-1l6novn6c",
+"year": "2022",
+"skill": "Middle term(s) of an expansion"
+},
+"Q084": {
+"id": "pyq-jm-2022-06-26-s2-mat-26",
+"year": "2022",
+"skill": "Identities among binomial coefficients: Pascal's rule and symmetry"
+},
+"Q085": {
+"id": "pyq-jm-2022-06-27-s2-mat-24",
+"year": "2022",
+"skill": "Coefficient of a given power of x in one expansion"
+},
+"Q086": {
+"id": "pyq-jm-2022-07-26-s1-mat-25",
+"year": "2022",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q087": {
+"id": "pyq-jm-2022-07-27-s2-mat-23",
+"year": "2022",
+"skill": "Greatest term and greatest coefficient"
+},
+"Q088": {
+"id": "pyq-jm-2022-07-28-s2-mat-24",
+"year": "2022",
+"skill": "Sum of coefficients: putting x = 1, x = -1 or another value"
+},
+"Q089": {
+"id": "jee-hostserver001-1ldo7goz9",
+"year": "2023",
+"skill": "Term independent of x (constant term)"
+},
+"Q090": {
+"id": "jee-hostserver001-1ldoo7i54",
+"year": "2023",
+"skill": "Remainder and last digits of a large power"
+},
+"Q091": {
+"id": "jee-hostserver001-1ldptern1",
+"year": "2023",
+"skill": "Remainder and last digits of a large power"
+},
+"Q092": {
+"id": "jee-hostserver001-1ldptjmpy",
+"year": "2023",
+"skill": "Coefficient of a given power of x in one expansion"
+},
+"Q093": {
+"id": "jee-hostserver001-1ldr72ghg",
+"year": "2023",
+"skill": "Equal coefficients in two different expansions"
+},
+"Q094": {
+"id": "jee-hostserver001-1ldsfiyxc",
+"year": "2023",
+"skill": "Middle term(s) of an expansion"
+},
+"Q095": {
+"id": "jee-hostserver001-1ldswq8el",
+"year": "2023",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q096": {
+"id": "jee-hostserver001-1ldswsczz",
+"year": "2023",
+"skill": "Equal coefficients in two different expansions"
+},
+"Q097": {
+"id": "jee-hostserver001-1ldu60obo",
+"year": "2023",
+"skill": "Remainder and last digits of a large power"
+},
+"Q098": {
+"id": "jee-hostserver001-1ldv2styk",
+"year": "2023",
+"skill": "Multinomial theorem and trinomial expansions"
+},
+"Q099": {
+"id": "jee-hostserver001-1ldwxmgwd",
+"year": "2023",
+"skill": "Coefficient of a given power of x in one expansion"
+},
+"Q100": {
+"id": "jee-hostserver001-1lgowbuor",
+"year": "2023",
+"skill": "Coefficient of a given power of x in one expansion"
+},
+"Q101": {
+"id": "jee-hostserver001-1lgoy2e8y",
+"year": "2023",
+"skill": "Remainder and last digits of a large power"
+},
+"Q102": {
+"id": "jee-hostserver001-1lgpy5uw8",
+"year": "2023",
+"skill": "Remainder and last digits of a large power"
+},
+"Q103": {
+"id": "jee-hostserver001-1lgq11k4d",
+"year": "2023",
+"skill": "Term independent of x (constant term)"
+},
+"Q104": {
+"id": "jee-hostserver001-1lgsubacw",
+"year": "2023",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q105": {
+"id": "jee-hostserver001-1lgsvbm4o",
+"year": "2023",
+"skill": "General term T(r+1) and a term at a given position"
+},
+"Q106": {
+"id": "jee-hostserver001-1lguwxkf8",
+"year": "2023",
+"skill": "Sum of coefficients: putting x = 1, x = -1 or another value"
+},
+"Q107": {
+"id": "jee-hostserver001-1lguwzu1x",
+"year": "2023",
+"skill": "Rational, integral and irrational terms in an expansion"
+},
+"Q108": {
+"id": "jee-hostserver001-1lgvpgm7l",
+"year": "2023",
+"skill": "Remainder and last digits of a large power"
+},
+"Q109": {
+"id": "jee-hostserver001-1lgvpl71w",
+"year": "2023",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q110": {
+"id": "jee-hostserver001-1lgxt15ef",
+"year": "2023",
+"skill": "Equal coefficients in two different expansions"
+},
+"Q111": {
+"id": "jee-hostserver001-1lgxwe9tk",
+"year": "2023",
+"skill": "Multinomial theorem and trinomial expansions"
+},
+"Q112": {
+"id": "jee-hostserver001-1lgyl43d6",
+"year": "2023",
+"skill": "Divisibility of expressions by powers of a number"
+},
+"Q113": {
+"id": "jee-hostserver001-1lgyliytd",
+"year": "2023",
+"skill": "Coefficient of a given power of x in one expansion"
+},
+"Q114": {
+"id": "jee-hostserver001-1lh00ko4t",
+"year": "2023",
+"skill": "Term independent of x (constant term)"
+},
+"Q115": {
+"id": "jee-hostserver001-1lh2xsi9y",
+"year": "2023",
+"skill": "Equal coefficients in two different expansions"
+},
+"Q116": {
+"id": "jee-hostserver001-1lh2y2hd7",
+"year": "2023",
+"skill": "Divisibility of expressions by powers of a number"
+},
+"Q117": {
+"id": "jee-hostserver001-ldoavd66",
+"year": "2023",
+"skill": "Term independent of x (constant term)"
+},
+"Q118": {
+"id": "jee-hostserver001-ldqy761e",
+"year": "2023",
+"skill": "Integer and fractional parts of (sqrt(a)+b)^n"
+},
+"Q119": {
+"id": "jee-hostserver001-lgnxjgya",
+"year": "2023",
+"skill": "Multinomial theorem and trinomial expansions"
+},
+"Q120": {
+"id": "pyq-jm-2023-04-06-s1-q24",
+"year": "2023",
+"skill": "Coefficient of a given power of x in one expansion"
+},
+"Q121": {
+"id": "jee-hostserver001-1lsg5bloa",
+"year": "2024",
+"skill": "Sums of squares and products of binomial coefficients"
+},
+"Q122": {
+"id": "jee-hostserver001-1lsgcji8h",
+"year": "2024",
+"skill": "Rational, integral and irrational terms in an expansion"
+},
+"Q123": {
+"id": "jee-hostserver001-jaoe38c1lscoeie7",
+"year": "2024",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q124": {
+"id": "jee-hostserver001-jaoe38c1lsd577xu",
+"year": "2024",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q125": {
+"id": "jee-hostserver001-jaoe38c1lse5rrmq",
+"year": "2024",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q126": {
+"id": "jee-hostserver001-jaoe38c1lsfl8i9p",
+"year": "2024",
+"skill": "Remainder and last digits of a large power"
+},
+"Q127": {
+"id": "jee-hostserver001-lsamwj6p",
+"year": "2024",
+"skill": "General term T(r+1) and a term at a given position"
+},
+"Q128": {
+"id": "jee-hostserver001-lsapwdnz",
+"year": "2024",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q129": {
+"id": "jee-hostserver001-lsbl0a9f",
+"year": "2024",
+"skill": "Identities among binomial coefficients: Pascal's rule and symmetry"
+},
+"Q130": {
+"id": "jee-hostserver001-lsbl8y41",
+"year": "2024",
+"skill": "Sum of coefficients: putting x = 1, x = -1 or another value"
+},
+"Q131": {
+"id": "jee-hostserver001-luxwdx5b",
+"year": "2024",
+"skill": "Coefficient of a given power of x in one expansion"
+},
+"Q132": {
+"id": "jee-hostserver001-luy9clej",
+"year": "2024",
+"skill": "Remainder and last digits of a large power"
+},
+"Q133": {
+"id": "jee-hostserver001-lv0vxd0y",
+"year": "2024",
+"skill": "Rational, integral and irrational terms in an expansion"
+},
+"Q134": {
+"id": "jee-hostserver001-lv0vxdwu",
+"year": "2024",
+"skill": "Sum of coefficients: putting x = 1, x = -1 or another value"
+},
+"Q135": {
+"id": "jee-hostserver001-lv2eqvbz",
+"year": "2024",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q136": {
+"id": "jee-hostserver001-lv3vef7y",
+"year": "2024",
+"skill": "Term independent of x (constant term)"
+},
+"Q137": {
+"id": "jee-hostserver001-lv7v47v9",
+"year": "2024",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q138": {
+"id": "jee-hostserver001-lvc57np0",
+"year": "2024",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q139": {
+"id": "pyq-jm-2024-04-08-s1-mat-27",
+"year": "2024",
+"skill": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)"
+},
+"Q140": {
+"id": "pyq-jm-2024-04-09-s1-mat-06",
+"year": "2024",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q141": {
+"id": "jee-hostserver001-m6qhln2i",
+"year": "2025",
+"skill": "Remainder and last digits of a large power"
+},
+"Q142": {
+"id": "jee-hostserver001-m6rp5uud",
+"year": "2025",
+"skill": "Sum and difference of conjugate expansions (a+b)^n and (a-b)^n"
+},
+"Q143": {
+"id": "jee-hostserver001-m6srmtrr",
+"year": "2025",
+"skill": "Multinomial theorem and trinomial expansions"
+},
+"Q144": {
+"id": "jee-hostserver001-m6w9o12b",
+"year": "2025",
+"skill": "Sum and difference of conjugate expansions (a+b)^n and (a-b)^n"
+},
+"Q145": {
+"id": "jee-hostserver001-m9dmtesk",
+"year": "2025",
+"skill": "Rational, integral and irrational terms in an expansion"
+},
+"Q146": {
+"id": "jee-hostserver001-m9dwffr7",
+"year": "2025",
+"skill": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)"
+},
+"Q147": {
+"id": "jee-hostserver001-m9e5j6gp",
+"year": "2025",
+"skill": "Remainder and last digits of a large power"
+},
+"Q148": {
+"id": "jee-hostserver001-m9fnuqwq",
+"year": "2025",
+"skill": "Rational, integral and irrational terms in an expansion"
+},
+"Q149": {
+"id": "jee-hostserver001-m9fnuqxj",
+"year": "2025",
+"skill": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)"
+},
+"Q150": {
+"id": "jee-hostserver001-m9fnuslx",
+"year": "2025",
+"skill": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)"
+},
+"Q151": {
+"id": "jee-hostserver001-m9ghxlu2",
+"year": "2025",
+"skill": "Sum of coefficients: putting x = 1, x = -1 or another value"
+},
+"Q152": {
+"id": "jee-hostserver001-m9gxgbpd",
+"year": "2025",
+"skill": "Sum of coefficients: putting x = 1, x = -1 or another value"
+},
+"Q153": {
+"id": "jee2025-jee_main_2025_02apr_s1_q06",
+"year": "2025",
+"skill": "Term independent of x (constant term)"
+},
+"Q154": {
+"id": "jee2025-jee_main_2025_2201_s1_q22",
+"year": "2025",
+"skill": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)"
+},
+"Q155": {
+"id": "jee2025-jee_main_2025_2301_s1_q23",
+"year": "2025",
+"skill": "Rational, integral and irrational terms in an expansion"
+},
+"Q156": {
+"id": "jee2025-jee_main_2025_2301_s2_q11",
+"year": "2025",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q157": {
+"id": "jee2025-jee_main_2025_2401_s1_q18",
+"year": "2025",
+"skill": "Greatest term and greatest coefficient"
+},
+"Q158": {
+"id": "jee2025-jee_main_2025_2401_s2_q12",
+"year": "2025",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q159": {
+"id": "jee2025-jee_main_2025_2801_s1_q21",
+"year": "2025",
+"skill": "Sum and difference of conjugate expansions (a+b)^n and (a-b)^n"
+},
+"Q160": {
+"id": "pyq-jm-2025-01-22-s2-mat-23",
+"year": "2025",
+"skill": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)"
+},
+"Q161": {
+"id": "pyq-jm-2025-04-02-s2-mat-13",
+"year": "2025",
+"skill": "Sum of coefficients: putting x = 1, x = -1 or another value"
+},
+"Q162": {
+"id": "pyq-jm-2025-04-08-s2-mat-21",
+"year": "2025",
+"skill": "Remainder and last digits of a large power"
+},
+"Q163": {
+"id": "pyq-jm-2026-01-21-s1-q01",
+"year": "2026",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q164": {
+"id": "pyq-jm-2026-01-21-s2-q22",
+"year": "2026",
+"skill": "Identities among binomial coefficients: Pascal's rule and symmetry"
+},
+"Q165": {
+"id": "pyq-jm-2026-01-22-s1-q18",
+"year": "2026",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q166": {
+"id": "pyq-jm-2026-01-22-s2-q11",
+"year": "2026",
+"skill": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)"
+},
+"Q167": {
+"id": "pyq-jm-2026-01-23-s1-q19",
+"year": "2026",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q168": {
+"id": "pyq-jm-2026-01-23-s1-q20",
+"year": "2026",
+"skill": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)"
+},
+"Q169": {
+"id": "pyq-jm-2026-01-24-s1-q11",
+"year": "2026",
+"skill": "Sum of coefficients: putting x = 1, x = -1 or another value"
+},
+"Q170": {
+"id": "pyq-jm-2026-01-28-s2-q03",
+"year": "2026",
+"skill": "Integer and fractional parts of (sqrt(a)+b)^n"
+},
+"Q171": {
+"id": "pyq-jm-2026-01-28-s2-q06",
+"year": "2026",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q172": {
+"id": "pyq-jm-2026-04-02-s2-q06",
+"year": "2026",
+"skill": "Sums of squares and products of binomial coefficients"
+},
+"Q173": {
+"id": "pyq-jm-2026-04-04-s1-q09",
+"year": "2026",
+"skill": "Coefficient of x^k in a product or sum of expansions"
+},
+"Q174": {
+"id": "pyq-jm-2026-04-04-s2-q09",
+"year": "2026",
+"skill": "Term independent of x (constant term)"
+},
+"Q175": {
+"id": "pyq-jm-2026-04-05-s1-q23",
+"year": "2026",
+"skill": "Finding n, x or the base from given terms or coefficients"
+},
+"Q176": {
+"id": "pyq-jm-2026-04-06-s1-q08",
+"year": "2026",
+"skill": "Middle term(s) of an expansion"
+}
+}

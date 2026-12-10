@@ -1,0 +1,1500 @@
+{
+ "chapter": "Inverse Trigonometric Functions",
+ "subject": "Mathematics",
+ "slug": "inverse-trigonometric",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Merged ITF02+ITF13 into ITF16 (all use the complementary sum π/2) and ITF24 into ITF23 (telescoping, scaled form is a variant). ITF08 kept for half-angles only: plain double angles Q033/Q080 moved to ITF06, Q058 to ITF07. ITF11 is now the π-correction exception (cot⁻¹ of a negative, xy > 1: Q020, Q048, Q066); normal tan⁻¹-sum questions Q062, Q083 moved to ITF14. Split ITF12 (Q057 = triangle-angle idea). Added ITF26 (inequalities) and ITF27 (2tan⁻¹ forms for |x| > 1). ITF25 out of syllabus (log series), fairly sure. Q081 (2026) needs a derivative: that part belongs to the differentiation chapter. Levels reset to the real tags (medium = 3, hard = 4). Teacher check: ITF26 and ITF27 have no Bhokal question.",
+ "held_out_fit": "10/10 = 100%",
+ "n_types": 25,
+ "n_questions_placed": 83,
+ "warnings": [],
+ "types": [
+  {
+   "id": "ITF01",
+   "name": "Principal value of an inverse at a standard-angle argument",
+   "deciding_idea": "Simplify the argument to a known ratio (15°, 22.5°, 30°-type surds) and read the angle inside the principal branch, using cos⁻¹(−x) = π − cos⁻¹x and cot⁻¹(−x) = π − cot⁻¹x for negative arguments.",
+   "trap": "Giving an angle outside the branch, e.g. −π/6 for cot⁻¹(−√3) instead of 5π/6, or reading tan⁻¹(1−√2) as positive.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Domain, range and principal values",
+   "subtopic": "Principal value of an inverse trigonometric expression at standard angles",
+   "variants": [
+    "L3: tan⁻¹((cos(15π/4) − 1)/sin(π/4)) = −π/8 (2022)",
+    "L3: tan⁻¹ + sec⁻¹ of surd ratios that hide 15° and 30° (2023)",
+    "L2: sum of principal values with negative arguments (cos⁻¹(−½), cot⁻¹(−√3), sin⁻¹(−√3/2))"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-25-s2-mat-19",
+    "jee-hostserver001-1ldyay4yl"
+   ],
+   "bhokal_topic": "Domain, range and principal values",
+   "bhokal_subtopic": "Principal value of an inverse trigonometric expression at standard angles",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldyay4yl",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldyay4yl"
+   }
+  },
+  {
+   "id": "ITF16",
+   "name": "Complementary sum π/2 fixes each inverse angle",
+   "deciding_idea": "sin⁻¹x + cos⁻¹x = tan⁻¹x + cot⁻¹x = sec⁻¹x + cosec⁻¹x = π/2 turns a second relation (linear, ratio or squared) into two equations for the two angles, or makes part of an expression constant.",
+   "trap": "The angle you get must lie in its principal range (2sin⁻¹x + 3cos⁻¹x = 2π/5 gives sin⁻¹x = 11π/10, so no solution); cosec⁻¹(5/4) is sin⁻¹(4/5).",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Properties and identities",
+   "subtopic": "Complementary, negative-argument and reciprocal relations of inverse trigonometric functio...",
+   "variants": [
+    "L2: sin⁻¹(x/5) + cosec⁻¹(5/4) = π/2 (2007)",
+    "L3: 2sin⁻¹x + 3cos⁻¹x = 2π/5, number of solutions (2024)",
+    "L3: constant part: m + M of sin⁻¹2x + sin 2x + cos⁻¹2x + cos 2x on [0, π/8] (2022)",
+    "L3: sin⁻¹x/a = cos⁻¹x/b = tan⁻¹y/c, then cos(πc/(a + b)) (2021)",
+    "L4: (sin⁻¹x)² − (cos⁻¹x)² = a, find 2x² − 1; or ratio then sin(2πα/(α + β)) as a quadruple angle (2021, 2022)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2007": 1,
+    "2021": 2,
+    "2022": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.129,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1TDQHlhEobjkoJLP",
+    "jee-hostserver001-1ktei3u10",
+    "pyq-jm-2021-02-26-s1-mat-A10",
+    "jee-hostserver001-1l5vzrho2",
+    "pyq-jm-2022-07-26-s2-mat-16",
+    "jee-hostserver001-luxwcnzi"
+   ],
+   "bhokal_topic": "Properties and identities",
+   "bhokal_subtopic": "Finding a value from a given relation between inverse trigonometric terms",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-luxwcnzi",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-luxwcnzi",
+    "hard": "pyq-jm-2022-07-26-s2-mat-16"
+   }
+  },
+  {
+   "id": "ITF03",
+   "name": "sin⁻¹(sin x), cos⁻¹(cos x), tan⁻¹(tan x) with x outside the branch",
+   "deciding_idea": "Shift x by the right multiple of π (2π ± x for cos⁻¹) until it lands in the principal branch with the correct sign, then read the value.",
+   "trap": "Returning x itself, or using x − 3π where 3π − x is needed (sin⁻¹(sin 10) = 3π − 10, cos⁻¹(cos 10) = 4π − 10).",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Domain, range and principal values",
+   "subtopic": "Simplifying sin⁻¹(sin x), cos⁻¹(cos x), tan⁻¹(tan x) when x is outside the principal branc...",
+   "variants": [
+    "L3: sin⁻¹(sin 10), cos⁻¹(cos 10), or a² + b² with x = 5 (2019, 2024)",
+    "L3: sum of three: cos⁻¹(cos(−5)) + sin⁻¹(sin 6) − tan⁻¹(tan 12), or at 2π/3, 7π/6, 3π/4 (2021, 2022)",
+    "L4: first find α from an inverse relation, then sin⁻¹(sin α) + cos⁻¹(cos α) (2023)",
+    "L4: piecewise (sawtooth) form of sin⁻¹(sin x) or cos⁻¹(cos x) on a stated interval"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.099,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-6LQjR16XBRAFABZMYrmun",
+    "jee-hostserver001-1ktnznemb",
+    "pyq-jm-2022-06-27-s1-mat-19",
+    "jee-hostserver001-1ldprk1i1",
+    "jee-hostserver001-jaoe38c1lsd4basi"
+   ],
+   "bhokal_topic": "Domain, range and principal values",
+   "bhokal_subtopic": "Simplifying sin⁻¹(sin x), cos⁻¹(cos x), tan⁻¹(tan x) when x is outside the principal branch",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-jaoe38c1lsd4basi",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lsd4basi",
+    "hard": "jee-hostserver001-1ldprk1i1"
+   }
+  },
+  {
+   "id": "ITF04",
+   "name": "a cos x + b sin x (R-form) inside an inverse, then fix the branch",
+   "deciding_idea": "Write the argument as cos(x − φ) or sin(θ + φ) (or tan(φ − x) for a ratio of such forms) and check from the given x-interval that the shifted angle lies in the principal range.",
+   "trap": "Answering x − φ without checking that x − φ lies in [0, π] (or θ + φ in [−π/2, π/2]) for every x in the interval.",
+   "level": "3",
+   "shape": "single",
+   "topic": "Properties and identities",
+   "subtopic": "Simplifying inverse trigonometric expressions by a trigonometric substitution",
+   "variants": [
+    "L3: cos⁻¹((12/13)cos x + (5/13)sin x) for π/2 ≤ x ≤ 3π/4 (2025)",
+    "L3: sin⁻¹((√3/2)x + ½√(1 − x²)) with x = sin θ, −½ < x < 1/√2 (2025)",
+    "L3: tan⁻¹((3cos x − 4sin x)/(4cos x + 3sin x)) = tan⁻¹(3/4) − x"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m6srmy7r",
+    "jee-hostserver001-m9ghxm1z"
+   ],
+   "bhokal_topic": "Domain, range and principal values",
+   "bhokal_subtopic": "Simplifying sin⁻¹(sin x), cos⁻¹(cos x), tan⁻¹(tan x) when x is outside the principal branch",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6srmy7r",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6srmy7r"
+   }
+  },
+  {
+   "id": "ITF05",
+   "name": "Radical argument turned into a half-angle by substitution",
+   "deciding_idea": "Put x = tan θ or sin θ so that √(1 + x²) = |sec θ| and √(1 − x²) = |cos θ|, which turns (√(1 + x²) − 1)/x or x/(1 + √(1 − x²)) into tan(θ/2); keep the sign of |sec θ| from θ's quadrant.",
+   "trap": "√(1 + tan²2) is −sec 2 (2 rad is in the second quadrant), so the form becomes −cot 1 and cot⁻¹ gives π − 1, not 1.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Properties and identities",
+   "subtopic": "Simplifying inverse trigonometric expressions by a trigonometric substitution",
+   "variants": [
+    "L3: 2tan⁻¹(x/(1 + √(1 − x²))) = sin⁻¹x, used inside a derivative (2026)",
+    "L4: cot⁻¹((√(1 + tan²2) − 1)/tan 2) − cot⁻¹((√(1 + tan²½) + 1)/tan ½) (2025)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2025-04-08-s2-mat-17",
+    "pyq-jm-2026-04-04-s1-q16"
+   ],
+   "bhokal_topic": "Properties and identities",
+   "bhokal_subtopic": "Simplifying inverse trigonometric expressions by a trigonometric substitution",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-04-08-s2-mat-17",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/inverse-trigonometric/anchor_imgs/pyq-jm-2025-04-08-s2-mat-17.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-04-s1-q16",
+    "hard": "pyq-jm-2025-04-08-s2-mat-17"
+   }
+  },
+  {
+   "id": "ITF06",
+   "name": "Trig ratio of a sum, difference or multiple of numeric inverse angles",
+   "deciding_idea": "Read each inverse angle off a right triangle (convert it to one function, e.g. 2cos⁻¹(1/√5) = 2tan⁻¹2, sec⁻¹(5/3) = sin⁻¹(4/5)) and apply the compound or double-angle formula.",
+   "trap": "Wrong conversion of sec⁻¹/cosec⁻¹/cot⁻¹, or a sign slip for an obtuse angle; missing that the angles add to a nice angle such as π/2.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Properties and identities",
+   "subtopic": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles",
+   "variants": [
+    "L2: cos⁻¹ of a mix of cos and sin of tan⁻¹(4/3) (2022)",
+    "L3: tan(2tan⁻¹(3/5) + sin⁻¹(5/13)), cosec[2cot⁻¹5 + cos⁻¹(4/5)], tan(2sin⁻¹(2/√13) − 2cos⁻¹(3/√10)) (2021, 2026)",
+    "L3: three terms adding to π/2: cos(sin⁻¹(3/5) + sin⁻¹(5/13) + sin⁻¹(33/65)) (2025)",
+    "L4: two such values become the roots of a quadratic: tan((5π/16)sin(2cos⁻¹(1/√5))) and cos(sin⁻¹(4/5) + sec⁻¹(5/3)) (2022)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 7,
+   "years": {
+    "2008": 1,
+    "2021": 2,
+    "2022": 3,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.152,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-IgvCQgf8GDVXARHa",
+    "jee-hostserver001-1krrolzup",
+    "pyq-jm-2021-02-25-s2-q79",
+    "pyq-jm-2022-06-26-s2-mat-19",
+    "pyq-jm-2022-07-26-s1-mat-19",
+    "pyq-jm-2025-01-28-s1-mat-10",
+    "pyq-jm-2026-01-28-s2-q16",
+    "jee-hostserver001-1l5w0n374"
+   ],
+   "bhokal_topic": "Properties and identities",
+   "bhokal_subtopic": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 1,
+    "medium": 5,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2022-06-26-s2-mat-19",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/inverse-trigonometric/anchor_imgs/pyq-jm-2022-06-26-s2-mat-19.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-06-26-s2-mat-19",
+    "medium": "pyq-jm-2026-01-28-s2-q16",
+    "hard": "jee-hostserver001-1l5w0n374"
+   }
+  },
+  {
+   "id": "ITF07",
+   "name": "Trig of an inverse of a variable (convert one inverse into another)",
+   "deciding_idea": "Use the triangle of the inverse of a variable to rewrite sin(cot⁻¹u), sec²(tan⁻¹α), cos(2sin⁻¹x) and similar as algebraic expressions, then solve or simplify.",
+   "trap": "Wrong side of the triangle (sin(cot⁻¹u) = 1/√(1 + u²), not u/√(1 + u²)), and losing a square root in nested layers.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Properties and identities",
+   "subtopic": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles",
+   "variants": [
+    "L3: sin(cot⁻¹(1 + x)) = cos(tan⁻¹x) (2017); sec²(tan⁻¹α) + cosec²(cot⁻¹β) = 36 with α + β = 8 (2025)",
+    "L3: cos(2sin⁻¹x) = 1/9, then use x in a quadratic (2024)",
+    "L3: y = cos(π/3 + cos⁻¹(x/2)), find (x − y)² + 3y² (2025)",
+    "L4: nested cos(sin⁻¹(x cot(tan⁻¹(cos(sin⁻¹x))))) = k (2022)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2017": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.184,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1AVHKdvqPiPIR7eBWvXeh",
+    "pyq-jm-2022-07-27-s1-mat-21",
+    "jee2025-jee_main_2025_2401_s1_q25",
+    "pyq-jm-2025-04-02-s2-mat-23",
+    "jee-hostserver001-jaoe38c1lsfkxule"
+   ],
+   "bhokal_topic": "Properties and identities",
+   "bhokal_subtopic": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "jee2025-jee_main_2025_2401_s1_q25",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/inverse-trigonometric/anchor_imgs/jee2025-jee_main_2025_2401_s1_q25.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2401_s1_q25",
+    "hard": "pyq-jm-2022-07-27-s1-mat-21"
+   }
+  },
+  {
+   "id": "ITF08",
+   "name": "Half-angle (or quarter-angle) of an inverse angle",
+   "deciding_idea": "Apply tan(θ/2) = (1 − cos θ)/sin θ = (sec θ − 1)/tan θ, or cos²(θ/2) = (1 + cos θ)/2, to the inverse angle θ and pick the root sign from θ's principal range.",
+   "trap": "Keeping both ± roots, or halving twice with the wrong sign; tan(½tan⁻¹2√2) is 1/√2, not √2.",
+   "level": "4",
+   "shape": "chain",
+   "topic": "Properties and identities",
+   "subtopic": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles",
+   "variants": [
+    "L4: tan(¼ sin⁻¹(√63/8)) needs two halvings (2021)",
+    "L4: 50tan(3tan⁻¹½ + 2cos⁻¹(1/√5)) + 4√2 tan(½tan⁻¹2√2) (2022)",
+    "L4: x = sin(2tan⁻¹α), y = sin(½tan⁻¹(4/3)), y² = 1 − x, find α (2022)",
+    "L4: k = tan(π/4 + ½cos⁻¹(2/3)) + tan(½sin⁻¹(2/3)), then use k in an equation (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.397,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s2-q74",
+    "jee-hostserver001-1l5464te0",
+    "pyq-jm-2022-07-25-s2-mat-30",
+    "pyq-jm-2026-01-28-s1-q22"
+   ],
+   "bhokal_topic": "Properties and identities",
+   "bhokal_subtopic": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-28-s1-q22",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/inverse-trigonometric/anchor_imgs/pyq-jm-2026-01-28-s1-q22.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-28-s1-q22"
+   }
+  },
+  {
+   "id": "ITF09",
+   "name": "Double-angle inverse forms inside their valid range",
+   "deciding_idea": "Use 2tan⁻¹x = sin⁻¹(2x/(1 + x²)) = cos⁻¹((1 − x²)/(1 + x²)) only for |x| ≤ 1 (x ≥ 0 for the cos⁻¹ form), and require 2sin⁻¹a to fit inside the range of sin⁻¹.",
+   "trap": "Forgetting the range: sin⁻¹x = 2sin⁻¹a has a solution only for |a| ≤ 1/√2.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Properties and identities",
+   "subtopic": "Double and triple angle forms: 2tan⁻¹x, 2sin⁻¹x, 2cos⁻¹x, 3sin⁻¹x",
+   "variants": [
+    "L3: for which a does sin⁻¹x = 2sin⁻¹a have a solution (2003)",
+    "L3: cot⁻¹√cos α − tan⁻¹√cos α = x gives sin x = tan²(α/2) (2002)",
+    "L4: number of solutions of sin⁻¹x = 2tan⁻¹x on (−1, 1] (2023)",
+    "L3: 3sin⁻¹x = sin⁻¹(3x − 4x³) for |x| ≤ ½"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2003": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.523,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-KkxLSqZpDRwCLbbj",
+    "jee-hostserver001-uudnlgNnuCb2c1ku",
+    "pyq-jm-2023-04-13-s2-q30"
+   ],
+   "bhokal_topic": "Properties and identities",
+   "bhokal_subtopic": "Double and triple angle forms: 2tan⁻¹x, 2sin⁻¹x, 2cos⁻¹x, 3sin⁻¹x",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2023-04-13-s2-q30",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/inverse-trigonometric/anchor_imgs/pyq-jm-2023-04-13-s2-q30.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2023-04-13-s2-q30"
+   }
+  },
+  {
+   "id": "ITF10",
+   "name": "Sum or difference of sin⁻¹/cos⁻¹ values into one inverse",
+   "deciding_idea": "Combine by sin⁻¹a ± sin⁻¹b = sin⁻¹(a√(1 − b²) ± b√(1 − a²)) (or convert each to tan⁻¹) and recognise the standard angle that results.",
+   "trap": "With a, b > 0 and a² + b² > 1 the sum is π − sin⁻¹(...), not sin⁻¹(...).",
+   "level": "3",
+   "shape": "single",
+   "topic": "Properties and identities",
+   "subtopic": "Sum and difference of inverse sines and inverse cosines",
+   "variants": [
+    "L3: sin⁻¹(12/13) − sin⁻¹(3/5) as one inverse (2019)",
+    "L3: 2π − (sin⁻¹(4/5) + sin⁻¹(5/13) + sin⁻¹(16/65)) (2020)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.472,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-8ggGtIclV7LzC4NVgY3rsa0w2w9jx6ge0vw",
+    "jee-hostserver001-UKJTY6DgHPShPaIPIOjgy2xukf0y124i"
+   ],
+   "bhokal_topic": "Properties and identities",
+   "bhokal_subtopic": "Sum and difference of inverse sines and inverse cosines",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-UKJTY6DgHPShPaIPIOjgy2xukf0y124i",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-UKJTY6DgHPShPaIPIOjgy2xukf0y124i"
+   }
+  },
+  {
+   "id": "ITF11",
+   "name": "π-correction when tan⁻¹/cot⁻¹ terms combine (xy > 1, cot⁻¹ of a negative)",
+   "deciding_idea": "The combined angle leaves the principal range when xy > 1 in tan⁻¹x + tan⁻¹y, or when cot⁻¹u with u < 0 is written as tan⁻¹(1/u), so add π and split the problem into sign cases before solving.",
+   "trap": "Writing cot⁻¹u = tan⁻¹(1/u) for negative u (or dropping π when xy > 1), which keeps a false root or gives 0 instead of π.",
+   "level": "4",
+   "shape": "single",
+   "topic": "Properties and identities",
+   "subtopic": "Sum and difference of inverse tangents: tan⁻¹x ± tan⁻¹y",
+   "variants": [
+    "L4: tan⁻¹(x + 1) + cot⁻¹(1/(x − 1)) = tan⁻¹(8/31): case x < 1 brings π, only x = −8 survives (2021)",
+    "L4: tan⁻¹(2x/(1 − x²)) + cot⁻¹((1 − x²)/(2x)) = π/3 on (−1, 1): negative x needs the π case (2023)",
+    "L4: cyclic cot⁻¹{β + (1 + β²)/(α − β)} + ... with α > β > γ: the last argument is negative, sum = π (2025)",
+    "L3 ingredient: tan⁻¹1 + tan⁻¹2 + tan⁻¹3 = π because 2·3 > 1"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m6v43aqx",
+    "jee-hostserver001-1nIy9Pldg3q5vC5Kur1kmjakoz4",
+    "jee-hostserver001-1ldv37zch"
+   ],
+   "bhokal_topic": "Equations and inequalities",
+   "bhokal_subtopic": "Solving equations that add or subtract inverse trigonometric terms to a constant",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: L4: tan⁻¹(x + 1) + cot⁻¹(1/(x − 1)) = tan⁻¹(8/31): case x < 1 brings π, only x = −8 survives (2021); L4: tan⁻¹(2x/(1 − x²)) + cot⁻¹((1 − x²)/(2x)) = π/3 on (−1, 1): negative x needs the π case (2023); L4: cyclic cot⁻¹{β + (1 + β²)/(α − β)} + ... with α > β > γ: the last argument is negative, sum = π (2025); L3 ingredient: tan⁻¹1 + tan⁻¹2 + tan⁻¹3 = π because 2·3 > 1",
+   "anchor": "jee-hostserver001-m6v43aqx",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-m6v43aqx"
+   }
+  },
+  {
+   "id": "ITF12a",
+   "name": "Eliminate the angle from a two-term inverse relation",
+   "deciding_idea": "Take cos (or sin) of both sides of cos⁻¹x − cos⁻¹(y/2) = α (or cos⁻¹x − sin⁻¹y = α), isolate the root term and square to get a relation free of inverse functions.",
+   "trap": "Expanding cos(A − B) with the wrong sign, or ignoring the stated range of α that decides the minimum.",
+   "level": "4",
+   "shape": "chain",
+   "topic": "Properties and identities",
+   "subtopic": "Finding a value from a given relation between inverse trigonometric terms",
+   "variants": [
+    "L4: cos⁻¹x − cos⁻¹(y/2) = α gives 4x² − 4xy cos α + y² = 4sin²α (2005, 2019)",
+    "L4: cos⁻¹x − sin⁻¹y = α, minimum of x² + y² + 2xy sin α (2024)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2005": 1,
+    "2019": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.859,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-VgRPBRM1vhbktxrx",
+    "jee-hostserver001-XPZSMXZi1ZlGHmdnVX3rsa0w2w9jx2gxojq",
+    "jee-hostserver001-lv2erz4o"
+   ],
+   "bhokal_topic": "Properties and identities",
+   "bhokal_subtopic": "Finding a value from a given relation between inverse trigonometric terms",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv2erz4o",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-lv2erz4o"
+   }
+  },
+  {
+   "id": "ITF12b",
+   "name": "Three inverse angles adding to π (or π/2): angles of a triangle",
+   "deciding_idea": "If sin⁻¹α + sin⁻¹β + sin⁻¹γ = π (or tan⁻¹/cos⁻¹ sums equal π or π/2), treat the three angles as A, B, C of a triangle and use the matching identity (cosine rule form, x + y + z = xyz, x² + y² + z² + 2xyz = 1, xy + yz + zx = 1).",
+   "trap": "Using the identity for a sum of π when the sum is π/2 (they differ), or not seeing the cosine-rule form α² + β² − γ² = αβ.",
+   "level": "4",
+   "shape": "chain",
+   "topic": "Properties and identities",
+   "subtopic": "Finding a value from a given relation between inverse trigonometric terms",
+   "variants": [
+    "L4: sin⁻¹α + sin⁻¹β + sin⁻¹γ = π with (α + β + γ)(α − γ + β) = 3αβ gives γ = √3/2 (2024)",
+    "L3: tan⁻¹x + tan⁻¹y + tan⁻¹z = π gives x + y + z = xyz; cos⁻¹x + cos⁻¹y + cos⁻¹z = π gives x² + y² + z² + 2xyz = 1 (AIEEE classic)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lse4tf9q"
+   ],
+   "bhokal_topic": "Properties and identities",
+   "bhokal_subtopic": "Finding a value from a given relation between inverse trigonometric terms",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lse4tf9q",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-jaoe38c1lse4tf9q"
+   }
+  },
+  {
+   "id": "ITF14",
+   "name": "Equation from the tan⁻¹ addition formula (normal case)",
+   "deciding_idea": "Combine tan⁻¹a + tan⁻¹b = tan⁻¹((a + b)/(1 − ab)) (cot⁻¹u = tan⁻¹(1/u) for u > 0) to get an algebraic equation, then keep only roots with ab < 1 that lie in the stated set.",
+   "trap": "Counting the root with ab > 1 (e.g. x = −1 in tan⁻¹2x + tan⁻¹3x = π/4), whose true angle sum is off by π, or one outside the given interval.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Equations and inequalities",
+   "subtopic": "Solving equations that add or subtract inverse trigonometric terms to a constant",
+   "variants": [
+    "L3: tan⁻¹2x + tan⁻¹3x = π/4 or tan⁻¹x + tan⁻¹2x = π/4, count roots (2019, 2024)",
+    "L3: cot⁻¹3 + cot⁻¹4 + cot⁻¹5 + cot⁻¹n = π/4, find n (2024)",
+    "L4: tan⁻¹(1 − α) + tan⁻¹(1 − β) = π/4 with β = 1/(3α), find 6(α + β) (2026)",
+    "L4: tan⁻¹4x + tan⁻¹6x = π/6 on a restricted interval, count roots (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2024": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.99,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-59dUaVXasYJWZEiRdguhw",
+    "jee-hostserver001-jaoe38c1lscmv27h",
+    "pyq-jm-2026-01-22-s1-q13",
+    "pyq-jm-2026-04-06-s1-q13",
+    "jee-hostserver001-lvc57nxl"
+   ],
+   "bhokal_topic": "Equations and inequalities",
+   "bhokal_subtopic": "Solving equations that add or subtract inverse trigonometric terms to a constant",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-jaoe38c1lscmv27h",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lscmv27h",
+    "hard": "pyq-jm-2026-01-22-s1-q13"
+   }
+  },
+  {
+   "id": "ITF15",
+   "name": "Equation in sin⁻¹/cos⁻¹ terms: take sin or cos, then check every root",
+   "deciding_idea": "Leave one inverse alone on a side, take sin or cos of both sides (or substitute x = sin θ), solve the algebra, then test each root against the domains and against the range of both sides.",
+   "trap": "Taking sin creates roots where the two sides lie in different ranges; also missing the roots x = 0, ±1.",
+   "level": "4",
+   "shape": "chain",
+   "topic": "Equations and inequalities",
+   "subtopic": "Solving equations that add or subtract inverse trigonometric terms to a constant",
+   "variants": [
+    "L4: sin⁻¹(3x/5) + sin⁻¹(4x/5) = sin⁻¹x, count roots (2021)",
+    "L4: cos⁻¹x − 2sin⁻¹x = cos⁻¹2x, sum of roots (2022)",
+    "L4: disguised tan⁻¹: sin⁻¹((x + 1)/√(x² + 2x + 2)) − sin⁻¹(x/√(x² + 1)) = π/4 (2023)",
+    "L4: cos⁻¹x = π + sin⁻¹x + sin⁻¹(2x + 1) (2025)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.249,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-r1lgCyi2I37gkOBHCY1kmix729h",
+    "jee-hostserver001-1l6m5b57u",
+    "pyq-jm-2023-04-13-s1-q30",
+    "jee2025-jee_main_2025_2901_s1_q23"
+   ],
+   "bhokal_topic": "Equations and inequalities",
+   "bhokal_subtopic": "Solving equations that add or subtract inverse trigonometric terms to a constant",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "jee2025-jee_main_2025_2901_s1_q23",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/inverse-trigonometric/anchor_imgs/jee2025-jee_main_2025_2901_s1_q23.png",
+   "anchors_by_level": {
+    "hard": "jee2025-jee_main_2025_2901_s1_q23"
+   }
+  },
+  {
+   "id": "ITF17",
+   "name": "Equation forced to a boundary value by the domains",
+   "deciding_idea": "The domains (or the extreme values) of the inverse terms leave only one or two points, so check those points instead of solving algebraically.",
+   "trap": "Squaring and solving algebraically instead of seeing that x² + x + 1 ≤ 1 and x(x + 1) ≥ 0 leave only x = 0, −1.",
+   "level": "4",
+   "shape": "single",
+   "topic": "Equations and inequalities",
+   "subtopic": "Equations that force boundary values or have very limited range",
+   "variants": [
+    "L4: tan⁻¹√(x(x + 1)) + sin⁻¹√(x² + x + 1) = π/4, number of roots (2021)",
+    "L4: sin⁻¹(x² − 6x + 10) + cos⁻¹(x² − 6x + 10) exists only at x = 3 (2023)",
+    "L3: sin⁻¹x + sin⁻¹y + sin⁻¹z = 3π/2 forces x = y = z = 1 (AIEEE classic)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krpwpsl7",
+    "jee-hostserver001-ldo7xp9f"
+   ],
+   "bhokal_topic": "Equations and inequalities",
+   "bhokal_subtopic": "Equations that force boundary values or have very limited range",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ldo7xp9f",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-ldo7xp9f"
+   }
+  },
+  {
+   "id": "ITF18",
+   "name": "Domain: |argument| ≤ 1 for sin⁻¹/cos⁻¹, with log and root conditions",
+   "deciding_idea": "Impose −1 ≤ f(x) ≤ 1 for each sin⁻¹/cos⁻¹ term, add the log, root and denominator conditions, solve each rational inequality and intersect.",
+   "trap": "Cross-multiplying a rational inequality without the sign of the denominator, or dropping one condition before intersecting.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Domain, range and extreme values",
+   "subtopic": "Domain of a function containing inverse trigonometric functions",
+   "variants": [
+    "L3: single rational or modulus argument: (|x| + 5)/(x² + 1), (x² − 4x + 2)/(x² + 3), 1/(x² − 2x − 2) (2020, 2022, 2026)",
+    "L3: cos⁻¹ of a linear fraction + sin⁻¹ of a quadratic, domain [α, β] (2026)",
+    "L4: sin⁻¹ + cos⁻¹ + log terms, several sets intersected (2021, 2023, 2024)",
+    "L4: nested logs plus sin⁻¹|(3x − 7)/(17 − x)| (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 5.901,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-nLj5VndTCR1FFqA1CBjgy2xukewsg59s",
+    "pyq-jm-2021-08-31-s2-q79",
+    "pyq-jm-2022-07-28-s1-mat-02",
+    "jee-hostserver001-lgnwv1sg",
+    "jee-hostserver001-lv0vxckz",
+    "pyq-jm-2026-01-21-s1-q17",
+    "pyq-jm-2026-01-22-s2-q03",
+    "pyq-jm-2026-01-24-s2-q09"
+   ],
+   "bhokal_topic": "Domain, range and extreme values",
+   "bhokal_subtopic": "Domain of a function containing inverse trigonometric functions",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-21-s1-q17",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/inverse-trigonometric/anchor_imgs/pyq-jm-2026-01-21-s1-q17.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s1-q17",
+    "hard": "pyq-jm-2026-01-22-s2-q03"
+   }
+  },
+  {
+   "id": "ITF19",
+   "name": "Domain of sec⁻¹/cosec⁻¹ of an expression: |argument| ≥ 1",
+   "deciding_idea": "The argument must satisfy |f(x)| ≥ 1 (the opposite of sin⁻¹/cos⁻¹) and the denominator must not vanish; solve both rational inequalities and unite.",
+   "trap": "Using |f| ≤ 1 as for sin⁻¹, or keeping the point where the denominator is zero.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Domain, range and extreme values",
+   "subtopic": "Domain of a function containing inverse trigonometric functions",
+   "variants": [
+    "L4: domain of sec⁻¹(2x/(5x + 3)) as [α, β) ∪ (γ, δ] (2023)",
+    "L3: domain of cosec⁻¹ of a linear fraction"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgvqqyhz"
+   ],
+   "bhokal_topic": "Domain, range and extreme values",
+   "bhokal_subtopic": "Domain of a function containing inverse trigonometric functions",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgvqqyhz",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1lgvqqyhz"
+   }
+  },
+  {
+   "id": "ITF20",
+   "name": "Range or extreme values of an inverse of an expression",
+   "deciding_idea": "Find the range of the inner expression on the given interval, then apply the inverse, which is increasing (sin⁻¹, tan⁻¹) or decreasing (cos⁻¹, cot⁻¹).",
+   "trap": "Using the wrong range of sin x ± cos x on the interval, or not swapping max and min for decreasing cos⁻¹/cot⁻¹.",
+   "level": "3",
+   "shape": "chain",
+   "topic": "Domain, range and extreme values",
+   "subtopic": "Range of a function containing inverse trigonometric functions",
+   "variants": [
+    "L3: tan⁻¹(sin x + cos x) on [0, π/2]; tan⁻¹(sin x − cos x) on [0, π] (2021, 2022)",
+    "L3: range of cos⁻¹ or cot⁻¹ of a quadratic or rational expression",
+    "L3: range of sin⁻¹x + cos⁻¹x + tan⁻¹x on its domain"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktfwajo8",
+    "jee-hostserver001-1l6nm2vtd"
+   ],
+   "bhokal_topic": "Domain, range and extreme values",
+   "bhokal_subtopic": "Range of a function containing inverse trigonometric functions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6nm2vtd",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6nm2vtd"
+   }
+  },
+  {
+   "id": "ITF21",
+   "name": "Powers of complementary inverses: one-angle polynomial on its range",
+   "deciding_idea": "Put θ = sin⁻¹x (or tan⁻¹x, sec⁻¹x); the partner is π/2 − θ, so the expression is a quadratic or cubic in θ, to be optimised or solved over θ's true range.",
+   "trap": "Using the full range of θ when x is restricted, or forgetting that sec⁻¹x never equals π/2.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Domain, range and extreme values",
+   "subtopic": "Maximum and minimum of expressions in powers of inverse trigonometric functions",
+   "variants": [
+    "L3: max of (sin⁻¹x)² + (cos⁻¹x)² for x in a restricted interval (2026)",
+    "L4: (tan⁻¹x)³ + (cot⁻¹x)³ = kπ³, range of k (2022)",
+    "L4: 16((sec⁻¹x)² + (cosec⁻¹x)²), max + min with the gap at θ = π/2 (2025)",
+    "L3: solve (tan⁻¹x)² + (cot⁻¹x)² = 5π²/8 for x"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.66,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5c13084",
+    "jee-hostserver001-m6qvbtij",
+    "pyq-jm-2026-01-21-s2-q21"
+   ],
+   "bhokal_topic": "Domain, range and extreme values",
+   "bhokal_subtopic": "Maximum and minimum of expressions in powers of inverse trigonometric functions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: L3: max of (sin⁻¹x)² + (cos⁻¹x)² for x in a restricted interval (2026); L4: (tan⁻¹x)³ + (cot⁻¹x)³ = kπ³, range of k (2022); L4: 16((sec⁻¹x)² + (cosec⁻¹x)²), max + min with the gap at θ = π/2 (2025); L3: solve (tan⁻¹x)² + (cot⁻¹x)² = 5π²/8 for x",
+   "anchor": "jee-hostserver001-m6qvbtij",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s2-q21",
+    "hard": "jee-hostserver001-m6qvbtij"
+   }
+  },
+  {
+   "id": "ITF22",
+   "name": "Greatest integer inside an inverse: the argument takes only integer values",
+   "deciding_idea": "[·] is an integer, so inside sin⁻¹/cos⁻¹ only −1, 0, 1 are allowed (inside sec⁻¹ any integer with |n| ≥ 1); turn this into intervals of x and work case by case.",
+   "trap": "Treating [x² + ⅓] as continuous, or forgetting that [t − 1] = [t] − 1.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Domain, range and extreme values",
+   "subtopic": "Greatest integer function inside inverse trigonometric functions",
+   "variants": [
+    "L2: domain of sec⁻¹(2[x] + 1) is all reals (2025)",
+    "L4: domain of sin⁻¹[2x² − 3] with a log condition (2022)",
+    "L4: number of solutions of sin⁻¹[x² + ⅓] + cos⁻¹[x² − ⅔] = x² by cases (2021)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-y6Fc34VqoMktCyXZqP1kmkm3flo",
+    "jee-hostserver001-1l6kib0jf",
+    "jee-hostserver001-m6rib8xo"
+   ],
+   "bhokal_topic": "Domain, range and extreme values",
+   "bhokal_subtopic": "Greatest integer function inside inverse trigonometric functions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: L2: domain of sec⁻¹(2[x] + 1) is all reals (2025); L4: domain of sin⁻¹[2x² − 3] with a log condition (2022); L4: number of solutions of sin⁻¹[x² + ⅓] + cos⁻¹[x² − ⅔] = x² by cases (2021)",
+   "anchor": "jee-hostserver001-1l6kib0jf",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6rib8xo",
+    "hard": "jee-hostserver001-1l6kib0jf"
+   }
+  },
+  {
+   "id": "ITF23",
+   "name": "Telescoping tan⁻¹/cot⁻¹ series",
+   "deciding_idea": "Write each term as tan⁻¹((b − a)/(1 + ab)) = tan⁻¹b − tan⁻¹a with consecutive a, b (scaling the fraction first when needed), so the sum collapses to the last minus the first term.",
+   "trap": "Not scaling: 1/(2n²) = 2/(1 + (2n − 1)(2n + 1)) and 4/(4n² + 3) = 1/(1 + (n − ½)(n + ½)); and tan⁻¹(n + 1) → π/2 for the infinite sum.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Series and sums",
+   "subtopic": "Sum of inverse tangent series by telescoping",
+   "variants": [
+    "L3: geometric difference tan⁻¹(2^(p−1)/(1 + 2^(2p−1))) (2026)",
+    "L4: visible 1 + n(n + 1): Σtan⁻¹(1/(1 + n + n²)), tan⁻¹(1/3) + tan⁻¹(1/7) + ..., cot⁻¹(1 + 2 + 4 + ... + 2n) (2019, 2020, 2022)",
+    "L4: scaled form: cot⁻¹2 + cot⁻¹8 + cot⁻¹18 + ..., Σtan⁻¹(1/(2r²)) (2021)",
+    "L4: infinite sum: lim Σtan⁻¹(1/(r² + 3r + 3)), Σcot⁻¹((4n² + 3)/4) (2022, 2025)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 2,
+    "2022": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.196,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-wQwDqvp4mARIPRuzLBD6U",
+    "jee-hostserver001-P82eExl9uoiR298CyCjgy2xukfg71qct",
+    "jee-hostserver001-j9QMKExBDBcaXztP8N1kmjbau49",
+    "pyq-jm-2021-08-26-s2-q77",
+    "pyq-jm-2022-06-27-s2-mat-18",
+    "pyq-jm-2022-06-28-s2-mat-18",
+    "jee-hostserver001-m9fnusnf",
+    "pyq-jm-2026-04-05-s1-q24"
+   ],
+   "bhokal_topic": "Series and sums",
+   "bhokal_subtopic": "Sum of inverse tangent series by telescoping",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 7
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-m9fnusnf",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-05-s1-q24",
+    "hard": "jee-hostserver001-m9fnusnf"
+   }
+  },
+  {
+   "id": "ITF25",
+   "name": "Power series that sums to a log",
+   "deciding_idea": "tan⁻¹a+tan⁻¹b=π/4 gives (1+a)(1+b)=2, and the alternating power series is ln((1+a)(1+b))",
+   "trap": "Not linking the series to ln(1+x)",
+   "level": "4",
+   "shape": "chain",
+   "topic": "Series and sums",
+   "subtopic": "Infinite series and sequences linked with inverse trigonometric functions",
+   "variants": [
+    "Σ(−1)^(k+1)(aᵏ+bᵏ)/k from tan⁻¹a+tan⁻¹b=π/4"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Needs the ln(1 + x) power series, which is not in the NTA JEE Main 2024+ syllabus (sequences and series lists AP, GP, AGP and special sums only). Its inverse-trig step, tan⁻¹a + tan⁻¹b = π/4 giving (1 + a)(1 + b) = 2, is tested by ITF14.",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-26-s2-mat-A08"
+   ],
+   "bhokal_topic": "Series and sums",
+   "bhokal_subtopic": "Infinite series and sequences linked with inverse trigonometric functions",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "ITF26",
+   "name": "Inequality in an inverse function",
+   "deciding_idea": "Treat the inverse as a variable t in its range, solve the inequality in t (often a quadratic), cut it to the range, then map back to x using whether the inverse is increasing or decreasing.",
+   "trap": "Not reversing the inequality for decreasing cos⁻¹/cot⁻¹, or keeping t-values outside the range ((cot⁻¹x)² − 7cot⁻¹x + 10 > 0: t > 5 is impossible, so only x > cot 2).",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Equations and inequalities",
+   "subtopic": "Inequalities involving inverse trigonometric functions",
+   "variants": [
+    "L3: (cot⁻¹x)² − 7cot⁻¹x + 10 > 0",
+    "L3: sin⁻¹x > cos⁻¹x exactly when x > 1/√2",
+    "L4: largest θ-interval in (0, 2π) with sin⁻¹(sin θ) − cos⁻¹(sin θ) > 0 (2023, first part of Q051)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2023 (Q051 asks it as its first step); classic AIEEE-style (cot⁻¹x)² − 7cot⁻¹x + 10 > 0; NTA syllabus 'inverse trigonometric functions and their properties'.",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "ITF27",
+   "name": "Double-angle inverse forms outside the valid range (the π piece)",
+   "deciding_idea": "For |x| > 1 the forms change: sin⁻¹(2x/(1 + x²)) = π − 2tan⁻¹x (x > 1), tan⁻¹(2x/(1 − x²)) = 2tan⁻¹x − π (x > 1), cos⁻¹((1 − x²)/(1 + x²)) = −2tan⁻¹x (x < 0); write the right piece before evaluating or solving.",
+   "trap": "Writing 2tan⁻¹x for every x, e.g. sin⁻¹(2√3/4) taken as 2π/3 instead of π/3.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Properties and identities",
+   "subtopic": "Double and triple angle forms: 2tan⁻¹x, 2sin⁻¹x, 2cos⁻¹x, 3sin⁻¹x",
+   "variants": [
+    "L3: value of sin⁻¹(2x/(1 + x²)) − 2tan⁻¹x at x = √3 or 3",
+    "L4: solve or count roots of an equation in sin⁻¹(2x/(1 + x²)) or tan⁻¹(2x/(1 − x²)) over all real x, case |x| > 1 included"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (properties of inverse functions); the named exception to ITF09's rule. Q048 (2023) and Q054 (2023) sit at the edge of the same rule.",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 77,
+  "real_mix": {
+   "easy": 3,
+   "medium": 43,
+   "hard": 55
+  },
+  "real_pic_share": 0,
+  "anchor_mix": {
+   "easy": 5,
+   "medium": 41,
+   "hard": 55
+  },
+  "n_anchors": 22,
+  "types_in_scope": 24,
+  "types_test_count_2": 12,
+  "questions_if_all_asked": 36,
+  "types_picture_yes": 0,
+  "types_picture_depends": 0
+ }
+}

@@ -1,0 +1,47 @@
+# Purification and Characterisation of Organic Compounds: toughness and pictures
+
+Real JEE Main 2019-26: 106 questions, easy/medium/hard 57/38/6 %, pictures 8%. Anchors (37 types): 57/38/5 %. In scope 39 types, 7 asked twice -> 46 questions if every type is asked; pictures: yes 3 types, depends 2.
+
+Bhokal levels: easy = 1-2, medium = 3, hard = 4-5 (= our L1-2 / L3 / L4). Write each question EXACTLY AS HARD AS its anchor.
+
+| type | topic > subtopic | map level | real E/M/H | picture | x | anchor (level, year, picture) |
+|---|---|---|---|---|---|---|
+| PCO01a Sodium fusion: what it does and which elements it shows | Qualitative analysis of organic compound > Lassaigne's sodium fusion extract: preparation and | 1-2 | 2/0/0 | no 0% | 1 | jee-hostserver001-m6srmtog (easy, 2025, no fig) |
+| PCO01b Halogen test on the extract: boil with HNO3, then read the s | Qualitative analysis of organic compound > Detection of nitrogen, sulphur, halogens and phosp | 1-3 | 2/1/0 | no 0% | 1 | pyq-jm-2026-01-22-s1-q75 (medium, 2026, no fig) |
+| PCO02a Lassaigne tests: product and colour for each element | Qualitative analysis of organic compound > Detection of nitrogen, sulphur, halogens and phosp | 1-2 | 3/0/0 | no 0% | 1 | jee-hostserver001-1lh29g8bx (easy, 2023, no fig) |
+| PCO02b N and S together: blood-red thiocyanate, and what excess sod | Qualitative analysis of organic compound > Detection of nitrogen, sulphur, halogens and phosp | 1-3 | 1/1/0 | no 0% | 1 | jee-hostserver001-1ldo20ob0 (medium, 2023, no fig) |
+| PCO03 Which nitrogen compound answers Lassaigne's test (carbon is  | Qualitative analysis of organic compound > Detection of nitrogen, sulphur, halogens and phosp | 1-3 | 1/1/0 | no 0% | 1 | jee-hostserver001-1ldsqs6x7 (medium, 2023, no fig) |
+| PCO04 Phosphorus detection | Qualitative analysis of organic compound > Detection of nitrogen, sulphur, halogens and phosp | 1 | 1/0/0 | no 0% | 1 | jee-hostserver001-vbaXCPN3LsEMzZwTEp3rsa0w2w9jx4ziqff (easy, 2019, no fig) |
+| PCO05a Functional-group tests: reagent, group detected and what is  | Qualitative analysis of organic compound > Chemical tests for organic functional groups | 1-2 | 5/0/0 | no 0% | 2 | pyq-jm-2026-01-23-s1-q69 (easy, 2026, no fig) |
+| PCO05b Carbohydrate and protein tests: Seliwanoff, Barfoed, Benedic | Qualitative analysis of organic compound > Chemical tests for organic functional groups | 1-2 | 2/0/0 | no 0% | 1 | jee-hostserver001-1ktfskbwi (easy, 2021, no fig) |
+| PCO05c Which test will this compound answer: find the functional gr | Qualitative analysis of organic compound > Chemical tests for organic functional groups | 2-4 | 0/4/1 | yes 60% | 2 | pyq-jm-2023-04-08-s1-q79 (medium, 2023, fig) |
+| PCO06 Tell two compounds apart with one reagent | Qualitative analysis of organic compound > Chemical tests for organic functional groups | 2-3 | 0/1/0 | no 0% | 1 | pyq-jm-2026-04-02-s1-q67 (medium, 2026, no fig) |
+| PCO07 Identify the unknown compound from a chain of test clues | Qualitative analysis of organic compound > Chemical tests for organic functional groups | 3-4 | 0/0/2 | yes 100% | 1 | pyq-jm-2026-01-28-s2-q60 (hard, 2026, fig) |
+| PCO08 Kjeldahl percentage of N | Quantitative analysis of organic compoun > Kjeldahl's method for nitrogen | 1-3 | 2/3/0 | no 0% | 2 | jee-hostserver001-1l54a8ghz (medium, 2022, no fig) |
+| PCO09a Kjeldahl's method: which compounds it fails for | Quantitative analysis of organic compoun > Kjeldahl's method for nitrogen | 1-3 | 2/1/0 | yes 67% | 1 | pyq-jm-2020-09-03-s1-che-03 (medium, 2020, fig) |
+| PCO09b Kjeldahl's method: the steps and the job of each reagent | Quantitative analysis of organic compoun > Kjeldahl's method for nitrogen | 1-2 | 1/0/0 | no 0% | 1 | jee-hostserver001-lsbm5rqa (easy, 2024, no fig) |
+| PCO10 Dumas percentage of N from gas volume | Quantitative analysis of organic compoun > Dumas method for nitrogen | 1-3 | 1/7/0 | no 0% | 2 | pyq-jm-2026-01-24-s1-q74 (medium, 2026, no fig) |
+| PCO11a Dumas combustion equation: moles of CuO and products | Quantitative analysis of organic compoun > Dumas method for nitrogen | 2-4 | 1/0/1 | no 0% | 1 | jee-hostserver001-1ktjzb958 (easy, 2021, no fig) |
+| PCO11b Dumas method: what happens in the tube | Quantitative analysis of organic compoun > Dumas method for nitrogen | 1-2 | 2/0/0 | no 0% | 1 | jee2025-jee_main_2025_2401_s1_q58 (easy, 2025, no fig) |
+| PCO12 Carius calculation: % halogen from AgX or % sulphur from BaS | Quantitative analysis of organic compoun > Carius method for halogens, sulphur and phosphorus | 1-2 | 7/10/0 | no 0% | 2 | pyq-jm-2026-01-23-s2-q52 (medium, 2026, no fig) |
+| PCO14 Carius method: reagents, and which method estimates which el | Quantitative analysis of organic compoun > Carius method for halogens, sulphur and phosphorus | 1-2 | 3/0/0 | no 0% | 1 | jee-hostserver001-1lgvuy2lf (easy, 2023, no fig) |
+| PCO15 Combustion (Liebig) analysis: % C from CO2 and % H from H2O | Quantitative analysis of organic compoun > Combustion analysis: percentage of carbon, hydroge | 1-2 | 1/0/0 | no 0% | 1 | pyq-jm-2025-04-03-s1-che-21 (easy, 2025, no fig) |
+| PCO16 Rf value calculation | Purification of organic compounds > Chromatography: types, principle and Rf value | 1-2 | 2/0/0 | depends 50% | 1 | pyq-jm-2021-02-25-s1-che-10 (easy, 2021, fig) |
+| PCO17a Chromatography: adsorption or partition, and what each phase | Purification of organic compounds > Chromatography: types, principle and Rf value | 1-2 | 2/0/0 | no 0% | 1 | pyq-jm-2025-01-29-s2-che-19 (easy, 2025, no fig) |
+| PCO17b Rf and polarity: the more strongly adsorbed compound moves l | Purification of organic compounds > Chromatography: types, principle and Rf value | 1-3 | 2/1/0 | no 0% | 1 | pyq-jm-2026-04-06-s1-q63 (medium, 2026, no fig) |
+| PCO18 Choosing the distillation: simple, fractional, reduced press | Purification of organic compounds > Distillation under reduced pressure and steam dist | 1-3 | 4/2/0 | no 0% | 2 | pyq-jm-2026-04-02-s1-q63 (easy, 2026, no fig) |
+| PCO19 Acid-base extraction: which layer holds which compound | Purification of organic compounds > Differential extraction and separating funnel | 1-3 | 1/0/0 | no 0% | 1 | jee-hostserver001-m9emhgxm (easy, 2025, no fig) |
+| PCO20 Primary standards: which substances qualify and why | Practical chemistry: preparations, titra > Titrimetric experiments: standard solutions, indic | 1-2 | 5/0/0 | no 0% | 2 | pyq-jm-2026-01-22-s2-q68 (easy, 2026, no fig) |
+| PCO21a Titration calculation: equivalents at the end point | Practical chemistry: preparations, titra > Titrimetric experiments: standard solutions, indic | 2-3 | 0/2/0 | no 0% | 1 | jee-hostserver001-1kteeq84j (medium, 2021, no fig) |
+| PCO21b KMnO4 titrations with oxalic acid and Mohr's salt: equation  | Practical chemistry: preparations, titra > Titrimetric experiments: standard solutions, indic | 2-4 | 0/0/1 | no 0% | 1 | jee-hostserver001-1lgq4slas (hard, 2023, no fig) |
+| PCO22a Salt heated with conc. H2SO4 (with or without MnO2): which g | Practical chemistry: preparations, titra > Qualitative analysis of inorganic anions, cations  | 1-2 | 1/1/0 | no 0% | 1 | pyq-jm-2024-04-04-s2-che-03 (easy, 2024, no fig) |
+| PCO22b Chromyl chloride test for chloride | Practical chemistry: preparations, titra > Qualitative analysis of inorganic anions, cations  | 2-3 | 0/1/0 | no 0% | 1 | jee-hostserver001-jaoe38c1lsfjhjvg (medium, 2024, no fig) |
+| PCO23 Nitrate and nitrite: brown ring and Griess tests | Practical chemistry: preparations, titra > Qualitative analysis of inorganic anions, cations  | 1-3 | 1/1/0 | no 0% | 1 | jee-hostserver001-u5GKPkAaQknjdjCcLb1kmlmfej6 (easy, 2021, no fig) |
+| PCO24 Percentage of oxygen (or the last element) by difference | Quantitative analysis of organic compoun > Combustion analysis: percentage of carbon, hydroge | 2-3 | 0/2/0 | no 0% | 1 | pyq-jm-2026-01-24-s2-q74 (medium, 2026, no fig) |
+| PCO25 Empirical and molecular formula from analysis data | Quantitative analysis of organic compoun > Empirical formula from percentage composition | 2-4 | 1/0/1 | depends 50% | 1 | pyq-jm-2020-09-02-s1-q40 (easy, 2020, fig) |
+| PCO26 Phosphorus estimation: Mg2P2O7 or ammonium phosphomolybdate | Quantitative analysis of organic compoun > Carius method for halogens, sulphur and phosphorus | 1-2 | 1/0/0 | no 0% | 1 | pyq-jm-2026-01-21-s2-q55 (easy, 2026, no fig) |
+| PCO27 How distillation separates: fractionating column and steam | Purification of organic compounds > Simple and fractional distillation of miscible liq | 1-2 | 1/0/0 | no 0% | 1 | pyq-jm-2026-04-08-s2-che-62 (easy, 2026, no fig) |
+| PCO28 Sublimation, crystallisation or extraction: which fits the m | Purification of organic compounds > Sublimation, crystallisation and differential extr | 1-2 | 0/0/0 | no 0% | 1 | - (, , no fig) |
+| PCO29 Choice of indicator for an acid-base titration | Practical chemistry: preparations, titra > Titrimetric experiments: standard solutions, indic | 1-2 | 0/0/0 | no 0% | 1 | - (, , no fig) |
+| PCO30 Chlorides in cation analysis: soluble, insoluble, soluble on | Practical chemistry: preparations, titra > Qualitative analysis of inorganic anions, cations  | 1-2 | 1/0/0 | no 0% | 1 | pyq-jm-2026-01-24-s1-q54 (easy, 2026, no fig) |
+| PCO31 Borax bead test: metaborate formed and oxidation state of th | Practical chemistry: preparations, titra > Qualitative analysis of inorganic anions, cations  | 2-3 | 0/1/0 | no 0% | 1 | pyq-jm-2026-01-28-s2-q58 (medium, 2026, no fig) |

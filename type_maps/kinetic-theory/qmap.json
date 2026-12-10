@@ -1,0 +1,742 @@
+{
+"Q001": {
+"id": "jee-hostserver001-Wtincm2iDoaGeqaC",
+"year": "2002",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q002": {
+"id": "jee-hostserver001-XRCRiBlsQV1VCE8s",
+"year": "2002",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q003": {
+"id": "jee-hostserver001-m4xLDHoo8t3QStkL",
+"year": "2002",
+"skill": "Kinetic interpretation of temperature: average translational kinetic energy"
+},
+"Q004": {
+"id": "jee-hostserver001-P4Acm3A1OxAjOz8l",
+"year": "2004",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q005": {
+"id": "jee-hostserver001-CvgU46G7abcmnd4S",
+"year": "2005",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q006": {
+"id": "jee-hostserver001-eot4OWRiDLKH5ynQ",
+"year": "2007",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q007": {
+"id": "jee-hostserver001-PmDqYapGVC61Vaxd",
+"year": "2008",
+"skill": "Mixing gases at different temperatures: final temperature and pressure"
+},
+"Q008": {
+"id": "jee-hostserver001-nQqlq6Qo56DBk2Y3",
+"year": "2008",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q009": {
+"id": "jee-hostserver001-cvb8OhdJxDNYfqIV",
+"year": "2011",
+"skill": "Mixing gases at different temperatures: final temperature and pressure"
+},
+"Q010": {
+"id": "jee-hostserver001-qDsE9riSZq9oH9xq",
+"year": "2015",
+"skill": "Adiabatic process and free expansion: PV^gamma = constant"
+},
+"Q011": {
+"id": "jee-hostserver001-vkKkodUJbwcBvU05",
+"year": "2015",
+"skill": "Mean free path and collision frequency of gas molecules"
+},
+"Q012": {
+"id": "jee-hostserver001-DCoTCCZ9knY62yBW",
+"year": "2017",
+"skill": "Ideal gas equation PV = nRT = NkT: moles, molecules and density"
+},
+"Q013": {
+"id": "jee-hostserver001-FDAMkN5fSAaDcX32dcjFi",
+"year": "2017",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q014": {
+"id": "jee-hostserver001-FE1WYEGVIc6GkHzaYB4P8",
+"year": "2017",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q015": {
+"id": "jee-hostserver001-6tPz8WyqIeFT17d4XVKie",
+"year": "2018",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q016": {
+"id": "jee-hostserver001-PGKTmHvWIYIXR6qqsZIsg",
+"year": "2018",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q017": {
+"id": "jee-hostserver001-0Hs2slbFMnthp8c8bAjFf",
+"year": "2019",
+"skill": "Law of equipartition of energy and internal energy of an ideal gas"
+},
+"Q018": {
+"id": "jee-hostserver001-0Otom2zDGN8dI3K4V618hoxe66ijvzmyznh",
+"year": "2019",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q019": {
+"id": "jee-hostserver001-1jQOswd9eND7CNI0xG3rsa0w2w9jwzi4s2x",
+"year": "2019",
+"skill": "Polytropic process PV^n = constant and general processes: molar heat capacity and extremes"
+},
+"Q020": {
+"id": "jee-hostserver001-2jvUqHzYygn5u4guHuQCx",
+"year": "2019",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q021": {
+"id": "jee-hostserver001-5pwy59byT9YR4rK8OqSV8",
+"year": "2019",
+"skill": "Law of equipartition of energy and internal energy of an ideal gas"
+},
+"Q022": {
+"id": "jee-hostserver001-JlIUmv2W7LyEKKFnAIyr5",
+"year": "2019",
+"skill": "Gas trapped by a piston, spring or liquid column: pressure balance"
+},
+"Q023": {
+"id": "jee-hostserver001-PbkKJiwsz1Bvn7lHXHUZc",
+"year": "2019",
+"skill": "Polytropic process PV^n = constant and general processes: molar heat capacity and extremes"
+},
+"Q024": {
+"id": "jee-hostserver001-RuSGmRRXJ0ZX630YSSIeT",
+"year": "2019",
+"skill": "Mean free path and collision frequency of gas molecules"
+},
+"Q025": {
+"id": "jee-hostserver001-UIYDiPk7re8pX8vYHm3rsa0w2w9jx3ostqk",
+"year": "2019",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q026": {
+"id": "jee-hostserver001-uTilrpd98X6CJSFoVauSV",
+"year": "2019",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q027": {
+"id": "jee-hostserver001-ujpmVbAmuT0MZd2xaM9Wv",
+"year": "2019",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q028": {
+"id": "jee-hostserver001-v9sBRRddI5wqEP93Lg3rsa0w2w9jwzmkaqj",
+"year": "2019",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q029": {
+"id": "jee-hostserver001-1R1dDAQKz8jgrDcPs8jgy2xukfaybjcx",
+"year": "2020",
+"skill": "Boyle's, Charles's and Gay-Lussac's laws and P-V-T graphs of a fixed mass"
+},
+"Q030": {
+"id": "jee-hostserver001-5NBpzaifV77DCCQV4pjgy2xukev1nbvn",
+"year": "2020",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q031": {
+"id": "jee-hostserver001-GJh69SLHEUOasOKiqpjgy2xukfgai58o",
+"year": "2020",
+"skill": "Ideal gas equation PV = nRT = NkT: moles, molecules and density"
+},
+"Q032": {
+"id": "jee-hostserver001-RDmQjrHwITVPSW674bjgy2xukf3uj5cb",
+"year": "2020",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q033": {
+"id": "jee-hostserver001-SJnWiaUzWOmZnSwtBKjgy2xukfrv5ssd",
+"year": "2020",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q034": {
+"id": "jee-hostserver001-YB1fHHIUFrxgNzeheIjgy2xukf24rxlm",
+"year": "2020",
+"skill": "Degrees of freedom of atoms, molecules and solids"
+},
+"Q035": {
+"id": "jee-hostserver001-dw958HyEAv1F85NhVH7k9k2k5f77x3m",
+"year": "2020",
+"skill": "Mean free path and collision frequency of gas molecules"
+},
+"Q036": {
+"id": "jee-hostserver001-ibtOK02U1yIoljgqUKjgy2xukfosjz4m",
+"year": "2020",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q037": {
+"id": "jee-hostserver001-jafpTQWd84pVQfYxiyjgy2xukfrp43ac",
+"year": "2020",
+"skill": "Law of equipartition of energy and internal energy of an ideal gas"
+},
+"Q038": {
+"id": "jee-hostserver001-uWx2vVr9cgMamH8hmF7k9k2k5dkln9i",
+"year": "2020",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q039": {
+"id": "jee-hostserver001-wJDE8sSU01TMh8SGDyjgy2xukf6jdpsi",
+"year": "2020",
+"skill": "Mixing gases at different temperatures: final temperature and pressure"
+},
+"Q040": {
+"id": "jee-hostserver001-ysYAdKtQiaarBXb8ox7k9k2k5hhekk9",
+"year": "2020",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q041": {
+"id": "jee-hostserver001-1krqcqw5r",
+"year": "2021",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q042": {
+"id": "jee-hostserver001-1krudowyj",
+"year": "2021",
+"skill": "Real gases: deviation from ideal behaviour and van der Waals equation"
+},
+"Q043": {
+"id": "jee-hostserver001-1kruk24vq",
+"year": "2021",
+"skill": "Adiabatic process and free expansion: PV^gamma = constant"
+},
+"Q044": {
+"id": "jee-hostserver001-1kryt8uuz",
+"year": "2021",
+"skill": "Postulates of kinetic theory and the pressure of an ideal gas"
+},
+"Q045": {
+"id": "jee-hostserver001-1ks0k4p91",
+"year": "2021",
+"skill": "Degrees of freedom of atoms, molecules and solids"
+},
+"Q046": {
+"id": "jee-hostserver001-1ktbngtlc",
+"year": "2021",
+"skill": "Mixture of non-reacting gases: Dalton's law, partial pressures and average molar mass"
+},
+"Q047": {
+"id": "jee-hostserver001-1ktdyy2yp",
+"year": "2021",
+"skill": "Ideal gas equation PV = nRT = NkT: moles, molecules and density"
+},
+"Q048": {
+"id": "jee-hostserver001-1kth4rlyz",
+"year": "2021",
+"skill": "Polytropic process PV^n = constant and general processes: molar heat capacity and extremes"
+},
+"Q049": {
+"id": "jee-hostserver001-1ktjpk972",
+"year": "2021",
+"skill": "Mixture of non-reacting gases: Dalton's law, partial pressures and average molar mass"
+},
+"Q050": {
+"id": "jee-hostserver001-1ktjqu3uh",
+"year": "2021",
+"skill": "Adiabatic process and free expansion: PV^gamma = constant"
+},
+"Q051": {
+"id": "jee-hostserver001-1ktmvzpp7",
+"year": "2021",
+"skill": "Kinetic interpretation of temperature: average translational kinetic energy"
+},
+"Q052": {
+"id": "jee-hostserver001-JjZRQITqX850Etxikg1krplnl0i",
+"year": "2021",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q053": {
+"id": "jee-hostserver001-LMJLGCnPVhCdO9GPCd1kmj17vjo",
+"year": "2021",
+"skill": "Degrees of freedom of atoms, molecules and solids"
+},
+"Q054": {
+"id": "jee-hostserver001-N3JuLFKtW3sxfqQhOM1kmlw1724",
+"year": "2021",
+"skill": "Average speed, most probable speed and the Maxwell speed distribution"
+},
+"Q055": {
+"id": "jee-hostserver001-Q9ZnZCWSeC2CyGzOuJ1klrh6cbf",
+"year": "2021",
+"skill": "Isothermal, isobaric and isochoric processes: work and heat"
+},
+"Q056": {
+"id": "jee-hostserver001-TCwXd5eQAWlgxYFmEc1kmip5f3b",
+"year": "2021",
+"skill": "Mean free path and collision frequency of gas molecules"
+},
+"Q057": {
+"id": "jee-hostserver001-d1Dh1z6cmtypQABGHM1kmhp8r9s",
+"year": "2021",
+"skill": "Mixture of non-reacting gases: Dalton's law, partial pressures and average molar mass"
+},
+"Q058": {
+"id": "jee-hostserver001-dGnJYy6YSyceBLcYZi1klrowfet",
+"year": "2021",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q059": {
+"id": "jee-hostserver001-eX8yeE0y1EWPcWf6JJ1kmkahn10",
+"year": "2021",
+"skill": "Degrees of freedom of atoms, molecules and solids"
+},
+"Q060": {
+"id": "jee-hostserver001-gqLMEbACUGzGo3A1Yf1krplrqkm",
+"year": "2021",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q061": {
+"id": "jee-hostserver001-lRjiLALRPpRZfjdt4T1kmlhq3uw",
+"year": "2021",
+"skill": "Law of equipartition of energy and internal energy of an ideal gas"
+},
+"Q062": {
+"id": "jee-hostserver001-u4N2icvMVOxcFhCpQ51klrocwqf",
+"year": "2021",
+"skill": "Postulates of kinetic theory and the pressure of an ideal gas"
+},
+"Q063": {
+"id": "jee-hostserver001-yPFnNl9HyCTpiXAvGE1klryterv",
+"year": "2021",
+"skill": "Law of equipartition of energy and internal energy of an ideal gas"
+},
+"Q064": {
+"id": "pyq-jm-2021-03-17-s1-q15",
+"year": "2021",
+"skill": "Mixing gases at different temperatures: final temperature and pressure"
+},
+"Q065": {
+"id": "pyq-jm-2021-03-18-s2-q11",
+"year": "2021",
+"skill": "Second law of thermodynamics and entropy change of an ideal gas"
+},
+"Q066": {
+"id": "pyq-jm-2021-07-20-s2-phy-20",
+"year": "2021",
+"skill": "Boyle's, Charles's and Gay-Lussac's laws and P-V-T graphs of a fixed mass"
+},
+"Q067": {
+"id": "pyq-jm-2021-07-22-s2-q05",
+"year": "2021",
+"skill": "Kinetic interpretation of temperature: average translational kinetic energy"
+},
+"Q068": {
+"id": "pyq-jm-2021-07-25-s2-q23",
+"year": "2021",
+"skill": "Mean free path and collision frequency of gas molecules"
+},
+"Q069": {
+"id": "pyq-jm-2021-08-26-s1-q02",
+"year": "2021",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q070": {
+"id": "pyq-jm-2021-08-27-s2-q08",
+"year": "2021",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q071": {
+"id": "jee-hostserver001-1l546zhl8",
+"year": "2022",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q072": {
+"id": "jee-hostserver001-1l54v5c4q",
+"year": "2022",
+"skill": "Ideal gas equation PV = nRT = NkT: moles, molecules and density"
+},
+"Q073": {
+"id": "jee-hostserver001-1l55k1zzq",
+"year": "2022",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q074": {
+"id": "jee-hostserver001-1l56ad3pb",
+"year": "2022",
+"skill": "Law of equipartition of energy and internal energy of an ideal gas"
+},
+"Q075": {
+"id": "jee-hostserver001-1l56ur4mp",
+"year": "2022",
+"skill": "Mean free path and collision frequency of gas molecules"
+},
+"Q076": {
+"id": "jee-hostserver001-1l57qkk8f",
+"year": "2022",
+"skill": "Mixture of non-reacting gases: Dalton's law, partial pressures and average molar mass"
+},
+"Q077": {
+"id": "jee-hostserver001-1l59m787e",
+"year": "2022",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q078": {
+"id": "jee-hostserver001-1l59q74cs",
+"year": "2022",
+"skill": "Boyle's, Charles's and Gay-Lussac's laws and P-V-T graphs of a fixed mass"
+},
+"Q079": {
+"id": "jee-hostserver001-1l5akciog",
+"year": "2022",
+"skill": "Average speed, most probable speed and the Maxwell speed distribution"
+},
+"Q080": {
+"id": "jee-hostserver001-1l5bco4rh",
+"year": "2022",
+"skill": "Polytropic process PV^n = constant and general processes: molar heat capacity and extremes"
+},
+"Q081": {
+"id": "jee-hostserver001-1l5c4eol6",
+"year": "2022",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q082": {
+"id": "jee-hostserver001-1l6f51n2q",
+"year": "2022",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q083": {
+"id": "jee-hostserver001-1l6i1565s",
+"year": "2022",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q084": {
+"id": "jee-hostserver001-1l6m9z6gc",
+"year": "2022",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q085": {
+"id": "jee-hostserver001-1l6nri3bg",
+"year": "2022",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q086": {
+"id": "jee-hostserver001-1l6p64ssr",
+"year": "2022",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q087": {
+"id": "jee-hostserver001-1l6rhrrge",
+"year": "2022",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q088": {
+"id": "pyq-jm-2022-06-26-s1-phy-09",
+"year": "2022",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q089": {
+"id": "pyq-jm-2022-06-26-s2-phy-07",
+"year": "2022",
+"skill": "Kinetic interpretation of temperature: average translational kinetic energy"
+},
+"Q090": {
+"id": "pyq-jm-2022-06-27-s2-phy-07",
+"year": "2022",
+"skill": "Boyle's, Charles's and Gay-Lussac's laws and P-V-T graphs of a fixed mass"
+},
+"Q091": {
+"id": "jee-hostserver001-1ldogglba",
+"year": "2023",
+"skill": "Kinetic interpretation of temperature: average translational kinetic energy"
+},
+"Q092": {
+"id": "jee-hostserver001-1ldsb4on3",
+"year": "2023",
+"skill": "Average speed, most probable speed and the Maxwell speed distribution"
+},
+"Q093": {
+"id": "jee-hostserver001-1ldtz1qik",
+"year": "2023",
+"skill": "Degrees of freedom of atoms, molecules and solids"
+},
+"Q094": {
+"id": "jee-hostserver001-1ldugujbl",
+"year": "2023",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q095": {
+"id": "jee-hostserver001-1ldwr2dow",
+"year": "2023",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q096": {
+"id": "jee-hostserver001-1ldyeadfl",
+"year": "2023",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q097": {
+"id": "jee-hostserver001-1lgp07l1w",
+"year": "2023",
+"skill": "Mean free path and collision frequency of gas molecules"
+},
+"Q098": {
+"id": "jee-hostserver001-1lgq223aw",
+"year": "2023",
+"skill": "Average speed, most probable speed and the Maxwell speed distribution"
+},
+"Q099": {
+"id": "jee-hostserver001-1lgsxcf9c",
+"year": "2023",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q100": {
+"id": "jee-hostserver001-1lguxo6ar",
+"year": "2023",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q101": {
+"id": "jee-hostserver001-1lgyqtlfw",
+"year": "2023",
+"skill": "Kinetic interpretation of temperature: average translational kinetic energy"
+},
+"Q102": {
+"id": "jee-hostserver001-1lh25jt13",
+"year": "2023",
+"skill": "Mean free path and collision frequency of gas molecules"
+},
+"Q103": {
+"id": "jee-hostserver001-1lh2zqgi8",
+"year": "2023",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q104": {
+"id": "jee-hostserver001-lgnytfbn",
+"year": "2023",
+"skill": "Kinetic interpretation of temperature: average translational kinetic energy"
+},
+"Q105": {
+"id": "jee-hostserver001-1lsg6302e",
+"year": "2024",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q106": {
+"id": "jee-hostserver001-1lsgdgm07",
+"year": "2024",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q107": {
+"id": "jee-hostserver001-jaoe38c1lsc3ypyg",
+"year": "2024",
+"skill": "Kinetic interpretation of temperature: average translational kinetic energy"
+},
+"Q108": {
+"id": "jee-hostserver001-jaoe38c1lscpgjpr",
+"year": "2024",
+"skill": "Real gases: deviation from ideal behaviour and van der Waals equation"
+},
+"Q109": {
+"id": "jee-hostserver001-jaoe38c1lscpmq3f",
+"year": "2024",
+"skill": "Law of equipartition of energy and internal energy of an ideal gas"
+},
+"Q110": {
+"id": "jee-hostserver001-jaoe38c1lsd66tqi",
+"year": "2024",
+"skill": "Law of equipartition of energy and internal energy of an ideal gas"
+},
+"Q111": {
+"id": "jee-hostserver001-jaoe38c1lse68uaj",
+"year": "2024",
+"skill": "Kinetic interpretation of temperature: average translational kinetic energy"
+},
+"Q112": {
+"id": "jee-hostserver001-jaoe38c1lsf1r1av",
+"year": "2024",
+"skill": "Ideal gas equation PV = nRT = NkT: moles, molecules and density"
+},
+"Q113": {
+"id": "jee-hostserver001-jaoe38c1lsfls6eq",
+"year": "2024",
+"skill": "Ideal gas equation PV = nRT = NkT: moles, molecules and density"
+},
+"Q114": {
+"id": "jee-hostserver001-jaoe38c1lsflyhcu",
+"year": "2024",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q115": {
+"id": "jee-hostserver001-lsan06k0",
+"year": "2024",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q116": {
+"id": "jee-hostserver001-lsbkmth3",
+"year": "2024",
+"skill": "Mixture of gases or dissociating gas: equivalent degrees of freedom, Cv, Cp and gamma"
+},
+"Q117": {
+"id": "jee-hostserver001-luxwco4g",
+"year": "2024",
+"skill": "Kinetic interpretation of temperature: average translational kinetic energy"
+},
+"Q118": {
+"id": "jee-hostserver001-lv3veaso",
+"year": "2024",
+"skill": "Mean free path and collision frequency of gas molecules"
+},
+"Q119": {
+"id": "jee-hostserver001-lv5gs2yl",
+"year": "2024",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q120": {
+"id": "jee-hostserver001-lv7v4o98",
+"year": "2024",
+"skill": "Mean free path and collision frequency of gas molecules"
+},
+"Q121": {
+"id": "jee-hostserver001-lv9s23wk",
+"year": "2024",
+"skill": "Mean free path and collision frequency of gas molecules"
+},
+"Q122": {
+"id": "jee-hostserver001-lvb295f4",
+"year": "2024",
+"skill": "Degrees of freedom of atoms, molecules and solids"
+},
+"Q123": {
+"id": "jee-hostserver001-lvc57i7u",
+"year": "2024",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q124": {
+"id": "pyq-jm-2024-04-04-s2-phy-01",
+"year": "2024",
+"skill": "Degrees of freedom of atoms, molecules and solids"
+},
+"Q125": {
+"id": "jee-hostserver001-m6rp6a6h",
+"year": "2025",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q126": {
+"id": "jee-hostserver001-m9fnutnx",
+"year": "2025",
+"skill": "Variable amount of gas: gas added, leaked, pumped out or shared between vessels"
+},
+"Q127": {
+"id": "jee-hostserver001-m9ghxm6r",
+"year": "2025",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q128": {
+"id": "jee-hostserver001-m9ghxmth",
+"year": "2025",
+"skill": "Mean free path and collision frequency of gas molecules"
+},
+"Q129": {
+"id": "jee-hostserver001-m9gxge0e",
+"year": "2025",
+"skill": "Boyle's, Charles's and Gay-Lussac's laws and P-V-T graphs of a fixed mass"
+},
+"Q130": {
+"id": "jee2025-jee_main_2025_02apr_s1_q47",
+"year": "2025",
+"skill": "Degrees of freedom of atoms, molecules and solids"
+},
+"Q131": {
+"id": "jee2025-jee_main_2025_2201_s2_q44",
+"year": "2025",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q132": {
+"id": "jee2025-jee_main_2025_2301_s1_q31",
+"year": "2025",
+"skill": "Isothermal, isobaric and isochoric processes: work and heat"
+},
+"Q133": {
+"id": "jee2025-jee_main_2025_2801_s2_q35",
+"year": "2025",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q134": {
+"id": "jee2025-jee_main_2025_2901_s1_q46",
+"year": "2025",
+"skill": "Boyle's, Charles's and Gay-Lussac's laws and P-V-T graphs of a fixed mass"
+},
+"Q135": {
+"id": "pyq-jm-2025-01-28-s1-phy-01",
+"year": "2025",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q136": {
+"id": "pyq-jm-2025-01-28-s2-phy-17",
+"year": "2025",
+"skill": "Kinetic interpretation of temperature: average translational kinetic energy"
+},
+"Q137": {
+"id": "pyq-jm-2025-04-07-s1-phy-14",
+"year": "2025",
+"skill": "Molar specific heats Cv and Cp, gamma and Mayer's relation"
+},
+"Q138": {
+"id": "pyq-jm-2026-01-21-s2-q42",
+"year": "2026",
+"skill": "Root mean square speed: v_rms = sqrt(3RT/M) and its dependence on T, M and P"
+},
+"Q139": {
+"id": "pyq-jm-2026-01-22-s2-q50",
+"year": "2026",
+"skill": "Ideal gas equation PV = nRT = NkT: moles, molecules and density"
+},
+"Q140": {
+"id": "pyq-jm-2026-01-23-s1-q40",
+"year": "2026",
+"skill": "Kinetic interpretation of temperature: average translational kinetic energy"
+},
+"Q141": {
+"id": "pyq-jm-2026-01-28-s2-q33",
+"year": "2026",
+"skill": "Mean free path and collision frequency of gas molecules"
+},
+"Q142": {
+"id": "pyq-jm-2026-04-02-s2-q34",
+"year": "2026",
+"skill": "Mixture of non-reacting gases: Dalton's law, partial pressures and average molar mass"
+},
+"Q143": {
+"id": "pyq-jm-2026-04-04-s1-q35",
+"year": "2026",
+"skill": "Ideal gas equation PV = nRT = NkT: moles, molecules and density"
+},
+"Q144": {
+"id": "pyq-jm-2026-04-04-s2-q33",
+"year": "2026",
+"skill": "Kinetic interpretation of temperature: average translational kinetic energy"
+},
+"Q145": {
+"id": "pyq-jm-2026-04-05-s2-q34",
+"year": "2026",
+"skill": "Ideal gas equation PV = nRT = NkT: moles, molecules and density"
+},
+"Q146": {
+"id": "pyq-jm-2026-04-06-s1-q35",
+"year": "2026",
+"skill": "Variable amount of gas: gas added, leaked, pumped out or shared between vessels"
+},
+"Q147": {
+"id": "pyq-jm-2026-04-06-s2-phy-30",
+"year": "2026",
+"skill": "Adiabatic process and free expansion: PV^gamma = constant"
+},
+"Q148": {
+"id": "pyq-jm-2026-04-06-s2-phy-35",
+"year": "2026",
+"skill": "Mixing gases at different temperatures: final temperature and pressure"
+}
+}

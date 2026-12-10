@@ -1,0 +1,922 @@
+{
+"Q001": {
+"id": "jee-hostserver001-WD0q2YvOYRHe34OB",
+"year": "2002",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q002": {
+"id": "jee-hostserver001-WlHhKqTXJQRnMjVA",
+"year": "2002",
+"skill": "Force between parallel currents and the definition of the ampere"
+},
+"Q003": {
+"id": "jee-hostserver001-WoHSqfJ9YhjtYb6d",
+"year": "2002",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q004": {
+"id": "jee-hostserver001-oz4aSIdP398XDmLy",
+"year": "2002",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q005": {
+"id": "jee-hostserver001-Ut3FfAhiljX1f0sO",
+"year": "2003",
+"skill": "Charge in combined electric and magnetic fields: balance and velocity selector"
+},
+"Q006": {
+"id": "jee-hostserver001-v0t6m0y8QTPXGOyR",
+"year": "2003",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q007": {
+"id": "jee-hostserver001-DaFGDCYOPs7FhyoY",
+"year": "2004",
+"skill": "Force between parallel currents and the definition of the ampere"
+},
+"Q008": {
+"id": "jee-hostserver001-VcuO2F4nkDvpy1BN",
+"year": "2004",
+"skill": "Field of thick wires and cylinders using Ampere's law"
+},
+"Q009": {
+"id": "jee-hostserver001-YkefiN3lSqNIJjbG",
+"year": "2004",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q010": {
+"id": "jee-hostserver001-aMzGAKu0xbErsKMz",
+"year": "2004",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q011": {
+"id": "jee-hostserver001-3T315GLeBvEfQ4bL",
+"year": "2005",
+"skill": "Path of a charge in crossed or parallel electric and magnetic fields"
+},
+"Q012": {
+"id": "jee-hostserver001-fMKsHQ9vzJQezDA8",
+"year": "2005",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q013": {
+"id": "jee-hostserver001-kTfJS2Muy0aneH3p",
+"year": "2006",
+"skill": "Solenoid and toroid: field inside and at the ends"
+},
+"Q014": {
+"id": "jee-hostserver001-Pq5oxzvCxCgfQOaJ",
+"year": "2007",
+"skill": "Field of thick wires and cylinders using Ampere's law"
+},
+"Q015": {
+"id": "jee-hostserver001-Z1KF0Vi3wPIwHIri",
+"year": "2007",
+"skill": "Field of thick wires and cylinders using Ampere's law"
+},
+"Q016": {
+"id": "jee-hostserver001-mR02r09kEHwQ2JAA",
+"year": "2007",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q017": {
+"id": "jee-hostserver001-v8i5CSQx8aqHN0vI",
+"year": "2007",
+"skill": "Charge in combined electric and magnetic fields: balance and velocity selector"
+},
+"Q018": {
+"id": "jee-hostserver001-J8pfqa0brgNq1AMv",
+"year": "2009",
+"skill": "Force between parallel currents and the definition of the ampere"
+},
+"Q019": {
+"id": "jee-hostserver001-e34tGaWytOB3jjc1",
+"year": "2011",
+"skill": "Superposition of fields from several wires and coils"
+},
+"Q020": {
+"id": "jee-hostserver001-Z7qZVyyY6ldy6RGo",
+"year": "2012",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q021": {
+"id": "jee-hostserver001-4ZYUjrq0ioOu6LyS",
+"year": "2014",
+"skill": "Force on a straight current-carrying conductor in a uniform field"
+},
+"Q022": {
+"id": "jee-hostserver001-gyP9zjrGP7grn9me",
+"year": "2016",
+"skill": "Field of polygon-shaped loops at the centre"
+},
+"Q023": {
+"id": "jee-hostserver001-jxdyQ6JihE8vcBRQJbQFO",
+"year": "2017",
+"skill": "Charge in combined electric and magnetic fields: balance and velocity selector"
+},
+"Q024": {
+"id": "jee-hostserver001-oOaec27q1PPGSb1TLUOXI",
+"year": "2017",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q025": {
+"id": "jee-hostserver001-YG1ipWqGon3ZiT8o",
+"year": "2018",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q026": {
+"id": "jee-hostserver001-iOVtqRFyzIOL0auuW4PAO",
+"year": "2018",
+"skill": "Field of polygon-shaped loops at the centre"
+},
+"Q027": {
+"id": "jee-hostserver001-liSnQLs1rbNsiHJs",
+"year": "2018",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q028": {
+"id": "jee-hostserver001-oJqaOE9TjfnZrMmEPPXr2",
+"year": "2018",
+"skill": "Magnetic moment of a current loop and of revolving charges"
+},
+"Q029": {
+"id": "jee-hostserver001-2qeCNfqnysklKZZjcjP7T",
+"year": "2019",
+"skill": "Torque on a current loop in a uniform field"
+},
+"Q030": {
+"id": "jee-hostserver001-OYiLvoW9ryQMdU4T8VOf2",
+"year": "2019",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q031": {
+"id": "jee-hostserver001-PizvXf9IurDfSmeCbKck5",
+"year": "2019",
+"skill": "Torque on a current loop in a uniform field"
+},
+"Q032": {
+"id": "jee-hostserver001-R1fpR3Et0NXNzqMI3k3rsa0w2w9jwziets2",
+"year": "2019",
+"skill": "Magnetic moment of a current loop and of revolving charges"
+},
+"Q033": {
+"id": "jee-hostserver001-TJteEvhVtRYzb5bZbW3rsa0w2w9jwzjyd8u",
+"year": "2019",
+"skill": "Field of polygon-shaped loops at the centre"
+},
+"Q034": {
+"id": "jee-hostserver001-i7RjAPQQbWR7YrMMlf3rsa0w2w9jx3dntoy",
+"year": "2019",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q035": {
+"id": "jee-hostserver001-i8pSsyXVoRGZM78gF6zAq",
+"year": "2019",
+"skill": "Moving coil galvanometer: working and sensitivity"
+},
+"Q036": {
+"id": "jee-hostserver001-nJ5jF5BL3W8bXNcy5e18hoxe66ijvzsube6",
+"year": "2019",
+"skill": "Force between parallel currents and the definition of the ampere"
+},
+"Q037": {
+"id": "jee-hostserver001-teeU6YJyPE1qwtbOggba5",
+"year": "2019",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q038": {
+"id": "jee-hostserver001-ue0ZrEiwYks1ZfPOGqhdW",
+"year": "2019",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q039": {
+"id": "jee-hostserver001-xWqgc29lzk7NdmzBN618hoxe66ijvznewue",
+"year": "2019",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q040": {
+"id": "pyq-jm-2019-01-09-s1-phy-09",
+"year": "2019",
+"skill": "Magnetic moment of a current loop and of revolving charges"
+},
+"Q041": {
+"id": "pyq-jm-2019-01-09-s1-phy-30",
+"year": "2019",
+"skill": "Field of arcs, semicircles and bent wires at the centre of curvature"
+},
+"Q042": {
+"id": "pyq-jm-2019-01-09-s2-phy-21",
+"year": "2019",
+"skill": "Charge in combined electric and magnetic fields: balance and velocity selector"
+},
+"Q043": {
+"id": "pyq-jm-2019-01-12-s1-phy-01",
+"year": "2019",
+"skill": "Field of a straight wire: infinite, finite and semi-infinite"
+},
+"Q044": {
+"id": "pyq-jm-2019-01-12-s1-phy-07",
+"year": "2019",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q045": {
+"id": "jee-hostserver001-7ex2GeeMpa163y6Q0Cjgy2xukg09scko",
+"year": "2020",
+"skill": "Magnetic moment of a current loop and of revolving charges"
+},
+"Q046": {
+"id": "jee-hostserver001-FIA4lmu30DoiGg7s2bjgy2xukfahce4k",
+"year": "2020",
+"skill": "Rotation and oscillation of a magnet or loop in a field"
+},
+"Q047": {
+"id": "jee-hostserver001-HGmKedilh1JT1A1XVnjgy2xukexwn6da",
+"year": "2020",
+"skill": "Magnetic moment of a current loop and of revolving charges"
+},
+"Q048": {
+"id": "jee-hostserver001-P3IG6oQEjh1clZLcPYjgy2xukfroqfgp",
+"year": "2020",
+"skill": "Charge in combined electric and magnetic fields: balance and velocity selector"
+},
+"Q049": {
+"id": "jee-hostserver001-PA8JFkDL20IZ471iR17k9k2k5kvsfoc",
+"year": "2020",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q050": {
+"id": "jee-hostserver001-QiSWUeEsoD2u36EhIHjgy2xukf3w1q14",
+"year": "2020",
+"skill": "Torque on a current loop in a uniform field"
+},
+"Q051": {
+"id": "jee-hostserver001-Sof0CpNW0oYg8v0zHSjgy2xukev3chc8",
+"year": "2020",
+"skill": "Helical path of a charge moving at an angle to the field"
+},
+"Q052": {
+"id": "jee-hostserver001-TsixCqbp2jAzncJxD07k9k2k5l2kg1k",
+"year": "2020",
+"skill": "Rotation and oscillation of a magnet or loop in a field"
+},
+"Q053": {
+"id": "jee-hostserver001-V46x9roylASfAQC16ujgy2xukexw7kh8",
+"year": "2020",
+"skill": "Helical path of a charge moving at an angle to the field"
+},
+"Q054": {
+"id": "jee-hostserver001-VPKVoc6rAwW1VD5guH7k9k2k5f5pv7d",
+"year": "2020",
+"skill": "Path of a charge in crossed or parallel electric and magnetic fields"
+},
+"Q055": {
+"id": "jee-hostserver001-VcReOlDT8osNmmOyLc7k9k2k5hhaa55",
+"year": "2020",
+"skill": "Field of arcs, semicircles and bent wires at the centre of curvature"
+},
+"Q056": {
+"id": "jee-hostserver001-avMlH1RhAdrmbqPST07k9k2k5i7yq8c",
+"year": "2020",
+"skill": "Field of thick wires and cylinders using Ampere's law"
+},
+"Q057": {
+"id": "jee-hostserver001-gHQvNc1ZLPP8aXrrRLjgy2xukf24nnfz",
+"year": "2020",
+"skill": "Field of polygon-shaped loops at the centre"
+},
+"Q058": {
+"id": "jee-hostserver001-u58TQpoeoKjvwh0SYojgy2xukfrt30bu",
+"year": "2020",
+"skill": "Charge crossing a region of magnetic field: deflection angle, time and exit point"
+},
+"Q059": {
+"id": "jee-hostserver001-z0jSA3ydEFG2cbKV67jgy2xukf15ar28",
+"year": "2020",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q060": {
+"id": "pyq-jm-2020-09-04-s1-q13",
+"year": "2020",
+"skill": "Field of arcs, semicircles and bent wires at the centre of curvature"
+},
+"Q061": {
+"id": "pyq-jm-2020-09-06-s2-q15",
+"year": "2020",
+"skill": "Torque on a current loop in a uniform field"
+},
+"Q062": {
+"id": "jee-hostserver001-1kta8799v",
+"year": "2021",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q063": {
+"id": "jee-hostserver001-1ktbvnckg",
+"year": "2021",
+"skill": "Torque on a current loop in a uniform field"
+},
+"Q064": {
+"id": "jee-hostserver001-1kte69jp5",
+"year": "2021",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q065": {
+"id": "jee-hostserver001-1kte6z3bn",
+"year": "2021",
+"skill": "Magnetic moment of a current loop and of revolving charges"
+},
+"Q066": {
+"id": "jee-hostserver001-1kth2q1zt",
+"year": "2021",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q067": {
+"id": "jee-hostserver001-1ktjmzsh5",
+"year": "2021",
+"skill": "Field of polygon-shaped loops at the centre"
+},
+"Q068": {
+"id": "jee-hostserver001-ATIiDeCu8dxdAfjFxA1kmkrlf0y",
+"year": "2021",
+"skill": "Force on bent, curved and closed wires in a uniform field"
+},
+"Q069": {
+"id": "jee-hostserver001-FHjoZQLTmfNqRQWwKq1krpl002t",
+"year": "2021",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q070": {
+"id": "jee-hostserver001-kDrLrq5o2c3K8WOPuZ1kmip7mtw",
+"year": "2021",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q071": {
+"id": "jee-hostserver001-njNUpnV0KZlgCj0CJD1kmkaazbt",
+"year": "2021",
+"skill": "Field of arcs, semicircles and bent wires at the centre of curvature"
+},
+"Q072": {
+"id": "jee-hostserver001-vytOi1aoyfyBo1hwSq1kmkr3o48",
+"year": "2021",
+"skill": "Fields in current networks: current division and symmetry"
+},
+"Q073": {
+"id": "jee-hostserver001-yQxQFbjWuaPDxeGEri1klrx359q",
+"year": "2021",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q074": {
+"id": "pyq-jm-2021-02-25-s1-phy-A09",
+"year": "2021",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q075": {
+"id": "pyq-jm-2021-03-18-s2-q16",
+"year": "2021",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q076": {
+"id": "pyq-jm-2021-07-25-s2-q14",
+"year": "2021",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q077": {
+"id": "pyq-jm-2021-07-27-s2-phy-A04",
+"year": "2021",
+"skill": "Field of thick wires and cylinders using Ampere's law"
+},
+"Q078": {
+"id": "pyq-jm-2021-08-27-s2-q11",
+"year": "2021",
+"skill": "Field of thick wires and cylinders using Ampere's law"
+},
+"Q079": {
+"id": "pyq-jm-2021-09-01-s2-q11",
+"year": "2021",
+"skill": "Field of a straight wire: infinite, finite and semi-infinite"
+},
+"Q080": {
+"id": "jee-hostserver001-1l54v0hef",
+"year": "2022",
+"skill": "Superposition of fields from several wires and coils"
+},
+"Q081": {
+"id": "jee-hostserver001-1l54v8asd",
+"year": "2022",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q082": {
+"id": "jee-hostserver001-1l55k8zrb",
+"year": "2022",
+"skill": "Force between parallel currents and the definition of the ampere"
+},
+"Q083": {
+"id": "jee-hostserver001-1l56ae8wt",
+"year": "2022",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q084": {
+"id": "jee-hostserver001-1l56wm1ay",
+"year": "2022",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q085": {
+"id": "jee-hostserver001-1l58ilx70",
+"year": "2022",
+"skill": "Force between parallel currents and the definition of the ampere"
+},
+"Q086": {
+"id": "jee-hostserver001-1l59p3xqc",
+"year": "2022",
+"skill": "Solenoid and toroid: field inside and at the ends"
+},
+"Q087": {
+"id": "jee-hostserver001-1l5akmwj9",
+"year": "2022",
+"skill": "Field of thick wires and cylinders using Ampere's law"
+},
+"Q088": {
+"id": "jee-hostserver001-1l5c2otts",
+"year": "2022",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q089": {
+"id": "jee-hostserver001-1l5c4bmf5",
+"year": "2022",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q090": {
+"id": "jee-hostserver001-1l5w2hdwb",
+"year": "2022",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q091": {
+"id": "jee-hostserver001-1l6gmheed",
+"year": "2022",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q092": {
+"id": "jee-hostserver001-1l6kneiyi",
+"year": "2022",
+"skill": "Cyclotron: working, frequency and maximum energy"
+},
+"Q093": {
+"id": "jee-hostserver001-1l6p68h3j",
+"year": "2022",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q094": {
+"id": "jee-hostserver001-1l6p6c1fz",
+"year": "2022",
+"skill": "Magnetic moment of a current loop and of revolving charges"
+},
+"Q095": {
+"id": "pyq-jm-2022-06-24-s2-phy-09",
+"year": "2022",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q096": {
+"id": "pyq-jm-2022-06-26-s1-phy-14",
+"year": "2022",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q097": {
+"id": "pyq-jm-2022-06-27-s2-phy-13",
+"year": "2022",
+"skill": "Superposition of fields from several wires and coils"
+},
+"Q098": {
+"id": "pyq-jm-2022-06-29-s1-phy-09",
+"year": "2022",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q099": {
+"id": "pyq-jm-2022-07-25-s1-phy-11",
+"year": "2022",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q100": {
+"id": "pyq-jm-2022-07-25-s1-phy-19",
+"year": "2022",
+"skill": "Magnetic moment of a current loop and of revolving charges"
+},
+"Q101": {
+"id": "pyq-jm-2022-07-25-s2-phy-02",
+"year": "2022",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q102": {
+"id": "pyq-jm-2022-07-25-s2-phy-11",
+"year": "2022",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q103": {
+"id": "pyq-jm-2022-07-26-s1-phy-09",
+"year": "2022",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q104": {
+"id": "pyq-jm-2022-07-26-s2-phy-16",
+"year": "2022",
+"skill": "Magnetic moment of a current loop and of revolving charges"
+},
+"Q105": {
+"id": "pyq-jm-2022-07-26-s2-phy-17",
+"year": "2022",
+"skill": "Charge in combined electric and magnetic fields: balance and velocity selector"
+},
+"Q106": {
+"id": "pyq-jm-2022-07-28-s1-phy-13",
+"year": "2022",
+"skill": "Equilibrium and motion of a conductor under magnetic force"
+},
+"Q107": {
+"id": "pyq-jm-2022-07-28-s2-phy-12",
+"year": "2022",
+"skill": "Force on a straight current-carrying conductor in a uniform field"
+},
+"Q108": {
+"id": "pyq-jm-2022-07-28-s2-phy-13",
+"year": "2022",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q109": {
+"id": "jee-hostserver001-1ldoh635e",
+"year": "2023",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q110": {
+"id": "jee-hostserver001-1ldr0sqbd",
+"year": "2023",
+"skill": "Equilibrium and motion of a conductor under magnetic force"
+},
+"Q111": {
+"id": "jee-hostserver001-1ldr26gfm",
+"year": "2023",
+"skill": "Magnetic moment of a current loop and of revolving charges"
+},
+"Q112": {
+"id": "jee-hostserver001-1ldsanxdr",
+"year": "2023",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q113": {
+"id": "jee-hostserver001-1ldtzeohw",
+"year": "2023",
+"skill": "Moving coil galvanometer: working and sensitivity"
+},
+"Q114": {
+"id": "jee-hostserver001-1ldtzpc2e",
+"year": "2023",
+"skill": "Superposition of fields from several wires and coils"
+},
+"Q115": {
+"id": "jee-hostserver001-1ldwqnmpd",
+"year": "2023",
+"skill": "Solenoid and toroid: field inside and at the ends"
+},
+"Q116": {
+"id": "jee-hostserver001-1ldws6scp",
+"year": "2023",
+"skill": "Force on a straight current-carrying conductor in a uniform field"
+},
+"Q117": {
+"id": "jee-hostserver001-1ldydajd8",
+"year": "2023",
+"skill": "Force between parallel currents and the definition of the ampere"
+},
+"Q118": {
+"id": "jee-hostserver001-1lgp0hliq",
+"year": "2023",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q119": {
+"id": "jee-hostserver001-1lgswj9wf",
+"year": "2023",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q120": {
+"id": "jee-hostserver001-1lgyrcozl",
+"year": "2023",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q121": {
+"id": "jee-hostserver001-1lh016ns7",
+"year": "2023",
+"skill": "Helical path of a charge moving at an angle to the field"
+},
+"Q122": {
+"id": "jee-hostserver001-1lh24yfpg",
+"year": "2023",
+"skill": "Field of thick wires and cylinders using Ampere's law"
+},
+"Q123": {
+"id": "jee-hostserver001-1lh31li4v",
+"year": "2023",
+"skill": "Helical path of a charge moving at an angle to the field"
+},
+"Q124": {
+"id": "jee-hostserver001-lgnyxeca",
+"year": "2023",
+"skill": "Biot-Savart law: field of a current element and of a moving point charge"
+},
+"Q125": {
+"id": "pyq-jm-2023-04-08-s1-q58",
+"year": "2023",
+"skill": "Solenoid and toroid: field inside and at the ends"
+},
+"Q126": {
+"id": "jee-hostserver001-1lsg6z8kk",
+"year": "2024",
+"skill": "Field of polygon-shaped loops at the centre"
+},
+"Q127": {
+"id": "jee-hostserver001-jaoe38c1lsd5orfk",
+"year": "2024",
+"skill": "Torque on a current loop in a uniform field"
+},
+"Q128": {
+"id": "jee-hostserver001-jaoe38c1lse6qgul",
+"year": "2024",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q129": {
+"id": "jee-hostserver001-jaoe38c1lsfm35m3",
+"year": "2024",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q130": {
+"id": "jee-hostserver001-jaoe38c1lsfmddke",
+"year": "2024",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q131": {
+"id": "jee-hostserver001-lsanefm9",
+"year": "2024",
+"skill": "Moving coil galvanometer: working and sensitivity"
+},
+"Q132": {
+"id": "jee-hostserver001-lsblkiz1",
+"year": "2024",
+"skill": "Field of polygon-shaped loops at the centre"
+},
+"Q133": {
+"id": "jee-hostserver001-lv0vxk95",
+"year": "2024",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q134": {
+"id": "jee-hostserver001-lv5gt3f7",
+"year": "2024",
+"skill": "Charge in combined electric and magnetic fields: balance and velocity selector"
+},
+"Q135": {
+"id": "jee-hostserver001-lv7v4nve",
+"year": "2024",
+"skill": "Field of thick wires and cylinders using Ampere's law"
+},
+"Q136": {
+"id": "jee-hostserver001-lv9s23vh",
+"year": "2024",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q137": {
+"id": "jee-hostserver001-lv9s26vs",
+"year": "2024",
+"skill": "Solenoid and toroid: field inside and at the ends"
+},
+"Q138": {
+"id": "jee-hostserver001-lvb29fxq",
+"year": "2024",
+"skill": "Potential energy and work done in turning a magnetic dipole"
+},
+"Q139": {
+"id": "jee-hostserver001-lvc57o0m",
+"year": "2024",
+"skill": "Potential energy and work done in turning a magnetic dipole"
+},
+"Q140": {
+"id": "pyq-jm-2024-01-27-s1-phy-57",
+"year": "2024",
+"skill": "Superposition of fields from several wires and coils"
+},
+"Q141": {
+"id": "pyq-jm-2024-01-27-s2-phy-36",
+"year": "2024",
+"skill": "Moving coil galvanometer: working and sensitivity"
+},
+"Q142": {
+"id": "pyq-jm-2024-01-27-s2-phy-51",
+"year": "2024",
+"skill": "Field of arcs, semicircles and bent wires at the centre of curvature"
+},
+"Q143": {
+"id": "pyq-jm-2024-01-30-s1-phy-09",
+"year": "2024",
+"skill": "Superposition of fields from several wires and coils"
+},
+"Q144": {
+"id": "pyq-jm-2024-01-30-s1-phy-21",
+"year": "2024",
+"skill": "Force on a straight current-carrying conductor in a uniform field"
+},
+"Q145": {
+"id": "pyq-jm-2024-04-04-s1-phy-23",
+"year": "2024",
+"skill": "Force on bent, curved and closed wires in a uniform field"
+},
+"Q146": {
+"id": "pyq-jm-2024-04-04-s2-phy-29",
+"year": "2024",
+"skill": "Superposition of fields from several wires and coils"
+},
+"Q147": {
+"id": "pyq-jm-2024-04-05-s1-phy-22",
+"year": "2024",
+"skill": "Equilibrium and motion of a conductor under magnetic force"
+},
+"Q148": {
+"id": "pyq-jm-2024-04-09-s1-phy-26",
+"year": "2024",
+"skill": "Force on bent, curved and closed wires in a uniform field"
+},
+"Q149": {
+"id": "pyq-jm-2024-04-09-s2-phy-14",
+"year": "2024",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q150": {
+"id": "jee-hostserver001-m6v42mhq",
+"year": "2025",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q151": {
+"id": "jee-hostserver001-m9fnurpn",
+"year": "2025",
+"skill": "Force on a straight current-carrying conductor in a uniform field"
+},
+"Q152": {
+"id": "jee2025-jee_main_2025_2201_s2_q46",
+"year": "2025",
+"skill": "Charge in combined electric and magnetic fields: balance and velocity selector"
+},
+"Q153": {
+"id": "jee2025-jee_main_2025_2301_s1_q40",
+"year": "2025",
+"skill": "Moving coil galvanometer: working and sensitivity"
+},
+"Q154": {
+"id": "jee2025-jee_main_2025_2401_s1_q47",
+"year": "2025",
+"skill": "Field of polygon-shaped loops at the centre"
+},
+"Q155": {
+"id": "jee2025-jee_main_2025_2401_s2_q49",
+"year": "2025",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q156": {
+"id": "jee2025-jee_main_2025_2801_s2_q36",
+"year": "2025",
+"skill": "Field of arcs, semicircles and bent wires at the centre of curvature"
+},
+"Q157": {
+"id": "jee2025-jee_main_2025_2901_s1_q28",
+"year": "2025",
+"skill": "Field of thick wires and cylinders using Ampere's law"
+},
+"Q158": {
+"id": "jee2025-jee_main_2025_2901_s2_q48",
+"year": "2025",
+"skill": "Solenoid and toroid: field inside and at the ends"
+},
+"Q159": {
+"id": "pyq-jm-2025-01-22-s2-phy-25",
+"year": "2025",
+"skill": "Superposition of fields from several wires and coils"
+},
+"Q160": {
+"id": "pyq-jm-2025-01-24-s2-q27",
+"year": "2025",
+"skill": "Field of thick wires and cylinders using Ampere's law"
+},
+"Q161": {
+"id": "pyq-jm-2025-01-24-s2-q40",
+"year": "2025",
+"skill": "Ampere's circuital law: line integral and enclosed current"
+},
+"Q162": {
+"id": "pyq-jm-2025-04-02-s1-phy-02",
+"year": "2025",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q163": {
+"id": "pyq-jm-2025-04-02-s2-phy-12",
+"year": "2025",
+"skill": "Moving coil galvanometer: working and sensitivity"
+},
+"Q164": {
+"id": "pyq-jm-2025-04-03-s1-phy-23",
+"year": "2025",
+"skill": "Field of arcs, semicircles and bent wires at the centre of curvature"
+},
+"Q165": {
+"id": "pyq-jm-2025-04-07-s1-phy-08",
+"year": "2025",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q166": {
+"id": "pyq-jm-2025-04-07-s1-phy-11",
+"year": "2025",
+"skill": "Circular motion in a perpendicular magnetic field: radius, period, frequency"
+},
+"Q167": {
+"id": "pyq-jm-2025-04-08-s2-phy-08",
+"year": "2025",
+"skill": "Fields in current networks: current division and symmetry"
+},
+"Q168": {
+"id": "pyq-jm-2026-01-21-s1-q36",
+"year": "2026",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q169": {
+"id": "pyq-jm-2026-01-21-s2-q32",
+"year": "2026",
+"skill": "Field of arcs, semicircles and bent wires at the centre of curvature"
+},
+"Q170": {
+"id": "pyq-jm-2026-01-23-s2-q43",
+"year": "2026",
+"skill": "Field of polygon-shaped loops at the centre"
+},
+"Q171": {
+"id": "pyq-jm-2026-01-24-s2-q33",
+"year": "2026",
+"skill": "Superposition of fields from several wires and coils"
+},
+"Q172": {
+"id": "pyq-jm-2026-01-28-s1-q34",
+"year": "2026",
+"skill": "Force between parallel currents and the definition of the ampere"
+},
+"Q173": {
+"id": "pyq-jm-2026-01-28-s1-q42",
+"year": "2026",
+"skill": "Field of a circular loop or coil: at the centre and on the axis"
+},
+"Q174": {
+"id": "pyq-jm-2026-01-28-s2-q42",
+"year": "2026",
+"skill": "Field of thick wires and cylinders using Ampere's law"
+},
+"Q175": {
+"id": "pyq-jm-2026-04-02-s1-q39",
+"year": "2026",
+"skill": "Field of arcs, semicircles and bent wires at the centre of curvature"
+},
+"Q176": {
+"id": "pyq-jm-2026-04-02-s1-q48",
+"year": "2026",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q177": {
+"id": "pyq-jm-2026-04-02-s2-q29",
+"year": "2026",
+"skill": "Charge in combined electric and magnetic fields: balance and velocity selector"
+},
+"Q178": {
+"id": "pyq-jm-2026-04-04-s1-q41",
+"year": "2026",
+"skill": "Magnetic moment of a current loop and of revolving charges"
+},
+"Q179": {
+"id": "pyq-jm-2026-04-04-s2-q49",
+"year": "2026",
+"skill": "Torque on a current loop in a uniform field"
+},
+"Q180": {
+"id": "pyq-jm-2026-04-05-s1-q49",
+"year": "2026",
+"skill": "Magnetic force on a moving charge: size and direction"
+},
+"Q181": {
+"id": "pyq-jm-2026-04-05-s2-q38",
+"year": "2026",
+"skill": "Path of a charge in crossed or parallel electric and magnetic fields"
+},
+"Q182": {
+"id": "pyq-jm-2026-04-06-s2-phy-38",
+"year": "2026",
+"skill": "Superposition of fields from several wires and coils"
+},
+"Q183": {
+"id": "pyq-jm-2026-04-08-s2-phy-39",
+"year": "2026",
+"skill": "Torque on a current loop in a uniform field"
+},
+"Q184": {
+"id": "pyq-jm-2026-04-08-s2-phy-48",
+"year": "2026",
+"skill": "Helical path of a charge moving at an angle to the field"
+}
+}

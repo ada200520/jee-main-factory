@@ -1,0 +1,552 @@
+{
+"Q001": {
+"id": "jee-hostserver001-vWJP5CEhPwDZ6pFu",
+"year": "2004",
+"skill": "Detection of nitrogen, sulphur, halogens and phosphorus"
+},
+"Q002": {
+"id": "jee-hostserver001-YDElZ5AcFtk5IWMd",
+"year": "2010",
+"skill": "Kjeldahl's method for nitrogen"
+},
+"Q003": {
+"id": "jee-hostserver001-RoaWGv7xoIOnOfUP",
+"year": "2011",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q004": {
+"id": "jee-hostserver001-xTN9Z6PmV9viFCY4Vf974",
+"year": "2018",
+"skill": "Titrimetric experiments: standard solutions, indicators and end points"
+},
+"Q005": {
+"id": "jee-hostserver001-4e0uOE2k00zUIZ3eVaKLW",
+"year": "2019",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q006": {
+"id": "jee-hostserver001-vbaXCPN3LsEMzZwTEp3rsa0w2w9jx4ziqff",
+"year": "2019",
+"skill": "Detection of nitrogen, sulphur, halogens and phosphorus"
+},
+"Q007": {
+"id": "jee-hostserver001-O8ENJyXKVDcOCmuJPqjgy2xukey8w164",
+"year": "2020",
+"skill": "Titrimetric experiments: standard solutions, indicators and end points"
+},
+"Q008": {
+"id": "jee-hostserver001-Vs7hwvcmskHCHu42F9jgy2xukg4m6vst",
+"year": "2020",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q009": {
+"id": "jee-hostserver001-zqq0NUXE5kyepMrmXkjgy2xukfuqaifd",
+"year": "2020",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q010": {
+"id": "pyq-jm-2020-09-02-s1-q40",
+"year": "2020",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q011": {
+"id": "pyq-jm-2020-09-03-s1-che-03",
+"year": "2020",
+"skill": "Kjeldahl's method for nitrogen"
+},
+"Q012": {
+"id": "jee-hostserver001-1krq5ta5x",
+"year": "2021",
+"skill": "Qualitative analysis of inorganic anions, cations and organic acid salts"
+},
+"Q013": {
+"id": "jee-hostserver001-1krrj9hoe",
+"year": "2021",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q014": {
+"id": "jee-hostserver001-1krxcl7xz",
+"year": "2021",
+"skill": "Kjeldahl's method for nitrogen"
+},
+"Q015": {
+"id": "jee-hostserver001-1krz2iayo",
+"year": "2021",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q016": {
+"id": "jee-hostserver001-1ktcrjxc7",
+"year": "2021",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q017": {
+"id": "jee-hostserver001-1kteeq84j",
+"year": "2021",
+"skill": "Titrimetric experiments: standard solutions, indicators and end points"
+},
+"Q018": {
+"id": "jee-hostserver001-1ktfskbwi",
+"year": "2021",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q019": {
+"id": "jee-hostserver001-1ktjzb958",
+"year": "2021",
+"skill": "Dumas method for nitrogen"
+},
+"Q020": {
+"id": "jee-hostserver001-7eI6PFdZ82UWCpGuFN1kltcc74s",
+"year": "2021",
+"skill": "Titrimetric experiments: standard solutions, indicators and end points"
+},
+"Q021": {
+"id": "jee-hostserver001-eJAPTCE9w0uar3r1Yi1kltbrhig",
+"year": "2021",
+"skill": "Lassaigne's sodium fusion extract: preparation and chemistry"
+},
+"Q022": {
+"id": "jee-hostserver001-jQeKAfN0dgQh2Avyxi1kluc9c0i",
+"year": "2021",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q023": {
+"id": "jee-hostserver001-oi6jDGS4mmZ38RLMZ61klusopw1",
+"year": "2021",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q024": {
+"id": "jee-hostserver001-u5GKPkAaQknjdjCcLb1kmlmfej6",
+"year": "2021",
+"skill": "Qualitative analysis of inorganic anions, cations and organic acid salts"
+},
+"Q025": {
+"id": "pyq-jm-2021-02-24-s1-q40",
+"year": "2021",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q026": {
+"id": "pyq-jm-2021-02-25-s1-che-10",
+"year": "2021",
+"skill": "Chromatography: types, principle and Rf value"
+},
+"Q027": {
+"id": "pyq-jm-2021-03-16-s2-q41",
+"year": "2021",
+"skill": "Detection of nitrogen, sulphur, halogens and phosphorus"
+},
+"Q028": {
+"id": "pyq-jm-2021-03-16-s2-q60",
+"year": "2021",
+"skill": "Dumas method for nitrogen"
+},
+"Q029": {
+"id": "pyq-jm-2021-03-17-s1-q41",
+"year": "2021",
+"skill": "Chromatography: types, principle and Rf value"
+},
+"Q030": {
+"id": "pyq-jm-2021-03-17-s2-q42",
+"year": "2021",
+"skill": "Kjeldahl's method for nitrogen"
+},
+"Q031": {
+"id": "pyq-jm-2021-07-20-s2-che-24",
+"year": "2021",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q032": {
+"id": "pyq-jm-2021-07-27-s2-che-A02",
+"year": "2021",
+"skill": "Detection of nitrogen, sulphur, halogens and phosphorus"
+},
+"Q033": {
+"id": "pyq-jm-2021-08-27-s1-q59",
+"year": "2021",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q034": {
+"id": "pyq-jm-2021-08-27-s1-q60",
+"year": "2021",
+"skill": "Dumas method for nitrogen"
+},
+"Q035": {
+"id": "jee-hostserver001-1l54a8ghz",
+"year": "2022",
+"skill": "Kjeldahl's method for nitrogen"
+},
+"Q036": {
+"id": "jee-hostserver001-1l56bamt0",
+"year": "2022",
+"skill": "Detection of nitrogen, sulphur, halogens and phosphorus"
+},
+"Q037": {
+"id": "jee-hostserver001-1l56bwcjk",
+"year": "2022",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q038": {
+"id": "jee-hostserver001-1l56z33me",
+"year": "2022",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q039": {
+"id": "jee-hostserver001-1l58e0ehp",
+"year": "2022",
+"skill": "Lassaigne's sodium fusion extract: preparation and chemistry"
+},
+"Q040": {
+"id": "jee-hostserver001-1l5be4gje",
+"year": "2022",
+"skill": "Dumas method for nitrogen"
+},
+"Q041": {
+"id": "jee-hostserver001-1l5w6gv56",
+"year": "2022",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q042": {
+"id": "jee-hostserver001-1l5w6zu0x",
+"year": "2022",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q043": {
+"id": "jee-hostserver001-1l6e2geb6",
+"year": "2022",
+"skill": "Kjeldahl's method for nitrogen"
+},
+"Q044": {
+"id": "jee-hostserver001-1l6nxx4l6",
+"year": "2022",
+"skill": "Dumas method for nitrogen"
+},
+"Q045": {
+"id": "pyq-jm-2022-07-27-s2-che-16",
+"year": "2022",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q046": {
+"id": "jee-hostserver001-1ldo20ob0",
+"year": "2023",
+"skill": "Detection of nitrogen, sulphur, halogens and phosphorus"
+},
+"Q047": {
+"id": "jee-hostserver001-1ldsqs6x7",
+"year": "2023",
+"skill": "Detection of nitrogen, sulphur, halogens and phosphorus"
+},
+"Q048": {
+"id": "jee-hostserver001-1lgp3frp5",
+"year": "2023",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q049": {
+"id": "jee-hostserver001-1lgq4slas",
+"year": "2023",
+"skill": "Titrimetric experiments: standard solutions, indicators and end points"
+},
+"Q050": {
+"id": "jee-hostserver001-1lgvuy2lf",
+"year": "2023",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q051": {
+"id": "jee-hostserver001-1lgyh4w33",
+"year": "2023",
+"skill": "Titrimetric experiments: standard solutions, indicators and end points"
+},
+"Q052": {
+"id": "jee-hostserver001-1lh29g8bx",
+"year": "2023",
+"skill": "Detection of nitrogen, sulphur, halogens and phosphorus"
+},
+"Q053": {
+"id": "jee-hostserver001-ldo9h8z1",
+"year": "2023",
+"skill": "Dumas method for nitrogen"
+},
+"Q054": {
+"id": "pyq-jm-2023-04-08-s1-q79",
+"year": "2023",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q055": {
+"id": "jee-hostserver001-1lsgz9w97",
+"year": "2024",
+"skill": "Chromatography: types, principle and Rf value"
+},
+"Q056": {
+"id": "jee-hostserver001-jaoe38c1lscqgzqj",
+"year": "2024",
+"skill": "Distillation under reduced pressure and steam distillation"
+},
+"Q057": {
+"id": "jee-hostserver001-jaoe38c1lsfjhjvg",
+"year": "2024",
+"skill": "Qualitative analysis of inorganic anions, cations and organic acid salts"
+},
+"Q058": {
+"id": "jee-hostserver001-jaoe38c1lsfmvcwt",
+"year": "2024",
+"skill": "Chromatography: types, principle and Rf value"
+},
+"Q059": {
+"id": "jee-hostserver001-lsapcdp1",
+"year": "2024",
+"skill": "Kjeldahl's method for nitrogen"
+},
+"Q060": {
+"id": "jee-hostserver001-lsbm5rqa",
+"year": "2024",
+"skill": "Kjeldahl's method for nitrogen"
+},
+"Q061": {
+"id": "jee-hostserver001-lsbm7sp8",
+"year": "2024",
+"skill": "Titrimetric experiments: standard solutions, indicators and end points"
+},
+"Q062": {
+"id": "jee-hostserver001-luxzq9e3",
+"year": "2024",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q063": {
+"id": "jee-hostserver001-lv3xmb2m",
+"year": "2024",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q064": {
+"id": "jee-hostserver001-lvb29ww2",
+"year": "2024",
+"skill": "Chromatography: types, principle and Rf value"
+},
+"Q065": {
+"id": "jee-hostserver001-lvc57nu2",
+"year": "2024",
+"skill": "Distillation under reduced pressure and steam distillation"
+},
+"Q066": {
+"id": "pyq-jm-2024-01-30-s1-che-19",
+"year": "2024",
+"skill": "Lassaigne's sodium fusion extract: preparation and chemistry"
+},
+"Q067": {
+"id": "pyq-jm-2024-01-31-s1-che-21",
+"year": "2024",
+"skill": "Qualitative analysis of inorganic anions, cations and organic acid salts"
+},
+"Q068": {
+"id": "pyq-jm-2024-01-31-s2-che-15",
+"year": "2024",
+"skill": "Distillation under reduced pressure and steam distillation"
+},
+"Q069": {
+"id": "pyq-jm-2024-04-04-s1-che-13",
+"year": "2024",
+"skill": "Detection of nitrogen, sulphur, halogens and phosphorus"
+},
+"Q070": {
+"id": "pyq-jm-2024-04-04-s2-che-03",
+"year": "2024",
+"skill": "Qualitative analysis of inorganic anions, cations and organic acid salts"
+},
+"Q071": {
+"id": "pyq-jm-2024-04-08-s2-che-17",
+"year": "2024",
+"skill": "Kjeldahl's method for nitrogen"
+},
+"Q072": {
+"id": "jee-hostserver001-m6srmtog",
+"year": "2025",
+"skill": "Detection of nitrogen, sulphur, halogens and phosphorus"
+},
+"Q073": {
+"id": "jee-hostserver001-m9e5j4jx",
+"year": "2025",
+"skill": "Dumas method for nitrogen"
+},
+"Q074": {
+"id": "jee-hostserver001-m9emhgxm",
+"year": "2025",
+"skill": "Differential extraction and separating funnel"
+},
+"Q075": {
+"id": "jee-hostserver001-m9fc9cqj",
+"year": "2025",
+"skill": "Dumas method for nitrogen"
+},
+"Q076": {
+"id": "jee2025-jee_main_2025_2301_s1_q73",
+"year": "2025",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q077": {
+"id": "jee2025-jee_main_2025_2401_s1_q58",
+"year": "2025",
+"skill": "Dumas method for nitrogen"
+},
+"Q078": {
+"id": "jee2025-jee_main_2025_2401_s2_q71",
+"year": "2025",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q079": {
+"id": "jee2025-jee_main_2025_2901_s2_q72",
+"year": "2025",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q080": {
+"id": "pyq-jm-2025-01-22-s1-che-22",
+"year": "2025",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q081": {
+"id": "pyq-jm-2025-01-29-s2-che-19",
+"year": "2025",
+"skill": "Chromatography: types, principle and Rf value"
+},
+"Q082": {
+"id": "pyq-jm-2025-04-03-s1-che-21",
+"year": "2025",
+"skill": "Combustion analysis: percentage of carbon, hydrogen and oxygen"
+},
+"Q083": {
+"id": "pyq-jm-2025-04-03-s2-che-15",
+"year": "2025",
+"skill": "Titrimetric experiments: standard solutions, indicators and end points"
+},
+"Q084": {
+"id": "pyq-jm-2025-04-03-s2-che-20",
+"year": "2025",
+"skill": "Dumas method for nitrogen"
+},
+"Q085": {
+"id": "pyq-jm-2025-04-04-s1-che-21",
+"year": "2025",
+"skill": "Dumas method for nitrogen"
+},
+"Q086": {
+"id": "pyq-jm-2026-01-21-s1-q57",
+"year": "2026",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q087": {
+"id": "pyq-jm-2026-01-21-s2-q55",
+"year": "2026",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q088": {
+"id": "pyq-jm-2026-01-22-s1-q75",
+"year": "2026",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q089": {
+"id": "pyq-jm-2026-01-22-s2-q66",
+"year": "2026",
+"skill": "Kjeldahl's method for nitrogen"
+},
+"Q090": {
+"id": "pyq-jm-2026-01-22-s2-q68",
+"year": "2026",
+"skill": "Titrimetric experiments: standard solutions, indicators and end points"
+},
+"Q091": {
+"id": "pyq-jm-2026-01-23-s1-q69",
+"year": "2026",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q092": {
+"id": "pyq-jm-2026-01-23-s2-q52",
+"year": "2026",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q093": {
+"id": "pyq-jm-2026-01-24-s1-q54",
+"year": "2026",
+"skill": "Qualitative analysis of inorganic anions, cations and organic acid salts"
+},
+"Q094": {
+"id": "pyq-jm-2026-01-24-s1-q74",
+"year": "2026",
+"skill": "Dumas method for nitrogen"
+},
+"Q095": {
+"id": "pyq-jm-2026-01-24-s2-q74",
+"year": "2026",
+"skill": "Combustion analysis: percentage of carbon, hydrogen and oxygen"
+},
+"Q096": {
+"id": "pyq-jm-2026-01-28-s1-q68",
+"year": "2026",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q097": {
+"id": "pyq-jm-2026-01-28-s1-q74",
+"year": "2026",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q098": {
+"id": "pyq-jm-2026-01-28-s2-q54",
+"year": "2026",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q099": {
+"id": "pyq-jm-2026-01-28-s2-q58",
+"year": "2026",
+"skill": "Qualitative analysis of inorganic anions, cations and organic acid salts"
+},
+"Q100": {
+"id": "pyq-jm-2026-01-28-s2-q60",
+"year": "2026",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q101": {
+"id": "pyq-jm-2026-04-02-s1-q63",
+"year": "2026",
+"skill": "Distillation under reduced pressure and steam distillation"
+},
+"Q102": {
+"id": "pyq-jm-2026-04-02-s1-q67",
+"year": "2026",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q103": {
+"id": "pyq-jm-2026-04-04-s1-q73",
+"year": "2026",
+"skill": "Empirical formula from percentage composition"
+},
+"Q104": {
+"id": "pyq-jm-2026-04-04-s2-q75",
+"year": "2026",
+"skill": "Carius method for halogens, sulphur and phosphorus"
+},
+"Q105": {
+"id": "pyq-jm-2026-04-05-s1-q70",
+"year": "2026",
+"skill": "Titrimetric experiments: standard solutions, indicators and end points"
+},
+"Q106": {
+"id": "pyq-jm-2026-04-05-s1-q73",
+"year": "2026",
+"skill": "Distillation under reduced pressure and steam distillation"
+},
+"Q107": {
+"id": "pyq-jm-2026-04-05-s2-q62",
+"year": "2026",
+"skill": "Simple and fractional distillation of miscible liquids"
+},
+"Q108": {
+"id": "pyq-jm-2026-04-06-s1-q63",
+"year": "2026",
+"skill": "Chromatography: types, principle and Rf value"
+},
+"Q109": {
+"id": "pyq-jm-2026-04-06-s1-q70",
+"year": "2026",
+"skill": "Chemical tests for organic functional groups"
+},
+"Q110": {
+"id": "pyq-jm-2026-04-08-s2-che-62",
+"year": "2026",
+"skill": "Simple and fractional distillation of miscible liquids"
+}
+}

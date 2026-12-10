@@ -1,0 +1,837 @@
+{
+"Q001": {
+"id": "jee-hostserver001-i0c95WVQI0WQ06dx",
+"year": "2002",
+"skill": "Maximum, minimum and range of trigonometric, inverse trigonometric and exponential expressions"
+},
+"Q002": {
+"id": "jee-hostserver001-xIrzYEUCC29YS3QC",
+"year": "2003",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q003": {
+"id": "jee-hostserver001-5hg8moK4Iyz89JC7",
+"year": "2004",
+"skill": "Related rates for moving points, ladders, shadows and particles on curves"
+},
+"Q004": {
+"id": "jee-hostserver001-1ty77dtcxjHwzLQg",
+"year": "2005",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q005": {
+"id": "jee-hostserver001-2tGr74lgODUL42wb",
+"year": "2005",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q006": {
+"id": "jee-hostserver001-eSua2dp9jsk4cv3A",
+"year": "2005",
+"skill": "Related rates for growing, shrinking and melting solids"
+},
+"Q007": {
+"id": "jee-hostserver001-ljle24hk",
+"year": "2005",
+"skill": "Related rates for moving points, ladders, shadows and particles on curves"
+},
+"Q008": {
+"id": "jee-hostserver001-AEdU5WTln3rLzwom",
+"year": "2006",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q009": {
+"id": "jee-hostserver001-BPl54gj84e83x2jD",
+"year": "2006",
+"skill": "Second derivative test and higher-order derivative test"
+},
+"Q010": {
+"id": "jee-hostserver001-SOofWOrrmqiZbPr1",
+"year": "2007",
+"skill": "Maximum, minimum and range of trigonometric, inverse trigonometric and exponential expressions"
+},
+"Q011": {
+"id": "jee-hostserver001-jaXMH0IezPGTzEA1",
+"year": "2007",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q012": {
+"id": "jee-hostserver001-U4dcftyIinHNo7sg",
+"year": "2008",
+"skill": "Second derivative test and higher-order derivative test"
+},
+"Q013": {
+"id": "jee-hostserver001-ecU4XGHCPdnGACZd",
+"year": "2008",
+"skill": "Number of real roots of an equation using monotonicity and extrema"
+},
+"Q014": {
+"id": "jee-hostserver001-h0h4CCP2OjJaHXK7",
+"year": "2009",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q015": {
+"id": "jee-hostserver001-20SUnhwmW0otvw8z",
+"year": "2010",
+"skill": "Local extrema of piecewise, modulus and greatest integer functions"
+},
+"Q016": {
+"id": "jee-hostserver001-Lcf95duImInmLqTv",
+"year": "2011",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q017": {
+"id": "jee-hostserver001-ZlHAOfk1vBZtgBRm",
+"year": "2012",
+"skill": "Related rates for growing, shrinking and melting solids"
+},
+"Q018": {
+"id": "jee-hostserver001-wyiDjCvI5NPRr2DZ",
+"year": "2012",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q019": {
+"id": "jee-hostserver001-uhpBt8tZl7jVNmvk",
+"year": "2014",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q020": {
+"id": "jee-hostserver001-JAEcF3gxW0HGEZRy",
+"year": "2015",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q021": {
+"id": "jee-hostserver001-1hCumHByo0ZaOkXiKDLcf",
+"year": "2016",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q022": {
+"id": "jee-hostserver001-byueGoFmiFA0tNnAffoxb",
+"year": "2016",
+"skill": "Nearest point and shortest distance problems"
+},
+"Q023": {
+"id": "jee-hostserver001-jrSbPCcMERZCP1ui",
+"year": "2016",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q024": {
+"id": "jee-hostserver001-JRHASG5PZuMAMaza",
+"year": "2017",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q025": {
+"id": "jee-hostserver001-QxDDYKNpsGnt8PZt0K0rq",
+"year": "2017",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q026": {
+"id": "jee-hostserver001-45nNp849vryhuiO8gPGhJ",
+"year": "2018",
+"skill": "Greatest volume and least surface area of solids"
+},
+"Q027": {
+"id": "jee-hostserver001-YesRI3v7YkrCJy2r",
+"year": "2018",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q028": {
+"id": "jee-hostserver001-rkBBF51Mq0IdrNDlgz0jp",
+"year": "2018",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q029": {
+"id": "jee-hostserver001-2wavbu9DmtWZrZAiqfr4E",
+"year": "2019",
+"skill": "Greatest volume and least surface area of solids"
+},
+"Q030": {
+"id": "jee-hostserver001-EJjlcBzmev4ZccS9XX3rsa0w2w9jx5ejv28",
+"year": "2019",
+"skill": "Monotonic function with a parameter"
+},
+"Q031": {
+"id": "jee-hostserver001-G8bQuG05kI5WhxXcgg9bh",
+"year": "2019",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q032": {
+"id": "jee-hostserver001-H7ek3BudnKTxOUvEFo54m",
+"year": "2019",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q033": {
+"id": "jee-hostserver001-U1DtFitPjt3mM5fLmUIkD",
+"year": "2019",
+"skill": "Greatest volume and least surface area of solids"
+},
+"Q034": {
+"id": "jee-hostserver001-XB56wgM0Ps8wqSh3VSc4L",
+"year": "2019",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q035": {
+"id": "jee-hostserver001-bsO11rG2h8VURkIcQKDH2",
+"year": "2019",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q036": {
+"id": "jee-hostserver001-j6dKprjfuC9iNtm3Qv18hoxe66ijvwuw2ce",
+"year": "2019",
+"skill": "Related rates for growing, shrinking and melting solids"
+},
+"Q037": {
+"id": "jee-hostserver001-kHdxiJODeiP3oavxynlS5",
+"year": "2019",
+"skill": "Conclusions from a given derivative or functional inequality"
+},
+"Q038": {
+"id": "jee-hostserver001-kaw0SkAcvfOydLXkka3rsa0w2w9jx1zj510",
+"year": "2019",
+"skill": "Related rates for growing, shrinking and melting solids"
+},
+"Q039": {
+"id": "jee-hostserver001-tOS3ma3QAHGsURo5qS5KT",
+"year": "2019",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q040": {
+"id": "jee-hostserver001-1lBNcIAtmid94BAZmo7k9k2k5hkbtc7",
+"year": "2020",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q041": {
+"id": "jee-hostserver001-5qPzYxvBb1sYWL6hEVjgy2xukf0vzp5w",
+"year": "2020",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q042": {
+"id": "jee-hostserver001-Bss5ARx998ScyyRnSIjgy2xukewssjfx",
+"year": "2020",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q043": {
+"id": "jee-hostserver001-FBiTnaSpw8Lymvky7rjgy2xukf8z47kh",
+"year": "2020",
+"skill": "Conclusions from a given derivative or functional inequality"
+},
+"Q044": {
+"id": "jee-hostserver001-HBKNx1NQFioVfmrFstjgy2xukfahe3zt",
+"year": "2020",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q045": {
+"id": "jee-hostserver001-R9J8afK3LpQfSZFxYhjgy2xukez6upin",
+"year": "2020",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q046": {
+"id": "jee-hostserver001-ZG73oFifL0rz2mngI3jgy2xukfqc6v02",
+"year": "2020",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q047": {
+"id": "jee-hostserver001-Zpp13XvDvvswz7dWtl7k9k2k5gzwf3e",
+"year": "2020",
+"skill": "Points of inflection and concavity"
+},
+"Q048": {
+"id": "jee-hostserver001-bWXZpKvMYXQpzsJPLljgy2xukg38i6xk",
+"year": "2020",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q049": {
+"id": "jee-hostserver001-cMYWcwhlFTJFfWbA6Ejgy2xukfw0x33e",
+"year": "2020",
+"skill": "Lagrange's mean value theorem"
+},
+"Q050": {
+"id": "jee-hostserver001-hOgXPc5U67INRRRyO9jgy2xukfg6uw39",
+"year": "2020",
+"skill": "Nearest point and shortest distance problems"
+},
+"Q051": {
+"id": "jee-hostserver001-mmwaTQKip2yYQJU89z7k9k2k5fo9w02",
+"year": "2020",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q052": {
+"id": "pyq-jm-2020-09-02-s1-q60",
+"year": "2020",
+"skill": "Equation of tangent and normal at a point or with a given slope"
+},
+"Q053": {
+"id": "pyq-jm-2020-09-02-s1-q64",
+"year": "2020",
+"skill": "Nearest point and shortest distance problems"
+},
+"Q054": {
+"id": "pyq-jm-2020-09-02-s2-q60",
+"year": "2020",
+"skill": "Equation of tangent and normal at a point or with a given slope"
+},
+"Q055": {
+"id": "pyq-jm-2020-09-04-s1-q67",
+"year": "2020",
+"skill": "Second derivative test and higher-order derivative test"
+},
+"Q056": {
+"id": "pyq-jm-2020-09-06-s1-q73",
+"year": "2020",
+"skill": "Nearest point and shortest distance problems"
+},
+"Q057": {
+"id": "pyq-jm-2020-09-06-s2-q59",
+"year": "2020",
+"skill": "Lagrange's mean value theorem"
+},
+"Q058": {
+"id": "jee-hostserver001-1krpwaqea",
+"year": "2021",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q059": {
+"id": "jee-hostserver001-1krpzb31f",
+"year": "2021",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q060": {
+"id": "jee-hostserver001-1krrsddj5",
+"year": "2021",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q061": {
+"id": "jee-hostserver001-1krtbxxgh",
+"year": "2021",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q062": {
+"id": "jee-hostserver001-1krvrw9s4",
+"year": "2021",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q063": {
+"id": "jee-hostserver001-1ktbihwcy",
+"year": "2021",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q064": {
+"id": "jee-hostserver001-1ktcydszh",
+"year": "2021",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q065": {
+"id": "jee-hostserver001-1kteodvui",
+"year": "2021",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q066": {
+"id": "jee-hostserver001-1kteoog7u",
+"year": "2021",
+"skill": "Number of real roots of an equation using monotonicity and extrema"
+},
+"Q067": {
+"id": "jee-hostserver001-1ktg2hnod",
+"year": "2021",
+"skill": "Greatest volume and least surface area of solids"
+},
+"Q068": {
+"id": "jee-hostserver001-1ktio607h",
+"year": "2021",
+"skill": "Number of real roots of an equation using monotonicity and extrema"
+},
+"Q069": {
+"id": "jee-hostserver001-1ktkevgzw",
+"year": "2021",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q070": {
+"id": "jee-hostserver001-1kto3gifb",
+"year": "2021",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q071": {
+"id": "jee-hostserver001-4M0JODSlLdB22Grotz1kmkn7lpe",
+"year": "2021",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q072": {
+"id": "jee-hostserver001-8ssmAtzXibYG3PMlMr1kls5x94e",
+"year": "2021",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q073": {
+"id": "jee-hostserver001-XCWdLnNu3Bl74gtzgZ1klri0zmo",
+"year": "2021",
+"skill": "Maximum, minimum and range of trigonometric, inverse trigonometric and exponential expressions"
+},
+"Q074": {
+"id": "jee-hostserver001-axb7TtMHVL2HxjaxWs1kmko64sd",
+"year": "2021",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q075": {
+"id": "jee-hostserver001-blzO06JKs65FBoRsOx1klrlnsa6",
+"year": "2021",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q076": {
+"id": "jee-hostserver001-cPe9u55dm7F2RKDxWx1kluh1ma0",
+"year": "2021",
+"skill": "Second derivative test and higher-order derivative test"
+},
+"Q077": {
+"id": "jee-hostserver001-iyKGHbJgw1CgsdT1FY1klrf64yg",
+"year": "2021",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q078": {
+"id": "jee-hostserver001-jnHf1y8tK5XeR4tPda1kluz1e2i",
+"year": "2021",
+"skill": "Number of real roots of an equation using monotonicity and extrema"
+},
+"Q079": {
+"id": "jee-hostserver001-mQLintGwdQfFf2qnw61kmiw0lr1",
+"year": "2021",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q080": {
+"id": "pyq-jm-2021-02-24-s1-q75",
+"year": "2021",
+"skill": "Equation of tangent and normal at a point or with a given slope"
+},
+"Q081": {
+"id": "pyq-jm-2021-02-24-s2-q64",
+"year": "2021",
+"skill": "Equation of tangent and normal at a point or with a given slope"
+},
+"Q082": {
+"id": "pyq-jm-2021-02-24-s2-q70",
+"year": "2021",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q083": {
+"id": "pyq-jm-2021-02-25-s1-mat-14",
+"year": "2021",
+"skill": "Rolle's theorem"
+},
+"Q084": {
+"id": "pyq-jm-2021-02-25-s1-mat-15",
+"year": "2021",
+"skill": "Angle between two curves, orthogonal and touching curves"
+},
+"Q085": {
+"id": "pyq-jm-2021-02-25-s2-q85",
+"year": "2021",
+"skill": "Angle between two curves, orthogonal and touching curves"
+},
+"Q086": {
+"id": "pyq-jm-2021-02-26-s2-mat-20",
+"year": "2021",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q087": {
+"id": "pyq-jm-2021-03-18-s2-q68",
+"year": "2021",
+"skill": "Maximum, minimum and range of trigonometric, inverse trigonometric and exponential expressions"
+},
+"Q088": {
+"id": "pyq-jm-2021-03-18-s2-q85",
+"year": "2021",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q089": {
+"id": "pyq-jm-2021-07-25-s2-q89",
+"year": "2021",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q090": {
+"id": "pyq-jm-2021-08-27-s1-q87",
+"year": "2021",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q091": {
+"id": "pyq-jm-2021-08-31-s1-q83",
+"year": "2021",
+"skill": "Monotonic function with a parameter"
+},
+"Q092": {
+"id": "pyq-jm-2021-08-31-s2-q66",
+"year": "2021",
+"skill": "Angle between two curves, orthogonal and touching curves"
+},
+"Q093": {
+"id": "pyq-jm-2021-09-01-s2-q67",
+"year": "2021",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q094": {
+"id": "jee-hostserver001-1l545dst9",
+"year": "2022",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q095": {
+"id": "jee-hostserver001-1l566qk0u",
+"year": "2022",
+"skill": "Number of real roots of an equation using monotonicity and extrema"
+},
+"Q096": {
+"id": "jee-hostserver001-1l589itwu",
+"year": "2022",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q097": {
+"id": "jee-hostserver001-1l58a7w47",
+"year": "2022",
+"skill": "Maximum, minimum and range of trigonometric, inverse trigonometric and exponential expressions"
+},
+"Q098": {
+"id": "jee-hostserver001-1l59lf1ub",
+"year": "2022",
+"skill": "Local extrema of piecewise, modulus and greatest integer functions"
+},
+"Q099": {
+"id": "jee-hostserver001-1l5bavxs8",
+"year": "2022",
+"skill": "Monotonic function with a parameter"
+},
+"Q100": {
+"id": "jee-hostserver001-1l5c0t4qw",
+"year": "2022",
+"skill": "Related rates for growing, shrinking and melting solids"
+},
+"Q101": {
+"id": "jee-hostserver001-1l5c19dx8",
+"year": "2022",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q102": {
+"id": "jee-hostserver001-1l5c1bifq",
+"year": "2022",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q103": {
+"id": "jee-hostserver001-1l5vzjzdv",
+"year": "2022",
+"skill": "Applied optimisation: cost, profit, revenue and time"
+},
+"Q104": {
+"id": "jee-hostserver001-1l5vzpx90",
+"year": "2022",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q105": {
+"id": "jee-hostserver001-1l6dv7vz2",
+"year": "2022",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q106": {
+"id": "jee-hostserver001-1l6gjnyuy",
+"year": "2022",
+"skill": "Equation of tangent and normal at a point or with a given slope"
+},
+"Q107": {
+"id": "jee-hostserver001-1l6kljqrp",
+"year": "2022",
+"skill": "Related rates for growing, shrinking and melting solids"
+},
+"Q108": {
+"id": "jee-hostserver001-1l6m63rp3",
+"year": "2022",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q109": {
+"id": "jee-hostserver001-1l6nm1791",
+"year": "2022",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q110": {
+"id": "jee-hostserver001-1l6p31rwv",
+"year": "2022",
+"skill": "Points of inflection and concavity"
+},
+"Q111": {
+"id": "pyq-jm-2022-06-24-s1-mat-11",
+"year": "2022",
+"skill": "Tangents from an external point and tangent-normal combinations"
+},
+"Q112": {
+"id": "pyq-jm-2022-06-25-s1-mat-13",
+"year": "2022",
+"skill": "Strictly monotonic, one-one and inverse functions"
+},
+"Q113": {
+"id": "pyq-jm-2022-06-25-s2-mat-11",
+"year": "2022",
+"skill": "Related rates for growing, shrinking and melting solids"
+},
+"Q114": {
+"id": "pyq-jm-2022-06-26-s1-mat-09",
+"year": "2022",
+"skill": "Equation of tangent and normal at a point or with a given slope"
+},
+"Q115": {
+"id": "pyq-jm-2022-06-29-s2-mat-06",
+"year": "2022",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q116": {
+"id": "pyq-jm-2022-07-25-s1-mat-07",
+"year": "2022",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q117": {
+"id": "pyq-jm-2022-07-25-s2-mat-24",
+"year": "2022",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q118": {
+"id": "jee-hostserver001-1ldo4vr0v",
+"year": "2023",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q119": {
+"id": "jee-hostserver001-1ldu57hdx",
+"year": "2023",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q120": {
+"id": "jee-hostserver001-1lgq0kk6g",
+"year": "2023",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q121": {
+"id": "jee-hostserver001-1lgxt9s39",
+"year": "2023",
+"skill": "Greatest volume and least surface area of solids"
+},
+"Q122": {
+"id": "jee-hostserver001-1lh2zk9lq",
+"year": "2023",
+"skill": "Number of real roots of an equation using monotonicity and extrema"
+},
+"Q123": {
+"id": "jee-hostserver001-ldqwo36h",
+"year": "2023",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q124": {
+"id": "jee-hostserver001-lgnz80z6",
+"year": "2023",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q125": {
+"id": "pyq-jm-2023-04-10-s2-q09",
+"year": "2023",
+"skill": "Conclusions from a given derivative or functional inequality"
+},
+"Q126": {
+"id": "pyq-jm-2023-04-12-s1-q09",
+"year": "2023",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q127": {
+"id": "jee-hostserver001-1lsg4fvwc",
+"year": "2024",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q128": {
+"id": "jee-hostserver001-1lsg91cac",
+"year": "2024",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q129": {
+"id": "jee-hostserver001-jaoe38c1lscngs3o",
+"year": "2024",
+"skill": "Conclusions from a given derivative or functional inequality"
+},
+"Q130": {
+"id": "jee-hostserver001-jaoe38c1lsd4jja0",
+"year": "2024",
+"skill": "Strictly monotonic, one-one and inverse functions"
+},
+"Q131": {
+"id": "jee-hostserver001-jaoe38c1lsd4mvvi",
+"year": "2024",
+"skill": "Strictly monotonic, one-one and inverse functions"
+},
+"Q132": {
+"id": "jee-hostserver001-jaoe38c1lsf073t9",
+"year": "2024",
+"skill": "Number of real roots of an equation using monotonicity and extrema"
+},
+"Q133": {
+"id": "jee-hostserver001-jaoe38c1lsf0sbol",
+"year": "2024",
+"skill": "Number of real roots of an equation using monotonicity and extrema"
+},
+"Q134": {
+"id": "jee-hostserver001-jaoe38c1lsfkgqg0",
+"year": "2024",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q135": {
+"id": "jee-hostserver001-jaoe38c1lsfksmfv",
+"year": "2024",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q136": {
+"id": "jee-hostserver001-lsaps6wb",
+"year": "2024",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q137": {
+"id": "jee-hostserver001-lsblgir9",
+"year": "2024",
+"skill": "Conclusions from a given derivative or functional inequality"
+},
+"Q138": {
+"id": "jee-hostserver001-luxwdep3",
+"year": "2024",
+"skill": "Stationary and critical points"
+},
+"Q139": {
+"id": "jee-hostserver001-luy9clmh",
+"year": "2024",
+"skill": "Second derivative test and higher-order derivative test"
+},
+"Q140": {
+"id": "jee-hostserver001-lv2er3i1",
+"year": "2024",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q141": {
+"id": "jee-hostserver001-lv3vef38",
+"year": "2024",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q142": {
+"id": "jee-hostserver001-lv5grwiz",
+"year": "2024",
+"skill": "Stationary and critical points"
+},
+"Q143": {
+"id": "jee-hostserver001-lv5grwlv",
+"year": "2024",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q144": {
+"id": "jee-hostserver001-lv5gt1vv",
+"year": "2024",
+"skill": "Number of real roots of an equation using monotonicity and extrema"
+},
+"Q145": {
+"id": "jee-hostserver001-lv7v3jz2",
+"year": "2024",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q146": {
+"id": "jee-hostserver001-lv9s20kb",
+"year": "2024",
+"skill": "Nearest point and shortest distance problems"
+},
+"Q147": {
+"id": "jee-hostserver001-lvc57uea",
+"year": "2024",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q148": {
+"id": "pyq-jm-2024-04-05-s1-mat-05",
+"year": "2024",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q149": {
+"id": "pyq-jm-2024-04-08-s2-mat-14",
+"year": "2024",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+},
+"Q150": {
+"id": "jee-hostserver001-m6rp62j4",
+"year": "2025",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q151": {
+"id": "jee-hostserver001-m6t9xsvp",
+"year": "2025",
+"skill": "Related rates for growing, shrinking and melting solids"
+},
+"Q152": {
+"id": "jee-hostserver001-m6ulviwm",
+"year": "2025",
+"skill": "Greatest area and least perimeter of plane figures"
+},
+"Q153": {
+"id": "jee-hostserver001-m6v42lew",
+"year": "2025",
+"skill": "Monotonic function with a parameter"
+},
+"Q154": {
+"id": "jee-hostserver001-m6w9o8s1",
+"year": "2025",
+"skill": "Local extrema of piecewise, modulus and greatest integer functions"
+},
+"Q155": {
+"id": "jee-hostserver001-m9dmr7qo",
+"year": "2025",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q156": {
+"id": "jee-hostserver001-m9e5j745",
+"year": "2025",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q157": {
+"id": "jee-hostserver001-m9gxgb7g",
+"year": "2025",
+"skill": "Local extrema of piecewise, modulus and greatest integer functions"
+},
+"Q158": {
+"id": "jee-hostserver001-m9gxgbv7",
+"year": "2025",
+"skill": "Nearest point and shortest distance problems"
+},
+"Q159": {
+"id": "jee2025-jee_main_2025_02apr_s1_q15",
+"year": "2025",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q160": {
+"id": "jee2025-jee_main_2025_2301_s1_q25",
+"year": "2025",
+"skill": "Number of real roots of an equation using monotonicity and extrema"
+},
+"Q161": {
+"id": "jee2025-jee_main_2025_2301_s2_q09",
+"year": "2025",
+"skill": "Related rates for growing, shrinking and melting solids"
+},
+"Q162": {
+"id": "jee2025-jee_main_2025_2401_s2_q05",
+"year": "2025",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q163": {
+"id": "pyq-jm-2025-04-04-s2-mat-20",
+"year": "2025",
+"skill": "First derivative test for local maxima and minima"
+},
+"Q164": {
+"id": "pyq-jm-2026-01-22-s1-q16",
+"year": "2026",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q165": {
+"id": "pyq-jm-2026-01-24-s1-q23",
+"year": "2026",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q166": {
+"id": "pyq-jm-2026-01-24-s2-q02",
+"year": "2026",
+"skill": "Intervals where a function increases or decreases"
+},
+"Q167": {
+"id": "pyq-jm-2026-04-02-s2-q18",
+"year": "2026",
+"skill": "Finding unknown constants or the function from extremum and tangent data"
+}
+}

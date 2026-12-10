@@ -1,0 +1,2666 @@
+{
+ "chapter": "Oscillations",
+ "subject": "Physics",
+ "slug": "oscillations",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Splits: O10 (three equal-gap readings, O41), O17 (time averages, O43), O21 (two blocks, reduced mass, O42), O26 (effective length to bob's centre of mass, O44), O28 (sideways vector g_eff, O45). Merged O04 into O13 and O15 into O14. O20 now = cut springs only; words series/parallel moved to O21. Added physical pendulum (O46) and pendulums back in step (O47, no Bhokal question). Drafter put 2026 Q137 (floating cylinder) in O38: moved to O39, so real fit was 12/15. Q145 moved to O23. Damped, forced oscillations out (2024 syllabus). Unsure: O37 Lissajous (not in NCERT, asked 2022, kept); O27 overlaps Units and measurement. Teacher: check O47 and O46 year evidence.",
+ "held_out_fit": "13/15 = 87%",
+ "n_types": 45,
+ "n_questions_placed": 146,
+ "warnings": [],
+ "types": [
+  {
+   "id": "O01",
+   "name": "Condition for SHM: read omega from a = -omega^2 x or F = -kx",
+   "deciding_idea": "Bring the equation to d2x/dt2 = -omega^2 (x - x0): the coefficient of x is omega^2, x0 is the mean position, so T = 2pi/sqrt(coefficient).",
+   "trap": "Taking T = 2pi*alpha or 2pi/alpha (forgetting the square root), or missing a shifted mean position x0.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Oscillatory motion and the condition for SHM",
+   "subtopic": "Condition for SHM: restoring force and equation of motion",
+   "variants": [
+    "d2x/dt2 + alpha x = 0: period",
+    "F = -kx with given mass: omega",
+    "a = -b(x - c): mean position and period",
+    "which force law gives SHM (F proportional to -x only)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2005": 1
+   },
+   "last": 2005,
+   "importance": 0.009,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-6uyRBI1wBMOJBn9Y"
+   ],
+   "bhokal_topic": "Oscillatory motion and the condition for SHM",
+   "bhokal_subtopic": "Condition for SHM: restoring force and equation of motion",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-6uyRBI1wBMOJBn9Y",
+   "anchor_level": "easy",
+   "anchor_year": "2005",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-6uyRBI1wBMOJBn9Y"
+   }
+  },
+  {
+   "id": "O02",
+   "name": "Which function is SHM and its period",
+   "deciding_idea": "Reduce the function to one sinusoid of a single frequency about a fixed mean (then SHM); a sum of different commensurate frequencies is periodic but not SHM; incommensurate frequencies give a non-periodic motion.",
+   "trap": "Calling every periodic function SHM, keeping period 2pi/omega for sin^2(omega t), or missing that omega and pi*omega frequencies never repeat together.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Oscillatory motion and the condition for SHM",
+   "subtopic": "Recognising SHM from a given displacement function",
+   "variants": [
+    "sin^2(omega t): SHM of period pi/omega about a shifted mean",
+    "pick the function with period pi/omega",
+    "hard: match list of sin^2, sin^3(2 omega t), sin(omega t)+cos(pi omega t) (non-periodic), cos(omega t)+cos(2 omega t) (periodic, not SHM)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2005": 1,
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.587,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-UyF3fOCwppXJBgLo",
+    "jee-hostserver001-FsHhtR64PT7qW01aGE1kmlw7pej",
+    "pyq-jm-2026-04-05-s2-q35"
+   ],
+   "bhokal_topic": "Oscillatory motion and the condition for SHM",
+   "bhokal_subtopic": "Recognising SHM from a given displacement function",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-FsHhtR64PT7qW01aGE1kmlw7pej",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-FsHhtR64PT7qW01aGE1kmlw7pej",
+    "hard": "pyq-jm-2026-04-05-s2-q35"
+   }
+  },
+  {
+   "id": "O03",
+   "name": "Combine sin and cos into one amplitude and phase",
+   "deciding_idea": "Rewrite a sinωt + b cosωt as A sin(ωt+φ) with A = √(a²+b²)",
+   "trap": "Adding a and b directly",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Oscillatory motion and the condition for SHM",
+   "subtopic": "Amplitude, phase and initial conditions of x = A sin(ωt + φ)",
+   "variants": [
+    "single particle amplitude",
+    "compare two SHMs"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2003": 1,
+    "2019": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.871,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-8prRwQnTYiNrCcsA",
+    "jee-hostserver001-BIB7dgP8SnMAN9yyLiocZ",
+    "jee-hostserver001-1ktbvioxk",
+    "jee-hostserver001-1ktfnvvxh"
+   ],
+   "bhokal_topic": "Oscillatory motion and the condition for SHM",
+   "bhokal_subtopic": "Amplitude, phase and initial conditions of x = A sin(ωt + φ)",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktbvioxk",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ktbvioxk"
+   }
+  },
+  {
+   "id": "O13",
+   "name": "Phase relations and graphs of x, v and a",
+   "deciding_idea": "From x = A sin(omega t): v leads x by pi/2 and a = -omega^2 x leads x by pi, so v-x is an ellipse, a-x a straight line of negative slope.",
+   "trap": "Picking a parabola or circle for v-x, or giving a the same phase as x.",
+   "level": "1-2",
+   "shape": "graph",
+   "topic": "Kinematics of SHM",
+   "subtopic": "Graphs of x, v and a against time and against each other",
+   "variants": [
+    "v against x: ellipse",
+    "phase of a written as cos(omega t + delta) relative to x",
+    "x, v, a against t"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "graph options: v-x ellipse, a-x line, x/v/a-t curves"
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2007": 1,
+    "2021": 2,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.079,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-LzZpukGgNRPtGq8G",
+    "jee-hostserver001-b287D16YoPT48A5Ui71klrnt483",
+    "jee-hostserver001-z3Q9KUwuSIlVdPQJO01klune0zd",
+    "jee-hostserver001-1l6gmqiah"
+   ],
+   "bhokal_topic": "Kinematics of SHM",
+   "bhokal_subtopic": "Graphs of x, v and a against time and against each other",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6gmqiah",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6gmqiah"
+   }
+  },
+  {
+   "id": "O05",
+   "name": "Initial phase from initial position and direction of motion",
+   "deciding_idea": "Put t = 0 in x = A sin(omega t + phi): x(0) fixes sin(phi) and the sign of v(0) = A omega cos(phi) picks between phi and pi - phi.",
+   "trap": "Ignoring the direction of motion (phi vs pi - phi), e.g. A/2 moving towards -x gives 5pi/6, not pi/6.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Oscillatory motion and the condition for SHM",
+   "subtopic": "Amplitude, phase and initial conditions of x = A sin(ωt + φ)",
+   "variants": [
+    "x = A/2 moving +x or -x: phase",
+    "x(0) and v(0) given: amplitude C and phase",
+    "assertion: x0 and p0 fix the whole motion",
+    "read phase from an x-t graph"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "x-t graph of the oscillation (read x(0) and the slope sign)"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 2,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.167,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-5nvIqbcRtSrVqlqPO91klt2xeyn",
+    "pyq-jm-2021-07-22-s2-q09",
+    "jee-hostserver001-1lgxxnshu",
+    "jee2025-jee_main_2025_2801_s2_q31"
+   ],
+   "bhokal_topic": "Oscillatory motion and the condition for SHM",
+   "bhokal_subtopic": "Amplitude, phase and initial conditions of x = A sin(ωt + φ)",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2801_s2_q31",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/jee2025-jee_main_2025_2801_s2_q31.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgxxnshu",
+    "medium": "jee2025-jee_main_2025_2801_s2_q31"
+   }
+  },
+  {
+   "id": "O06",
+   "name": "SHM as projection of uniform circular motion",
+   "deciding_idea": "SHM is the x-projection of circular motion of radius A at angular speed ω",
+   "trap": "Using arc speed rather than the projection",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Kinematics of SHM",
+   "subtopic": "Maximum speed and maximum acceleration",
+   "variants": [
+    "x = r cos ωt",
+    "30 degrees in 0.1 s then max acceleration of the projection"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "particle P on a circle with its x-projection"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Xzhqs0lNtgLt4m6Ogy1klt31oz2",
+    "pyq-jm-2023-04-08-s2-q32"
+   ],
+   "bhokal_topic": "Kinematics of SHM",
+   "bhokal_subtopic": "Maximum speed and maximum acceleration",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-Xzhqs0lNtgLt4m6Ogy1klt31oz2",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/jee-hostserver001-Xzhqs0lNtgLt4m6Ogy1klt31oz2-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2023-04-08-s2-q32",
+    "medium": "jee-hostserver001-Xzhqs0lNtgLt4m6Ogy1klt31oz2"
+   }
+  },
+  {
+   "id": "O07",
+   "name": "Max speed and max acceleration",
+   "deciding_idea": "v_max = Aω and a_max = Aω², ω = √(k/m)",
+   "trap": "Mixing A and ω or forgetting m in ω for two oscillators",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Kinematics of SHM",
+   "subtopic": "Maximum speed and maximum acceleration",
+   "variants": [
+    "T from v_max and A",
+    "a_max/v_max = ω",
+    "two springs equal masses ratio of v_max",
+    "F = -kx with v_max"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 6,
+   "years": {
+    "2006": 1,
+    "2017": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 2,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.547,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-J8uRzrAhyPfJjsch",
+    "jee-hostserver001-eAYBP42rGLjuQR2SS2H9g",
+    "pyq-jm-2021-03-17-s2-q06",
+    "pyq-jm-2022-06-24-s2-phy-06",
+    "jee-hostserver001-1ldsbkkq8",
+    "jee-hostserver001-1lgvsdlu3",
+    "jee-hostserver001-lvc57pgs",
+    "jee-hostserver001-m6qirec5"
+   ],
+   "bhokal_topic": "Kinematics of SHM",
+   "bhokal_subtopic": "Maximum speed and maximum acceleration",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 6,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-m6qirec5",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6qirec5"
+   }
+  },
+  {
+   "id": "O08",
+   "name": "Velocity or acceleration at a given displacement",
+   "deciding_idea": "v = ω√(A²-x²); two (x, v) readings give A and ω",
+   "trap": "Using v = Aω at every position",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Kinematics of SHM",
+   "subtopic": "Velocity and acceleration at a given displacement",
+   "variants": [
+    "v at x",
+    "find A from two readings",
+    "v² = 50 - x² form",
+    "a from a = -ω²x at x"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 9,
+   "years": {
+    "2019": 1,
+    "2021": 3,
+    "2023": 1,
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.235,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-10-s2-phy-03",
+    "jee-hostserver001-1krqc9uhv",
+    "jee-hostserver001-1ks1ajbf0",
+    "jee-hostserver001-fz2CdSfh9kQeBYn46B1klunlynu",
+    "jee-hostserver001-ldqw7fqd",
+    "jee-hostserver001-jaoe38c1lsc4fpbd",
+    "jee-hostserver001-luz2u43a",
+    "jee-hostserver001-m9do37oc",
+    "pyq-jm-2026-04-04-s1-q48"
+   ],
+   "bhokal_topic": "Kinematics of SHM",
+   "bhokal_subtopic": "Velocity and acceleration at a given displacement",
+   "topic_source": "model",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 4,
+    "medium": 5,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-04-04-s1-q48",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2026-04-04-s1-q48.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-04-s1-q48",
+    "medium": "jee-hostserver001-m9do37oc"
+   }
+  },
+  {
+   "id": "O09",
+   "name": "Speed suddenly changed at a position: new amplitude",
+   "deciding_idea": "After the impulse, x stays but v changes, so use v² = ω²(A'²-x²) with new energy",
+   "trap": "Keeping the old amplitude",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Kinematics of SHM",
+   "subtopic": "Velocity and acceleration at a given displacement",
+   "variants": [
+    "speed trebled at 2A/3",
+    "speed trebled by air jet at x=5 cm"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2016": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.157,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jejAjmwC6yYZiJYj",
+    "jee-hostserver001-1l54813lr",
+    "jee-hostserver001-jaoe38c1lse6u1qm"
+   ],
+   "bhokal_topic": "Kinematics of SHM",
+   "bhokal_subtopic": "Velocity and acceleration at a given displacement",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l54813lr",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l54813lr",
+    "hard": "jee-hostserver001-jaoe38c1lse6u1qm"
+   }
+  },
+  {
+   "id": "O10",
+   "name": "Position, velocity or acceleration at a given instant (or the instant of a given state)",
+   "deciding_idea": "Substitute t into x = A sin(omega t + phi) and its derivatives, or solve the phase omega t + phi for the instant when v = 0, a = 0 or PE is maximum.",
+   "trap": "Degrees vs radians, or forgetting the initial phase when finding the first instant.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Kinematics of SHM",
+   "subtopic": "Position, velocity and phase at a given instant",
+   "variants": [
+    "speed at t = 1 s for x = sin pi(t + 1/3)",
+    "velocity at t = 0 from x = 10 sin(omega t + pi/3)",
+    "first instant of maximum speed / rest / zero acceleration",
+    "instant of maximum PE as a fraction of T"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2007": 1,
+    "2022": 1,
+    "2024": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.564,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2PhZcY8YjfpiVK8t",
+    "jee-hostserver001-1l56uvlyh",
+    "jee-hostserver001-lv2eqxt5",
+    "pyq-jm-2026-01-28-s1-q48",
+    "pyq-jm-2026-04-02-s2-q45"
+   ],
+   "bhokal_topic": "Kinematics of SHM",
+   "bhokal_subtopic": "Position, velocity and phase at a given instant",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s1-q48",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2026-01-28-s1-q48.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-28-s1-q48",
+    "medium": "pyq-jm-2026-04-02-s2-q45"
+   }
+  },
+  {
+   "id": "O41",
+   "name": "Three positions at equal time gaps give the frequency",
+   "deciding_idea": "For x = A sin(omega t + phi) at t0, 2t0, 3t0: x(t0) + x(3t0) = 2 x(2t0) cos(omega t0), so cos(omega t0) = (a + c)/2b.",
+   "trap": "Trying to solve for A and phi separately instead of using the sum-to-product identity.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Kinematics of SHM",
+   "subtopic": "Position, velocity and phase at a given instant",
+   "variants": [
+    "positions a, b, c at t0, 2t0, 3t0: frequency"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2018": 1
+   },
+   "last": 2018,
+   "importance": 0.168,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-CTJxDgKJxL1pyelJYoyhf"
+   ],
+   "bhokal_topic": "Kinematics of SHM",
+   "bhokal_subtopic": "Position, velocity and phase at a given instant",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-CTJxDgKJxL1pyelJYoyhf",
+   "anchor_level": "hard",
+   "anchor_year": "2018",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-CTJxDgKJxL1pyelJYoyhf"
+   }
+  },
+  {
+   "id": "O11",
+   "name": "Time between two positions",
+   "deciding_idea": "Use phase angle difference/ω (reference circle), especially from mean or extreme",
+   "trap": "Using the same time for equal displacements from mean and from extreme",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Kinematics of SHM",
+   "subtopic": "Time taken between two positions of SHM",
+   "variants": [
+    "mean to A/2",
+    "KE 75% at what time",
+    "A/2 to A",
+    "time to cover half amplitude"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2006": 1,
+    "2021": 1,
+    "2022": 2,
+    "2023": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.56,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ebtUyonKOJW3vNQj",
+    "jee-hostserver001-n2pzyKmh8p6bT9jrLG1kmkrnuqk",
+    "jee-hostserver001-1l56w5v5f",
+    "jee-hostserver001-1l57q9zaw",
+    "jee-hostserver001-1ldtxfpwr",
+    "jee-hostserver001-jaoe38c1lsfm9nix",
+    "pyq-jm-2026-04-06-s1-q37"
+   ],
+   "bhokal_topic": "Kinematics of SHM",
+   "bhokal_subtopic": "Time taken between two positions of SHM",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 4,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-04-06-s1-q37",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2026-04-06-s1-q37.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-06-s1-q37",
+    "medium": "jee-hostserver001-jaoe38c1lsfm9nix"
+   }
+  },
+  {
+   "id": "O12",
+   "name": "Phase difference between two SHMs",
+   "deciding_idea": "Find each particle's phase from its position and direction, subtract",
+   "trap": "Reading only positions and not directions",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Kinematics of SHM",
+   "subtopic": "Phase difference between two oscillating particles",
+   "variants": [
+    "same amplitude, separation",
+    "cross at A/2 moving opposite"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 0,
+   "years": {
+    "2011": 1,
+    "2016": 1
+   },
+   "last": 2016,
+   "importance": 0.143,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-YgHkasDCKsJtSxFH",
+    "jee-hostserver001-q0JavxzwOukBQqLiO4Uvl"
+   ],
+   "bhokal_topic": "Kinematics of SHM",
+   "bhokal_subtopic": "Phase difference between two oscillating particles",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-YgHkasDCKsJtSxFH",
+   "anchor_level": "medium",
+   "anchor_year": "2011",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-YgHkasDCKsJtSxFH",
+    "hard": "jee-hostserver001-q0JavxzwOukBQqLiO4Uvl"
+   }
+  },
+  {
+   "id": "O14",
+   "name": "Kinetic and potential energy at a displacement (and the displacement for a given energy ratio)",
+   "deciding_idea": "PE = 1/2 k x^2, KE = 1/2 k (A^2 - x^2), total 1/2 k A^2 constant; solve forwards for an energy at x or backwards for the x (or time) giving a ratio.",
+   "trap": "Using A/2 for KE = PE (it is A/sqrt(2)), or treating total energy as varying with x.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Energy in SHM",
+   "subtopic": "Kinetic and potential energy at a given displacement or time",
+   "variants": [
+    "fraction of energy as KE at A/2",
+    "PE:KE ratio at A/2 or A/3",
+    "KE = PE at x = A/sqrt(2)",
+    "KE 25% more than PE",
+    "time when KE = PE (T/8) for a hanging mass",
+    "amplitude from KE and PE at a given x"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 16,
+   "n_2019_26": 13,
+   "years": {
+    "2002": 1,
+    "2003": 1,
+    "2004": 1,
+    "2019": 1,
+    "2021": 5,
+    "2023": 5,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 5.706,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-4nLFC4HQ4tyheKRV",
+    "jee-hostserver001-nj1E14ufjeMxKVxU",
+    "jee-hostserver001-06Xs52fuhsUOl4iW",
+    "jee-hostserver001-h9jlYSnorP6W5PIDbR1TC",
+    "jee-hostserver001-1krw6gaab",
+    "jee-hostserver001-1krywgvzm",
+    "jee-hostserver001-1ks0katmf",
+    "jee-hostserver001-1kth5pmux",
+    "jee-hostserver001-9I5Qk79S5teMX13cDS1kmj25mzo",
+    "jee-hostserver001-1ldohglfg",
+    "jee-hostserver001-1ldpm3li8",
+    "jee-hostserver001-1lgp0iu9i",
+    "jee-hostserver001-1lgq3fgwd",
+    "pyq-jm-2023-04-12-s1-q40",
+    "jee-hostserver001-jaoe38c1lsf2apoc",
+    "jee-hostserver001-lv3veg1w"
+   ],
+   "bhokal_topic": "Energy in SHM",
+   "bhokal_subtopic": "Kinetic and potential energy at a given displacement or time",
+   "topic_source": "model",
+   "n_real_19_26": 13,
+   "real_levels": {
+    "easy": 9,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 13 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-jaoe38c1lsf2apoc",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsf2apoc",
+    "medium": "jee-hostserver001-lv3veg1w"
+   }
+  },
+  {
+   "id": "O16",
+   "name": "Total energy scaling: which quantity is held fixed",
+   "deciding_idea": "E = 1/2 k A^2 = 1/2 m omega^2 A^2: with the same spring and amplitude E does not change with mass; with omega fixed it scales with m; it always scales with A^2.",
+   "trap": "Doubling the energy when the mass is doubled on the same spring at the same amplitude.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Energy in SHM",
+   "subtopic": "Total energy: how it scales with mass, frequency and amplitude",
+   "variants": [
+    "mass doubled, same spring and amplitude",
+    "amplitude doubled: energy x4",
+    "frequency and amplitude both changed"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 100,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-04-04-s2-phy-14"
+   ],
+   "bhokal_topic": "Energy in SHM",
+   "bhokal_subtopic": "Total energy: how it scales with mass, frequency and amplitude",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-04-s2-phy-14",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2024-04-04-s2-phy-14-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-04-s2-phy-14"
+   }
+  },
+  {
+   "id": "O17",
+   "name": "Energy against time or position: KE and PE oscillate at 2 omega",
+   "deciding_idea": "KE = E cos^2(omega t) and PE = E sin^2(omega t) oscillate at 2 omega (period T/2); read U-t or K-x graph shapes and slopes from this.",
+   "trap": "Giving the energy the same frequency as the displacement, or drawing K-x about the wrong mean when the motion is x0 sin^2.",
+   "level": "1-4",
+   "shape": "graph",
+   "topic": "Energy in SHM",
+   "subtopic": "Graphs and averages of kinetic and potential energy",
+   "variants": [
+    "KE oscillates at 176 rad/s: frequency of the oscillator",
+    "U-t graph from a given x-t graph",
+    "hard: slope of U-t is maximum at t = T/8",
+    "hard: K against x for x = x0 sin^2(t/2) (mean at x0/2)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "given x-t graph and U-t or K-x graph options"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2023": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.09,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-27-s1-q09",
+    "jee-hostserver001-1ldr2x650",
+    "pyq-jm-2025-01-24-s2-q30",
+    "pyq-jm-2026-01-21-s2-q36"
+   ],
+   "bhokal_topic": "Energy in SHM",
+   "bhokal_subtopic": "Graphs and averages of kinetic and potential energy",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 50,
+   "test_count_model": 2,
+   "test_count_reason": "variety: KE oscillates at 176 rad/s: frequency of the oscillator; U-t graph from a given x-t graph; hard: slope of U-t is maximum at t = T/8; hard: K against x for x = x0 sin^2(t/2) (mean at x0/2)",
+   "anchor": "pyq-jm-2021-08-27-s1-q09",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2021-08-27-s1-q09-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-21-s2-q36",
+    "medium": "pyq-jm-2021-08-27-s1-q09",
+    "hard": "pyq-jm-2025-01-24-s2-q30"
+   }
+  },
+  {
+   "id": "O43",
+   "name": "Time averages of kinetic and potential energy",
+   "deciding_idea": "The time average of sin^2 or cos^2 over a full or quarter cycle is 1/2, so average KE = average PE = E/2 = 1/4 m omega^2 A^2.",
+   "trap": "Averaging over displacement (gives 2E/3) instead of over time, or saying KE equals PE at every instant.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Energy in SHM",
+   "subtopic": "Graphs and averages of kinetic and potential energy",
+   "variants": [
+    "average KE from mean to extreme in terms of m, a, frequency",
+    "true/false statements on averages and total energy"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2007": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.342,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-pByDQlRirgmfmwsq",
+    "jee-hostserver001-1ktjpuusx"
+   ],
+   "bhokal_topic": "Energy in SHM",
+   "bhokal_subtopic": "Graphs and averages of kinetic and potential energy",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktjpuusx",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ktjpuusx"
+   }
+  },
+  {
+   "id": "O18",
+   "name": "Small oscillations from a potential energy function",
+   "deciding_idea": "ω² = U''(x0)/m at the minimum",
+   "trap": "Using U'(x) (which is zero at equilibrium) instead of U''(x0), or not first finding the equilibrium x0.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Energy in SHM",
+   "subtopic": "Potential energy function and small oscillations about equilibrium",
+   "variants": [
+    "U = 4(1 - cos 4x): small-oscillation period",
+    "U(x) with a minimum (e.g. a/x^2 - b/x): find x0 then U''(x0)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6ntvsk9"
+   ],
+   "bhokal_topic": "Energy in SHM",
+   "bhokal_subtopic": "Potential energy function and small oscillations about equilibrium",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6ntvsk9",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6ntvsk9"
+   }
+  },
+  {
+   "id": "O19",
+   "name": "Time period of a spring-mass system",
+   "deciding_idea": "T = 2pi sqrt(m/k): T scales as sqrt(m) on the same spring; k can come from F = -kx.",
+   "trap": "Forgetting the square root",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Spring-mass systems",
+   "subtopic": "Time period of a spring-mass system",
+   "variants": [
+    "mass increased by m: T becomes 5T/3",
+    "mass +3 kg adds one second",
+    "frequency ratio with 9m",
+    "period from F = -50x"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2003": 1,
+    "2023": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.798,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-w8ha9w1H1yXKnYQh",
+    "jee-hostserver001-1ldws9wn6",
+    "jee-hostserver001-lsana2vl",
+    "jee-hostserver001-luxwem36"
+   ],
+   "bhokal_topic": "Spring-mass systems",
+   "bhokal_subtopic": "Time period of a spring-mass system",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsana2vl",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsana2vl"
+   }
+  },
+  {
+   "id": "O20",
+   "name": "Cutting a spring: k inversely proportional to length",
+   "deciding_idea": "k times natural length is constant, so a piece of fraction f of the length has spring constant k/f (n equal parts: nk each, period T/sqrt(n)).",
+   "trap": "Thinking the cut piece keeps the same k, or giving the smaller piece the smaller k.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Spring-mass systems",
+   "subtopic": "Springs in series, parallel and cut springs",
+   "variants": [
+    "cut into n equal parts: period of each",
+    "cut in ratio 1:3: k of smaller piece",
+    "cut to half: frequency ratio sqrt(2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2002": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 2.505,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-U23891NbmcviFxD9",
+    "pyq-jm-2026-01-24-s1-q31",
+    "pyq-jm-2026-04-08-s2-phy-37"
+   ],
+   "bhokal_topic": "Spring-mass systems",
+   "bhokal_subtopic": "Springs in series, parallel and cut springs",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s1-q31",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2026-01-24-s1-q31.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-24-s1-q31"
+   }
+  },
+  {
+   "id": "O21",
+   "name": "Equivalent spring constant: series, parallel and springs on both sides",
+   "deciding_idea": "Springs sharing the same extension add (parallel: k1 + k2, including springs on opposite sides of a block); springs carrying the same force add reciprocally (series); then omega = sqrt(k_eq/m).",
+   "trap": "Treating springs on opposite sides of a block as series, or adding series spring constants directly.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Spring-mass systems",
+   "subtopic": "Springs in series, parallel and cut springs",
+   "variants": [
+    "two springs in series: period from t1, t2",
+    "identical springs in parallel on a heavier block",
+    "block between two springs (horizontal or on an incline)",
+    "figure (a) vs (b): series vs parallel periods",
+    "hard: mixed series-parallel network in a figure"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 86,
+    "what": "spring-block arrangement (springs on both sides, in series to a wall, on an incline, mixed network)"
+   },
+   "n_all": 9,
+   "n_2019_26": 7,
+   "years": {
+    "2004": 1,
+    "2017": 1,
+    "2021": 4,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 3.014,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-4J2JMncafkZuGsDoO01klt2zt3w",
+    "pyq-jm-2021-02-24-s2-q07",
+    "pyq-jm-2022-07-26-s2-phy-10",
+    "pyq-jm-2023-04-06-s1-q43",
+    "pyq-jm-2024-01-31-s2-phy-29",
+    "jee-hostserver001-jbXo9c9iN9BAcsPy",
+    "jee-hostserver001-J0ztRZyOpDhCkCo5Py6tj",
+    "jee-hostserver001-ZCo7nN4rxMmJbPzPGs1kltin1hk",
+    "pyq-jm-2021-03-17-s1-q28"
+   ],
+   "bhokal_topic": "Spring-mass systems",
+   "bhokal_subtopic": "Springs in series, parallel and cut springs",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 5,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 86,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2023-04-06-s1-q43",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2023-04-06-s1-q43-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2023-04-06-s1-q43",
+    "medium": "pyq-jm-2024-01-31-s2-phy-29"
+   }
+  },
+  {
+   "id": "O42",
+   "name": "Two blocks joined by a spring: reduced mass",
+   "deciding_idea": "Two free masses joined by a spring oscillate about their centre of mass with omega = sqrt(k/mu), mu = m1 m2/(m1 + m2) (k may first be a k_eq).",
+   "trap": "Using one mass or the total mass m1 + m2 instead of the reduced mass.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Spring-mass systems",
+   "subtopic": "Collisions and added masses in oscillating systems",
+   "variants": [
+    "1 kg and 0.2 kg joined by one stretched spring: omega",
+    "hard: 200 g and 800 g with a system of springs (k_eq then reduced mass)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "two blocks on a smooth floor joined by the spring(s)"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.578,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-25-s1-q22",
+    "pyq-jm-2026-01-28-s2-q45"
+   ],
+   "bhokal_topic": "Spring-mass systems",
+   "bhokal_subtopic": "Collisions and added masses in oscillating systems",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s2-q45",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2026-01-28-s2-q45-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-28-s2-q45",
+    "hard": "pyq-jm-2021-07-25-s1-q22"
+   }
+  },
+  {
+   "id": "O22",
+   "name": "Mass added or removed during oscillation",
+   "deciding_idea": "At the mean position the extra mass changes the speed by momentum conservation (Mv = (M+m)v') and omega changes, so A' = v'/omega'; at the extreme position v = 0 so A stays and only T changes.",
+   "trap": "Changing only omega and keeping the old speed, or treating a mass added at the extreme like one added at the mean.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Spring-mass systems",
+   "subtopic": "Collisions and added masses in oscillating systems",
+   "variants": [
+    "mass placed gently at the mean: A1/A2 = sqrt((M+m)/M)",
+    "half the mass breaks off at the mean",
+    "mass added at the extreme: A unchanged",
+    "hard: particle sticks every time the oscillator crosses equilibrium, amplitude after n collisions"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2011": 1,
+    "2018": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.202,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-nc8I9HTKAlvVNXMY",
+    "jee-hostserver001-wIrfCSO0LoC6EEX0BUqZP",
+    "jee-hostserver001-38P6BbDb1DA1trTd3vjgy2xukf3qtlip",
+    "pyq-jm-2021-02-24-s1-q11",
+    "jee-hostserver001-1l6jjeoyt"
+   ],
+   "bhokal_topic": "Spring-mass systems",
+   "bhokal_subtopic": "Collisions and added masses in oscillating systems",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-38P6BbDb1DA1trTd3vjgy2xukf3qtlip",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-38P6BbDb1DA1trTd3vjgy2xukf3qtlip",
+    "hard": "jee-hostserver001-1l6jjeoyt"
+   }
+  },
+  {
+   "id": "O23",
+   "name": "Constant force on a spring oscillator: gravity, incline or lift only shifts the mean",
+   "deciding_idea": "A constant force shifts the mean position by F/k but not omega; for a hanging mass the static extension x0 = mg/k gives omega = sqrt(g/x0).",
+   "trap": "Putting g into omega, measuring amplitude from the unstretched length, or using only the amplitude (not static extension + amplitude) for the maximum energy stored in the spring.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Spring-mass systems",
+   "subtopic": "Vertical spring oscillations",
+   "variants": [
+    "static extension given: frequency",
+    "y = y0 sin^2(omega t) from the unstretched end: omega",
+    "hard: maximum spring energy = 1/2 k (x0 + A)^2",
+    "spring block on an incline or in a lift: period unchanged"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-06-s2-q10",
+    "pyq-jm-2026-04-06-s2-phy-36"
+   ],
+   "bhokal_topic": "Spring-mass systems",
+   "bhokal_subtopic": "Vertical spring oscillations",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-06-s2-phy-36",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2026-04-06-s2-phy-36.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-06-s2-phy-36"
+   }
+  },
+  {
+   "id": "O24",
+   "name": "Constant extra force or rotating spring system",
+   "deciding_idea": "Constant force shifts mean position; centrifugal extension from mω²r = kΔl",
+   "trap": "Using natural length instead of stretched radius",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Spring-mass systems",
+   "subtopic": "Constant extra force on a spring oscillator: gravity, lift, incline, rotating disc",
+   "variants": [
+    "spring on rotating disc"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "depends",
+    "share": 0,
+    "what": "rotating disc with spring"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Not an oscillation idea: Q040 asks the extension of a spring on a rotating disc (spring force = centripetal force), a circular-motion question (Bhokal mis-tag); the constant-force-on-a-spring idea lives in O23",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-T22xjk5EZvVaBxf9n77k9k2k5kupnnb"
+   ],
+   "bhokal_topic": "Spring-mass systems",
+   "bhokal_subtopic": "Constant extra force on a spring oscillator: gravity, lift, incline, rotating disc",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "O25",
+   "name": "Block on block: contact and slipping limit",
+   "deciding_idea": "Top block stays if its max acceleration Aω² ≤ μg (or ≤ g for vertical)",
+   "trap": "Ignoring whether limit uses μg or g",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Spring-mass systems",
+   "subtopic": "Block on a block or platform: contact and slipping limits",
+   "variants": [
+    "washer on piston",
+    "two blocks with friction"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "two blocks and spring"
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2016": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.107,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-4aY9Zg26IPzekAJj8MjXe",
+    "pyq-jm-2025-04-03-s1-phy-01"
+   ],
+   "bhokal_topic": "Spring-mass systems",
+   "bhokal_subtopic": "Block on a block or platform: contact and slipping limits",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-04-03-s1-phy-01",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2025-04-03-s1-phy-01-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2025-04-03-s1-phy-01"
+   }
+  },
+  {
+   "id": "O26",
+   "name": "Simple pendulum period and its scaling",
+   "deciding_idea": "T = 2pi sqrt(l/g), independent of mass and (small) amplitude; T scales as sqrt(l), so l is proportional to T^2.",
+   "trap": "Changing T linearly with l (21% longer gives 10% not 21%), or making T depend on the bob's mass.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Pendulums",
+   "subtopic": "Time period of a simple pendulum",
+   "variants": [
+    "length x1/16 or +21%: new period",
+    "g from a 2 m pendulum of period 2 s",
+    "length from y = A sin(pi t + phi)",
+    "length needed to double the number of oscillations",
+    "graph of L against T (parabola) or T^2 (line)",
+    "equal angular accelerations: theta/l equal"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 17,
+    "what": "only for the graph form: L-T or L-T^2 options"
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2003": 1,
+    "2021": 2,
+    "2022": 1,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 4.571,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-sbsnGQLplnIDSD1j",
+    "jee-hostserver001-1krsvn5pi",
+    "jee-hostserver001-e8YRS1dC8UJySCKeTk1klry90x0",
+    "jee-hostserver001-1l54v46ak",
+    "jee-hostserver001-m9ghxm9b",
+    "pyq-jm-2026-01-22-s2-q31",
+    "pyq-jm-2026-01-23-s1-q41"
+   ],
+   "bhokal_topic": "Pendulums",
+   "bhokal_subtopic": "Time period of a simple pendulum",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 5,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 17,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-23-s1-q41",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2026-01-23-s1-q41.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-23-s1-q41",
+    "medium": "jee-hostserver001-m9ghxm9b"
+   }
+  },
+  {
+   "id": "O44",
+   "name": "Effective length runs to the bob's centre of mass",
+   "deciding_idea": "The pendulum length is measured from the support to the centre of mass of the bob (or swinging person), so a shift of that centre changes T.",
+   "trap": "Saying T is unchanged because mass does not matter (leaking bob: T first increases, then returns as the centre of mass falls and rises).",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Pendulums",
+   "subtopic": "Time period of a simple pendulum",
+   "variants": [
+    "child stands up on a swing: T decreases",
+    "hollow bob full of water leaks: T first increases then decreases to the original"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 0,
+   "years": {
+    "2002": 1,
+    "2005": 1
+   },
+   "last": 2005,
+   "importance": 0.014,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-MFDKspc0MnNCPOLv",
+    "jee-hostserver001-YeqfjfzgZ2NMPf7Q"
+   ],
+   "bhokal_topic": "Pendulums",
+   "bhokal_subtopic": "Time period of a simple pendulum",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-MFDKspc0MnNCPOLv",
+   "anchor_level": "easy",
+   "anchor_year": "2002",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-MFDKspc0MnNCPOLv",
+    "medium": "jee-hostserver001-YeqfjfzgZ2NMPf7Q"
+   }
+  },
+  {
+   "id": "O27",
+   "name": "Error in g measured with a simple pendulum",
+   "deciding_idea": "g = 4 pi^2 L / T^2, so dg/g = dL/L + 2 dT/T, with dT taken from the clock resolution over the total time of N oscillations.",
+   "trap": "Forgetting the factor 2 on dT/T, or dividing the clock resolution by the time of one oscillation instead of the total time.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Pendulums",
+   "subtopic": "Time period of a simple pendulum",
+   "variants": [
+    "percentage error in g from L accuracy and time of 100 oscillations",
+    "stop-watch resolution 1 s over 40 or 200 oscillations"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2015": 1,
+    "2020": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.676,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0biZwoHVNUIxBTRk",
+    "jee-hostserver001-F5IDR67uID3EyumOBp7k9k2k5hgtxa6",
+    "jee-hostserver001-AAufQa38qwmRel8etd1kmlhlvfe"
+   ],
+   "bhokal_topic": "Pendulums",
+   "bhokal_subtopic": "Time period of a simple pendulum",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-AAufQa38qwmRel8etd1kmlhlvfe",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-AAufQa38qwmRel8etd1kmlhlvfe"
+   }
+  },
+  {
+   "id": "O28",
+   "name": "Pendulum in a lift or with a vertical extra force: g_eff = g +/- a",
+   "deciding_idea": "In a vertically accelerating frame (or with a vertical constant force) g_eff = g + a for upward acceleration and g - a for downward; T = 2pi sqrt(l/g_eff).",
+   "trap": "Wrong sign of a (lift accelerating up makes T smaller); free fall gives g_eff = 0, no oscillation.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Pendulums",
+   "subtopic": "Pendulum in an accelerating frame or with an extra force",
+   "variants": [
+    "lift up with g/2 or g/6",
+    "lift down with a",
+    "freely falling lift",
+    "charged bob in a vertical field: g +/- qE/m"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-rCX9fIpzCJjNkEfGtf1kmhntg12",
+    "jee-hostserver001-1l58bke0g"
+   ],
+   "bhokal_topic": "Pendulums",
+   "bhokal_subtopic": "Pendulum in an accelerating frame or with an extra force",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l58bke0g",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l58bke0g"
+   }
+  },
+  {
+   "id": "O45",
+   "name": "Pendulum with a sideways acceleration or force: vector g_eff",
+   "deciding_idea": "Add the sideways pseudo-force or extra force to gravity as vectors: g_eff = |g - a_frame + F/m| (e.g. sqrt(g^2 + (qE/m)^2), or g cos(alpha) down a smooth incline); the string tilts to the new mean and T = 2pi sqrt(l/g_eff), tension there = m g_eff.",
+   "trap": "Adding magnitudes (g + a) for a sideways force, or using mg for the tension at the tilted equilibrium.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Pendulums",
+   "subtopic": "Pendulum in an accelerating frame or with an extra force",
+   "variants": [
+    "vehicle sliding down a smooth incline: g cos(alpha)",
+    "car accelerating horizontally: sqrt(g^2 + a^2)",
+    "charged bob in a horizontal field: tension sqrt(m^2 g^2 + q^2 E^2) and period"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.66,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6p4qe4d",
+    "pyq-jm-2026-01-22-s1-q41"
+   ],
+   "bhokal_topic": "Pendulums",
+   "bhokal_subtopic": "Pendulum in an accelerating frame or with an extra force",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s1-q41",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2026-01-22-s1-q41.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-22-s1-q41",
+    "medium": "jee-hostserver001-1l6p4qe4d"
+   }
+  },
+  {
+   "id": "O29",
+   "name": "Pendulum in a liquid (buoyancy)",
+   "deciding_idea": "g_eff = g(1 - ρ_liquid/ρ_bob)",
+   "trap": "Forgetting buoyancy lowers g_eff",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Pendulums",
+   "subtopic": "Pendulum in an accelerating frame or with an extra force",
+   "variants": [
+    "bob in water",
+    "bob in liquid of density",
+    "relative density 5"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2004": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.745,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-65Tec9CL2BozjP1E",
+    "jee-hostserver001-1ktjobzfj",
+    "jee-hostserver001-1l6rivslm"
+   ],
+   "bhokal_topic": "Pendulums",
+   "bhokal_subtopic": "Pendulum in an accelerating frame or with an extra force",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6rivslm",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6rivslm"
+   }
+  },
+  {
+   "id": "O30",
+   "name": "Pendulum at another height or planet",
+   "deciding_idea": "g' = GM/R² at planet; g' = g(R/(R+h))² at height; T ∝ 1/√g",
+   "trap": "Using g ∝ 1/h",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Pendulums",
+   "subtopic": "Pendulum at different places and pendulum clocks",
+   "variants": [
+    "height R",
+    "planet mass 4x radius 2x",
+    "space station clock",
+    "assertion-reason on mountain"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.771,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-R70yewfdGLHeUwBVHXqNz",
+    "pyq-jm-2022-07-28-s2-phy-06",
+    "jee-hostserver001-1lduh9rsm",
+    "jee-hostserver001-lv7v4o88",
+    "jee-hostserver001-m6rp5ulc",
+    "jee2025-jee_main_2025_2901_s1_q41"
+   ],
+   "bhokal_topic": "Pendulums",
+   "bhokal_subtopic": "Pendulum at different places and pendulum clocks",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 2,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "jee2025-jee_main_2025_2901_s1_q41",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/jee2025-jee_main_2025_2901_s1_q41.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2901_s1_q41",
+    "medium": "jee-hostserver001-m6rp5ulc"
+   }
+  },
+  {
+   "id": "O31",
+   "name": "Seconds pendulum: period 2 s",
+   "deciding_idea": "A seconds pendulum has period 2 s (1 s from one extreme to the other), so l = g/pi^2 for the local g.",
+   "trap": "Taking its period as 1 s.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Pendulums",
+   "subtopic": "Pendulum at different places and pendulum clocks",
+   "variants": [
+    "definition statements",
+    "length with g=π²"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.968,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-26-s2-phy-16",
+    "pyq-jm-2024-02-01-s1-phy-02"
+   ],
+   "bhokal_topic": "Pendulums",
+   "bhokal_subtopic": "Pendulum at different places and pendulum clocks",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-26-s2-phy-16",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2021-02-26-s2-phy-16.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-02-26-s2-phy-16",
+    "medium": "pyq-jm-2024-02-01-s1-phy-02"
+   }
+  },
+  {
+   "id": "O32",
+   "name": "Maximum tension in a pendulum string",
+   "deciding_idea": "T_max = mg + mv²/l at the mean position with v from energy",
+   "trap": "Taking mg only",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Pendulums",
+   "subtopic": "Time period of a simple pendulum",
+   "variants": [
+    "amplitude 10 cm, l=100 cm"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lh31mrk8"
+   ],
+   "bhokal_topic": "Pendulums",
+   "bhokal_subtopic": "Time period of a simple pendulum",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lh31mrk8",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1lh31mrk8"
+   }
+  },
+  {
+   "id": "O33",
+   "name": "Torsional oscillations and moment of inertia",
+   "deciding_idea": "T = 2π√(I/C); added masses change I; energy and tension at mean position",
+   "trap": "Using mass instead of I",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Pendulums",
+   "subtopic": "Torsional pendulum and angular SHM",
+   "variants": [
+    "masses added on rod change frequency 20 percent",
+    "tension at mean position",
+    "dumbbell on wire"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "rod suspended by wire"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 2
+   },
+   "last": 2019,
+   "importance": 0.419,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-BYsxQYSbAykOPe28jcSIQ",
+    "pyq-jm-2019-01-09-s1-phy-28"
+   ],
+   "bhokal_topic": "Pendulums",
+   "bhokal_subtopic": "Torsional pendulum and angular SHM",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-BYsxQYSbAykOPe28jcSIQ",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-BYsxQYSbAykOPe28jcSIQ",
+    "hard": "pyq-jm-2019-01-09-s1-phy-28"
+   }
+  },
+  {
+   "id": "O34",
+   "name": "Angular SHM of a rod with springs",
+   "deciding_idea": "Restoring torque from springs gives τ = -Cθ, ω² = C/I",
+   "trap": "Treating as linear SHM",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Pendulums",
+   "subtopic": "Torsional pendulum and angular SHM",
+   "variants": [
+    "rod pivoted with springs at ends"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "rod AB with springs at ends"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-XpymcNq7IaX5vgnpWBR4G"
+   ],
+   "bhokal_topic": "Pendulums",
+   "bhokal_subtopic": "Torsional pendulum and angular SHM",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-XpymcNq7IaX5vgnpWBR4G",
+   "anchor_level": "hard",
+   "anchor_year": "2019",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/jee-hostserver001-XpymcNq7IaX5vgnpWBR4G-stem.png",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-XpymcNq7IaX5vgnpWBR4G"
+   }
+  },
+  {
+   "id": "O35",
+   "name": "Forced oscillation and resonance",
+   "deciding_idea": "Driven amplitude ∝ 1/(ω0²-ω²), resonance at ω = ω0",
+   "trap": "Using sum ω0²+ω²",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Damped and forced oscillations",
+   "subtopic": "Forced oscillations and resonance",
+   "variants": [
+    "response amplitude"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2004": 1
+   },
+   "last": 2004,
+   "importance": 0.007,
+   "asked_2019_26": false,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Forced oscillations and resonance were removed from the rationalised NCERT (2023) and the NTA JEE Main 2024+ syllabus; last asked 2004",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-DwvQomzRTsQjLmej"
+   ],
+   "bhokal_topic": "Damped and forced oscillations",
+   "bhokal_subtopic": "Forced oscillations and resonance",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "O36",
+   "name": "Damped oscillation amplitude",
+   "deciding_idea": "A = A0 e^{-bt/2m}; read the decay constant",
+   "trap": "Using b instead of b/2m",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Damped and forced oscillations",
+   "subtopic": "Damped oscillations",
+   "variants": [
+    "time for amplitude to halve"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Damped oscillations were removed from the rationalised NCERT (2023) and the NTA JEE Main 2024+ syllabus; last asked 2021",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-16-s2-q06"
+   ],
+   "bhokal_topic": "Damped and forced oscillations",
+   "bhokal_subtopic": "Damped oscillations",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "O37",
+   "name": "Perpendicular SHMs and Lissajous figures",
+   "deciding_idea": "Eliminate t between x and y: equal amplitude phases π/2 give circle, in phase a line",
+   "trap": "Calling any two-axis equation an ellipse",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Superposition of SHMs",
+   "subtopic": "Perpendicular SHMs and Lissajous figures",
+   "variants": [
+    "x = 4 sin(π/2 - ωt), y = 4 sin ωt"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l568jzrd"
+   ],
+   "bhokal_topic": "Superposition of SHMs",
+   "bhokal_subtopic": "Perpendicular SHMs and Lissajous figures",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l568jzrd",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l568jzrd"
+   }
+  },
+  {
+   "id": "O38",
+   "name": "Resultant of two SHMs on one line",
+   "deciding_idea": "Two same-frequency SHMs on one line add like vectors (phasors): A^2 = A1^2 + A2^2 + 2 A1 A2 cos(delta); the result is SHM of the same omega.",
+   "trap": "Adding amplitudes directly, or forgetting that a_max of the resultant uses the resultant amplitude.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Superposition of SHMs",
+   "subtopic": "Resultant of two SHMs along the same line with the same frequency",
+   "variants": [
+    "equal amplitude and frequency, resultant",
+    "phase π/3 with √7 amplitudes"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-07-25-s2-phy-27",
+    "jee2025-jee_main_2025_02apr_s1_q37"
+   ],
+   "bhokal_topic": "Superposition of SHMs",
+   "bhokal_subtopic": "Resultant of two SHMs along the same line with the same frequency",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-07-25-s2-phy-27",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2022-07-25-s2-phy-27.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-07-25-s2-phy-27",
+    "medium": "jee2025-jee_main_2025_02apr_s1_q37"
+   }
+  },
+  {
+   "id": "O39",
+   "name": "Floating body or liquid column oscillation",
+   "deciding_idea": "Extra depth x gives extra buoyancy rho g A x as the restoring force, so omega^2 = rho g A / m (for a U-tube column, restoring force 2 rho g A x on the whole column).",
+   "trap": "Using the body's own density or forgetting that only the extra immersed volume restores; for a U-tube forgetting the factor 2.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Other systems executing SHM",
+   "subtopic": "Floating bodies and liquid columns",
+   "variants": [
+    "cylinder floating vertically: T = 2pi sqrt(M/(rho A g))",
+    "bottle of water in a pond",
+    "light hollow cube in water",
+    "liquid column in a U-tube: T = 2pi sqrt(L/2g)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.46,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-hwSXkF7lcurZVhTMigBzk",
+    "jee2025-jee_main_2025_2301_s1_q41",
+    "pyq-jm-2026-01-24-s1-q33"
+   ],
+   "bhokal_topic": "Other systems executing SHM",
+   "bhokal_subtopic": "Floating bodies and liquid columns",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s1-q33",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2026-01-24-s1-q33.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-24-s1-q33",
+    "medium": "jee2025-jee_main_2025_2301_s1_q41"
+   }
+  },
+  {
+   "id": "O40",
+   "name": "Tunnel through the Earth",
+   "deciding_idea": "Component of gravity along chord is mg x/R, so T = 2π√(R/g) for any chord",
+   "trap": "Thinking T depends on chord distance",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Other systems executing SHM",
+   "subtopic": "Motion through a tunnel in Earth and other gravitational or electric forces",
+   "variants": [
+    "chord at R/2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-hD12lNb0C5ziDINBjA1klthpg5z"
+   ],
+   "bhokal_topic": "Other systems executing SHM",
+   "bhokal_subtopic": "Motion through a tunnel in Earth and other gravitational or electric forces",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-hD12lNb0C5ziDINBjA1klthpg5z",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-hD12lNb0C5ziDINBjA1klthpg5z"
+   }
+  },
+  {
+   "id": "O46",
+   "name": "Physical (compound) pendulum",
+   "deciding_idea": "A rigid body swinging about a fixed axis has T = 2pi sqrt(I/(m g d)), with I about the pivot (parallel axis theorem) and d the pivot-to-centre-of-mass distance.",
+   "trap": "Using the length to the centre (simple pendulum l = d) or I about the centre of mass instead of about the pivot.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Pendulums",
+   "subtopic": "Physical (compound) pendulum",
+   "variants": [
+    "disc about a point on its rim: 2pi sqrt(3R/2g)",
+    "rod about one end: 2pi sqrt(2L/3g)",
+    "ring on a nail, in its plane vs perpendicular to it",
+    "minimum period when d equals the radius of gyration"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the rigid body (disc, rod or ring) with the pivot axis marked"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (Q142, disc about axis A); also JEE Main 2020 (ring hung on a nail, T1/T2 in and perpendicular to its plane) from memory",
+   "question_ids": [
+    "pyq-jm-2026-04-04-s2-q35"
+   ],
+   "bhokal_topic": "Pendulums",
+   "bhokal_subtopic": "Physical (compound) pendulum",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s2-q35",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/oscillations/anchor_imgs/pyq-jm-2026-04-04-s2-q35-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-04-s2-q35"
+   }
+  },
+  {
+   "id": "O47",
+   "name": "Two pendulums back in step",
+   "deciding_idea": "Two pendulums started together are next in the same phase after the smallest whole numbers n1, n2 with n1 T1 = n2 T2 (T proportional to sqrt(l)).",
+   "trap": "Using the length ratio instead of its square root, or counting the longer pendulum's swings.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Pendulums",
+   "subtopic": "Time period of a simple pendulum",
+   "variants": [
+    "lengths 121 cm and 100 cm: swings of the shorter one until in phase again",
+    "lengths 1.44 m and 1 m"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2019 online (pendulums of 121 cm and 100 cm start in phase; minimum vibrations of the shorter to be in phase again), year from memory; classic AIEEE form with 1.44 m and 1 m",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 117,
+  "real_mix": {
+   "easy": 53,
+   "medium": 35,
+   "hard": 12
+  },
+  "real_pic_share": 18,
+  "anchor_mix": {
+   "easy": 54,
+   "medium": 34,
+   "hard": 12
+  },
+  "n_anchors": 41,
+  "types_in_scope": 42,
+  "types_test_count_2": 8,
+  "questions_if_all_asked": 50,
+  "types_picture_yes": 6,
+  "types_picture_depends": 5
+ }
+}

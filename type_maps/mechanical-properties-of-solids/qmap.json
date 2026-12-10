@@ -1,0 +1,462 @@
+{
+"Q001": {
+"id": "jee-hostserver001-RiPAAa5xJCjViIwD",
+"year": "2004",
+"skill": "Elastic potential energy of a stretched wire and energy per unit volume"
+},
+"Q002": {
+"id": "jee-hostserver001-S6j9UNcdkfJJNxbl",
+"year": "2005",
+"skill": "Elastic potential energy of a stretched wire and energy per unit volume"
+},
+"Q003": {
+"id": "jee-hostserver001-5c7wvUHfFHzyXpmW",
+"year": "2006",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q004": {
+"id": "jee-hostserver001-4E6505zL8Y7DJqxT",
+"year": "2009",
+"skill": "Comparing wires: how extension depends on length, radius and material"
+},
+"Q005": {
+"id": "jee-hostserver001-zdD0wVmKXtdZg2E0Owa42",
+"year": "2016",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q006": {
+"id": "jee-hostserver001-5Fr2EmRJzoJz60RU",
+"year": "2017",
+"skill": "Stress and strain: types, units and stress on an inclined section"
+},
+"Q007": {
+"id": "jee-hostserver001-E1fhHHnC7NNfj8KM",
+"year": "2018",
+"skill": "Compressibility of liquids: depth of ocean, density change and piston problems"
+},
+"Q008": {
+"id": "jee-hostserver001-5AuQ1lpbd5dl3vApLN3rsa0w2w9jwzkr8qb",
+"year": "2019",
+"skill": "Wires and rods joined in series or in parallel"
+},
+"Q009": {
+"id": "jee-hostserver001-IgaETLABE4gqyEzTmMyzl",
+"year": "2019",
+"skill": "Elastic potential energy of a stretched wire and energy per unit volume"
+},
+"Q010": {
+"id": "jee-hostserver001-l0FYcefgpmcQI4b0Bn3rsa0w2w9jwzmniit",
+"year": "2019",
+"skill": "Breaking stress, breaking force and safe load"
+},
+"Q011": {
+"id": "jee-hostserver001-sfjvWDEF1lrWPk7u3xrf2",
+"year": "2019",
+"skill": "Comparing wires: how extension depends on length, radius and material"
+},
+"Q012": {
+"id": "jee-hostserver001-QHDq0apaUDoblbX1Z9jgy2xukfajwke5",
+"year": "2020",
+"skill": "Bulk modulus: volume change under hydraulic pressure"
+},
+"Q013": {
+"id": "pyq-jm-2020-09-06-s1-q06",
+"year": "2020",
+"skill": "Energy balance for a mass hanging on an elastic wire"
+},
+"Q014": {
+"id": "jee-hostserver001-1krqb43b2",
+"year": "2021",
+"skill": "Force-extension and load-strain graphs of wires"
+},
+"Q015": {
+"id": "jee-hostserver001-1krukd8y4",
+"year": "2021",
+"skill": "Wires and rods joined in series or in parallel"
+},
+"Q016": {
+"id": "jee-hostserver001-1kryyvsag",
+"year": "2021",
+"skill": "Elastic potential energy of a stretched wire and energy per unit volume"
+},
+"Q017": {
+"id": "jee-hostserver001-1ktbrqdrv",
+"year": "2021",
+"skill": "Breaking stress, breaking force and safe load"
+},
+"Q018": {
+"id": "jee-hostserver001-1kth46c6p",
+"year": "2021",
+"skill": "Rod or wire stretching under its own weight or acceleration"
+},
+"Q019": {
+"id": "jee-hostserver001-1kth5n4f0",
+"year": "2021",
+"skill": "Compressibility of liquids: depth of ocean, density change and piston problems"
+},
+"Q020": {
+"id": "jee-hostserver001-1ktjmub5w",
+"year": "2021",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q021": {
+"id": "jee-hostserver001-HJBUayuAzuAhaoYvJH1kltjallu",
+"year": "2021",
+"skill": "Compressibility of liquids: depth of ocean, density change and piston problems"
+},
+"Q022": {
+"id": "jee-hostserver001-HwhTNbyVdytUQj4HJR1klropy90",
+"year": "2021",
+"skill": "Comparing wires: how extension depends on length, radius and material"
+},
+"Q023": {
+"id": "jee-hostserver001-YXotwE6VkXcHCifO5o1klrhu9ll",
+"year": "2021",
+"skill": "Relations between Y, G, K and Poisson's ratio"
+},
+"Q024": {
+"id": "jee-hostserver001-hYQiBj1dPUS2WLvS9b1kmkrry9q",
+"year": "2021",
+"skill": "Comparing wires: how extension depends on length, radius and material"
+},
+"Q025": {
+"id": "jee-hostserver001-tNRj6vkhfycBqnaLWg1klulog2u",
+"year": "2021",
+"skill": "Force-extension and load-strain graphs of wires"
+},
+"Q026": {
+"id": "pyq-jm-2021-03-17-s2-q20",
+"year": "2021",
+"skill": "Compressibility of liquids: depth of ocean, density change and piston problems"
+},
+"Q027": {
+"id": "pyq-jm-2021-07-20-s1-phy-08",
+"year": "2021",
+"skill": "Force-extension and load-strain graphs of wires"
+},
+"Q028": {
+"id": "pyq-jm-2021-08-27-s2-q24",
+"year": "2021",
+"skill": "Breaking stress, breaking force and safe load"
+},
+"Q029": {
+"id": "jee-hostserver001-1l5471gh6",
+"year": "2022",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q030": {
+"id": "jee-hostserver001-1l58czda7",
+"year": "2022",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q031": {
+"id": "jee-hostserver001-1l5bbwgkf",
+"year": "2022",
+"skill": "Elastic and plastic behaviour of materials: hysteresis and factors affecting elasticity"
+},
+"Q032": {
+"id": "jee-hostserver001-1l5c2lxov",
+"year": "2022",
+"skill": "Bulk modulus: volume change under hydraulic pressure"
+},
+"Q033": {
+"id": "jee-hostserver001-1l6dzvufq",
+"year": "2022",
+"skill": "Comparing wires: how extension depends on length, radius and material"
+},
+"Q034": {
+"id": "jee-hostserver001-1l6gnmpdg",
+"year": "2022",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q035": {
+"id": "jee-hostserver001-1l6i1u0sy",
+"year": "2022",
+"skill": "Breaking stress, breaking force and safe load"
+},
+"Q036": {
+"id": "jee-hostserver001-1l6jjig8p",
+"year": "2022",
+"skill": "Shear modulus (modulus of rigidity): shear strain and tangential force"
+},
+"Q037": {
+"id": "jee-hostserver001-1l6kmts29",
+"year": "2022",
+"skill": "Wires and rods joined in series or in parallel"
+},
+"Q038": {
+"id": "jee-hostserver001-1l6m9vr2u",
+"year": "2022",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q039": {
+"id": "jee-hostserver001-1l6ntp3ah",
+"year": "2022",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q040": {
+"id": "jee-hostserver001-1l6p4eiz0",
+"year": "2022",
+"skill": "Comparing wires: how extension depends on length, radius and material"
+},
+"Q041": {
+"id": "jee-hostserver001-1l6rik7mm",
+"year": "2022",
+"skill": "Breaking stress, breaking force and safe load"
+},
+"Q042": {
+"id": "jee-hostserver001-1l6riu824",
+"year": "2022",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q043": {
+"id": "jee-hostserver001-1ldnwwl5p",
+"year": "2023",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q044": {
+"id": "jee-hostserver001-1ldohiq7x",
+"year": "2023",
+"skill": "Bulk modulus: volume change under hydraulic pressure"
+},
+"Q045": {
+"id": "jee-hostserver001-1ldpn28e5",
+"year": "2023",
+"skill": "Thermal stress: rod or wire prevented from expanding"
+},
+"Q046": {
+"id": "jee-hostserver001-1ldr0y4nb",
+"year": "2023",
+"skill": "Relations between Y, G, K and Poisson's ratio"
+},
+"Q047": {
+"id": "jee-hostserver001-1ldwrer3c",
+"year": "2023",
+"skill": "Elastic and plastic behaviour of materials: hysteresis and factors affecting elasticity"
+},
+"Q048": {
+"id": "jee-hostserver001-1ldyd0l6c",
+"year": "2023",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q049": {
+"id": "jee-hostserver001-1lgq2fq2p",
+"year": "2023",
+"skill": "Bulk modulus: volume change under hydraulic pressure"
+},
+"Q050": {
+"id": "jee-hostserver001-1lgq3rfvr",
+"year": "2023",
+"skill": "Elastic potential energy of a stretched wire and energy per unit volume"
+},
+"Q051": {
+"id": "jee-hostserver001-1lguyq0b4",
+"year": "2023",
+"skill": "Force-extension and load-strain graphs of wires"
+},
+"Q052": {
+"id": "jee-hostserver001-1lh028g0a",
+"year": "2023",
+"skill": "Elastic potential energy of a stretched wire and energy per unit volume"
+},
+"Q053": {
+"id": "jee-hostserver001-1lh25wfvf",
+"year": "2023",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q054": {
+"id": "jee-hostserver001-1lh31om75",
+"year": "2023",
+"skill": "Stress and strain: types, units and stress on an inclined section"
+},
+"Q055": {
+"id": "jee-hostserver001-lgnx23k6",
+"year": "2023",
+"skill": "Comparing wires: how extension depends on length, radius and material"
+},
+"Q056": {
+"id": "pyq-jm-2023-04-10-s2-q35",
+"year": "2023",
+"skill": "Comparing wires: how extension depends on length, radius and material"
+},
+"Q057": {
+"id": "jee-hostserver001-jaoe38c1lsc4okne",
+"year": "2024",
+"skill": "Compressibility of liquids: depth of ocean, density change and piston problems"
+},
+"Q058": {
+"id": "jee-hostserver001-jaoe38c1lscp7t6k",
+"year": "2024",
+"skill": "Elastic and plastic behaviour of materials: hysteresis and factors affecting elasticity"
+},
+"Q059": {
+"id": "jee-hostserver001-jaoe38c1lse6sd4s",
+"year": "2024",
+"skill": "Compressibility of liquids: depth of ocean, density change and piston problems"
+},
+"Q060": {
+"id": "jee-hostserver001-jaoe38c1lsflradt",
+"year": "2024",
+"skill": "Comparing wires: how extension depends on length, radius and material"
+},
+"Q061": {
+"id": "jee-hostserver001-jaoe38c1lsfmbbbf",
+"year": "2024",
+"skill": "Comparing wires: how extension depends on length, radius and material"
+},
+"Q062": {
+"id": "jee-hostserver001-lsanfj48",
+"year": "2024",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q063": {
+"id": "jee-hostserver001-lsblcutl",
+"year": "2024",
+"skill": "Elastic and plastic behaviour of materials: hysteresis and factors affecting elasticity"
+},
+"Q064": {
+"id": "jee-hostserver001-luz2u49f",
+"year": "2024",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q065": {
+"id": "jee-hostserver001-lv0vy0ap",
+"year": "2024",
+"skill": "Force-extension and load-strain graphs of wires"
+},
+"Q066": {
+"id": "jee-hostserver001-lv5gsk3x",
+"year": "2024",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q067": {
+"id": "jee-hostserver001-lv9s212a",
+"year": "2024",
+"skill": "Stress and strain: types, units and stress on an inclined section"
+},
+"Q068": {
+"id": "pyq-jm-2024-01-30-s1-phy-04",
+"year": "2024",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q069": {
+"id": "pyq-jm-2024-04-05-s1-phy-25",
+"year": "2024",
+"skill": "Breaking stress, breaking force and safe load"
+},
+"Q070": {
+"id": "pyq-jm-2024-04-06-s2-phy-27",
+"year": "2024",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q071": {
+"id": "jee-hostserver001-m9dnkcqw",
+"year": "2025",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q072": {
+"id": "jee-hostserver001-m9e5j3uq",
+"year": "2025",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q073": {
+"id": "jee-hostserver001-m9fnut8s",
+"year": "2025",
+"skill": "Shear modulus (modulus of rigidity): shear strain and tangential force"
+},
+"Q074": {
+"id": "jee-hostserver001-m9ghxn0z",
+"year": "2025",
+"skill": "Shear modulus (modulus of rigidity): shear strain and tangential force"
+},
+"Q075": {
+"id": "jee2025-jee_main_2025_02apr_s1_q50",
+"year": "2025",
+"skill": "Elastic potential energy of a stretched wire and energy per unit volume"
+},
+"Q076": {
+"id": "jee2025-jee_main_2025_2401_s2_q47",
+"year": "2025",
+"skill": "Bulk modulus: volume change under hydraulic pressure"
+},
+"Q077": {
+"id": "jee2025-jee_main_2025_2801_s2_q46",
+"year": "2025",
+"skill": "Bulk modulus: volume change under hydraulic pressure"
+},
+"Q078": {
+"id": "jee2025-jee_main_2025_2901_s1_q39",
+"year": "2025",
+"skill": "Compressibility of liquids: depth of ocean, density change and piston problems"
+},
+"Q079": {
+"id": "pyq-jm-2025-04-07-s1-phy-20",
+"year": "2025",
+"skill": "Comparing wires: how extension depends on length, radius and material"
+},
+"Q080": {
+"id": "pyq-jm-2025-04-08-s2-phy-23",
+"year": "2025",
+"skill": "Bulk modulus: volume change under hydraulic pressure"
+},
+"Q081": {
+"id": "pyq-jm-2026-01-23-s1-q27",
+"year": "2026",
+"skill": "Hooke's law and reading the stress-strain curve"
+},
+"Q082": {
+"id": "pyq-jm-2026-01-28-s1-q35",
+"year": "2026",
+"skill": "Comparing wires: how extension depends on length, radius and material"
+},
+"Q083": {
+"id": "pyq-jm-2026-04-02-s1-q49",
+"year": "2026",
+"skill": "Rod or wire stretching under its own weight or acceleration"
+},
+"Q084": {
+"id": "pyq-jm-2026-04-04-s1-q34",
+"year": "2026",
+"skill": "Wires and rods joined in series or in parallel"
+},
+"Q085": {
+"id": "pyq-jm-2026-04-04-s2-q31",
+"year": "2026",
+"skill": "Wires and rods joined in series or in parallel"
+},
+"Q086": {
+"id": "pyq-jm-2026-04-05-s1-q31",
+"year": "2026",
+"skill": "Young's modulus: extension of a wire under a load"
+},
+"Q087": {
+"id": "pyq-jm-2026-04-05-s1-q43",
+"year": "2026",
+"skill": "Breaking stress, breaking force and safe load"
+},
+"Q088": {
+"id": "pyq-jm-2026-04-05-s1-q46",
+"year": "2026",
+"skill": "Shear modulus (modulus of rigidity): shear strain and tangential force"
+},
+"Q089": {
+"id": "pyq-jm-2026-04-05-s2-q46",
+"year": "2026",
+"skill": "Elastic potential energy of a stretched wire and energy per unit volume"
+},
+"Q090": {
+"id": "pyq-jm-2026-04-06-s1-q30",
+"year": "2026",
+"skill": "Breaking stress, breaking force and safe load"
+},
+"Q091": {
+"id": "pyq-jm-2026-04-06-s1-q34",
+"year": "2026",
+"skill": "Wires and rods joined in series or in parallel"
+},
+"Q092": {
+"id": "pyq-jm-2026-04-06-s2-phy-33",
+"year": "2026",
+"skill": "Force-extension and load-strain graphs of wires"
+}
+}

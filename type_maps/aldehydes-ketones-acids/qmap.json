@@ -1,0 +1,752 @@
+{
+"Q001": {
+"id": "jee-hostserver001-0Bv6DPFm7zDrQND5",
+"year": "2004",
+"skill": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner"
+},
+"Q002": {
+"id": "jee-hostserver001-bHZL8mhIXIXBAi14",
+"year": "2004",
+"skill": "Esterification and hydrolysis of esters"
+},
+"Q003": {
+"id": "jee-hostserver001-soNl2agtv6JUeFDS",
+"year": "2004",
+"skill": "Cannizzaro reaction of aldehydes without alpha-hydrogen"
+},
+"Q004": {
+"id": "jee-hostserver001-lzFvSWBY3RV0kYkv",
+"year": "2005",
+"skill": "Reaction with ammonia derivatives: oximes, hydrazones, semicarbazones and imines"
+},
+"Q005": {
+"id": "jee-hostserver001-nC22YhKf7hcC3dB2",
+"year": "2006",
+"skill": "Acidic strength of carboxylic acids"
+},
+"Q006": {
+"id": "pyq-aieee-2006-04-30-chem-p588c1n025",
+"year": "2006",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q007": {
+"id": "pyq-aieee-2007-04-29-chem-p606c1n037",
+"year": "2007",
+"skill": "Grignard reagent with aldehydes, ketones, esters and nitriles"
+},
+"Q008": {
+"id": "pyq-aieee-2007-04-29-chem-p652c0n049",
+"year": "2007",
+"skill": "Reduction, decarboxylation and halogenation of carboxylic acids"
+},
+"Q009": {
+"id": "jee-hostserver001-06w76bwLAiXnjlNr",
+"year": "2009",
+"skill": "Esterification and hydrolysis of esters"
+},
+"Q010": {
+"id": "jee-hostserver001-CgZucUmryHXBzTLC",
+"year": "2011",
+"skill": "Acid chlorides, anhydrides and amides: preparation and interconversion"
+},
+"Q011": {
+"id": "pyq-aieee-2011-05-01-chem-p641c1n034",
+"year": "2011",
+"skill": "Cannizzaro reaction of aldehydes without alpha-hydrogen"
+},
+"Q012": {
+"id": "pyq-aieee-2012-04-29-chem-p641c1n028",
+"year": "2012",
+"skill": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner"
+},
+"Q013": {
+"id": "jee-hostserver001-KSljIbOdOsUXiiao",
+"year": "2014",
+"skill": "Reduction, decarboxylation and halogenation of carboxylic acids"
+},
+"Q014": {
+"id": "jee-hostserver001-IvmZis08k2VEIDknzsqs4",
+"year": "2016",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q015": {
+"id": "jee-hostserver001-BHnOPHD2ez8uWd68rz6hy",
+"year": "2019",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q016": {
+"id": "jee-hostserver001-Y4rUeNIEPtXtMeYCjysPe",
+"year": "2019",
+"skill": "Addition of HCN, sodium bisulphite and alcohols: cyanohydrins, bisulphite adducts and acetals"
+},
+"Q017": {
+"id": "pyq-jm-2019-01-09-s1-che-13",
+"year": "2019",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q018": {
+"id": "pyq-jm-2019-01-10-s2-che-04",
+"year": "2019",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q019": {
+"id": "pyq-jm-2019-01-10-s2-che-17",
+"year": "2019",
+"skill": "Esterification and hydrolysis of esters"
+},
+"Q020": {
+"id": "pyq-jm-2019-01-10-s2-che-28",
+"year": "2019",
+"skill": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner"
+},
+"Q021": {
+"id": "pyq-jm-2019-01-11-s1-che-12",
+"year": "2019",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q022": {
+"id": "pyq-jm-2019-01-12-s1-che-03",
+"year": "2019",
+"skill": "Grignard reagent with aldehydes, ketones, esters and nitriles"
+},
+"Q023": {
+"id": "pyq-jm-2019-01-12-s1-che-24",
+"year": "2019",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q024": {
+"id": "pyq-jm-2019-01-12-s2-che-08",
+"year": "2019",
+"skill": "Grignard reagent with aldehydes, ketones, esters and nitriles"
+},
+"Q025": {
+"id": "pyq-jm-2019-01-12-s2-che-29",
+"year": "2019",
+"skill": "Relative reactivity of acid derivatives: nucleophilic acyl substitution"
+},
+"Q026": {
+"id": "jee-hostserver001-9zA5MqQEK36Q5vtUAfjgy2xukg3ed3ul",
+"year": "2020",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q027": {
+"id": "jee-hostserver001-Hrx14vBCggOUNvEhOc7k9k2k5h32w8z",
+"year": "2020",
+"skill": "Reduction, decarboxylation and halogenation of carboxylic acids"
+},
+"Q028": {
+"id": "jee-hostserver001-J5jOWF2pEgg7ZkxWJNjgy2xukf3lmbbq",
+"year": "2020",
+"skill": "Nucleophilic addition: mechanism and reactivity order of aldehydes and ketones"
+},
+"Q029": {
+"id": "jee-hostserver001-jlJFlPXAVOC4t0DeBojgy2xukevm16qw",
+"year": "2020",
+"skill": "Nucleophilic addition: mechanism and reactivity order of aldehydes and ketones"
+},
+"Q030": {
+"id": "pyq-jm-2020-09-04-s1-q43",
+"year": "2020",
+"skill": "Electrophilic substitution in benzaldehyde, acetophenone and benzoic acid"
+},
+"Q031": {
+"id": "pyq-jm-2020-09-04-s1-q50",
+"year": "2020",
+"skill": "Grignard reagent with aldehydes, ketones, esters and nitriles"
+},
+"Q032": {
+"id": "pyq-jm-2020-09-05-s1-che-04",
+"year": "2020",
+"skill": "Esterification and hydrolysis of esters"
+},
+"Q033": {
+"id": "pyq-jm-2020-09-05-s2-che-12",
+"year": "2020",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q034": {
+"id": "jee-hostserver001-07HBNTV4FkzqfYabzM1kmj7v421",
+"year": "2021",
+"skill": "Structure, isomerism and naming of aldehydes, ketones and carboxylic acids"
+},
+"Q035": {
+"id": "jee-hostserver001-1krq6aop8",
+"year": "2021",
+"skill": "Oxidation of aldehydes and ketones; Tollens', Fehling's and Benedict's tests"
+},
+"Q036": {
+"id": "jee-hostserver001-1krrje03i",
+"year": "2021",
+"skill": "Relative reactivity of acid derivatives: nucleophilic acyl substitution"
+},
+"Q037": {
+"id": "jee-hostserver001-1ktfrnvnw",
+"year": "2021",
+"skill": "Grignard reagent with aldehydes, ketones, esters and nitriles"
+},
+"Q038": {
+"id": "jee-hostserver001-1ktjviluh",
+"year": "2021",
+"skill": "Cannizzaro reaction of aldehydes without alpha-hydrogen"
+},
+"Q039": {
+"id": "jee-hostserver001-3bSRRUX23xRXcF3yAy1kmkjqk7u",
+"year": "2021",
+"skill": "Structure, isomerism and naming of aldehydes, ketones and carboxylic acids"
+},
+"Q040": {
+"id": "jee-hostserver001-AnSbr7rr2nJNKomoGi1kmm1mrxa",
+"year": "2021",
+"skill": "Oxidation of aldehydes and ketones; Tollens', Fehling's and Benedict's tests"
+},
+"Q041": {
+"id": "jee-hostserver001-Cav9RjZYrYvXTKqtM51klus87ww",
+"year": "2021",
+"skill": "Reaction with ammonia derivatives: oximes, hydrazones, semicarbazones and imines"
+},
+"Q042": {
+"id": "jee-hostserver001-Kb8TTVzKg6NPNtP2kA1kltcfnrc",
+"year": "2021",
+"skill": "Structure, isomerism and naming of aldehydes, ketones and carboxylic acids"
+},
+"Q043": {
+"id": "jee-hostserver001-Xq7Ozf7xq7zBduVTGI1kls8yopi",
+"year": "2021",
+"skill": "Acidic strength of carboxylic acids"
+},
+"Q044": {
+"id": "jee-hostserver001-fAKoq2g2nwk89EPqhM1klsb4m09",
+"year": "2021",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q045": {
+"id": "pyq-jm-2021-02-24-s1-q47",
+"year": "2021",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q046": {
+"id": "pyq-jm-2021-02-24-s2-q44",
+"year": "2021",
+"skill": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydration"
+},
+"Q047": {
+"id": "pyq-jm-2021-02-24-s2-q46",
+"year": "2021",
+"skill": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner"
+},
+"Q048": {
+"id": "pyq-jm-2021-02-25-s1-che-15",
+"year": "2021",
+"skill": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydration"
+},
+"Q049": {
+"id": "pyq-jm-2021-02-25-s2-q43",
+"year": "2021",
+"skill": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydration"
+},
+"Q050": {
+"id": "pyq-jm-2021-02-26-s1-che-A01",
+"year": "2021",
+"skill": "Oxidation of aldehydes and ketones; Tollens', Fehling's and Benedict's tests"
+},
+"Q051": {
+"id": "pyq-jm-2021-02-26-s2-che-12",
+"year": "2021",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q052": {
+"id": "pyq-jm-2021-02-26-s2-che-19",
+"year": "2021",
+"skill": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner"
+},
+"Q053": {
+"id": "pyq-jm-2021-02-26-s2-che-A02",
+"year": "2021",
+"skill": "Cannizzaro reaction of aldehydes without alpha-hydrogen"
+},
+"Q054": {
+"id": "pyq-jm-2021-03-16-s1-q45",
+"year": "2021",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q055": {
+"id": "pyq-jm-2021-03-16-s2-q43",
+"year": "2021",
+"skill": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydration"
+},
+"Q056": {
+"id": "pyq-jm-2021-03-16-s2-q45",
+"year": "2021",
+"skill": "Preparation of carboxylic acids"
+},
+"Q057": {
+"id": "pyq-jm-2021-03-16-s2-q46",
+"year": "2021",
+"skill": "Grignard reagent with aldehydes, ketones, esters and nitriles"
+},
+"Q058": {
+"id": "pyq-jm-2021-03-17-s1-q47",
+"year": "2021",
+"skill": "Addition of HCN, sodium bisulphite and alcohols: cyanohydrins, bisulphite adducts and acetals"
+},
+"Q059": {
+"id": "pyq-jm-2021-07-20-s2-che-04",
+"year": "2021",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q060": {
+"id": "pyq-jm-2021-07-22-s2-q45",
+"year": "2021",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q061": {
+"id": "pyq-jm-2021-07-25-s2-q45",
+"year": "2021",
+"skill": "Addition of HCN, sodium bisulphite and alcohols: cyanohydrins, bisulphite adducts and acetals"
+},
+"Q062": {
+"id": "pyq-jm-2021-07-27-s2-che-A04",
+"year": "2021",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q063": {
+"id": "pyq-jm-2021-08-26-s1-q45",
+"year": "2021",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q064": {
+"id": "pyq-jm-2021-08-26-s1-q47",
+"year": "2021",
+"skill": "Esterification and hydrolysis of esters"
+},
+"Q065": {
+"id": "pyq-jm-2021-08-26-s2-q44",
+"year": "2021",
+"skill": "Electrophilic substitution in benzaldehyde, acetophenone and benzoic acid"
+},
+"Q066": {
+"id": "pyq-jm-2021-08-26-s2-q45",
+"year": "2021",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q067": {
+"id": "pyq-jm-2021-08-26-s2-q46",
+"year": "2021",
+"skill": "Addition of HCN, sodium bisulphite and alcohols: cyanohydrins, bisulphite adducts and acetals"
+},
+"Q068": {
+"id": "pyq-jm-2021-08-27-s1-q42",
+"year": "2021",
+"skill": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydration"
+},
+"Q069": {
+"id": "pyq-jm-2021-08-27-s1-q44",
+"year": "2021",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q070": {
+"id": "pyq-jm-2021-08-31-s1-q47",
+"year": "2021",
+"skill": "Addition of HCN, sodium bisulphite and alcohols: cyanohydrins, bisulphite adducts and acetals"
+},
+"Q071": {
+"id": "pyq-jm-2021-09-01-s2-q44",
+"year": "2021",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q072": {
+"id": "pyq-jm-2021-09-01-s2-q46",
+"year": "2021",
+"skill": "Addition of HCN, sodium bisulphite and alcohols: cyanohydrins, bisulphite adducts and acetals"
+},
+"Q073": {
+"id": "jee-hostserver001-1l58jpzbj",
+"year": "2022",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q074": {
+"id": "jee-hostserver001-1l5c6sbau",
+"year": "2022",
+"skill": "Boiling point, melting point and solubility of carbonyl compounds and acids"
+},
+"Q075": {
+"id": "jee-hostserver001-1l5w73iym",
+"year": "2022",
+"skill": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydration"
+},
+"Q076": {
+"id": "pyq-jm-2022-06-25-s1-che-16",
+"year": "2022",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q077": {
+"id": "pyq-jm-2022-06-25-s2-che-16",
+"year": "2022",
+"skill": "Grignard reagent with aldehydes, ketones, esters and nitriles"
+},
+"Q078": {
+"id": "pyq-jm-2022-06-25-s2-che-17",
+"year": "2022",
+"skill": "Grignard reagent with aldehydes, ketones, esters and nitriles"
+},
+"Q079": {
+"id": "pyq-jm-2022-06-25-s2-che-19",
+"year": "2022",
+"skill": "Reaction with ammonia derivatives: oximes, hydrazones, semicarbazones and imines"
+},
+"Q080": {
+"id": "pyq-jm-2022-06-26-s2-che-15",
+"year": "2022",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q081": {
+"id": "pyq-jm-2022-06-28-s2-che-16",
+"year": "2022",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q082": {
+"id": "pyq-jm-2022-06-29-s1-che-30",
+"year": "2022",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q083": {
+"id": "pyq-jm-2022-06-29-s2-che-29",
+"year": "2022",
+"skill": "Grignard reagent with aldehydes, ketones, esters and nitriles"
+},
+"Q084": {
+"id": "pyq-jm-2022-07-25-s1-che-15",
+"year": "2022",
+"skill": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydration"
+},
+"Q085": {
+"id": "pyq-jm-2022-07-25-s2-che-14",
+"year": "2022",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q086": {
+"id": "pyq-jm-2022-07-25-s2-che-16",
+"year": "2022",
+"skill": "Grignard reagent with aldehydes, ketones, esters and nitriles"
+},
+"Q087": {
+"id": "pyq-jm-2022-07-26-s1-che-14",
+"year": "2022",
+"skill": "Oxidation of aldehydes and ketones; Tollens', Fehling's and Benedict's tests"
+},
+"Q088": {
+"id": "pyq-jm-2022-07-26-s1-che-15",
+"year": "2022",
+"skill": "Grignard reagent with aldehydes, ketones, esters and nitriles"
+},
+"Q089": {
+"id": "pyq-jm-2022-07-28-s2-che-19",
+"year": "2022",
+"skill": "Addition of HCN, sodium bisulphite and alcohols: cyanohydrins, bisulphite adducts and acetals"
+},
+"Q090": {
+"id": "jee-hostserver001-1lgsybj0x",
+"year": "2023",
+"skill": "Reduction, decarboxylation and halogenation of carboxylic acids"
+},
+"Q091": {
+"id": "jee-hostserver001-1lh334lwn",
+"year": "2023",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q092": {
+"id": "pyq-jm-2023-04-06-s2-q77",
+"year": "2023",
+"skill": "Grignard reagent with aldehydes, ketones, esters and nitriles"
+},
+"Q093": {
+"id": "pyq-jm-2023-04-10-s2-q77",
+"year": "2023",
+"skill": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner"
+},
+"Q094": {
+"id": "pyq-jm-2023-04-11-s2-q77",
+"year": "2023",
+"skill": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner"
+},
+"Q095": {
+"id": "pyq-jm-2023-04-12-s1-q77",
+"year": "2023",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q096": {
+"id": "pyq-jm-2023-04-13-s1-q77",
+"year": "2023",
+"skill": "Relative reactivity of acid derivatives: nucleophilic acyl substitution"
+},
+"Q097": {
+"id": "jee-hostserver001-jaoe38c1lscrzydm",
+"year": "2024",
+"skill": "Structure, isomerism and naming of aldehydes, ketones and carboxylic acids"
+},
+"Q098": {
+"id": "jee-hostserver001-luxwdeto",
+"year": "2024",
+"skill": "Oxidation of aldehydes and ketones; Tollens', Fehling's and Benedict's tests"
+},
+"Q099": {
+"id": "jee-hostserver001-lv0vy3rc",
+"year": "2024",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q100": {
+"id": "jee-hostserver001-lv2ers6s",
+"year": "2024",
+"skill": "Structure, isomerism and naming of aldehydes, ketones and carboxylic acids"
+},
+"Q101": {
+"id": "jee-hostserver001-lv40vbat",
+"year": "2024",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q102": {
+"id": "jee-hostserver001-lv9s2sii",
+"year": "2024",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q103": {
+"id": "pyq-jm-2024-01-30-s1-che-13",
+"year": "2024",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q104": {
+"id": "pyq-jm-2024-01-30-s1-che-27",
+"year": "2024",
+"skill": "Reaction with ammonia derivatives: oximes, hydrazones, semicarbazones and imines"
+},
+"Q105": {
+"id": "pyq-jm-2024-01-30-s2-che-04",
+"year": "2024",
+"skill": "Cannizzaro reaction of aldehydes without alpha-hydrogen"
+},
+"Q106": {
+"id": "pyq-jm-2024-01-31-s2-che-13",
+"year": "2024",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q107": {
+"id": "pyq-jm-2024-04-04-s1-che-16",
+"year": "2024",
+"skill": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner"
+},
+"Q108": {
+"id": "pyq-jm-2024-04-04-s1-che-22",
+"year": "2024",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q109": {
+"id": "pyq-jm-2024-04-04-s2-che-05",
+"year": "2024",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q110": {
+"id": "pyq-jm-2024-04-05-s1-che-09",
+"year": "2024",
+"skill": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner"
+},
+"Q111": {
+"id": "pyq-jm-2024-04-05-s2-che-12",
+"year": "2024",
+"skill": "Reduction, decarboxylation and halogenation of carboxylic acids"
+},
+"Q112": {
+"id": "pyq-jm-2024-04-08-s1-che-04",
+"year": "2024",
+"skill": "Acid chlorides, anhydrides and amides: preparation and interconversion"
+},
+"Q113": {
+"id": "pyq-jm-2024-04-08-s1-che-20",
+"year": "2024",
+"skill": "Reduction, decarboxylation and halogenation of carboxylic acids"
+},
+"Q114": {
+"id": "pyq-jm-2024-04-09-s2-che-11",
+"year": "2024",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q115": {
+"id": "pyq-jm-2024-04-09-s2-che-13",
+"year": "2024",
+"skill": "Grignard reagent with aldehydes, ketones, esters and nitriles"
+},
+"Q116": {
+"id": "jee-hostserver001-m6ulvdqn",
+"year": "2025",
+"skill": "Nucleophilic addition: mechanism and reactivity order of aldehydes and ketones"
+},
+"Q117": {
+"id": "jee-hostserver001-m9dunpy5",
+"year": "2025",
+"skill": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydration"
+},
+"Q118": {
+"id": "jee-hostserver001-m9fnus8e",
+"year": "2025",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q119": {
+"id": "jee2025-jee_main_2025_02apr_s1_q51",
+"year": "2025",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q120": {
+"id": "jee2025-jee_main_2025_02apr_s1_q68",
+"year": "2025",
+"skill": "Relative reactivity of acid derivatives: nucleophilic acyl substitution"
+},
+"Q121": {
+"id": "jee2025-jee_main_2025_2301_s2_q58",
+"year": "2025",
+"skill": "Nucleophilic addition: mechanism and reactivity order of aldehydes and ketones"
+},
+"Q122": {
+"id": "jee2025-jee_main_2025_2401_s2_q54",
+"year": "2025",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q123": {
+"id": "jee2025-jee_main_2025_2801_s1_q54",
+"year": "2025",
+"skill": "Acidic strength of carboxylic acids"
+},
+"Q124": {
+"id": "jee2025-jee_main_2025_2801_s1_q67",
+"year": "2025",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q125": {
+"id": "jee2025-jee_main_2025_2801_s2_q68",
+"year": "2025",
+"skill": "Preparation of carboxylic acids"
+},
+"Q126": {
+"id": "pyq-jm-2025-01-22-s2-che-14",
+"year": "2025",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q127": {
+"id": "pyq-jm-2025-01-23-s1-che-20",
+"year": "2025",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q128": {
+"id": "pyq-jm-2025-01-29-s1-che-16",
+"year": "2025",
+"skill": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner"
+},
+"Q129": {
+"id": "pyq-jm-2025-04-03-s2-che-19",
+"year": "2025",
+"skill": "Cannizzaro reaction of aldehydes without alpha-hydrogen"
+},
+"Q130": {
+"id": "pyq-jm-2025-04-04-s1-che-12",
+"year": "2025",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q131": {
+"id": "pyq-jm-2026-01-21-s1-q65",
+"year": "2026",
+"skill": "Aldehydes and ketones from alcohols, alkenes and alkynes: oxidation, ozonolysis and hydration"
+},
+"Q132": {
+"id": "pyq-jm-2026-01-21-s1-q69",
+"year": "2026",
+"skill": "Addition of HCN, sodium bisulphite and alcohols: cyanohydrins, bisulphite adducts and acetals"
+},
+"Q133": {
+"id": "pyq-jm-2026-01-21-s2-q57",
+"year": "2026",
+"skill": "Aldehydes and ketones from acid derivatives and arenes: Rosenmund, Stephen, Etard, Gattermann-Koch, Friedel-Crafts"
+},
+"Q134": {
+"id": "pyq-jm-2026-01-22-s1-q52",
+"year": "2026",
+"skill": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner"
+},
+"Q135": {
+"id": "pyq-jm-2026-01-22-s2-q56",
+"year": "2026",
+"skill": "Cannizzaro reaction of aldehydes without alpha-hydrogen"
+},
+"Q136": {
+"id": "pyq-jm-2026-01-23-s1-q70",
+"year": "2026",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q137": {
+"id": "pyq-jm-2026-01-23-s2-q66",
+"year": "2026",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q138": {
+"id": "pyq-jm-2026-01-23-s2-q68",
+"year": "2026",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q139": {
+"id": "pyq-jm-2026-01-23-s2-q72",
+"year": "2026",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q140": {
+"id": "pyq-jm-2026-01-24-s1-q66",
+"year": "2026",
+"skill": "Oxidation of aldehydes and ketones; Tollens', Fehling's and Benedict's tests"
+},
+"Q141": {
+"id": "pyq-jm-2026-01-24-s2-q63",
+"year": "2026",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+},
+"Q142": {
+"id": "pyq-jm-2026-01-24-s2-q75",
+"year": "2026",
+"skill": "Preparation of carboxylic acids"
+},
+"Q143": {
+"id": "pyq-jm-2026-01-28-s1-q54",
+"year": "2026",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q144": {
+"id": "pyq-jm-2026-01-28-s2-q56",
+"year": "2026",
+"skill": "Acidic strength of carboxylic acids"
+},
+"Q145": {
+"id": "pyq-jm-2026-04-02-s2-q66",
+"year": "2026",
+"skill": "Cannizzaro reaction of aldehydes without alpha-hydrogen"
+},
+"Q146": {
+"id": "pyq-jm-2026-04-05-s2-q65",
+"year": "2026",
+"skill": "Reduction, decarboxylation and halogenation of carboxylic acids"
+},
+"Q147": {
+"id": "pyq-jm-2026-04-05-s2-q66",
+"year": "2026",
+"skill": "Reaction with ammonia derivatives: oximes, hydrazones, semicarbazones and imines"
+},
+"Q148": {
+"id": "pyq-jm-2026-04-06-s2-che-65",
+"year": "2026",
+"skill": "Haloform and iodoform reactions of methyl ketones and related compounds"
+},
+"Q149": {
+"id": "pyq-jm-2026-04-08-s2-che-67",
+"year": "2026",
+"skill": "Reduction of aldehydes and ketones: NaBH4, LiAlH4, Clemmensen and Wolff-Kishner"
+},
+"Q150": {
+"id": "pyq-jm-2026-04-08-s2-che-72",
+"year": "2026",
+"skill": "Aldol and crossed aldol condensation of aldehydes and ketones"
+}
+}

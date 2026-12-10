@@ -1,0 +1,3751 @@
+{
+ "chapter": "System of Particles and Rotational Motion",
+ "subject": "Physics",
+ "slug": "rotational-motion",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "11 coarse types split (41 -> 56 types, +4 added = 60). Overlap: RM06a-RM14 (impulse, momentum, collisions; 70 Qs) belong to Laws of Motion / Work-Energy-Power in the NTA syllabus; later maps must not repeat them. Combos left where they were: Q162, Q197 (RM08), Q062 (RM10) are really RM09b. Q027 (linkage kinematics) stays unplaced. Cross-chapter: Q041 dipole SHM, Q104 ring pendulum, Q026 Bohr. Unsure: integration types RM05, RM26 (syllabus says values only, yet asked 2019-2025); RM39 split is soft; Q243 key; RM45 never seen in Main. Least important (drop first): RM27, RM26, RM13, RM33, RM36b, RM45, RM42, RM31c, RM16c, RM06b, RM04, RM40, RM37a, RM44.",
+ "held_out_fit": "30/31 = 96.8% (strict count with the 5 borderline ones unplaced: 25/31 = 80.6%)",
+ "n_types": 60,
+ "n_questions_placed": 309,
+ "warnings": [],
+ "types": [
+  {
+   "id": "RM01a",
+   "name": "COM position of discrete particles",
+   "deciding_idea": "x_cm = sum(m x)/sum(m), separately for each coordinate, from a chosen origin.",
+   "trap": "Simple average instead of mass-weighted; wrong origin or sign; giving a coordinate instead of the distance asked.",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2022": 2,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.181,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-STSXzsJAOJzP7YaPPt3rsa0w2w9jx7p3q1v",
+    "jee-hostserver001-zTlAV3WQ2y9aq5LyEf7k9k2k5dp58vh",
+    "jee-hostserver001-1l6f5hcxe",
+    "jee-hostserver001-1l6p4a8py",
+    "jee-hostserver001-lsblm9u6",
+    "pyq-jm-2026-04-06-s1-q33"
+   ],
+   "topic": "Centre of Mass",
+   "subtopic": "Centre of mass of a system of particles",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 5,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "bhokal_topic": "Centre of Mass",
+   "bhokal_subtopic": "Centre of mass of a system of particles",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "masses at the corners of a triangle or on a line with coordinates"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "three or four point masses on a figure, find the COM distance from a given point",
+    "position vectors of two bodies, magnitude of the COM vector"
+   ],
+   "anchor": "pyq-jm-2026-04-06-s1-q33",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2026-04-06-s1-q33-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-zTlAV3WQ2y9aq5LyEf7k9k2k5dp58vh",
+    "medium": "pyq-jm-2026-04-06-s1-q33"
+   }
+  },
+  {
+   "id": "RM01b",
+   "name": "Motion of the COM: v_cm, a_cm and the COM staying put under internal forces",
+   "deciding_idea": "v_cm = sum(m v)/M and a_cm = F_ext/M = sum(m a)/M (vectors); with no external force the COM does not move, so sum(m dx) = 0 (shifted blocks, exploding projectile's COM keeps the parabola).",
+   "trap": "Adding speeds without direction (opposite velocities); moving both bodies by the same distance; in an Atwood machine forgetting that the two accelerations are opposite.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2002": 1,
+    "2022": 1,
+    "2024": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.554,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-pgWvSIEXyKTkCNra",
+    "jee-hostserver001-1l57pqga0",
+    "jee-hostserver001-lv2eryu7",
+    "pyq-jm-2026-04-02-s2-q28",
+    "pyq-jm-2026-04-06-s2-phy-32"
+   ],
+   "topic": "Centre of Mass",
+   "subtopic": "Motion of the centre of mass under external forces",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "bhokal_topic": "Centre of Mass",
+   "bhokal_subtopic": "Motion of the centre of mass under external forces",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "two blocks on a string over a pulley, or particles on a line"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "blocks tied over a pulley: a_cm from net external force",
+    "internal motion with no external force: COM stays put, find the shift",
+    "two particles with given velocities or accelerations, v_cm"
+   ],
+   "anchor": "pyq-jm-2026-04-06-s2-phy-32",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2026-04-06-s2-phy-32.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv2eryu7",
+    "medium": "pyq-jm-2026-04-06-s2-phy-32"
+   }
+  },
+  {
+   "id": "RM02",
+   "name": "COM of a composite lamina (pieces added)",
+   "deciding_idea": "Split into simple pieces (mass proportional to area), take the mass-weighted centres; a force line that gives pure translation, or the support of a hanging body, passes through the COM.",
+   "trap": "Using lengths instead of areas as masses; forgetting that a hanging body's COM lies directly below the support.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2005": 1,
+    "2019": 1,
+    "2020": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.121,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-HTjKEbH5uWpwYOVP",
+    "pyq-jm-2019-01-09-s1-phy-16",
+    "jee-hostserver001-oyneWIET0DZ1OgQbK57k9k2k5gw6mci",
+    "pyq-jm-2024-04-08-s1-phy-21"
+   ],
+   "topic": "Centre of Mass",
+   "subtopic": "Centre of mass of composite bodies and bodies with a cavity",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Centre of Mass",
+   "bhokal_subtopic": "Centre of mass of composite bodies and bodies with a cavity",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "plate or rod frame divided into labelled rectangles with dimensions"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "L-shaped or T-shaped plate built from rectangles: find x, y of COM",
+    "plate suspended by a string: angle from COM position; hard form: ratio of coordinates of a composite plate"
+   ],
+   "anchor": "pyq-jm-2024-04-08-s1-phy-21",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2024-04-08-s1-phy-21-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-08-s1-phy-21",
+    "hard": "pyq-jm-2019-01-09-s1-phy-16"
+   }
+  },
+  {
+   "id": "RM03",
+   "name": "COM of a body with a cavity or cut-out (negative mass)",
+   "deciding_idea": "Treat the removed part as a negative mass: x_cm = (M x_full - m x_hole)/(M - m); the COM shifts away from the hole.",
+   "trap": "Adding the hole's mass instead of subtracting; using the full mass for the remaining part; wrong direction of shift.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2007": 1,
+    "2019": 1,
+    "2020": 2,
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.076,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Ze1uZpWlVA7Tw6eN",
+    "jee-hostserver001-13Mw2X2WaU5MnrKO4acsn",
+    "jee-hostserver001-IQCSaFT4VQpb0jBksd7k9k2k5hgj558",
+    "pyq-jm-2020-09-02-s2-q22",
+    "pyq-jm-2021-02-24-s2-q03",
+    "jee-hostserver001-m6srmy4o"
+   ],
+   "topic": "Centre of Mass",
+   "subtopic": "Centre of mass of composite bodies and bodies with a cavity",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 1
+   },
+   "pic_share": 80,
+   "bhokal_topic": "Centre of Mass",
+   "bhokal_subtopic": "Centre of mass of composite bodies and bodies with a cavity",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 80,
+    "what": "disc or sphere with the hole marked and its radius and position"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "circular disc with a circular hole: COM shift",
+    "sphere with spherical cavity: COM or gravity shift",
+    "plate with a square or other cut-out; hard form: cavity touching the edge or two cut-outs"
+   ],
+   "anchor": "pyq-jm-2021-02-24-s2-q03",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2021-02-24-s2-q03-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-02-24-s2-q03",
+    "hard": "jee-hostserver001-IQCSaFT4VQpb0jBksd7k9k2k5hgj558"
+   }
+  },
+  {
+   "id": "RM04",
+   "name": "COM of standard uniform shapes (recall)",
+   "deciding_idea": "Recall the standard COM positions: semicircular wire 2R/pi, semicircular plate 4R/3pi, solid hemisphere 3R/8, solid cone h/4 from the base (3h/4 from the vertex).",
+   "trap": "Mixing wire (2R/pi), lamina (4R/3pi) and solid (3R/8) values; measuring from the wrong end of the cone.",
+   "level": "1-2",
+   "shape": "numerical",
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2015": 1,
+    "2020": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.676,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xgq9perk5vcVZ7Xu",
+    "jee-hostserver001-9Dk8wkdWL3DydwK85Ajgy2xukg0j85o7",
+    "jee-hostserver001-1krsxosyr"
+   ],
+   "topic": "Centre of Mass",
+   "subtopic": "Centre of mass of continuous bodies by integration",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Centre of Mass",
+   "bhokal_subtopic": "Centre of mass of continuous bodies by integration",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "COM of semicircular wire or ring",
+    "COM of solid or hollow hemisphere, cone",
+    "distance from the flat face or centre"
+   ],
+   "anchor": "jee-hostserver001-1krsxosyr",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krsxosyr"
+   }
+  },
+  {
+   "id": "RM05",
+   "name": "COM by integration for non-uniform density",
+   "deciding_idea": "x_cm = integral(x dm)/integral(dm) with dm = lambda(x) dx or sigma(x) dA; the density law fixes both numerator and total mass.",
+   "trap": "Weighting uniformly; forgetting to divide by the total mass integral; wrong limits.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.672,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-u9CwJJkzFTx8gwZ5IU7k9k2k5kv9tjp",
+    "jee-hostserver001-1l6ntkra9",
+    "pyq-jm-2025-01-28-s1-phy-19"
+   ],
+   "topic": "Centre of Mass",
+   "subtopic": "Centre of mass of continuous bodies by integration",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "bhokal_topic": "Centre of Mass",
+   "bhokal_subtopic": "Centre of mass of continuous bodies by integration",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "plate with sides a and b and the density variation direction"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "rod with linear density varying as x or x^2: integrate for COM",
+    "plate whose density varies along a side"
+   ],
+   "anchor": "jee-hostserver001-1l6ntkra9",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6ntkra9"
+   }
+  },
+  {
+   "id": "RM06a",
+   "name": "Impulse of a single impact = change of momentum (rebound, oblique hit, F-t area)",
+   "deciding_idea": "J = F_avg dt = dp as a vector (area under F-t; integrate if F depends on t): a rebound at the same speed gives 2mv, an oblique hit changes only the normal component, speeds before/after come from the heights.",
+   "trap": "mv instead of 2mv for a rebound; subtracting speeds instead of adding on reversal; using the full speed for an oblique hit.",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 9,
+   "n_2019_26": 8,
+   "years": {
+    "2006": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 4,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 3.339,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-amEaHEve22kHcp18",
+    "jee-hostserver001-bx5j2aS78IdEAxCatbPUM",
+    "pyq-jm-2021-07-25-s1-q16",
+    "jee-hostserver001-1l58idx58",
+    "jee-hostserver001-1l6f4foje",
+    "jee-hostserver001-1l6i0cv9h",
+    "jee-hostserver001-1l6m9py5f",
+    "jee-hostserver001-1ldpkmvgy",
+    "jee-hostserver001-1lsgx468k"
+   ],
+   "topic": "Linear Momentum and Impulse",
+   "subtopic": "Impulse and the impulse-momentum theorem",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 7,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 12,
+   "bhokal_topic": "Linear Momentum and Impulse",
+   "bhokal_subtopic": "Impulse and the impulse-momentum theorem",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 12,
+    "what": "force-time graph or ball striking a wall at an angle"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "ball dropped, rebounds: impulse = change of momentum",
+    "many balls hitting a wall: average force",
+    "oblique hit: only the normal component reverses",
+    "area under the F-t graph"
+   ],
+   "anchor": "jee-hostserver001-1lsgx468k",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldpkmvgy",
+    "medium": "jee-hostserver001-1lsgx468k"
+   }
+  },
+  {
+   "id": "RM06b",
+   "name": "Force of a steady stream: F = (number per second) x (change of momentum of each)",
+   "deciding_idea": "Bullets or molecules hitting or leaving at rate n per second give an average force F = n dp (pressure = F/area); mv each if fired or absorbed, 2mv each if reflected.",
+   "trap": "mv per molecule for an elastic reflection; forgetting to divide by area for pressure; grams left unconverted.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2004": 1,
+    "2019": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.729,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-gnHchs5vfh53bMk9",
+    "jee-hostserver001-VQNAfJ0JwW46dhyKi6RYv",
+    "jee-hostserver001-1lguxz2s9"
+   ],
+   "topic": "Linear Momentum and Impulse",
+   "subtopic": "Impulse and the impulse-momentum theorem",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Linear Momentum and Impulse",
+   "bhokal_subtopic": "Impulse and the impulse-momentum theorem",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "machine gun bullets per second: average force",
+    "gas molecules per second on a wall",
+    "jet of water on a plate"
+   ],
+   "anchor": "jee-hostserver001-1lguxz2s9",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lguxz2s9"
+   }
+  },
+  {
+   "id": "RM07",
+   "name": "Momentum-kinetic energy relation K = p^2/2m",
+   "deciding_idea": "K = p^2/2m: equal momentum gives K inversely proportional to m; equal K gives p proportional to sqrt(m); percentage changes of p and K are linked by squaring.",
+   "trap": "Treating K as proportional to p; adding percentages (+20% momentum is +44% energy).",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2021": 3,
+    "2022": 1,
+    "2023": 2,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 3.697,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-T09mnlLnVs7w7irjhv1klt3s3yq",
+    "jee-hostserver001-eQjN0E1T8XZN1OX0PR1klrouc8s",
+    "pyq-jm-2021-07-20-s2-phy-18",
+    "jee-hostserver001-1l6rhg0hg",
+    "jee-hostserver001-1lh02ipzk",
+    "pyq-jm-2023-04-13-s1-q34",
+    "pyq-jm-2024-01-27-s1-phy-39",
+    "pyq-jm-2024-04-08-s1-phy-01"
+   ],
+   "topic": "Linear Momentum and Impulse",
+   "subtopic": "Momentum and kinetic energy relations",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 8,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Linear Momentum and Impulse",
+   "bhokal_subtopic": "Momentum and kinetic energy relations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "equal kinetic energies: momentum ratio",
+    "equal momenta: KE ratio",
+    "changed KE by a percentage: momentum change"
+   ],
+   "anchor": "pyq-jm-2024-01-27-s1-phy-39",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2024-01-27-s1-phy-39.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-27-s1-phy-39"
+   }
+  },
+  {
+   "id": "RM08",
+   "name": "Conservation of momentum: recoil, explosion, separation (no sticking)",
+   "deciding_idea": "With no external force total momentum is conserved: parts of a body at rest get equal and opposite momenta; use speeds measured from the ground, not relative.",
+   "trap": "Using a relative speed as the ground speed (man pushes son); assuming equal kinetic energies.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 9,
+   "n_2019_26": 8,
+   "years": {
+    "2006": 1,
+    "2019": 1,
+    "2021": 3,
+    "2023": 2,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 3.508,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0vCAeFI4lhK6kSEF",
+    "jee-hostserver001-kIjnqKIosJlYQlKYU63rsa0w2w9jx3pnzgb",
+    "jee-hostserver001-1krsuvhom",
+    "pyq-jm-2021-08-27-s2-q23",
+    "pyq-jm-2021-08-31-s2-q08",
+    "jee-hostserver001-1ldr2fn46",
+    "jee-hostserver001-1lgq1a943",
+    "jee-hostserver001-jaoe38c1lse684ye",
+    "pyq-jm-2024-04-08-s1-phy-18"
+   ],
+   "topic": "Linear Momentum and Impulse",
+   "subtopic": "Conservation of linear momentum: explosions and recoil",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 3,
+    "medium": 4,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Linear Momentum and Impulse",
+   "bhokal_subtopic": "Conservation of linear momentum: explosions and recoil",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "gun and shell recoil velocity",
+    "stationary body breaking into two parts: speeds or KE ratio",
+    "man on boat or cart; hard form: recoil with the second mass in motion or KE gained in the explosion"
+   ],
+   "anchor": "pyq-jm-2024-04-08-s1-phy-18",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2024-04-08-s1-phy-18.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lse684ye",
+    "medium": "pyq-jm-2024-04-08-s1-phy-18",
+    "hard": "pyq-jm-2021-08-27-s2-q23"
+   }
+  },
+  {
+   "id": "RM09a",
+   "name": "Perfectly inelastic collision: common velocity and KE lost",
+   "deciding_idea": "Bodies stick: v = total momentum/total mass (signs for opposite motion); KE lost = 1/2 [m1 m2/(m1+m2)] (relative speed)^2, which may be asked as heat, temperature rise or excitation energy; chains of sticking collisions repeat the step.",
+   "trap": "Conserving KE; adding momenta of opposite bodies as scalars; taking the loss as a fraction of the wrong initial KE.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2016": 1,
+    "2019": 1,
+    "2020": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.391,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-a1h7IOVtcxppkBerBLJqC",
+    "pyq-jm-2019-01-09-s1-phy-08",
+    "jee-hostserver001-OzEomHPTUr4lVTB0hqjgy2xukf6igngo",
+    "jee-hostserver001-1l56aadtz",
+    "jee-hostserver001-1lgyff41o",
+    "jee-hostserver001-jaoe38c1lsc3p10j",
+    "pyq-jm-2026-01-23-s1-q33"
+   ],
+   "topic": "Collisions",
+   "subtopic": "Perfectly inelastic collisions and loss of kinetic energy",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 3,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "bhokal_topic": "Collisions",
+   "bhokal_subtopic": "Perfectly inelastic collisions and loss of kinetic energy",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "two bodies before and after the collision, or a trolley with mass dropped"
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "variety: two bodies stick: common velocity; KE lost in perfectly inelastic collision; fraction of KE lost; sand or mass dropped on a moving trolley",
+   "variants": [
+    "two bodies stick: common velocity",
+    "KE lost in perfectly inelastic collision",
+    "fraction of KE lost",
+    "sand or mass dropped on a moving trolley"
+   ],
+   "anchor": "pyq-jm-2026-01-23-s1-q33",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2026-01-23-s1-q33.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsc3p10j",
+    "medium": "pyq-jm-2026-01-23-s1-q33"
+   }
+  },
+  {
+   "id": "RM09b",
+   "name": "Collision followed by a swing, projectile or free fall (ballistic pendulum)",
+   "deciding_idea": "Two stages with two laws: momentum only across the impact, mechanical energy (or projectile/free-fall kinematics) only after it; first find the velocities just before the impact if the bodies were already moving.",
+   "trap": "Conserving energy straight from the bullet to the final height; using speeds at t = 0 instead of at the moment of collision.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 1,
+    "2020": 3,
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.964,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-yOqMeIm73bAqkicZ6LtId",
+    "jee-hostserver001-5rx54d66X0ne3oXiZz7k9k2k5l9guhg",
+    "jee-hostserver001-kMziWJoYrtTekb2JBj7k9k2k5hhc2hz",
+    "pyq-jm-2020-09-03-s2-phy-10",
+    "jee-hostserver001-lyk0mQOQje3YjZEInA1kmiou8ta",
+    "pyq-jm-2024-02-01-s1-phy-16"
+   ],
+   "topic": "Collisions",
+   "subtopic": "Collision followed by projectile or pendulum motion",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 3
+   },
+   "pic_share": 17,
+   "bhokal_topic": "Collisions",
+   "bhokal_subtopic": "Collision followed by projectile or pendulum motion",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 17,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "bullet embeds in a block hanging as a pendulum: find height or speed",
+    "particle at max height of projectile hits and sticks: new range",
+    "collision then free fall or loop; hard form: three-step chain (collision, energy conservation, circular motion condition)"
+   ],
+   "anchor": "jee-hostserver001-5rx54d66X0ne3oXiZz7k9k2k5l9guhg",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-02-01-s1-phy-16",
+    "hard": "jee-hostserver001-5rx54d66X0ne3oXiZz7k9k2k5l9guhg"
+   }
+  },
+  {
+   "id": "RM10",
+   "name": "Elastic collision in one dimension",
+   "deciding_idea": "Momentum and KE both conserved, so the relative speed reverses: v1' = (m1-m2)/(m1+m2) u1; equal masses swap velocities; a light body hitting a heavy one rebounds.",
+   "trap": "Sign of the rebound velocity; wrong energy-transfer fraction 4 m1 m2/(m1+m2)^2.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 11,
+   "n_2019_26": 11,
+   "years": {
+    "2019": 3,
+    "2021": 4,
+    "2022": 1,
+    "2023": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.111,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-BQVxm3CHxJjC3vPE0HQaI",
+    "jee-hostserver001-xOFjq4w5TNhYpRHQdk7JK",
+    "pyq-jm-2019-01-12-s2-phy-20",
+    "jee-hostserver001-1krumn9t7",
+    "jee-hostserver001-1krytrx69",
+    "jee-hostserver001-LJLtggkvzeGoqA59qc1kltj841t",
+    "pyq-jm-2021-03-18-s2-q02",
+    "jee-hostserver001-1l57pusel",
+    "jee-hostserver001-1ldu00t6f",
+    "pyq-jm-2025-01-29-s2-phy-14",
+    "pyq-jm-2026-01-23-s1-q28"
+   ],
+   "topic": "Collisions",
+   "subtopic": "Elastic collisions in one dimension",
+   "n_real_19_26": 11,
+   "real_levels": {
+    "easy": 3,
+    "medium": 6,
+    "hard": 2
+   },
+   "pic_share": 27,
+   "bhokal_topic": "Collisions",
+   "bhokal_subtopic": "Elastic collisions in one dimension",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 27,
+    "what": "bob on a pivoted rod hitting a block, or two balls on a line"
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "variety: equal masses: velocities exchange; heavy body hitting a light body: speeds; statements about elastic collision (assertion-reason); bob on a rod colliding with a block; hard form: pendulum or rod collision then energy, two-step chain",
+   "variants": [
+    "equal masses: velocities exchange",
+    "heavy body hitting a light body: speeds",
+    "statements about elastic collision (assertion-reason)",
+    "bob on a rod colliding with a block; hard form: pendulum or rod collision then energy, two-step chain"
+   ],
+   "anchor": "jee-hostserver001-1krumn9t7",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldu00t6f",
+    "medium": "jee-hostserver001-1krumn9t7",
+    "hard": "pyq-jm-2021-03-18-s2-q02"
+   }
+  },
+  {
+   "id": "RM11",
+   "name": "Coefficient of restitution: partly elastic impact and rebound heights",
+   "deciding_idea": "Speed of separation = e x speed of approach along the line of impact (with momentum conservation for two bodies); a dropped ball rebounds to e^2 h, then e^4 h; KE gained in the impact means e > 1.",
+   "trap": "e instead of e^2 for heights; assuming e <= 1 always; using e without momentum conservation.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2018": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.68,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-6ZE9CfSVinM7H5g2",
+    "jee-hostserver001-ldo7mp7p"
+   ],
+   "topic": "Collisions",
+   "subtopic": "Coefficient of restitution",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Collisions",
+   "bhokal_subtopic": "Coefficient of restitution",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "ball dropped from a height with coefficient e: rebound height",
+    "collinear collision with e: velocities after"
+   ],
+   "anchor": "jee-hostserver001-ldo7mp7p",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-ldo7mp7p"
+   }
+  },
+  {
+   "id": "RM12",
+   "name": "2D momentum conservation by components (merging, splitting, glancing)",
+   "deciding_idea": "Momentum is a vector: resolve and conserve it along each axis (no KE conservation unless stated); KE loss is initial minus final.",
+   "trap": "Adding speeds as scalars; assuming the collision is elastic (e.g. equal angles of 30 degrees mean it is not).",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 9,
+   "n_2019_26": 8,
+   "years": {
+    "2015": 1,
+    "2019": 1,
+    "2020": 3,
+    "2021": 2,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.397,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-zAeid4s9T1Uzjbdo",
+    "jee-hostserver001-RdT8iUaE0q90yW6aBNDmT",
+    "jee-hostserver001-P83tb12mV8X5UKg6k47k9k2k5ietaoz",
+    "jee-hostserver001-ZS4gWWYemjATkd9Cr9jgy2xukfrtrg65",
+    "jee-hostserver001-l13Df72BzP6e5PtSKUjgy2xukfyy8d0f",
+    "jee-hostserver001-Ow5QPa9CPracEp8nxT1klrijx54",
+    "pyq-jm-2021-03-16-s1-q25",
+    "jee-hostserver001-1l546u8pk",
+    "pyq-jm-2026-01-23-s2-q30"
+   ],
+   "topic": "Collisions",
+   "subtopic": "Collisions in two dimensions",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 1,
+    "medium": 7,
+    "hard": 0
+   },
+   "pic_share": 12,
+   "bhokal_topic": "Collisions",
+   "bhokal_subtopic": "Collisions in two dimensions",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 12,
+    "what": "vectors of the fragments or colliding bodies at right angles"
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "variety: body at rest explodes into 3 fragments: velocity of the third by components; two bodies merge after perpendicular collision: speed and direction; glancing collision: angle between velocities",
+   "variants": [
+    "body at rest explodes into 3 fragments: velocity of the third by components",
+    "two bodies merge after perpendicular collision: speed and direction",
+    "glancing collision: angle between velocities"
+   ],
+   "anchor": "jee-hostserver001-1l546u8pk",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-23-s2-q30",
+    "medium": "jee-hostserver001-1l546u8pk"
+   }
+  },
+  {
+   "id": "RM13",
+   "name": "2D elastic collision with target at rest",
+   "deciding_idea": "Both vector momentum and KE are conserved; equal masses leave at 90 degrees; solve the two component equations with the energy equation.",
+   "trap": "Using momentum alone; assuming 90 degrees for unequal masses.",
+   "level": "3-4",
+   "shape": "chain",
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2018": 1,
+    "2020": 3,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 1.282,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-MX7f8MTbmBWWmGKZdy3BO",
+    "jee-hostserver001-33inOzJ8YfmxkOUeU87k9k2k5gy7hvp",
+    "jee-hostserver001-63epoaj6Pbm53RjYHOjgy2xukev2td6f",
+    "pyq-jm-2020-09-02-s2-q21",
+    "jee-hostserver001-1kth2w92x"
+   ],
+   "topic": "Collisions",
+   "subtopic": "Collisions in two dimensions",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 25,
+   "bhokal_topic": "Collisions",
+   "bhokal_subtopic": "Collisions in two dimensions",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "collision with the incoming and deflected paths at angles"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "elastic collision with target at rest: angle between the final velocities is 90 degrees",
+    "given deflection angle: find mass ratio or speeds",
+    "hard form: both momentum components and KE conservation together with vector data"
+   ],
+   "anchor": "jee-hostserver001-1kth2w92x",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-33inOzJ8YfmxkOUeU87k9k2k5gy7hvp",
+    "hard": "jee-hostserver001-1kth2w92x"
+   }
+  },
+  {
+   "id": "RM14",
+   "name": "Common velocity at maximum compression or maximum height (spring, wedge)",
+   "deciding_idea": "When the compression or climb is maximum the bodies share one velocity (momentum conservation); the kinetic energy lost is stored as spring or gravitational PE.",
+   "trap": "Conserving KE through the impact phase; forgetting the second body also moves; using speed of the wrong body.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.947,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Xzv5EQELrubBDoHCOLTW1",
+    "pyq-jm-2021-03-17-s2-q05",
+    "pyq-jm-2022-07-26-s1-phy-17",
+    "pyq-jm-2025-04-03-s2-phy-07"
+   ],
+   "topic": "Linear Momentum and Impulse",
+   "subtopic": "Momentum and energy together in spring and wedge systems",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 75,
+   "bhokal_topic": "Linear Momentum and Impulse",
+   "bhokal_subtopic": "Momentum and energy together in spring and wedge systems",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 75,
+    "what": "blocks joined by a spring on a smooth floor, or a block on a movable wedge"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "springs between blocks: max compression at common velocity",
+    "block on a wedge: max height at common velocity",
+    "hard form: unequal masses with energy balance for the spring energy"
+   ],
+   "anchor": "pyq-jm-2025-04-03-s2-phy-07",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2025-04-03-s2-phy-07-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-04-03-s2-phy-07",
+    "hard": "pyq-jm-2021-03-17-s2-q05"
+   }
+  },
+  {
+   "id": "RM15a",
+   "name": "Rotational kinematics: equations for constant alpha, calculus for variable alpha",
+   "deciding_idea": "theta = w0 t + 1/2 alpha t^2, w = w0 + alpha t, w^2 = w0^2 + 2 alpha theta (rpm to rad/s, revolutions = theta/2pi); if theta(t) or alpha(t) is given, differentiate or integrate.",
+   "trap": "rpm left unconverted; radians given as revolutions; constant-alpha equations used when alpha depends on t; forgetting w0 and theta0 on integrating.",
+   "level": "1-2",
+   "shape": "numerical",
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.565,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-16kFcexlMjLkKgTlXA1kmj3ys5s",
+    "jee-hostserver001-1krqfvxc1",
+    "jee-hostserver001-1l55joigw",
+    "pyq-jm-2026-04-02-s1-q31",
+    "pyq-jm-2026-04-05-s2-q30"
+   ],
+   "topic": "Rotational Kinematics and Torque",
+   "subtopic": "Rotational kinematics and linear-angular relations",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 4,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Rotational Kinematics and Torque",
+   "bhokal_subtopic": "Rotational kinematics and linear-angular relations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "constant alpha: omega and angle from the equations",
+    "theta(t) or alpha(t) polynomial: differentiate or integrate",
+    "number of turns before stopping"
+   ],
+   "anchor": "pyq-jm-2026-04-02-s1-q31",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2026-04-02-s1-q31.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-02-s1-q31",
+    "medium": "jee-hostserver001-1l55joigw"
+   }
+  },
+  {
+   "id": "RM15b",
+   "name": "Linear-angular link v = omega r (belt-connected wheels, particles on circles)",
+   "deciding_idea": "v = omega r tangentially: wheels joined by a belt share the rim speed (omega inversely as r), particles with the same omega have v proportional to r, and velocity directions come from the position on the circle.",
+   "trap": "Equal omega for belt-connected wheels; subtracting speeds instead of velocity vectors.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.537,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-wW3kVUyxGg3tvpW4RzL2B",
+    "pyq-jm-2021-07-27-s2-phy-07"
+   ],
+   "topic": "Rotational Kinematics and Torque",
+   "subtopic": "Rotational kinematics and linear-angular relations",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Rotational Kinematics and Torque",
+   "bhokal_subtopic": "Rotational kinematics and linear-angular relations",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "two wheels connected by a belt with radii marked"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "two wheels joined by a belt: omega ratio",
+    "particles on concentric circles with equal omega: speed ratio"
+   ],
+   "anchor": "pyq-jm-2021-07-27-s2-phy-07",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2021-07-27-s2-phy-07-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-07-27-s2-phy-07"
+   }
+  },
+  {
+   "id": "RM15c",
+   "name": "Velocity of a point on a rolling wheel (pure rolling v = omega R)",
+   "deciding_idea": "Rolling = translation + rotation: v_point = v_cm + omega x r, so the contact point is at rest, the top moves at 2v and a rim point level with the centre at sqrt(2) v.",
+   "trap": "Giving every rim point speed v; adding the two parts as scalars; forgetting that the contact point is momentarily at rest.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krsy2kia"
+   ],
+   "topic": "Rolling Motion",
+   "subtopic": "Pure rolling condition and velocity of points",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Rolling Motion",
+   "bhokal_subtopic": "Pure rolling condition and velocity of points",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "speed of a rim point at the top, bottom or at an angle on a rolling wheel"
+   ],
+   "anchor": "jee-hostserver001-1krsy2kia",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krsy2kia"
+   }
+  },
+  {
+   "id": "RM16a",
+   "name": "Torque about the origin: r x F (vectors or r F sin theta)",
+   "deciding_idea": "tau = r x F by the determinant, or magnitude r F sin(theta); if a trajectory is given first get F = m a.",
+   "trap": "F x r instead of r x F (sign); dot product; cos instead of sin; using velocity instead of acceleration for F.",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2019": 3,
+    "2022": 2,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.448,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-7IgcOr0hYSrQ4geKwMzue",
+    "jee-hostserver001-J4UGaA7Sbv6AC8krkWEm0",
+    "jee-hostserver001-lIeeCoZEUWeWBWBfNL18hoxe66ijvzncp98",
+    "jee-hostserver001-1l5ak88g7",
+    "jee-hostserver001-1l6rhk51x",
+    "jee-hostserver001-m6rp5u2s",
+    "jee2025-jee_main_2025_2901_s1_q49"
+   ],
+   "topic": "Rotational Kinematics and Torque",
+   "subtopic": "Torque as the vector product r × F",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 5,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 14,
+   "bhokal_topic": "Rotational Kinematics and Torque",
+   "bhokal_subtopic": "Torque as the vector product r × F",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 14,
+    "what": "slab or lamina with two forces at marked points"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "r and F given as vectors: cross product",
+    "force of given components at a position: magnitude of torque",
+    "two forces on a slab: net torque"
+   ],
+   "anchor": "jee-hostserver001-m6rp5u2s",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6rp5u2s",
+    "medium": "jee-hostserver001-lIeeCoZEUWeWBWBfNL18hoxe66ijvzncp98"
+   }
+  },
+  {
+   "id": "RM16b",
+   "name": "Torque about a point other than the origin",
+   "deciding_idea": "r is the vector from the reference point to the point where the force acts: tau = (r_force - r_point) x F; a force acting at the origin still has torque about another point.",
+   "trap": "Using the position vector from the origin; subtracting in the wrong order; saying the torque is zero because the force acts at the origin.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2021": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.43,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-60q1AvE0F7mWohQowPjgy2xukfhqolwj",
+    "jee-hostserver001-EBY84tAudUadnrGYPm1kmiq73xb",
+    "pyq-jm-2021-03-17-s1-q10",
+    "pyq-jm-2023-04-10-s2-q53"
+   ],
+   "topic": "Rotational Kinematics and Torque",
+   "subtopic": "Torque as the vector product r × F",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "bhokal_topic": "Rotational Kinematics and Torque",
+   "bhokal_subtopic": "Torque as the vector product r × F",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "coordinate axes with the force acting at a marked point"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "force at origin, torque about another point",
+    "force at a point on given planes, torque about a different point"
+   ],
+   "anchor": "pyq-jm-2023-04-10-s2-q53",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2023-04-10-s2-q53.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2023-04-10-s2-q53"
+   }
+  },
+  {
+   "id": "RM16c",
+   "name": "Torque: definition and direction statements",
+   "deciding_idea": "tau = r x F = dL/dt is perpendicular to both r and F (r.tau = 0, F.tau = 0); recognise valid and invalid expressions (r x dp/dt is right, r x L is not).",
+   "trap": "Taking tau along r or F; treating d(r x p)/dt and r x dp/dt as different (v x p = 0).",
+   "level": "1-2",
+   "shape": "statements",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2003": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.006,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-CIUadGcAS8eenG8f",
+    "pyq-jm-2025-04-04-s1-phy-12"
+   ],
+   "topic": "Rotational Kinematics and Torque",
+   "subtopic": "Torque as the vector product r × F",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Rotational Kinematics and Torque",
+   "bhokal_subtopic": "Torque as the vector product r × F",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "which expressions give torque",
+    "statements on the direction of torque relative to r and F"
+   ],
+   "anchor": "pyq-jm-2025-04-04-s1-phy-12",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2025-04-04-s1-phy-12.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-04-04-s1-phy-12"
+   }
+  },
+  {
+   "id": "RM17",
+   "name": "Rotational equilibrium: balance of moments (metre scale, rod on strings, ladder, cylinder over a step)",
+   "deciding_idea": "Sum of forces = 0 and sum of torques = 0 about a point that removes the unknown force; a uniform rod's weight acts at its middle; a support reaction falling to zero gives the threshold force.",
+   "trap": "Forgetting the rod's own weight when the support is off-centre; lever arm taken along the rod instead of perpendicular to the force.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2017": 1,
+    "2020": 2,
+    "2022": 1,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.708,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-MJRqack07GUqVV3WcQzZQ",
+    "jee-hostserver001-JrssBZ51hSXvZY2mV2jgy2xukev12neo",
+    "jee-hostserver001-wXxeYhCfgk1xEq5wzGjgy2xukev0ufcj",
+    "jee-hostserver001-1l5c4u6zp",
+    "pyq-jm-2024-04-09-s1-phy-16",
+    "jee-hostserver001-m6rja0g8",
+    "pyq-jm-2025-04-02-s1-phy-03"
+   ],
+   "topic": "Rotational Equilibrium",
+   "subtopic": "Equilibrium of rods and beams: torque and force balance",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 3,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "bhokal_topic": "Rotational Equilibrium",
+   "bhokal_subtopic": "Equilibrium of rods and beams: torque and force balance",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "rod on a pivot with masses at marked distances, or a lamina with forces"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "uniform rod balanced on an edge with a mass attached: find the position or the mass",
+    "lamina pivoted with forces: net torque",
+    "ladder or cylinder over a step: balance of moments"
+   ],
+   "anchor": "jee-hostserver001-wXxeYhCfgk1xEq5wzGjgy2xukev0ufcj",
+   "anchor_level": "easy",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/jee-hostserver001-wXxeYhCfgk1xEq5wzGjgy2xukev0ufcj-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-wXxeYhCfgk1xEq5wzGjgy2xukev0ufcj",
+    "medium": "pyq-jm-2025-04-02-s1-phy-03"
+   }
+  },
+  {
+   "id": "RM18",
+   "name": "Standard moment of inertia values and comparisons",
+   "deciding_idea": "Use the table: ring MR^2, disc MR^2/2, solid sphere 2MR^2/5, shell 2MR^2/3, rod ML^2/12 (centre) and ML^2/3 (end), diameters of ring/disc MR^2/2 and MR^2/4 (perpendicular-axis theorem), hollow cylinder M(R1^2+R2^2)/2.",
+   "trap": "Mixing coefficients of ring/disc/sphere/shell; confusing axis along the diameter with the axis through the centre.",
+   "level": "1",
+   "shape": "single",
+   "n_all": 7,
+   "n_2019_26": 5,
+   "years": {
+    "2002": 1,
+    "2004": 1,
+    "2019": 1,
+    "2021": 2,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.287,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-JtkUq44cynQYPh0c",
+    "jee-hostserver001-vnOj5CKUn7CTtjDi",
+    "jee-hostserver001-ysXBZyKjbUp7UJb3f0DUM",
+    "jee-hostserver001-D69V8gdvhXmgTfrdPW1klrifuhg",
+    "pyq-jm-2021-07-27-s1-phy-12",
+    "jee-hostserver001-1l59pv08s",
+    "jee2025-jee_main_2025_2801_s1_q49"
+   ],
+   "topic": "Moment of Inertia",
+   "subtopic": "Moment of inertia of standard bodies",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 4,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Moment of Inertia",
+   "bhokal_subtopic": "Moment of inertia of standard bodies",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "ratios of I of disc about diameter or axis",
+    "compare I of four bodies of the same mass",
+    "ring, disc, sphere, shell values",
+    "hard form: choose which body has the larger I from given I values"
+   ],
+   "anchor": "jee-hostserver001-1l59pv08s",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l59pv08s",
+    "hard": "jee2025-jee_main_2025_2801_s1_q49"
+   }
+  },
+  {
+   "id": "RM19",
+   "name": "Mass and size scaling of moment of inertia",
+   "deciding_idea": "Express M through density, thickness and size (M proportional to rho t R^2 for a disc; mass conserved on reshaping) and use I = k M R^2 for comparisons and ratios.",
+   "trap": "Keeping M fixed when the radius changes at fixed thickness (I then scales as R^4); wrong volume ratios for carved parts.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 11,
+   "n_2019_26": 9,
+   "years": {
+    "2003": 1,
+    "2015": 1,
+    "2019": 1,
+    "2020": 1,
+    "2023": 3,
+    "2025": 1,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 6.85,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-V3JegbNrsTWtXNtV",
+    "jee-hostserver001-a6lKQHUSUq7mYL0t",
+    "jee-hostserver001-z1qdq6HCwPf3AM1IfK3rsa0w2w9jwzjh440",
+    "jee-hostserver001-qgdOpGBjkYAFKHd8zUjgy2xukfaj3opk",
+    "jee-hostserver001-1ldr31zsc",
+    "jee-hostserver001-1ldws2rrh",
+    "jee-hostserver001-ldo7la9t",
+    "jee2025-jee_main_2025_2801_s1_q47",
+    "pyq-jm-2026-01-22-s1-q46",
+    "pyq-jm-2026-01-24-s2-q47",
+    "pyq-jm-2026-04-04-s1-q30"
+   ],
+   "topic": "Moment of Inertia",
+   "subtopic": "Moment of inertia of standard bodies",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 0,
+    "medium": 9,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Moment of Inertia",
+   "bhokal_subtopic": "Moment of inertia of standard bodies",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "same material discs with different R and thickness: I ratio",
+    "sphere with a cube cut out: I of the cube",
+    "mass doubled and radius changed: new I",
+    "hard form: chain through density, volume and radius scaling"
+   ],
+   "anchor": "pyq-jm-2026-01-22-s1-q46",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2026-01-22-s1-q46.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s1-q46"
+   }
+  },
+  {
+   "id": "RM20",
+   "name": "Wire or rod bent into a ring or semicircle",
+   "deciding_idea": "A wire of length L bent into a ring has R = L/2pi (semicircle R = L/pi) with the same mass; a semicircular wire about the perpendicular axis through its centre has I = M R^2, about a diameter of the full ring M R^2/2.",
+   "trap": "Using M R^2/2 for the semicircle about the perpendicular axis; forgetting to get R from the length.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.249,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-GggYuVILuLH4LnAfDQ1kmlvtyoe",
+    "jee-hostserver001-1l54vvmmr",
+    "jee-hostserver001-1lh02pimk",
+    "jee-hostserver001-m9dnmwcl"
+   ],
+   "topic": "Moment of Inertia",
+   "subtopic": "Moment of inertia of standard bodies",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Moment of Inertia",
+   "bhokal_subtopic": "Moment of inertia of standard bodies",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "rod bent into a ring: I about the axis through centre",
+    "semicircular ring about its centre",
+    "fraction of ring cut off"
+   ],
+   "anchor": "jee-hostserver001-1lh02pimk",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lh02pimk",
+    "medium": "jee-hostserver001-m9dnmwcl"
+   }
+  },
+  {
+   "id": "RM21",
+   "name": "Radius of gyration",
+   "deciding_idea": "k = sqrt(I/M): bodies with equal k have equal I/M; k about a shifted axis comes from the parallel axis theorem; for a disc k differs about the in-plane and perpendicular axes.",
+   "trap": "Treating k as the geometric radius; k^2 = 2/5 R^2 for a solid sphere versus 2/3 R^2 for a shell.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 2,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.913,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2p0E2TIZzrOYy5YhX67k9k2k5djt7ib",
+    "jee-hostserver001-1krudvskt",
+    "jee-hostserver001-1l6i21mj2",
+    "jee-hostserver001-1lh31p7nb",
+    "jee-hostserver001-lgnz71sz",
+    "pyq-jm-2024-04-05-s1-phy-11",
+    "pyq-jm-2026-01-28-s1-q47"
+   ],
+   "topic": "Moment of Inertia",
+   "subtopic": "Radius of gyration",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 6,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 14,
+   "bhokal_topic": "Moment of Inertia",
+   "bhokal_subtopic": "Radius of gyration",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 14,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "radius of gyration of sphere about a shifted axis",
+    "ratio of radii of gyration of two bodies",
+    "K from I and mass"
+   ],
+   "anchor": "pyq-jm-2026-01-28-s1-q47",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2026-01-28-s1-q47.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-28-s1-q47",
+    "medium": "pyq-jm-2024-04-05-s1-phy-11"
+   }
+  },
+  {
+   "id": "RM22",
+   "name": "Parallel axis theorem for a single body",
+   "deciding_idea": "I = I_cm + M d^2 about a parallel axis (tangent, edge or corner); for plates the perpendicular axis theorem I_z = I_x + I_y gives I_cm first.",
+   "trap": "Shifting between two non-centre axes; wrong distance d; using the sphere/disc value for the wrong axis (in-plane versus normal).",
+   "level": "2",
+   "shape": "single",
+   "n_all": 10,
+   "n_2019_26": 9,
+   "years": {
+    "2008": 1,
+    "2019": 1,
+    "2020": 2,
+    "2021": 2,
+    "2023": 3,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.943,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ZTrPc4vdtmcrBxoR",
+    "pyq-jm-2019-01-12-s2-phy-22",
+    "jee-hostserver001-387eAeopEkCP9blfALjgy2xukfaw5rij",
+    "jee-hostserver001-zT4AYz1QoP2zM4t8cfjgy2xukfl1siq0",
+    "jee-hostserver001-1ktbo6v5p",
+    "jee-hostserver001-1kte0gtvo",
+    "jee-hostserver001-1ldnz6bcx",
+    "jee-hostserver001-1ldtzxyz7",
+    "jee-hostserver001-1lguyo8ek",
+    "jee-hostserver001-m9e5j2f6"
+   ],
+   "topic": "Moment of Inertia",
+   "subtopic": "Parallel axis theorem",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 4,
+    "medium": 5,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "bhokal_topic": "Moment of Inertia",
+   "bhokal_subtopic": "Parallel axis theorem",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "ring or disc with the axis marked at the edge"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "ring or disc about a tangent: I = I_cm + M d^2",
+    "ratio of I of two bodies about shifted axes",
+    "sphere or rod about an axis through an end or tangent"
+   ],
+   "anchor": "jee-hostserver001-m9e5j2f6",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9e5j2f6",
+    "medium": "jee-hostserver001-1ldtzxyz7"
+   }
+  },
+  {
+   "id": "RM23",
+   "name": "Moment of inertia of a system of point masses",
+   "deciding_idea": "I = sum m r^2 with r the perpendicular distance of each mass from the axis (also for in-plane axes); a mass on the axis contributes nothing.",
+   "trap": "Using distance from the origin or the centre instead of the perpendicular distance to the axis.",
+   "level": "2",
+   "shape": "numerical",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2020": 2,
+    "2021": 1,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.382,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3we6V8BsX7efGEzb5rjgy2xukfrmar8l",
+    "pyq-jm-2020-09-03-s2-phy-22",
+    "jee-hostserver001-6nZNN9AOHV44hCapKn1kmhnzy6b",
+    "jee-hostserver001-lvb29eoa",
+    "pyq-jm-2024-01-27-s1-phy-60",
+    "pyq-jm-2026-01-23-s1-q34"
+   ],
+   "topic": "Moment of Inertia",
+   "subtopic": "Moment of inertia of systems of particles and joined bodies",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 2,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "bhokal_topic": "Moment of Inertia",
+   "bhokal_subtopic": "Moment of inertia of systems of particles and joined bodies",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "masses fixed on rods at marked distances from the axis"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "two masses on a light rod about an axis through an end or the centre",
+    "three balls in a line: I about an axis",
+    "masses at square or triangle corners"
+   ],
+   "anchor": "pyq-jm-2026-01-23-s1-q34",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2026-01-23-s1-q34.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-23-s1-q34",
+    "medium": "jee-hostserver001-6nZNN9AOHV44hCapKn1kmhnzy6b"
+   }
+  },
+  {
+   "id": "RM24",
+   "name": "Moment of inertia of joined extended bodies about a common axis",
+   "deciding_idea": "I is additive: add each piece's own I_cm plus m d^2 (parallel axis theorem) about the common axis, including the connecting rod.",
+   "trap": "Treating spheres or discs as point masses; forgetting the rod; wrong centre-to-axis distance.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 17,
+   "n_2019_26": 16,
+   "years": {
+    "2018": 1,
+    "2019": 2,
+    "2020": 1,
+    "2021": 4,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2,
+    "2026": 4
+   },
+   "last": 2026,
+   "importance": 10.722,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-F7lnlRb4qhAX6Utl",
+    "jee-hostserver001-1uFXUrAa9gukbiy84h4lE",
+    "pyq-jm-2019-01-10-s2-phy-11",
+    "jee-hostserver001-A1UXoiLznn3BR7xzfR7k9k2k5in4qlp",
+    "jee-hostserver001-1ktjn2zdu",
+    "jee-hostserver001-LF4awbZatQIQqlimkF1klthd0p0",
+    "jee-hostserver001-umi1KK6mmaGVfwcv5z1klrp546p",
+    "pyq-jm-2021-08-26-s1-q22",
+    "pyq-jm-2022-07-28-s1-phy-30",
+    "jee-hostserver001-1lh25v73h",
+    "jee-hostserver001-jaoe38c1lsd8itby",
+    "jee-hostserver001-m9dunp8m",
+    "pyq-jm-2025-04-07-s1-phy-25",
+    "pyq-jm-2026-01-21-s1-q46",
+    "pyq-jm-2026-01-22-s1-q44",
+    "pyq-jm-2026-01-23-s1-q32",
+    "pyq-jm-2026-01-28-s1-q36"
+   ],
+   "topic": "Moment of Inertia",
+   "subtopic": "Moment of inertia of systems of particles and joined bodies",
+   "n_real_19_26": 16,
+   "real_levels": {
+    "easy": 0,
+    "medium": 11,
+    "hard": 5
+   },
+   "pic_share": 50,
+   "bhokal_topic": "Moment of Inertia",
+   "bhokal_subtopic": "Moment of inertia of systems of particles and joined bodies",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "frame of rods or a loop with the axis marked"
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "important: asked 16 times in 2019-26 (cut 12)",
+   "variants": [
+    "two rods joined as an L or T: I about a given axis",
+    "square or triangular frame of rods or cylinders",
+    "ring plus rods or a disc with a rod: I about the pivot",
+    "hard form: frame with parallel axis shifts for several pieces and different axes"
+   ],
+   "anchor": "pyq-jm-2026-01-21-s1-q46",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2026-01-21-s1-q46-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s1-q46",
+    "hard": "pyq-jm-2026-01-28-s1-q36"
+   }
+  },
+  {
+   "id": "RM25",
+   "name": "Moment of inertia of a body with a hole or cut-out",
+   "deciding_idea": "I(remaining) = I(full) - I(removed part) about the same axis (removed part shifted with the parallel axis theorem; mass proportional to area).",
+   "trap": "Using the removed part's I about its own centre; wrong mass fraction removed.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2018": 1,
+    "2019": 1,
+    "2020": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1jKxr2kiGFuwVxRZ",
+    "jee-hostserver001-Z4MHHZFbApzENkdU3nzvi",
+    "pyq-jm-2020-09-04-s1-q21",
+    "pyq-jm-2025-01-22-s1-phy-15"
+   ],
+   "topic": "Moment of Inertia",
+   "subtopic": "Moment of inertia of bodies with a cut-out",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Moment of Inertia",
+   "bhokal_subtopic": "Moment of inertia of bodies with a cut-out",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "disc or lamina with the cut-out marked"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "disc with a circular hole: I about the disc axis",
+    "triangular or square lamina with a piece removed: I about the centroid",
+    "hard form: hole off-centre needs the parallel axis theorem"
+   ],
+   "anchor": "pyq-jm-2025-01-22-s1-phy-15",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2025-01-22-s1-phy-15-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-01-22-s1-phy-15",
+    "hard": "pyq-jm-2020-09-04-s1-q21"
+   }
+  },
+  {
+   "id": "RM26",
+   "name": "Moment of inertia by integration for non-uniform density",
+   "deciding_idea": "dI = r^2 dm with dm = sigma(r) dA or lambda(x) dx; first get M from the density law, then I (parallel axis theorem if the axis is shifted).",
+   "trap": "Using the uniform formula; forgetting to normalise with M = integral of sigma dA.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 3,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.891,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-8yqzWUAQ844P7o6At6Iif",
+    "jee-hostserver001-ZOH7x2AfDxczHnGbiP3rsa0w2w9jx3arxgq",
+    "jee-hostserver001-byPYPbwFgB0CXsY4IZ18hoxe66ijvzn0x28",
+    "jee-hostserver001-VNPKX8Peju0Jhnpzopjgy2xukg0bmoa7"
+   ],
+   "topic": "Moment of Inertia",
+   "subtopic": "Moment of inertia by integration for non-uniform bodies",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 25,
+   "bhokal_topic": "Moment of Inertia",
+   "bhokal_subtopic": "Moment of inertia by integration for non-uniform bodies",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "rod or disc with the density variation shown"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "rod with lambda(x): I about an end",
+    "disc with rho(r): I about the axis",
+    "hard form: density function in the integral with the mass found first"
+   ],
+   "anchor": "jee-hostserver001-VNPKX8Peju0Jhnpzopjgy2xukg0bmoa7",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-VNPKX8Peju0Jhnpzopjgy2xukg0bmoa7",
+    "hard": "jee-hostserver001-8yqzWUAQ844P7o6At6Iif"
+   }
+  },
+  {
+   "id": "RM27",
+   "name": "Minimum moment of inertia at fixed mass (optimisation)",
+   "deciding_idea": "Mass (volume) fixed ties R and L; write I in one variable and set the derivative to zero to get the L/R that minimises I.",
+   "trap": "Differentiating with R and L independent; dropping the fixed-volume constraint.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2017": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.396,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-vZk3cBXR23HJs2Pg",
+    "pyq-jm-2020-09-03-s1-phy-12"
+   ],
+   "topic": "Moment of Inertia",
+   "subtopic": "Moment of inertia by integration for non-uniform bodies",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Moment of Inertia",
+   "bhokal_subtopic": "Moment of inertia by integration for non-uniform bodies",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "cylinder: choose the length that minimises I at fixed mass and volume",
+    "condition for minimum I about the central axis"
+   ],
+   "anchor": "pyq-jm-2020-09-03-s1-phy-12",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2020-09-03-s1-phy-12.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2020-09-03-s1-phy-12"
+   }
+  },
+  {
+   "id": "RM28a",
+   "name": "Constant torque on a wheel: tau = I alpha with rotational kinematics",
+   "deciding_idea": "alpha = tau/I (tau = F R for a tangential pull) with the right I for the body and axis, then w = w0 + alpha t and theta to get time, revolutions or the torque needed to stop or speed up.",
+   "trap": "Wrong I (ring/hollow versus disc, diameter versus axis); rpm left unconverted; rotations versus radians.",
+   "level": "2",
+   "shape": "numerical",
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2019": 1,
+    "2021": 2,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.267,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-KNqMILrsamP2z6oBIv3rsa0w2w9jwzhlt2a",
+    "jee-hostserver001-1krwcrwzr",
+    "pyq-jm-2021-03-16-s1-q26",
+    "jee-hostserver001-1lgp0utju",
+    "jee-hostserver001-luz2uzm2",
+    "pyq-jm-2025-04-02-s2-phy-22",
+    "pyq-jm-2025-04-08-s2-phy-25",
+    "pyq-jm-2026-04-06-s1-q31"
+   ],
+   "topic": "Rotational Kinematics and Torque",
+   "subtopic": "Torque and angular acceleration: τ = Iα",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 4,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 38,
+   "bhokal_topic": "Rotational Kinematics and Torque",
+   "bhokal_subtopic": "Torque and angular acceleration: τ = Iα",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 38,
+    "what": "wheel with string pulled by a force, radius marked"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "constant torque on a sphere or disc: alpha and time to reach omega",
+    "string wound on a wheel and pulled by a force",
+    "angle turned in a given time"
+   ],
+   "anchor": "jee-hostserver001-luz2uzm2",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-luz2uzm2",
+    "medium": "pyq-jm-2026-04-06-s1-q31"
+   }
+  },
+  {
+   "id": "RM28b",
+   "name": "Time-varying torque: integrate alpha(t) (reversal of rotation)",
+   "deciding_idea": "tau(t) = F(t) R gives alpha(t); integrate once for w(t) and again for theta; the sense of rotation reverses when w = 0, not when the force is zero.",
+   "trap": "Using constant-alpha equations; taking the reversal time from F = 0; forgetting to divide by 2 pi for rotations.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2011": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.445,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xmtiN91wgRQTentL",
+    "jee-hostserver001-1l6jk2emh"
+   ],
+   "topic": "Rotational Kinematics and Torque",
+   "subtopic": "Torque and angular acceleration: τ = Iα",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Rotational Kinematics and Torque",
+   "bhokal_subtopic": "Torque and angular acceleration: τ = Iα",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "force F(t) on a pulley: alpha(t), find when rotation reverses",
+    "hard form: integrate twice to find the time omega becomes zero"
+   ],
+   "anchor": "jee-hostserver001-1l6jk2emh",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l6jk2emh"
+   }
+  },
+  {
+   "id": "RM28c",
+   "name": "Pivoted or suspended body just released: alpha = net torque about the pivot / I about the pivot",
+   "deciding_idea": "At the instant of release take the torques of the weights (or other forces) about the pivot and divide by the total I about that pivot; the hinge or string force then comes from M a_cm; a restoring torque proportional to the angle gives angular SHM.",
+   "trap": "I about the COM instead of the pivot; opposing torques added; tension taken as mg/2 after one string is cut.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.669,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-EZjw0xKukrq96OTweT4Ds",
+    "pyq-jm-2019-01-10-s2-phy-25",
+    "pyq-jm-2026-01-21-s1-q34"
+   ],
+   "topic": "Rotational Kinematics and Torque",
+   "subtopic": "Torque and angular acceleration: τ = Iα",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 67,
+   "bhokal_topic": "Rotational Kinematics and Torque",
+   "bhokal_subtopic": "Torque and angular acceleration: τ = Iα",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "rod held by strings or pivot with masses and the position of the cut or release"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "rod suspended by two strings, one cut: alpha and tension",
+    "massless rod with masses at the ends, released from horizontal: initial alpha",
+    "hard form: alpha about the pivot with the tension found from the COM acceleration"
+   ],
+   "anchor": "pyq-jm-2026-01-21-s1-q34",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2026-01-21-s1-q34-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2019-01-10-s2-phy-25",
+    "hard": "pyq-jm-2026-01-21-s1-q34"
+   }
+  },
+  {
+   "id": "RM29",
+   "name": "Blocks on a string over or round a massive pulley (wound wheel, Atwood machine with a heavy pulley)",
+   "deciding_idea": "The pulley has inertia, so the tensions differ from mg and from each other: use a = alpha R with (T1 - T2) R = I alpha and Newton's law for each block, or energy m g h = 1/2 m v^2 + 1/2 I w^2 (all blocks plus pulley).",
+   "trap": "Taking tension = mg or equal tensions on both sides; leaving out the pulley's rotational KE; wrong I for a rim-with-spokes pulley.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 8,
+   "n_2019_26": 7,
+   "years": {
+    "2011": 1,
+    "2020": 2,
+    "2021": 1,
+    "2022": 1,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 5.047,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-SkXe9OycfhSpUpyH",
+    "jee-hostserver001-lbTUQbol9VveYn7cut7k9k2k5dmi7d7",
+    "jee-hostserver001-oXr1x48VLDRKi13kts7k9k2k5lbu1m2",
+    "jee-hostserver001-WuHXW7gUgdMYj1BN9V1kluncx9i",
+    "pyq-jm-2022-06-28-s2-phy-29",
+    "pyq-jm-2026-01-21-s2-q45",
+    "pyq-jm-2026-01-22-s2-q49",
+    "pyq-jm-2026-01-24-s1-q37"
+   ],
+   "topic": "Rotational Kinematics and Torque",
+   "subtopic": "Torque and angular acceleration: τ = Iα",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 5,
+    "hard": 2
+   },
+   "pic_share": 57,
+   "bhokal_topic": "Rotational Kinematics and Torque",
+   "bhokal_subtopic": "Torque and angular acceleration: τ = Iα",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 57,
+    "what": "two blocks over a pulley of marked mass and radius"
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "variety: Atwood machine with a disc pulley: acceleration; wheel with a string and block: tension; two blocks on a pulley with a rim and rods; hard form: pulley of large mass with two unequal blocks, tension on each side",
+   "variants": [
+    "Atwood machine with a disc pulley: acceleration",
+    "wheel with a string and block: tension",
+    "two blocks on a pulley with a rim and rods",
+    "hard form: pulley of large mass with two unequal blocks, tension on each side"
+   ],
+   "anchor": "pyq-jm-2022-06-28-s2-phy-29",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2022-06-28-s2-phy-29-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-28-s2-phy-29",
+    "hard": "pyq-jm-2026-01-21-s2-q45"
+   }
+  },
+  {
+   "id": "RM30a",
+   "name": "Work and power of a torque: W = tau theta = change in 1/2 I w^2, P = tau w",
+   "deciding_idea": "Work by a torque = tau x angle (force x length of cord unwound) = gain in rotational KE; power = tau w; from K(theta) or theta(t) get tau and alpha by differentiating.",
+   "trap": "Power as tau alpha; the cord length taken as the angle; forgetting to evaluate w at the instant asked.",
+   "level": "2",
+   "shape": "numerical",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 2,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.419,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ANiozDvSSiYK3aYNBxrC5",
+    "jee-hostserver001-oZMeF2P5AgHl84kp3cyQY",
+    "jee-hostserver001-m6t9xvoz",
+    "jee2025-jee_main_2025_02apr_s1_q44"
+   ],
+   "topic": "Rotational Kinematics and Torque",
+   "subtopic": "Work, power and energy in rotation",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "bhokal_topic": "Rotational Kinematics and Torque",
+   "bhokal_subtopic": "Work, power and energy in rotation",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "work done by a torque = change in rotational KE",
+    "power = torque x omega",
+    "constant torque for given turns"
+   ],
+   "anchor": "jee-hostserver001-ANiozDvSSiYK3aYNBxrC5",
+   "anchor_level": "easy",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-ANiozDvSSiYK3aYNBxrC5",
+    "medium": "jee-hostserver001-m6t9xvoz"
+   }
+  },
+  {
+   "id": "RM30b",
+   "name": "Pivoted rod or disc swinging or falling: energy with I about the pivot",
+   "deciding_idea": "Loss of gravitational PE of the centre of mass (and of any attached mass) = 1/2 I_pivot w^2; the drop is that of the COM, not of the tip.",
+   "trap": "I about the COM for a pivoted body; height of the tip used; an off-centre pivot (L/3) handled without the parallel axis theorem.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2009": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.22,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-22tooMeZBtDgsgfY",
+    "pyq-jm-2019-01-09-s2-phy-02",
+    "jee-hostserver001-1ktmwpjl2",
+    "jee-hostserver001-1l6gnhwwx",
+    "pyq-jm-2026-01-24-s2-q44"
+   ],
+   "topic": "Rotational Kinematics and Torque",
+   "subtopic": "Work, power and energy in rotation",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 50,
+   "bhokal_topic": "Rotational Kinematics and Torque",
+   "bhokal_subtopic": "Work, power and energy in rotation",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "rod or disc on a pivot with its release position"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "rod pivoted at a point, released from horizontal: omega at the bottom",
+    "disc pivoted at the edge: speed at the lowest point",
+    "pivot not at the end: I from the parallel axis"
+   ],
+   "anchor": "pyq-jm-2019-01-09-s2-phy-02",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2019-01-09-s2-phy-02-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2019-01-09-s2-phy-02",
+    "hard": "pyq-jm-2026-01-24-s2-q44"
+   }
+  },
+  {
+   "id": "RM31a",
+   "name": "Angular momentum from given vectors: L = m (r x v)",
+   "deciding_idea": "Differentiate r(t) for v if needed, then L = m (r x v) by the determinant about the origin; L is an axial vector (does not flip when r goes to -r).",
+   "trap": "Dot product; v x r order; forgetting the mass; reading a t-dependent answer at the wrong time.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2025": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 5.447,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-n2loNcUjIP1k2lGyy23rsa0w2w9jwzk8ih4",
+    "jee-hostserver001-1krunysm5",
+    "jee-hostserver001-1l56a962e",
+    "jee-hostserver001-m6qvblt7",
+    "jee2025-jee_main_2025_2201_s1_q46",
+    "pyq-jm-2026-01-28-s2-q43",
+    "pyq-jm-2026-04-02-s1-q29"
+   ],
+   "topic": "Angular Momentum",
+   "subtopic": "Angular momentum of a particle",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 1,
+    "medium": 4,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Angular Momentum",
+   "bhokal_subtopic": "Angular momentum of a particle",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "r(t) given: L = m r x v",
+    "L of a particle from vectors",
+    "change of sign of r: statements",
+    "hard form: r and v given as functions with time derivatives and then torque"
+   ],
+   "anchor": "pyq-jm-2026-04-02-s1-q29",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2026-04-02-s1-q29.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-28-s2-q43",
+    "medium": "pyq-jm-2026-04-02-s1-q29",
+    "hard": "jee-hostserver001-m6qvblt7"
+   }
+  },
+  {
+   "id": "RM31b",
+   "name": "Angular momentum as m v x perpendicular distance (straight line, projectile, relative to another body)",
+   "deciding_idea": "L = m v d, with d the perpendicular distance from the reference point to the line of the velocity: line y = x + c, projectile at the top (m u cos(theta) H), a body seen from another moving body (relative velocity x separation), sum over a system.",
+   "trap": "Using the distance to the particle instead of the perpendicular distance; the full u instead of u cos(theta) at the top; ground speed instead of relative speed.",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2019": 1,
+    "2024": 3,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.38,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-TXtHJA41WkRrlyAFFuWkc",
+    "jee-hostserver001-1lsgd0f2p",
+    "jee-hostserver001-jaoe38c1lsd8digo",
+    "jee-hostserver001-jaoe38c1lsfm7qam",
+    "jee2025-jee_main_2025_2401_s1_q37",
+    "pyq-jm-2025-01-29-s2-phy-09",
+    "pyq-jm-2026-01-21-s2-q30"
+   ],
+   "topic": "Angular Momentum",
+   "subtopic": "Angular momentum of a particle",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 1,
+    "medium": 4,
+    "hard": 2
+   },
+   "pic_share": 29,
+   "bhokal_topic": "Angular Momentum",
+   "bhokal_subtopic": "Angular momentum of a particle",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 29,
+    "what": "projectile path with the point of reference marked or two cars on tracks"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "cars on parallel tracks: L about a point is mv d",
+    "projectile: L about origin at max height or at landing",
+    "hard form: L about a point which changes with time"
+   ],
+   "anchor": "jee-hostserver001-1lsgd0f2p",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-21-s2-q30",
+    "medium": "jee-hostserver001-1lsgd0f2p",
+    "hard": "jee2025-jee_main_2025_2401_s1_q37"
+   }
+  },
+  {
+   "id": "RM31c",
+   "name": "Relation between L, kinetic energy and omega: K = L^2/2I = L w/2",
+   "deciding_idea": "For circular or fixed-axis motion L = I w and K = 1/2 I w^2, so L = 2K/w and K = L^2/2I; equal L means the smaller I has the larger K.",
+   "trap": "Treating K as proportional to L; scaling only one of the two quantities when both change.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2003": 1
+   },
+   "last": 2003,
+   "importance": 0.006,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-KZnaV6RylgRhrevz"
+   ],
+   "topic": "Angular Momentum",
+   "subtopic": "Angular momentum of a particle",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Angular Momentum",
+   "bhokal_subtopic": "Angular momentum of a particle",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "particle in circular motion, omega doubled, K halved: L ratio"
+   ],
+   "anchor": "jee-hostserver001-KZnaV6RylgRhrevz",
+   "anchor_level": "medium",
+   "anchor_year": "2003",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-KZnaV6RylgRhrevz"
+   }
+  },
+  {
+   "id": "RM32",
+   "name": "Central force and zero torque: L constant, areal velocity",
+   "deciding_idea": "A central force has zero torque about its centre, so L is constant; areal velocity = L/2m; rotation persists when no torque acts.",
+   "trap": "Thinking constant L needs a constant force; confusing L = const with L = 0.",
+   "level": "1-2",
+   "shape": "statements",
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2007": 1,
+    "2019": 1,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.736,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-QQ11TAciudDuQhyM",
+    "jee-hostserver001-0jF0u1j47RGMUIQmtSBcR",
+    "jee-hostserver001-1lgvr89zh",
+    "jee-hostserver001-m9ghxmvv"
+   ],
+   "topic": "Angular Momentum",
+   "subtopic": "Central forces and constant angular momentum",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Angular Momentum",
+   "bhokal_subtopic": "Central forces and constant angular momentum",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "central force: L constant",
+    "assertion-reason on areal velocity",
+    "statements on L and P"
+   ],
+   "anchor": "jee-hostserver001-1lgvr89zh",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgvr89zh",
+    "medium": "jee-hostserver001-m9ghxmvv"
+   }
+  },
+  {
+   "id": "RM33",
+   "name": "tau = dL/dt: when L changes direction (circular and conical motion)",
+   "deciding_idea": "tau = dL/dt about the chosen point: L is constant about the circle's centre, but about another point on the axis its direction rotates, so a torque acts.",
+   "trap": "Assuming L is constant whenever the speed is constant; evaluating about the wrong point.",
+   "level": "3",
+   "shape": "statements",
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2014": 1,
+    "2020": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.986,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2KZ8qDYvVby0twN7",
+    "jee-hostserver001-NMunNWfWOtf3IRdAgWjgy2xukf3u81sh",
+    "jee-hostserver001-1kth5aj8v",
+    "pyq-jm-2021-03-17-s1-q06"
+   ],
+   "topic": "Angular Momentum",
+   "subtopic": "Angular momentum of a particle",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 67,
+   "bhokal_topic": "Angular Momentum",
+   "bhokal_subtopic": "Angular momentum of a particle",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "mass on a rod at an angle rotating about a vertical axis"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "L of a particle in a circle: changing direction, torque from tau = dL/dt",
+    "mass on a rotating rod at an angle: tau",
+    "hard form: conical motion with torque of gravity"
+   ],
+   "anchor": "pyq-jm-2021-03-17-s1-q06",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2021-03-17-s1-q06-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1kth5aj8v",
+    "medium": "pyq-jm-2021-03-17-s1-q06",
+    "hard": "jee-hostserver001-NMunNWfWOtf3IRdAgWjgy2xukf3u81sh"
+   }
+  },
+  {
+   "id": "RM34",
+   "name": "Conservation of angular momentum when moment of inertia changes",
+   "deciding_idea": "With no external torque I w is constant: when masses move radially, are added or the I changes, w changes and KE is not conserved.",
+   "trap": "Conserving KE; forgetting the added masses' m r^2 in the final I; a person's internal work changes KE.",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 7,
+   "n_2019_26": 5,
+   "years": {
+    "2004": 1,
+    "2011": 1,
+    "2019": 2,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.461,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2yrP77y91dEoBdH3",
+    "jee-hostserver001-0P1oWpeepv5X83HE",
+    "jee-hostserver001-OcTjHmAdk2nhPme9embPM",
+    "jee-hostserver001-VK6Sm9R4lqQmcdH1T63rsa0w2w9jx3mfm29",
+    "jee-hostserver001-bEtWbedAMiaQUiRiUYjgy2xukf258opx",
+    "jee-hostserver001-IerYEirovFn3oJiZwY1kmkr269n",
+    "jee-hostserver001-1l58bgm1n"
+   ],
+   "topic": "Angular Momentum",
+   "subtopic": "Conservation of angular momentum with changing moment of inertia",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Angular Momentum",
+   "bhokal_subtopic": "Conservation of angular momentum with changing moment of inertia",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "ring or disc: mass drops or moves in, find the new omega",
+    "rod with beads moving along: change of omega",
+    "hard form: bead sliding out along a rotating rod, omega at the end"
+   ],
+   "anchor": "jee-hostserver001-OcTjHmAdk2nhPme9embPM",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l58bgm1n",
+    "medium": "jee-hostserver001-OcTjHmAdk2nhPme9embPM",
+    "hard": "jee-hostserver001-VK6Sm9R4lqQmcdH1T63rsa0w2w9jx3mfm29"
+   }
+  },
+  {
+   "id": "RM35",
+   "name": "Two bodies coupled on a common axis: common w and KE lost",
+   "deciding_idea": "w_f = (I1 w1 + I2 w2)/(I1 + I2) by conservation of L; KE lost = 1/2 I1 I2 (w1-w2)^2/(I1+I2).",
+   "trap": "Conserving KE; wrong sign when the discs rotate in opposite senses.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2020": 3,
+    "2021": 1,
+    "2024": 3
+   },
+   "last": 2024,
+   "importance": 3.034,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-BE7hgZymN0E2d9uhFNjgy2xukf6jrqfg",
+    "jee-hostserver001-Z1v8NC8U95YrjXGxT6jgy2xukexxod6m",
+    "jee-hostserver001-uR7FEcBbUtA0FRhi44jgy2xukff3xry6",
+    "jee-hostserver001-1ktfjwrjv",
+    "jee-hostserver001-1lsg70wif",
+    "jee-hostserver001-lv3vefxa",
+    "pyq-jm-2024-01-30-s1-phy-28"
+   ],
+   "topic": "Angular Momentum",
+   "subtopic": "Conservation of angular momentum with changing moment of inertia",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 5,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Angular Momentum",
+   "bhokal_subtopic": "Conservation of angular momentum with changing moment of inertia",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "two discs coupled on a common axis: final omega",
+    "KE lost during coupling"
+   ],
+   "anchor": "jee-hostserver001-1lsg70wif",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lsg70wif",
+    "medium": "jee-hostserver001-1ktfjwrjv"
+   }
+  },
+  {
+   "id": "RM36a",
+   "name": "Particle strikes a pivoted rod: conserve L about the pivot",
+   "deciding_idea": "The pivot gives an impulsive force, so only angular momentum about the pivot is conserved: m v d (perpendicular component) = (I_rod + m d^2) w; energy is used only for the swing afterwards.",
+   "trap": "Conserving linear momentum; using the full velocity instead of its component perpendicular to the rod; leaving the stuck mass out of I.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 2
+   },
+   "last": 2020,
+   "importance": 0.524,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-9nLXMWfGmnJhXCL0uDjgy2xukf23ezdn",
+    "jee-hostserver001-xgguUJAR2MMkuQ4aev7k9k2k5gveqgd"
+   ],
+   "topic": "Angular Momentum",
+   "subtopic": "Particle striking a rigid body",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 50,
+   "bhokal_topic": "Angular Momentum",
+   "bhokal_subtopic": "Particle striking a rigid body",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "rod pivoted with the striking mass at a marked distance"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "block hits a pivoted rod and sticks: omega",
+    "mass hits rod on a pivot at the centre",
+    "hard form: rod pivoted at the end and collision off-centre"
+   ],
+   "anchor": "jee-hostserver001-9nLXMWfGmnJhXCL0uDjgy2xukf23ezdn",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/jee-hostserver001-9nLXMWfGmnJhXCL0uDjgy2xukf23ezdn-stem.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-xgguUJAR2MMkuQ4aev7k9k2k5gveqgd",
+    "hard": "jee-hostserver001-9nLXMWfGmnJhXCL0uDjgy2xukf23ezdn"
+   }
+  },
+  {
+   "id": "RM36b",
+   "name": "Impact or impulse on a free rod on a smooth surface: v_cm from p, w from L about the COM",
+   "deciding_idea": "No pivot: linear momentum gives v_cm, and angular momentum about the (new) centre of mass gives w = J d / I_cm; then time to turn = angle/w.",
+   "trap": "I about the end as if pivoted; ignoring the shift of the COM when masses stick; forgetting that the COM also translates.",
+   "level": "3-4",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.218,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krpqef5y",
+    "jee-hostserver001-lsanle50",
+    "pyq-jm-2026-01-22-s2-q42"
+   ],
+   "topic": "Angular Momentum",
+   "subtopic": "Particle striking a rigid body",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 33,
+   "bhokal_topic": "Angular Momentum",
+   "bhokal_subtopic": "Particle striking a rigid body",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "rod on a table with the points of impact"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "impulse on a free bar on a smooth table: v_cm and omega",
+    "two small masses hit and stick to a rod",
+    "hard form: impulse at a distance from the COM"
+   ],
+   "anchor": "jee-hostserver001-1krpqef5y",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lsanle50",
+    "hard": "jee-hostserver001-1krpqef5y"
+   }
+  },
+  {
+   "id": "RM37a",
+   "name": "Angular momentum of a rolling body about a point on the ground: I_cm w + M v R",
+   "deciding_idea": "L about a ground point = spin part I_cm w + orbital part M v_cm x height of the centre, added with the right sense.",
+   "trap": "Giving only I w; using I about the contact point and also adding M v R (double count).",
+   "level": "3",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-29-s1-phy-04"
+   ],
+   "topic": "Angular Momentum",
+   "subtopic": "Angular momentum of a rigid body and τ = dL/dt",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Angular Momentum",
+   "bhokal_subtopic": "Angular momentum of a rigid body and τ = dL/dt",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "rolling body with the reference point on the ground"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "rolling spherical shell: L about a point on the ground"
+   ],
+   "anchor": "pyq-jm-2022-06-29-s1-phy-04",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2022-06-29-s1-phy-04-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-29-s1-phy-04"
+   }
+  },
+  {
+   "id": "RM37b",
+   "name": "Slipping to pure rolling: final speed and the time taken",
+   "deciding_idea": "Kinetic friction mu M g acts until v = w R: either conserve L about the ground contact point (I w0 + M v0 R = same form at the end) for the final speed, or use a = -mu g with alpha = mu M g R / I and solve v = w R for the time.",
+   "trap": "Conserving L about the centre or conserving KE; forgetting that friction speeds the spin up while it slows the centre (or the reverse).",
+   "level": "3-4",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2013": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.305,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-pArPnFOcPLv5DIR5",
+    "pyq-jm-2026-04-08-s2-phy-32"
+   ],
+   "topic": "Rolling Motion",
+   "subtopic": "Friction and the start of pure rolling",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Rolling Motion",
+   "bhokal_subtopic": "Friction and the start of pure rolling",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "cylinder or hoop slipping then rolling: final speed",
+    "time to start pure rolling",
+    "hard form: hoop with spin placed on a rough floor, time or speed at the start of pure rolling"
+   ],
+   "anchor": "pyq-jm-2026-04-08-s2-phy-32",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2026-04-08-s2-phy-32.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-08-s2-phy-32"
+   }
+  },
+  {
+   "id": "RM38",
+   "name": "Kinetic energy of a rolling body: translational versus rotational share",
+   "deciding_idea": "K = 1/2 M v^2 (1 + k^2/R^2): the split depends only on shape (solid sphere 5:2, ring 1:1, solid cylinder 2:1).",
+   "trap": "Using only 1/2 M v^2; using the wrong k^2/R^2.",
+   "level": "2",
+   "shape": "numerical",
+   "n_all": 10,
+   "n_2019_26": 10,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 4,
+    "2024": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 5.327,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-9jCyQhEAs6eWjkTr4Q7k9k2k5hhldlt",
+    "jee-hostserver001-1krqchuow",
+    "jee-hostserver001-1l58hgpl0",
+    "jee-hostserver001-1ldpmwopd",
+    "jee-hostserver001-1ldsq2v76",
+    "jee-hostserver001-1lgq3lykk",
+    "jee-hostserver001-1lgrjp53g",
+    "jee-hostserver001-jaoe38c1lse6pfvb",
+    "jee-hostserver001-lv9s25k9",
+    "jee-hostserver001-m6v426tx"
+   ],
+   "topic": "Rolling Motion",
+   "subtopic": "Kinetic energy of rolling bodies",
+   "n_real_19_26": 10,
+   "real_levels": {
+    "easy": 9,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Rolling Motion",
+   "bhokal_subtopic": "Kinetic energy of rolling bodies",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "fraction of KE that is rotational for sphere, disc, ring",
+    "ratio of linear to rotational KE",
+    "given angular momentum or ratio, find the rolling body"
+   ],
+   "anchor": "jee-hostserver001-m6v426tx",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6v426tx",
+    "medium": "jee-hostserver001-1lgq3lykk"
+   }
+  },
+  {
+   "id": "RM39a",
+   "name": "Rolling down or up a rough incline: acceleration, time and order of arrival",
+   "deciding_idea": "a = g sin(theta)/(1 + k^2/R^2), independent of mass and radius; time varies as sqrt(1 + k^2/R^2), so the smaller k^2/R^2 arrives first (sphere, disc, ring) and rolling takes longer than sliding.",
+   "trap": "a = g sin(theta); letting mass or radius decide the order; inverting the ratio of times.",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 9,
+   "n_2019_26": 8,
+   "years": {
+    "2007": 1,
+    "2021": 4,
+    "2024": 2,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 4.605,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-KQJHwKrZeCnzHTDE",
+    "jee-hostserver001-1krpq8sv4",
+    "jee-hostserver001-1krsu72qd",
+    "jee-hostserver001-Aejy47VGdRb9oO108b1kmkaney0",
+    "pyq-jm-2021-03-17-s1-q29",
+    "jee-hostserver001-jaoe38c1lsf22kej",
+    "jee-hostserver001-luxwdn7o",
+    "jee-hostserver001-m6ulvpn1",
+    "jee-hostserver001-m6v42h24"
+   ],
+   "topic": "Rolling Motion",
+   "subtopic": "Rolling down an incline",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 5,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 12,
+   "bhokal_topic": "Rolling Motion",
+   "bhokal_subtopic": "Rolling down an incline",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 12,
+    "what": "incline with the angle marked"
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "variety: body rolling down a rough incline: a = g sin / (1 + k^2/R^2); order of reaching the bottom; time to reach the bottom with and without sliding",
+   "variants": [
+    "body rolling down a rough incline: a = g sin / (1 + k^2/R^2)",
+    "order of reaching the bottom",
+    "time to reach the bottom with and without sliding"
+   ],
+   "anchor": "jee-hostserver001-m6ulvpn1",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6ulvpn1",
+    "medium": "jee-hostserver001-luxwdn7o"
+   }
+  },
+  {
+   "id": "RM39b",
+   "name": "Rolling on an incline by energy: speed at the bottom and height climbed",
+   "deciding_idea": "M g h = 1/2 M v^2 (1 + k^2/R^2): v^2 = 2 g h/(1 + k^2/R^2) going down and h = v^2 (1 + k^2/R^2)/2g going up; the height reached identifies the body.",
+   "trap": "Leaving out the rotational KE (h = v^2/2g); the body with larger k^2/R^2 climbs higher, not lower; ring versus disc factors mixed.",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.837,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-q0YU7wqrVKQpxnGph0LZi",
+    "jee-hostserver001-1krqf0jpc",
+    "jee-hostserver001-1l6dxzpz1",
+    "jee-hostserver001-lv0vy02i",
+    "jee-hostserver001-m9ghxmzt",
+    "jee2025-jee_main_2025_2301_s1_q26",
+    "pyq-jm-2026-04-05-s2-q31"
+   ],
+   "topic": "Rolling Motion",
+   "subtopic": "Rolling down an incline",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 1,
+    "medium": 6,
+    "hard": 0
+   },
+   "pic_share": 29,
+   "bhokal_topic": "Rolling Motion",
+   "bhokal_subtopic": "Rolling down an incline",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 29,
+    "what": "incline or curved path with heights"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "speed at the bottom by energy",
+    "height reached up a rough incline",
+    "curved path: v at a height"
+   ],
+   "anchor": "jee-hostserver001-lv0vy02i",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv0vy02i",
+    "medium": "jee-hostserver001-m9ghxmzt"
+   }
+  },
+  {
+   "id": "RM40",
+   "name": "Smooth incline exception: no friction, no torque, spin unchanged",
+   "deciding_idea": "Without friction nothing changes the spin: every shape slides with a = g sin(theta), and a rolling body moving onto a smooth incline converts only its translational KE (h = v^2/2g).",
+   "trap": "Applying the rolling factor (1 + k^2/R^2); converting the rotational KE into height.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.645,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-atNumTaIjE3kMyJr",
+    "pyq-jm-2024-02-01-s2-phy-05"
+   ],
+   "topic": "Rolling Motion",
+   "subtopic": "Rolling down an incline",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Rolling Motion",
+   "bhokal_subtopic": "Rolling down an incline",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "incline with bodies released"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "frictionless incline: spin unchanged, only translation",
+    "bodies released on a smooth incline: order of arrival"
+   ],
+   "anchor": "pyq-jm-2024-02-01-s2-phy-05",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2024-02-01-s2-phy-05-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-02-01-s2-phy-05"
+   }
+  },
+  {
+   "id": "RM41",
+   "name": "Rolling under an applied force or string (spool, yo-yo, pulled wheel)",
+   "deciding_idea": "Write F and friction equations (or torque about the contact point) with a = alpha R; a yo-yo/cylinder on a string uses the contact point or energy with 1/2 M v^2 (1 + k^2/R^2).",
+   "trap": "Wrong direction or size of friction; taking torque about the centre without friction.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.197,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-IV0U97rDEiJcSEdkhLKlq",
+    "jee-hostserver001-wQEYxGZIs3cHnLxTc61kmlw4y83",
+    "pyq-jm-2022-07-27-s2-phy-29",
+    "pyq-jm-2025-04-03-s1-phy-19",
+    "pyq-jm-2026-04-06-s2-phy-28"
+   ],
+   "topic": "Rolling Motion",
+   "subtopic": "Rolling under an external force: pulled wheel, spool and yo-yo",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 80,
+   "bhokal_topic": "Rolling Motion",
+   "bhokal_subtopic": "Rolling under an external force: pulled wheel, spool and yo-yo",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 80,
+    "what": "wheel or sphere on a surface with the force at a marked point"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "spool or yo-yo pulled by a string",
+    "sphere pulled by a force at the top: a and friction",
+    "hard form: force at a height with the direction of friction to be found"
+   ],
+   "anchor": "pyq-jm-2025-04-03-s1-phy-19",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2025-04-03-s1-phy-19-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-04-03-s1-phy-19",
+    "hard": "jee-hostserver001-wQEYxGZIs3cHnLxTc61kmlw4y83"
+   }
+  },
+  {
+   "id": "RM42",
+   "name": "Kinetic energy of a system = KE of the COM + KE relative to the COM",
+   "deciding_idea": "K_total = 1/2 M v_cm^2 + sum 1/2 m v'^2 (for two bodies 1/2 mu v_rel^2); the same split gives rolling KE = translational + rotational about the centre.",
+   "trap": "Thinking the total KE is only 1/2 M v_cm^2; saying both forms cannot be true together.",
+   "level": "2",
+   "shape": "statements",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (held-out Q286)",
+   "question_ids": [
+    "pyq-jm-2026-01-22-s2-q36"
+   ],
+   "topic": "Linear Momentum and Impulse",
+   "subtopic": "Momentum and kinetic energy relations",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Linear Momentum and Impulse",
+   "bhokal_subtopic": "Momentum and kinetic energy relations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "KE of a system = K_cm + K relative to COM, statement"
+   ],
+   "anchor": "pyq-jm-2026-01-22-s2-q36",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/rotational-motion/anchor_imgs/pyq-jm-2026-01-22-s2-q36.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-22-s2-q36"
+   }
+  },
+  {
+   "id": "RM43",
+   "name": "Perpendicular axis theorem for a lamina: I_z = I_x + I_y",
+   "deciding_idea": "For a flat body only, with x and y in its plane and all three axes through one point: gives disc/ring about a diameter, a square plate about its diagonal or an in-plane central axis (all M a^2/12).",
+   "trap": "Applying it to a solid (sphere, cylinder); axes not meeting at one point; taking the diagonal value different from the central in-plane value.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (parallel and perpendicular axes theorems are named); draft has only recall of diameter values (Q001, Q122, Q194 use it in passing)",
+   "question_ids": [],
+   "topic": "",
+   "subtopic": "",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "bhokal",
+   "picture": {
+    "need": "depends",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "lamina: I_z = I_x + I_y, find I about another in-plane axis"
+   ]
+  },
+  {
+   "id": "RM44",
+   "name": "Friction needed for rolling on an incline (minimum mu, size and direction)",
+   "deciding_idea": "For rolling without slipping f = M g sin(theta)/(1 + R^2/k^2), static and up the incline whether the body goes up or down; this needs mu >= tan(theta)/(1 + R^2/k^2).",
+   "trap": "f = mu M g cos(theta); reversing the friction when the body rolls upward; saying friction does work in pure rolling.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (rolling motion); standard AIEEE/JEE Main idea, exact year not known; Q148 (RM41) asks friction with a string",
+   "question_ids": [],
+   "topic": "",
+   "subtopic": "",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "bhokal",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "minimum mu for rolling on an incline"
+   ]
+  },
+  {
+   "id": "RM45",
+   "name": "Toppling versus sliding of a block (where the normal reaction acts)",
+   "deciding_idea": "A block pushed at height h slides when F = mu M g and topples about the far edge when F h = M g (half the base); whichever needs the smaller force happens first (on an incline: tan(theta) = mu versus base/height).",
+   "trap": "Keeping the normal reaction at the centre; taking torques about the centre instead of the tipping edge.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (equilibrium of rigid bodies); JEE Advanced staple, not certain of a JEE Main year",
+   "question_ids": [],
+   "topic": "",
+   "subtopic": "",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "bhokal",
+   "picture": {
+    "need": "yes",
+    "share": 0,
+    "what": "block with a force applied at a height"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "block on a rough floor pushed by a force: topple or slide first"
+   ]
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 277,
+  "real_mix": {
+   "easy": 37,
+   "medium": 50,
+   "hard": 14
+  },
+  "real_pic_share": 28,
+  "anchor_mix": {
+   "easy": 37,
+   "medium": 49,
+   "hard": 14
+  },
+  "n_anchors": 57,
+  "types_in_scope": 60,
+  "types_test_count_2": 6,
+  "questions_if_all_asked": 66,
+  "types_picture_yes": 18,
+  "types_picture_depends": 14
+ },
+ "upgrade": {
+  "date": "2026-12-09",
+  "gap_notes": {},
+  "notes": "No REAL GAPS in the pack (37 subtopics, all covered). RM43-45 have no real questions: kept as written, picture need set by judgement.",
+  "warnings": []
+ }
+}

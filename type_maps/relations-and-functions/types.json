@@ -1,0 +1,2953 @@
+{
+ "chapter": "Relations and Functions",
+ "subject": "Mathematics",
+ "slug": "relations-and-functions",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "34 draft types became 49 (48 in syllabus). Splits: grab-bags RF06, RF17, RF24, RF31, also RF01, RF03, RF25. New: piecewise composites (4 questions in 2024), onto counts, monotone counts (Q154), f = f^-1 (Q165), x with [x] in a domain (two 2026 questions). Q020, Q135 moved to RF14; RF20/RF21 redrawn as evaluate vs recover. Unsure: RF48 and RF49 have no Bhokal question (RF49 asked 2019, 2021); RF26 periods last asked 2002; RF33 binary operations marked out of syllabus. Q032, Q035, Q129 are other-chapter ideas left in place; RF34 also sits in the sets-and-relations map. Teacher: check level bands of the one-question types RF35, RF45, RF47.",
+ "held_out_fit": "14/15 = 93%",
+ "n_types": 49,
+ "n_questions_placed": 168,
+ "warnings": [],
+ "types": [
+  {
+   "id": "RF01",
+   "name": "Substituting a value or a related expression into the formula and simplifying",
+   "deciding_idea": "Put the given number or expression (such as 2x/(1+x^2)) in place of x and simplify until the result is a number, a constant or a multiple of f(x).",
+   "trap": "Mis-simplifying the log or trig expression after substituting; when summing f over a set, including integers that fail the stated condition.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Function basics and domain",
+   "subtopic": "Meaning of a function and evaluating it at given values",
+   "variants": [
+    "f(2x/(1+x^2)) in terms of f(x) for a log function",
+    "f_k built from sin^k + cos^k: f_4 - f_6 is a constant",
+    "sum of f(n) over the integers n allowed by |f(n)| <= c",
+    "f given as a determinant that collapses to a simple form"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 2,
+    "2020": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.091,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-7T8qHanHgmWJe870g3Bhs",
+    "jee-hostserver001-yAWIEwUDWnjs2sVq2ejMn",
+    "jee-hostserver001-kmmWFv4B3ZGx0zoZFq7k9k2k5khqkpe",
+    "jee-hostserver001-1l6jeicx4"
+   ],
+   "bhokal_topic": "Function basics and domain",
+   "bhokal_subtopic": "Meaning of a function and evaluating it at given values",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6jeicx4",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6jeicx4"
+   }
+  },
+  {
+   "id": "RF35",
+   "name": "Function defined only at whole numbers (nPr, nCr): finite domain, list the range",
+   "deciding_idea": "nPr and nCr need whole numbers with n >= r >= 0, so only a few x are allowed; find them and list f at each one.",
+   "trap": "Treating x as real and answering with an interval; forgetting the condition r <= n.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Function basics and domain",
+   "subtopic": "Meaning of a function and evaluating it at given values",
+   "variants": [
+    "range of (7-x)P(x-3)",
+    "nCr form such as (16-x)C(2x-1): domain first, then the values",
+    "domain and range both asked"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2004": 1
+   },
+   "last": 2004,
+   "importance": 0.007,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-twJaTXmPzxEKgG6b"
+   ],
+   "bhokal_topic": "Function basics and domain",
+   "bhokal_subtopic": "Meaning of a function and evaluating it at given values",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-twJaTXmPzxEKgG6b",
+   "anchor_level": "medium",
+   "anchor_year": "2004",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-twJaTXmPzxEKgG6b"
+   }
+  },
+  {
+   "id": "RF02",
+   "name": "Pair-sum symmetry f(x) + f(a - x) = constant in a long sum",
+   "deciding_idea": "Show that f(x) + f(a - x) is a constant (a = 1, 2 or 4, read from the exponents), pair the first and last terms of the sum, and add the unpaired middle term separately.",
+   "trap": "Assuming the partner is always 1 - x, or forgetting the unpaired middle term when the number of terms is odd.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Function basics and domain",
+   "subtopic": "Meaning of a function and evaluating it at given values",
+   "variants": [
+    "f(k/n) for k = 1..n-1 with pair sum 1",
+    "sum runs to (2n-1)/n, so the partner is 2 - x and the middle term f(1) stands alone",
+    "pair sum must be found first (f(x) + f(4 - x) = 1/2 after simplifying f) and the answer is scaled"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.249,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-TBP1H0CdJEYh9UShXc1klt7f0ou",
+    "jee-hostserver001-1l57ovytd",
+    "jee-hostserver001-1ldwwwfha",
+    "jee-hostserver001-m6ulvpm1",
+    "jee-hostserver001-m6w9o4oy"
+   ],
+   "bhokal_topic": "Function basics and domain",
+   "bhokal_subtopic": "Meaning of a function and evaluating it at given values",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: f(k/n) for k = 1..n-1 with pair sum 1; sum runs to (2n-1)/n, so the partner is 2 - x and the middle term f(1) stands alone; pair sum must be found first (f(x) + f(4 - x) = 1/2 after simplifying f) and the answer is scaled",
+   "anchor": "jee-hostserver001-m6ulvpm1",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-m6ulvpm1"
+   }
+  },
+  {
+   "id": "RF03",
+   "name": "Domain: roots, fractions and modulus (intersect every condition)",
+   "deciding_idea": "Write root >= 0 (strictly > 0 in a denominator) and denominator != 0 for every piece, solve each inequality and take the common part; for f+g, f/g use the common domain and drop the zeros of the divisor.",
+   "trap": "Keeping an end point where a denominator is zero; missing that |x| - x > 0 only for x < 0.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Function basics and domain",
+   "subtopic": "Domain of algebraic functions: roots, fractions and polynomial inequalities",
+   "variants": [
+    "1/sqrt(|x| - x) or 1/sqrt(x + |x|) (easy)",
+    "two terms, each a quadratic under a root: intersect",
+    "common domain of f+g, f-g, f/g, g/f (easy)",
+    "root term beside a log term: intersect, then compute with the end points"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2011": 1,
+    "2021": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.003,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-IuZ2hfWBOzl3se7H",
+    "jee-hostserver001-pDG9X0KeEGgr6xvj4v1kmlj1fg6",
+    "jee-hostserver001-lsam05oo",
+    "jee-hostserver001-m9e5j1ha"
+   ],
+   "bhokal_topic": "Function basics and domain",
+   "bhokal_subtopic": "Domain of algebraic functions: roots, fractions and polynomial inequalities",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9e5j1ha",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-pDG9X0KeEGgr6xvj4v1kmlj1fg6",
+    "medium": "jee-hostserver001-m9e5j1ha"
+   }
+  },
+  {
+   "id": "RF36",
+   "name": "Domain with the greatest integer [x] alone: solve for the integer, then turn back into x-intervals",
+   "deciding_idea": "Put t = [x], solve the inequality for the integer t, then convert: [x] >= k means x >= k, [x] <= k means x < k+1.",
+   "trap": "Writing [x] > 5 as x > 5 (it is x >= 6) or [x] <= 2 as x <= 2 (it is x < 3).",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Function basics and domain",
+   "subtopic": "Domain of algebraic functions: roots, fractions and polynomial inequalities",
+   "variants": [
+    "1/sqrt([x]^2 - 3[x] - 10)",
+    "root of a fraction in |[x]|: sign chart in the integer, answer a union whose end points are added (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-20-s1-mat-12",
+    "jee-hostserver001-1lgsw05gr"
+   ],
+   "bhokal_topic": "Function basics and domain",
+   "bhokal_subtopic": "Domain of algebraic functions: roots, fractions and polynomial inequalities",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-07-20-s1-mat-12",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/relations-and-functions/anchor_imgs/pyq-jm-2021-07-20-s1-mat-12.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgsw05gr",
+    "hard": "pyq-jm-2021-07-20-s1-mat-12"
+   }
+  },
+  {
+   "id": "RF04",
+   "name": "Domain: logarithms (argument, base and nested layers)",
+   "deciding_idea": "Argument > 0 at every layer, base > 0 and not 1; for a log of a log the inner log must itself be positive, and under a square root the log must be >= 0 (the inequality flips when the base is below 1).",
+   "trap": "Forgetting base != 1 (it removes a point), or not flipping the inequality for a base between 0 and 1.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Function basics and domain",
+   "subtopic": "Domain of logarithmic and exponential functions, including nested logarithms",
+   "variants": [
+    "log of a cubic or a fraction beside a rational term",
+    "variable base log_(g(x)) h(x): base conditions give excluded points",
+    "nested logs: log(1 - log(...)) or a triple nest",
+    "square root of a log with base below 1 and a modulus inside (2026)",
+    "two domains found separately, end points combined"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2003": 1,
+    "2023": 1,
+    "2025": 3,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 6.018,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jKHkNWI2VphTKzW4",
+    "jee-hostserver001-1ldsvexaq",
+    "jee-hostserver001-m6qhb2ff",
+    "jee-hostserver001-m9fnuscl",
+    "jee-hostserver001-m9gxgcq5",
+    "pyq-jm-2026-01-24-s1-q19",
+    "pyq-jm-2026-04-02-s1-q21"
+   ],
+   "bhokal_topic": "Function basics and domain",
+   "bhokal_subtopic": "Domain of logarithmic and exponential functions, including nested logarithms",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-04-02-s1-q21",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/relations-and-functions/anchor_imgs/pyq-jm-2026-04-02-s1-q21.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s1-q19",
+    "hard": "pyq-jm-2026-04-02-s1-q21"
+   }
+  },
+  {
+   "id": "RF05",
+   "name": "Domain: sin^-1 or cos^-1 of an expression (-1 <= g(x) <= 1), intersected with the other terms",
+   "deciding_idea": "Write -1 <= g(x) <= 1, solve the two inequalities (for a fraction bring everything to one side and use a sign chart), then intersect with the log, root and denominator conditions of the other terms.",
+   "trap": "Cross-multiplying by a denominator whose sign is unknown; forgetting the single point removed by 1/log(...) or by a zero denominator.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Function basics and domain",
+   "subtopic": "Domain of trigonometric and inverse trigonometric functions",
+   "variants": [
+    "linear or log argument (easy, old AIEEE form; since 2019 only medium and hard)",
+    "linear-over-linear fraction alone: domain is R minus an interval",
+    "fraction inside sin^-1/cos^-1 plus a log of another fraction: intersect (hard)",
+    "quadratic-over-linear fraction (hard)",
+    "an extra term 1/log(...) or {log(...)}^-1 removes one point"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 10,
+   "n_2019_26": 7,
+   "years": {
+    "2002": 1,
+    "2004": 1,
+    "2007": 1,
+    "2023": 1,
+    "2024": 3,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.709,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xkNnw5MPjtXPCYQ0",
+    "jee-hostserver001-htONhxhNRHk21CjA",
+    "jee-hostserver001-1lgyq24t0",
+    "jee-hostserver001-1lsg4mhuk",
+    "jee-hostserver001-luy6z50x",
+    "jee-hostserver001-m9dmz9ah",
+    "jee-hostserver001-m9fnuqfr",
+    "pyq-jm-2026-01-22-s1-q06",
+    "jee-hostserver001-d90DFXOHvtSgLUje",
+    "jee-hostserver001-1lsgb11sw"
+   ],
+   "bhokal_topic": "Function basics and domain",
+   "bhokal_subtopic": "Domain of trigonometric and inverse trigonometric functions",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-22-s1-q06",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/relations-and-functions/anchor_imgs/pyq-jm-2026-01-22-s1-q06.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-luy6z50x",
+    "hard": "pyq-jm-2026-01-22-s1-q06"
+   }
+  },
+  {
+   "id": "RF06",
+   "name": "Domain: cosec^-1 or sec^-1 (needs |g(x)| >= 1, the opposite of sin^-1)",
+   "deciding_idea": "cosec^-1 and sec^-1 accept only |g(x)| >= 1, so solve g >= 1 or g <= -1 and join; then intersect with the other terms (sqrt(x - [x]) in a denominator removes every integer).",
+   "trap": "Using -1 <= g <= 1 as for sin^-1; forgetting that x - [x] > 0 throws out the integers.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Function basics and domain",
+   "subtopic": "Domain of trigonometric and inverse trigonometric functions",
+   "variants": [
+    "cosec^-1((1+x)/x)",
+    "cosec^-1 x over sqrt(x - [x])",
+    "sec^-1 of a linear fraction"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-gQxMfOaeoMVTTKD7A61kmlivagb",
+    "pyq-jm-2021-08-26-s2-q61"
+   ],
+   "bhokal_topic": "Function basics and domain",
+   "bhokal_subtopic": "Domain of trigonometric and inverse trigonometric functions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-gQxMfOaeoMVTTKD7A61kmlivagb",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-gQxMfOaeoMVTTKD7A61kmlivagb"
+   }
+  },
+  {
+   "id": "RF37",
+   "name": "Domain: a condition on the VALUE of an inverse-trig function (under a root, in a denominator, inside another inverse trig)",
+   "deciding_idea": "First the usual -1..1 condition, then translate the outer demand on the value: sqrt(sin^-1 u) in a denominator needs 0 < u <= 1; an inverse trig inside another needs its scaled value to lie in [-1, 1].",
+   "trap": "Stopping at -1 <= u <= 1 and ignoring that the value must be positive or non-zero; mis-solving |1/(4x^2 - 1)| <= 1.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Function basics and domain",
+   "subtopic": "Domain of trigonometric and inverse trigonometric functions",
+   "variants": [
+    "cos^-1 of a root over sqrt(sin^-1(...))",
+    "cos^-1 of (2 sin^-1(...)/pi)",
+    "1/cos^-1(...) removes the point where the argument is 1"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-22-s2-q61",
+    "pyq-jm-2022-06-29-s1-mat-15"
+   ],
+   "bhokal_topic": "Function basics and domain",
+   "bhokal_subtopic": "Domain of trigonometric and inverse trigonometric functions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-29-s1-mat-15",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/relations-and-functions/anchor_imgs/pyq-jm-2022-06-29-s1-mat-15.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-29-s1-mat-15"
+   }
+  },
+  {
+   "id": "RF38",
+   "name": "Domain when x and [x] sit together inside sin^-1 or cos^-1: case on the integer part",
+   "deciding_idea": "Write x = n + f with n = [x], 0 <= f < 1; the bound -1 <= (ax + b[x])/c <= 1 becomes a condition on f for each integer n; keep the n that leave room and join the pieces.",
+   "trap": "Treating [x] as x; forgetting that f < 1 makes one end open.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Function basics and domain",
+   "subtopic": "Domain of trigonometric and inverse trigonometric functions",
+   "variants": [
+    "sin^-1((x + [x])/3): answer [alpha, beta)",
+    "cos^-1((4x + 2[x])/3): answer [alpha, beta]"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 2.5,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026, two questions (Q163, Q168); none in 2002-2025",
+   "question_ids": [
+    "pyq-jm-2026-04-04-s1-q01",
+    "pyq-jm-2026-04-06-s1-q01"
+   ],
+   "bhokal_topic": "Function basics and domain",
+   "bhokal_subtopic": "Domain of trigonometric and inverse trigonometric functions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s1-q01",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/relations-and-functions/anchor_imgs/pyq-jm-2026-04-04-s1-q01.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-04-s1-q01"
+   }
+  },
+  {
+   "id": "RF07",
+   "name": "Domain and range of f o g: the inner output must fit the outer function",
+   "deciding_idea": "Domain of f o g = the x in the domain of g whose g(x) lies in the domain of f; for the range, find the set of values g takes on the given interval and push that set through f.",
+   "trap": "Using the domain of f for x, forgetting the domain of g itself, or cancelling a factor in g and losing the removed point.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Composite and inverse functions",
+   "subtopic": "Domain and range of a composite function",
+   "variants": [
+    "outer log or sin^-1, inner rational: solve g(x) > 0 or -1 <= g(x) <= 1",
+    "outer rational: g(x) must avoid the pole of f",
+    "inner function with a removable point redefined by its limit",
+    "range of f o g on a closed interval, using that f and g are monotonic there"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.968,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-26-s2-mat-17",
+    "jee-hostserver001-jaoe38c1lscna9if",
+    "jee-hostserver001-m6srmy6o",
+    "jee-hostserver001-m9ghxlwp"
+   ],
+   "bhokal_topic": "Composite and inverse functions",
+   "bhokal_subtopic": "Domain and range of a composite function",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: outer log or sin^-1, inner rational: solve g(x) > 0 or -1 <= g(x) <= 1; outer rational: g(x) must avoid the pole of f; inner function with a removable point redefined by its limit; range of f o g on a closed interval, using that f and g are monotonic there",
+   "anchor": "jee-hostserver001-m6srmy6o",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-m6srmy6o"
+   }
+  },
+  {
+   "id": "RF08",
+   "name": "Range of trigonometric expressions (bounded sin and cos)",
+   "deciding_idea": "Reduce to one bounded quantity: a sin x + b cos x lies between -sqrt(a^2+b^2) and +sqrt(a^2+b^2), or put t = sin^2 x in [0,1]; then carry the bounds through the reciprocal or the fraction.",
+   "trap": "Not reversing the order of the bounds on taking a reciprocal; letting t run over all reals instead of [0,1].",
+   "level": "1-4",
+   "shape": "numerical",
+   "topic": "Range and extreme values",
+   "subtopic": "Range of trigonometric expressions",
+   "variants": [
+    "a sin x + b cos x + c (easy)",
+    "1/(c + sin kx) or 1/(c + sin kx + cos kx)",
+    "fraction in sin^4 and cos^2: substitute t and use monotonicity on [0,1] (hard)",
+    "range then used in an AM/GM or GP follow-up"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2004": 1,
+    "2024": 3
+   },
+   "last": 2024,
+   "importance": 1.927,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-yihWYw1MdWfWneMT",
+    "jee-hostserver001-luxwcbm5",
+    "jee-hostserver001-lv5gt1wc",
+    "jee-hostserver001-lvb294cr"
+   ],
+   "bhokal_topic": "Range and extreme values",
+   "bhokal_subtopic": "Range of trigonometric expressions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-luxwcbm5",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lvb294cr",
+    "medium": "jee-hostserver001-luxwcbm5",
+    "hard": "jee-hostserver001-lv5gt1wc"
+   }
+  },
+  {
+   "id": "RF09",
+   "name": "Range of a rational function by y = f(x) and discriminant >= 0",
+   "deciding_idea": "Put y = f(x), cross-multiply to a quadratic in x, demand discriminant >= 0 for real x, then check the y that makes the x^2 coefficient vanish and any y reached only at an excluded x.",
+   "trap": "Not checking the value of y that turns the quadratic into a linear equation, or keeping a y reached only at an excluded point.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Range and extreme values",
+   "subtopic": "Range of quadratic and rational functions",
+   "variants": [
+    "quadratic over quadratic with two excluded points (hard)",
+    "linear over quadratic: range is two rays (-inf, a] U [b, inf)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ldo7i3kx",
+    "jee-hostserver001-m9dp7bmn"
+   ],
+   "bhokal_topic": "Range and extreme values",
+   "bhokal_subtopic": "Range of quadratic and rational functions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ldo7i3kx",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9dp7bmn",
+    "hard": "jee-hostserver001-ldo7i3kx"
+   }
+  },
+  {
+   "id": "RF10",
+   "name": "Range of step-type functions ([x], ceiling, {x}, signum): work piece by piece",
+   "deciding_idea": "Split the domain into intervals on which the integer part (or the sign) is constant, find the values on each piece and take the union.",
+   "trap": "Missing or wrongly including an end value where the step jumps; for signum, missing a quadrant.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Range and extreme values",
+   "subtopic": "Range of functions with modulus, greatest integer or fractional part",
+   "variants": [
+    "[x]/(1+x^2) on [2,6): union of small intervals (hard)",
+    "1/sqrt(ceil(x) - x): domain and range both, then two statements (hard)",
+    "|t| + [t] with t a quadratic: least value on an interval",
+    "sum of Sgn(sin x), Sgn(cos x), Sgn(tan x), Sgn(cot x): quadrant by quadrant (2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2023": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.786,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldprz63h",
+    "jee-hostserver001-1lh2ylef4",
+    "jee-hostserver001-ldo9i6yu",
+    "pyq-jm-2026-01-28-s2-q20"
+   ],
+   "bhokal_topic": "Range and extreme values",
+   "bhokal_subtopic": "Range of functions with modulus, greatest integer or fractional part",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldprz63h",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-28-s2-q20",
+    "hard": "jee-hostserver001-1ldprz63h"
+   }
+  },
+  {
+   "id": "RF11",
+   "name": "Range of a log, exponential or inverse-trig of an inner expression",
+   "deciding_idea": "Find the range of the inner expression first, then push it through the outer function, which is monotonic (decreasing when the log base is below 1).",
+   "trap": "Not cutting the inner range to where the outer function is defined; x^2/(x^2+1) never reaches 1, so one end stays open.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Range and extreme values",
+   "subtopic": "Range of exponential, logarithmic and inverse trigonometric functions",
+   "variants": [
+    "log of a trig sum that simplifies to c + k sin x or c + k cos x",
+    "sin^-1 of x^2/(x^2+1): half-open range",
+    "reverse: range given, find the parameter m sitting in the base and the argument (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.352,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kto99h4t",
+    "jee-hostserver001-1ldu5gt5g",
+    "jee-hostserver001-1lgoxs5ux"
+   ],
+   "bhokal_topic": "Range and extreme values",
+   "bhokal_subtopic": "Range of exponential, logarithmic and inverse trigonometric functions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgoxs5ux",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgoxs5ux",
+    "hard": "jee-hostserver001-1ldu5gt5g"
+   }
+  },
+  {
+   "id": "RF12",
+   "name": "Greatest and least values by squaring, AM-GM or a known peak",
+   "deciding_idea": "For sqrt(a - x) + sqrt(b + x) square it: y^2 = constant + 2 sqrt(product), so bound the product; for forms like x^(1/x) use where the function peaks to compare two numbers.",
+   "trap": "Giving only the maximum and forgetting the minimum at the end points; using AM-GM where equality cannot hold.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Range and extreme values",
+   "subtopic": "Greatest and least values of a function by bounds and AM-GM",
+   "variants": [
+    "range of sqrt(3 - x) + sqrt(2 + x)",
+    "maximum of (1/x)^(2x) at x = 1/e used to compare e^pi and pi^e (needs a derivative, hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.152,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ldqy1wog",
+    "jee-hostserver001-lvb29471"
+   ],
+   "bhokal_topic": "Range and extreme values",
+   "bhokal_subtopic": "Greatest and least values of a function by bounds and AM-GM",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ldqy1wog",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-ldqy1wog",
+    "hard": "jee-hostserver001-lvb29471"
+   }
+  },
+  {
+   "id": "RF13",
+   "name": "Finding the co-domain (or set) that makes f onto: co-domain = range",
+   "deciding_idea": "A function is onto exactly when its co-domain equals its range, so find the range on the given domain (end values, turning points, values never reached) and read off the set.",
+   "trap": "Taking only end-point values when the function turns inside the interval; including a value the function never reaches.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Types of functions",
+   "subtopic": "Onto, into and many-one functions: classifying and finding the co-domain",
+   "variants": [
+    "tan^-1(2x/(1-x^2)) on (-1,1): B = (-pi/2, pi/2)",
+    "x^2/(1-x^2) surjective: A = R - [-1,0)",
+    "two onto functions (a cubic with turning points on [0,3], x^n/(x^n+1) on [0,inf)): count the integers in A or B (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2005": 1,
+    "2019": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.219,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-TmvD2W4ixwMufq70",
+    "jee-hostserver001-dfuBeaBmWfo5qPrwGI18hoxe66ijvwpyj7h",
+    "jee2025-jee_main_2025_2801_s2_q16"
+   ],
+   "bhokal_topic": "Types of functions",
+   "bhokal_subtopic": "Onto, into and many-one functions: classifying and finding the co-domain",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-dfuBeaBmWfo5qPrwGI18hoxe66ijvwpyj7h",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-dfuBeaBmWfo5qPrwGI18hoxe66ijvwpyj7h",
+    "hard": "jee2025-jee_main_2025_2801_s2_q16"
+   }
+  },
+  {
+   "id": "RF14",
+   "name": "Classifying a real formula function: one-one or many-one, onto or into",
+   "deciding_idea": "One-one: f is strictly monotonic (derivative keeps one sign) or f(a) = f(b) forces a = b; many-one: an even function, or y = f(x) giving two x. Onto: compare the range with the stated co-domain.",
+   "trap": "Calling x/(1+x^2) or a quadratic-over-quadratic one-one; calling a one-one Mobius function onto although it misses one value.",
+   "level": "2-4",
+   "shape": "statements",
+   "topic": "Types of functions",
+   "subtopic": "Onto, into and many-one functions: classifying and finding the co-domain",
+   "variants": [
+    "cubic with positive derivative: one-one and onto (easy, 2009 form)",
+    "x/(1+x^2) into [-1/2, 1/2]: onto but not one-one",
+    "Mobius type 2x/(x-1), or f(g(x)) that reduces to one: one-one, not onto",
+    "quadratic over quadratic on R: many-one, range by discriminant",
+    "tanh type (2^x - 2^-x)/(2^x + 2^-x) with a co-domain that is too big",
+    "two statements: x/(1+|x|) one-one, a quadratic-over-quadratic many-one (hard, 2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 6,
+   "years": {
+    "2009": 1,
+    "2017": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.994,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-PjsG1USbhMNW1Hsh",
+    "jee-hostserver001-i3Uk81JW5dW81psdZCrdJ",
+    "jee-hostserver001-CctLvYFl1Ev2YXQG8W1klrexqta",
+    "jee-hostserver001-1l58ex9ng",
+    "jee-hostserver001-lvc57nwe",
+    "pyq-jm-2026-01-28-s2-q09",
+    "jee-hostserver001-KGE8ikCoX9SUExIo",
+    "jee-hostserver001-m6v43dd6"
+   ],
+   "bhokal_topic": "Types of functions",
+   "bhokal_subtopic": "Onto, into and many-one functions: classifying and finding the co-domain",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 5,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-m6v43dd6",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6v43dd6",
+    "hard": "pyq-jm-2026-01-28-s2-q09"
+   }
+  },
+  {
+   "id": "RF15",
+   "name": "Classifying a function on the natural numbers given by a rule or by cases",
+   "deciding_idea": "List the first few values: a repeated value means many-one, a missed value means not onto; for case-wise rules check that the pieces neither overlap nor leave gaps.",
+   "trap": "Assuming a case-wise rule is one-one because each piece is; forgetting the domain is N - {1} or that 0 is not in N.",
+   "level": "1-3",
+   "shape": "statements",
+   "topic": "Types of functions",
+   "subtopic": "Onto, into and many-one functions: classifying and finding the co-domain",
+   "variants": [
+    "odd/even cases from N to Z: one-one and onto",
+    "x - 5[x/5] (a remainder): neither",
+    "three cases by n mod 4: onto but not one-one",
+    "highest prime factor of n (easy)",
+    "f + g with f = largest exponent in the prime factorisation"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2003": 1,
+    "2017": 1,
+    "2022": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.599,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-TXeVoSP3SOStAzKB",
+    "jee-hostserver001-igQxD7UV54aBTe7EncVNQ",
+    "jee-hostserver001-1l56640do",
+    "jee-hostserver001-1l6jb0fby",
+    "jee-hostserver001-lsbl9xjw"
+   ],
+   "bhokal_topic": "Types of functions",
+   "bhokal_subtopic": "Onto, into and many-one functions: classifying and finding the co-domain",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l56640do",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsbl9xjw",
+    "medium": "jee-hostserver001-1l56640do"
+   }
+  },
+  {
+   "id": "RF16",
+   "name": "Image and pre-image of a set under a function",
+   "deciding_idea": "g(A) is the pre-image of A (all x with f(x) in A); work out f(S), g(S), then f(g(S)) and g(f(S)) as sets and compare them with each statement.",
+   "trap": "Treating the pre-image as a value of an inverse function; forgetting the negative x in a pre-image under x^2.",
+   "level": "2-3",
+   "shape": "statements",
+   "topic": "Types of functions",
+   "subtopic": "Image and preimage of a set under a function",
+   "variants": [
+    "pre-image of [0,4] under x^2 statements"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-9RGTj3z7ViLdFImDSD3rsa0w2w9jwxrfvb9"
+   ],
+   "bhokal_topic": "Types of functions",
+   "bhokal_subtopic": "Image and preimage of a set under a function",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-9RGTj3z7ViLdFImDSD3rsa0w2w9jwxrfvb9",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-9RGTj3z7ViLdFImDSD3rsa0w2w9jwxrfvb9"
+   }
+  },
+  {
+   "id": "RF17",
+   "name": "Counting one-one and many-one functions (nPm, total minus one-one, a value forced into the range)",
+   "deciding_idea": "All functions n^m, one-one nPm, many-one = total - one-one; 'k is in the range' is counted as (all) - (those that never take k).",
+   "trap": "Subtracting one-one functions that do not meet the range condition; using the permutation the wrong way round.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Types of functions",
+   "subtopic": "Counting functions between finite sets",
+   "variants": [
+    "compare one-one counts from A to B and from A to A x B",
+    "not one-one and 2 in f(A)",
+    "many-one with 1 in f(A)",
+    "set sizes first found from an equation, then count one-one maps"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.23,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-uCRfvNgdGc6yDuxSnqjgy2xukfqfns2t",
+    "jee-hostserver001-G6M026PNBglYe91OIP1klt7gk5q",
+    "jee-hostserver001-luxwdqq9",
+    "jee2025-jee_main_2025_2201_s2_q06"
+   ],
+   "bhokal_topic": "Types of functions",
+   "bhokal_subtopic": "Counting functions between finite sets",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2201_s2_q06",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/relations-and-functions/anchor_imgs/jee2025-jee_main_2025_2201_s2_q06.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2201_s2_q06"
+   }
+  },
+  {
+   "id": "RF40",
+   "name": "Counting onto functions by inclusion-exclusion",
+   "deciding_idea": "Onto functions from m elements to n elements = n^m - C(n,1)(n-1)^m + C(n,2)(n-2)^m - ...; a side condition like f(a) != 1 is handled by symmetry or cases; 'not onto' = total - onto.",
+   "trap": "Taking onto = total - one-one; stopping inclusion-exclusion after one term.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Types of functions",
+   "subtopic": "Counting functions between finite sets",
+   "variants": [
+    "number of functions that are not onto (4 elements to 3)",
+    "onto from 5 to 4 with f(a) != 1 (hard)",
+    "the sets A and B must first be found by solving equations, then count onto (hard, 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2023": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.012,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgyoqd24",
+    "pyq-jm-2026-01-23-s2-q17",
+    "pyq-jm-2026-04-04-s1-q04"
+   ],
+   "bhokal_topic": "Types of functions",
+   "bhokal_subtopic": "Counting functions between finite sets",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-23-s2-q17",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/relations-and-functions/anchor_imgs/pyq-jm-2026-01-23-s2-q17.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-04-s1-q04",
+    "hard": "pyq-jm-2026-01-23-s2-q17"
+   }
+  },
+  {
+   "id": "RF41",
+   "name": "Counting functions with a separate condition on each element: multiply the allowed choices",
+   "deciding_idea": "When the condition speaks about each input on its own (f(x) <= a bound, a in f(a), exactly one of some inputs maps to 1), count the allowed images for each input and multiply.",
+   "trap": "Mixing up which inputs are restricted and which are free; forgetting the factor from the free inputs.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Types of functions",
+   "subtopic": "Counting functions between finite sets",
+   "variants": [
+    "f(x) <= (x-3)^2 + 1 into the perfect squares",
+    "f: A to P(A) with a in f(a), answer written as m^n",
+    "0/1-valued functions with exactly one 1 among the first 98 inputs (easy)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.05,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2401_s2_q24",
+    "jee-hostserver001-1l6klddyv",
+    "jee-hostserver001-1lsgcodrp"
+   ],
+   "bhokal_topic": "Types of functions",
+   "bhokal_subtopic": "Counting functions between finite sets",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lsgcodrp",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2401_s2_q24",
+    "medium": "jee-hostserver001-1lsgcodrp"
+   }
+  },
+  {
+   "id": "RF18",
+   "name": "Counting functions with an equation linking a few values (f(1) + f(2) = f(3) type)",
+   "deciding_idea": "List the value-tuples that satisfy the equation, then give the remaining inputs their free choices (n each, or an arrangement of the unused values for one-one or bijective maps).",
+   "trap": "Missing or double counting a tuple; for one-one maps forgetting the linked values must differ and the rest come only from unused values.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Types of functions",
+   "subtopic": "Counting functions between finite sets",
+   "variants": [
+    "all functions with f(1) + f(2) = f(3)",
+    "bijections with f(1) + f(2) = 3 - f(3)",
+    "one-one maps with a pair sum fixed, f(1) + f(3) = 14",
+    "one-one with a four-term linear relation (hard)",
+    "relation f(n) + f(n+1)/n = 1 fixes every value from f(1): count the valid starts (hard)",
+    "sum condition plus inequalities f(1) >= 3, f(3) <= 4 (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 1,
+    "2022": 2,
+    "2023": 2,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.061,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-22-s2-q81",
+    "jee-hostserver001-1l6dusstk",
+    "pyq-jm-2022-06-24-s1-mat-21",
+    "jee-hostserver001-1ldu4e543",
+    "jee-hostserver001-1lgsw4p1x",
+    "jee-hostserver001-lv7v4o17",
+    "pyq-jm-2026-04-05-s1-q21"
+   ],
+   "bhokal_topic": "Types of functions",
+   "bhokal_subtopic": "Counting functions between finite sets",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-lv7v4o17",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv7v4o17",
+    "hard": "pyq-jm-2026-04-05-s1-q21"
+   }
+  },
+  {
+   "id": "RF19",
+   "name": "Counting functions under a structural rule (f(mn) = f(m)f(n), g o f = f, symmetric two-variable, chain of subsets)",
+   "deciding_idea": "Use the rule to see which values are forced (f(1) = 1, values at products, g fixed on the range of f) and which stay free, then count the free choices.",
+   "trap": "Counting an input as free when the rule already fixes it; forgetting a product must stay inside the set for the rule to bind.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Types of functions",
+   "subtopic": "Counting functions between finite sets",
+   "variants": [
+    "f(mn) = f(m) f(n) on {1..7} or on a set with gaps",
+    "g o f = f: g is the identity on the range of f, free elsewhere",
+    "onto and symmetric f(a,b) = f(b,a) >= a on S x S",
+    "one-one into the power set with f(n) a subset of f(m) for n < m"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 2.089,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ogppq1ohbkBSL5dMSx1kluwzw9x",
+    "pyq-jm-2021-07-27-s1-mat-04",
+    "pyq-jm-2022-06-28-s2-mat-29",
+    "jee-hostserver001-1ldr7zkxa",
+    "jee-hostserver001-ldqyb0zm"
+   ],
+   "bhokal_topic": "Types of functions",
+   "bhokal_subtopic": "Counting functions between finite sets",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: f(mn) = f(m) f(n) on {1..7} or on a set with gaps; g o f = f: g is the identity on the range of f, free elsewhere; onto and symmetric f(a,b) = f(b,a) >= a on S x S; one-one into the power set with f(n) a subset of f(m) for n < m",
+   "anchor": "jee-hostserver001-1ldr7zkxa",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ldr7zkxa"
+   }
+  },
+  {
+   "id": "RF20",
+   "name": "Evaluating a composite directly (right order, then solve or simplify)",
+   "deciding_idea": "Work from the inside out: put g(x) into f (not the other way round), then solve the resulting equation or simplify to the asked value.",
+   "trap": "Composing in the wrong order; in a chain (h o f) o g feeding the raw x to f.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Composite and inverse functions",
+   "subtopic": "Composite functions: evaluating fog and gof",
+   "variants": [
+    "(f o g)(x) = x for linear f and g with large constants",
+    "three-function chain evaluated at an angle, answer written as tan of another angle (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2017": 1,
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.344,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-g5GINXf1pcMuUqCs3v0PL",
+    "jee-hostserver001-l6ARTWKmS9no4QtJ6Q3rsa0w2w9jx5c382k"
+   ],
+   "bhokal_topic": "Composite and inverse functions",
+   "bhokal_subtopic": "Composite functions: evaluating fog and gof",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-l6ARTWKmS9no4QtJ6Q3rsa0w2w9jx5c382k",
+   "anchor_level": "hard",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-l6ARTWKmS9no4QtJ6Q3rsa0w2w9jx5c382k"
+   }
+  },
+  {
+   "id": "RF21",
+   "name": "Finding an unknown function from a given composite",
+   "deciding_idea": "When g o f or f o g is given with one of the functions, put t = g(x) (or solve g(f(x)) = given for f(x)), or peel off the known outer and inner functions with their inverses to isolate the unknown one.",
+   "trap": "Trying g(x) = 0 when that has no solution instead of rewriting in t = g(x); applying the inverses on the wrong side.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Composite and inverse functions",
+   "subtopic": "Composite functions: evaluating fog and gof",
+   "variants": [
+    "g and g o f given: find f at a point",
+    "g and f o g given: rewrite in t = g(x), then find f(0)",
+    "f2 o J o f1 = f3 with the family 1/x, 1 - x, 1/(1 - x): solve for J (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.984,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ZRBU7jlXwR6K9rsXplsf6",
+    "jee-hostserver001-mH9qMoWcAAQdKfLocU7k9k2k5e36adj",
+    "jee-hostserver001-1lgpyd2rn"
+   ],
+   "bhokal_topic": "Composite and inverse functions",
+   "bhokal_subtopic": "Composite functions: evaluating fog and gof",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgpyd2rn",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgpyd2rn",
+    "hard": "jee-hostserver001-ZRBU7jlXwR6K9rsXplsf6"
+   }
+  },
+  {
+   "id": "RF22",
+   "name": "Finding the inverse function and using its values",
+   "deciding_idea": "Set y = f(x), solve for x (for a^x forms solve as a quadratic in a^x or use componendo), swap the letters, and keep the branch that matches the given domain and co-domain; then use it in the asked equation.",
+   "trap": "Keeping the wrong sign of a root on a restricted domain; forgetting the inverse exists only when f is a bijection onto the stated co-domain.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Composite and inverse functions",
+   "subtopic": "Finding the inverse function and its values",
+   "variants": [
+    "linear rule on a restricted set (easy, 2008 form)",
+    "Mobius (x-1)/(x-2): invertible, and its inverse",
+    "(a^x - a^-x)/(a^x + a^-x): inverse is a log (hard)",
+    "equation mixing f^-1 and g^-1: sum of the solutions (hard)",
+    "(f o g)^-1 given: find the parameters (hard)",
+    "quadratic on a half-line: choose the branch"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 4,
+   "years": {
+    "2008": 1,
+    "2018": 1,
+    "2020": 1,
+    "2021": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.615,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Jh1LdFJkemGj6fH0",
+    "jee-hostserver001-NmOxptYb4egNVmQdBRShM",
+    "jee-hostserver001-S9ViRTELMsFpCdXCyu7k9k2k5gzd75n",
+    "jee-hostserver001-3KiVygqDw488GbnoRq1kmjaxjig",
+    "jee-hostserver001-LQM2NmZMuUOeUUPSBE1kmm3nlbt",
+    "jee-hostserver001-1ldv2y8dq"
+   ],
+   "bhokal_topic": "Composite and inverse functions",
+   "bhokal_subtopic": "Finding the inverse function and its values",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: linear rule on a restricted set (easy, 2008 form); Mobius (x-1)/(x-2): invertible, and its inverse; (a^x - a^-x)/(a^x + a^-x): inverse is a log (hard); equation mixing f^-1 and g^-1: sum of the solutions (hard)",
+   "anchor": "jee-hostserver001-1ldv2y8dq",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-3KiVygqDw488GbnoRq1kmjaxjig",
+    "hard": "jee-hostserver001-1ldv2y8dq"
+   }
+  },
+  {
+   "id": "RF23",
+   "name": "One-one and onto behaviour of a composition (invertibility statements)",
+   "deciding_idea": "g o f one-one forces f one-one; g o f onto forces g onto; nothing more follows. Test each statement with this, building a small counterexample when needed.",
+   "trap": "Concluding that both f and g are bijections because g o f is invertible.",
+   "level": "1-4",
+   "shape": "statements",
+   "topic": "Composite and inverse functions",
+   "subtopic": "Invertibility: bijection test and one-one or onto behaviour of compositions",
+   "variants": [
+    "(g o f)^-1 exists: which of f, g must be one-one or onto (easy)",
+    "f(n) = n f(1) on N with an arbitrary g: pick the false statement (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krzn2o7b",
+    "jee-hostserver001-tXk6WTp3s2gOZF5efd1kls4q62e"
+   ],
+   "bhokal_topic": "Composite and inverse functions",
+   "bhokal_subtopic": "Invertibility: bijection test and one-one or onto behaviour of compositions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krzn2o7b",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krzn2o7b",
+    "hard": "jee-hostserver001-tXk6WTp3s2gOZF5efd1kls4q62e"
+   }
+  },
+  {
+   "id": "RF24",
+   "name": "Repeated composition f^n: find the cycle or the pattern and reduce n",
+   "deciding_idea": "Compute f o f, f o f o f until the identity (a cycle of length 3 or 4) or a clear pattern appears, then reduce the large index by the cycle length or write f^n in closed form.",
+   "trap": "Computing far past the cycle; miscounting the index (f_0 versus f_1).",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Composite and inverse functions",
+   "subtopic": "Repeated compositions and fixed points",
+   "variants": [
+    "f_0 = 1/(1-x), f_(n+1) = f_0(f_n): cycle of 3 (hard)",
+    "(x-1)/(x+1): cycle of 4",
+    "a 3-cycle map on N with statements about f o g = f (hard)",
+    "n-fold composite of 2x/sqrt(1+9x^2): pattern for the coefficient (hard)",
+    "common root of f(x) = 0 and f(f(f(f(x)))) = 0 for a quadratic (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2016": 1,
+    "2021": 1,
+    "2022": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.894,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-q6wg32x7mKUhAZRYfi7cS",
+    "jee-hostserver001-1krvzt6at",
+    "jee-hostserver001-1l587b7lt",
+    "jee-hostserver001-1l6f37b3x",
+    "jee-hostserver001-lv2erz8l"
+   ],
+   "bhokal_topic": "Composite and inverse functions",
+   "bhokal_subtopic": "Repeated compositions and fixed points",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv2erz8l",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l587b7lt",
+    "hard": "jee-hostserver001-lv2erz8l"
+   }
+  },
+  {
+   "id": "RF44",
+   "name": "Self-inverse functions f(f(x)) = x (Mobius with a + d = 0, (c - x^n)^(1/n))",
+   "deciding_idea": "Recognise or force f(f(x)) = x: for (ax+b)/(cx+d) it holds exactly when a + d = 0, and (c - x^n)^(1/n) is its own inverse; then every double composite collapses to x.",
+   "trap": "Expanding f(f(x)) in full instead of using a + d = 0; missing that only one value of the parameter works.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Composite and inverse functions",
+   "subtopic": "Repeated compositions and fixed points",
+   "variants": [
+    "find the parameter so that (f o f)(x) = x",
+    "f(f(x)) + f(f(4/x)) with ugly constants: equals x + 4/x, then AM-GM (hard)",
+    "g = f o f is the identity, so (g o g o g)(4) = 4",
+    "f(f(f(x))) + f(f(x)) at a point for (c - x^n)^(1/n)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.151,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-CRBJuTU7aMZV61IoHjjgy2xukg390lo1",
+    "jee-hostserver001-1l5ajukpk",
+    "jee-hostserver001-1lgxszp3h",
+    "jee-hostserver001-jaoe38c1lse52f1r",
+    "jee-hostserver001-1krrqrepo"
+   ],
+   "bhokal_topic": "Composite and inverse functions",
+   "bhokal_subtopic": "Repeated compositions and fixed points",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lse52f1r",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lse52f1r",
+    "hard": "jee-hostserver001-1lgxszp3h"
+   }
+  },
+  {
+   "id": "RF25",
+   "name": "Even and odd functions: testing with f(-x) and using the symmetry",
+   "deciding_idea": "Compute f(-x) and compare with f(x) and -f(x) (rationalise for log(x + sqrt(x^2+1))); odd-function values at points symmetric about 0 cancel; symmetry about the line x = a means f(a+x) = f(a-x).",
+   "trap": "Judging from one or two values; confusing f(a+x) = f(a-x) (mirror line) with f(x+a) = f(x-a) (periodicity).",
+   "level": "1-4",
+   "shape": "statements",
+   "topic": "Even-odd and periodic functions",
+   "subtopic": "Even and odd functions: testing, properties and decomposition",
+   "variants": [
+    "log(x + sqrt(x^2+1)) is odd",
+    "graph symmetric about the line x = 2: pick the relation (easy, written in words)",
+    "odd polynomial with an inverse: the sum of f over an AP with mean zero is 0 (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2003": 1,
+    "2004": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.423,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-eDxALxbmMByHC8s7",
+    "jee-hostserver001-7lH4aEIStXIhkbBM",
+    "jee-hostserver001-1l6m66fbv"
+   ],
+   "bhokal_topic": "Even-odd and periodic functions",
+   "bhokal_subtopic": "Even and odd functions: testing, properties and decomposition",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6m66fbv",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l6m66fbv"
+   }
+  },
+  {
+   "id": "RF45",
+   "name": "Writing a function as even part + odd part",
+   "deciding_idea": "Every f is f1 + f2 with even part f1(x) = (f(x) + f(-x))/2 and odd part f2(x) = (f(x) - f(-x))/2; write the part asked for and simplify the expression built from it.",
+   "trap": "Swapping the two parts, or dropping the 1/2.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Even-odd and periodic functions",
+   "subtopic": "Even and odd functions: testing, properties and decomposition",
+   "variants": [
+    "a^x: even part (a^x + a^-x)/2, then f1(x+y) + f1(x-y) = 2 f1(x) f1(y)",
+    "even or odd part of e^x or of a polynomial"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-7Gxl5AoOoGNHBVk7crwGB"
+   ],
+   "bhokal_topic": "Even-odd and periodic functions",
+   "bhokal_subtopic": "Even and odd functions: testing, properties and decomposition",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-7Gxl5AoOoGNHBVk7crwGB",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-7Gxl5AoOoGNHBVk7crwGB"
+   }
+  },
+  {
+   "id": "RF26",
+   "name": "Period of trigonometric expressions and spotting a non-periodic one",
+   "deciding_idea": "Find each term's period (pi for sin^2, |sin|, tan; 2 pi/k for sin kx) and take the LCM for a sum; a term like cos sqrt(x) has no period, so the whole sum is not periodic.",
+   "trap": "Giving 2 pi for sin^2 x or |sin x|; taking an LCM when one term is not periodic at all.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Even-odd and periodic functions",
+   "subtopic": "Periodic functions: period of expressions and periodicity from conditions",
+   "variants": [
+    "period of sin^2 x (easy)",
+    "which of four sums is not periodic",
+    "period of a sum with different multiples of x"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 0,
+   "years": {
+    "2002": 2
+   },
+   "last": 2002,
+   "importance": 0.009,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-bIuxRNjZnQV19sc9",
+    "jee-hostserver001-rGh90lKpMIAeYj89"
+   ],
+   "bhokal_topic": "Even-odd and periodic functions",
+   "bhokal_subtopic": "Periodic functions: period of expressions and periodicity from conditions",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-bIuxRNjZnQV19sc9",
+   "anchor_level": "easy",
+   "anchor_year": "2002",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-bIuxRNjZnQV19sc9",
+    "medium": "jee-hostserver001-rGh90lKpMIAeYj89"
+   }
+  },
+  {
+   "id": "RF27",
+   "name": "Additive equation f(x+y) = f(x) + f(y): f(n) = n f(1), then sum an AP",
+   "deciding_idea": "The equation makes f linear on the integers, f(n) = n f(1); put this into the sum or condition and use AP or telescoping sums.",
+   "trap": "Using the wrong range for the sum (k = 1..n-1 versus 1..n); not splitting f(n)/(n(n+1)(n+2)) into telescoping pieces.",
+   "level": "1-4",
+   "shape": "numerical",
+   "topic": "Functional equations",
+   "subtopic": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations",
+   "variants": [
+    "sum of f(r), r = 1..n",
+    "sum up to n-1 equals a number: find n",
+    "f(6) given: find f(2) f(3) (easy)",
+    "sum of f(n)/(n(n+1)(n+2)) telescopes (hard)",
+    "largest lambda keeping a shifted sum below a bound",
+    "log twin f(xy) = f(x) + f(y) (not yet in the bank)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2003": 1,
+    "2020": 1,
+    "2021": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.748,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-8TmUW15AHe2hgz5a",
+    "jee-hostserver001-oOLSAdvLWP0U3MIENGjgy2xukez67a9z",
+    "jee-hostserver001-1ktk52hwc",
+    "jee-hostserver001-1ldswo1xf",
+    "jee-hostserver001-luy9clgk"
+   ],
+   "bhokal_topic": "Functional equations",
+   "bhokal_subtopic": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-luy9clgk",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ktk52hwc",
+    "medium": "jee-hostserver001-luy9clgk",
+    "hard": "jee-hostserver001-1ldswo1xf"
+   }
+  },
+  {
+   "id": "RF28",
+   "name": "Exponential equation f(x+y) = f(x) f(y) (or 2 f(x) f(y)): f(n) = f(1)^n, then sum a GP",
+   "deciding_idea": "The equation makes f a geometric sequence on the integers, f(n) = f(1)^n (with f(x+y) = 2 f(x) f(y) it is 2f that is exponential); put it into the sum and use the GP formula.",
+   "trap": "Missing the factor 2 in f(x+y) = 2 f(x) f(y); using the finite GP formula for an infinite sum or the reverse.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Functional equations",
+   "subtopic": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations",
+   "variants": [
+    "sum of f(k), k = 1..n equals a number: find n",
+    "shifted sum of f(a + k): find a",
+    "infinite sum given: find a ratio of values",
+    "f(x+y) = 2 f(x) f(y) (hard)",
+    "differentiable version f = e^(kx) fed into a differential equation and an area (hard)",
+    "paired with g(x+y) = g(xy), which is a constant function (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2019": 1,
+    "2020": 2,
+    "2022": 1,
+    "2023": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.906,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-vZDInSndsBCwo3mCTX18hoxe66ijvwp4erx",
+    "pyq-jm-2020-09-06-s1-q58",
+    "pyq-jm-2020-09-06-s2-q73",
+    "jee-hostserver001-1l5ahps1l",
+    "jee-hostserver001-1ldwvz91z",
+    "jee2025-jee_main_2025_2201_s1_q12",
+    "pyq-jm-2026-01-22-s2-q18"
+   ],
+   "bhokal_topic": "Functional equations",
+   "bhokal_subtopic": "Exponential-type equations f(x+y) = f(x)f(y) and additive equations",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 5,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-22-s2-q18",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/relations-and-functions/anchor_imgs/pyq-jm-2026-01-22-s2-q18.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s2-q18",
+    "hard": "jee2025-jee_main_2025_2201_s1_q12"
+   }
+  },
+  {
+   "id": "RF29",
+   "name": "Other functional relations: plug special values or subtract consecutive cases",
+   "deciding_idea": "Choose inputs that kill terms (x = y = 0, y = x, x replaced by 4 - x), or write the relation for n and n-1 and subtract, to get f at the needed points or a simple recurrence.",
+   "trap": "Using a value outside the stated domain; in a 'sum up to x' relation forgetting it holds only from x = 2.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Functional equations",
+   "subtopic": "Functional equations solved by substituting special values",
+   "variants": [
+    "f(x+y) + f(x-y) = 2 f(x) f(y) with f(1/2) = -1: f is a cosine, f(k) = 1, then a telescoping sum",
+    "two coupled relations between f and g, then an integral by symmetry",
+    "f(1) + 2f(2) + ... + x f(x) = x(x+1) f(x): subtract to get a recurrence"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.167,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krxhvhxq",
+    "pyq-jm-2021-03-18-s1-q82",
+    "jee-hostserver001-1ldsf1d3h"
+   ],
+   "bhokal_topic": "Functional equations",
+   "bhokal_subtopic": "Functional equations solved by substituting special values",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldsf1d3h",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ldsf1d3h"
+   }
+  },
+  {
+   "id": "RF30",
+   "name": "f(x) with f of a partner argument (1/x, k/x, 1/(1-x)): replace and eliminate",
+   "deciding_idea": "Replace x by its partner to get a second equation (a third one for the 3-cycle x -> 1/(1-x) -> (x-1)/x), then solve the linear system for f(x).",
+   "trap": "Stopping at two equations when the partner map has a cycle of three; arithmetic slips when the two coefficients differ.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Functional equations",
+   "subtopic": "Functional equations with f(x) and f of a related argument: elimination",
+   "variants": [
+    "f(x) + 2 f(1/x) = 3x, then solve f(x) = f(-x)",
+    "partner k/x (24/x, m/(19x)): only two specific values are needed",
+    "f(x) + f(1/(1-x)) = 1 + x: three equations (hard)",
+    "parameters in the coefficients, answer independent of them (hard)",
+    "f found, then a limit as x -> 0 (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2016": 1,
+    "2021": 1,
+    "2023": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.197,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-l87cb3gu",
+    "jee-hostserver001-k8qq4kBTBPpAjRvtRg1klrmmoe0",
+    "jee-hostserver001-1ldo6xo14",
+    "jee-hostserver001-m9gxgbnp",
+    "jee2025-jee_main_2025_2401_s1_q04",
+    "pyq-jm-2026-01-24-s2-q12"
+   ],
+   "bhokal_topic": "Functional equations",
+   "bhokal_subtopic": "Functional equations with f(x) and f of a related argument: elimination",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: f(x) + 2 f(1/x) = 3x, then solve f(x) = f(-x); partner k/x (24/x, m/(19x)): only two specific values are needed; f(x) + f(1/(1-x)) = 1 + x: three equations (hard); parameters in the coefficients, answer independent of them (hard)",
+   "anchor": "pyq-jm-2026-01-24-s2-q12",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/relations-and-functions/anchor_imgs/pyq-jm-2026-01-24-s2-q12.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9gxgbnp",
+    "hard": "pyq-jm-2026-01-24-s2-q12"
+   }
+  },
+  {
+   "id": "RF31",
+   "name": "Polynomial (or given form) fixed by its values or conditions: equations in the coefficients",
+   "deciding_idea": "Write the general form of the stated degree, turn each condition into an equation in the coefficients (compare coefficients for composites) and solve; when f(k) equals a formula at several k, build a helper polynomial with those roots.",
+   "trap": "Using more unknowns than the degree allows; missing the helper-polynomial shortcut and drowning in a 4 x 4 system.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Functional equations",
+   "subtopic": "Determining a function of assumed form from given conditions",
+   "variants": [
+    "quadratic from three values with a parameter",
+    "2x^n + lambda from two values: find n",
+    "degree 2 and degree 1 polynomials from f(g(x)) and g(f(x)) (hard)",
+    "cubic with f(k) = -2/k at four k: k f(k) + 2 has known roots (hard)",
+    "(x-p)^2 - q with |f| equal at four AP points (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 1,
+    "2022": 3,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 2.068,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-09-01-s2-q84",
+    "jee-hostserver001-1l54ug8v8",
+    "jee-hostserver001-1l6m6qe90",
+    "jee-hostserver001-1l6nld95e",
+    "jee-hostserver001-1ldu5xulj"
+   ],
+   "bhokal_topic": "Functional equations",
+   "bhokal_subtopic": "Determining a function of assumed form from given conditions",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l54ug8v8",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldu5xulj",
+    "hard": "jee-hostserver001-1l54ug8v8"
+   }
+  },
+  {
+   "id": "RF46",
+   "name": "Quadratic-type equation f(x+y) = f(x) + f(y) + (xy term or constant): fix the coefficients",
+   "deciding_idea": "Put x = y = 0 to get f(0), then match the xy coefficient (2a = coefficient of xy) and the constant with the given quadratic form to find the parameters; then sum f(n).",
+   "trap": "Treating it as the plain additive equation (f linear); a sign slip in 2a = coefficient of xy; forgetting the modulus in the final sum.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Functional equations",
+   "subtopic": "Determining a function of assumed form from given conditions",
+   "variants": [
+    "ax^2 + bx + c with f(x+y) = f(x) + f(y) + xy and a + b + c given",
+    "coefficients written through a parameter, extra constant +1 (hard)",
+    "form not given: f(x+y) = f(x) + 2y^2 + y + alpha xy, put x = 0 first (2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2017": 1,
+    "2022": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.794,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2v2CovVtbLHzzXns",
+    "jee-hostserver001-1l546a0kk",
+    "jee-hostserver001-m6w9ob7s",
+    "jee2025-jee_main_2025_2801_s1_q16",
+    "pyq-jm-2026-04-04-s2-q16"
+   ],
+   "bhokal_topic": "Functional equations",
+   "bhokal_subtopic": "Determining a function of assumed form from given conditions",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6w9ob7s",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-04-s2-q16",
+    "hard": "jee-hostserver001-m6w9ob7s"
+   }
+  },
+  {
+   "id": "RF47",
+   "name": "Polynomial with f(x) f(1/x) = f(x) + f(1/x): f(x) = 1 + x^n or 1 - x^n",
+   "deciding_idea": "This relation forces f(x) = 1 + x^n or 1 - x^n; pick the sign and n from the degree and the extra condition (a value or the stated range), then finish.",
+   "trap": "Taking only the + sign; ignoring the co-domain or the value that decides the sign.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Functional equations",
+   "subtopic": "Determining a function of assumed form from given conditions",
+   "variants": [
+    "degree 2 with all values below 1: f = 1 - x^2, then solve f(K) = -2K (hard)",
+    "f(3) = 28 type: find f at another point"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2801_s2_q20"
+   ],
+   "bhokal_topic": "Functional equations",
+   "bhokal_subtopic": "Determining a function of assumed form from given conditions",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2801_s2_q20",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/relations-and-functions/anchor_imgs/jee2025-jee_main_2025_2801_s2_q20.png",
+   "anchors_by_level": {
+    "hard": "jee2025-jee_main_2025_2801_s2_q20"
+   }
+  },
+  {
+   "id": "RF32",
+   "name": "Equations in [x] and {x}: write x = [x] + {x} and case on the integer part",
+   "deciding_idea": "Put x = n + f with n an integer and 0 <= f < 1, solve for f in each case of n (and each sign of a modulus), and keep only solutions with f in [0,1).",
+   "trap": "Accepting a root whose fractional part falls outside [0,1); missing a sign case of the modulus.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Special functions and graphs",
+   "subtopic": "Fractional part function: values, properties and equations",
+   "variants": [
+    "|2a - 1| = 3[a] + 2{a}: sum of all solutions (hard)",
+    "quadratic in [x] such as [x]^2 + 2[x+2] - 7 = 0: each integer value gives a whole interval of solutions"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lv7v47tt"
+   ],
+   "bhokal_topic": "Special functions and graphs",
+   "bhokal_subtopic": "Fractional part function: values, properties and equations",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv7v47tt",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-lv7v47tt"
+   }
+  },
+  {
+   "id": "RF33",
+   "name": "Binary operations: closure, associativity, identity",
+   "deciding_idea": "Check the property directly from the definition x*y; solve for a parameter given an identity",
+   "trap": "Assuming commutativity gives associativity",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Relations and binary operations",
+   "subtopic": "Binary operations: closure, commutativity, associativity, identity and inverse",
+   "variants": [
+    "(x*1)*1=x*(1*1) solve for x"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Binary operations (closure, associativity, identity, inverse) were removed from the NCERT and NTA JEE Main syllabus from 2024. Q083 only needs a defined operation evaluated, so a teacher may still allow that form: unsure.",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-24-s2-mat-01"
+   ],
+   "bhokal_topic": "Relations and binary operations",
+   "bhokal_subtopic": "Binary operations: closure, commutativity, associativity, identity and inverse",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "RF34",
+   "name": "Checking a relation for reflexive, symmetric, transitive (equivalence)",
+   "deciding_idea": "Rewrite the defining condition in a simpler form (sec^2 x - tan^2 y = 1 means tan^2 x = tan^2 y), then test the three properties one by one.",
+   "trap": "Testing the raw form and missing that it reduces to an equality; checking only two of the three properties.",
+   "level": "2-3",
+   "shape": "statements",
+   "topic": "Relations and binary operations",
+   "subtopic": "Reflexive, symmetric, transitive and equivalence relations",
+   "variants": [
+    "relation on an interval defined by a trig equation"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2901_s1_q01"
+   ],
+   "bhokal_topic": "Relations and binary operations",
+   "bhokal_subtopic": "Reflexive, symmetric, transitive and equivalence relations",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2901_s1_q01",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/relations-and-functions/anchor_imgs/jee2025-jee_main_2025_2901_s1_q01.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2901_s1_q01"
+   }
+  },
+  {
+   "id": "RF39",
+   "name": "Composite of piecewise or modulus functions: split by where the inner value falls",
+   "deciding_idea": "For each piece of the inner function find which branch of the outer function its values fall in, write the composite piece by piece, then answer what is asked (range, one-one/onto).",
+   "trap": "Choosing the outer branch from x instead of from the inner value g(x); missing a boundary point.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Composite and inverse functions",
+   "subtopic": "Composite functions: evaluating fog and gof",
+   "variants": [
+    "range of f o g for two piecewise linear functions (hard)",
+    "g o f with log and exponential branches: classify one-one/onto (hard)",
+    "f(g(x)) with f = |x - 1| and a two-branch g",
+    "new function built from f(|x|) and |f(x)|, then classify (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2024": 4
+   },
+   "last": 2024,
+   "importance": 2.56,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "Four JEE Main 2024 questions (Q115, Q117, Q124, Q128) that the draft had spread over RF07, RF15 and RF20",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lseypzri",
+    "jee-hostserver001-lsaoplpj",
+    "jee-hostserver001-lv3ve421",
+    "jee-hostserver001-lv9s1zso"
+   ],
+   "bhokal_topic": "Composite and inverse functions",
+   "bhokal_subtopic": "Composite functions: evaluating fog and gof",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: range of f o g for two piecewise linear functions (hard); g o f with log and exponential branches: classify one-one/onto (hard); f(g(x)) with f = |x - 1| and a two-branch g; new function built from f(|x|) and |f(x)|, then classify (hard)",
+   "anchor": "jee-hostserver001-jaoe38c1lseypzri",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv9s1zso",
+    "hard": "jee-hostserver001-jaoe38c1lseypzri"
+   }
+  },
+  {
+   "id": "RF42",
+   "name": "Counting increasing or order-constrained functions: choose the image set, the order is forced",
+   "deciding_idea": "A strictly increasing function is fixed by its set of values, so count subsets C(n, r); a chain f(a) >= f(b) >= ... on some inputs is one choice of values in one order, and the other inputs are then arranged freely.",
+   "trap": "Multiplying by r! although the order is forced; ignoring an extra condition such as f(i) != i.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Types of functions",
+   "subtopic": "Counting functions between finite sets",
+   "variants": [
+    "bijection with f(3) >= f(9) >= ... on a chain of inputs: C(50,17) x 33! (hard)",
+    "strictly increasing from {1..6} to {1..9} with f(i) != i (hard, 2026)",
+    "non-decreasing functions: stars and bars"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.66,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2022 (Q074) and JEE Main 2026 (Q154, left unplaced by the draft)",
+   "question_ids": [
+    "jee-hostserver001-1l6f0troy",
+    "pyq-jm-2026-01-21-s1-q08"
+   ],
+   "bhokal_topic": "Types of functions",
+   "bhokal_subtopic": "Counting functions between finite sets",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s1-q08",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/relations-and-functions/anchor_imgs/pyq-jm-2026-01-21-s1-q08.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-21-s1-q08"
+   }
+  },
+  {
+   "id": "RF43",
+   "name": "Solving f(x) = f^-1(x): for an increasing f the meeting points lie on y = x",
+   "deciding_idea": "For an increasing bijection the graphs of f and f^-1 meet only on the line y = x, so solve f(x) = x instead; a shifted form f(x) = f^-1(x + 1) needs the inverse written out.",
+   "trap": "Equating f with a messy inverse; using y = x for a decreasing function, which can also meet its inverse off the line.",
+   "level": "2-4",
+   "shape": "statements",
+   "topic": "Composite and inverse functions",
+   "subtopic": "Finding the inverse function and its values",
+   "variants": [
+    "set {x : f(x) = f^-1(x)} for (x+1)^2 - 1, x >= -1 (AIEEE 2009)",
+    "two statements for (x-1)^4 + 1 on [1, inf): f = f^-1 and f(x) = f^-1(x+1) (hard, 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "AIEEE 2009 (f(x) = (x+1)^2 - 1, statement type) and JEE Main 2026 (Q165)",
+   "question_ids": [
+    "pyq-jm-2026-04-04-s2-q01"
+   ],
+   "bhokal_topic": "Composite and inverse functions",
+   "bhokal_subtopic": "Finding the inverse function and its values",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s2-q01",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/relations-and-functions/anchor_imgs/pyq-jm-2026-04-04-s2-q01.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-04-s2-q01"
+   }
+  },
+  {
+   "id": "RF48",
+   "name": "Period from a functional condition (f(x+a) = -f(x), f(x) + f(x+a) = constant)",
+   "deciding_idea": "Apply the condition twice: f(x + 2a) = f(x), so the period is 2a; then use the period to find f far away or to add up over whole periods.",
+   "trap": "Taking a itself as the period.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Even-odd and periodic functions",
+   "subtopic": "Periodic functions: period of expressions and periodicity from conditions",
+   "variants": [
+    "f(x + a) = -f(x): period 2a",
+    "f(x) + f(x + 1) = 2: period 2, used over several periods",
+    "graph symmetric about two vertical lines: period is twice the gap"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "Standard idea; the relation f(x) + f(x+1) = 2 was used in a JEE Main 2021 definite-integral question. No Bhokal question in this chapter: low priority, unsure",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "RF49",
+   "name": "Sum of greatest-integer terms: find where the value jumps and count the terms",
+   "deciding_idea": "In a sum like [a + k/100] over k the bracket takes only two or three integer values; find the k where it jumps, count the terms on each side and add.",
+   "trap": "Rounding a negative the wrong way ([-0.34] = -1, not 0); off by one at the jump.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Special functions and graphs",
+   "subtopic": "Greatest integer function: values and sums",
+   "variants": [
+    "[-1/3] + [-1/3 - 1/100] + ... + [-1/3 - 99/100] (JEE Main 2019)",
+    "sum of [(-1)^n n/2] for n = 8 to 100 (JEE Main 2021)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 12 Apr 2019 (sum of [-1/3 - k/100], answer -133) and JEE Main 2021 (sum of [(-1)^n n/2]); not in this chapter's Bhokal set",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 145,
+  "real_mix": {
+   "easy": 4,
+   "medium": 45,
+   "hard": 51
+  },
+  "real_pic_share": 0,
+  "anchor_mix": {
+   "easy": 4,
+   "medium": 46,
+   "hard": 50
+  },
+  "n_anchors": 46,
+  "types_in_scope": 48,
+  "types_test_count_2": 11,
+  "questions_if_all_asked": 59,
+  "types_picture_yes": 0,
+  "types_picture_depends": 0
+ }
+}

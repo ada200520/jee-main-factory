@@ -1,0 +1,2169 @@
+{
+ "chapter": "Motion in a Straight Line",
+ "subject": "Physics",
+ "slug": "motion-in-a-straight-line",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "minor fixes",
+ "review_notes": "Draft coverage was sound (10/10 held-out). Splits: MAS09 (mid-point rms speed vs two-car race) and MAS22 (easy throw basics vs two roots at one height). Added: MAS31 turning point (2026 Q104 moved there), MAS32 a-t graph area (AIEEE 2004), MAS33 max gap/avoid collision, MAS34 lift (AIEEE 2002), MAS35 reaction-time braking (exception to MAS06). Levels cut where real items are easy/medium (MAS02, MAS14, MAS24); hard forms named in variants. test_count: MAS21 to 2, MAS28 to 1. Kept MAS16/MAS17 and MAS11/MAS12 apart (different steps). Q016 (2-D vectors) and Q105 (3-D field) are plane-motion flavoured tags, kept as variants. Teacher check: MAS33 and MAS35 rest on syllabus only.",
+ "held_out_fit": "10/10 = 100%",
+ "n_types": 37,
+ "n_questions_placed": 110,
+ "warnings": [],
+ "types": [
+  {
+   "id": "MAS01",
+   "name": "Distance vs displacement; average speed vs average velocity",
+   "deciding_idea": "Displacement is the straight start-to-end vector (the chord), distance is the path length, so average velocity uses displacement and is zero on a round trip while average speed is not.",
+   "trap": "Giving the arc length as the displacement, or a non-zero average velocity for a trip that returns to the start.",
+   "level": "1",
+   "shape": "single",
+   "topic": "Speed, velocity and acceleration",
+   "subtopic": "Average speed and average velocity over a journey in several stages",
+   "variants": [
+    "cyclist on a circular ground: displacement between two marked points (quarter circle: chord R*sqrt2)",
+    "round trip on a line: average velocity zero, average speed non-zero",
+    "half or quarter circle: ratio of distance to displacement"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "a circular ground or track with the start and end points marked (only when the path is curved)"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-04-04-s2-phy-02"
+   ],
+   "bhokal_topic": "Speed, velocity and acceleration",
+   "bhokal_subtopic": "Average speed and average velocity over a journey in several stages",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-04-s2-phy-02",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/motion-in-a-straight-line/anchor_imgs/pyq-jm-2024-04-04-s2-phy-02-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-04-s2-phy-02"
+   }
+  },
+  {
+   "id": "MAS02",
+   "name": "Average speed over equal distances: harmonic mean",
+   "deciding_idea": "Average speed = total distance / total time; for equal distances it is the harmonic mean 2v1v2/(v1+v2), never the arithmetic mean.",
+   "trap": "Averaging the speeds arithmetically.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Speed, velocity and acceleration",
+   "subtopic": "Average speed and average velocity over a journey in several stages",
+   "variants": [
+    "two equal distances",
+    "three equal thirds",
+    "unequal fractions (x and 3x/2) with given average, find unknown speed"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2022": 1,
+    "2023": 3,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.946,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-28-s2-phy-30",
+    "jee-hostserver001-1lduhkejs",
+    "jee-hostserver001-1lgvr2x57",
+    "jee-hostserver001-ldquqh93",
+    "jee2025-jee_main_2025_02apr_s1_q46"
+   ],
+   "bhokal_topic": "Speed, velocity and acceleration",
+   "bhokal_subtopic": "Average speed and average velocity over a journey in several stages",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 4,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee2025-jee_main_2025_02apr_s1_q46",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-straight-line/anchor_imgs/jee2025-jee_main_2025_02apr_s1_q46.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lduhkejs",
+    "medium": "jee2025-jee_main_2025_02apr_s1_q46"
+   }
+  },
+  {
+   "id": "MAS03",
+   "name": "Average speed when stages are fixed by time (time-weighted, mixed stages)",
+   "deciding_idea": "When stages last given times the average speed is the time-weighted mean (equal times give the arithmetic mean; an accelerate-from-rest stage averages v/2); a half-distance plus equal-times trip needs this inside the harmonic combination.",
+   "trap": "Using one averaging rule for the whole trip, or taking the full v instead of v/2 for the accelerating stage.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Speed, velocity and acceleration",
+   "subtopic": "Average speed and average velocity over a journey in several stages",
+   "variants": [
+    "accelerate from rest to v in time t, then steady v for 3t (easy)",
+    "half the distance at v1, the other half in two equal times at v2 and v3 (hard: arithmetic mean inside, harmonic outside)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2023": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.792,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldr33bvy",
+    "jee-hostserver001-luyita7s",
+    "jee-hostserver001-lvc5838s"
+   ],
+   "bhokal_topic": "Speed, velocity and acceleration",
+   "bhokal_subtopic": "Average speed and average velocity over a journey in several stages",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-luyita7s",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lvc5838s",
+    "hard": "jee-hostserver001-luyita7s"
+   }
+  },
+  {
+   "id": "MAS04",
+   "name": "Bouncing ball: average speed over infinite bounces (geometric series)",
+   "deciding_idea": "Each rise is a fixed fraction of the fall, so distances and times form geometric series; average speed = sum of distances / sum of times.",
+   "trap": "Forgetting the time of every bounce, or the up-and-down both counting as distance.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Speed, velocity and acceleration",
+   "subtopic": "Average speed and average velocity over a journey in several stages",
+   "variants": [
+    "ball rebounds to 81/100 of each fall height, average speed over all bounces (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-gqd82wyBUQe34jbXuu1kmkb1992"
+   ],
+   "bhokal_topic": "Speed, velocity and acceleration",
+   "bhokal_subtopic": "Average speed and average velocity over a journey in several stages",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-gqd82wyBUQe34jbXuu1kmkb1992",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-gqd82wyBUQe34jbXuu1kmkb1992"
+   }
+  },
+  {
+   "id": "MAS05",
+   "name": "Average acceleration when the velocity reverses",
+   "deciding_idea": "Average acceleration = change in velocity (with sign) / contact time; the direction reverses on rebound.",
+   "trap": "Subtracting speeds without the sign flip.",
+   "level": "2",
+   "shape": "numerical",
+   "topic": "Speed, velocity and acceleration",
+   "subtopic": "Average and instantaneous acceleration: change in velocity and its sign",
+   "variants": [
+    "ball falls from h1 and rebounds to h2 with contact time 0.2 s: v = sqrt(2gh) down, then up"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldsqh453"
+   ],
+   "bhokal_topic": "Speed, velocity and acceleration",
+   "bhokal_subtopic": "Average and instantaneous acceleration: change in velocity and its sign",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldsqh453",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldsqh453"
+   }
+  },
+  {
+   "id": "MAS06",
+   "name": "Braking: stopping distance proportional to u^2 (constant retardation)",
+   "deciding_idea": "Under constant retardation v^2 = u^2 - 2as, so stopping distance scales as u^2; the same retardation continues through a block or along the track.",
+   "trap": "Taking stopping distance proportional to u (doubling the speed doubles the distance).",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Motion with uniform acceleration",
+   "subtopic": "Braking and stopping distance",
+   "variants": [
+    "ratio of stopping distances at u and 4u, or at 50 and 100 km/h",
+    "bullet slowed to v/3 in 4 cm, find the extra distance to stop",
+    "brakes applied at half the distance: speed left at the station",
+    "two cars braking towards each other: gap left",
+    "bus halts in a given time: s = (u/2)t"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 5,
+   "years": {
+    "2002": 1,
+    "2003": 1,
+    "2004": 1,
+    "2018": 1,
+    "2022": 2,
+    "2023": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.797,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-vR5XKzMNCb4t4dNl",
+    "jee-hostserver001-Vgq2zysrfFM5zUnT",
+    "jee-hostserver001-kEn7LbtD3nafqy6u",
+    "jee-hostserver001-E5RyZp8ButbOCV2F4tLAR",
+    "jee-hostserver001-1l6dzqwfz",
+    "jee-hostserver001-1l6kmlo5h",
+    "jee-hostserver001-1ldnzu2i0",
+    "jee-hostserver001-luxwdjas",
+    "jee-hostserver001-lv2er9lr"
+   ],
+   "bhokal_topic": "Motion with uniform acceleration",
+   "bhokal_subtopic": "Braking and stopping distance",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 2,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-lv2er9lr",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv2er9lr",
+    "medium": "jee-hostserver001-luxwdjas"
+   }
+  },
+  {
+   "id": "MAS07",
+   "name": "Multi-stage journey: accelerate, cruise, retard (v-t area)",
+   "deciding_idea": "Break the trip into stages; the speed at the end of one stage starts the next, and the v-t area (triangle or trapezium) gives the total distance.",
+   "trap": "Using one acceleration for the whole path, or restarting a stage from rest.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Motion with uniform acceleration",
+   "subtopic": "Journeys made of acceleration, steady speed and retardation stages",
+   "variants": [
+    "accelerate a1 then retard a2 to rest: t1/t2 = a2/a1",
+    "accelerate alpha, retard beta, total time t: distance alpha*beta*t^2/(2(alpha+beta))",
+    "free fall for a time or a height, then the parachute decelerates; speed at a height given, find the starting height (2005, 2026)",
+    "hard: accelerate f through S, cruise, retard f/2, total 15S (symbolic, three stages)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2005": 2,
+    "2021": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.924,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-FJLr8Z4hwAqCn4QY",
+    "jee-hostserver001-s5yFHVnS9AwaD1zV",
+    "jee-hostserver001-1lBrfl6CGumvivDoYF1klukhpye",
+    "jee-hostserver001-lyhEKI3Puvr1IK36cr1kmj1t82f",
+    "pyq-jm-2026-01-23-s2-q40"
+   ],
+   "bhokal_topic": "Motion with uniform acceleration",
+   "bhokal_subtopic": "Journeys made of acceleration, steady speed and retardation stages",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lBrfl6CGumvivDoYF1klukhpye",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lBrfl6CGumvivDoYF1klukhpye",
+    "medium": "pyq-jm-2026-01-23-s2-q40"
+   }
+  },
+  {
+   "id": "MAS08",
+   "name": "Direct equations of motion (incl. v^2-x graph, constant vector acceleration)",
+   "deciding_idea": "Pick the equation that holds the three given quantities and the one unknown; with a vector acceleration each component obeys its own equation; the slope of a v^2-x line is 2a.",
+   "trap": "Picking an equation that needs a missing quantity, mixing x and y components, or reading the v^2-x slope as a instead of 2a.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Motion with uniform acceleration",
+   "subtopic": "Equations of motion: finding the unknown among u, v, a, s and t",
+   "variants": [
+    "time to go from 10 to 60 m/s at 2 m/s^2",
+    "v^2 versus x straight-line graph: a = slope/2",
+    "position after 2 s from r0, u and a vectors (motion-in-a-plane style)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "v^2 versus x straight line graph"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.049,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lh2zn7yx",
+    "pyq-jm-2021-08-31-s2-q27",
+    "jee-hostserver001-U3xcTPNDrF9q7GuLFq5g4"
+   ],
+   "bhokal_topic": "Motion with uniform acceleration",
+   "bhokal_subtopic": "Equations of motion: finding the unknown among u, v, a, s and t",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lh2zn7yx",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lh2zn7yx",
+    "medium": "jee-hostserver001-U3xcTPNDrF9q7GuLFq5g4"
+   }
+  },
+  {
+   "id": "MAS09a",
+   "name": "Speed at the mid-point of a uniformly accelerated stretch",
+   "deciding_idea": "For uniform acceleration the speed at mid-distance is sqrt((u^2+v^2)/2), the rms of the end speeds, while the speed at mid-time is (u+v)/2.",
+   "trap": "Using (u+v)/2 for the mid-point of the distance.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Motion with uniform acceleration",
+   "subtopic": "Equations of motion: finding the unknown among u, v, a, s and t",
+   "variants": [
+    "train passes a signal post with u (engine) and v (last coach): speed of its middle point",
+    "A to C at 7 and 17 m/s: speed at the mid-point B"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ypLfTlJ7kSZWdRZxbp1klrxixol"
+   ],
+   "bhokal_topic": "Motion with uniform acceleration",
+   "bhokal_subtopic": "Equations of motion: finding the unknown among u, v, a, s and t",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ypLfTlJ7kSZWdRZxbp1klrxixol",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-ypLfTlJ7kSZWdRZxbp1klrxixol"
+   }
+  },
+  {
+   "id": "MAS09b",
+   "name": "Two bodies from rest to the same finish: eliminate the times",
+   "deciding_idea": "Write s = a t^2/2 and v = a t for both bodies over the same distance, then eliminate s and the times to link the time gap and the speed gap (v = t sqrt(a1 a2)).",
+   "trap": "Equating times or final speeds instead of the distances.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Motion with uniform acceleration",
+   "subtopic": "Equations of motion: finding the unknown among u, v, a, s and t",
+   "variants": [
+    "hard: car A finishes t earlier and v faster than car B, both from rest with a1 and a2: find v"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-s5pd1xyXZdDWWlbt8dedb"
+   ],
+   "bhokal_topic": "Motion with uniform acceleration",
+   "bhokal_subtopic": "Equations of motion: finding the unknown among u, v, a, s and t",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-s5pd1xyXZdDWWlbt8dedb",
+   "anchor_level": "hard",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-s5pd1xyXZdDWWlbt8dedb"
+   }
+  },
+  {
+   "id": "MAS10",
+   "name": "Distance in the nth second and equal time intervals",
+   "deciding_idea": "Distance in nth second = u + a(2n-1)/2; from rest, successive equal-time distances are in the ratio 1:3:5.",
+   "trap": "Using s_n as total distance up to n.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Motion with uniform acceleration",
+   "subtopic": "Distance in the nth second and in successive equal time intervals",
+   "variants": [
+    "distances in the nth and (n+2)th second give a",
+    "from rest: next t seconds cover 3 times the first (1:3:5)",
+    "ratio S_(n-1)/S_n from rest = (2n-3)/(2n-1)",
+    "free fall: distance in the last second as a fraction of the height",
+    "two bodies with given initial speeds: 5th-second distances give a (2026)",
+    "hard: displacement and velocity increase in one interval given, find the distance in a later second"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2022": 1,
+    "2024": 4,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.22,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l54uibr0",
+    "jee-hostserver001-1lsgxiwe5",
+    "jee-hostserver001-jaoe38c1lsf1tqy7",
+    "jee-hostserver001-lv0vxlz6",
+    "jee-hostserver001-lv7v3txf",
+    "pyq-jm-2026-04-08-s2-phy-50"
+   ],
+   "bhokal_topic": "Motion with uniform acceleration",
+   "bhokal_subtopic": "Distance in the nth second and in successive equal time intervals",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 2,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-04-08-s2-phy-50",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-straight-line/anchor_imgs/pyq-jm-2026-04-08-s2-phy-50.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv0vxlz6",
+    "medium": "pyq-jm-2026-04-08-s2-phy-50",
+    "hard": "jee-hostserver001-1lsgxiwe5"
+   }
+  },
+  {
+   "id": "MAS11",
+   "name": "Differentiate x(t) or r(t) for velocity and acceleration",
+   "deciding_idea": "Velocity is dx/dt and acceleration is d^2x/dt^2; evaluate at the stated time.",
+   "trap": "Using v = x/t, or treating a cubic x(t) as uniform acceleration.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Kinematics with calculus",
+   "subtopic": "Velocity and acceleration by differentiating position as a function of time",
+   "variants": [
+    "v at a given t from a quadratic x(t)",
+    "speed from x = alpha t^3, y = beta t^3",
+    "magnitude of acceleration from r(t) vector",
+    "two buses: time when their velocities are equal",
+    "statement check: x = c0(t^2-2) + c(t-2)^2 has a = 2(c+c0)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2003": 1,
+    "2019": 1,
+    "2022": 1,
+    "2023": 3,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.161,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-dLNi3PAPf18R3gA5",
+    "jee-hostserver001-DM0Ps3OxhqEIO1tJC8e0I",
+    "jee-hostserver001-1l59lv0ce",
+    "jee-hostserver001-1ldtxhh99",
+    "jee-hostserver001-1lgoye1mh",
+    "jee-hostserver001-lgnxvqd2",
+    "jee-hostserver001-m9gxgcjz"
+   ],
+   "bhokal_topic": "Kinematics with calculus",
+   "bhokal_subtopic": "Velocity and acceleration by differentiating position as a function of time",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 6,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-m9gxgcjz",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9gxgcjz"
+   }
+  },
+  {
+   "id": "MAS12",
+   "name": "Velocity at the instant acceleration is zero",
+   "deciding_idea": "Set d^2x/dt^2 = 0 to find the time, then put that time in dx/dt.",
+   "trap": "Putting a = 0 in the velocity expression directly.",
+   "level": "2",
+   "shape": "chain",
+   "topic": "Kinematics with calculus",
+   "subtopic": "Velocity and acceleration by differentiating position as a function of time",
+   "variants": [
+    "cubic x(t) with numbers",
+    "cubic x(t) with symbols a, b, c"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.49,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-VmhYRHaJiN9y2G0KU3fD6",
+    "jee-hostserver001-jaoe38c1lsflwghv",
+    "jee-hostserver001-lsblif93"
+   ],
+   "bhokal_topic": "Kinematics with calculus",
+   "bhokal_subtopic": "Velocity and acceleration by differentiating position as a function of time",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsflwghv",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsflwghv",
+    "medium": "jee-hostserver001-lsblif93"
+   }
+  },
+  {
+   "id": "MAS13",
+   "name": "Integrate v(t) or a(t) with the initial condition",
+   "deciding_idea": "Integrate the given function over time with the initial condition x = 0 at t = 0.",
+   "trap": "Forgetting the initial value (constant of integration), or multiplying v at the end by t to get displacement.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Kinematics with calculus",
+   "subtopic": "Displacement and velocity by integrating velocity or acceleration",
+   "variants": [
+    "velocity polynomial to displacement after 1 s",
+    "distance between t = 1 s and 2 s from v = alpha t + beta t^2",
+    "a(t) given with u: velocity at t, or maximum speed where a = 0"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krwa2r8z",
+    "pyq-jm-2021-03-17-s2-q11"
+   ],
+   "bhokal_topic": "Kinematics with calculus",
+   "bhokal_subtopic": "Displacement and velocity by integrating velocity or acceleration",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krwa2r8z",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krwa2r8z"
+   }
+  },
+  {
+   "id": "MAS14",
+   "name": "Rate depends on the variable itself: separate variables and integrate",
+   "deciding_idea": "When dv/dt depends on v, or v depends on x, separate the variables and integrate with limits to get the time, x(t) or v(t); v = k sqrt(x) means uniform acceleration k^2/2.",
+   "trap": "Treating it as constant acceleration with the initial value, or integrating f(v) directly with respect to t.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Kinematics with calculus",
+   "subtopic": "Implicit x-t relations and acceleration as function of position: a = v dv/dx",
+   "variants": [
+    "dv/dt = -2.5 sqrt(v): time to stop",
+    "v = alpha sqrt(x): x proportional to t^2, or v at time tau",
+    "retardation proportional to v: exponential decay, distance before stopping v0/k",
+    "a given as a function of x: integrate v dv = a dx"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2006": 1,
+    "2011": 1,
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.256,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-uY6K2wAVhD70ftdr",
+    "jee-hostserver001-fuuwDAtRMqLM5A4w",
+    "jee-hostserver001-xilgUXOlQLZMwr8DE13rsa0w2w9jx6le17d"
+   ],
+   "bhokal_topic": "Kinematics with calculus",
+   "bhokal_subtopic": "Implicit x-t relations and acceleration as function of position: a = v dv/dx",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-xilgUXOlQLZMwr8DE13rsa0w2w9jx6le17d",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-xilgUXOlQLZMwr8DE13rsa0w2w9jx6le17d"
+   }
+  },
+  {
+   "id": "MAS15",
+   "name": "Acceleration from v as a function of x",
+   "deciding_idea": "a = v dv/dx: differentiate v with respect to x and multiply by v; a velocity-displacement graph's slope times v gives a.",
+   "trap": "Differentiating v with respect to t as if v were a function of t.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Kinematics with calculus",
+   "subtopic": "Implicit x-t relations and acceleration as function of position: a = v dv/dx",
+   "variants": [
+    "v = sqrt(5000 + 24x): a = 12",
+    "velocity increases 5 m/s per metre: a = v dv/dx at v = 20",
+    "v = 4 sqrt(x): uniform a = 8",
+    "hard: straight-line v-x graph, choose the a-x graph (2021, 2026)",
+    "hard: 3-D velocity field v = -x i + 2y j - z k, a component-wise (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "a straight-line velocity-displacement graph; options are acceleration-displacement graphs"
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2024": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 4.205,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kte7cggd",
+    "jee-hostserver001-1l6f5g0ka",
+    "jee-hostserver001-lsanbcwk",
+    "pyq-jm-2021-03-18-s2-q08",
+    "pyq-jm-2026-01-24-s2-q27",
+    "pyq-jm-2026-04-02-s1-q28"
+   ],
+   "bhokal_topic": "Kinematics with calculus",
+   "bhokal_subtopic": "Implicit x-t relations and acceleration as function of position: a = v dv/dx",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 33,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-lsanbcwk",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6f5g0ka",
+    "medium": "jee-hostserver001-lsanbcwk",
+    "hard": "pyq-jm-2026-04-02-s1-q28"
+   }
+  },
+  {
+   "id": "MAS16",
+   "name": "Time given as a function of position: invert, then a = v dv/dx",
+   "deciding_idea": "From t(x) get v = 1/(dt/dx) then a = v dv/dx; acceleration comes out as a power of v.",
+   "trap": "Differentiating t(x) as if it were x(t), or losing the minus sign of the retardation.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Kinematics with calculus",
+   "subtopic": "Implicit x-t relations and acceleration as function of position: a = v dv/dx",
+   "variants": [
+    "t = sqrt(x) + 4: dx/dt at t = 4",
+    "hard: t = alpha x^2 + beta x, acceleration -2 alpha v^3 (retardation as a power of v)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2005": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.387,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-G62rUQ4WvQn4wwUv",
+    "jee-hostserver001-1krw6css0",
+    "jee-hostserver001-1l6p41lxu",
+    "jee-hostserver001-jaoe38c1lse66y4y"
+   ],
+   "bhokal_topic": "Kinematics with calculus",
+   "bhokal_subtopic": "Implicit x-t relations and acceleration as function of position: a = v dv/dx",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lse66y4y",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6p41lxu",
+    "hard": "jee-hostserver001-jaoe38c1lse66y4y"
+   }
+  },
+  {
+   "id": "MAS17",
+   "name": "Squared relation x^2 = f(t): implicit differentiation, a as a power of x",
+   "deciding_idea": "Differentiate x^2 = quadratic in t twice, then rewrite acceleration as a power of x.",
+   "trap": "Differentiating once and stopping, or not using the given relation to simplify (x^2 - t^2 = 1).",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Kinematics with calculus",
+   "subtopic": "Implicit x-t relations and acceleration as function of position: a = v dv/dx",
+   "variants": [
+    "x^2 = 1 + t^2: a = x^-3",
+    "hard: x^2 = at^2 + 2bt + c with symbols, find n in a proportional to x^-n"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.902,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-mmq3v8rGIK3qZlQNSb7k9k2k5inzg9b",
+    "jee-hostserver001-lvb29gxb"
+   ],
+   "bhokal_topic": "Kinematics with calculus",
+   "bhokal_subtopic": "Implicit x-t relations and acceleration as function of position: a = v dv/dx",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-mmq3v8rGIK3qZlQNSb7k9k2k5inzg9b",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lvb29gxb",
+    "hard": "jee-hostserver001-mmq3v8rGIK3qZlQNSb7k9k2k5inzg9b"
+   }
+  },
+  {
+   "id": "MAS18",
+   "name": "v-t graph: slope, area, distance and displacement",
+   "deciding_idea": "Slope is acceleration, area is displacement; distance counts area below the axis as positive.",
+   "trap": "Adding signed areas for distance.",
+   "level": "1-3",
+   "shape": "graph",
+   "topic": "Motion graphs",
+   "subtopic": "Velocity-time graphs: slope, area, distance and displacement",
+   "variants": [
+    "position at t from the area (start at origin)",
+    "total distance with a part below the axis",
+    "total distance and average velocity over a closed v-t cycle (zero) (2026)",
+    "true/false statements on areas under v-t and a-t graphs"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 83,
+    "what": "a velocity-time or speed-time graph in straight segments"
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 1,
+    "2020": 2,
+    "2023": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.496,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-n2joOC3LkuMcqiNnqHV8E",
+    "jee-hostserver001-LM7XqJdILqzykfSgXNjgy2xukfl4nvq9",
+    "pyq-jm-2020-09-04-s2-q21",
+    "jee-hostserver001-1lgyqeux5",
+    "jee2025-jee_main_2025_2801_s2_q38",
+    "pyq-jm-2026-04-05-s2-q29"
+   ],
+   "bhokal_topic": "Motion graphs",
+   "bhokal_subtopic": "Velocity-time graphs: slope, area, distance and displacement",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 5,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 83,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-04-05-s2-q29",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/motion-in-a-straight-line/anchor_imgs/pyq-jm-2026-04-05-s2-q29-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-05-s2-q29",
+    "medium": "jee-hostserver001-LM7XqJdILqzykfSgXNjgy2xukfl4nvq9"
+   }
+  },
+  {
+   "id": "MAS19",
+   "name": "Reading and converting motion graphs (x-t, v-t, a-t, v-h)",
+   "deciding_idea": "The slope of x-t is v and the slope of v-t is a, while the bending of x-t gives the sign of a; convert one graph into another by slope and sign, not by copying the shape.",
+   "trap": "Reading the shape instead of the slope.",
+   "level": "1-3",
+   "shape": "graph",
+   "topic": "Motion graphs",
+   "subtopic": "Acceleration-time graphs and recognising graphs of possible motion",
+   "variants": [
+    "v-t of shape AMB: the matching a-t graph",
+    "x, v, a graphs for constant acceleration",
+    "velocity versus height for a ball that rebounds to h/2",
+    "x-t graph: where v or a is negative",
+    "relative position x1 - x2 of an accelerating body and a uniform body (parabola, AIEEE 2008)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "options are small x-t, v-t, a-t or v-h graphs"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.918,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-04-s1-q02",
+    "pyq-jm-2021-02-24-s1-q08",
+    "pyq-jm-2021-03-18-s1-q05"
+   ],
+   "bhokal_topic": "Motion graphs",
+   "bhokal_subtopic": "Acceleration-time graphs and recognising graphs of possible motion",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-24-s1-q08",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/motion-in-a-straight-line/anchor_imgs/pyq-jm-2021-02-24-s1-q08-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-02-24-s1-q08",
+    "medium": "pyq-jm-2020-09-04-s1-q02"
+   }
+  },
+  {
+   "id": "MAS20",
+   "name": "Free fall from rest: t, v and h relations",
+   "deciding_idea": "From rest, distance varies as t^2 and v as t; use h = gt^2/2, v^2 = 2gh.",
+   "trap": "Taking distance proportional to time.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Motion under gravity",
+   "subtopic": "Free fall from rest: time, speed and distance fallen",
+   "variants": [
+    "position at T/3",
+    "two points 80 m apart passed in 2 s",
+    "times for the two halves of the fall",
+    "height where |v| equals |g| numerically (2022, 2026)",
+    "falls into a lake then sinks at constant v",
+    "mango dropped over a moving parade: fall time decides who catches it"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2004": 1,
+    "2022": 4,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.536,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-5G6RV43sxKpCukvA",
+    "jee-hostserver001-1l58cfair",
+    "jee-hostserver001-1l6m9o0g8",
+    "jee-hostserver001-1l6rhc7vi",
+    "pyq-jm-2022-06-27-s2-phy-03",
+    "jee-hostserver001-jaoe38c1lscpxsk2",
+    "pyq-jm-2026-04-05-s1-q47"
+   ],
+   "bhokal_topic": "Motion under gravity",
+   "bhokal_subtopic": "Free fall from rest: time, speed and distance fallen",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 2,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-04-05-s1-q47",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-straight-line/anchor_imgs/pyq-jm-2026-04-05-s1-q47.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-05-s1-q47",
+    "medium": "jee-hostserver001-jaoe38c1lscpxsk2"
+   }
+  },
+  {
+   "id": "MAS21",
+   "name": "Drops at equal time gaps and the juggler",
+   "deciding_idea": "Drops released at equal time gaps: positions come from times t, 2t, 3t after release; juggler throws when the earlier ball peaks, so time of rise = 1/n.",
+   "trap": "Using equal distances instead of equal time gaps.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Motion under gravity",
+   "subtopic": "Free fall from rest: time, speed and distance fallen",
+   "variants": [
+    "first drop lands as the third (or sixth) starts: position of a middle drop (2021, 2026)",
+    "juggler throws n balls per second: max height g/(2n^2)",
+    "hard: spacing between the drop at its 4th second and the next is 34.3 m, find the drip rate"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.315,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krumd918",
+    "jee-hostserver001-1ktfjn3tk",
+    "jee-hostserver001-1l6rgv1ad",
+    "pyq-jm-2026-01-28-s1-q32"
+   ],
+   "bhokal_topic": "Motion under gravity",
+   "bhokal_subtopic": "Free fall from rest: time, speed and distance fallen",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-28-s1-q32",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-straight-line/anchor_imgs/pyq-jm-2026-01-28-s1-q32.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-28-s1-q32",
+    "hard": "jee-hostserver001-1krumd918"
+   }
+  },
+  {
+   "id": "MAS22a",
+   "name": "Vertical throw basics: v = u - gt, the top point, same speed back",
+   "deciding_idea": "Going up, v = u - gt with g always downward; at the top v = 0 but a = g, and the body passes its launch level again with the same speed.",
+   "trap": "Saying acceleration (or force) is zero at the top, or giving the downward-thrown ball a bigger landing speed.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Motion under gravity",
+   "subtopic": "Vertical projection up or down: height, time of flight and speed on landing",
+   "variants": [
+    "what becomes zero at the maximum height",
+    "ratio of velocities after 3 s and 5 s",
+    "thrown up and thrown down with the same speed from a building: landing speeds equal",
+    "max height u^2/2g and time of flight 2u/g"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2002": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.926,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-iftt7Ukg32iOqpz9",
+    "pyq-jm-2022-06-26-s1-phy-03",
+    "jee-hostserver001-1lgrikj40"
+   ],
+   "bhokal_topic": "Motion under gravity",
+   "bhokal_subtopic": "Vertical projection up or down: height, time of flight and speed on landing",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgrikj40",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgrikj40"
+   }
+  },
+  {
+   "id": "MAS22b",
+   "name": "Two instants at the same height: roots of the quadratic",
+   "deciding_idea": "h = ut - gt^2/2 is a quadratic in t, so a height below the top is passed twice; the two roots satisfy t1 + t2 = 2u/g and t1 t2 = 2h/g.",
+   "trap": "Finding only the upward time, or using the time to the top for both.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Motion under gravity",
+   "subtopic": "Vertical projection up or down: height, time of flight and speed on landing",
+   "variants": [
+    "hard: ratio of the times at h/3 going up and coming down = (sqrt3 - sqrt2)/(sqrt3 + sqrt2)",
+    "times t1 and t2 at the same height: find u or h"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krywvo88",
+    "jee-hostserver001-1l6p3zz09"
+   ],
+   "bhokal_topic": "Motion under gravity",
+   "bhokal_subtopic": "Vertical projection up or down: height, time of flight and speed on landing",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6p3zz09",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l6p3zz09"
+   }
+  },
+  {
+   "id": "MAS23",
+   "name": "Throw from a tower: landing below the launch point",
+   "deciding_idea": "Treat the ground as displacement -H with u and -g, solve the quadratic; times for up, down and drop relate by t = sqrt(t1 t2).",
+   "trap": "Dropping the sign of displacement.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Motion under gravity",
+   "subtopic": "Vertical projection up or down: height, time of flight and speed on landing",
+   "variants": [
+    "time to hit the ground is n times the time to the top: relation of H, u, n (hard)",
+    "up 6 s and down 1.5 s with the same speed: drop time 3 s (hard)",
+    "thrown up from a tower, hits ground at 6 s: highest point above ground",
+    "t1 up, t2 down: drop time sqrt(t1 t2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2014": 1,
+    "2022": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.528,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Zf24hR1sRpoTHEVm",
+    "jee-hostserver001-1l5c4n19y",
+    "jee-hostserver001-1l6nt5naz",
+    "jee-hostserver001-lvb2956u"
+   ],
+   "bhokal_topic": "Motion under gravity",
+   "bhokal_subtopic": "Vertical projection up or down: height, time of flight and speed on landing",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lvb2956u",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lvb2956u",
+    "hard": "jee-hostserver001-1l5c4n19y"
+   }
+  },
+  {
+   "id": "MAS24",
+   "name": "Vertical throw with constant air resistance: rise and fall differ",
+   "deciding_idea": "With a constant retarding force the acceleration differs for rise and fall, so rise and fall times differ.",
+   "trap": "Taking g for both directions.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Motion under gravity",
+   "subtopic": "Vertical projection up or down: height, time of flight and speed on landing",
+   "variants": [
+    "ratio of time of ascent to descent with 10 N drag"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-24-s2-phy-12"
+   ],
+   "bhokal_topic": "Motion under gravity",
+   "bhokal_subtopic": "Vertical projection up or down: height, time of flight and speed on landing",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-24-s2-phy-12",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-straight-line/anchor_imgs/pyq-jm-2022-06-24-s2-phy-12.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-24-s2-phy-12"
+   }
+  },
+  {
+   "id": "MAS25",
+   "name": "Two bodies in vertical motion: meeting",
+   "deciding_idea": "Write both positions with a common clock (allow for the delayed start) and set them equal; under gravity the relative acceleration is zero, so the gap changes at a constant relative velocity.",
+   "trap": "Measuring the second body's time from the wrong zero.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Motion under gravity",
+   "subtopic": "Two bodies moving vertically: meeting time and height",
+   "variants": [
+    "two balls thrown up 2 s or 3 s apart with the same speed: when and where they meet (hard)",
+    "one released, one thrown down later from the same tower: land together",
+    "hard: stone dropped; when it passes 5 m below the top another is dropped from 25 m below: both land together, find height",
+    "relative position of two stones thrown up from a cliff: linear while both fly, then a parabola (JEE Main 2015, graph options)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 2,
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 1.475,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktagc9j6",
+    "jee-hostserver001-P4WZ7GFDfyZUjOf5HX1klt3asx3",
+    "jee-hostserver001-1l546s71c",
+    "jee-hostserver001-1l58id0re"
+   ],
+   "bhokal_topic": "Motion under gravity",
+   "bhokal_subtopic": "Two bodies moving vertically: meeting time and height",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-1l546s71c",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l546s71c",
+    "hard": "jee-hostserver001-1ktagc9j6"
+   }
+  },
+  {
+   "id": "MAS26",
+   "name": "Object released from a moving carrier keeps its velocity",
+   "deciding_idea": "A released object keeps the carrier's velocity at release and then has acceleration -g.",
+   "trap": "Starting the fall from rest.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Motion under gravity",
+   "subtopic": "Object released from a moving carrier (balloon, helicopter, moving walkway)",
+   "variants": [
+    "balloon rising at 10 m/s drops a stone at 75 m: balloon height when the stone lands (2021, 2026)",
+    "hard: helicopter rising from rest with acceleration g drops a packet at height h (release speed sqrt(2gh) upward)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-9Q4t9C2UiF8BVKwVtBjgy2xukff4b06s",
+    "jee-hostserver001-1krw8z197",
+    "pyq-jm-2026-04-08-s2-phy-29"
+   ],
+   "bhokal_topic": "Motion under gravity",
+   "bhokal_subtopic": "Object released from a moving carrier (balloon, helicopter, moving walkway)",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-08-s2-phy-29",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-straight-line/anchor_imgs/pyq-jm-2026-04-08-s2-phy-29.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-08-s2-phy-29",
+    "hard": "jee-hostserver001-9Q4t9C2UiF8BVKwVtBjgy2xukff4b06s"
+   }
+  },
+  {
+   "id": "MAS27",
+   "name": "Relative velocity on a line and combined rates (escalator, walker)",
+   "deciding_idea": "Relative velocity = vB - vA with signs; rates add the same way (escalator and walker); same direction subtracts, opposite adds.",
+   "trap": "Dropping the sign for opposite directions.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Relative motion in one dimension",
+   "subtopic": "Relative velocity on a straight line and trains crossing",
+   "variants": [
+    "velocity of B with respect to A and of ground with respect to B",
+    "person walking inside a train, speed seen from the other train",
+    "escalator: walk time t1, ride time t2, walk on the moving escalator t1 t2/(t1+t2)",
+    "stone thrown from a following car must hit the car ahead at a given relative speed (2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.48,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-FCDZHjWtZcXdqQfoSijgy2xukev1krmx",
+    "jee-hostserver001-lsamvrk0",
+    "pyq-jm-2021-07-20-s2-phy-09",
+    "pyq-jm-2026-04-04-s2-q27"
+   ],
+   "bhokal_topic": "Relative motion in one dimension",
+   "bhokal_subtopic": "Relative velocity on a straight line and trains crossing",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-lsamvrk0",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsamvrk0",
+    "medium": "pyq-jm-2026-04-04-s2-q27"
+   }
+  },
+  {
+   "id": "MAS28",
+   "name": "Trains crossing: time or length",
+   "deciding_idea": "Crossing needs relative speed and the sum of both lengths (or train plus tunnel).",
+   "trap": "Using only one length.",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Relative motion in one dimension",
+   "subtopic": "Relative velocity on a straight line and trains crossing",
+   "variants": [
+    "time ratio to cross: same versus opposite direction",
+    "passenger sees the other train for 8 s: its length",
+    "hard: trains of length l and 4l through a tunnel L from opposite ends, time difference given"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.234,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-12-s1-phy-09",
+    "jee-hostserver001-1lgp0lhqz",
+    "jee-hostserver001-1lgq2how7"
+   ],
+   "bhokal_topic": "Relative motion in one dimension",
+   "bhokal_subtopic": "Relative velocity on a straight line and trains crossing",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgp0lhqz",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgp0lhqz",
+    "hard": "jee-hostserver001-1lgq2how7"
+   }
+  },
+  {
+   "id": "MAS29",
+   "name": "Catch-up: equal positions with a head start",
+   "deciding_idea": "One body catches the other when their positions (including the initial gap) are equal; with a common start, use relative acceleration and relative initial velocity.",
+   "trap": "Equating speeds instead of positions, or forgetting the head start.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Relative motion in one dimension",
+   "subtopic": "Chase and overtaking with uniform acceleration",
+   "variants": [
+    "car 200 m behind a bus, both accelerate from rest",
+    "car from rest overtakes a truck moving at constant speed: time, and the relative speed when they meet"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2017": 1
+   },
+   "last": 2017,
+   "importance": 0.134,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-zrxJySXVzbi7z7PxEaecR"
+   ],
+   "bhokal_topic": "Relative motion in one dimension",
+   "bhokal_subtopic": "Chase and overtaking with uniform acceleration",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-zrxJySXVzbi7z7PxEaecR",
+   "anchor_level": "medium",
+   "anchor_year": "2017",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-zrxJySXVzbi7z7PxEaecR"
+   }
+  },
+  {
+   "id": "MAS30",
+   "name": "Crossings when acceleration varies with time: count the roots of relative position",
+   "deciding_idea": "With one acceleration linear in t and the other constant, the relative position is a cubic in t with a root at t = 0, so the cars can cross at most three times.",
+   "trap": "Assuming a single crossing.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Relative motion in one dimension",
+   "subtopic": "Chase and overtaking with uniform acceleration",
+   "variants": [
+    "a_P increases linearly, a_Q constant, max number of crossings"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2901_s2_q47"
+   ],
+   "bhokal_topic": "Relative motion in one dimension",
+   "bhokal_subtopic": "Chase and overtaking with uniform acceleration",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2901_s2_q47",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-straight-line/anchor_imgs/jee2025-jee_main_2025_2901_s2_q47.png",
+   "anchors_by_level": {
+    "hard": "jee2025-jee_main_2025_2901_s2_q47"
+   }
+  },
+  {
+   "id": "MAS31",
+   "name": "Turning point of x(t): v = 0, reversal, distance vs displacement",
+   "deciding_idea": "Where v = dx/dt changes sign the particle turns back, so split the time at v = 0 and add the sizes of the displacements to get distance.",
+   "trap": "Taking x(t2) - x(t1) as the distance across a turning point, or saying a particle with a >= 0 never turns back.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Kinematics with calculus",
+   "subtopic": "Velocity and acceleration by differentiating position as a function of time",
+   "variants": [
+    "statements on x = 4t^3 - 3t: turning point position, time to return to the origin, sign of a (2026)",
+    "distance travelled in an interval when v(t) changes sign"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (Q104, held out); standard calculus-kinematics idea",
+   "question_ids": [
+    "pyq-jm-2026-01-28-s2-q39"
+   ],
+   "bhokal_topic": "Kinematics with calculus",
+   "bhokal_subtopic": "Velocity and acceleration by differentiating position as a function of time",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s2-q39",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/motion-in-a-straight-line/anchor_imgs/pyq-jm-2026-01-28-s2-q39.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-28-s2-q39"
+   }
+  },
+  {
+   "id": "MAS32",
+   "name": "a-t graph: area gives the change in velocity",
+   "deciding_idea": "The area under an acceleration-time graph is the change in velocity, so the speed is greatest where a crosses zero.",
+   "trap": "Reading the value of a as the speed, or taking the a-t area as displacement.",
+   "level": "1-3",
+   "shape": "graph",
+   "topic": "Motion graphs",
+   "subtopic": "Acceleration-time graphs and recognising graphs of possible motion",
+   "variants": [
+    "from rest, a falls linearly from 10 to 0 in 11 s: maximum speed 55 m/s",
+    "a-t graph with a negative part: velocity at a later time"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 0,
+    "what": "an acceleration-time graph in straight segments"
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "AIEEE 2004 (triangular a-t graph, maximum speed); 2023 Q076 statement II",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "MAS33",
+   "name": "Maximum gap or avoiding a collision: relative velocity zero",
+   "deciding_idea": "The gap between two bodies is extreme (largest separation or closest approach) when their relative velocity becomes zero; to avoid a collision the relative stopping distance u_rel^2/(2 a_rel) must not exceed the gap.",
+   "trap": "Making both bodies stop, or equating positions instead of velocities.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Relative motion in one dimension",
+   "subtopic": "Chase and overtaking with uniform acceleration",
+   "variants": [
+    "car starts from rest as a truck passes at constant speed: largest gap before overtaking",
+    "fast car behind a slow truck: minimum retardation to avoid hitting it"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (relative motion); NCERT exercise on the minimum retardation to avoid an accident",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "MAS34",
+   "name": "Motion inside an accelerating lift: relative acceleration g + a",
+   "deciding_idea": "Relative to a lift accelerating up at a, a dropped or thrown object has acceleration g + a (g - a if the lift accelerates down), while the ground observer still sees g; use the lift's height as the relative displacement.",
+   "trap": "Using g for the time to hit the lift floor, or saying the ground observer also sees g - a.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Motion under gravity",
+   "subtopic": "Object released from a moving carrier (balloon, helicopter, moving walkway)",
+   "variants": [
+    "lift moving down with acceleration a, ball dropped: acceleration seen inside and from the ground",
+    "bolt falls from the ceiling of a lift accelerating up: time to hit the floor sqrt(2h/(g + a))"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "AIEEE 2002 (ball dropped in a lift accelerating down: g - a inside, g from the ground)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "MAS35",
+   "name": "Stopping distance with reaction time: not proportional to u^2",
+   "deciding_idea": "During the reaction time the car keeps its speed, so total stopping distance = u t_r + u^2/(2a), which does not scale as u^2.",
+   "trap": "Scaling the whole stopping distance by the square of the speed.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Motion with uniform acceleration",
+   "subtopic": "Braking and stopping distance",
+   "variants": [
+    "total stopping distance from u, t_r and a",
+    "stopping distances at two speeds: find the reaction time and the retardation"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (NCERT Class 11 reaction-time example); exception to MAS06",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 96,
+  "real_mix": {
+   "easy": 41,
+   "medium": 40,
+   "hard": 20
+  },
+  "real_pic_share": 12,
+  "anchor_mix": {
+   "easy": 39,
+   "medium": 39,
+   "hard": 21
+  },
+  "n_anchors": 33,
+  "types_in_scope": 37,
+  "types_test_count_2": 10,
+  "questions_if_all_asked": 47,
+  "types_picture_yes": 3,
+  "types_picture_depends": 3
+ }
+}

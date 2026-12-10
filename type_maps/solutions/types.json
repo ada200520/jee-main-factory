@@ -1,0 +1,2425 @@
+{
+ "chapter": "Solutions",
+ "subject": "Chemistry",
+ "slug": "solutions",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Missing: S38 (VP lowering linked to dTb via molality, 3 hard 2026 questions sat loosely in S09/S34), Henry K_H concept (S05) and log-log plot (S37), reverse osmosis (S40), abnormal molar mass (S41), VP-composition plots (S39, syllabus, no Bhokal question). Merged S10 into S09 and S19 into S23 (same relation). One-equation Raoult questions Q015/Q017/Q131 moved S08 -> S06. Henry's law, azeotropes and reverse osmosis are not named in the NTA syllabus text but were asked 2021-26 (Henry 3x in 2026): kept in scope. Unsure: S03 (asked only 2006). Q006 (isomers, gas density) is a borderline tag, kept in S11 as an intermolecular-force idea. Teacher check: years of the variants marked 'JEE Main 2019/2020/2022' (from memory), and S16 as a statement catch-all.",
+ "held_out_fit": "21/23 = 91%",
+ "n_types": 39,
+ "n_questions_placed": 157,
+ "warnings": [],
+ "types": [
+  {
+   "id": "S01",
+   "name": "Mole fraction from mass percent or moles",
+   "deciding_idea": "Turn every percent into masses (per 100 g of each solution) and then moles; mole fraction = n_i / (sum of the moles of every species present).",
+   "trap": "using the mass ratio as the mole fraction, leaving out the water carried by each mixed solution, or putting n_i alone in the denominator",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Types of solutions and concentration terms",
+   "subtopic": "Mole fraction of solute and solvent",
+   "variants": [
+    "mole fraction of one component of a three-component mixture, symbolic (2024)",
+    "mole fraction of water in a % w/w urea solution (2026)",
+    "mix two % w/w solutions of the same solute, then mole fraction of the solute (2026)",
+    "% by volume or ppm to mole fraction"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.14,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-01-30-s2-che-12",
+    "pyq-jm-2026-01-22-s2-q55",
+    "pyq-jm-2026-04-05-s1-q54"
+   ],
+   "bhokal_topic": "Types of solutions and concentration terms",
+   "bhokal_subtopic": "Mole fraction of solute and solvent",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s2-q55",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2026-01-22-s2-q55.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-05-s1-q54",
+    "medium": "pyq-jm-2026-01-22-s2-q55"
+   }
+  },
+  {
+   "id": "S02",
+   "name": "Molality, molarity, density conversions",
+   "deciding_idea": "Convert between molality, molarity, mole fraction and %w/w using density and total mass of solution",
+   "trap": "taking 1 L of solvent instead of 1 L of solution, or 1 kg of solution instead of 1 kg of solvent; thinking molality changes with temperature",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Types of solutions and concentration terms",
+   "subtopic": "Molality and conversion between molarity, molality and mole fraction",
+   "variants": [
+    "molality -> molarity with density (2021)",
+    "molarity -> molality with density (2025)",
+    "molality stays the same on cooling while molarity changes (2022 assertion)",
+    "molarity written in terms of mole fraction, symbolic (2020, hardest)",
+    "% w/w or % w/v with density -> molarity or molality"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.999,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-16-s1-q51",
+    "jee2025-jee_main_2025_2201_s2_q55",
+    "jee-hostserver001-1l57r5qly",
+    "pyq-jm-2020-09-06-s1-q40"
+   ],
+   "bhokal_topic": "Types of solutions and concentration terms",
+   "bhokal_subtopic": "Molality and conversion between molarity, molality and mole fraction",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-06-s1-q40",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2020-09-06-s1-q40.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l57r5qly",
+    "medium": "jee2025-jee_main_2025_2201_s2_q55",
+    "hard": "pyq-jm-2020-09-06-s1-q40"
+   }
+  },
+  {
+   "id": "S03",
+   "name": "Major solute-solvent interaction in a mixture",
+   "deciding_idea": "Name the strongest force between the two components from their nature: ion-dipole (ionic solid in polar solvent), H-bond (both have O-H/N-H), dipole-dipole (two polar molecules without H-bonding), London (two non-polar).",
+   "trap": "calling every polar pair H-bonded (acetone and acetonitrile have no O-H), or picking ion-dipole when no ionic solid is present",
+   "level": "1",
+   "shape": "single",
+   "topic": "Types of solutions and concentration terms",
+   "subtopic": "Types of solutions and solubility",
+   "variants": [
+    "pick pair with dipole-dipole as major force"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2006": 1
+   },
+   "last": 2006,
+   "importance": 0.012,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-gT9UW738T4wk2zvr"
+   ],
+   "bhokal_topic": "Types of solutions and concentration terms",
+   "bhokal_subtopic": "Types of solutions and solubility",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-gT9UW738T4wk2zvr",
+   "anchor_level": "easy",
+   "anchor_year": "2006",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-gT9UW738T4wk2zvr"
+   }
+  },
+  {
+   "id": "S04",
+   "name": "Henry's law: solubility from partial pressure",
+   "deciding_idea": "Henry's law p_gas = K_H x_gas: take the gas's own partial pressure (mole % x total pressure), divide by K_H in the same units to get x, then convert to moles using 55.5 mol of water per litre.",
+   "trap": "using the total pressure instead of the gas's partial pressure, mixing atm/bar/mm Hg with K_H, or stopping at mole fraction when mmol are asked",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Solubility of gases and Henry's law",
+   "subtopic": "Henry's law: solubility and partial pressure of a gas",
+   "variants": [
+    "mmol of CO2 dissolved in a given volume at a given partial pressure (2021)",
+    "mmol of O2 in 1 L from K_H (2022)",
+    "gas from air at high total pressure: partial pressure from mole %, then x in water, K_H in mm Hg (2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.987,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krutq9fh",
+    "jee-hostserver001-1l6p8shcy",
+    "pyq-jm-2026-01-24-s2-q59"
+   ],
+   "bhokal_topic": "Solubility of gases and Henry's law",
+   "bhokal_subtopic": "Henry's law: solubility and partial pressure of a gas",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krutq9fh",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-24-s2-q59",
+    "medium": "jee-hostserver001-1krutq9fh"
+   }
+  },
+  {
+   "id": "S05",
+   "name": "Henry's law constant: meaning and what changes it",
+   "deciding_idea": "K_H is fixed for a given gas-solvent pair at a given temperature (constant over the dilute range), differs from solvent to solvent and gas to gas, and rises with temperature; a larger K_H means a less soluble gas.",
+   "trap": "thinking a larger K_H means a more soluble gas, that K_H is the same in every solvent, or that warm water holds more gas",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Solubility of gases and Henry's law",
+   "subtopic": "Henry's law constant, effect of temperature and everyday applications",
+   "variants": [
+    "which water holds more dissolved O2: cold vs warm/boiling/polluted (2021)",
+    "statements: K_H constant in the dilute range, different in different solvents (2026)",
+    "which statement on Henry's law is wrong: higher K_H = higher solubility? (JEE Main 2019)",
+    "everyday cases: soda bottle, scuba divers' bends, anoxia at high altitude"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.578,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-22-s2-q41",
+    "pyq-jm-2026-01-22-s1-q58"
+   ],
+   "bhokal_topic": "Solubility of gases and Henry's law",
+   "bhokal_subtopic": "Henry's law constant, effect of temperature and everyday applications",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s1-q58",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2026-01-22-s1-q58.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-22-s1-q58"
+   }
+  },
+  {
+   "id": "S06",
+   "name": "Raoult's law for two volatile liquids: one equation, one unknown",
+   "deciding_idea": "P_total = x_A P_A* + x_B P_B* (partial p_i = x_i P_i*) with x from moles; when only one quantity is unknown (P_total, one P*, or x) one equation gives it, and a mixture boils when P_total equals the outside pressure.",
+   "trap": "using masses instead of moles, forgetting x_B = 1 - x_A, or not setting P_total = 760 mm Hg when the mixture boils at 1 atm",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Vapour pressure and Raoult's law",
+   "subtopic": "Raoult's law for two volatile liquids: partial and total vapour pressure",
+   "variants": [
+    "P_total from moles of both liquids (2010, 2021)",
+    "partial vapour pressure of one component (2005)",
+    "P_total and one P* known -> the other P* (2007, 2025)",
+    "mixture boils at a given T and 1 atm -> its composition (2008)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 2,
+   "years": {
+    "2005": 1,
+    "2007": 1,
+    "2008": 1,
+    "2010": 1,
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.397,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2005-05-08-chem-p375c1n022",
+    "jee-hostserver001-ixCL3HUWCKtYjHb6",
+    "jee-hostserver001-0OLQ5S531KFDgV60XJ1kmiv4jg3",
+    "pyq-aieee-2007-04-29-chem-p375c0n017",
+    "jee-hostserver001-ssn7tyGt7YEUBPqG",
+    "pyq-jm-2025-04-02-s1-che-11"
+   ],
+   "bhokal_topic": "Vapour pressure and Raoult's law",
+   "bhokal_subtopic": "Raoult's law for two volatile liquids: partial and total vapour pressure",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-04-02-s1-che-11",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2025-04-02-s1-che-11.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-04-02-s1-che-11"
+   }
+  },
+  {
+   "id": "S07",
+   "name": "Vapour-phase composition (Raoult + Dalton)",
+   "deciding_idea": "Partial pressures from Raoult's law, then y_i = p_i/P_total; the vapour is richer in the more volatile liquid; backwards, 1/P_total = y_A/P_A* + y_B/P_B* gives the liquid composition from the vapour composition.",
+   "trap": "reporting the liquid mole fraction as the vapour mole fraction",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Vapour pressure and Raoult's law",
+   "subtopic": "Vapour phase composition: Dalton's law and mole fraction in vapour",
+   "variants": [
+    "vapour mole fraction above an equimolar liquid (2021, 2024)",
+    "liquid x given, find y of the less volatile liquid (2021, 2022)",
+    "vapour y given, find liquid x (2026)",
+    "x and y both known with total pressure -> ratio of P* (2022)",
+    "qualitative: compare x_A/x_B with y_A/y_B for the more volatile liquid (JEE Main 2019)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 2,
+    "2022": 2,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.365,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krq739en",
+    "jee-hostserver001-1krrl0i24",
+    "jee-hostserver001-1l56bhnou",
+    "jee-hostserver001-1l6nxmtwu",
+    "jee-hostserver001-luy1mwup",
+    "pyq-jm-2026-01-24-s2-q55"
+   ],
+   "bhokal_topic": "Vapour pressure and Raoult's law",
+   "bhokal_subtopic": "Vapour phase composition: Dalton's law and mole fraction in vapour",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 5,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-24-s2-q55",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2026-01-24-s2-q55.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-luy1mwup",
+    "medium": "pyq-jm-2026-01-24-s2-q55"
+   }
+  },
+  {
+   "id": "S08",
+   "name": "Raoult's law with two states: solve two equations for both P*",
+   "deciding_idea": "When the composition changes (moles added, or two compositions given) and both total pressures are known, write P_total = x_A P_A* + x_B P_B* for each state and solve the two equations together.",
+   "trap": "not recomputing both mole fractions after moles are added (total moles change), or trying to finish with one equation",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Vapour pressure and Raoult's law",
+   "subtopic": "Finding pure-liquid vapour pressure or composition of an ideal liquid mixture from total p...",
+   "variants": [
+    "add 1 mol of one liquid, new P given -> both P* (2009, 2020)",
+    "two compositions with two total pressures -> both P* (2023)",
+    "add moles of both liquids, then the new pressure or P* (2026, hardest: two additions, fractions recomputed)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2009": 1,
+    "2020": 1,
+    "2023": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.297,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-MyqgZzr0SGZfhccA",
+    "jee-hostserver001-bYYg4U9huWqOqJPBD9jgy2xukf9l0nsx",
+    "jee-hostserver001-1ldwvqdbz",
+    "pyq-jm-2026-01-23-s2-q74",
+    "pyq-jm-2026-01-28-s1-q61"
+   ],
+   "bhokal_topic": "Vapour pressure and Raoult's law",
+   "bhokal_subtopic": "Finding pure-liquid vapour pressure or composition of an ideal liquid mixture from total pressure",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-23-s2-q74",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2026-01-23-s2-q74.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-23-s2-q74",
+    "hard": "pyq-jm-2026-01-28-s1-q61"
+   }
+  },
+  {
+   "id": "S09",
+   "name": "Relative lowering of vapour pressure = mole fraction of solute",
+   "deciding_idea": "(P0 - P)/P0 = x_solute = n2/(n1 + n2); use it forward (vapour pressure of the solution) or backward (moles or mass of solute for a given drop).",
+   "trap": "using the dilute shortcut n2/n1 when the drop is large (25 %, one-half), or the drop without dividing by P0",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Vapour pressure and Raoult's law",
+   "subtopic": "Relative lowering of vapour pressure by a non-volatile solute",
+   "variants": [
+    "vapour pressure of a glucose solution from masses (2006, 2008)",
+    "rank the relative lowering for equal masses of solutes (2020)",
+    "vapour pressure falls to one-half or to x % of pure: moles of solute (2022, 2026)",
+    "mass of glucose or urea for a given drop: dilute shortcut vs exact (2023)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 5,
+   "years": {
+    "2006": 1,
+    "2008": 1,
+    "2020": 1,
+    "2022": 1,
+    "2023": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.975,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ATPma1d202y7MdTp",
+    "jee-hostserver001-5uJrBAVb3j7ItlHp",
+    "jee-hostserver001-tTBo7z5xTZntIy4s7Hjgy2xukg3f2u1b",
+    "jee-hostserver001-1l6kujy4i",
+    "jee-hostserver001-1lgsygi7r",
+    "jee-hostserver001-1lh29pkyt",
+    "pyq-jm-2026-04-06-s1-q56"
+   ],
+   "bhokal_topic": "Vapour pressure and Raoult's law",
+   "bhokal_subtopic": "Relative lowering of vapour pressure by a non-volatile solute",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 3,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: vapour pressure of a glucose solution from masses (2006, 2008); rank the relative lowering for equal masses of solutes (2020); vapour pressure falls to one-half or to x % of pure: moles of solute (2022, 2026); mass of glucose or urea for a given drop: dilute shortcut vs exact (2023)",
+   "anchor": "jee-hostserver001-1lgsygi7r",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-06-s1-q56",
+    "medium": "jee-hostserver001-1lgsygi7r"
+   }
+  },
+  {
+   "id": "S38",
+   "name": "Linking vapour-pressure lowering with dTb or dTf through molality",
+   "deciding_idea": "For a dilute solution x_solute = m M1/1000 (M1 = solvent molar mass), so one measured colligative property gives the molality and hence the other; for an electrolyte the same i multiplies both and can be eliminated.",
+   "trap": "using 18 for a non-water solvent, applying i to only one of the two properties, or mixing molality with mole fraction directly",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Vapour pressure and Raoult's law",
+   "subtopic": "Relative lowering of vapour pressure by a non-volatile solute",
+   "variants": [
+    "dTb given -> vapour pressure or relative lowering of the solution (2012, 2026)",
+    "equal molality in two solvents: relative lowering is proportional to the solvent's molar mass (2018)",
+    "vapour-pressure drop and boiling point of one solution -> moles of solvent (2026, hard)",
+    "electrolyte: VP lowering and dTb both carry i; eliminate i to write x2 in W/M (2026, hardest)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2012": 1,
+    "2018": 1,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 3.962,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2012-04-29-chem-p376c1n014",
+    "jee-hostserver001-kN5RXVNCwkUaqSfOsf1BU",
+    "pyq-jm-2026-01-21-s2-q74",
+    "pyq-jm-2026-04-04-s1-q75",
+    "pyq-jm-2026-01-24-s1-q60"
+   ],
+   "bhokal_topic": "Vapour pressure and Raoult's law",
+   "bhokal_subtopic": "Relative lowering of vapour pressure by a non-volatile solute",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: dTb given -> vapour pressure or relative lowering of the solution (2012, 2026); equal molality in two solvents: relative lowering is proportional to the solvent's molar mass (2018); vapour-pressure drop and boiling point of one solution -> moles of solvent (2026, hard); electrolyte: VP lowering and dTb both carry i; eliminate i to write x2 in W/M (2026, hardest)",
+   "anchor": "pyq-jm-2026-04-04-s1-q75",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2026-04-04-s1-q75.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s2-q74",
+    "hard": "pyq-jm-2026-04-04-s1-q75"
+   }
+  },
+  {
+   "id": "S11",
+   "name": "Vapour pressure, boiling point and intermolecular forces (qualitative)",
+   "deciding_idea": "A liquid boils when its vapour pressure equals the outside pressure; stronger intermolecular forces mean lower vapour pressure, higher boiling point and enthalpy of vaporisation, while molar mass alone fixes the gas density.",
+   "trap": "thinking higher outside pressure lowers the boiling point, or that isomers with the same molar mass have the same vapour pressure or boiling point",
+   "level": "1",
+   "shape": "graph",
+   "topic": "Vapour pressure and Raoult's law",
+   "subtopic": "Vapour pressure of liquids and Raoult's law as a proportionality",
+   "variants": [
+    "pressure cooker: higher pressure raises the boiling point (2003)",
+    "isomers C2H5OH vs CH3OCH3: only the gas density is equal (2004)",
+    "read the solvent's boiling point from VP-T curves at 1 atm (2023)",
+    "VP-T curves of three liquids: rank intermolecular forces or boiling points (JEE Main 2020)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "vapour pressure vs temperature curves (solvent and solution, or several liquids) with the 1 atm line"
+   },
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2003": 1,
+    "2004": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.525,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ypqtNICb6KEJG2M3",
+    "jee-hostserver001-9yNGNtOML1UDdjFp",
+    "pyq-jm-2023-04-08-s1-q85"
+   ],
+   "bhokal_topic": "Vapour pressure and Raoult's law",
+   "bhokal_subtopic": "Vapour pressure of liquids and Raoult's law as a proportionality",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2023-04-08-s1-q85",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2023-04-08-s1-q85-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2023-04-08-s1-q85"
+   }
+  },
+  {
+   "id": "S12",
+   "name": "Ideal solution: conditions",
+   "deciding_idea": "Ideal solution has dH_mix = 0 and dV_mix = 0 with A-B forces equal to A-A and B-B; entropy of mixing is not zero",
+   "trap": "choosing dS_mix = 0 or dG_mix = 0",
+   "level": "1",
+   "shape": "single",
+   "topic": "Ideal and non-ideal solutions",
+   "subtopic": "Ideal solutions: conditions and properties",
+   "variants": [
+    "which quantity is zero for an ideal mixture: dH_mix, dV_mix (dS_mix > 0, dG_mix < 0)",
+    "ideal solution obeys Raoult's law over the whole range"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2003": 1
+   },
+   "last": 2003,
+   "importance": 0.006,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-PoXBfP93pWIo259f"
+   ],
+   "bhokal_topic": "Ideal and non-ideal solutions",
+   "bhokal_subtopic": "Ideal solutions: conditions and properties",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-PoXBfP93pWIo259f",
+   "anchor_level": "easy",
+   "anchor_year": "2003",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-PoXBfP93pWIo259f"
+   }
+  },
+  {
+   "id": "S13",
+   "name": "Deviations from Raoult's law: signs of dH, dV, vapour pressure and boiling point",
+   "deciding_idea": "Positive deviation: A-B forces weaker, dH_mix > 0, dV_mix > 0, vapour pressure higher and boiling point lower than Raoult predicts; negative deviation: all the opposite; a measured P_total above the Raoult value means positive deviation.",
+   "trap": "reversing the sign of dV_mix or the bp trend",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Ideal and non-ideal solutions",
+   "subtopic": "Non-ideal solutions: positive and negative deviation from Raoult's law",
+   "variants": [
+    "which dH, dV pair shows negative deviation (2002)",
+    "vapour pressure and boiling point change for negative deviation (2024)",
+    "P_total measured above x_A P_A* + x_B P_B* (CS2-acetone): which statement is false about volume and heat (JEE Main 2019)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.645,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-tdNQsECygguVLg9X",
+    "jee-hostserver001-jaoe38c1lsc54900"
+   ],
+   "bhokal_topic": "Ideal and non-ideal solutions",
+   "bhokal_subtopic": "Non-ideal solutions: positive and negative deviation from Raoult's law",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsc54900",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsc54900"
+   }
+  },
+  {
+   "id": "S14",
+   "name": "Deviations: identify the pair",
+   "deciding_idea": "Positive deviation when mixing breaks stronger like-like forces (alcohol + hydrocarbon or CCl4, acetone + CS2, ethanol + acetone); negative deviation when a new A-B attraction forms (acetone + chloroform H-bond, phenol + aniline, water + HNO3/HCl).",
+   "trap": "treating polar + polar as always negative, or calling heptane + ethanol ideal",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Ideal and non-ideal solutions",
+   "subtopic": "Non-ideal solutions: positive and negative deviation from Raoult's law",
+   "variants": [
+    "pick the positive-deviation pair (2004, 2024)",
+    "n-heptane + ethanol: which statement is right (2009)",
+    "statement pair: mole fraction from % w/w plus the deviation of methanol + CCl4 (2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 2,
+   "years": {
+    "2004": 1,
+    "2009": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.92,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-LWh53htJcfZZITWZ",
+    "jee-hostserver001-ILX6KRkuWYKgMWov",
+    "pyq-jm-2024-01-31-s1-che-03",
+    "pyq-jm-2026-04-08-s2-che-52"
+   ],
+   "bhokal_topic": "Ideal and non-ideal solutions",
+   "bhokal_subtopic": "Non-ideal solutions: positive and negative deviation from Raoult's law",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-01-31-s1-che-03",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2024-01-31-s1-che-03.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-31-s1-che-03",
+    "medium": "pyq-jm-2026-04-08-s2-che-52"
+   }
+  },
+  {
+   "id": "S15",
+   "name": "Azeotropes: minimum- and maximum-boiling",
+   "deciding_idea": "Minimum-boiling azeotropes come from positive deviation, maximum-boiling from negative; azeotropes boil without change in composition",
+   "trap": "taking any non-ideal pair as minimum-boiling, or thinking an azeotrope can be separated by fractional distillation",
+   "level": "2",
+   "shape": "single",
+   "topic": "Ideal and non-ideal solutions",
+   "subtopic": "Azeotropes: minimum and maximum boiling mixtures",
+   "variants": [
+    "which pair is not a minimum-boiling azeotrope (phenol + aniline is maximum-boiling) (2025)",
+    "azeotropes boil without change in composition (2023 statement)",
+    "ethanol-water (positive, min-boiling) vs HNO3-water (negative, max-boiling)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m9dqwxjs"
+   ],
+   "bhokal_topic": "Ideal and non-ideal solutions",
+   "bhokal_subtopic": "Azeotropes: minimum and maximum boiling mixtures",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9dqwxjs",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9dqwxjs"
+   }
+  },
+  {
+   "id": "S16",
+   "name": "Colligative properties: concept statements",
+   "deciding_idea": "Colligative properties depend only on the number of solute particles in a given amount of solvent, not on their identity; solvent moves (by vapour or through an SPM) toward the side with more particles; on freezing only the solvent separates.",
+   "trap": "taking equal molality in different solvents (or equal molarity of an electrolyte and a non-electrolyte) to give equal effects",
+   "level": "1-4",
+   "shape": "statements",
+   "topic": "Colligative properties",
+   "subtopic": "Colligative properties: meaning, dependence on number of particles and applications",
+   "variants": [
+    "which statement is false (2004)",
+    "two open beakers sealed together: solvent passes to the solution (2020)",
+    "freezing-point experiment: VP lowered, only solvent freezes (2023)",
+    "match list: i, Kf, isotonic, azeotrope (2023)",
+    "multi-statement mix incl. Kb vs Kf of water and osmotic method for polymers (2026)",
+    "five statements with a hidden calculation such as density from molarity and % w/w (2023, hardest)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 20,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2004": 1,
+    "2020": 1,
+    "2023": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.056,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-vfaGK6GR608F07PE",
+    "jee-hostserver001-ScWeujDIfg1TcG9q6G7k9k2k5epvacb",
+    "jee-hostserver001-1ldyg764k",
+    "jee-hostserver001-ldo9dqg6",
+    "jee-hostserver001-1ldsd375e",
+    "pyq-jm-2026-04-08-s2-che-54"
+   ],
+   "bhokal_topic": "Colligative properties",
+   "bhokal_subtopic": "Colligative properties: meaning, dependence on number of particles and applications",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 20,
+   "test_count_model": 2,
+   "test_count_reason": "variety: which statement is false (2004); two open beakers sealed together: solvent passes to the solution (2020); freezing-point experiment: VP lowered, only solvent freezes (2023); match list: i, Kf, isotonic, azeotrope (2023)",
+   "anchor": "pyq-jm-2026-04-08-s2-che-54",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2026-04-08-s2-che-54-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldyg764k",
+    "medium": "pyq-jm-2026-04-08-s2-che-54",
+    "hard": "jee-hostserver001-ldo9dqg6"
+   }
+  },
+  {
+   "id": "S17",
+   "name": "Freezing point lowering: qualitative use",
+   "deciding_idea": "A non-volatile solute lowers the freezing point; salt on ice melts it below 0 C",
+   "trap": "saying it raises or leaves it unchanged",
+   "level": "1",
+   "shape": "single",
+   "topic": "Colligative properties",
+   "subtopic": "Depression of freezing point: freezing point of a solution",
+   "variants": [
+    "effect of naphthalene on benzene's freezing point (2024)",
+    "salt on ice in an ice-cream box (2025)",
+    "antifreeze in radiators, salting icy roads"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lsgxwd5m",
+    "jee2025-jee_main_2025_2901_s2_q62"
+   ],
+   "bhokal_topic": "Colligative properties",
+   "bhokal_subtopic": "Depression of freezing point: freezing point of a solution",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2901_s2_q62",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/jee2025-jee_main_2025_2901_s2_q62.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2901_s2_q62"
+   }
+  },
+  {
+   "id": "S18",
+   "name": "Kb/Kf ratio from given elevation and depression",
+   "deciding_idea": "Kb = dTb/m, Kf = dTf/m for the same solute; find ratio",
+   "trap": "taking molarity or ignoring the different molalities",
+   "level": "1",
+   "shape": "numerical",
+   "topic": "Colligative properties",
+   "subtopic": "Elevation of boiling point: boiling point of a solution",
+   "variants": [
+    "bp elevation and fp depression for different molalities",
+    "Kb/Kf from Kf and given dT of same solution"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2002": 1,
+    "2019": 1,
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 1.034,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-A5qdxMcm7s6dPyHC",
+    "pyq-jm-2019-01-10-s2-che-10",
+    "jee-hostserver001-1l54z5wi5",
+    "jee-hostserver001-1l6i6acld"
+   ],
+   "bhokal_topic": "Colligative properties",
+   "bhokal_subtopic": "Elevation of boiling point: boiling point of a solution",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l54z5wi5",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l54z5wi5"
+   }
+  },
+  {
+   "id": "S23",
+   "name": "Freezing or boiling point of a non-electrolyte solution: dT = K m",
+   "deciding_idea": "Molality = (w2/M2) per kg of solvent (add the moles of every solute); dT = K m; freezing point = Tf0 - dTf and boiling point = Tb0 + dTb; backwards it gives the mass of solute needed.",
+   "trap": "taking mL of water as g without density, using kg of solution, or reporting dT as the freezing/boiling point",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Colligative properties",
+   "subtopic": "Depression of freezing point: freezing point of a solution",
+   "variants": [
+    "freezing point of a glycol or glucose solution in K (2021)",
+    "freezing point of a solution in benzene (2021)",
+    "mass of antifreeze for a target freezing point (2012, 2024)",
+    "acetic acid contaminated by ascorbic acid: dTf (2022)",
+    "boiling point with two solutes: add their moles (2025)",
+    "methanol in water: read the freezing point from the diagram given (2024)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 14,
+    "what": "only when the freezing temperature is given as a diagram (methanol-water, 2024)"
+   },
+   "n_all": 8,
+   "n_2019_26": 7,
+   "years": {
+    "2012": 1,
+    "2021": 3,
+    "2022": 1,
+    "2024": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.717,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-9sphxFqRICC6zAqE",
+    "jee-hostserver001-cseUSE7QYEyLMbilXb1klrvhq0b",
+    "pyq-jm-2021-08-26-s2-q54",
+    "pyq-jm-2021-08-27-s2-q56",
+    "jee-hostserver001-1l6me4949",
+    "jee-hostserver001-lsap58pv",
+    "pyq-jm-2024-04-06-s2-che-23",
+    "jee-hostserver001-m9fnuryd"
+   ],
+   "bhokal_topic": "Colligative properties",
+   "bhokal_subtopic": "Depression of freezing point: freezing point of a solution",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 4,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 14,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-m9fnuryd",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9fnuryd",
+    "medium": "jee-hostserver001-lsap58pv"
+   }
+  },
+  {
+   "id": "S20",
+   "name": "Molar mass of solute from dTb or dTf (Kb, Kf known)",
+   "deciding_idea": "M2 = K w2 x 1000 / (dT x w1) from dTb or dTf; with M2 known the same relation gives Kb or Kf of the solvent.",
+   "trap": "using grams of solvent without converting to kg",
+   "level": "1-4",
+   "shape": "numerical",
+   "topic": "Colligative properties",
+   "subtopic": "Molar mass of solute and Kb from elevation of boiling point",
+   "variants": [
+    "molar mass from a boiling-point rise (2021-2023)",
+    "Kf of a solvent from a known molar mass and its depression (2025)",
+    "two compounds AB and AB2 (or PQ and PQ2): two molar masses -> atomic masses (2025, 2026, hardest)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2025": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.499,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krxcofq2",
+    "jee-hostserver001-1l56yup5h",
+    "jee-hostserver001-1ldr5c521",
+    "jee-hostserver001-m6w9nzxf",
+    "jee2025-jee_main_2025_2801_s1_q65",
+    "jee-hostserver001-m9e5j5np",
+    "pyq-jm-2026-01-21-s1-q59"
+   ],
+   "bhokal_topic": "Colligative properties",
+   "bhokal_subtopic": "Molar mass of solute and Kb from elevation of boiling point",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 5,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-21-s1-q59",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2026-01-21-s1-q59.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6w9nzxf",
+    "medium": "pyq-jm-2026-01-21-s1-q59",
+    "hard": "jee-hostserver001-m9e5j5np"
+   }
+  },
+  {
+   "id": "S21",
+   "name": "Equal property: compare solutes or solvents by ratio",
+   "deciding_idea": "With the same solvent, colligative property is proportional to w/M, so equal dT means equal moles; ratios of dT give ratios of M or K",
+   "trap": "not inverting M when mass is equal",
+   "level": "1-2",
+   "shape": "chain",
+   "topic": "Colligative properties",
+   "subtopic": "Elevation of boiling point: boiling point of a solution",
+   "variants": [
+    "equal bp for 2% and 8% solutions",
+    "dTf ratio 1:4 for equal masses",
+    "ratio of solute K from solvent ratio"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 3
+   },
+   "last": 2022,
+   "importance": 1.229,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-07-25-s2-che-02",
+    "pyq-jm-2022-07-27-s1-che-05",
+    "jee-hostserver001-1l57sxmat"
+   ],
+   "bhokal_topic": "Colligative properties",
+   "bhokal_subtopic": "Elevation of boiling point: boiling point of a solution",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l57sxmat",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l57sxmat",
+    "medium": "pyq-jm-2022-07-25-s2-che-02"
+   }
+  },
+  {
+   "id": "S22",
+   "name": "Kb/Kf from thermodynamic formula",
+   "deciding_idea": "Kb = M R Tb^2 / (1000 dHvap), Kf = M R Tf^2/(1000 dHfus); compare solvents through their Tb and dH",
+   "trap": "ratio of Tb must be squared",
+   "level": "2",
+   "shape": "chain",
+   "topic": "Colligative properties",
+   "subtopic": "Molar mass of solute and Kb from elevation of boiling point",
+   "variants": [
+    "ratio of Kb from the Tb ratio and dHvap ratio (2023)",
+    "statements on the Kf formula and Kf of benzene vs water (2025)",
+    "Kb (0.52) vs Kf (1.86) of water: which is larger"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgystn2c",
+    "pyq-jm-2025-04-04-s2-che-19"
+   ],
+   "bhokal_topic": "Colligative properties",
+   "bhokal_subtopic": "Molar mass of solute and Kb from elevation of boiling point",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-04-04-s2-che-19",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2025-04-04-s2-che-19.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-04-04-s2-che-19"
+   }
+  },
+  {
+   "id": "S24",
+   "name": "Mass of ice separated on cooling",
+   "deciding_idea": "At the new temperature find the molality that gives that dTf, then solve for remaining water; ice = original water - remaining water",
+   "trap": "using the original water mass for new molality",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Colligative properties",
+   "subtopic": "Depression of freezing point: freezing point of a solution",
+   "variants": [
+    "glycol solution cooled to -10 C",
+    "sucrose solution cooled to -4 C"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.537,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-09-s2-che-03",
+    "pyq-jm-2021-08-27-s1-q53"
+   ],
+   "bhokal_topic": "Colligative properties",
+   "bhokal_subtopic": "Depression of freezing point: freezing point of a solution",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-08-27-s1-q53",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2021-08-27-s1-q53.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2019-01-09-s2-che-03",
+    "hard": "pyq-jm-2021-08-27-s1-q53"
+   }
+  },
+  {
+   "id": "S25",
+   "name": "Osmotic pressure: pi = CRT",
+   "deciding_idea": "pi = CRT (with i for electrolytes); pi proportional to T at constant C; mixing adds moles over total volume",
+   "trap": "using molality, wrong units of R, or forgetting i",
+   "level": "1-4",
+   "shape": "numerical",
+   "topic": "Colligative properties",
+   "subtopic": "Osmotic pressure: π = CRT and its dependence on concentration and temperature",
+   "variants": [
+    "pi of a two-solute mixture (2019, 2026)",
+    "pi at a new temperature (2024)",
+    "pi of a protein from mass and volume (2022, 2026)",
+    "mixing two solutions with different pi (2020)",
+    "pi vs C straight line: slope = RT (x i), find T (JEE Main 2022)",
+    "net pi across a membrane: glucose inside, NaCl outside (2024, hardest)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2022": 1,
+    "2024": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 4.661,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-tZRwmMZwPTq9I1Doun3rsa0w2w9jx8yalrl",
+    "jee-hostserver001-LFGTUcTtTbDoLQ6U0cjgy2xukfch6jyt",
+    "jee-hostserver001-1l58k7ony",
+    "jee-hostserver001-jaoe38c1lsfk8a0m",
+    "pyq-jm-2024-04-05-s1-che-27",
+    "pyq-jm-2026-01-24-s1-q68",
+    "pyq-jm-2026-04-02-s2-q55"
+   ],
+   "bhokal_topic": "Colligative properties",
+   "bhokal_subtopic": "Osmotic pressure: π = CRT and its dependence on concentration and temperature",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 4,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-LFGTUcTtTbDoLQ6U0cjgy2xukfch6jyt",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-24-s1-q68",
+    "medium": "jee-hostserver001-LFGTUcTtTbDoLQ6U0cjgy2xukfch6jyt",
+    "hard": "pyq-jm-2024-04-05-s1-che-27"
+   }
+  },
+  {
+   "id": "S26",
+   "name": "Molar mass of solute from osmotic pressure",
+   "deciding_idea": "M = w R T / (pi V) with pi in the same units as R",
+   "trap": "unit mismatch of Pa, bar, atm or cm3, L",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Colligative properties",
+   "subtopic": "Molar mass of a solute from osmotic pressure",
+   "variants": [
+    "molar mass of a biopolymer or protein from pi (2021, 2023)",
+    "pi from the height of the solution column, pi = h rho g, then molar mass (2026)",
+    "why osmotic pressure is the preferred method for proteins and polymers"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2023": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.602,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-27-s1-che-08",
+    "jee-hostserver001-1ldpq3zg8",
+    "jee-hostserver001-1lgvv57yh",
+    "pyq-jm-2026-04-05-s2-q73"
+   ],
+   "bhokal_topic": "Colligative properties",
+   "bhokal_subtopic": "Molar mass of a solute from osmotic pressure",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-07-27-s1-che-08",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2021-07-27-s1-che-08.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-07-27-s1-che-08",
+    "medium": "pyq-jm-2026-04-05-s2-q73"
+   }
+  },
+  {
+   "id": "S27",
+   "name": "Isotonic solutions: equal pi means equal concentration",
+   "deciding_idea": "Equal osmotic pressure at the same temperature means equal i x C (total particles per litre); use it to find molar mass, concentration or formula.",
+   "trap": "ignoring i for an electrolyte (NaCl counts twice), or using % w/w without molar masses",
+   "level": "1-2",
+   "shape": "chain",
+   "topic": "Colligative properties",
+   "subtopic": "Isotonic, hypotonic and hypertonic solutions",
+   "variants": [
+    "% solution isotonic with urea -> molar mass (2007)",
+    "ratio of molar masses of two proteins (2020)",
+    "glucose strength isotonic with blood (2022)",
+    "non-electrolyte isotonic with glucose -> formula (2023)",
+    "NaCl strength isotonic with a cell, i = 2 (2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2007": 1,
+    "2020": 1,
+    "2022": 1,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.448,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-YQsS4xk8jVSK2VUq",
+    "jee-hostserver001-Nzt3ZgqFSlbHmzGHYpjgy2xukf3nq87t",
+    "jee-hostserver001-1l5c74iui",
+    "jee-hostserver001-1lgq57n5s",
+    "pyq-jm-2026-01-21-s2-q72"
+   ],
+   "bhokal_topic": "Colligative properties",
+   "bhokal_subtopic": "Isotonic, hypotonic and hypertonic solutions",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgq57n5s",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgq57n5s",
+    "medium": "pyq-jm-2026-01-21-s2-q72"
+   }
+  },
+  {
+   "id": "S28",
+   "name": "Osmosis: direction of solvent flow across an SPM",
+   "deciding_idea": "Only the solvent crosses a semipermeable membrane, from the side with fewer solute particles (lower i x C) to the side with more; ions and solute molecules stay on their own side.",
+   "trap": "comparing molarity without i, or letting ions cross the membrane and react on the other side",
+   "level": "1-4",
+   "shape": "statements",
+   "topic": "Colligative properties",
+   "subtopic": "Osmosis and semipermeable membranes",
+   "variants": [
+    "raw mango in salt solution: osmosis, not diffusion (2020)",
+    "two salt solutions across an SPM: compare i x C to see which side gains water (2026)",
+    "chamber statements with a pi calculation for K2SO4 (2026)",
+    "coloured ions on both sides: no reaction or colour change across the SPM (2024, hardest)",
+    "cells in hypertonic or hypotonic solution: shrink or swell"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 75,
+    "what": "a container split by an SPM with the labelled solution on each side (chambers 1 and 2)"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2024": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.402,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-a74MKCDwo8d8xFT0j0jgy2xukeyapmgh",
+    "pyq-jm-2024-04-09-s1-che-20",
+    "pyq-jm-2026-04-04-s2-q54",
+    "pyq-jm-2026-04-06-s2-che-55"
+   ],
+   "bhokal_topic": "Colligative properties",
+   "bhokal_subtopic": "Osmosis and semipermeable membranes",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 75,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s2-q54",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2026-04-04-s2-q54-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-a74MKCDwo8d8xFT0j0jgy2xukeyapmgh",
+    "medium": "pyq-jm-2026-04-04-s2-q54",
+    "hard": "pyq-jm-2024-04-09-s1-che-20"
+   }
+  },
+  {
+   "id": "S40",
+   "name": "Reverse osmosis: pressure above pi on the concentrated side",
+   "deciding_idea": "Solvent is driven from the concentrated to the dilute side only when a pressure larger than the osmotic pressure (difference) is applied on the concentrated side across a true SPM; this is how sea water is desalinated.",
+   "trap": "applying the pressure on the dilute side, a pressure only equal to pi, or using a porous membrane",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Colligative properties",
+   "subtopic": "Osmosis and semipermeable membranes",
+   "variants": [
+    "two chambers c1 > c2 with membrane XY: where to apply how much pressure and which membrane (2025)",
+    "desalination: cellulose acetate membrane, pressure above the osmotic pressure of sea water"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "two chambers separated by membrane XY with concentrations c1, c2 and the pressure applied on one side"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2025-04-04-s1-che-13"
+   ],
+   "bhokal_topic": "Colligative properties",
+   "bhokal_subtopic": "Osmosis and semipermeable membranes",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-04-04-s1-che-13",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2025-04-04-s1-che-13-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-04-04-s1-che-13"
+   }
+  },
+  {
+   "id": "S29",
+   "name": "van't Hoff factor from degree of dissociation",
+   "deciding_idea": "i = 1 + alpha(n - 1) for n ions; for ionisation percent given, count ions per formula unit; reverse to alpha from i",
+   "trap": "using n instead of n-1 or percent not converted",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Abnormal molar masses and van't Hoff factor",
+   "subtopic": "van't Hoff factor from degree of dissociation or association",
+   "variants": [
+    "i for Na2SO4, K2HgI4, A2B at given alpha",
+    "alpha from i for MX3, A_xB_y general",
+    "observed fp is x% higher than theoretical"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 5,
+   "years": {
+    "2005": 1,
+    "2011": 1,
+    "2019": 1,
+    "2023": 1,
+    "2025": 3
+   },
+   "last": 2025,
+   "importance": 3.766,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-RI2Bv42Km2tBeFSQ",
+    "jee-hostserver001-UxOAOLB0n6FCdGiW",
+    "jee-hostserver001-b0PA5RHbPrV9ubW6zma8B",
+    "jee-hostserver001-m6qrqq03",
+    "jee2025-jee_main_2025_2901_s1_q71",
+    "pyq-jm-2025-04-07-s1-che-24",
+    "pyq-jm-2023-04-10-s1-q84"
+   ],
+   "bhokal_topic": "Abnormal molar masses and van't Hoff factor",
+   "bhokal_subtopic": "van't Hoff factor from degree of dissociation or association",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 5,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: i for Na2SO4, K2HgI4, A2B at given alpha; alpha from i for MX3, A_xB_y general; observed fp is x% higher than theoretical",
+   "anchor": "jee-hostserver001-m6qrqq03",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6qrqq03"
+   }
+  },
+  {
+   "id": "S30",
+   "name": "van't Hoff factor depends on concentration",
+   "deciding_idea": "i approaches the ideal ion count only on dilution; more dilute means higher i for a weak or ion-pairing electrolyte",
+   "trap": "assuming i is the same at all concentrations",
+   "level": "1",
+   "shape": "single",
+   "topic": "Abnormal molar masses and van't Hoff factor",
+   "subtopic": "van't Hoff factor and abnormal molar mass: meaning",
+   "variants": [
+    "order of i for 0.1, 0.01, 0.001 M NaCl"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lsbmfv5f"
+   ],
+   "bhokal_topic": "Abnormal molar masses and van't Hoff factor",
+   "bhokal_subtopic": "van't Hoff factor and abnormal molar mass: meaning",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsbmfv5f",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsbmfv5f"
+   }
+  },
+  {
+   "id": "S31",
+   "name": "Association: dimerisation and i",
+   "deciding_idea": "For association, i = 1 - alpha/2 (dimer); when both associate and dissociate, add the two effects",
+   "trap": "using the dissociation formula for association",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Abnormal molar masses and van't Hoff factor",
+   "subtopic": "van't Hoff factor from degree of dissociation or association",
+   "variants": [
+    "percent association from fp depression in benzene",
+    "acid dimerises in benzene but not in acetone: compare dT",
+    "50% dimerise and the rest dissociate (hardest)",
+    "number n of molecules in an associated form"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2021": 4
+   },
+   "last": 2021,
+   "importance": 1.52,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-HCjxAsmCGrVE9z34BSAOB",
+    "jee-hostserver001-1ks1k0poa",
+    "jee-hostserver001-5zCB4afeCDViAlb4Mo1klusqnm8",
+    "pyq-jm-2021-03-18-s2-q54",
+    "pyq-jm-2021-08-31-s2-q55"
+   ],
+   "bhokal_topic": "Abnormal molar masses and van't Hoff factor",
+   "bhokal_subtopic": "van't Hoff factor from degree of dissociation or association",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: percent association from fp depression in benzene; acid dimerises in benzene but not in acetone: compare dT; 50% dimerise and the rest dissociate (hardest); number n of molecules in an associated form",
+   "anchor": "jee-hostserver001-1ks1k0poa",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-5zCB4afeCDViAlb4Mo1klusqnm8",
+    "hard": "jee-hostserver001-1ks1k0poa"
+   }
+  },
+  {
+   "id": "S32",
+   "name": "Electrolyte, complete dissociation: i = number of ions",
+   "deciding_idea": "Count ions per formula (complex ions, ionisable Cl- only), dT = i K m; multi-step problems first get m from a titration or % composition",
+   "trap": "counting ligands or non-ionisable Cl- as ions",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Abnormal molar masses and van't Hoff factor",
+   "subtopic": "Colligative properties of electrolyte solutions using i",
+   "variants": [
+    "dTf of K2SO4 at 0.03 m",
+    "complex salt CrCl3.xNH3: find x from ionisation count",
+    "mass of NaCl for target fp",
+    "KCl titration with AgNO3 then dTf",
+    "sea water with two salts by mass %",
+    "Pb(NO3)2 bp then NaCl added, find fp (hardest)",
+    "given i = 2.67 for H2SO4"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 7,
+   "years": {
+    "2010": 1,
+    "2019": 1,
+    "2020": 2,
+    "2023": 4
+   },
+   "last": 2023,
+   "importance": 2.81,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-FNZbeT7PKHNHVm0r",
+    "jee-hostserver001-vYAPREOHuQqFPnH4gftdv",
+    "jee-hostserver001-ZzQIFmCNxSL59jA5cSjgy2xukfuqu70t",
+    "jee-hostserver001-aOVkl6GdbBZ74td1d57k9k2k5idupa6",
+    "jee-hostserver001-1ldokmfw7",
+    "jee-hostserver001-1lgp3o9bs",
+    "jee-hostserver001-ldqy4uri",
+    "jee-hostserver001-1ldste4zz"
+   ],
+   "bhokal_topic": "Abnormal molar masses and van't Hoff factor",
+   "bhokal_subtopic": "Colligative properties of electrolyte solutions using i",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 1,
+    "medium": 4,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1ldste4zz",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-vYAPREOHuQqFPnH4gftdv",
+    "medium": "jee-hostserver001-1ldokmfw7",
+    "hard": "jee-hostserver001-1ldste4zz"
+   }
+  },
+  {
+   "id": "S33",
+   "name": "Partial dissociation: property from given degree",
+   "deciding_idea": "Compute i = 1 + alpha(n-1) first, then dT or VP lowering = i K m (or i times x_solute for VP)",
+   "trap": "applying i to the solvent or skipping i for VP",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Abnormal molar masses and van't Hoff factor",
+   "subtopic": "Colligative properties of electrolyte solutions using i",
+   "variants": [
+    "fp of weak acid at given degree",
+    "find x (solvent mass) from dTf and % ionised",
+    "bp of A2B3, K4Fe(CN)6 ionised at given %",
+    "molality from dT of AB 75% dissociated",
+    "VP of 1 molal MgCl2 at 80% dissociation",
+    "bp of K4Fe(CN)6 equals non-electrolyte of given wt %: molar mass (hardest)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 5,
+   "years": {
+    "2003": 1,
+    "2017": 1,
+    "2021": 4,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.963,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-s5aaCHQtyDoQrezp",
+    "jee-hostserver001-H9JnV1FMWZHsTQX4Irz4X",
+    "jee-hostserver001-2Dzc2RBDiHjtenGjEs1kmkjpoc2",
+    "jee-hostserver001-Fqblq6EKZ84fcDPY5j1klscyggb",
+    "jee-hostserver001-ZyvJd9HFVKtAnNEjJB1kltc6qgt",
+    "pyq-jm-2021-03-16-s1-q55",
+    "jee-hostserver001-1lgrl9cee"
+   ],
+   "bhokal_topic": "Abnormal molar masses and van't Hoff factor",
+   "bhokal_subtopic": "Colligative properties of electrolyte solutions using i",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: fp of weak acid at given degree; find x (solvent mass) from dTf and % ionised; bp of A2B3, K4Fe(CN)6 ionised at given %; molality from dT of AB 75% dissociated",
+   "anchor": "jee-hostserver001-1lgrl9cee",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-03-16-s1-q55",
+    "medium": "jee-hostserver001-1lgrl9cee",
+    "hard": "jee-hostserver001-2Dzc2RBDiHjtenGjEs1kmkjpoc2"
+   }
+  },
+  {
+   "id": "S34",
+   "name": "Degree of dissociation or i from a measured property",
+   "deciding_idea": "A measured dT (or pi) gives i = dT/(K m) (or pi/CRT, or the ratio to an isotonic non-electrolyte); then alpha = (i - 1)/(n - 1).",
+   "trap": "forgetting to divide by (n - 1), or using a % or mL/L concentration as molality without converting",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Abnormal molar masses and van't Hoff factor",
+   "subtopic": "Degree of dissociation or association from a measured colligative property",
+   "variants": [
+    "% dissociation of KCl from the freezing point of a 0.5 % solution (2022)",
+    "i of formic acid from dTf of a mL/L solution with density (2022)",
+    "alpha of AB2 from its boiling point (2024)",
+    "K2SO4 isotonic with glucose -> % dissociation (2023)",
+    "AX2 and AY2 from their boiling points: which is ionised, ratio of alphas (2025, hardest)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2022": 2,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.971,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l58efxbx",
+    "jee-hostserver001-1l6e0nxvl",
+    "pyq-jm-2024-04-08-s1-che-30",
+    "jee-hostserver001-1lgv0t1j1",
+    "jee-hostserver001-m6qokewl",
+    "jee2025-jee_main_2025_2901_s1_q51"
+   ],
+   "bhokal_topic": "Abnormal molar masses and van't Hoff factor",
+   "bhokal_subtopic": "Degree of dissociation or association from a measured colligative property",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 5,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-m6qokewl",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6qokewl",
+    "hard": "jee2025-jee_main_2025_2901_s1_q51"
+   }
+  },
+  {
+   "id": "S41",
+   "name": "Abnormal molar mass: i = normal / observed molar mass",
+   "deciding_idea": "Dissociation lowers and association raises the molar mass found from a colligative property; i = M_normal / M_observed, then alpha from i.",
+   "trap": "inverting the ratio (observed/normal), or reading a lower observed molar mass as association",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Abnormal molar masses and van't Hoff factor",
+   "subtopic": "van't Hoff factor and abnormal molar mass: meaning",
+   "variants": [
+    "observed and normal molar masses given -> % ionisation of MX2 (2025)",
+    "observed molar mass of a dimerising acid in benzene is about twice the normal",
+    "observed molar mass of a salt from its dTf"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2401_s2_q72"
+   ],
+   "bhokal_topic": "Abnormal molar masses and van't Hoff factor",
+   "bhokal_subtopic": "Degree of dissociation or association from a measured colligative property",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2401_s2_q72",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/jee2025-jee_main_2025_2401_s2_q72.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2401_s2_q72"
+   }
+  },
+  {
+   "id": "S35",
+   "name": "Weak acid: alpha and Ka from freezing-point depression",
+   "deciding_idea": "Get i from dTf, then alpha, then Ka = c alpha^2/(1-alpha) (concentration or molality)",
+   "trap": "using c instead of c alpha when computing Ka; forgetting volume to mass of water",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Abnormal molar masses and van't Hoff factor",
+   "subtopic": "Degree of dissociation or association from a measured colligative property",
+   "variants": [
+    "Ka of chloroacetic acid from dTf of 9.45 g in 500 mL",
+    "percent dissociation of acetic acid from dTf of mL-in-litre",
+    "freezing point of acid with given Ka",
+    "Ka from dTf of 0.1 m HA"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.627,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s1-q55",
+    "pyq-jm-2022-06-29-s1-che-23",
+    "pyq-jm-2024-04-05-s2-che-29",
+    "jee-hostserver001-m9dp0ygf",
+    "pyq-jm-2026-04-02-s1-q55"
+   ],
+   "bhokal_topic": "Abnormal molar masses and van't Hoff factor",
+   "bhokal_subtopic": "Degree of dissociation or association from a measured colligative property",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: Ka of chloroacetic acid from dTf of 9.45 g in 500 mL; percent dissociation of acetic acid from dTf of mL-in-litre; freezing point of acid with given Ka; Ka from dTf of 0.1 m HA",
+   "anchor": "pyq-jm-2026-04-02-s1-q55",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2026-04-02-s1-q55.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-05-s2-che-29",
+    "hard": "pyq-jm-2026-04-02-s1-q55"
+   }
+  },
+  {
+   "id": "S36",
+   "name": "Ranking solutions by colligative property",
+   "deciding_idea": "Compare i x concentration (total particles) for each solution, then order bp (up with particles) or fp (down with particles)",
+   "trap": "ranking by formula mass or by concentration alone; ignoring complex ions",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Abnormal molar masses and van't Hoff factor",
+   "subtopic": "Ranking solutions by colligative property using the number of particles",
+   "variants": [
+    "highest bp among electrolytes and non-electrolytes",
+    "lowest fp of 0.06 M salts (compare i)",
+    "count how many fps are below that of ethanol",
+    "Co complexes: count ions to find highest fp",
+    "order of increasing bp for different molarity and i"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 5,
+   "years": {
+    "2004": 1,
+    "2014": 1,
+    "2018": 1,
+    "2021": 3,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.477,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-IW172Yn1md1CA1iy",
+    "jee-hostserver001-kaDUZp1Vne9f6oX2",
+    "jee-hostserver001-fCjLdX3ZvP16d4k3",
+    "jee-hostserver001-1krt64s80",
+    "jee-hostserver001-1ktb5v79w",
+    "jee-hostserver001-1ktiereev",
+    "jee2025-jee_main_2025_2201_s1_q68",
+    "pyq-jm-2026-01-28-s2-q70"
+   ],
+   "bhokal_topic": "Abnormal molar masses and van't Hoff factor",
+   "bhokal_subtopic": "Ranking solutions by colligative property using the number of particles",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 3,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: highest bp among electrolytes and non-electrolytes; lowest fp of 0.06 M salts (compare i); count how many fps are below that of ethanol; Co complexes: count ions to find highest fp",
+   "anchor": "jee-hostserver001-1krt64s80",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krt64s80",
+    "medium": "pyq-jm-2026-01-28-s2-q70"
+   }
+  },
+  {
+   "id": "S37",
+   "name": "Henry's law graphs: p vs x and log p vs log x",
+   "deciding_idea": "p = K_H x is a straight line through the origin with slope K_H; taking logs gives log p = log K_H + log x, a straight line of slope 1 with intercept log K_H.",
+   "trap": "choosing a log-log line through the origin, or a log-log slope equal to K_H; reading a steeper p-x line as a more soluble gas",
+   "level": "1-2",
+   "shape": "graph",
+   "topic": "Solubility of gases and Henry's law",
+   "subtopic": "Henry's law: solubility and partial pressure of a gas",
+   "variants": [
+    "log p vs log x for CO2 in water: pick the line of slope 1 and intercept log K_H (2026)",
+    "p vs x lines of two gases: larger slope = larger K_H = less soluble"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "candidate straight-line plots of log p (y) vs log x (x) differing in slope and intercept"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (22 Jan, shift 1), Q139",
+   "question_ids": [
+    "pyq-jm-2026-01-22-s1-q62"
+   ],
+   "bhokal_topic": "Solubility of gases and Henry's law",
+   "bhokal_subtopic": "Henry's law: solubility and partial pressure of a gas",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s1-q62",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/solutions/anchor_imgs/pyq-jm-2026-01-22-s1-q62-option-a.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s1-q62"
+   }
+  },
+  {
+   "id": "S39",
+   "name": "Vapour pressure-composition plots: ideal vs positive/negative deviation",
+   "deciding_idea": "For an ideal solution p_A, p_B and P_total are straight lines against x_A; positive deviation bows them above these lines (a P_total maximum = minimum-boiling azeotrope), negative deviation below (a P_total minimum = maximum-boiling azeotrope).",
+   "trap": "matching a P_total maximum with a maximum-boiling azeotrope, or reading the dotted Raoult lines as the real curves",
+   "level": "1-2",
+   "shape": "graph",
+   "topic": "Ideal and non-ideal solutions",
+   "subtopic": "Non-ideal solutions: positive and negative deviation from Raoult's law",
+   "variants": [
+    "pick the plot of an ideal, a positive-deviation or a negative-deviation pair",
+    "from a P-x plot with a maximum or minimum: azeotrope type and signs of dH_mix, dV_mix"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 0,
+    "what": "vapour pressure vs mole fraction plot: p_A, p_B, P_total lines or curves with the dotted Raoult lines"
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus: NTA JEE Main names 'vapour pressure-composition plots for ideal and non-ideal solutions' (NCERT figures); no Bhokal question, year not known",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 129,
+  "real_mix": {
+   "easy": 44,
+   "medium": 41,
+   "hard": 15
+  },
+  "real_pic_share": 6,
+  "anchor_mix": {
+   "easy": 42,
+   "medium": 42,
+   "hard": 16
+  },
+  "n_anchors": 38,
+  "types_in_scope": 39,
+  "types_test_count_2": 14,
+  "questions_if_all_asked": 53,
+  "types_picture_yes": 4,
+  "types_picture_depends": 2
+ }
+}

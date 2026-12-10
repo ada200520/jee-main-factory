@@ -1,0 +1,55 @@
+# Probability: toughness and pictures
+
+Real JEE Main 2019-26: 164 questions, easy/medium/hard 15/57/28 %, pictures 1%. Anchors (45 types): 13/58/29 %. In scope 45 types, 10 asked twice -> 55 questions if every type is asked; pictures: yes 0 types, depends 1.
+
+Bhokal levels: easy = 1-2, medium = 3, hard = 4-5 (= our L1-2 / L3 / L4). Write each question EXACTLY AS HARD AS its anchor.
+
+| type | topic > subtopic | map level | real E/M/H | picture | x | anchor (level, year, picture) |
+|---|---|---|---|---|---|---|
+| P01 Classify events: mutually exclusive, independent or equally  | Sample space and events > Types of events and algebra of events | 2-3 | 0/1/0 | no 0% | 1 | jee-hostserver001-1ldo6jbm8 (medium, 2023, no fig) |
+| P02 Valid probabilities: range of an unknown, statements on P =  | Axioms and the addition theorem > Range of an unknown so that given probabilities ar | 1-3 | 1/1/0 | no 0% | 1 | jee-hostserver001-1l6givpji (medium, 2022, no fig) |
+| P03 Addition theorem for two events | Axioms and the addition theorem > Addition theorem for two events: union, complement | 1-2 | 3/0/0 | no 0% | 1 | jee-hostserver001-lsamdflq (easy, 2024, no fig) |
+| P04a Three sets: inclusion-exclusion counts and Venn regions | Axioms and the addition theorem > Three events: inclusion-exclusion and Venn regions | 3-4 | 0/1/1 | no 0% | 1 | jee-hostserver001-1lsgb3d4o (hard, 2024, no fig) |
+| P04b Three events: 'exactly one of each pair' data gives P(at lea | Axioms and the addition theorem > Three events: inclusion-exclusion and Venn regions | 3-4 | 0/0/1 | no 0% | 1 | jee-hostserver001-1krrr6wf1 (hard, 2021, no fig) |
+| P05 One simple experiment (n coin tosses, one die, children in a | Classical probability > Coins, a single die and families with children: fa | 1-2 | 1/0/0 | no 0% | 1 | jee-hostserver001-QRIX9P2KGdebyvwez5VFA (easy, 2017, no fig) |
+| P06 Two fair dice: 36 ordered pairs with a condition on the sum  | Classical probability > Two dice: sum, product, difference and comparison  | 2-3 | 0/2/0 | no 0% | 1 | jee-hostserver001-1ldu4fpco (medium, 2023, no fig) |
+| P07a Non-standard or biased dice and unequal outcome weights | Classical probability > Three or more dice and unusual dice: counting outc | 3-4 | 0/2/4 | no 0% | 2 | jee-hostserver001-1l59kq3cf (hard, 2022, no fig) |
+| P07b Three or more throws of a die: all different, increasing, la | Classical probability > Three or more dice and unusual dice: counting outc | 2-4 | 1/1/1 | no 0% | 1 | jee-hostserver001-luxwcbol (medium, 2024, no fig) |
+| P08a Drawing a group together: product of combinations | Classical probability > Drawing cards, balls and tickets together using co | 1-3 | 0/1/0 | no 0% | 1 | jee-hostserver001-m9ghxlpj (medium, 2025, no fig) |
+| P08b Choosing squares or vertices at random: count the geometric  | Classical probability > Drawing cards, balls and tickets together using co | 2-3 | 1/1/0 | depends 50% | 1 | pyq-jm-2021-09-01-s2-q77 (medium, 2021, fig) |
+| P09a Each object independently picks a place (n^r outcomes) | Classical probability > Distributing objects: birthdays, balls into boxes, | 1-3 | 0/2/0 | no 0% | 1 | jee-hostserver001-lvb294g8 (medium, 2024, no fig) |
+| P09b Matching problem: objects handed back at random (derangement | Classical probability > Distributing objects: birthdays, balls into boxes, | 3-4 | 0/0/1 | no 0% | 1 | jee-hostserver001-1ldsuemqy (hard, 2023, no fig) |
+| P10 Random arrangement of letters or persons: position, together | Classical probability > Random arrangements of letters, objects and person | 1-2 | 2/0/0 | no 0% | 1 | jee-hostserver001-m6rib8zy (easy, 2025, no fig) |
+| P11 Random number formed from digits: divisibility or digit cond | Classical probability > Forming numbers from digits: divisibility and digi | 3-4 | 0/3/2 | no 0% | 1 | jee-hostserver001-1l56744uu (medium, 2022, no fig) |
+| P12 One integer chosen from a range: count those with a divisibi | Classical probability > Choosing numbers or subsets at random from a set | 2-3 | 0/4/0 | no 0% | 1 | jee-hostserver001-m6w9nlhy (medium, 2025, no fig) |
+| P13 Two numbers chosen from a set: condition on sum, difference  | Classical probability > Choosing numbers or subsets at random from a set | 3-4 | 0/3/2 | no 0% | 2 | pyq-jm-2026-01-22-s1-q01 (medium, 2026, no fig) |
+| P14a Three chosen numbers are in A.P. or G.P. | Classical probability > Choosing numbers or subsets at random from a set | 3-4 | 0/1/2 | no 0% | 2 | pyq-jm-2026-04-04-s2-q21 (hard, 2026, no fig) |
+| P14b Sorted sample: a given value sits at a given position (small | Classical probability > Choosing numbers or subsets at random from a set | 2-3 | 0/1/0 | no 0% | 1 | jee-hostserver001-1l57onrrd (medium, 2022, no fig) |
+| P15 Randomly chosen subset(s) of a set | Classical probability > Choosing numbers or subsets at random from a set | 3-4 | 0/0/2 | no 0% | 1 | jee-hostserver001-JvSQmAt1Odx2wCs08v1klrlyrob (hard, 2021, no fig) |
+| P16 Quadratic with random coefficients: discriminant condition | Classical probability > Algebraic conditions on randomly chosen coefficien | 2-3 | 0/6/0 | no 0% | 2 | jee-hostserver001-luy9clq6 (medium, 2024, no fig) |
+| P17 Linear system with random coefficients: unique, no or infini | Classical probability > Algebraic conditions on randomly chosen coefficien | 3-4 | 0/1/1 | no 0% | 1 | jee-hostserver001-1ktd0dr87 (hard, 2021, no fig) |
+| P18 Random 2×2 matrix: singular or invertible | Classical probability > Algebraic conditions on randomly chosen coefficien | 3-4 | 0/2/2 | no 0% | 1 | pyq-jm-2025-01-24-s2-q17 (medium, 2025, no fig) |
+| P19 Random function or relation with a property | Classical probability > Algebraic conditions on randomly chosen coefficien | 3-4 | 0/1/2 | no 0% | 1 | jee-hostserver001-1l54tbhne (hard, 2022, no fig) |
+| P20 Conditional probability by counting inside the given event ( | Conditional probability and independence > Conditional probability by reducing the sample spa | 2-3 | 1/6/0 | no 0% | 2 | jee2025-jee_main_2025_2201_s1_q14 (medium, 2025, no fig) |
+| P21 Conditional probability from given P(A), P(B), P(A∩B) (set i | Conditional probability and independence > Conditional probability from given probabilities o | 2-4 | 1/5/1 | no 0% | 2 | jee-hostserver001-m9dmnfmy (medium, 2025, no fig) |
+| P22 Independent events given: the product rule gives equations | Conditional probability and independence > Independent events: testing independence and its p | 3-4 | 0/2/2 | no 0% | 1 | jee-hostserver001-1ktbbtchx (medium, 2021, no fig) |
+| P23 Independent attempts: at least one succeeds / exactly which  | Conditional probability and independence > Independent attempts: at least one success and sys | 1-3 | 2/0/0 | no 0% | 1 | jee-hostserver001-aXHQRXYYpHINc0geBR1kls3ppy8 (easy, 2021, no fig) |
+| P24 Least number of trials (or range of p) for 'at least one suc | Conditional probability and independence > Independent attempts: at least one success and sys | 2-4 | 3/1/0 | no 0% | 1 | jee-hostserver001-TlVWYzrt0ahn22L9h7jgy2xukf901fr4 (medium, 2020, no fig) |
+| P25 Successive draws: multiplication theorem with / without repl | Conditional probability and independence > Multiplication theorem: successive draws with and  | 1-3 | 1/1/0 | no 0% | 1 | jee-hostserver001-jaoe38c1lscn159w (medium, 2024, no fig) |
+| P26 Turn-taking games and 'first success on an even / odd throw' | Conditional probability and independence > Turn-taking games and infinite series of independe | 3-4 | 0/0/2 | no 0% | 1 | jee-hostserver001-jaoe38c1lseygjua (hard, 2024, no fig) |
+| P27 Total probability: add over every first-stage result | Total probability and Bayes' theorem > Total probability: bags, urns, machines and transi | 2-3 | 1/6/0 | no 0% | 2 | pyq-jm-2026-04-05-s2-q08 (easy, 2026, no fig) |
+| P28 Bayes' theorem: which source, given the result | Total probability and Bayes' theorem > Bayes' theorem: finding the cause from the observe | 2-4 | 6/6/2 | no 0% | 2 | pyq-jm-2026-04-05-s1-q07 (medium, 2026, no fig) |
+| P29a Bayes for a hidden first step: lost card or transferred ball | Total probability and Bayes' theorem > Bayes' theorem: finding the cause from the observe | 3-4 | 0/1/2 | no 0% | 1 | jee-hostserver001-m9fnuszk (hard, 2025, no fig) |
+| P29b Bayes with unknown composition: every possible count equally | Total probability and Bayes' theorem > Bayes' theorem: finding the cause from the observe | 3-4 | 0/0/2 | no 0% | 1 | pyq-jm-2026-01-28-s1-q06 (hard, 2026, no fig) |
+| P30 Probability distribution with a constant: all probabilities  | Random variables and distributions > Building and checking a probability distribution t | 2-3 | 0/4/0 | no 0% | 1 | pyq-jm-2026-01-22-s1-q02 (medium, 2026, no fig) |
+| P31 Mean of a random variable built from an experiment | Random variables and distributions > Mean (expectation) of a discrete random variable | 3-4 | 0/3/1 | no 0% | 1 | jee-hostserver001-lv5gs180 (medium, 2024, no fig) |
+| P32a Variance of a random variable built from an experiment (defe | Random variables and distributions > Variance and standard deviation of a random variab | 3-4 | 0/8/1 | no 0% | 2 | jee-hostserver001-m6w9o4pz (medium, 2025, no fig) |
+| P32b Distribution table with unknown entries: solve them from Σp  | Random variables and distributions > Variance and standard deviation of a random variab | 3-4 | 0/3/2 | no 0% | 1 | jee-hostserver001-m9dw6pfo (medium, 2025, no fig) |
+| P33 Repeated independent trials: exactly / at least r successes  | Binomial and repeated trials > Binomial probability P(X = r) in Bernoulli trials | 2-4 | 1/3/1 | no 0% | 2 | pyq-jm-2026-01-24-s1-q15 (medium, 2026, no fig) |
+| P34 Two repeated-trial probabilities equated or in a ratio: find | Binomial and repeated trials > Comparing binomial probabilities: terms in A.P., m | 3-4 | 0/4/1 | no 0% | 1 | pyq-jm-2022-06-26-s1-mat-17 (medium, 2022, no fig) |
+| P35 Binomial mean and variance | Binomial and repeated trials > Mean, variance and parameters of a binomial distri | 3-4 | 0/1/4 | no 0% | 0 | - (, , no fig) |
+| P36 Trials until the first success (waiting time) | Binomial and repeated trials > Geometric distribution: trials until the first suc | 2-3 | 1/3/0 | no 0% | 1 | jee-hostserver001-1lgrgkm6x (easy, 2023, no fig) |
+| P37 Geometrical probability: favourable length or area over tota | Geometrical probability > Geometrical probability with lengths, areas and ra | 2-3 | 0/2/0 | no 0% | 1 | jee-hostserver001-ldoatpci (medium, 2023, no fig) |
+| P38 Toss or draw sequences where position matters: ends exactly  | Conditional probability and independence > Multiplication theorem: successive draws with and  | 3-4 | 0/0/3 | no 0% | 1 | pyq-jm-2026-04-04-s1-q21 (hard, 2026, no fig) |
+| P39 Reaching an exact total score with repeated tosses (sequence | Classical probability > Coins, a single die and families with children: fa | 3-4 | 0/0/1 | no 0% | 1 | pyq-jm-2026-04-02-s2-q08 (hard, 2026, no fig) |
+| P40 Poisson distribution probabilities | Binomial and repeated trials > Binomial probability P(X = r) in Bernoulli trials | 1-2 | 1/0/0 | no 0% | 0 | - (, , no fig) |

@@ -1,0 +1,2412 @@
+{
+ "chapter": "Work, Power and Energy",
+ "subject": "Physics",
+ "slug": "work-power-and-energy",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Splits: WPE10 (kinematics-first / resistance work / force over part of the path), WPE22 (force from U vs energy diagram), WPE27 (force at a point vs critical slack/loop condition). Merges: WPE20 into WPE10a, WPE33 into WPE11. Moves: Q070 to WPE05 (CM of liquid), Q011/Q098 to WPE13, Q131 to WPE25, Q093 to WPE15. Added Q143 race type, stream power (v^3), and three collision types (NTA puts collisions in this unit; Bhokal files their PYQs under rotational-motion RM10-RM13, so a teacher should decide whether both chapter tests ask them). Unsure: Q143 figure orientation; WPE35 year. Q092 statement II is kinematics (mis-tag). WPE25 picture kept 'depends' although 5/8 draw (pendulum/hill ones are in words).",
+ "held_out_fit": "12/13 = 92%",
+ "n_types": 40,
+ "n_questions_placed": 150,
+ "warnings": [],
+ "types": [
+  {
+   "id": "WPE01",
+   "name": "Dot-product work",
+   "deciding_idea": "W = F.d with vectors: multiply matching components and add",
+   "trap": "Using |F||d| instead of the dot product; with two forces, forgetting to add them first; with 'distance d along a direction', forgetting to turn the direction into a unit vector times d",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Work",
+   "subtopic": "Work done by a constant force",
+   "variants": [
+    "F and d as i,j,k vectors",
+    "find an unknown component from W = 0 or a given W",
+    "two forces act together and the displacement is given as a distance along a direction (unit vector times distance)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2004": 1,
+    "2019": 1,
+    "2023": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.979,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-5XDwclBfifQsjnml",
+    "pyq-jm-2019-01-10-s2-phy-18",
+    "jee-hostserver001-1ldohbj4t",
+    "jee-hostserver001-m6rp63ri",
+    "pyq-jm-2026-04-04-s1-q46"
+   ],
+   "bhokal_topic": "Work",
+   "bhokal_subtopic": "Work done by a constant force",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6rp63ri",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6rp63ri",
+    "medium": "pyq-jm-2026-04-04-s1-q46"
+   }
+  },
+  {
+   "id": "WPE02",
+   "name": "Work by a constant force at an angle (incline, friction, moving support)",
+   "deciding_idea": "Only the component of each force along the displacement does work (W = F d cos a); find unknown forces first from the equilibrium or constant-velocity condition",
+   "trap": "Forgetting that N = mg - F sin a changes the friction, or not seeing that static friction on a block carried up with a moving incline does positive work",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Work",
+   "subtopic": "Work done by a constant force",
+   "variants": [
+    "equal work at two angles: ratio of forces (easy)",
+    "pull at an angle with friction at uniform velocity: find F, then its work",
+    "push up an incline: work by each force (figure)",
+    "constant velocity over a surface profile: applied force vs distance graph",
+    "hard: block at rest on an incline while the whole incline moves up at constant velocity; work by static friction (or normal force) in a time"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 40,
+    "what": "block on an incline or rough floor with the force drawn at an angle, or the surface profile"
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 2,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.545,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kte7lbsm",
+    "pyq-jm-2021-09-01-s2-q14",
+    "pyq-jm-2024-01-30-s2-phy-02",
+    "pyq-jm-2025-04-04-s2-phy-16",
+    "pyq-jm-2026-04-05-s2-q28"
+   ],
+   "bhokal_topic": "Work",
+   "bhokal_subtopic": "Work done by a constant force",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 40,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2025-04-04-s2-phy-16",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/pyq-jm-2025-04-04-s2-phy-16.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1kte7lbsm",
+    "medium": "pyq-jm-2025-04-04-s2-phy-16",
+    "hard": "pyq-jm-2026-04-05-s2-q28"
+   }
+  },
+  {
+   "id": "WPE03",
+   "name": "Sign of work and zero-work cases",
+   "deciding_idea": "Work = F.d: negative if opposed, zero if perpendicular or no net displacement",
+   "trap": "Treating lifting/lowering work by one force as the net work",
+   "level": "1-3",
+   "shape": "statements",
+   "topic": "Work",
+   "subtopic": "Work done by a constant force",
+   "variants": [
+    "gravity over a round trip",
+    "lowering at constant velocity",
+    "statements on sign of work",
+    "force perpendicular to velocity"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 2,
+   "years": {
+    "2004": 1,
+    "2006": 1,
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.859,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-WXGbxhl2cLFb0XzO",
+    "UD5n3M6kkE7ZAY2I",
+    "jee-hostserver001-1krsu3bwl",
+    "jee-hostserver001-1ldsa408f"
+   ],
+   "bhokal_topic": "Work",
+   "bhokal_subtopic": "Work done by a constant force",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krsu3bwl",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krsu3bwl",
+    "medium": "jee-hostserver001-1ldsa408f"
+   }
+  },
+  {
+   "id": "WPE04",
+   "name": "Variable force: work = integral of F dx or signed area under the F-x graph",
+   "deciding_idea": "W = integral of F dx (or area under F-x graph, with sign)",
+   "trap": "Using the force at the end point times the distance, or counting area below the x-axis as positive work",
+   "level": "1-4",
+   "shape": "numerical",
+   "topic": "Work",
+   "subtopic": "Work done by a variable force",
+   "variants": [
+    "polynomial F(x) between two positions",
+    "find a constant in F(x) from a given work",
+    "vector force F = f(x) i + g(y) j between two points: integrate each component separately",
+    "F-x graph: triangle plus rectangle area (force falling linearly as the pusher tires)",
+    "hard: rank four F-x graphs by total work, areas below the axis negative"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 10,
+    "what": "F-x graph"
+   },
+   "n_all": 11,
+   "n_2019_26": 10,
+   "years": {
+    "2014": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 2,
+    "2023": 3,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 5.654,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "M83DLNrq3KVL75D3",
+    "jee-hostserver001-1krwcnrm2",
+    "jee-hostserver001-1ldnzricg",
+    "jee-hostserver001-1lguymsvs",
+    "jee-hostserver001-lgnz215a",
+    "jee-hostserver001-luxwcu3m",
+    "jee-hostserver001-1l5c3r2k8",
+    "jee-hostserver001-m6ulvpu4",
+    "jee2025-jee_main_2025_2401_s1_q40",
+    "jee-hostserver001-ZjHmqNwNiJbLX81qPwjgy2xukfahetcu",
+    "pyq-jm-2022-06-26-s2-phy-03"
+   ],
+   "bhokal_topic": "Work",
+   "bhokal_subtopic": "Work done by a variable force",
+   "topic_source": "model",
+   "n_real_19_26": 10,
+   "real_levels": {
+    "easy": 6,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 10,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 10 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-m6ulvpu4",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2401_s1_q40",
+    "medium": "jee-hostserver001-m6ulvpu4",
+    "hard": "pyq-jm-2022-06-26-s2-phy-03"
+   }
+  },
+  {
+   "id": "WPE05",
+   "name": "Work against gravity on an extended body: use the centre of mass of the part that moves (chain, cable, liquid)",
+   "deciding_idea": "PE of an extended mass is m g h_cm, so the work equals the mass of the moving part times g times the rise (or fall) of that part's own centre of mass",
+   "trap": "Using the whole mass or the whole length for the height change (a hanging 1/n part has its CM only L/2n below the edge)",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Work",
+   "subtopic": "Work in everyday situations",
+   "variants": [
+    "pull the hanging part of a chain back onto the table",
+    "speed of a chain as it slides off a smooth table",
+    "hanging 1/n part: general formula MgL/2n^2",
+    "hard: two connected vessels level out; work done by gravity from the fall of the transferred water's centre of mass"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2004": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.954,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-E06vjkbrljlbse8g",
+    "jee-hostserver001-dTeBzFNTsV1tfh1F4RZ9l",
+    "jee-hostserver001-1ktaftf6r",
+    "1l6jh308s"
+   ],
+   "bhokal_topic": "Work",
+   "bhokal_subtopic": "Work in everyday situations",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktaftf6r",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ktaftf6r",
+    "hard": "1l6jh308s"
+   }
+  },
+  {
+   "id": "WPE06",
+   "name": "Efficiency and energy conversion: energy supplied = useful work / efficiency",
+   "deciding_idea": "Find the useful mechanical work (n m g h, or m g h per second for power), then divide by the efficiency to get the food, fuel or electrical energy used",
+   "trap": "Multiplying by the efficiency instead of dividing, or counting the lowering stroke as energy regained",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Work",
+   "subtopic": "Work in everyday situations",
+   "variants": [
+    "fat burned by lifting a mass many times at 20% efficiency",
+    "electric power drawn by a pump of given efficiency that fills a tank at a height in a given time"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2016": 1
+   },
+   "last": 2016,
+   "importance": 0.107,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-kEGfJEfrcCXU58yX"
+   ],
+   "bhokal_topic": "Work",
+   "bhokal_subtopic": "Work in everyday situations",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-kEGfJEfrcCXU58yX",
+   "anchor_level": "medium",
+   "anchor_year": "2016",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-kEGfJEfrcCXU58yX"
+   }
+  },
+  {
+   "id": "WPE07",
+   "name": "KE, momentum and speed relations",
+   "deciding_idea": "KE = p^2/2m = (1/2)mv^2: KE scales with v^2, equal p gives KE inverse to m, equal KE gives p proportional to root m",
+   "trap": "Treating KE as proportional to v",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Kinetic energy and work-energy theorem",
+   "subtopic": "Kinetic energy",
+   "variants": [
+    "equal momentum different masses",
+    "KE x36 then momentum percent rise",
+    "equal KE ratio of momenta",
+    "speed from KE fraction",
+    "percent KE lost by bullet",
+    "energy for u to 2u"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 1,
+    "2022": 2,
+    "2023": 1,
+    "2024": 3
+   },
+   "last": 2024,
+   "importance": 3.579,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-O47owIXADRkp0jLqr41kmj171d8",
+    "1l5w28aiq",
+    "pyq-jm-2022-07-26-s2-phy-A04",
+    "jee-hostserver001-1lgp17i3v",
+    "lvb29egr",
+    "lvc5837p",
+    "lvc586c4"
+   ],
+   "bhokal_topic": "Kinetic energy and work-energy theorem",
+   "bhokal_subtopic": "Kinetic energy",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 7,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 5)",
+   "anchor": "lvb29egr",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "lvb29egr"
+   }
+  },
+  {
+   "id": "WPE08",
+   "name": "Order-of-magnitude KE estimate",
+   "deciding_idea": "Estimate mass and speed from the real situation, KE = (1/2)mv^2",
+   "trap": "Using average speed of 10 m/s without a sensible mass",
+   "level": "1",
+   "shape": "single",
+   "topic": "Kinetic energy and work-energy theorem",
+   "subtopic": "Kinetic energy",
+   "variants": [
+    "athlete running 100 m in 10 s"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 0,
+   "years": {
+    "2008": 2
+   },
+   "last": 2008,
+   "importance": 0.036,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "VEKmSiNkuXyahSLy",
+    "jee-hostserver001-VEKmSiNkuXyahSLy"
+   ],
+   "bhokal_topic": "Kinetic energy and work-energy theorem",
+   "bhokal_subtopic": "Kinetic energy",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "VEKmSiNkuXyahSLy",
+   "anchor_level": "easy",
+   "anchor_year": "2008",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "VEKmSiNkuXyahSLy"
+   }
+  },
+  {
+   "id": "WPE09",
+   "name": "Circular orbit under a given force or potential",
+   "deciding_idea": "Centripetal force equals the attractive force: mv^2/r = |F| so KE (and E = KE+U) follow",
+   "trap": "Using E = U only, or mixing up r in the force law",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Kinetic energy and work-energy theorem",
+   "subtopic": "Kinetic energy",
+   "variants": [
+    "F(r) = -a/r - b r^3, KE of two orbits",
+    "U = -k/2r^2, total energy of orbit (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 0,
+   "years": {
+    "2018": 3
+   },
+   "last": 2018,
+   "importance": 0.503,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "XE1KidIvUZJDR05xGBii4",
+    "jee-hostserver001-nQBrRdrD6Jc5VGZS",
+    "nQBrRdrD6Jc5VGZS"
+   ],
+   "bhokal_topic": "Potential energy",
+   "bhokal_subtopic": "Potential energy curves and equilibrium",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "XE1KidIvUZJDR05xGBii4",
+   "anchor_level": "hard",
+   "anchor_year": "2018",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "XE1KidIvUZJDR05xGBii4"
+   }
+  },
+  {
+   "id": "WPE10a",
+   "name": "Kinematics first, then energy: speed or drop from x(t), a v-t graph or constant acceleration",
+   "deciding_idea": "Get the speeds (or the height fallen) from the given motion first; then work = change in KE, or PE lost = m g times the drop in that interval",
+   "trap": "Using the whole motion instead of the stated interval (for example the last second), or putting position instead of velocity into KE",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Kinetic energy and work-energy theorem",
+   "subtopic": "Work-energy theorem",
+   "variants": [
+    "x(t) polynomial: work done between two instants",
+    "KE after a time from rest gives the constant force",
+    "lift falling with constant acceleration: KE after a given drop",
+    "loss of PE in the last second of a free fall",
+    "v-t graph: work by the net force in an interval"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2023": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.996,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3uxZwzJ2S5Rygx7z1OOL6",
+    "jee-hostserver001-1ldpmodsf",
+    "jee-hostserver001-1ldyf6ppy",
+    "jee-hostserver001-1ldsqc59z",
+    "pyq-jm-2026-01-21-s2-q37"
+   ],
+   "bhokal_topic": "Kinetic energy and work-energy theorem",
+   "bhokal_subtopic": "Work-energy theorem",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-3uxZwzJ2S5Rygx7z1OOL6",
+   "anchor_level": "easy",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-3uxZwzJ2S5Rygx7z1OOL6",
+    "medium": "pyq-jm-2026-01-21-s2-q37"
+   }
+  },
+  {
+   "id": "WPE10b",
+   "name": "Work by an unknown resistive force from the work-energy theorem",
+   "deciding_idea": "Work by the resistance = change in KE minus work by gravity (for a body falling from rest: (1/2) m v^2 - m g h), so it comes out negative",
+   "trap": "Dropping the sign, or forgetting gravity's work and equating the resistance work to the final KE",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Kinetic energy and work-energy theorem",
+   "subtopic": "Work-energy theorem",
+   "variants": [
+    "air drag on a body dropped from h that lands at k sqrt(gh)",
+    "raindrop falling from 1 km that lands at a small speed"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.578,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-09-01-s2-q15",
+    "pyq-jm-2026-04-06-s1-q28"
+   ],
+   "bhokal_topic": "Kinetic energy and work-energy theorem",
+   "bhokal_subtopic": "Work-energy theorem",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-06-s1-q28",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/pyq-jm-2026-04-06-s1-q28.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-06-s1-q28"
+   }
+  },
+  {
+   "id": "WPE10c",
+   "name": "A force acting over only part of the path (throw by hand, stopping in sand)",
+   "deciding_idea": "Write W = change in KE for the whole motion: the hand (or sand) force acts only over its short stretch, gravity acts over the whole distance",
+   "trap": "Using only the short stretch for gravity's work, e.g. F = mgh/d instead of mg(h + d)/d for a ball stopped in sand",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Kinetic energy and work-energy theorem",
+   "subtopic": "Work-energy theorem",
+   "variants": [
+    "ball falls h and penetrates d into sand: average force mg(h + d)/d",
+    "bowling machine pushes the ball over a short stroke: force from the rise height",
+    "hard: hand moves 0.2 m while throwing, ball rises 2 m more: hand force"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2006": 1,
+    "2020": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.524,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-usA64o7LZ73SyIrB",
+    "jee-hostserver001-K2CFt4EwRFvx9qXghNjgy2xukf253soi",
+    "pyq-jm-2026-04-02-s2-q36"
+   ],
+   "bhokal_topic": "Kinetic energy and work-energy theorem",
+   "bhokal_subtopic": "Work-energy theorem",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-02-s2-q36",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/pyq-jm-2026-04-02-s2-q36.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-02-s2-q36",
+    "medium": "jee-hostserver001-K2CFt4EwRFvx9qXghNjgy2xukf253soi"
+   }
+  },
+  {
+   "id": "WPE11",
+   "name": "Constant resistance: stopping distance is proportional to KE",
+   "deciding_idea": "With a constant resisting force F, F times distance = KE lost, so the distance to stop scales as v^2 (losing half the speed uses 3/4 of the KE)",
+   "trap": "Assuming the penetration scales with v, so 'half the speed lost in 3 cm' gives 3 cm more instead of 1 cm",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Kinetic energy and work-energy theorem",
+   "subtopic": "Work-energy theorem",
+   "variants": [
+    "loses half (or one third) of its speed in a given depth: further penetration",
+    "bullet through a wall of given mean resistance: exit speed",
+    "statements: equal KE and equal braking force give equal stopping distances"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2002": 1,
+    "2005": 1,
+    "2019": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.376,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-dciWqKRInJedFcSE",
+    "jee-hostserver001-IFRAJQhvbCb0V715",
+    "0IWF3lt2qg3jMHJA7D3rsa0w2w9jwzhb4yb",
+    "jee-hostserver001-1lgrh1w3m",
+    "jaoe38c1lscpdeey"
+   ],
+   "bhokal_topic": "Kinetic energy and work-energy theorem",
+   "bhokal_subtopic": "Work-energy theorem",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jaoe38c1lscpdeey",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jaoe38c1lscpdeey"
+   }
+  },
+  {
+   "id": "WPE12",
+   "name": "Velocity given as a function of position: W_net = change in KE",
+   "deciding_idea": "When v = f(x) is given, the net work between two positions is (1/2) m (v2^2 - v1^2) from the two end speeds; no force or integral is needed",
+   "trap": "Integrating a force or using constant-acceleration formulas when only the end speeds matter; for v = a sqrt(s), missing that the acceleration is the constant a^2/2",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Kinetic energy and work-energy theorem",
+   "subtopic": "Work-energy theorem with graphs or varying force",
+   "variants": [
+    "v = b x^(5/2) or v = 3x^2 + 4: work between two x values",
+    "v = alpha sqrt(x): work as a function of x",
+    "hard: v = a sqrt(s), work done in the first t seconds (convert to time with the constant acceleration a^2/2)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 7,
+   "years": {
+    "2018": 1,
+    "2022": 4,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.336,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Qyl0DPTtmSRlKUjMmxCnJ",
+    "1l5476l4l",
+    "1l6dxxjk3",
+    "jee-hostserver001-1l5476l4l",
+    "jee-hostserver001-1l6dxxjk3",
+    "jee-hostserver001-luyit9wg",
+    "luyit9wg",
+    "pyq-jm-2026-04-06-s2-phy-29"
+   ],
+   "bhokal_topic": "Kinetic energy and work-energy theorem",
+   "bhokal_subtopic": "Work-energy theorem",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 3,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 5)",
+   "anchor": "luyit9wg",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "luyit9wg",
+    "medium": "pyq-jm-2026-04-06-s2-phy-29"
+   }
+  },
+  {
+   "id": "WPE13",
+   "name": "Position-dependent retarding force: integrate to get the KE lost",
+   "deciding_idea": "For F = -kx (or retardation a = kx) the work is the integral -(k/2)(x2^2 - x1^2) (times m for a given retardation); final KE = initial KE plus this work",
+   "trap": "Using the force at the edge times the width, or dropping the lower limit when the rough patch starts at x1, not at 0",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Kinetic energy and work-energy theorem",
+   "subtopic": "Work-energy theorem with graphs or varying force",
+   "variants": [
+    "block enters a rough patch from x1 to x2 with F = -kx: final speed",
+    "retardation proportional to displacement: KE lost is proportional to x^2",
+    "hard: retardation 2x with the answer in an unusual form such as (10/x)^-n"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2004": 1,
+    "2022": 1,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.929,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-28-s2-phy-03",
+    "pyq-jm-2025-04-03-s2-phy-17",
+    "jee-hostserver001-mor1tIL395NgGm6o",
+    "jee-hostserver001-1lh265upm"
+   ],
+   "bhokal_topic": "Kinetic energy and work-energy theorem",
+   "bhokal_subtopic": "Work-energy theorem with graphs or varying force",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-04-03-s2-phy-17",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/pyq-jm-2025-04-03-s2-phy-17.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-04-03-s2-phy-17",
+    "hard": "jee-hostserver001-1lh265upm"
+   }
+  },
+  {
+   "id": "WPE14",
+   "name": "Time-dependent force: find v then work or power",
+   "deciding_idea": "Integrate F dt for momentum, v = p/m, then P = F.v or KE change",
+   "trap": "Using P = F x (v at end) with the wrong v",
+   "level": "3",
+   "shape": "chain",
+   "topic": "Power",
+   "subtopic": "Average and instantaneous power",
+   "variants": [
+    "F=6t, work/KE after time",
+    "vector force t i + 3t^2 j, power or work",
+    "impulse then KE increase",
+    "power at an instant"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 5,
+   "years": {
+    "2017": 2,
+    "2023": 2,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.182,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-uJ5k3O0S7r7e3uvy",
+    "uJ5k3O0S7r7e3uvy",
+    "jee-hostserver001-1ldwrxpfr",
+    "jee-hostserver001-jaoe38c1lsd7mk0c",
+    "pyq-jm-2025-04-07-s1-phy-05",
+    "jee-hostserver001-1lgyr7u5w",
+    "pyq-jm-2026-04-04-s1-q49"
+   ],
+   "bhokal_topic": "Power",
+   "bhokal_subtopic": "Average and instantaneous power",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 5,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-04-04-s1-q49",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/pyq-jm-2026-04-04-s1-q49.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-04-s1-q49"
+   }
+  },
+  {
+   "id": "WPE15",
+   "name": "Instantaneous power under uniform acceleration: P = F v(t)",
+   "deciding_idea": "With constant acceleration v = a t and the force is constant (m a, plus m g sin(theta) up an incline), so P = F a t grows linearly with time",
+   "trap": "Giving the average power, or forgetting the gravity component on an incline",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Power",
+   "subtopic": "Average and instantaneous power",
+   "variants": [
+    "from rest to v in time T: P(t) = m v^2 t / T^2",
+    "block pulled up a smooth incline with a given acceleration: power at time t"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 1,
+   "years": {
+    "2004": 1,
+    "2005": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.538,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "Y3CQEw8N0K3fp45s",
+    "Myw55b51DroWYrEJ",
+    "jee-hostserver001-Myw55b51DroWYrEJ",
+    "jee-hostserver001-1lgsxpbkt"
+   ],
+   "bhokal_topic": "Power",
+   "bhokal_subtopic": "Average and instantaneous power",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgsxpbkt",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgsxpbkt"
+   }
+  },
+  {
+   "id": "WPE16",
+   "name": "Constant power: v proportional to root t, s to t^1.5",
+   "deciding_idea": "P = F v constant so v^2 proportional to t; s proportional to t^(3/2)",
+   "trap": "Assuming constant acceleration",
+   "level": "3-4",
+   "shape": "graph",
+   "topic": "Power",
+   "subtopic": "Power graphs and time-dependent power",
+   "variants": [
+    "s proportional to t^(3/2), v to t^(1/2): choose the proportionality",
+    "pick the s-t graph",
+    "x(t) formula from P and m: x = (8P/9m)^(1/2) t^(3/2)",
+    "hard: numerical distance after a given time from P and m (integrate twice from rest)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 17,
+    "what": "s-t graphs"
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2020": 2,
+    "2021": 3,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.147,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-XdbirJag4pQj3lfHZ8jgy2xukfotfvz8",
+    "pyq-jm-2020-09-03-s2-phy-06",
+    "pyq-jm-2021-03-18-s1-q02",
+    "pyq-jm-2021-07-20-s2-phy-01",
+    "pyq-jm-2021-07-27-s2-phy-18",
+    "pyq-jm-2024-04-05-s2-phy-13"
+   ],
+   "bhokal_topic": "Power",
+   "bhokal_subtopic": "Power graphs and time-dependent power",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 5,
+    "hard": 1
+   },
+   "pic_share": 17,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2024-04-05-s2-phy-13",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/pyq-jm-2024-04-05-s2-phy-13.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-05-s2-phy-13",
+    "hard": "jee-hostserver001-XdbirJag4pQj3lfHZ8jgy2xukfotfvz8"
+   }
+  },
+  {
+   "id": "WPE17",
+   "name": "Tangential power in non-uniform circular motion",
+   "deciding_idea": "From a_c = n^2 R t^2 get v = nRt, tangential acceleration, then P = F_t v",
+   "trap": "Using centripetal force for power (it does no work)",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Power",
+   "subtopic": "Average and instantaneous power",
+   "variants": [
+    "centripetal acceleration given as function of time, tangential force and power"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 0,
+   "years": {
+    "2016": 2
+   },
+   "last": 2016,
+   "importance": 0.215,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "iNdJxfqhO7oytfXaS9uIX",
+    "jee-hostserver001-iNdJxfqhO7oytfXaS9uIX"
+   ],
+   "bhokal_topic": "Power",
+   "bhokal_subtopic": "Average and instantaneous power",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "iNdJxfqhO7oytfXaS9uIX",
+   "anchor_level": "hard",
+   "anchor_year": "2016",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "iNdJxfqhO7oytfXaS9uIX"
+   }
+  },
+  {
+   "id": "WPE18",
+   "name": "Power of machines, lifts, pumps, engines",
+   "deciding_idea": "P = F v with F including gravity, friction and inertial parts; rate of mass lifted",
+   "trap": "Forgetting friction or the elevator's own mass",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Power",
+   "subtopic": "Power of machines, engines, pumps and lifts",
+   "variants": [
+    "elevator with passengers and friction at constant speed: motor power",
+    "motors lifting water from a well in given times: power ratio",
+    "hard: car on an incline with friction, power uphill vs downhill at constant speed",
+    "maximum speed of a vehicle of power P against a resistance: v_max = P / F_res"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2016": 1,
+    "2020": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.394,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "NdfqSU4oZXegcvY0up9KF",
+    "jee-hostserver001-rgQmR27Xkry0uATPBi7k9k2k5f7e86q",
+    "jee-hostserver001-1lgvtejbv",
+    "pyq-jm-2023-04-13-s1-q41"
+   ],
+   "bhokal_topic": "Power",
+   "bhokal_subtopic": "Power of machines, engines, pumps and lifts",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: elevator with passengers and friction at constant speed: motor power; motors lifting water from a well in given times: power ratio; hard: car on an incline with friction, power uphill vs downhill at constant speed; maximum speed of a vehicle of power P against a resistance: v_max = P / F_res",
+   "anchor": "jee-hostserver001-1lgvtejbv",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgvtejbv"
+   }
+  },
+  {
+   "id": "WPE19",
+   "name": "Variable mass on a conveyor belt",
+   "deciding_idea": "Force = v dm/dt to keep the belt speed; P = F v, work done is twice KE gained",
+   "trap": "Using P = (1/2) v^2 dm/dt (ignores slip loss)",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Power",
+   "subtopic": "Power of machines, engines, pumps and lifts",
+   "variants": [
+    "sand dropped at constant rate",
+    "rate proportional to root v (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "1l6jevuii",
+    "jee-hostserver001-m6qin3h0",
+    "m6qin3h0"
+   ],
+   "bhokal_topic": "Power",
+   "bhokal_subtopic": "Average and instantaneous power",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "1l6jevuii",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "1l6jevuii",
+    "hard": "jee-hostserver001-m6qin3h0"
+   }
+  },
+  {
+   "id": "WPE21",
+   "name": "Spring PE: (1/2)k(x2^2 - x1^2), or F^2/2k for a given load",
+   "deciding_idea": "Work to stretch from x1 to x2 is (1/2)k(x2^2 - x1^2); when the load (force) is known instead, U = F^2/2k, so with equal force the softer spring stores more",
+   "trap": "Using (1/2)k(x2 - x1)^2 for a further stretch; for hanging blocks, reading the wrong load on each spring from the figure",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Potential energy",
+   "subtopic": "Elastic potential energy of a spring",
+   "variants": [
+    "further stretch from 5 cm to 15 cm",
+    "blocks hanging on two springs with a given k ratio: ratio of stored energies"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "blocks hanging from springs (which spring carries which load)"
+   },
+   "n_all": 4,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2003": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.267,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "yPW3Q3i4SocLyGVy",
+    "LPEk2w5DjjNtUsdy",
+    "jee-hostserver001-LPEk2w5DjjNtUsdy",
+    "pyq-jm-2026-01-23-s1-q26"
+   ],
+   "bhokal_topic": "Potential energy",
+   "bhokal_subtopic": "Elastic potential energy of a spring",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-23-s1-q26",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/pyq-jm-2026-01-23-s1-q26-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-23-s1-q26"
+   }
+  },
+  {
+   "id": "WPE22a",
+   "name": "Force from potential energy: F = -dU/dx, equilibrium and its stability",
+   "deciding_idea": "Force is minus the slope of U (a component by partial derivative); equilibrium where dU/dx = 0, stable at a minimum of U, unstable at a maximum",
+   "trap": "Wrong sign of the force, calling a maximum of U stable, or ranking forces by the value of U instead of its steepness",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Potential energy",
+   "subtopic": "Potential energy curves and equilibrium",
+   "variants": [
+    "U(x, y, z): one component of force at a point",
+    "molecular U = -A/r^6 + B/r^12: equilibrium separation and U there",
+    "rank the regions of a U-x graph by force magnitude (steepness)",
+    "given F(x), find U(x) and the stable point"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "U-x graph with labelled regions"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.152,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-06-s1-q08",
+    "jaoe38c1lsf1whjx",
+    "pyq-jm-2026-01-21-s1-q31"
+   ],
+   "bhokal_topic": "Potential energy",
+   "bhokal_subtopic": "Potential energy curves and equilibrium",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jaoe38c1lsf1whjx",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jaoe38c1lsf1whjx",
+    "medium": "pyq-jm-2020-09-06-s1-q08"
+   }
+  },
+  {
+   "id": "WPE22b",
+   "name": "Energy diagram: KE = E - U, allowed region and turning points",
+   "deciding_idea": "Total energy E is a horizontal line on the U-x plot: the particle can be only where U <= E, turns where U = E, and is fastest where U is least",
+   "trap": "Allowing the particle where U > E, or taking the maximum speed at a maximum of U",
+   "level": "3",
+   "shape": "graph",
+   "topic": "Potential energy",
+   "subtopic": "Potential energy curves and equilibrium",
+   "variants": [
+    "U(x) = x^4/4 - x^2/2 with E = 2 J: maximum speed",
+    "U-x plot with E_mech given: pick the incorrect statement about KE and allowed regions"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "U-x plot with the total-energy line"
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2006": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.339,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-YUsFXpo3NaZrN29x",
+    "jee-hostserver001-1ks17o79t"
+   ],
+   "bhokal_topic": "Potential energy",
+   "bhokal_subtopic": "Potential energy curves and equilibrium",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ks17o79t",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/jee-hostserver001-1ks17o79t-stem.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ks17o79t"
+   }
+  },
+  {
+   "id": "WPE23",
+   "name": "Conservative versus non-conservative forces",
+   "deciding_idea": "Work of a conservative force depends only on end points; non-conservative (friction) cannot define U",
+   "trap": "Believing path matters for gravity",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Potential energy",
+   "subtopic": "Conservative and non-conservative forces",
+   "variants": [
+    "two lifting paths: same work against gravity",
+    "which force has no potential energy (friction)",
+    "assertion-reason or two statements on path independence and W = -change in U",
+    "work by a given F(x, y) along two paths: equal only if the force is conservative"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "two lifting paths"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2024": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.89,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-04-05-s1-phy-16",
+    "jee-hostserver001-m9e3uqx2",
+    "pyq-jm-2025-01-28-s1-phy-14",
+    "pyq-jm-2026-01-22-s2-q29"
+   ],
+   "bhokal_topic": "Potential energy",
+   "bhokal_subtopic": "Conservative and non-conservative forces",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 4,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s2-q29",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/pyq-jm-2026-01-22-s2-q29.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-22-s2-q29"
+   }
+  },
+  {
+   "id": "WPE24",
+   "name": "Projectile: KE at the top",
+   "deciding_idea": "Only horizontal velocity at the top: KE = E cos^2(angle); KE loss equals PE gain",
+   "trap": "Taking KE at top as zero or E/2",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Conservation of energy",
+   "subtopic": "Energy in projectile and falling bodies",
+   "variants": [
+    "45 or 60 degree projection: KE at the top",
+    "decrease in KE from launch to the top",
+    "ratio of KE differences between marked points of the path (figure)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "projectile path with points A, B, C marked"
+   },
+   "n_all": 7,
+   "n_2019_26": 4,
+   "years": {
+    "2002": 2,
+    "2007": 1,
+    "2022": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.683,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-kdj7FKu9ut7VhCZO",
+    "kdj7FKu9ut7VhCZO",
+    "fikBwNmY84OD7I2h",
+    "jee-hostserver001-1l6p45uh5",
+    "jee-hostserver001-m6t9xube",
+    "jee2025-jee_main_2025_2201_s2_q36",
+    "pyq-jm-2026-01-23-s1-q37"
+   ],
+   "bhokal_topic": "Conservation of energy",
+   "bhokal_subtopic": "Energy in projectile and falling bodies",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6t9xube",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6t9xube",
+    "medium": "pyq-jm-2026-01-23-s1-q37"
+   }
+  },
+  {
+   "id": "WPE25",
+   "name": "Energy conservation along a smooth path",
+   "deciding_idea": "Loss of PE equals gain of KE, path shape irrelevant; use speed at a point",
+   "trap": "Using the path length, not the vertical height",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Conservation of energy",
+   "subtopic": "Conservation of mechanical energy",
+   "variants": [
+    "ball down a smooth hill and over a second hill",
+    "pendulum speed at an angle",
+    "track A-B-C with heights marked (figure)",
+    "speeds at marked points of a vertical circular path from heights alone",
+    "height where KE = 3 PE"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 71,
+    "what": "track, hill or circular arc with the heights of the points marked"
+   },
+   "n_all": 8,
+   "n_2019_26": 7,
+   "years": {
+    "2005": 1,
+    "2021": 2,
+    "2022": 1,
+    "2024": 2,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 4.354,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "N1FwfMlH6cr2lPTl",
+    "pyq-jm-2021-03-18-s1-q24",
+    "pyq-jm-2021-07-25-s1-q23",
+    "pyq-jm-2022-06-29-s2-phy-16",
+    "pyq-jm-2024-01-30-s1-phy-07",
+    "pyq-jm-2024-04-04-s2-phy-11",
+    "pyq-jm-2025-04-03-s1-phy-12",
+    "pyq-jm-2025-01-22-s2-phy-02"
+   ],
+   "bhokal_topic": "Conservation of energy",
+   "bhokal_subtopic": "Conservation of mechanical energy",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 6,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 71,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2024-01-30-s1-phy-07",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/pyq-jm-2024-01-30-s1-phy-07-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-30-s1-phy-07",
+    "medium": "pyq-jm-2025-01-22-s2-phy-02"
+   }
+  },
+  {
+   "id": "WPE26",
+   "name": "Acceleration of a pendulum bob: tangential at the extreme, centripetal at the bottom",
+   "deciding_idea": "At extreme a = g sin t; at bottom a = v^2/L = 2g(1-cos t); equate to find angle",
+   "trap": "Forgetting tangential acceleration at the extreme",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Conservation of energy",
+   "subtopic": "Conservation of mechanical energy",
+   "variants": [
+    "equal magnitude of acceleration at extreme and lowest point"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.28,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jaoe38c1lscoytpx",
+    "jee-hostserver001-jaoe38c1lscoytpx"
+   ],
+   "bhokal_topic": "Conservation of energy",
+   "bhokal_subtopic": "Conservation of mechanical energy",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jaoe38c1lscoytpx",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jaoe38c1lscoytpx"
+   }
+  },
+  {
+   "id": "WPE27a",
+   "name": "Normal force or tension at a point of a vertical circle (energy + centripetal equation)",
+   "deciding_idea": "Energy conservation gives v at the point; then the radial equation (N or T minus the radial part of mg = m v^2 / R) gives the reaction",
+   "trap": "Assuming constant speed round the circle, or taking the wrong component of gravity at that point",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Conservation of energy",
+   "subtopic": "Energy in vertical circular motion and loops",
+   "variants": [
+    "ball released in a smooth hemispherical bowl: ratio of centripetal force to normal force at an angle",
+    "incline ending in a loop: release height for a given force on the track at the top",
+    "tension at the bottom and at the top of a string circle"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "bowl, loop or circle with the points marked"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.66,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-26-s1-phy-04",
+    "pyq-jm-2026-04-06-s1-q32"
+   ],
+   "bhokal_topic": "Conservation of energy",
+   "bhokal_subtopic": "Energy in vertical circular motion and loops",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-06-s1-q32",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/pyq-jm-2026-04-06-s1-q32-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-06-s1-q32",
+    "hard": "pyq-jm-2022-06-26-s1-phy-04"
+   }
+  },
+  {
+   "id": "WPE27b",
+   "name": "Critical condition in a vertical circle: completing the loop, string going slack, leaving a surface",
+   "deciding_idea": "At the critical point the tension (or normal force) is zero, so the radial part of gravity alone supplies m v^2 / R: v^2 = gR at the top (so sqrt(5gR) at the bottom), v^2 = gR cos(theta) where a string slackens or a body leaves a sphere",
+   "trap": "Setting v = 0 at the top for a string (true only for a rod or a tube), or skipping the energy step to the critical point",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Conservation of energy",
+   "subtopic": "Energy in vertical circular motion and loops",
+   "variants": [
+    "minimum speed at the bottom to complete the circle: string vs rod",
+    "string becomes slack at a given point: KE ratio at other points",
+    "body sliding from the top of a smooth hemisphere leaves where cos(theta) = 2/3",
+    "minimum release height for a loop: h = 5R/2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "circle with the slack or leaving point marked"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2201_s1_q29"
+   ],
+   "bhokal_topic": "Conservation of energy",
+   "bhokal_subtopic": "Energy in vertical circular motion and loops",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2201_s1_q29",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/jee2025-jee_main_2025_2201_s1_q29-stem.png",
+   "anchors_by_level": {
+    "hard": "jee2025-jee_main_2025_2201_s1_q29"
+   }
+  },
+  {
+   "id": "WPE28",
+   "name": "Block and horizontal spring (no gravity)",
+   "deciding_idea": "(1/2)mv^2 + (1/2)kx^2 conserved; maximum speed where force balances (F = kx)",
+   "trap": "Taking max speed at maximum compression",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Conservation of energy",
+   "subtopic": "Spring and block energy problems",
+   "variants": [
+    "block compresses spring, speed at half-compression",
+    "shock absorber wagon",
+    "constant force pulling block on spring, max speed (hard)",
+    "energy at x=5 cm gives k"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 20,
+    "what": "block-spring on surface"
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2007": 1,
+    "2019": 1,
+    "2021": 2,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.801,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-cykLCXddi80lGcXx",
+    "pyq-jm-2019-01-09-s1-phy-19",
+    "jee-hostserver001-1ktmwyjv3",
+    "jee-hostserver001-r87Aim6MWZGpyyQRLp1kmlwq7lp",
+    "jee-hostserver001-1l5al85mw",
+    "jee-hostserver001-1ldnyihho"
+   ],
+   "bhokal_topic": "Conservation of energy",
+   "bhokal_subtopic": "Spring and block energy problems",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 20,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-1ldnyihho",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l5al85mw",
+    "medium": "jee-hostserver001-1ldnyihho",
+    "hard": "pyq-jm-2019-01-09-s1-phy-19"
+   }
+  },
+  {
+   "id": "WPE29",
+   "name": "Spring with gravity, incline or vertical hoop",
+   "deciding_idea": "Include gravitational PE and elastic PE in the same energy equation; use projectile after release",
+   "trap": "Leaving out one PE term or using wrong spring length",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Conservation of energy",
+   "subtopic": "Spring and block energy problems",
+   "variants": [
+    "spring gun then projectile range",
+    "ball dropped on a platform on a vertical spring",
+    "block released on an incline onto a spring",
+    "block released from the natural length of a vertical spring: maximum extension 2mg/k, twice the equilibrium stretch",
+    "hard: bead on a vertical hoop with a spring from the bottom"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "spring/incline/hoop set-up"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.377,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-20-s1-phy-22",
+    "pyq-jm-2022-06-24-s1-phy-28",
+    "pyq-jm-2024-04-08-s2-phy-01",
+    "pyq-jm-2025-01-28-s1-phy-10"
+   ],
+   "bhokal_topic": "Conservation of energy",
+   "bhokal_subtopic": "Spring and block energy problems",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "variety: spring gun then projectile range; ball dropped on a platform on a vertical spring; block released on an incline onto a spring; block released from the natural length of a vertical spring: maximum extension 2mg/k, twice the equilibrium stretch",
+   "anchor": "pyq-jm-2024-04-08-s2-phy-01",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/pyq-jm-2024-04-08-s2-phy-01-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-08-s2-phy-01",
+    "hard": "pyq-jm-2025-01-28-s1-phy-10"
+   }
+  },
+  {
+   "id": "WPE30",
+   "name": "Energy lost to friction on incline or in swinging",
+   "deciding_idea": "Work by friction = loss of mechanical energy; mu from stop conditions; percent dissipated",
+   "trap": "Applying conservation without the friction work",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Conservation of energy",
+   "subtopic": "Energy with friction and dissipation",
+   "variants": [
+    "upper half smooth, lower half rough: body stops at the bottom",
+    "incline with a rough part (figure)",
+    "pendulum loses 10 percent to air: speed at the bottom",
+    "hard: goes up an incline and comes back with half the speed: mu from the two trips"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "incline AB figure"
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2005": 1,
+    "2020": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.174,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-k6wzlGYB11QeZqO3",
+    "jee-hostserver001-TOQv34lCwymEwEZbG4jgy2xukf3w58ju",
+    "pyq-jm-2020-09-02-s1-q21",
+    "pyq-jm-2024-01-29-s2-q32"
+   ],
+   "bhokal_topic": "Conservation of energy",
+   "bhokal_subtopic": "Energy with friction and dissipation",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-01-29-s2-q32",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/pyq-jm-2024-01-29-s2-q32.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-01-29-s2-q32",
+    "hard": "jee-hostserver001-TOQv34lCwymEwEZbG4jgy2xukf3w58ju"
+   }
+  },
+  {
+   "id": "WPE31",
+   "name": "Rebound of a ball: coefficient, energy loss, total distance",
+   "deciding_idea": "Speed after bounce = e times speed before; height ratio = e^2; total distance is a geometric series",
+   "trap": "Treating loss of height as loss of speed",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Collisions",
+   "subtopic": "Collisions with walls and bouncing",
+   "variants": [
+    "rebounds to h/2, percent energy loss",
+    "ratio of velocities from heights",
+    "loses 50 percent of KE each bounce, total distance (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2017": 1,
+    "2023": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.926,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lh31ibiq",
+    "jee-hostserver001-lv0vxlra",
+    "lv0vxlra",
+    "C4qcuKUAna4e6RlkuWtgW"
+   ],
+   "bhokal_topic": "Collisions",
+   "bhokal_subtopic": "Collisions with walls and bouncing",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: rebounds to h/2, percent energy loss; ratio of velocities from heights; loses 50 percent of KE each bounce, total distance (hard)",
+   "anchor": "jee-hostserver001-lv0vxlra",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv0vxlra",
+    "medium": "jee-hostserver001-1lh31ibiq"
+   }
+  },
+  {
+   "id": "WPE32",
+   "name": "Momentum conservation first, then KE or energy loss",
+   "deciding_idea": "Conserve momentum in the short event; apply energy only before/after, not across it",
+   "trap": "Conserving KE through an inelastic event",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Collisions",
+   "subtopic": "Inelastic and perfectly inelastic collisions",
+   "variants": [
+    "bullet into a hanging sand bag: KE lost",
+    "block splits into two: fractional change of KE (an explosion adds KE)",
+    "hard: bullet embeds in a block on a rough floor that then slides a distance: mu",
+    "spring between two blocks: at maximum compression they share one velocity, the KE lost is the spring PE"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.249,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-07-25-s2-phy-17",
+    "jee-hostserver001-1lgyqdov2",
+    "jee-hostserver001-1kth682v8"
+   ],
+   "bhokal_topic": "Collisions",
+   "bhokal_subtopic": "Inelastic and perfectly inelastic collisions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-07-25-s2-phy-17",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/pyq-jm-2022-07-25-s2-phy-17.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-07-25-s2-phy-17",
+    "hard": "jee-hostserver001-1lgyqdov2"
+   }
+  },
+  {
+   "id": "WPE34",
+   "name": "Race on two frictionless paths: speeds from energy, times from the path",
+   "deciding_idea": "Energy conservation gives the same speed at the same height on both paths, but the time depends on how the horizontal velocity component changes along each path; the path that dips gains speed early and arrives first",
+   "trap": "Concluding equal times because the speeds at the ends are equal",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Conservation of energy",
+   "subtopic": "Conservation of mechanical energy",
+   "variants": [
+    "bead on a semicircular wire vs bead on the straight wire between the same ends: compare times",
+    "ball on a straight track vs a dipping track between the same ends"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "the two wires or tracks between the same end points"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (held-out Q143)",
+   "question_ids": [
+    "pyq-jm-2026-01-23-s2-q36"
+   ],
+   "bhokal_topic": "Conservation of energy",
+   "bhokal_subtopic": "Conservation of mechanical energy",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-23-s2-q36",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/work-power-and-energy/anchor_imgs/pyq-jm-2026-01-23-s2-q36-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-23-s2-q36"
+   }
+  },
+  {
+   "id": "WPE35",
+   "name": "Power carried by a moving stream (wind, water jet, pump that ejects water)",
+   "deciding_idea": "Mass passing per second is rho A v, so KE delivered per second is (1/2) rho A v^3 (add (dm/dt) g h if the water is also lifted)",
+   "trap": "Taking the power proportional to v^2, forgetting that the mass flow itself grows with v",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Power",
+   "subtopic": "Power of machines, engines, pumps and lifts",
+   "variants": [
+    "wind generator: power output proportional to v^3",
+    "pump lifts water through h and ejects it at speed v: power needed",
+    "hose or jet: doubling the speed multiplies the power by 8"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "AIEEE/JEE Main wind-generator question (power proportional to v^3), year unsure; pump-and-eject water questions; NTA syllabus: power",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "WPE36",
+   "name": "Elastic head-on collision: final velocities and KE transferred",
+   "deciding_idea": "Momentum and KE are both conserved: v1 = (m1 - m2) u1 / (m1 + m2), v2 = 2 m1 u1 / (m1 + m2); equal masses swap velocities; fraction of KE given to a target at rest = 4 m1 m2 / (m1 + m2)^2",
+   "trap": "Assuming the striker always stops, or using the fraction formula when the target is already moving",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Collisions",
+   "subtopic": "Elastic collisions in one dimension",
+   "variants": [
+    "equal masses exchange velocities",
+    "fraction of KE a neutron gives to a deuteron or carbon nucleus",
+    "striker rebounds with 1/3 of its speed: mass ratio"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "NTA syllabus unit Work, energy and power (elastic and inelastic collisions in 1D and 2D); Bhokal files these PYQs in the rotational-motion map (RM10)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "WPE37",
+   "name": "Head-on collision with coefficient of restitution e between two bodies",
+   "deciding_idea": "e = speed of separation / speed of approach along the line of impact; solve it together with momentum conservation for both final velocities; KE lost = (1/2) [m1 m2 / (m1 + m2)] (1 - e^2) u_rel^2",
+   "trap": "Applying e to the speeds of one body instead of the relative velocities, or losing the sign of a rebounding velocity",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Collisions",
+   "subtopic": "Coefficient of restitution",
+   "variants": [
+    "velocities after a head-on collision with given e",
+    "fraction of KE lost for a given e",
+    "find e from the given final velocities"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "NTA syllabus (collisions); PYQs filed in the rotational-motion map (RM11)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "WPE38",
+   "name": "Collision in two dimensions: momentum by components",
+   "deciding_idea": "Conserve momentum separately along x and y (KE only if elastic); an elastic glancing collision of equal masses with one at rest sends them off at 90 degrees",
+   "trap": "Adding speeds as scalars, or assuming 90 degrees when the masses differ or the collision is inelastic",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Collisions",
+   "subtopic": "Collisions in two dimensions",
+   "variants": [
+    "two bodies moving at right angles stick: common velocity and direction",
+    "equal masses, elastic, one at rest: angle between the paths",
+    "body breaks into pieces at angles: speed of the last piece",
+    "hard: given the deflection angles, fraction of KE lost"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 0,
+    "what": "directions of the bodies before and after"
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "NTA syllabus (collisions in two dimensions); PYQs filed in the rotational-motion map (RM12, RM13)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 115,
+  "real_mix": {
+   "easy": 37,
+   "medium": 49,
+   "hard": 14
+  },
+  "real_pic_share": 21,
+  "anchor_mix": {
+   "easy": 36,
+   "medium": 50,
+   "hard": 14
+  },
+  "n_anchors": 36,
+  "types_in_scope": 40,
+  "types_test_count_2": 12,
+  "questions_if_all_asked": 52,
+  "types_picture_yes": 5,
+  "types_picture_depends": 9
+ }
+}

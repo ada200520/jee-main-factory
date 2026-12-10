@@ -1,0 +1,532 @@
+{
+"Q001": {
+"id": "jee-hostserver001-7YsDSgdMqevO5bt7",
+"year": "2004",
+"skill": "Intersection of a parabola with another parabola, circle or hyperbola"
+},
+"Q002": {
+"id": "jee-hostserver001-evpXasRCTfr92zs0",
+"year": "2005",
+"skill": "Locus of a midpoint or dividing point of a segment from a moving point on the parabola"
+},
+"Q003": {
+"id": "jee-hostserver001-9lMAXEX3SRWedqek",
+"year": "2006",
+"skill": "Locus from tangents, normals, variable triangles and families of parabolas"
+},
+"Q004": {
+"id": "jee-hostserver001-xfL4pvtMgdFvKaeW",
+"year": "2008",
+"skill": "Equation of a parabola from focus, directrix, vertex or axis"
+},
+"Q005": {
+"id": "jee-hostserver001-QFprF6TCLSKFhBp8",
+"year": "2010",
+"skill": "Tangents from an external point and perpendicular tangents"
+},
+"Q006": {
+"id": "jee-hostserver001-2KV25TyV87muR2Xt",
+"year": "2015",
+"skill": "Locus of a midpoint or dividing point of a segment from a moving point on the parabola"
+},
+"Q007": {
+"id": "jee-hostserver001-hrCdUD5PJzdt0puJ8q5I7",
+"year": "2018",
+"skill": "Chord of contact, polar of a point and pair of tangents"
+},
+"Q008": {
+"id": "jee-hostserver001-AspiOe4ZyUJUoiRTgB09N",
+"year": "2019",
+"skill": "Area and shapes inscribed in a parabola: triangles, trapezium, rectangle, maximum area"
+},
+"Q009": {
+"id": "jee-hostserver001-ElZ6UyxucQlC2uTZyf0kk",
+"year": "2019",
+"skill": "Area and shapes inscribed in a parabola: triangles, trapezium, rectangle, maximum area"
+},
+"Q010": {
+"id": "jee-hostserver001-F5sELRdLShJaMlbMoRhND",
+"year": "2019",
+"skill": "Intersection of a parabola with another parabola, circle or hyperbola"
+},
+"Q011": {
+"id": "jee-hostserver001-INEmnq65GsBAbnWypAlve",
+"year": "2019",
+"skill": "Area and shapes inscribed in a parabola: triangles, trapezium, rectangle, maximum area"
+},
+"Q012": {
+"id": "jee-hostserver001-ae6Mbgijd5ZpQ7Tgz9vBJ",
+"year": "2019",
+"skill": "Equation of a parabola from focus, directrix, vertex or axis"
+},
+"Q013": {
+"id": "jee-hostserver001-aqj3lPSrYhSaqBB1SDp7y",
+"year": "2019",
+"skill": "Area and shapes inscribed in a parabola: triangles, trapezium, rectangle, maximum area"
+},
+"Q014": {
+"id": "jee-hostserver001-rtn4tbqmzmPGU6Czgf18hoxe66ijvwpvxez",
+"year": "2019",
+"skill": "Focal chord: length, parameters and focal distances"
+},
+"Q015": {
+"id": "jee-hostserver001-8r6EX9Sd1qXSMJx8mk7k9k2k5gypkn5",
+"year": "2020",
+"skill": "Locus of a midpoint or dividing point of a segment from a moving point on the parabola"
+},
+"Q016": {
+"id": "jee-hostserver001-L76uaJ1Go15PoOPVJXjgy2xukf0pks9k",
+"year": "2020",
+"skill": "Locus of a midpoint or dividing point of a segment from a moving point on the parabola"
+},
+"Q017": {
+"id": "jee-hostserver001-YdDyAxUKkRDsCFMrbHjgy2xukf3yz3ju",
+"year": "2020",
+"skill": "Vertex, focus, directrix, axis and latus rectum from the equation"
+},
+"Q018": {
+"id": "jee-hostserver001-b93Qm4pBuW9a6iMQF5jgy2xukez5j28t",
+"year": "2020",
+"skill": "Area and shapes inscribed in a parabola: triangles, trapezium, rectangle, maximum area"
+},
+"Q019": {
+"id": "pyq-jm-2020-09-06-s2-q65",
+"year": "2020",
+"skill": "Common tangents and circles or conics touching a parabola"
+},
+"Q020": {
+"id": "jee-hostserver001-1ktfzhxju",
+"year": "2021",
+"skill": "Tangents from an external point and perpendicular tangents"
+},
+"Q021": {
+"id": "jee-hostserver001-1ktiqgayf",
+"year": "2021",
+"skill": "Vertex, focus, directrix, axis and latus rectum from the equation"
+},
+"Q022": {
+"id": "jee-hostserver001-CA3h2nvK6MgPA2sGlp1klt7a0gw",
+"year": "2021",
+"skill": "Shortest distance from a point, line or circle to a parabola"
+},
+"Q023": {
+"id": "jee-hostserver001-Zs5uWLenVyBwNLYaxY1klrhcogv",
+"year": "2021",
+"skill": "Locus of a midpoint or dividing point of a segment from a moving point on the parabola"
+},
+"Q024": {
+"id": "jee-hostserver001-ir2l5yqzikZtHZQSfz1klrlp86w",
+"year": "2021",
+"skill": "Shortest distance from a point, line or circle to a parabola"
+},
+"Q025": {
+"id": "pyq-jm-2021-02-25-s1-mat-A09",
+"year": "2021",
+"skill": "Equation of a tangent: point, slope and parametric form"
+},
+"Q026": {
+"id": "pyq-jm-2021-02-25-s2-q89",
+"year": "2021",
+"skill": "Common tangents and circles or conics touching a parabola"
+},
+"Q027": {
+"id": "pyq-jm-2021-03-16-s2-q66",
+"year": "2021",
+"skill": "Mirror image of a parabola in a line"
+},
+"Q028": {
+"id": "pyq-jm-2021-03-17-s2-q80",
+"year": "2021",
+"skill": "Common tangents and circles or conics touching a parabola"
+},
+"Q029": {
+"id": "pyq-jm-2021-07-20-s1-mat-15",
+"year": "2021",
+"skill": "Equation of a normal: point, slope and parametric form"
+},
+"Q030": {
+"id": "pyq-jm-2021-07-20-s1-mat-29",
+"year": "2021",
+"skill": "Focal chord: length, parameters and focal distances"
+},
+"Q031": {
+"id": "pyq-jm-2021-07-20-s2-mat-12",
+"year": "2021",
+"skill": "Locus of a midpoint or dividing point of a segment from a moving point on the parabola"
+},
+"Q032": {
+"id": "pyq-jm-2021-07-20-s2-mat-26",
+"year": "2021",
+"skill": "Shortest distance from a point, line or circle to a parabola"
+},
+"Q033": {
+"id": "pyq-jm-2021-07-25-s1-q68",
+"year": "2021",
+"skill": "Chord of contact, polar of a point and pair of tangents"
+},
+"Q034": {
+"id": "pyq-jm-2021-08-27-s1-q70",
+"year": "2021",
+"skill": "Equation of a tangent: point, slope and parametric form"
+},
+"Q035": {
+"id": "pyq-jm-2021-08-27-s2-q81",
+"year": "2021",
+"skill": "Chord joining two points and chords through the vertex"
+},
+"Q036": {
+"id": "pyq-jm-2021-08-31-s2-q89",
+"year": "2021",
+"skill": "Common tangents and circles or conics touching a parabola"
+},
+"Q037": {
+"id": "pyq-jm-2021-09-01-s2-q72",
+"year": "2021",
+"skill": "Equation of a normal: point, slope and parametric form"
+},
+"Q038": {
+"id": "jee-hostserver001-1l55ilnlq",
+"year": "2022",
+"skill": "Equation of a parabola from focus, directrix, vertex or axis"
+},
+"Q039": {
+"id": "jee-hostserver001-1l56r6xzv",
+"year": "2022",
+"skill": "Equation of a parabola from focus, directrix, vertex or axis"
+},
+"Q040": {
+"id": "jee-hostserver001-1l5aj58pl",
+"year": "2022",
+"skill": "Parametric point (at\u00b2, 2at) and parametric curves"
+},
+"Q041": {
+"id": "jee-hostserver001-1l5b86e0n",
+"year": "2022",
+"skill": "Vertex, focus, directrix, axis and latus rectum from the equation"
+},
+"Q042": {
+"id": "jee-hostserver001-1l5bbcbco",
+"year": "2022",
+"skill": "Mirror image of a parabola in a line"
+},
+"Q043": {
+"id": "jee-hostserver001-1l6hxz4yr",
+"year": "2022",
+"skill": "Shortest distance from a point, line or circle to a parabola"
+},
+"Q044": {
+"id": "jee-hostserver001-1l6p2o6sm",
+"year": "2022",
+"skill": "Focal chord: length, parameters and focal distances"
+},
+"Q045": {
+"id": "pyq-jm-2022-06-24-s1-mat-05",
+"year": "2022",
+"skill": "Common tangents and circles or conics touching a parabola"
+},
+"Q046": {
+"id": "pyq-jm-2022-06-24-s1-mat-28",
+"year": "2022",
+"skill": "Tangents from an external point and perpendicular tangents"
+},
+"Q047": {
+"id": "pyq-jm-2022-06-25-s1-mat-16",
+"year": "2022",
+"skill": "Common tangents and circles or conics touching a parabola"
+},
+"Q048": {
+"id": "pyq-jm-2022-06-26-s1-mat-13",
+"year": "2022",
+"skill": "Equation of a normal: point, slope and parametric form"
+},
+"Q049": {
+"id": "pyq-jm-2022-06-27-s1-mat-29",
+"year": "2022",
+"skill": "Common tangents and circles or conics touching a parabola"
+},
+"Q050": {
+"id": "pyq-jm-2022-06-29-s1-mat-18",
+"year": "2022",
+"skill": "Focal chord: length, parameters and focal distances"
+},
+"Q051": {
+"id": "pyq-jm-2022-06-29-s2-mat-10",
+"year": "2022",
+"skill": "Equation of a tangent: point, slope and parametric form"
+},
+"Q052": {
+"id": "pyq-jm-2022-07-25-s1-mat-29",
+"year": "2022",
+"skill": "Common tangents and circles or conics touching a parabola"
+},
+"Q053": {
+"id": "pyq-jm-2022-07-25-s2-mat-13",
+"year": "2022",
+"skill": "Chord of contact, polar of a point and pair of tangents"
+},
+"Q054": {
+"id": "pyq-jm-2022-07-26-s2-mat-12",
+"year": "2022",
+"skill": "Common tangents and circles or conics touching a parabola"
+},
+"Q055": {
+"id": "pyq-jm-2022-07-27-s1-mat-11",
+"year": "2022",
+"skill": "Equation of a tangent: point, slope and parametric form"
+},
+"Q056": {
+"id": "pyq-jm-2022-07-27-s2-mat-13",
+"year": "2022",
+"skill": "Vertex, focus, directrix, axis and latus rectum from the equation"
+},
+"Q057": {
+"id": "pyq-jm-2022-07-28-s1-mat-11",
+"year": "2022",
+"skill": "Chord of contact, polar of a point and pair of tangents"
+},
+"Q058": {
+"id": "pyq-jm-2022-07-28-s2-mat-25",
+"year": "2022",
+"skill": "Common tangents and circles or conics touching a parabola"
+},
+"Q059": {
+"id": "jee-hostserver001-1ldo71096",
+"year": "2023",
+"skill": "Focal chord: length, parameters and focal distances"
+},
+"Q060": {
+"id": "jee-hostserver001-1ldu41vqc",
+"year": "2023",
+"skill": "Locus from tangents, normals, variable triangles and families of parabolas"
+},
+"Q061": {
+"id": "jee-hostserver001-1lgpxl5r8",
+"year": "2023",
+"skill": "Focal chord: length, parameters and focal distances"
+},
+"Q062": {
+"id": "jee-hostserver001-1lgzyfu4u",
+"year": "2023",
+"skill": "Chord with a given midpoint and chord length"
+},
+"Q063": {
+"id": "jee-hostserver001-ldqwyq2x",
+"year": "2023",
+"skill": "Intersection of a parabola with another parabola, circle or hyperbola"
+},
+"Q064": {
+"id": "pyq-jm-2023-04-06-s1-q28",
+"year": "2023",
+"skill": "Equation of a tangent: point, slope and parametric form"
+},
+"Q065": {
+"id": "jee-hostserver001-jaoe38c1lsfl7tt9",
+"year": "2024",
+"skill": "Chord with a given midpoint and chord length"
+},
+"Q066": {
+"id": "jee-hostserver001-lsaq1mxh",
+"year": "2024",
+"skill": "Intersection of a parabola with another parabola, circle or hyperbola"
+},
+"Q067": {
+"id": "jee-hostserver001-lsbki99q",
+"year": "2024",
+"skill": "Shortest distance from a point, line or circle to a parabola"
+},
+"Q068": {
+"id": "jee-hostserver001-luxwclgg",
+"year": "2024",
+"skill": "Chord joining two points and chords through the vertex"
+},
+"Q069": {
+"id": "jee-hostserver001-luxwdx79",
+"year": "2024",
+"skill": "Chord with a given midpoint and chord length"
+},
+"Q070": {
+"id": "jee-hostserver001-lv0vxdso",
+"year": "2024",
+"skill": "Focal chord: length, parameters and focal distances"
+},
+"Q071": {
+"id": "jee-hostserver001-lv2er40w",
+"year": "2024",
+"skill": "Chord with a given midpoint and chord length"
+},
+"Q072": {
+"id": "jee-hostserver001-lv7v3k4p",
+"year": "2024",
+"skill": "Focal chord: length, parameters and focal distances"
+},
+"Q073": {
+"id": "jee-hostserver001-lv9s20p5",
+"year": "2024",
+"skill": "Equation of a tangent: point, slope and parametric form"
+},
+"Q074": {
+"id": "jee-hostserver001-lvc57noi",
+"year": "2024",
+"skill": "Vertex, focus, directrix, axis and latus rectum from the equation"
+},
+"Q075": {
+"id": "jee-hostserver001-lvc583gl",
+"year": "2024",
+"skill": "Tangents from an external point and perpendicular tangents"
+},
+"Q076": {
+"id": "jee-hostserver001-m6qh1xtj",
+"year": "2025",
+"skill": "Intersection of a parabola with another parabola, circle or hyperbola"
+},
+"Q077": {
+"id": "jee-hostserver001-m6rj1w5a",
+"year": "2025",
+"skill": "Mirror image of a parabola in a line"
+},
+"Q078": {
+"id": "jee-hostserver001-m6rp5uj1",
+"year": "2025",
+"skill": "Focal chord: length, parameters and focal distances"
+},
+"Q079": {
+"id": "jee-hostserver001-m6srn3qb",
+"year": "2025",
+"skill": "Chord joining two points and chords through the vertex"
+},
+"Q080": {
+"id": "jee-hostserver001-m6t9xsz2",
+"year": "2025",
+"skill": "Vertex, focus, directrix, axis and latus rectum from the equation"
+},
+"Q081": {
+"id": "jee-hostserver001-m6w9o119",
+"year": "2025",
+"skill": "Area and shapes inscribed in a parabola: triangles, trapezium, rectangle, maximum area"
+},
+"Q082": {
+"id": "jee-hostserver001-m9dmw7e0",
+"year": "2025",
+"skill": "Common tangents and circles or conics touching a parabola"
+},
+"Q083": {
+"id": "jee-hostserver001-m9e5j0z4",
+"year": "2025",
+"skill": "Focal chord: length, parameters and focal distances"
+},
+"Q084": {
+"id": "jee-hostserver001-m9e5j61p",
+"year": "2025",
+"skill": "Equation of a parabola from focus, directrix, vertex or axis"
+},
+"Q085": {
+"id": "jee-hostserver001-m9fnuqoh",
+"year": "2025",
+"skill": "Common tangents and circles or conics touching a parabola"
+},
+"Q086": {
+"id": "jee-hostserver001-m9fnuskg",
+"year": "2025",
+"skill": "Area and shapes inscribed in a parabola: triangles, trapezium, rectangle, maximum area"
+},
+"Q087": {
+"id": "jee-hostserver001-m9fnusvh",
+"year": "2025",
+"skill": "Equation of a parabola from focus, directrix, vertex or axis"
+},
+"Q088": {
+"id": "jee2025-jee_main_2025_02apr_s1_q13",
+"year": "2025",
+"skill": "Focal chord: length, parameters and focal distances"
+},
+"Q089": {
+"id": "jee2025-jee_main_2025_2301_s2_q05",
+"year": "2025",
+"skill": "Shortest distance from a point, line or circle to a parabola"
+},
+"Q090": {
+"id": "jee2025-jee_main_2025_2401_s2_q08",
+"year": "2025",
+"skill": "Equation of a parabola from focus, directrix, vertex or axis"
+},
+"Q091": {
+"id": "jee2025-jee_main_2025_2801_s2_q24",
+"year": "2025",
+"skill": "Mirror image of a parabola in a line"
+},
+"Q092": {
+"id": "jee2025-jee_main_2025_2901_s1_q19",
+"year": "2025",
+"skill": "Intersection of a parabola with another parabola, circle or hyperbola"
+},
+"Q093": {
+"id": "jee2025-jee_main_2025_2901_s2_q25",
+"year": "2025",
+"skill": "Focal chord: length, parameters and focal distances"
+},
+"Q094": {
+"id": "pyq-jm-2026-01-21-s1-q04",
+"year": "2026",
+"skill": "Chord with a given midpoint and chord length"
+},
+"Q095": {
+"id": "pyq-jm-2026-01-21-s2-q13",
+"year": "2026",
+"skill": "Focal chord: length, parameters and focal distances"
+},
+"Q096": {
+"id": "pyq-jm-2026-01-21-s2-q14",
+"year": "2026",
+"skill": "Locus from tangents, normals, variable triangles and families of parabolas"
+},
+"Q097": {
+"id": "pyq-jm-2026-01-22-s1-q05",
+"year": "2026",
+"skill": "Chord joining two points and chords through the vertex"
+},
+"Q098": {
+"id": "pyq-jm-2026-01-22-s2-q08",
+"year": "2026",
+"skill": "Locus of a midpoint or dividing point of a segment from a moving point on the parabola"
+},
+"Q099": {
+"id": "pyq-jm-2026-01-23-s2-q04",
+"year": "2026",
+"skill": "Area and shapes inscribed in a parabola: triangles, trapezium, rectangle, maximum area"
+},
+"Q100": {
+"id": "pyq-jm-2026-01-24-s2-q20",
+"year": "2026",
+"skill": "Mirror image of a parabola in a line"
+},
+"Q101": {
+"id": "pyq-jm-2026-01-28-s2-q11",
+"year": "2026",
+"skill": "Chord with a given midpoint and chord length"
+},
+"Q102": {
+"id": "pyq-jm-2026-04-02-s2-q12",
+"year": "2026",
+"skill": "Vertex, focus, directrix, axis and latus rectum from the equation"
+},
+"Q103": {
+"id": "pyq-jm-2026-04-04-s2-q24",
+"year": "2026",
+"skill": "Locus from tangents, normals, variable triangles and families of parabolas"
+},
+"Q104": {
+"id": "pyq-jm-2026-04-05-s1-q10",
+"year": "2026",
+"skill": "Vertex, focus, directrix, axis and latus rectum from the equation"
+},
+"Q105": {
+"id": "pyq-jm-2026-04-05-s2-q12",
+"year": "2026",
+"skill": "Focal chord: length, parameters and focal distances"
+},
+"Q106": {
+"id": "pyq-jm-2026-04-06-s1-q12",
+"year": "2026",
+"skill": "Chord joining two points and chords through the vertex"
+}
+}

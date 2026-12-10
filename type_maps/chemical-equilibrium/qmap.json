@@ -1,0 +1,492 @@
+{
+"Q001": {
+"id": "jee-hostserver001-lAbL1dOH9madyBTF",
+"year": "2002",
+"skill": "Effect of pressure and volume change on equilibrium"
+},
+"Q002": {
+"id": "jee-hostserver001-zIzC0tNqd3aPhBvL",
+"year": "2002",
+"skill": "Kp and Kc: expressions and conversion between them"
+},
+"Q003": {
+"id": "jee-hostserver001-3F69yMnkhThKnTAU",
+"year": "2003",
+"skill": "Conditions for maximum yield: combining pressure, temperature and concentration"
+},
+"Q004": {
+"id": "jee-hostserver001-SS6zCGlJmHjYxkXJ",
+"year": "2003",
+"skill": "Law of mass action and the expression for Kc"
+},
+"Q005": {
+"id": "jee-hostserver001-FOPtW9AewX3ZEoEr",
+"year": "2004",
+"skill": "Heterogeneous equilibria: pure solids and liquids in K"
+},
+"Q006": {
+"id": "jee-hostserver001-xnMc4pIlDWh0AoYp",
+"year": "2004",
+"skill": "Kp and Kc: expressions and conversion between them"
+},
+"Q007": {
+"id": "jee-hostserver001-es64H9nSDhNRSnA4",
+"year": "2005",
+"skill": "Kp and Kc: expressions and conversion between them"
+},
+"Q008": {
+"id": "jee-hostserver001-ufl7V9IaTO6yQwmK",
+"year": "2005",
+"skill": "Heterogeneous equilibria: pure solids and liquids in K"
+},
+"Q009": {
+"id": "pyq-aieee-2005-05-08-chem-p174c0n019",
+"year": "2005",
+"skill": "Conditions for maximum yield: combining pressure, temperature and concentration"
+},
+"Q010": {
+"id": "jee-hostserver001-7T1O7dmxQQdrgE6B",
+"year": "2006",
+"skill": "Degree of dissociation, total pressure and Kp"
+},
+"Q011": {
+"id": "pyq-aieee-2006-04-30-chem-p170c1n069",
+"year": "2006",
+"skill": "Combining and reversing reactions: how K changes"
+},
+"Q012": {
+"id": "jee-hostserver001-iZjadyhBb82AiAfg",
+"year": "2008",
+"skill": "Combining and reversing reactions: how K changes"
+},
+"Q013": {
+"id": "pyq-aieee-2010-04-25-chem-p112c0n015",
+"year": "2010",
+"skill": "Equilibrium in physical processes: melting, evaporation and dissolution"
+},
+"Q014": {
+"id": "jee-hostserver001-I2FfcEHEOHxjLXgs",
+"year": "2014",
+"skill": "Kp and Kc: expressions and conversion between them"
+},
+"Q015": {
+"id": "jee-hostserver001-slcAxWaeZqwRmZga",
+"year": "2015",
+"skill": "Gibbs energy and the equilibrium constant"
+},
+"Q016": {
+"id": "jee-hostserver001-ax46xkqWgYsItJK5jVP6o",
+"year": "2016",
+"skill": "Heterogeneous equilibria: pure solids and liquids in K"
+},
+"Q017": {
+"id": "jee-hostserver001-ujFoukI0ZKA9R7QeWXVur",
+"year": "2018",
+"skill": "Catalyst and inert gas: what shifts equilibrium and what does not"
+},
+"Q018": {
+"id": "jee-hostserver001-7Wlg8vyQeUZ8Nfndzb1Ko",
+"year": "2019",
+"skill": "Degree of dissociation, total pressure and Kp"
+},
+"Q019": {
+"id": "jee-hostserver001-bkjyti2pc4gu9E5DFQ3rsa0w2w9jx83y3v4",
+"year": "2019",
+"skill": "Gibbs energy and the equilibrium constant"
+},
+"Q020": {
+"id": "jee-hostserver001-d02h5fIw8PMD42WGT93rsa0w2w9jx0x1gkb",
+"year": "2019",
+"skill": "Properties of the equilibrium constant: size of K and what it depends on"
+},
+"Q021": {
+"id": "pyq-jm-2019-01-09-s2-che-13",
+"year": "2019",
+"skill": "Combining and reversing reactions: how K changes"
+},
+"Q022": {
+"id": "pyq-jm-2019-01-10-s2-che-19",
+"year": "2019",
+"skill": "Heterogeneous equilibria: pure solids and liquids in K"
+},
+"Q023": {
+"id": "pyq-jm-2019-01-12-s1-che-04",
+"year": "2019",
+"skill": "Heterogeneous equilibria: pure solids and liquids in K"
+},
+"Q024": {
+"id": "pyq-jm-2019-01-12-s1-che-28",
+"year": "2019",
+"skill": "Kc from initial and equilibrium amounts in a vessel"
+},
+"Q025": {
+"id": "jee-hostserver001-FBD5i44Aa7d4LIF4CCjgy2xukfq9iah8",
+"year": "2020",
+"skill": "Kc from initial and equilibrium amounts in a vessel"
+},
+"Q026": {
+"id": "jee-hostserver001-KYfGgwFztyUfWPCoG2jgy2xukft7tr3c",
+"year": "2020",
+"skill": "Kp and Kc: expressions and conversion between them"
+},
+"Q027": {
+"id": "jee-hostserver001-Wymv2TIWJaheArgnEdjgy2xukfi6jvls",
+"year": "2020",
+"skill": "Effect of temperature on the equilibrium position"
+},
+"Q028": {
+"id": "jee-hostserver001-dfT78WspfSOKCkAFl9jgy2xukg3fgqra",
+"year": "2020",
+"skill": "Combining and reversing reactions: how K changes"
+},
+"Q029": {
+"id": "pyq-jm-2020-09-04-s1-q28",
+"year": "2020",
+"skill": "Reversible reactions and the dynamic nature of chemical equilibrium"
+},
+"Q030": {
+"id": "pyq-jm-2020-09-04-s2-q28",
+"year": "2020",
+"skill": "Combining and reversing reactions: how K changes"
+},
+"Q031": {
+"id": "pyq-jm-2020-09-06-s1-q41",
+"year": "2020",
+"skill": "Effect of temperature on K: Van't Hoff equation"
+},
+"Q032": {
+"id": "jee-hostserver001-1krt6vg2f",
+"year": "2021",
+"skill": "Kp and Kc: expressions and conversion between them"
+},
+"Q033": {
+"id": "jee-hostserver001-1krutyzlo",
+"year": "2021",
+"skill": "Equilibrium concentrations from K and initial amounts"
+},
+"Q034": {
+"id": "jee-hostserver001-1krxcezww",
+"year": "2021",
+"skill": "pH and pOH of strong acids and bases: ionic product of water and dilution"
+},
+"Q035": {
+"id": "jee-hostserver001-1ks1ixqw8",
+"year": "2021",
+"skill": "Heterogeneous equilibria: pure solids and liquids in K"
+},
+"Q036": {
+"id": "jee-hostserver001-1ktb5zysh",
+"year": "2021",
+"skill": "Common ion effect and buffer pH: Henderson-Hasselbalch equation"
+},
+"Q037": {
+"id": "jee-hostserver001-1ktcry9cn",
+"year": "2021",
+"skill": "Equilibrium concentrations from K and initial amounts"
+},
+"Q038": {
+"id": "jee-hostserver001-5FwMvVp0Oixhc7DsGj1kmkjmcj4",
+"year": "2021",
+"skill": "Kp and Kc: expressions and conversion between them"
+},
+"Q039": {
+"id": "jee-hostserver001-9T536VrN9LRuXuLDCM1kmhuu6ix",
+"year": "2021",
+"skill": "Gibbs energy and the equilibrium constant"
+},
+"Q040": {
+"id": "jee-hostserver001-AALr4KCta5vwmOHeFi1kmj8rwvb",
+"year": "2021",
+"skill": "Common ion effect and buffer pH: Henderson-Hasselbalch equation"
+},
+"Q041": {
+"id": "jee-hostserver001-aYXsHNIdb8o9MrAUiR1klrgxhot",
+"year": "2021",
+"skill": "Degree of dissociation, total pressure and Kp"
+},
+"Q042": {
+"id": "jee-hostserver001-nfBK2z0vo8pk8hKlIF1klueivgm",
+"year": "2021",
+"skill": "Kp from initial pressures and total pressure at equilibrium"
+},
+"Q043": {
+"id": "jee-hostserver001-xmZT1EdrCNadwwxMjU1klrhbyaj",
+"year": "2021",
+"skill": "Gibbs energy and the equilibrium constant"
+},
+"Q044": {
+"id": "pyq-jm-2021-07-27-s1-che-03",
+"year": "2021",
+"skill": "Equilibrium concentrations from K and initial amounts"
+},
+"Q045": {
+"id": "pyq-jm-2021-08-26-s2-q57",
+"year": "2021",
+"skill": "Law of mass action and the expression for Kc"
+},
+"Q046": {
+"id": "pyq-jm-2021-08-27-s1-q54",
+"year": "2021",
+"skill": "Equilibrium concentrations from K and initial amounts"
+},
+"Q047": {
+"id": "pyq-jm-2021-08-27-s2-q57",
+"year": "2021",
+"skill": "Heterogeneous equilibria: pure solids and liquids in K"
+},
+"Q048": {
+"id": "jee-hostserver001-1l54z1uy4",
+"year": "2022",
+"skill": "Equilibrium in physical processes: melting, evaporation and dissolution"
+},
+"Q049": {
+"id": "jee-hostserver001-1l57szlay",
+"year": "2022",
+"skill": "Kc from initial and equilibrium amounts in a vessel"
+},
+"Q050": {
+"id": "jee-hostserver001-1l58k9znq",
+"year": "2022",
+"skill": "Gibbs energy and the equilibrium constant"
+},
+"Q051": {
+"id": "jee-hostserver001-1l5bdwvkz",
+"year": "2022",
+"skill": "Degree of dissociation, total pressure and Kp"
+},
+"Q052": {
+"id": "jee-hostserver001-1l5c689au",
+"year": "2022",
+"skill": "Degree of dissociation, total pressure and Kp"
+},
+"Q053": {
+"id": "jee-hostserver001-1l6gsi05h",
+"year": "2022",
+"skill": "Combining and reversing reactions: how K changes"
+},
+"Q054": {
+"id": "jee-hostserver001-1l6nxtp6c",
+"year": "2022",
+"skill": "Degree of dissociation, total pressure and Kp"
+},
+"Q055": {
+"id": "pyq-jm-2022-06-29-s2-che-04",
+"year": "2022",
+"skill": "Degree of dissociation, total pressure and Kp"
+},
+"Q056": {
+"id": "pyq-jm-2022-07-25-s2-che-03",
+"year": "2022",
+"skill": "Polyprotic acids and amphiprotic salts: stepwise ionisation"
+},
+"Q057": {
+"id": "jee-hostserver001-1ldoltihj",
+"year": "2023",
+"skill": "Degree of dissociation, total pressure and Kp"
+},
+"Q058": {
+"id": "jee-hostserver001-1ldpqfe1q",
+"year": "2023",
+"skill": "Kp and Kc: expressions and conversion between them"
+},
+"Q059": {
+"id": "jee-hostserver001-1ldsdsiwh",
+"year": "2023",
+"skill": "Combining and reversing reactions: how K changes"
+},
+"Q060": {
+"id": "jee-hostserver001-1lgsza2h5",
+"year": "2023",
+"skill": "Kc from initial and equilibrium amounts in a vessel"
+},
+"Q061": {
+"id": "jee-hostserver001-1lgv10uu5",
+"year": "2023",
+"skill": "Kc from initial and equilibrium amounts in a vessel"
+},
+"Q062": {
+"id": "jee-hostserver001-1lgvveuca",
+"year": "2023",
+"skill": "Kp from initial pressures and total pressure at equilibrium"
+},
+"Q063": {
+"id": "jee-hostserver001-1lgyhl1dn",
+"year": "2023",
+"skill": "Equilibrium in physical processes: melting, evaporation and dissolution"
+},
+"Q064": {
+"id": "jee-hostserver001-ldqy3up7",
+"year": "2023",
+"skill": "Conditions for maximum yield: combining pressure, temperature and concentration"
+},
+"Q065": {
+"id": "jee-hostserver001-jaoe38c1lsfk477k",
+"year": "2024",
+"skill": "Kp and Kc: expressions and conversion between them"
+},
+"Q066": {
+"id": "jee-hostserver001-lv2er9pz",
+"year": "2024",
+"skill": "Combining and reversing reactions: how K changes"
+},
+"Q067": {
+"id": "jee-hostserver001-lv5gspnf",
+"year": "2024",
+"skill": "Combining and reversing reactions: how K changes"
+},
+"Q068": {
+"id": "jee-hostserver001-lv7v4nyl",
+"year": "2024",
+"skill": "Le Chatelier's principle: adding or removing a reactant or product"
+},
+"Q069": {
+"id": "jee-hostserver001-lvb2a7x3",
+"year": "2024",
+"skill": "Kp and Kc: expressions and conversion between them"
+},
+"Q070": {
+"id": "pyq-jm-2024-01-29-s2-q83",
+"year": "2024",
+"skill": "Law of mass action and the expression for Kc"
+},
+"Q071": {
+"id": "pyq-jm-2024-01-31-s2-che-11",
+"year": "2024",
+"skill": "Degree of dissociation, total pressure and Kp"
+},
+"Q072": {
+"id": "jee-hostserver001-m6ulvpb1",
+"year": "2025",
+"skill": "Kp from initial pressures and total pressure at equilibrium"
+},
+"Q073": {
+"id": "jee-hostserver001-m9dunqdt",
+"year": "2025",
+"skill": "Kp and Kc: expressions and conversion between them"
+},
+"Q074": {
+"id": "jee-hostserver001-m9dv9df7",
+"year": "2025",
+"skill": "Degree of dissociation, total pressure and Kp"
+},
+"Q075": {
+"id": "jee-hostserver001-m9e5j5jp",
+"year": "2025",
+"skill": "Degree of dissociation, total pressure and Kp"
+},
+"Q076": {
+"id": "jee-hostserver001-m9fnus61",
+"year": "2025",
+"skill": "Catalyst and inert gas: what shifts equilibrium and what does not"
+},
+"Q077": {
+"id": "jee2025-jee_main_2025_02apr_s1_q73",
+"year": "2025",
+"skill": "Kp from initial pressures and total pressure at equilibrium"
+},
+"Q078": {
+"id": "jee2025-jee_main_2025_2401_s1_q71",
+"year": "2025",
+"skill": "Kp from initial pressures and total pressure at equilibrium"
+},
+"Q079": {
+"id": "pyq-jm-2025-01-22-s1-che-02",
+"year": "2025",
+"skill": "Kp from initial pressures and total pressure at equilibrium"
+},
+"Q080": {
+"id": "pyq-jm-2025-01-24-s2-q61",
+"year": "2025",
+"skill": "Reversible reactions and the dynamic nature of chemical equilibrium"
+},
+"Q081": {
+"id": "pyq-jm-2025-04-02-s1-che-02",
+"year": "2025",
+"skill": "Equilibrium in physical processes: melting, evaporation and dissolution"
+},
+"Q082": {
+"id": "pyq-jm-2025-04-03-s1-che-17",
+"year": "2025",
+"skill": "Catalyst and inert gas: what shifts equilibrium and what does not"
+},
+"Q083": {
+"id": "pyq-jm-2026-01-21-s1-q67",
+"year": "2026",
+"skill": "Gibbs energy and the equilibrium constant"
+},
+"Q084": {
+"id": "pyq-jm-2026-01-22-s1-q74",
+"year": "2026",
+"skill": "Gibbs energy and the equilibrium constant"
+},
+"Q085": {
+"id": "pyq-jm-2026-01-23-s1-q60",
+"year": "2026",
+"skill": "Kp and Kc: expressions and conversion between them"
+},
+"Q086": {
+"id": "pyq-jm-2026-01-23-s1-q73",
+"year": "2026",
+"skill": "Degree of dissociation, total pressure and Kp"
+},
+"Q087": {
+"id": "pyq-jm-2026-01-23-s2-q75",
+"year": "2026",
+"skill": "Equilibrium concentrations from K and initial amounts"
+},
+"Q088": {
+"id": "pyq-jm-2026-01-24-s2-q62",
+"year": "2026",
+"skill": "Equilibrium concentrations from K and initial amounts"
+},
+"Q089": {
+"id": "pyq-jm-2026-01-28-s1-q72",
+"year": "2026",
+"skill": "Weak acids and bases: Ka, Kb, degree of ionisation and pH"
+},
+"Q090": {
+"id": "pyq-jm-2026-01-28-s2-q61",
+"year": "2026",
+"skill": "Equilibrium concentrations from K and initial amounts"
+},
+"Q091": {
+"id": "pyq-jm-2026-04-04-s1-q55",
+"year": "2026",
+"skill": "Combining and reversing reactions: how K changes"
+},
+"Q092": {
+"id": "pyq-jm-2026-04-05-s1-q56",
+"year": "2026",
+"skill": "Mixing strong acids and strong bases: pH after neutralisation"
+},
+"Q093": {
+"id": "pyq-jm-2026-04-05-s1-q74",
+"year": "2026",
+"skill": "Effect of temperature on K: Van't Hoff equation"
+},
+"Q094": {
+"id": "pyq-jm-2026-04-05-s2-q56",
+"year": "2026",
+"skill": "Degree of dissociation, total pressure and Kp"
+},
+"Q095": {
+"id": "pyq-jm-2026-04-06-s1-q57",
+"year": "2026",
+"skill": "Equilibrium concentrations from K and initial amounts"
+},
+"Q096": {
+"id": "pyq-jm-2026-04-06-s2-che-74",
+"year": "2026",
+"skill": "Gibbs energy and the equilibrium constant"
+},
+"Q097": {
+"id": "pyq-jm-2026-04-08-s2-che-55",
+"year": "2026",
+"skill": "Combining and reversing reactions: how K changes"
+},
+"Q098": {
+"id": "pyq-jm-2026-04-08-s2-che-75",
+"year": "2026",
+"skill": "Heterogeneous equilibria: pure solids and liquids in K"
+}
+}

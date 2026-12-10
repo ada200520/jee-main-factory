@@ -1,0 +1,436 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:aftertest:questions.v1",
+  "title": "aftertest.questions.v1, Claude JSON (8.5)",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "aftertest.questions.v1"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "class": {
+      "type": "string",
+      "pattern": "^[0-9]{1,2}$"
+    },
+    "subject": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 60
+    },
+    "chapter": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "exam_target": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]{1,40}$"
+    },
+    "marks": {
+      "type": "object",
+      "properties": {
+        "correct": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "wrong": {
+          "type": "integer",
+          "minimum": -100,
+          "maximum": 0
+        },
+        "blank": {
+          "type": "integer",
+          "minimum": -100,
+          "maximum": 0
+        }
+      },
+      "required": [
+        "correct",
+        "wrong",
+        "blank"
+      ],
+      "additionalProperties": false
+    },
+    "duration_minutes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 600
+    },
+    "author": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "claude",
+            "teacher"
+          ]
+        },
+        "model": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "date": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        }
+      },
+      "required": [
+        "kind",
+        "model",
+        "date"
+      ],
+      "additionalProperties": false
+    },
+    "rights": {
+      "enum": [
+        "owned",
+        "licensed",
+        "public_domain",
+        "unknown"
+      ]
+    },
+    "questions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]{1,40}$"
+          },
+          "type": {
+            "enum": [
+              "mcq",
+              "integer"
+            ]
+          },
+          "skill_id": {
+            "type": "string",
+            "pattern": "^SK-[A-Za-z0-9-]{1,80}$"
+          },
+          "type_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40
+          },
+          "type_name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "also_skill_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^SK-[A-Za-z0-9-]{1,80}$"
+            },
+            "minItems": 1,
+            "maxItems": 2,
+            "uniqueItems": true
+          },
+          "option_ideas": {
+            "type": "object",
+            "propertyNames": {
+              "pattern": "^[A-D]$"
+            },
+            "additionalProperties": {
+              "type": "string",
+              "pattern": "^SK-[A-Za-z0-9-]{1,80}$"
+            },
+            "maxProperties": 3,
+            "minProperties": 1
+          },
+          "slip_answers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "integer",
+                  "minimum": -999999999,
+                  "maximum": 999999999
+                },
+                "skill_id": {
+                  "type": "string",
+                  "pattern": "^SK-[A-Za-z0-9-]{1,80}$"
+                }
+              },
+              "required": [
+                "value",
+                "skill_id"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "maxItems": 5
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "level_reason": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 1000
+          },
+          "question_text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4000
+          },
+          "options": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "prefixItems": [
+              {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "const": "A"
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  }
+                },
+                "required": [
+                  "label",
+                  "text"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "const": "B"
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  }
+                },
+                "required": [
+                  "label",
+                  "text"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "const": "C"
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  }
+                },
+                "required": [
+                  "label",
+                  "text"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "const": "D"
+                  },
+                  "text": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  }
+                },
+                "required": [
+                  "label",
+                  "text"
+                ],
+                "additionalProperties": false
+              }
+            ],
+            "items": false
+          },
+          "answer": {
+            "enum": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E"
+            ]
+          },
+          "answer_int": {
+            "type": "integer",
+            "minimum": -999999999,
+            "maximum": 999999999
+          },
+          "worked_solution": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4000
+            },
+            "minItems": 0,
+            "maxItems": 30
+          },
+          "source_note": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 300
+          },
+          "originality_note": {
+            "type": "string",
+            "minLength": 0,
+            "maxLength": 1000
+          },
+          "figure": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "mime": {
+                    "enum": [
+                      "image/png",
+                      "image/jpeg"
+                    ]
+                  },
+                  "data": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9+/]+={0,2}$",
+                    "maxLength": 2800000
+                  }
+                },
+                "required": [
+                  "mime",
+                  "data"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "type",
+          "level",
+          "level_reason",
+          "question_text",
+          "worked_solution",
+          "source_note",
+          "figure"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "mcq"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "options",
+                "answer"
+              ],
+              "allOf": [
+                {
+                  "not": {
+                    "required": [
+                      "answer_int"
+                    ]
+                  }
+                },
+                {
+                  "not": {
+                    "required": [
+                      "slip_answers"
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "integer"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "answer_int"
+              ],
+              "allOf": [
+                {
+                  "not": {
+                    "required": [
+                      "options"
+                    ]
+                  }
+                },
+                {
+                  "not": {
+                    "required": [
+                      "answer"
+                    ]
+                  }
+                },
+                {
+                  "not": {
+                    "required": [
+                      "option_ideas"
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 90
+    }
+  },
+  "required": [
+    "schema",
+    "title",
+    "class",
+    "subject",
+    "chapter",
+    "exam_target",
+    "author",
+    "rights",
+    "questions"
+  ],
+  "additionalProperties": false
+}

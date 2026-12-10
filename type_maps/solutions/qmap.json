@@ -1,0 +1,787 @@
+{
+"Q001": {
+"id": "jee-hostserver001-A5qdxMcm7s6dPyHC",
+"year": "2002",
+"skill": "Elevation of boiling point: boiling point of a solution"
+},
+"Q002": {
+"id": "jee-hostserver001-tdNQsECygguVLg9X",
+"year": "2002",
+"skill": "Non-ideal solutions: positive and negative deviation from Raoult's law"
+},
+"Q003": {
+"id": "jee-hostserver001-PoXBfP93pWIo259f",
+"year": "2003",
+"skill": "Ideal solutions: conditions and properties"
+},
+"Q004": {
+"id": "jee-hostserver001-s5aaCHQtyDoQrezp",
+"year": "2003",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q005": {
+"id": "jee-hostserver001-ypqtNICb6KEJG2M3",
+"year": "2003",
+"skill": "Vapour pressure of liquids and Raoult's law as a proportionality"
+},
+"Q006": {
+"id": "jee-hostserver001-9yNGNtOML1UDdjFp",
+"year": "2004",
+"skill": "Vapour pressure of liquids and Raoult's law as a proportionality"
+},
+"Q007": {
+"id": "jee-hostserver001-IW172Yn1md1CA1iy",
+"year": "2004",
+"skill": "Ranking solutions by colligative property using the number of particles"
+},
+"Q008": {
+"id": "jee-hostserver001-LWh53htJcfZZITWZ",
+"year": "2004",
+"skill": "Non-ideal solutions: positive and negative deviation from Raoult's law"
+},
+"Q009": {
+"id": "jee-hostserver001-vfaGK6GR608F07PE",
+"year": "2004",
+"skill": "Colligative properties: meaning, dependence on number of particles and applications"
+},
+"Q010": {
+"id": "jee-hostserver001-RI2Bv42Km2tBeFSQ",
+"year": "2005",
+"skill": "van't Hoff factor from degree of dissociation or association"
+},
+"Q011": {
+"id": "pyq-aieee-2005-05-08-chem-p375c1n022",
+"year": "2005",
+"skill": "Raoult's law for two volatile liquids: partial and total vapour pressure"
+},
+"Q012": {
+"id": "jee-hostserver001-ATPma1d202y7MdTp",
+"year": "2006",
+"skill": "Relative lowering of vapour pressure by a non-volatile solute"
+},
+"Q013": {
+"id": "jee-hostserver001-gT9UW738T4wk2zvr",
+"year": "2006",
+"skill": "Types of solutions and solubility"
+},
+"Q014": {
+"id": "jee-hostserver001-YQsS4xk8jVSK2VUq",
+"year": "2007",
+"skill": "Isotonic, hypotonic and hypertonic solutions"
+},
+"Q015": {
+"id": "pyq-aieee-2007-04-29-chem-p375c0n017",
+"year": "2007",
+"skill": "Finding pure-liquid vapour pressure or composition of an ideal liquid mixture from total pressure"
+},
+"Q016": {
+"id": "jee-hostserver001-5uJrBAVb3j7ItlHp",
+"year": "2008",
+"skill": "Relative lowering of vapour pressure by a non-volatile solute"
+},
+"Q017": {
+"id": "jee-hostserver001-ssn7tyGt7YEUBPqG",
+"year": "2008",
+"skill": "Finding pure-liquid vapour pressure or composition of an ideal liquid mixture from total pressure"
+},
+"Q018": {
+"id": "jee-hostserver001-ILX6KRkuWYKgMWov",
+"year": "2009",
+"skill": "Non-ideal solutions: positive and negative deviation from Raoult's law"
+},
+"Q019": {
+"id": "jee-hostserver001-MyqgZzr0SGZfhccA",
+"year": "2009",
+"skill": "Finding pure-liquid vapour pressure or composition of an ideal liquid mixture from total pressure"
+},
+"Q020": {
+"id": "jee-hostserver001-FNZbeT7PKHNHVm0r",
+"year": "2010",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q021": {
+"id": "jee-hostserver001-ixCL3HUWCKtYjHb6",
+"year": "2010",
+"skill": "Raoult's law for two volatile liquids: partial and total vapour pressure"
+},
+"Q022": {
+"id": "jee-hostserver001-UxOAOLB0n6FCdGiW",
+"year": "2011",
+"skill": "Degree of dissociation or association from a measured colligative property"
+},
+"Q023": {
+"id": "jee-hostserver001-9sphxFqRICC6zAqE",
+"year": "2012",
+"skill": "Depression of freezing point: freezing point of a solution"
+},
+"Q024": {
+"id": "pyq-aieee-2012-04-29-chem-p376c1n014",
+"year": "2012",
+"skill": "Molar mass or mass of solute from lowering of vapour pressure"
+},
+"Q025": {
+"id": "jee-hostserver001-kaDUZp1Vne9f6oX2",
+"year": "2014",
+"skill": "Ranking solutions by colligative property using the number of particles"
+},
+"Q026": {
+"id": "jee-hostserver001-H9JnV1FMWZHsTQX4Irz4X",
+"year": "2017",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q027": {
+"id": "jee-hostserver001-fCjLdX3ZvP16d4k3",
+"year": "2018",
+"skill": "Ranking solutions by colligative property using the number of particles"
+},
+"Q028": {
+"id": "jee-hostserver001-kN5RXVNCwkUaqSfOsf1BU",
+"year": "2018",
+"skill": "Relative lowering of vapour pressure by a non-volatile solute"
+},
+"Q029": {
+"id": "jee-hostserver001-HCjxAsmCGrVE9z34BSAOB",
+"year": "2019",
+"skill": "van't Hoff factor from degree of dissociation or association"
+},
+"Q030": {
+"id": "jee-hostserver001-b0PA5RHbPrV9ubW6zma8B",
+"year": "2019",
+"skill": "van't Hoff factor from degree of dissociation or association"
+},
+"Q031": {
+"id": "jee-hostserver001-tZRwmMZwPTq9I1Doun3rsa0w2w9jx8yalrl",
+"year": "2019",
+"skill": "Osmotic pressure: \u03c0 = CRT and its dependence on concentration and temperature"
+},
+"Q032": {
+"id": "jee-hostserver001-vYAPREOHuQqFPnH4gftdv",
+"year": "2019",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q033": {
+"id": "pyq-jm-2019-01-09-s2-che-03",
+"year": "2019",
+"skill": "Depression of freezing point: freezing point of a solution"
+},
+"Q034": {
+"id": "pyq-jm-2019-01-10-s2-che-10",
+"year": "2019",
+"skill": "Elevation of boiling point: boiling point of a solution"
+},
+"Q035": {
+"id": "jee-hostserver001-LFGTUcTtTbDoLQ6U0cjgy2xukfch6jyt",
+"year": "2020",
+"skill": "Osmotic pressure: \u03c0 = CRT and its dependence on concentration and temperature"
+},
+"Q036": {
+"id": "jee-hostserver001-Nzt3ZgqFSlbHmzGHYpjgy2xukf3nq87t",
+"year": "2020",
+"skill": "Isotonic, hypotonic and hypertonic solutions"
+},
+"Q037": {
+"id": "jee-hostserver001-ScWeujDIfg1TcG9q6G7k9k2k5epvacb",
+"year": "2020",
+"skill": "Colligative properties: meaning, dependence on number of particles and applications"
+},
+"Q038": {
+"id": "jee-hostserver001-ZzQIFmCNxSL59jA5cSjgy2xukfuqu70t",
+"year": "2020",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q039": {
+"id": "jee-hostserver001-a74MKCDwo8d8xFT0j0jgy2xukeyapmgh",
+"year": "2020",
+"skill": "Osmosis and semipermeable membranes"
+},
+"Q040": {
+"id": "jee-hostserver001-aOVkl6GdbBZ74td1d57k9k2k5idupa6",
+"year": "2020",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q041": {
+"id": "jee-hostserver001-bYYg4U9huWqOqJPBD9jgy2xukf9l0nsx",
+"year": "2020",
+"skill": "Finding pure-liquid vapour pressure or composition of an ideal liquid mixture from total pressure"
+},
+"Q042": {
+"id": "jee-hostserver001-tTBo7z5xTZntIy4s7Hjgy2xukg3f2u1b",
+"year": "2020",
+"skill": "Relative lowering of vapour pressure by a non-volatile solute"
+},
+"Q043": {
+"id": "pyq-jm-2020-09-06-s1-q40",
+"year": "2020",
+"skill": "Molality and conversion between molarity, molality and mole fraction"
+},
+"Q044": {
+"id": "jee-hostserver001-0OLQ5S531KFDgV60XJ1kmiv4jg3",
+"year": "2021",
+"skill": "Raoult's law for two volatile liquids: partial and total vapour pressure"
+},
+"Q045": {
+"id": "jee-hostserver001-1krq739en",
+"year": "2021",
+"skill": "Vapour phase composition: Dalton's law and mole fraction in vapour"
+},
+"Q046": {
+"id": "jee-hostserver001-1krrl0i24",
+"year": "2021",
+"skill": "Vapour phase composition: Dalton's law and mole fraction in vapour"
+},
+"Q047": {
+"id": "jee-hostserver001-1krt64s80",
+"year": "2021",
+"skill": "Ranking solutions by colligative property using the number of particles"
+},
+"Q048": {
+"id": "jee-hostserver001-1krutq9fh",
+"year": "2021",
+"skill": "Henry's law: solubility and partial pressure of a gas"
+},
+"Q049": {
+"id": "jee-hostserver001-1krxcofq2",
+"year": "2021",
+"skill": "Molar mass of solute and Kb from elevation of boiling point"
+},
+"Q050": {
+"id": "jee-hostserver001-1ks1k0poa",
+"year": "2021",
+"skill": "van't Hoff factor from degree of dissociation or association"
+},
+"Q051": {
+"id": "jee-hostserver001-1ktb5v79w",
+"year": "2021",
+"skill": "Ranking solutions by colligative property using the number of particles"
+},
+"Q052": {
+"id": "jee-hostserver001-1ktiereev",
+"year": "2021",
+"skill": "Ranking solutions by colligative property using the number of particles"
+},
+"Q053": {
+"id": "jee-hostserver001-2Dzc2RBDiHjtenGjEs1kmkjpoc2",
+"year": "2021",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q054": {
+"id": "jee-hostserver001-5zCB4afeCDViAlb4Mo1klusqnm8",
+"year": "2021",
+"skill": "Degree of dissociation or association from a measured colligative property"
+},
+"Q055": {
+"id": "jee-hostserver001-Fqblq6EKZ84fcDPY5j1klscyggb",
+"year": "2021",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q056": {
+"id": "jee-hostserver001-ZyvJd9HFVKtAnNEjJB1kltc6qgt",
+"year": "2021",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q057": {
+"id": "jee-hostserver001-cseUSE7QYEyLMbilXb1klrvhq0b",
+"year": "2021",
+"skill": "Depression of freezing point: freezing point of a solution"
+},
+"Q058": {
+"id": "pyq-jm-2021-02-24-s1-q55",
+"year": "2021",
+"skill": "Degree of dissociation or association from a measured colligative property"
+},
+"Q059": {
+"id": "pyq-jm-2021-03-16-s1-q51",
+"year": "2021",
+"skill": "Molality and conversion between molarity, molality and mole fraction"
+},
+"Q060": {
+"id": "pyq-jm-2021-03-16-s1-q55",
+"year": "2021",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q061": {
+"id": "pyq-jm-2021-03-18-s2-q54",
+"year": "2021",
+"skill": "Degree of dissociation or association from a measured colligative property"
+},
+"Q062": {
+"id": "pyq-jm-2021-07-22-s2-q41",
+"year": "2021",
+"skill": "Henry's law constant, effect of temperature and everyday applications"
+},
+"Q063": {
+"id": "pyq-jm-2021-07-27-s1-che-08",
+"year": "2021",
+"skill": "Molar mass of a solute from osmotic pressure"
+},
+"Q064": {
+"id": "pyq-jm-2021-08-26-s2-q54",
+"year": "2021",
+"skill": "Depression of freezing point: freezing point of a solution"
+},
+"Q065": {
+"id": "pyq-jm-2021-08-27-s1-q53",
+"year": "2021",
+"skill": "Depression of freezing point: freezing point of a solution"
+},
+"Q066": {
+"id": "pyq-jm-2021-08-27-s2-q56",
+"year": "2021",
+"skill": "Depression of freezing point: freezing point of a solution"
+},
+"Q067": {
+"id": "pyq-jm-2021-08-31-s2-q55",
+"year": "2021",
+"skill": "van't Hoff factor from degree of dissociation or association"
+},
+"Q068": {
+"id": "jee-hostserver001-1l54z5wi5",
+"year": "2022",
+"skill": "Molar mass of solute and Kb from elevation of boiling point"
+},
+"Q069": {
+"id": "jee-hostserver001-1l56bhnou",
+"year": "2022",
+"skill": "Vapour phase composition: Dalton's law and mole fraction in vapour"
+},
+"Q070": {
+"id": "jee-hostserver001-1l56yup5h",
+"year": "2022",
+"skill": "Molar mass of solute and Kb from elevation of boiling point"
+},
+"Q071": {
+"id": "jee-hostserver001-1l57r5qly",
+"year": "2022",
+"skill": "Molality and conversion between molarity, molality and mole fraction"
+},
+"Q072": {
+"id": "jee-hostserver001-1l57sxmat",
+"year": "2022",
+"skill": "Elevation of boiling point: boiling point of a solution"
+},
+"Q073": {
+"id": "jee-hostserver001-1l58efxbx",
+"year": "2022",
+"skill": "Degree of dissociation or association from a measured colligative property"
+},
+"Q074": {
+"id": "jee-hostserver001-1l58k7ony",
+"year": "2022",
+"skill": "Osmotic pressure: \u03c0 = CRT and its dependence on concentration and temperature"
+},
+"Q075": {
+"id": "jee-hostserver001-1l5c74iui",
+"year": "2022",
+"skill": "Isotonic, hypotonic and hypertonic solutions"
+},
+"Q076": {
+"id": "jee-hostserver001-1l6e0nxvl",
+"year": "2022",
+"skill": "van't Hoff factor and abnormal molar mass: meaning"
+},
+"Q077": {
+"id": "jee-hostserver001-1l6i6acld",
+"year": "2022",
+"skill": "Elevation of boiling point: boiling point of a solution"
+},
+"Q078": {
+"id": "jee-hostserver001-1l6kujy4i",
+"year": "2022",
+"skill": "Relative lowering of vapour pressure by a non-volatile solute"
+},
+"Q079": {
+"id": "jee-hostserver001-1l6me4949",
+"year": "2022",
+"skill": "Depression of freezing point: freezing point of a solution"
+},
+"Q080": {
+"id": "jee-hostserver001-1l6nxmtwu",
+"year": "2022",
+"skill": "Vapour phase composition: Dalton's law and mole fraction in vapour"
+},
+"Q081": {
+"id": "jee-hostserver001-1l6p8shcy",
+"year": "2022",
+"skill": "Henry's law: solubility and partial pressure of a gas"
+},
+"Q082": {
+"id": "pyq-jm-2022-06-29-s1-che-23",
+"year": "2022",
+"skill": "Degree of dissociation or association from a measured colligative property"
+},
+"Q083": {
+"id": "pyq-jm-2022-07-25-s2-che-02",
+"year": "2022",
+"skill": "Molar mass of solute and Kf from depression of freezing point"
+},
+"Q084": {
+"id": "pyq-jm-2022-07-27-s1-che-05",
+"year": "2022",
+"skill": "Elevation of boiling point: boiling point of a solution"
+},
+"Q085": {
+"id": "jee-hostserver001-1ldokmfw7",
+"year": "2023",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q086": {
+"id": "jee-hostserver001-1ldpq3zg8",
+"year": "2023",
+"skill": "Molar mass of a solute from osmotic pressure"
+},
+"Q087": {
+"id": "jee-hostserver001-1ldr5c521",
+"year": "2023",
+"skill": "Molar mass of solute and Kb from elevation of boiling point"
+},
+"Q088": {
+"id": "jee-hostserver001-1ldsd375e",
+"year": "2023",
+"skill": "van't Hoff factor and abnormal molar mass: meaning"
+},
+"Q089": {
+"id": "jee-hostserver001-1ldste4zz",
+"year": "2023",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q090": {
+"id": "jee-hostserver001-1ldwvqdbz",
+"year": "2023",
+"skill": "Finding pure-liquid vapour pressure or composition of an ideal liquid mixture from total pressure"
+},
+"Q091": {
+"id": "jee-hostserver001-1ldyg764k",
+"year": "2023",
+"skill": "Depression of freezing point: freezing point of a solution"
+},
+"Q092": {
+"id": "jee-hostserver001-1lgp3o9bs",
+"year": "2023",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q093": {
+"id": "jee-hostserver001-1lgq57n5s",
+"year": "2023",
+"skill": "Isotonic, hypotonic and hypertonic solutions"
+},
+"Q094": {
+"id": "jee-hostserver001-1lgrl9cee",
+"year": "2023",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q095": {
+"id": "jee-hostserver001-1lgsygi7r",
+"year": "2023",
+"skill": "Molar mass or mass of solute from lowering of vapour pressure"
+},
+"Q096": {
+"id": "jee-hostserver001-1lgv0t1j1",
+"year": "2023",
+"skill": "Degree of dissociation or association from a measured colligative property"
+},
+"Q097": {
+"id": "jee-hostserver001-1lgvv57yh",
+"year": "2023",
+"skill": "Molar mass of a solute from osmotic pressure"
+},
+"Q098": {
+"id": "jee-hostserver001-1lgystn2c",
+"year": "2023",
+"skill": "Molar mass of solute and Kb from elevation of boiling point"
+},
+"Q099": {
+"id": "jee-hostserver001-1lh29pkyt",
+"year": "2023",
+"skill": "Molar mass or mass of solute from lowering of vapour pressure"
+},
+"Q100": {
+"id": "jee-hostserver001-ldo9dqg6",
+"year": "2023",
+"skill": "Colligative properties: meaning, dependence on number of particles and applications"
+},
+"Q101": {
+"id": "jee-hostserver001-ldqy4uri",
+"year": "2023",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q102": {
+"id": "pyq-jm-2023-04-08-s1-q85",
+"year": "2023",
+"skill": "Elevation of boiling point: boiling point of a solution"
+},
+"Q103": {
+"id": "pyq-jm-2023-04-10-s1-q84",
+"year": "2023",
+"skill": "van't Hoff factor from degree of dissociation or association"
+},
+"Q104": {
+"id": "jee-hostserver001-1lsgxwd5m",
+"year": "2024",
+"skill": "Depression of freezing point: freezing point of a solution"
+},
+"Q105": {
+"id": "jee-hostserver001-jaoe38c1lsc54900",
+"year": "2024",
+"skill": "Non-ideal solutions: positive and negative deviation from Raoult's law"
+},
+"Q106": {
+"id": "jee-hostserver001-jaoe38c1lsfk8a0m",
+"year": "2024",
+"skill": "Osmotic pressure: \u03c0 = CRT and its dependence on concentration and temperature"
+},
+"Q107": {
+"id": "jee-hostserver001-lsap58pv",
+"year": "2024",
+"skill": "Depression of freezing point: freezing point of a solution"
+},
+"Q108": {
+"id": "jee-hostserver001-lsbmfv5f",
+"year": "2024",
+"skill": "van't Hoff factor and abnormal molar mass: meaning"
+},
+"Q109": {
+"id": "jee-hostserver001-luy1mwup",
+"year": "2024",
+"skill": "Vapour phase composition: Dalton's law and mole fraction in vapour"
+},
+"Q110": {
+"id": "pyq-jm-2024-01-30-s2-che-12",
+"year": "2024",
+"skill": "Mole fraction of solute and solvent"
+},
+"Q111": {
+"id": "pyq-jm-2024-01-31-s1-che-03",
+"year": "2024",
+"skill": "Non-ideal solutions: positive and negative deviation from Raoult's law"
+},
+"Q112": {
+"id": "pyq-jm-2024-04-05-s1-che-27",
+"year": "2024",
+"skill": "Osmotic pressure: \u03c0 = CRT and its dependence on concentration and temperature"
+},
+"Q113": {
+"id": "pyq-jm-2024-04-05-s2-che-29",
+"year": "2024",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q114": {
+"id": "pyq-jm-2024-04-06-s2-che-23",
+"year": "2024",
+"skill": "Depression of freezing point: freezing point of a solution"
+},
+"Q115": {
+"id": "pyq-jm-2024-04-08-s1-che-30",
+"year": "2024",
+"skill": "Degree of dissociation or association from a measured colligative property"
+},
+"Q116": {
+"id": "pyq-jm-2024-04-09-s1-che-20",
+"year": "2024",
+"skill": "Osmosis and semipermeable membranes"
+},
+"Q117": {
+"id": "jee-hostserver001-m6qokewl",
+"year": "2025",
+"skill": "Degree of dissociation or association from a measured colligative property"
+},
+"Q118": {
+"id": "jee-hostserver001-m6qrqq03",
+"year": "2025",
+"skill": "van't Hoff factor from degree of dissociation or association"
+},
+"Q119": {
+"id": "jee-hostserver001-m6w9nzxf",
+"year": "2025",
+"skill": "Molar mass of solute and Kf from depression of freezing point"
+},
+"Q120": {
+"id": "jee-hostserver001-m9dp0ygf",
+"year": "2025",
+"skill": "Degree of dissociation or association from a measured colligative property"
+},
+"Q121": {
+"id": "jee-hostserver001-m9dqwxjs",
+"year": "2025",
+"skill": "Azeotropes: minimum and maximum boiling mixtures"
+},
+"Q122": {
+"id": "jee-hostserver001-m9e5j5np",
+"year": "2025",
+"skill": "Molar mass of solute and Kb from elevation of boiling point"
+},
+"Q123": {
+"id": "jee-hostserver001-m9fnuryd",
+"year": "2025",
+"skill": "Elevation of boiling point: boiling point of a solution"
+},
+"Q124": {
+"id": "jee2025-jee_main_2025_2201_s1_q68",
+"year": "2025",
+"skill": "Ranking solutions by colligative property using the number of particles"
+},
+"Q125": {
+"id": "jee2025-jee_main_2025_2201_s2_q55",
+"year": "2025",
+"skill": "Molality and conversion between molarity, molality and mole fraction"
+},
+"Q126": {
+"id": "jee2025-jee_main_2025_2401_s2_q72",
+"year": "2025",
+"skill": "Degree of dissociation or association from a measured colligative property"
+},
+"Q127": {
+"id": "jee2025-jee_main_2025_2801_s1_q65",
+"year": "2025",
+"skill": "Molar mass of solute and Kf from depression of freezing point"
+},
+"Q128": {
+"id": "jee2025-jee_main_2025_2901_s1_q51",
+"year": "2025",
+"skill": "Degree of dissociation or association from a measured colligative property"
+},
+"Q129": {
+"id": "jee2025-jee_main_2025_2901_s1_q71",
+"year": "2025",
+"skill": "van't Hoff factor from degree of dissociation or association"
+},
+"Q130": {
+"id": "jee2025-jee_main_2025_2901_s2_q62",
+"year": "2025",
+"skill": "Colligative properties: meaning, dependence on number of particles and applications"
+},
+"Q131": {
+"id": "pyq-jm-2025-04-02-s1-che-11",
+"year": "2025",
+"skill": "Finding pure-liquid vapour pressure or composition of an ideal liquid mixture from total pressure"
+},
+"Q132": {
+"id": "pyq-jm-2025-04-04-s1-che-13",
+"year": "2025",
+"skill": "Osmosis and semipermeable membranes"
+},
+"Q133": {
+"id": "pyq-jm-2025-04-04-s2-che-19",
+"year": "2025",
+"skill": "Molar mass of solute and Kf from depression of freezing point"
+},
+"Q134": {
+"id": "pyq-jm-2025-04-07-s1-che-24",
+"year": "2025",
+"skill": "van't Hoff factor from degree of dissociation or association"
+},
+"Q135": {
+"id": "pyq-jm-2026-01-21-s1-q59",
+"year": "2026",
+"skill": "Molar mass of solute and Kb from elevation of boiling point"
+},
+"Q136": {
+"id": "pyq-jm-2026-01-21-s2-q72",
+"year": "2026",
+"skill": "Isotonic, hypotonic and hypertonic solutions"
+},
+"Q137": {
+"id": "pyq-jm-2026-01-21-s2-q74",
+"year": "2026",
+"skill": "Relative lowering of vapour pressure by a non-volatile solute"
+},
+"Q138": {
+"id": "pyq-jm-2026-01-22-s1-q58",
+"year": "2026",
+"skill": "Henry's law constant, effect of temperature and everyday applications"
+},
+"Q139": {
+"id": "pyq-jm-2026-01-22-s1-q62",
+"year": "2026",
+"skill": "Henry's law: solubility and partial pressure of a gas"
+},
+"Q140": {
+"id": "pyq-jm-2026-01-22-s2-q55",
+"year": "2026",
+"skill": "Mole fraction of solute and solvent"
+},
+"Q141": {
+"id": "pyq-jm-2026-01-23-s2-q74",
+"year": "2026",
+"skill": "Finding pure-liquid vapour pressure or composition of an ideal liquid mixture from total pressure"
+},
+"Q142": {
+"id": "pyq-jm-2026-01-24-s1-q60",
+"year": "2026",
+"skill": "Colligative properties of electrolyte solutions using i"
+},
+"Q143": {
+"id": "pyq-jm-2026-01-24-s1-q68",
+"year": "2026",
+"skill": "Osmotic pressure: \u03c0 = CRT and its dependence on concentration and temperature"
+},
+"Q144": {
+"id": "pyq-jm-2026-01-24-s2-q55",
+"year": "2026",
+"skill": "Vapour phase composition: Dalton's law and mole fraction in vapour"
+},
+"Q145": {
+"id": "pyq-jm-2026-01-24-s2-q59",
+"year": "2026",
+"skill": "Henry's law: solubility and partial pressure of a gas"
+},
+"Q146": {
+"id": "pyq-jm-2026-01-28-s1-q61",
+"year": "2026",
+"skill": "Finding pure-liquid vapour pressure or composition of an ideal liquid mixture from total pressure"
+},
+"Q147": {
+"id": "pyq-jm-2026-01-28-s2-q70",
+"year": "2026",
+"skill": "Ranking solutions by colligative property using the number of particles"
+},
+"Q148": {
+"id": "pyq-jm-2026-04-02-s1-q55",
+"year": "2026",
+"skill": "Degree of dissociation or association from a measured colligative property"
+},
+"Q149": {
+"id": "pyq-jm-2026-04-02-s2-q55",
+"year": "2026",
+"skill": "Osmotic pressure: \u03c0 = CRT and its dependence on concentration and temperature"
+},
+"Q150": {
+"id": "pyq-jm-2026-04-04-s1-q75",
+"year": "2026",
+"skill": "Relative lowering of vapour pressure by a non-volatile solute"
+},
+"Q151": {
+"id": "pyq-jm-2026-04-04-s2-q54",
+"year": "2026",
+"skill": "Isotonic, hypotonic and hypertonic solutions"
+},
+"Q152": {
+"id": "pyq-jm-2026-04-05-s1-q54",
+"year": "2026",
+"skill": "Mole fraction of solute and solvent"
+},
+"Q153": {
+"id": "pyq-jm-2026-04-05-s2-q73",
+"year": "2026",
+"skill": "Molar mass of a solute from osmotic pressure"
+},
+"Q154": {
+"id": "pyq-jm-2026-04-06-s1-q56",
+"year": "2026",
+"skill": "Relative lowering of vapour pressure by a non-volatile solute"
+},
+"Q155": {
+"id": "pyq-jm-2026-04-06-s2-che-55",
+"year": "2026",
+"skill": "Osmotic pressure: \u03c0 = CRT and its dependence on concentration and temperature"
+},
+"Q156": {
+"id": "pyq-jm-2026-04-08-s2-che-52",
+"year": "2026",
+"skill": "Non-ideal solutions: positive and negative deviation from Raoult's law"
+},
+"Q157": {
+"id": "pyq-jm-2026-04-08-s2-che-54",
+"year": "2026",
+"skill": "Colligative properties: meaning, dependence on number of particles and applications"
+}
+}

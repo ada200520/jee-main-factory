@@ -1,0 +1,45 @@
+# Kinetic Theory: toughness and pictures
+
+Real JEE Main 2019-26: 132 questions, easy/medium/hard 64/28/8 %, pictures 3%. Anchors (32 types): 62/28/9 %. In scope 35 types, 11 asked twice -> 46 questions if every type is asked; pictures: yes 1 types, depends 1.
+
+Bhokal levels: easy = 1-2, medium = 3, hard = 4-5 (= our L1-2 / L3 / L4). Write each question EXACTLY AS HARD AS its anchor.
+
+| type | topic > subtopic | map level | real E/M/H | picture | x | anchor (level, year, picture) |
+|---|---|---|---|---|---|---|
+| KT01 Ideal gas equation: moles, molecules, density or volume from | Ideal gas equation and gas laws > Ideal gas equation PV = nRT = NkT: moles, molecule | 1-2 | 2/0/0 | no 0% | 1 | jee-hostserver001-jaoe38c1lsfls6eq (easy, 2024, no fig) |
+| KT02 Fixed-mass gas law between two states (P1V1/T1 = P2V2/T2) | Ideal gas equation and gas laws > Boyle's, Charles's and Gay-Lussac's laws and P-V-T | 1-2 | 3/1/0 | no 0% | 1 | pyq-jm-2026-01-22-s2-q50 (easy, 2026, no fig) |
+| KT35 Volume change along a given process: expansion coefficient a | Ideal gas equation and gas laws > Boyle's, Charles's and Gay-Lussac's laws and P-V-T | 2-3 | 0/2/0 | no 0% | 1 | pyq-jm-2026-04-05-s2-q34 (medium, 2026, no fig) |
+| KT03 Read the gas law from a P-V, V-T or P-T graph of a fixed mas | Ideal gas equation and gas laws > Boyle's, Charles's and Gay-Lussac's laws and P-V-T | 1-2 | 2/0/0 | yes 100% | 1 | pyq-jm-2022-06-27-s2-phy-07 (easy, 2022, fig) |
+| KT04 Open vessel or balloon: amount of gas changes with T and P | Ideal gas equation and gas laws > Variable amount of gas: gas added, leaked, pumped  | 2-4 | 0/0/1 | no 0% | 1 | jee-hostserver001-1ktdyy2yp (hard, 2021, no fig) |
+| KT33 Connected vessels or mixed samples: total moles conserved | Ideal gas equation and gas laws > Variable amount of gas: gas added, leaked, pumped  | 2-3 | 0/3/0 | no 0% | 1 | pyq-jm-2026-04-04-s1-q35 (medium, 2026, no fig) |
+| KT34 Dissociating diatomic gas: moles rise, f and M change | Specific heats of gases and gas mixtures > Mixture of gases or dissociating gas: equivalent d | 3-4 | 0/1/0 | no 0% | 1 | jee-hostserver001-SJnWiaUzWOmZnSwtBKjgy2xukfrv5ssd (medium, 2020, no fig) |
+| KT05 Trapped gas in equilibrium: pressure balance on a piston or  | Ideal gas equation and gas laws > Gas trapped by a piston, spring or liquid column:  | 2-3 | 0/1/0 | no 0% | 1 | jee-hostserver001-JlIUmv2W7LyEKKFnAIyr5 (medium, 2019, no fig) |
+| KT06 Mixture of non-reacting gases: Dalton's law and partial pres | Ideal gas equation and gas laws > Mixture of non-reacting gases: Dalton's law, parti | 2-3 | 3/3/0 | no 0% | 2 | jee-hostserver001-jaoe38c1lsf1r1av (easy, 2024, no fig) |
+| KT07 Kinetic pressure: P = (1/3) rho v_rms^2 = (2/3) x translatio | Kinetic theory: pressure, temperature an > Postulates of kinetic theory and the pressure of a | 1-3 | 2/2/0 | no 0% | 1 | jee-hostserver001-u4N2icvMVOxcFhCpQ51klrocwqf (easy, 2021, no fig) |
+| KT08 rms speed varies as square root of T (same gas) | Kinetic theory: pressure, temperature an > Root mean square speed: v_rms = sqrt(3RT/M) and it | 1-3 | 5/1/0 | no 17% | 2 | jee-hostserver001-1ldugujbl (easy, 2023, no fig) |
+| KT09 rms speed varies as 1/sqrt(M): compare gases | Kinetic theory: pressure, temperature an > Root mean square speed: v_rms = sqrt(3RT/M) and it | 1-3 | 12/1/0 | no 0% | 2 | pyq-jm-2026-01-21-s2-q42 (easy, 2026, no fig) |
+| KT10 Absolute v_rms from k and molecular mass (or R and M), and t | Kinetic theory: pressure, temperature an > Root mean square speed: v_rms = sqrt(3RT/M) and it | 1-4 | 2/0/1 | no 0% | 1 | jee-hostserver001-1lgsxcf9c (easy, 2023, no fig) |
+| KT11 Relation among v_rms, v_avg and v_p | Kinetic theory: pressure, temperature an > Average speed, most probable speed and the Maxwell | 2-3 | 2/2/0 | no 0% | 1 | jee-hostserver001-1l5akciog (easy, 2022, no fig) |
+| KT12 Speed of sound in a gas: v = sqrt(gamma R T/M) | Specific heats of gases and gas mixtures > Molar specific heats Cv and Cp, gamma and Mayer's  | 2-4 | 0/1/1 | no 0% | 1 | jee-hostserver001-1l6f51n2q (hard, 2022, no fig) |
+| KT13 Mean translational KE per molecule depends only on T | Kinetic theory: pressure, temperature an > Kinetic interpretation of temperature: average tra | 1-2 | 11/0/0 | no 0% | 2 | pyq-jm-2026-04-04-s2-q33 (easy, 2026, no fig) |
+| KT15 Energy of a given amount of one gas: total (f/2)nRT or trans | Degrees of freedom and equipartition of  > Law of equipartition of energy and internal energy | 1-2 | 5/0/0 | no 0% | 2 | pyq-jm-2025-01-28-s2-phy-17 (easy, 2025, no fig) |
+| KT16 Internal energy of a gas mixture (additivity) | Degrees of freedom and equipartition of  > Law of equipartition of energy and internal energy | 1-2 | 3/0/0 | no 0% | 1 | jee-hostserver001-jaoe38c1lsd66tqi (easy, 2024, no fig) |
+| KT17 Degrees of freedom of a molecule (translational + rotational | Degrees of freedom and equipartition of  > Degrees of freedom of atoms, molecules and solids | 1-2 | 2/0/0 | depends 50% | 1 | jee-hostserver001-YB1fHHIUFrxgNzeheIjgy2xukf24rxlm (easy, 2020, fig) |
+| KT18 Vibrational modes add 2 DOF each (non-rigid gases) | Degrees of freedom and equipartition of  > Degrees of freedom of atoms, molecules and solids | 2-4 | 3/3/1 | no 0% | 2 | jee2025-jee_main_2025_02apr_s1_q47 (medium, 2025, no fig) |
+| KT19 gamma in terms of degrees of freedom: 1 + 2/f | Specific heats of gases and gas mixtures > Molar specific heats Cv and Cp, gamma and Mayer's  | 1-2 | 5/0/0 | no 0% | 2 | pyq-jm-2025-04-07-s1-phy-14 (easy, 2025, no fig) |
+| KT20 Heat at constant volume or constant pressure: Q = n Cv dT or | Specific heats of gases and gas mixtures > Molar specific heats Cv and Cp, gamma and Mayer's  | 1-4 | 4/3/1 | no 0% | 2 | jee-hostserver001-1l6nri3bg (medium, 2022, no fig) |
+| KT22 Bulk kinetic energy converted to heat on sudden stop | Specific heats of gases and gas mixtures > Molar specific heats Cv and Cp, gamma and Mayer's  | 3-4 | 0/1/1 | no 0% | 1 | jee-hostserver001-yPFnNl9HyCTpiXAvGE1klryterv (medium, 2021, no fig) |
+| KT24 Gas mixture: equivalent Cv, Cp and gamma weighted by moles | Specific heats of gases and gas mixtures > Mixture of gases or dissociating gas: equivalent d | 2-3 | 4/4/0 | no 0% | 2 | jee-hostserver001-lsbkmth3 (easy, 2024, no fig) |
+| KT25 Mixing gases at different temperatures: final T by energy co | Specific heats of gases and gas mixtures > Mixing gases at different temperatures: final temp | 2-4 | 2/1/0 | no 0% | 1 | pyq-jm-2026-04-06-s2-phy-35 (easy, 2026, no fig) |
+| KT26 Mean free path: formula and its dependence | Mean free path and real gases > Mean free path and collision frequency of gas mole | 1-3 | 5/2/0 | no 0% | 2 | jee-hostserver001-lv9s23wk (easy, 2024, no fig) |
+| KT27 Collision frequency and mean collision time | Mean free path and real gases > Mean free path and collision frequency of gas mole | 2-4 | 2/2/1 | no 0% | 2 | jee-hostserver001-lv7v4o98 (medium, 2024, no fig) |
+| KT28 Dimensions of van der Waals constants a and b | Mean free path and real gases > Real gases: deviation from ideal behaviour and van | 1-2 | 1/0/0 | no 0% | 1 | jee-hostserver001-jaoe38c1lscpgjpr (easy, 2024, no fig) |
+| KT36 Real-gas deviation: Cp - Cv differs from R away from ideal c | Mean free path and real gases > Real gases: deviation from ideal behaviour and van | 3-4 | 0/0/1 | no 0% | 0 | - (, , no fig) |
+| KT29 Adiabatic process: PV^gamma, TV^(gamma-1) and work | Thermodynamic processes of an ideal gas > Adiabatic process and free expansion: PV^gamma = c | 2-4 | 1/2/0 | no 0% | 1 | jee-hostserver001-1kruk24vq (easy, 2021, no fig) |
+| KT30 Polytropic process: molar heat capacity | Thermodynamic processes of an ideal gas > Polytropic process PV^n = constant and general pro | 4 | 0/0/2 | no 0% | 1 | jee-hostserver001-1l5bco4rh (hard, 2022, no fig) |
+| KT31 General P(V) process: temperature change or maximum temperat | Thermodynamic processes of an ideal gas > Polytropic process PV^n = constant and general pro | 3-4 | 0/1/1 | no 0% | 1 | jee-hostserver001-1jQOswd9eND7CNI0xG3rsa0w2w9jwzi4s2x (medium, 2019, no fig) |
+| KT32 Name the process from its defining feature (match list) | Thermodynamic processes of an ideal gas > Isothermal, isobaric and isochoric processes: work | 1-2 | 2/0/0 | no 0% | 1 | jee2025-jee_main_2025_2301_s1_q31 (easy, 2025, no fig) |
+| KT37 Pressure from molecules hitting a wall: momentum change per  | Kinetic theory: pressure, temperature an > Postulates of kinetic theory and the pressure of a | 2-3 | 0/0/0 | no 0% | 1 | - (, , no fig) |
+| KT38 rms and mean speed of a given set of molecular speeds | Kinetic theory: pressure, temperature an > Average speed, most probable speed and the Maxwell | 1-2 | 0/0/0 | no 0% | 1 | - (, , no fig) |
+| KT39 Work done on compressing an ideal gas: isothermal and isobar | Thermodynamic processes of an ideal gas > Isothermal, isobaric and isochoric processes: work | 2-3 | 0/0/0 | no 0% | 1 | - (, , no fig) |
+| KT40 Entropy when a partition between two gas parts is removed | Heat engines, second law and entropy > Second law of thermodynamics and entropy change of | 2 | 1/0/0 | no 0% | 0 | - (, , no fig) |

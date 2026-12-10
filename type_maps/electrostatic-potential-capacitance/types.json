@@ -1,0 +1,3850 @@
+{
+ "chapter": "Electrostatic Potential and Capacitance",
+ "subject": "Physics",
+ "slug": "electrostatic-potential-capacitance",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Map was too coarse: 14 splits, 7 adds (E = -dV/dx and V = -integral E.dr as two types), RC graph merged. Out of scope here (other map has them): EP13b, EP14a, EP16, EP17. Still overlapping Electric Charges and Fields: EP04=EF24, EP09=EF05, EP15a=EF04, EP15b=EF50, EP45/46=EF48, EP10=EF35; EP41/42=CE53: builder picks one side. Unsure: EP43 RC transients (not in NTA text, asked Jan 2024), EP18b. EP49-51 have no stored question: teacher confirm. Figure checks: Q107, Q162, Q178 (series or side by side; both answers in options), Q171, Q111. Least important (drop first): EP06b, EP11b, EP14b, EP07b, EP35, EP43, EP49, EP50, EP51, EP18b, EP20, EP23, EP30, EP22, EP04, EP01.",
+ "held_out_fit": "23/26 = 88%",
+ "n_types": 67,
+ "n_questions_placed": 186,
+ "warnings": [],
+ "types": [
+  {
+   "id": "EP01",
+   "name": "Work and potential difference: W = qΔV",
+   "deciding_idea": "Work done by the field in moving a charge between two points is q(V_start − V_end); a potential difference is work per unit charge.",
+   "trap": "Sign of the charge (electrons) and of the displacement; work by the field versus by an external agent; eV versus J.",
+   "level": "1",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 0,
+   "years": {
+    "2002": 1,
+    "2009": 1
+   },
+   "last": 2009,
+   "importance": 0.027,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-NxSGjUMbmBOLafyg",
+    "jee-hostserver001-ecJstlq5xeQtS07S"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Work done and potential difference when moving a charge",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Work done and potential difference when moving a charge",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "work = q(Vstart-Vend) for a number of electrons",
+    "find the potential difference from work and charge"
+   ],
+   "anchor": "jee-hostserver001-ecJstlq5xeQtS07S",
+   "anchor_level": "easy",
+   "anchor_year": "2009",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-ecJstlq5xeQtS07S"
+   }
+  },
+  {
+   "id": "EP02",
+   "name": "Energy change of a test charge in the field of fixed charges (path independent)",
+   "deciding_idea": "Electrostatic work depends only on the end points: ΔU = q(V_final − V_initial), each V found by adding kQ/r of the fixed charges (bringing a charge from infinity costs qV).",
+   "trap": "Following the path (semicircle) or counting the energy of the fixed charges among themselves; sign of the negative charge's potential.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.972,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-10-s2-phy-08",
+    "pyq-jm-2020-09-04-s1-q11",
+    "pyq-jm-2025-04-07-s1-phy-07",
+    "pyq-jm-2026-01-21-s1-q26",
+    "pyq-jm-2026-01-28-s1-q45"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Work done and potential difference when moving a charge",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 2,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 40,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Work done and potential difference when moving a charge",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 40,
+    "what": "fixed charges and the two end points of the path"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "work between two points from the potentials of fixed point charges",
+    "charge moved along a semicircle or arc: path ignored",
+    "coordinates given: distances then kq/r"
+   ],
+   "anchor": "pyq-jm-2019-01-10-s2-phy-08",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2019-01-10-s2-phy-08.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-21-s1-q26",
+    "medium": "pyq-jm-2019-01-10-s2-phy-08"
+   }
+  },
+  {
+   "id": "EP03",
+   "name": "Potential of a point charge: V = kq/r, scalar, depends only on distance",
+   "deciding_idea": "Potential of a point charge depends only on the distance from it, so two points at the same distance have zero potential difference.",
+   "trap": "Doing coordinate work or treating potential like a vector instead of spotting equal distances.",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2007": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.654,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-d7qzd6QNbjrg9qc7",
+    "jee-hostserver001-jaoe38c1lsc3ly23"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Electric potential of point charges and systems of charges",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Electric potential of point charges and systems of charges",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "potential at two points at equal distance from a charge (zero difference)",
+    "potential from coordinates of points"
+   ],
+   "anchor": "jee-hostserver001-jaoe38c1lsc3ly23",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsc3ly23"
+   }
+  },
+  {
+   "id": "EP04",
+   "name": "Potential of an electric dipole",
+   "deciding_idea": "V of a dipole = k p cosθ / r² (zero on the equatorial line); several dipoles add as scalars.",
+   "trap": "Using kq/r with the total (zero) charge, or the 1/r³ field law.",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-01-31-s2-phy-27"
+   ],
+   "topic": "Electric Dipole",
+   "subtopic": "Dipole moment, field and potential of an electric dipole",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Electric Dipole",
+   "bhokal_subtopic": "Dipole moment, field and potential of an electric dipole",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "two dipoles +q,-q and +2q,-2q about the centre O, point P at distance r"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "potential at a point from two dipoles of different size (HARD: two dipoles add as scalars with p cosθ/r²)"
+   ],
+   "anchor": "pyq-jm-2024-01-31-s2-phy-27",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2024-01-31-s2-phy-27-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2024-01-31-s2-phy-27"
+   }
+  },
+  {
+   "id": "EP05",
+   "name": "Uniform field: ΔV = E × (distance along the field), W = qE·Δr",
+   "deciding_idea": "In a uniform field V falls by E per metre only along the field direction: ΔV = E·d_parallel (between plates E = V/d, so a point's potential is in proportion to its distance from a plate); W = qE·Δr with the component along E.",
+   "trap": "Using the full distance between the points instead of its component along E; sign of the work; using the plate gap instead of the gap between the two points.",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldsb78kq",
+    "pyq-jm-2025-04-02-s2-phy-01"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Work done and potential difference when moving a charge",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Work done and potential difference when moving a charge",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "two parallel plates with potential difference V, points marked inside"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "potential difference between two points of a uniform field",
+    "potential at an interior point of two parallel plates",
+    "work in a field along x-axis from coordinates"
+   ],
+   "anchor": "pyq-jm-2025-04-02-s2-phy-01",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2025-04-02-s2-phy-01-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-04-02-s2-phy-01"
+   }
+  },
+  {
+   "id": "EP06a",
+   "name": "Equipotential surfaces: properties (statements)",
+   "deciding_idea": "On an equipotential V is the same everywhere, so no work is done moving a charge along it and the field is everywhere perpendicular to it, pointing to lower V; closer surfaces mean a stronger field; two equipotentials never cross.",
+   "trap": "Saying field lines run along the surface; saying E is zero on an equipotential; saying work is zero only for a positive charge.",
+   "level": "1",
+   "shape": "statements",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lscpi6ha"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Equipotential surfaces and their properties",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Equipotential surfaces and their properties",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "assertion-reason on work along an equipotential surface",
+    "statement on field direction and spacing of equipotentials"
+   ],
+   "anchor": "jee-hostserver001-jaoe38c1lscpi6ha",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lscpi6ha"
+   }
+  },
+  {
+   "id": "EP06b",
+   "name": "Potential of an infinite line charge (log law) and the equipotential surface of given sources",
+   "deciding_idea": "A long line charge has V = −(λ/2πε0)·ln r + constant; add the potentials of all sources and set the sum constant to get the surface (a sum of logs constant = a product of distances constant).",
+   "trap": "Using kq/r for a line charge; adding distances or fields instead of potentials; missing that a sum of logs is the log of a product.",
+   "level": "3-4",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2801_s1_q26"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Equipotential surfaces and their properties",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Equipotential surfaces and their properties",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "equipotential surface of three perpendicular infinite line charges (HARD: sum of logs constant gives product of distances constant)"
+   ],
+   "anchor": "jee2025-jee_main_2025_2801_s1_q26",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/jee2025-jee_main_2025_2801_s1_q26.png",
+   "anchors_by_level": {
+    "hard": "jee2025-jee_main_2025_2801_s1_q26"
+   }
+  },
+  {
+   "id": "EP07a",
+   "name": "Potential of a ring or arc (all elements equidistant); two coaxial rings",
+   "deciding_idea": "Every element of a ring or arc is at the same distance from the point: V = kQ/R at the centre (half ring: kλπ), kQ/√(R²+x²) on the axis; for two coaxial rings add each ring's own and the other's contribution at each centre.",
+   "trap": "Using the field formula (field at the centre is zero but V is not); forgetting the other ring's kQ/√(R²+d²) term; using only part of the arc's charge wrongly.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2005": 1,
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.977,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Lz3Xvu7apCfZSZ8N",
+    "jee-hostserver001-1ktbnxlg7",
+    "jee-hostserver001-luz2umur"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Potential of charged rings, discs, spheres and shells",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Potential of charged rings, discs, spheres and shells",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "potential at the centre of a half ring from its linear density",
+    "potential difference between the centres of two coaxial rings of opposite charge",
+    "potential on the axis"
+   ],
+   "anchor": "jee-hostserver001-1ktbnxlg7",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-luz2umur",
+    "medium": "jee-hostserver001-1ktbnxlg7"
+   }
+  },
+  {
+   "id": "EP07b",
+   "name": "Potential of a uniformly charged rod by integration",
+   "deciding_idea": "Element dq = λ dx at distance x gives dV = kλ dx/x; integrate between the near and far ends: V = kλ·ln(far/near).",
+   "trap": "Treating the rod as a point charge at its centre; wrong limits; forgetting λ = Q/L.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2013": 1
+   },
+   "last": 2013,
+   "importance": 0.055,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-MAgvQPZTOXeSyXPG"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Potential of charged rings, discs, spheres and shells",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Potential of charged rings, discs, spheres and shells",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "rod AB of length L with the point O on its line at distance L from one end"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "potential at a point on the line of a uniformly charged rod by integration (log result)"
+   ],
+   "anchor": "jee-hostserver001-MAgvQPZTOXeSyXPG",
+   "anchor_level": "medium",
+   "anchor_year": "2013",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/jee-hostserver001-MAgvQPZTOXeSyXPG-stem.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-MAgvQPZTOXeSyXPG"
+   }
+  },
+  {
+   "id": "EP08a",
+   "name": "Concentric shells: potential by superposition (kq/R inside a shell, kq/r outside)",
+   "deciding_idea": "Each shell contributes kq/R_shell at any point inside or on it and kq/r at a point outside; add all contributions (charge from σ·4πR² when σ is given; a point charge at the centre adds kQ/r).",
+   "trap": "Using kq/r for a point inside a shell; using the same q when equal σ is given (q ∝ R²); dropping a shell that lies outside the point.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 6,
+   "n_2019_26": 4,
+   "years": {
+    "2003": 1,
+    "2018": 1,
+    "2020": 2,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.46,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-NiJWQTXa5drcMmG6",
+    "jee-hostserver001-C7lmZNbUrOJKrRhh",
+    "jee-hostserver001-1KHLCaZUjsFMDcrPLOjgy2xukf3uxetk",
+    "pyq-jm-2020-09-02-s2-q10",
+    "jee-hostserver001-1lgyfsuqi",
+    "pyq-jm-2026-01-24-s1-q27"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Potential of charged rings, discs, spheres and shells",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Potential of charged rings, discs, spheres and shells",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "variety: three concentric shells with given charges; shells with given surface charge densities (charge from 4πR²σ); two shells with equal surface density, total charge given; HARD: surface densities of alternating sign, potential at the outer shell",
+   "variants": [
+    "three concentric shells with given charges",
+    "shells with given surface charge densities (charge from 4πR²σ)",
+    "two shells with equal surface density, total charge given",
+    "HARD: surface densities of alternating sign, potential at the outer shell"
+   ],
+   "anchor": "pyq-jm-2026-01-24-s1-q27",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2026-01-24-s1-q27.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s1-q27",
+    "hard": "jee-hostserver001-1lgyfsuqi"
+   }
+  },
+  {
+   "id": "EP08b",
+   "name": "Potential difference between concentric conductors depends only on the inner charge",
+   "deciding_idea": "Charge on the outer shell raises the potential of everything inside it equally, so V_inner − V_outer = kq_inner(1/a − 1/b) whatever the outer charge is.",
+   "trap": "Recomputing with the outer charge and getting a changed (or sign-flipped) potential difference.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-uKkiguKXPfwVaPq2QqXeS"
+   ],
+   "topic": "Conductors in Electrostatics",
+   "subtopic": "Earthing and concentric conducting shells: charge and potential",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Conductors in Electrostatics",
+   "bhokal_subtopic": "Earthing and concentric conducting shells: charge and potential",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "potential difference between a conducting sphere and an enclosing uncharged shell"
+   ],
+   "anchor": "jee-hostserver001-uKkiguKXPfwVaPq2QqXeS",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-uKkiguKXPfwVaPq2QqXeS"
+   }
+  },
+  {
+   "id": "EP09",
+   "name": "Merging identical charged drops: potential of the big drop",
+   "deciding_idea": "Volume is conserved (R = n^(1/3) r) and charge adds (Q = nq), so V = kQ/R = n^(2/3) V_small.",
+   "trap": "Assuming the potential adds (nV) or stays V.",
+   "level": "2",
+   "shape": "numerical",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 1,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.172,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l59q7pw2",
+    "jee-hostserver001-1lgrjoft7",
+    "pyq-jm-2026-01-22-s2-q44"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Potential of charged rings, discs, spheres and shells",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Potential of charged rings, discs, spheres and shells",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "n identical drops merge: potential ratio",
+    "numerical: 27 or 64 drops at a given potential, find the big drop's potential"
+   ],
+   "anchor": "pyq-jm-2026-01-22-s2-q44",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2026-01-22-s2-q44.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s2-q44"
+   }
+  },
+  {
+   "id": "EP10",
+   "name": "Potential energy of a system of point charges",
+   "deciding_idea": "U = sum over every pair of k q_i q_j / r_ij with signs, each pair once.",
+   "trap": "Double counting pairs, missing the diagonals, sign of an opposite-charge pair.",
+   "level": "1-2",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2301_s2_q41",
+    "pyq-jm-2025-01-24-s2-q33"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Electrostatic potential energy of a system of point charges",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Electrostatic potential energy of a system of point charges",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "charges at the corners of a square, two arrangements compared"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "energy of two charges at given positions",
+    "energy of four equal charges at square corners versus another arrangement"
+   ],
+   "anchor": "pyq-jm-2025-01-24-s2-q33",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2025-01-24-s2-q33-stem.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2301_s2_q41",
+    "medium": "pyq-jm-2025-01-24-s2-q33"
+   }
+  },
+  {
+   "id": "EP11a",
+   "name": "Self-energy of a charged sphere: U = Q²/8πε0R; energy of the merged drop",
+   "deciding_idea": "A charged conducting sphere or shell stores U = ½QV = kQ²/2R; when n drops merge, Q = nq and R = n^(1/3)·r, so U = n^(5/3) × U_small.",
+   "trap": "Scaling U like V (n^(2/3)) or as n; using QV instead of ½QV.",
+   "level": "2-3",
+   "shape": "numerical",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-25Z1kLsnhI1VvCJXLf1klunqo6e",
+    "jee-hostserver001-1l5w3ic10"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Electrostatic energy of charged spheres and shells and energy density of the field",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Electrostatic energy of charged spheres and shells and energy density of the field",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "merged drops: potential energy of the big drop (n^5/3 scaling)",
+    "HARD: energy of the bigger drop, numerical, from the common potential of the small drops"
+   ],
+   "anchor": "jee-hostserver001-1l5w3ic10",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-25Z1kLsnhI1VvCJXLf1klunqo6e",
+    "hard": "jee-hostserver001-1l5w3ic10"
+   }
+  },
+  {
+   "id": "EP11b",
+   "name": "Charged shell expanding by its own repulsion: speed from loss of self-energy",
+   "deciding_idea": "Kinetic energy gained = kQ²/2·(1/R0 − 1/R), so the speed rises from zero and levels off to a limit as R grows.",
+   "trap": "Drawing a speed that keeps rising for ever or falls; using kQ²/R without the half.",
+   "level": "4",
+   "shape": "graph",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-12-s1-phy-29"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Electrostatic energy of charged spheres and shells and energy density of the field",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Electrostatic energy of charged spheres and shells and energy density of the field",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "speed versus radius graphs, four options"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "speed versus radius graph of an expanding charged shell (HARD: choose the graph that rises and levels off)"
+   ],
+   "anchor": "pyq-jm-2019-01-12-s1-phy-29",
+   "anchor_level": "hard",
+   "anchor_year": "2019",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2019-01-12-s1-phy-29-option-a.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2019-01-12-s1-phy-29"
+   }
+  },
+  {
+   "id": "EP12a",
+   "name": "Charge accelerated through a potential difference: ½mv² = qV",
+   "deciding_idea": "Kinetic energy gained = qΔV whatever the path or plate gap, so v = √(2qV/m): at the same V, v ∝ √(q/m).",
+   "trap": "Using the plate separation or field when only V matters; ratio taken as q/m instead of √(q/m); an electron moves towards higher potential.",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2006": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.274,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-b9lNWzzXrlRycPv8",
+    "pyq-jm-2020-09-03-s2-phy-18"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Energy conservation for moving charges: speed, closest approach and release",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Energy conservation for moving charges: speed, closest approach and release",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "ratio of final speeds of two ions through the same potential",
+    "speed gained between charged plates of given potential difference"
+   ],
+   "anchor": "pyq-jm-2020-09-03-s2-phy-18",
+   "anchor_level": "easy",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2020-09-03-s2-phy-18.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2020-09-03-s2-phy-18"
+   }
+  },
+  {
+   "id": "EP12b",
+   "name": "Closest approach and release: kinetic energy ⇄ kQq/r",
+   "deciding_idea": "Total energy is conserved: KE + kQq/r is constant; at the closest approach to a fixed charge all KE is potential (r ∝ 1/v²); if both bodies are free, use momentum conservation too (identical bodies moving in: both stop together at minimum separation, which cannot be less than touching, 2R).",
+   "trap": "Using r ∝ 1/v; forgetting the initial potential energy at the starting separation; forgetting both bodies carry KE.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2004": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.257,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-hcRGNXDoV85s0ZmC",
+    "pyq-jm-2026-01-21-s2-q26"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Energy conservation for moving charges: speed, closest approach and release",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Energy conservation for moving charges: speed, closest approach and release",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "closest approach changes with speed (r proportional to 1/v²)",
+    "HARD: two identical charged spheres moving towards each other with momentum and energy conservation"
+   ],
+   "anchor": "pyq-jm-2026-01-21-s2-q26",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2026-01-21-s2-q26.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-21-s2-q26"
+   }
+  },
+  {
+   "id": "EP13a",
+   "name": "Field between capacitor plates = two sheets of σ/2ε0; force on a plate",
+   "deciding_idea": "Each plate alone gives σ/2ε0, together σ/ε0 between the plates and zero outside; so removing one plate halves the field, and one plate feels only the other's field: F = Q²/2ε0A = ½QE.",
+   "trap": "Using σ/ε0 for a single plate; F = QE with the full field (double the right answer).",
+   "level": "2",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l57q90xt"
+   ],
+   "topic": "Electric Flux and Gauss's Law",
+   "subtopic": "Gauss's law for symmetric uniform charge: sphere, shell, line and sheet",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Flux and Gauss's Law",
+   "bhokal_subtopic": "Gauss's law for symmetric uniform charge: sphere, shell, line and sheet",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "force on a particle when one plate of a charged capacitor is removed",
+    "force on a plate from the other plate's field"
+   ],
+   "anchor": "jee-hostserver001-1l57q90xt",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l57q90xt"
+   }
+  },
+  {
+   "id": "EP13b",
+   "name": "Gauss's law and line-charge field questions (Electric Charges and Fields)",
+   "deciding_idea": "Flux = q_enclosed/ε0; line charge E = λ/2πε0r.",
+   "trap": "Wrong power of r for a line; flux taken as zero for a surface round one plate.",
+   "level": "2",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Pure Gauss-law / line-charge field questions: belong to Electric Charges and Fields (its EF37 and line-charge types); do not test here.",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krsumx7v",
+    "pyq-jm-2021-03-16-s2-q19"
+   ],
+   "topic": "Electric Flux and Gauss's Law",
+   "subtopic": "Dipole in a non-uniform field: force from nearby charges and line charges",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Dipole",
+   "bhokal_subtopic": "Dipole in a non-uniform field: force from nearby charges and line charges",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 0,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "EP14a",
+   "name": "Field of a sphere with radially varying density by Gauss's law (Electric Charges and Fields)",
+   "deciding_idea": "E·4πr² = (1/ε0)∫ρ·4πr'² dr'.",
+   "trap": "Treating ρ as uniform; dropping r'² in the integral.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2010": 1
+   },
+   "last": 2010,
+   "importance": 0.028,
+   "asked_2019_26": false,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Pure Gauss-law field of a sphere with varying density: Electric Charges and Fields (EF42).",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-djZbC84NYDv3VYt2"
+   ],
+   "topic": "Electric Flux and Gauss's Law",
+   "subtopic": "Spherically symmetric non-uniform charge density: field and potential by integration",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Flux and Gauss's Law",
+   "bhokal_subtopic": "Spherically symmetric non-uniform charge density: field and potential by integration",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 0,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "EP14b",
+   "name": "Potential inside spherical charge distributions: shell, solid sphere, equipotential spacing",
+   "deciding_idea": "Inside a shell or conductor V is constant = kQ/R; inside a uniform solid sphere V = kQ(3R² − r²)/2R³ (centre = 1.5 × surface); equal ΔV over equal Δr means constant E = ΔV/Δr, and Gauss's law then gives the density (ρ ∝ 1/r).",
+   "trap": "Taking V = 0 inside because E = 0; using kQ/r inside a solid sphere; treating ρ as uniform.",
+   "level": "3-4",
+   "shape": "chain",
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2016": 1
+   },
+   "last": 2016,
+   "importance": 0.107,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-h9gwfwlBDbNi9CdftROh6"
+   ],
+   "topic": "Electric Flux and Gauss's Law",
+   "subtopic": "Spherically symmetric non-uniform charge density: field and potential by integration",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Flux and Gauss's Law",
+   "bhokal_subtopic": "Spherically symmetric non-uniform charge density: field and potential by integration",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "HARD: equal potential steps across equipotential surfaces inside a charged sphere, find the density law"
+   ],
+   "anchor": "jee-hostserver001-h9gwfwlBDbNi9CdftROh6",
+   "anchor_level": "hard",
+   "anchor_year": "2016",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-h9gwfwlBDbNi9CdftROh6"
+   }
+  },
+  {
+   "id": "EP15a",
+   "name": "Conducting spheres joined by a wire: same potential, q ∝ R, σ and surface field ∝ 1/R",
+   "deciding_idea": "Joined conductors reach one potential: total charge (with signs) is conserved and divides in proportion to the radii; surface charge density and surface field are then ∝ 1/R.",
+   "trap": "Assuming equal charges or equal fields; inverting the ratio; not adding the charges with sign before sharing.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2006": 1,
+    "2020": 1,
+    "2022": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.573,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-B6JVgIOFDvXPdmnc",
+    "jee-hostserver001-Lxf5pRnSBvfie61Wjbjgy2xukf24x8ce",
+    "pyq-jm-2022-07-26-s2-phy-A05",
+    "jee-hostserver001-lv5grvxd",
+    "pyq-jm-2026-04-02-s1-q34"
+   ],
+   "topic": "Conductors in Electrostatics",
+   "subtopic": "Charge redistribution between connected conducting spheres",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Conductors in Electrostatics",
+   "bhokal_subtopic": "Charge redistribution between connected conducting spheres",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "ratio of charges of two connected spheres",
+    "ratio of surface fields on two connected spheres",
+    "common potential and final charges when spheres carry different initial charges",
+    "spheres far apart joined by a wire"
+   ],
+   "anchor": "pyq-jm-2022-07-26-s2-phy-A05",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2022-07-26-s2-phy-A05.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-02-s1-q34",
+    "medium": "pyq-jm-2022-07-26-s2-phy-A05"
+   }
+  },
+  {
+   "id": "EP15b",
+   "name": "Conductor in electrostatic equilibrium: σ largest at sharp points, E = 0 inside, surface equipotential",
+   "deciding_idea": "The whole conductor is at one potential and the field inside is zero; charge sits on the surface and crowds where the surface is sharply curved outward (flat or equally curved parts have equal σ), field just outside = σ/ε0 normal to the surface.",
+   "trap": "Saying σ is uniform on an irregular body or larger on flat parts; saying V is higher at sharp points.",
+   "level": "1-2",
+   "shape": "statements",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2025-04-08-s2-phy-16"
+   ],
+   "topic": "Conductors in Electrostatics",
+   "subtopic": "Properties of a conductor in electrostatic equilibrium",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Conductors in Electrostatics",
+   "bhokal_subtopic": "Properties of a conductor in electrostatic equilibrium",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "irregular metal disk with four marked points of different curvature"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "surface charge density at points of an irregular conductor (largest at sharp points)"
+   ],
+   "anchor": "pyq-jm-2025-04-08-s2-phy-16",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2025-04-08-s2-phy-16-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-04-08-s2-phy-16"
+   }
+  },
+  {
+   "id": "EP16",
+   "name": "Electric force plus gravity: effective gravity and constant-force motion",
+   "deciding_idea": "A uniform field adds a constant force qE: use g_eff as the vector sum of g and qE/m (pendulum period, straight path from rest), or resolve forces on an incline with friction.",
+   "trap": "Adding g and qE/m arithmetically instead of as vectors; forgetting the change in normal force and friction on an incline.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Force and motion of a charge in a uniform field with gravity (pendulum, incline, oil drop): already types EF30, EF31, EF33 of Electric Charges and Fields; a force idea, not a potential idea.",
+   "evidence": "",
+   "question_ids": [],
+   "topic": "Coulomb's Law and Electric Field of Point Charges",
+   "subtopic": "Charged particle in a uniform electric field: acceleration and path",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 0,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "EP17",
+   "name": "Charged particle entering a transverse uniform field (deflection)",
+   "deciding_idea": "Components are independent: the component along the plates is unchanged (time = L/v_x), the perpendicular one gets a = qE/m; the path is a parabola inside and a straight tangent line outside.",
+   "trap": "Changing the horizontal speed; forgetting the straight-line path after the field; charge sign and mass of the electron.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Deflection of a charged particle between plates: already type EF32 of Electric Charges and Fields.",
+   "evidence": "",
+   "question_ids": [],
+   "topic": "Coulomb's Law and Electric Field of Point Charges",
+   "subtopic": "Charged particle in a uniform electric field: acceleration and path",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 0,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "EP18a",
+   "name": "Capacitance as Q/V and of an isolated sphere: C = 4πε0R, geometry only",
+   "deciding_idea": "C = Q/V is fixed by size, shape and medium only: an isolated sphere has C = 4πε0R whether hollow or solid; the Q–V graph is a straight line through the origin with slope C (or 1/C).",
+   "trap": "Thinking C depends on the charge, the potential or on being solid; reading the slope the wrong way round.",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2002": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.926,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-BO76lbuZXnP0sLUH",
+    "pyq-jm-2022-07-25-s1-phy-10",
+    "jee-hostserver001-1ldnwkn50"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Capacitance: definition, units and capacitance of an isolated conductor",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Capacitance: definition, units and capacitance of an isolated conductor",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "graph of potential difference V against charge q"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "isolated sphere capacitance 4πε0R, hollow versus solid (assertion-reason)",
+    "graph of V against charge for a given capacitor",
+    "capacitance of a 1 m sphere as a number"
+   ],
+   "anchor": "pyq-jm-2022-07-25-s1-phy-10",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2022-07-25-s1-phy-10-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-07-25-s1-phy-10"
+   }
+  },
+  {
+   "id": "EP18b",
+   "name": "Spherical capacitor: inner sphere inside an earthed concentric shell",
+   "deciding_idea": "C = 4πε0·R1R2/(R2 − R1), which is larger than the isolated value 4πε0R1 by the factor R2/(R2 − R1).",
+   "trap": "Using the isolated-sphere formula; using (R2 − R1)/R1R2 upside down.",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6f4kiud"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Spherical and cylindrical capacitors",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Spherical and cylindrical capacitors",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "ratio of radii when an enclosing earthed shell multiplies the capacitance n times"
+   ],
+   "anchor": "jee-hostserver001-1l6f4kiud",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6f4kiud"
+   }
+  },
+  {
+   "id": "EP19a",
+   "name": "Parallel-plate capacitor: C = Kε0A/d and how it scales",
+   "deciding_idea": "C = Kε0A/d: change A, d and K and read off the new C (or pick the changes that give a target factor).",
+   "trap": "Scaling the wrong way with d; forgetting K when d also changes; unit slips (cm², μm).",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2023": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.762,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldws56c5",
+    "jee-hostserver001-m6ulvj8c",
+    "pyq-jm-2026-01-28-s2-q44"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Parallel-plate capacitor: capacitance, charge and field",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Parallel-plate capacitor: capacitance, charge and field",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "change of C when plate separation and medium change",
+    "capacitance from plate dimensions in a micrometre gap",
+    "statements about series and parallel combinations"
+   ],
+   "anchor": "pyq-jm-2026-01-28-s2-q44",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2026-01-28-s2-q44.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-28-s2-q44"
+   }
+  },
+  {
+   "id": "EP19b",
+   "name": "Leaky capacitor: resistance of the dielectric, RC = ρKε0, leakage current",
+   "deciding_idea": "The filling also conducts: R = ρd/A while C = Kε0A/d, so RC = ρKε0 without knowing A or d; leakage current = V/R.",
+   "trap": "Trying to find A and d separately; forgetting K in the product; using the wire formula with the wrong length.",
+   "level": "3",
+   "shape": "numerical",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.578,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktafge1u",
+    "pyq-jm-2026-04-08-s2-phy-46"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Parallel-plate capacitor: capacitance, charge and field",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Parallel-plate capacitor: capacitance, charge and field",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "time constant RC = ρKε0 of a leaky capacitor",
+    "leakage current from the resistivity and K"
+   ],
+   "anchor": "pyq-jm-2026-04-08-s2-phy-46",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2026-04-08-s2-phy-46.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-08-s2-phy-46"
+   }
+  },
+  {
+   "id": "EP20",
+   "name": "Plates carrying unequal charges: effective charge (q1 − q2)/2",
+   "deciding_idea": "With charges q1 and q2 on the two plates the facing surfaces carry ±(q1−q2)/2, so V = (q1−q2)/2C.",
+   "trap": "Using the sum, q1 alone, or q1 − q2 without the half.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.619,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-4a4aSrK9P4kgAF3cTie36",
+    "jee-hostserver001-1l6rgj5f7"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Parallel-plate capacitor: capacitance, charge and field",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Parallel-plate capacitor: capacitance, charge and field",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "potential difference of a plate pair with unequal charges q1, q2",
+    "given charges +2 μC and other plate charge, find V"
+   ],
+   "anchor": "jee-hostserver001-1l6rgj5f7",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6rgj5f7"
+   }
+  },
+  {
+   "id": "EP21a",
+   "name": "Induced (bound) charge on a dielectric: q_b = q_f(1 − 1/K)",
+   "deciding_idea": "The slab's faces carry bound charge that cuts the field to 1/K: q_b = q_f(1 − 1/K), with q_f the free charge actually on the plates after insertion (KCV if the battery stays).",
+   "trap": "Taking q_b = q_f/K; using the free charge before insertion when the battery is connected.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2018": 1,
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.495,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-fvaGJwNGLcoazjij",
+    "jee-hostserver001-1krw932h9",
+    "jee-hostserver001-m9ej6s0x"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Dielectric polarization, dielectric constant and induced charge",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Dielectric polarization, dielectric constant and induced charge",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "bound charge after a slab is inserted with charge fixed",
+    "bound charge with battery connected (q_b = KCV(1-1/K) form)",
+    "relation between free and bound charge in terms of K"
+   ],
+   "anchor": "jee-hostserver001-m9ej6s0x",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9ej6s0x"
+   }
+  },
+  {
+   "id": "EP21b",
+   "name": "Field between the plates and free charge: E = σ/Kε0 = Q/Kε0A",
+   "deciding_idea": "Free surface charge density fixes the field: σ = ε0E in air, σ = Kε0E in a dielectric; then Q = σA.",
+   "trap": "Leaving out K, or putting it on the wrong side; using σ/2ε0.",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2014": 1,
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.278,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-wtYxiZj40C8pK7cQ",
+    "pyq-jm-2019-01-12-s2-phy-16"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Dielectric polarization, dielectric constant and induced charge",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Dielectric polarization, dielectric constant and induced charge",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "field between plates from charge and area",
+    "field in a dielectric from σ and K"
+   ],
+   "anchor": "pyq-jm-2019-01-12-s2-phy-16",
+   "anchor_level": "easy",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2019-01-12-s2-phy-16.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2019-01-12-s2-phy-16"
+   }
+  },
+  {
+   "id": "EP22",
+   "name": "Polar and non-polar dielectrics: statements",
+   "deciding_idea": "Polar molecules have permanent dipoles in random directions (net zero without a field); non-polar ones have none until a field displaces their charge centres.",
+   "trap": "Saying a polar dielectric has a net moment without a field, or that non-polar centres still coincide in a field.",
+   "level": "1",
+   "shape": "statements",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l58bt72a",
+    "pyq-jm-2025-04-02-s2-phy-02"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Dielectric polarization, dielectric constant and induced charge",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Dielectric polarization, dielectric constant and induced charge",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "assertion-reason: polar molecules have zero net dipole without a field",
+    "non-polar materials get induced dipoles in a field"
+   ],
+   "anchor": "pyq-jm-2025-04-02-s2-phy-02",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2025-04-02-s2-phy-02.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-04-02-s2-phy-02"
+   }
+  },
+  {
+   "id": "EP23",
+   "name": "Dielectric strength: maximum safe field, voltage and charge",
+   "deciding_idea": "The breakdown field fixes d = V/E_max (or Q_max = Kε0 A E_max); then use C = Kε0A/d to find K.",
+   "trap": "Using the voltage rating without the field limit; unit slips (cm², mm, pF).",
+   "level": "2",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.619,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xbp6HGKNkllEQXwKNxCoM",
+    "jee-hostserver001-1l5c4a0nd"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Parallel-plate capacitor: capacitance, charge and field",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Parallel-plate capacitor: capacitance, charge and field",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "largest voltage rating from dielectric strength and thickness",
+    "maximum charge or K from the breakdown field"
+   ],
+   "anchor": "jee-hostserver001-1l5c4a0nd",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l5c4a0nd"
+   }
+  },
+  {
+   "id": "EP24a",
+   "name": "Energy stored in a capacitor: U = ½CV² = Q²/2C = ½QV",
+   "deciding_idea": "Pick the form that matches the given quantities; at fixed C, U ∝ Q² ∝ V²; on discharge all of it becomes heat (ms·ΔT).",
+   "trap": "Using QV or CV²; treating U ∝ Q for a percentage change.",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2003": 1,
+    "2005": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.425,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ATq5YUf6zKjfi4zD",
+    "jee-hostserver001-iKPC6fPZN6En8nK4",
+    "jee-hostserver001-1l5bc2c6a"
+   ],
+   "topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "subtopic": "Energy stored in a capacitor, battery work and heat lost in charging",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "bhokal_subtopic": "Energy stored in a capacitor, battery work and heat lost in charging",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "energy from the change in charge as a percentage",
+    "work to place a tiny charge on a condenser",
+    "discharge heats a coil: energy to temperature rise"
+   ],
+   "anchor": "jee-hostserver001-1l5bc2c6a",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l5bc2c6a"
+   }
+  },
+  {
+   "id": "EP24b",
+   "name": "Charging by a battery: battery gives QV, capacitor keeps half, half is heat",
+   "deciding_idea": "Work by the battery = QV = CV², stored = ½CV², so heat in the wires = ½CV² whatever the resistance; stored : battery work = 1 : 2.",
+   "trap": "Saying all the battery's work is stored; saying the heat depends on R.",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2007": 1
+   },
+   "last": 2007,
+   "importance": 0.014,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-4gKcYdKAcylRDCPo"
+   ],
+   "topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "subtopic": "Energy stored in a capacitor, battery work and heat lost in charging",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "bhokal_subtopic": "Energy stored in a capacitor, battery work and heat lost in charging",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "fraction of the battery's work stored in the capacitor (one half)"
+   ],
+   "anchor": "jee-hostserver001-4gKcYdKAcylRDCPo",
+   "anchor_level": "easy",
+   "anchor_year": "2007",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-4gKcYdKAcylRDCPo"
+   }
+  },
+  {
+   "id": "EP25",
+   "name": "Energy density of the field",
+   "deciding_idea": "u = ½ε0E² (J/m³) and U = u × volume (Ad), so the energy can be written from the field alone.",
+   "trap": "Dropping the ½, or using σ²/ε0.",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m6ulv8zy",
+    "jee2025-jee_main_2025_2801_s2_q41"
+   ],
+   "topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "subtopic": "Energy stored in a capacitor, battery work and heat lost in charging",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "bhokal_subtopic": "Energy stored in a capacitor, battery work and heat lost in charging",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "energy stored from E, area and separation",
+    "energy from charge, voltage and plate data"
+   ],
+   "anchor": "jee-hostserver001-m6ulv8zy",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6ulv8zy"
+   }
+  },
+  {
+   "id": "EP26",
+   "name": "Series and parallel combinations: equivalent capacitance",
+   "deciding_idea": "Parallel capacitors add (same V), series add reciprocally (same Q): find C_eq, the arrangement that gives a target value, a dielectric-modified one, or energy at the same supply (½C_eqV²).",
+   "trap": "Using the resistor rules; losing the K of a modified capacitor.",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2016": 1,
+    "2021": 1,
+    "2022": 2,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.894,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m46LAUbOqynP20ys935wA",
+    "pyq-jm-2021-02-24-s1-q14",
+    "jee-hostserver001-1l6gmpfsx",
+    "jee-hostserver001-1l6ma2gc4",
+    "jee-hostserver001-lv7v3twm",
+    "pyq-jm-2025-04-04-s2-phy-08"
+   ],
+   "topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "subtopic": "Capacitors in series and parallel: equivalent capacitance, charge and voltage division",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 3,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 20,
+   "bhokal_topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "bhokal_subtopic": "Capacitors in series and parallel: equivalent capacitance, charge and voltage division",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 20,
+    "what": "capacitors C1, C2, C3 joined in series and parallel to a battery"
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "variety: equivalent capacitance of three capacitors in parallel and total charge; target capacitance from a given set of capacitors; one capacitor with a dielectric slab in series; HARD: energy at the same voltage for different arrangements",
+   "variants": [
+    "equivalent capacitance of three capacitors in parallel and total charge",
+    "target capacitance from a given set of capacitors",
+    "one capacitor with a dielectric slab in series",
+    "HARD: energy at the same voltage for different arrangements"
+   ],
+   "anchor": "jee-hostserver001-lv7v3twm",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6gmpfsx",
+    "medium": "jee-hostserver001-lv7v3twm"
+   }
+  },
+  {
+   "id": "EP27",
+   "name": "Charge and voltage distribution in series/parallel networks",
+   "deciding_idea": "A series branch carries the same charge, parallel capacitors share the same V: find the charge or voltage on one capacitor from the total.",
+   "trap": "Assuming equal voltage in series or equal charge in parallel; not reducing the network step by step.",
+   "level": "2",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.209,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-KkpBru2IV6wWZyfaZ54cK",
+    "jee-hostserver001-E4yjF5kLSlxDZBoWYWjgy2xukf16jr4m",
+    "pyq-jm-2021-08-27-s2-q09",
+    "pyq-jm-2022-06-26-s2-phy-08"
+   ],
+   "topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "subtopic": "Capacitors in series and parallel: equivalent capacitance, charge and voltage division",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "bhokal_subtopic": "Capacitors in series and parallel: equivalent capacitance, charge and voltage division",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "network of capacitors with battery, one capacitor marked"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "charge on one capacitor of a series-parallel network",
+    "voltage across one capacitor when total charge is given",
+    "HARD: charge on a plate with signs in a chain of three capacitors"
+   ],
+   "anchor": "pyq-jm-2021-08-27-s2-q09",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2021-08-27-s2-q09-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-06-26-s2-phy-08",
+    "medium": "pyq-jm-2021-08-27-s2-q09"
+   }
+  },
+  {
+   "id": "EP28",
+   "name": "Unknown capacitances from combination data or graphs",
+   "deciding_idea": "Write the series and parallel (or energy) relations for C1, C2 and solve; from graphs use slopes of q–V (parallel slope = C1+C2) or final charges at the same V.",
+   "trap": "Swapping which line is series and which parallel; keeping a root that breaks C2 > C1.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.8,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-zSymJsTJaagWLA6lrL18hoxe66ijvwwi4p7",
+    "jee-hostserver001-sOnP4Jn4DRemgv4oqt7k9k2k5gy26s4",
+    "jee-hostserver001-zJfSF6XvoLbexyqqhM1klth5e6m",
+    "pyq-jm-2025-01-28-s1-phy-15"
+   ],
+   "topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "subtopic": "Capacitors in series and parallel: equivalent capacitance, charge and voltage division",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "bhokal_topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "bhokal_subtopic": "Capacitors in series and parallel: equivalent capacitance, charge and voltage division",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "charge versus voltage or charge versus time graph for two capacitors"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "find C1 and C2 from series and parallel equivalents",
+    "charge-time graph of two capacitors in parallel",
+    "q-V graph slopes of series and parallel combination"
+   ],
+   "anchor": "pyq-jm-2025-01-28-s1-phy-15",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2025-01-28-s1-phy-15-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-01-28-s1-phy-15"
+   }
+  },
+  {
+   "id": "EP29",
+   "name": "Equivalent capacitance of non-trivial networks (bridge, ladder, shorted)",
+   "deciding_idea": "Redraw the network: spot a balanced bridge (no charge on the middle capacitor), shorted capacitors and nested series-parallel blocks before adding.",
+   "trap": "Treating every capacitor as in series/parallel when one is shorted or the bridge is balanced.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2023": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.972,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-prZW20msdoQSmbUQwkklH",
+    "pyq-jm-2023-04-06-s2-q59",
+    "pyq-jm-2025-04-04-s1-phy-25",
+    "pyq-jm-2026-04-04-s2-q37"
+   ],
+   "topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "subtopic": "Equivalent capacitance of mixed networks, bridges, ladders and multi-plate arrangements",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "bhokal_subtopic": "Equivalent capacitance of mixed networks, bridges, ladders and multi-plate arrangements",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "network of capacitors between terminals A and B"
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "variety: balanced bridge so the middle capacitor drops out; find unknown C for a given equivalent capacitance; capacitors with equal plate area joined to form a network; four equal capacitors in a mixed arrangement",
+   "variants": [
+    "balanced bridge so the middle capacitor drops out",
+    "find unknown C for a given equivalent capacitance",
+    "capacitors with equal plate area joined to form a network",
+    "four equal capacitors in a mixed arrangement"
+   ],
+   "anchor": "pyq-jm-2026-04-04-s2-q37",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2026-04-04-s2-q37-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-04-s2-q37"
+   }
+  },
+  {
+   "id": "EP30",
+   "name": "Plate arrangements: multi-plate stacks and stair-like plates",
+   "deciding_idea": "Split the structure into elementary capacitors: n alternately connected plates give (n−1) capacitors in parallel; a stair plate gives parallel strips with gaps d, 2d, 3d, each with its own area.",
+   "trap": "Counting n instead of n−1; taking the strips in series.",
+   "level": "2",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2005": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.059,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-AbtgcF7VNunrO7sO",
+    "pyq-jm-2022-06-27-s2-phy-25",
+    "pyq-jm-2024-04-09-s1-phy-07"
+   ],
+   "topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "subtopic": "Equivalent capacitance of mixed networks, bridges, ladders and multi-plate arrangements",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "bhokal_subtopic": "Equivalent capacitance of mixed networks, bridges, ladders and multi-plate arrangements",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "flat plate facing a stair-like plate, or alternately joined stacked plates"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "stair-like plate as parallel strips with gaps d, 2d, 3d",
+    "HARD: stair capacitor connected to a source with equal stair area",
+    "n stacked plates joined alternately"
+   ],
+   "anchor": "pyq-jm-2024-04-09-s1-phy-07",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2024-04-09-s1-phy-07-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-09-s1-phy-07",
+    "hard": "pyq-jm-2022-06-27-s2-phy-25"
+   }
+  },
+  {
+   "id": "EP31",
+   "name": "Conducting slab or foil in the gap",
+   "deciding_idea": "A metal slab of thickness t makes the gap effectively d − t (no field inside); a foil of negligible thickness changes nothing.",
+   "trap": "Treating the metal like a dielectric of some K, or adding the two halves instead of putting them in series.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2003": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.416,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-yv9bwg3OJELXJL4K",
+    "pyq-jm-2022-06-25-s2-phy-08"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Partially filled capacitor: slabs, layers and conducting slab",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Partially filled capacitor: slabs, layers and conducting slab",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "metal sheet of thickness d/2 in the gap",
+    "aluminium foil of negligible thickness"
+   ],
+   "anchor": "pyq-jm-2022-06-25-s2-phy-08",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2022-06-25-s2-phy-08.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-06-25-s2-phy-08"
+   }
+  },
+  {
+   "id": "EP32a",
+   "name": "Slab or layers across the gap: series layers, C = ε0A/(d − t + t/K)",
+   "deciding_idea": "Layers one behind the other between the plates are in series: C = ε0A/Σ(t_i/K_i); a slab of thickness t in air gives ε0A/(d − t + t/K).",
+   "trap": "Writing Kε0A/d for the whole gap; adding the layer capacitances; treating a thickness-wise half as an area-wise half (both answers are usually among the options).",
+   "level": "2",
+   "shape": "single",
+   "n_all": 11,
+   "n_2019_26": 10,
+   "years": {
+    "2008": 1,
+    "2021": 3,
+    "2022": 2,
+    "2023": 2,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 6.344,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Gq1uYqgcrJNWiydf",
+    "jee-hostserver001-2kLDoXW2nmibBlsIyh1kmkrvbcb",
+    "jee-hostserver001-keWX4d3EehQ4aRsXhq1kmhoh7pt",
+    "pyq-jm-2021-03-16-s2-q27",
+    "jee-hostserver001-1l6nrkg0z",
+    "pyq-jm-2022-06-26-s2-phy-09",
+    "jee-hostserver001-1ldtzqz7i",
+    "jee-hostserver001-1ldugmb5c",
+    "pyq-jm-2025-04-08-s2-phy-24",
+    "pyq-jm-2026-01-21-s1-q29",
+    "pyq-jm-2026-04-02-s1-q32"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Partially filled capacitor: slabs, layers and conducting slab",
+   "n_real_19_26": 10,
+   "real_levels": {
+    "easy": 2,
+    "medium": 8,
+    "hard": 0
+   },
+   "pic_share": 40,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Partially filled capacitor: slabs, layers and conducting slab",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 40,
+    "what": "plates with a dielectric slab filling part of the gap"
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "important: asked 10 times in 2019-26 (cut 7)",
+   "variants": [
+    "dielectric slab in the gap: C = ε0A/(d-t+t/K)",
+    "half-filled across the gap (layer in series)",
+    "sheet of given thickness in a vacuum capacitor",
+    "numerical: area, gap and slab thickness given, find C"
+   ],
+   "anchor": "pyq-jm-2026-01-21-s1-q29",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2026-01-21-s1-q29.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6nrkg0z",
+    "medium": "pyq-jm-2026-01-21-s1-q29"
+   }
+  },
+  {
+   "id": "EP32b",
+   "name": "Slab in the gap, inverse: find K or t from a condition (extra charge drawn, plate moved to keep C)",
+   "deciding_idea": "A slab of thickness t acts like air of thickness t/K, so the gap shrinks by t(1 − 1/K); set the new C equal to the condition (battery on: charge ∝ C, so 25% more charge means C'/C = 1.25; C unchanged means the plate moved by t(1 − 1/K)) and solve for K.",
+   "trap": "Taking the charge ratio as K; using the full gap for t; moving the plate by t/K instead of t(1 − 1/K).",
+   "level": "3",
+   "shape": "numerical",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.53,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lse6r6dd",
+    "jee-hostserver001-lv3veewk",
+    "pyq-jm-2026-01-23-s2-q37"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Partially filled capacitor: slabs, layers and conducting slab",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Partially filled capacitor: slabs, layers and conducting slab",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "find K from extra charge drawn with the battery on",
+    "HARD: find slab thickness so the capacitance is restored or the plate moved by a given amount",
+    "extra charge when mica sheet is introduced"
+   ],
+   "anchor": "jee-hostserver001-jaoe38c1lse6r6dd",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-23-s2-q37",
+    "hard": "jee-hostserver001-jaoe38c1lse6r6dd"
+   }
+  },
+  {
+   "id": "EP33",
+   "name": "Dielectric over part of the plate area: parallel regions, partial insertion",
+   "deciding_idea": "Regions side by side are in parallel: C = ε0 w[(l−x) + Kx]/d is linear in the inserted length x; energy ½CV² follows when the battery stays.",
+   "trap": "Using the series (thickness) rule; mixing the inserted and remaining lengths.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-QH8rxhAsavOKu3h89djgy2xukfl3zjob",
+    "jee-hostserver001-1l6koe6ga",
+    "pyq-jm-2026-01-23-s1-q48"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Partially filled capacitor: slabs, layers and conducting slab",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 33,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Partially filled capacitor: slabs, layers and conducting slab",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "slab partly inserted between the plates, lengths marked"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "dielectric over half or part of the plate area",
+    "HARD: partial insertion of a slab with the battery on, energy or force",
+    "three side-by-side regions of different K"
+   ],
+   "anchor": "jee-hostserver001-1l6koe6ga",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-23-s1-q48",
+    "hard": "jee-hostserver001-1l6koe6ga"
+   }
+  },
+  {
+   "id": "EP34",
+   "name": "Compound dielectric arrangements and layered versus side-by-side",
+   "deciding_idea": "Break the figure into parallel regions each made of series layers; compare the same dielectrics stacked (series) versus side by side (parallel).",
+   "trap": "Adding where reciprocals are needed (or the reverse) in one block; wrong area or thickness fractions.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2021": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.115,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-uoLfysmohE845tfWlh3rsa0w2w9jx3ff4dg",
+    "jee-hostserver001-1kryuv6nc",
+    "jee-hostserver001-1ktbocpt5",
+    "pyq-jm-2025-04-03-s1-phy-04",
+    "pyq-jm-2026-01-24-s2-q32"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Partially filled capacitor: slabs, layers and conducting slab",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Partially filled capacitor: slabs, layers and conducting slab",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "capacitor with two or more dielectrics in layers and side-by-side regions"
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "variety: three capacitors filled with k1 and k2 in different ways; half the gap filled, half the area filled, compared; compound dielectric with different layers; HARD: mixed layers and side-by-side regions in one figure",
+   "variants": [
+    "three capacitors filled with k1 and k2 in different ways",
+    "half the gap filled, half the area filled, compared",
+    "compound dielectric with different layers",
+    "HARD: mixed layers and side-by-side regions in one figure"
+   ],
+   "anchor": "pyq-jm-2025-04-03-s1-phy-04",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2025-04-03-s1-phy-04-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-04-03-s1-phy-04",
+    "hard": "pyq-jm-2026-01-24-s2-q32"
+   }
+  },
+  {
+   "id": "EP35",
+   "name": "Continuously varying gap or dielectric: integrate elementary capacitors",
+   "deciding_idea": "Slice into thin strips: strips side by side add (∫ε0 w dx/d(x)), layers across add reciprocally (1/C = ∫dx/(ε(x)A)).",
+   "trap": "Using an average gap, or slicing the wrong way (parallel versus series).",
+   "level": "4",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.8,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-09-s1-phy-12",
+    "jee-hostserver001-3RjkvkyLxiJH3UeKaI7k9k2k5hh7cpw",
+    "jee-hostserver001-1krujwtkb"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Partially filled capacitor: slabs, layers and conducting slab",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 67,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Partially filled capacitor: slabs, layers and conducting slab",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "plates at a small angle, or a dielectric varying across the plate"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "HARD: dielectric constant varying along the gap or width",
+    "HARD: plates at a small angle, integrate thin capacitors",
+    "square plates with a triangular filled part"
+   ],
+   "anchor": "jee-hostserver001-3RjkvkyLxiJH3UeKaI7k9k2k5hh7cpw",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/jee-hostserver001-3RjkvkyLxiJH3UeKaI7k9k2k5hh7cpw-stem.png",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-3RjkvkyLxiJH3UeKaI7k9k2k5hh7cpw"
+   }
+  },
+  {
+   "id": "EP36",
+   "name": "Battery stays connected (V fixed) while C changes: dielectric in or out, plates moved",
+   "deciding_idea": "The battery holds V constant, so everything follows the new C: Q = CV, U = ½CV², E = V/d; extra charge ΔC·V flows through the battery (dielectric: C→KC, Q→KQ, U→KU; plates pulled apart: C, Q and U all fall, dU/dt ∝ 1/x²).",
+   "trap": "Keeping Q constant; saying U falls on inserting a dielectric (U ∝ 1/K) or rises when plates are pulled apart; forgetting the battery takes back or gives energy ΔQ·V.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.987,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktjqamls",
+    "jee-hostserver001-1l547ofns",
+    "jee-hostserver001-m6qvbk94",
+    "pyq-jm-2026-04-04-s1-q40"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Capacitor completely filled with a dielectric: battery connected versus disconnected",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Capacitor completely filled with a dielectric: battery connected versus disconnected",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "dielectric inserted with the battery on: charge and energy",
+    "plates pulled apart at uniform speed with the battery on",
+    "extra charge that flows through the battery"
+   ],
+   "anchor": "pyq-jm-2026-04-04-s1-q40",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2026-04-04-s1-q40.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l547ofns",
+    "medium": "pyq-jm-2026-04-04-s1-q40"
+   }
+  },
+  {
+   "id": "EP37",
+   "name": "Isolated capacitor (Q fixed) while C changes: dielectric in or out, plates moved, work done",
+   "deciding_idea": "Battery removed: Q is constant, so V = Q/C and U = Q²/2C follow the new C (dielectric: V→V/K, U→U/K; plates pulled apart: U rises); work by the external agent = change in U; remove and re-insert a slab = zero net work.",
+   "trap": "Keeping V constant; wrong sign of the work (slab is pulled in, plates must be pulled apart); adding battery work when there is no battery.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2007": 1,
+    "2019": 2,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.483,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-e6AD5TmcSOt28q1g",
+    "jee-hostserver001-Ws750gZXbfcNAbVTbt2LD",
+    "jee-hostserver001-cj8kuYoLnyBRwJZPzYS3u",
+    "pyq-jm-2022-07-26-s2-phy-15",
+    "jee-hostserver001-lv2erj61"
+   ],
+   "topic": "Capacitance and Dielectrics",
+   "subtopic": "Capacitor completely filled with a dielectric: battery connected versus disconnected",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 25,
+   "bhokal_topic": "Capacitance and Dielectrics",
+   "bhokal_subtopic": "Capacitor completely filled with a dielectric: battery connected versus disconnected",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "two identical capacitors connected to a source, one with a slab inserted"
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "variety: dielectric inserted after the battery is removed; plates pulled apart with the charge fixed: work done; HARD: two capacitors in a circuit, one dielectric introduced; energy and potential change after removing the battery",
+   "variants": [
+    "dielectric inserted after the battery is removed",
+    "plates pulled apart with the charge fixed: work done",
+    "HARD: two capacitors in a circuit, one dielectric introduced",
+    "energy and potential change after removing the battery"
+   ],
+   "anchor": "jee-hostserver001-lv2erj61",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv2erj61",
+    "hard": "pyq-jm-2022-07-26-s2-phy-15"
+   }
+  },
+  {
+   "id": "EP38a",
+   "name": "Charge sharing: common potential and final charges (charge conserved)",
+   "deciding_idea": "Like plates joined: total charge is conserved and both end at V = (C1V1 + C2V2)/(C1 + C2); each then holds q = CV (charge divides in proportion to C); use it backwards to find an unknown C from the final V.",
+   "trap": "Sharing the charge equally; treating it as a series combination because of the wording or figure; conserving voltage.",
+   "level": "2",
+   "shape": "numerical",
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 2,
+    "2023": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.171,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-gbs27J8Hl751F28nwfjgy2xukexwq8ar",
+    "pyq-jm-2021-03-17-s2-q21",
+    "pyq-jm-2022-06-26-s1-phy-10",
+    "pyq-jm-2022-06-28-s2-phy-26",
+    "jee-hostserver001-ldo7ofph",
+    "jee-hostserver001-m9gxgby4",
+    "jee2025-jee_main_2025_2901_s2_q44",
+    "pyq-jm-2026-01-22-s2-q46"
+   ],
+   "topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "subtopic": "Charge sharing between capacitors: common potential and energy loss",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 7,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 38,
+   "bhokal_topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "bhokal_subtopic": "Charge sharing between capacitors: common potential and energy loss",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 38,
+    "what": "capacitors with switch, shown charged by a battery then connected"
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 7)",
+   "variants": [
+    "capacitor charged then connected to an uncharged one: final voltage",
+    "two capacitors charged by separate batteries joined like plates",
+    "HARD: common potential and final charge on one after sharing",
+    "numerical: 100 pF at 60 V joined to another"
+   ],
+   "anchor": "pyq-jm-2026-01-22-s2-q46",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2026-01-22-s2-q46.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-22-s2-q46",
+    "hard": "jee-hostserver001-ldo7ofph"
+   }
+  },
+  {
+   "id": "EP38b",
+   "name": "Charge sharing: energy lost as heat",
+   "deciding_idea": "Loss = ½·[C1C2/(C1 + C2)]·(V1 − V2)²; a charged capacitor joined to an equal uncharged one loses half its energy; the loss is initial energy minus final energy at the common V.",
+   "trap": "Conserving energy; using (V1 + V2) for like plates; forgetting the second capacitor's initial energy when both are charged.",
+   "level": "2-3",
+   "shape": "numerical",
+   "n_all": 10,
+   "n_2019_26": 10,
+   "years": {
+    "2019": 1,
+    "2020": 3,
+    "2022": 1,
+    "2023": 2,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.96,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-W85pbBiIRQT1tpU08viHA",
+    "jee-hostserver001-TOEYT0qdXMT1XVm1IV7k9k2k5feant1",
+    "jee-hostserver001-WZn2bepXulzyRgAsdAjgy2xukfakors2",
+    "jee-hostserver001-diJPB66bx97pr0xEkxjgy2xukev4tlaz",
+    "jee-hostserver001-1l57qtmj2",
+    "jee-hostserver001-1ldr39c2q",
+    "jee-hostserver001-1lgyredx6",
+    "jee-hostserver001-1lsgxeosz",
+    "jee-hostserver001-lsbl4bgb",
+    "pyq-jm-2026-04-06-s2-phy-40"
+   ],
+   "topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "subtopic": "Charge sharing between capacitors: common potential and energy loss",
+   "n_real_19_26": 10,
+   "real_levels": {
+    "easy": 5,
+    "medium": 5,
+    "hard": 0
+   },
+   "pic_share": 10,
+   "bhokal_topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "bhokal_subtopic": "Charge sharing between capacitors: common potential and energy loss",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 10,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 2,
+   "test_count_reason": "important: asked 10 times in 2019-26 (cut 7)",
+   "variants": [
+    "energy lost when a charged capacitor joins an equal uncharged one",
+    "loss as a fraction of initial energy for different capacitors",
+    "energy lost from potential and energy data",
+    "numerical: 900 μF at 100 V joined to another capacitor"
+   ],
+   "anchor": "jee-hostserver001-1ldr39c2q",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldr39c2q",
+    "medium": "pyq-jm-2026-04-06-s2-phy-40"
+   }
+  },
+  {
+   "id": "EP39",
+   "name": "Charge sharing with opposite polarity",
+   "deciding_idea": "Joining + to − cancels charge: net Q = |C1V1 − C2V2|, common V = Q/(C1+C2); zero final potential needs C1V1 = C2V2.",
+   "trap": "Adding the charges as if same polarity.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2013": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.317,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-b26FDjxWYnZBwJ5B",
+    "jee-hostserver001-kTuGSfbhwGMLqOtALhjgy2xukff4pjif"
+   ],
+   "topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "subtopic": "Charge sharing between capacitors: common potential and energy loss",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "bhokal_subtopic": "Charge sharing between capacitors: common potential and energy loss",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "common potential after joining opposite polarities",
+    "condition for zero final potential, C1V1 = C2V2"
+   ],
+   "anchor": "jee-hostserver001-kTuGSfbhwGMLqOtALhjgy2xukff4pjif",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-kTuGSfbhwGMLqOtALhjgy2xukff4pjif"
+   }
+  },
+  {
+   "id": "EP40",
+   "name": "Isolated parallel capacitors with one filled by a dielectric afterwards",
+   "deciding_idea": "After the battery is removed the total charge is fixed; filling one capacitor raises its C to KC, so the new common V = total Q/(KC1 + C2).",
+   "trap": "Reusing the old V or conserving V; forgetting charge redistributes between the capacitors.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.947,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Hqztj32RwUv4gdbjQCirt",
+    "jee-hostserver001-1krywprsj",
+    "jee-hostserver001-1l6f5t9f9"
+   ],
+   "topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "subtopic": "Charge sharing between capacitors: common potential and energy loss",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Combinations of Capacitors, Energy and Charge Sharing",
+   "bhokal_subtopic": "Charge sharing between capacitors: common potential and energy loss",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "parallel capacitors charged, battery removed, then one filled with a dielectric: new common V",
+    "two capacitors C and nC, new voltage after filling one",
+    "new energy or charge on each"
+   ],
+   "anchor": "jee-hostserver001-1l6f5t9f9",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6f5t9f9"
+   }
+  },
+  {
+   "id": "EP41",
+   "name": "Steady state: capacitor across one resistor or branch",
+   "deciding_idea": "In steady state no current flows in the capacitor branch (treat it as a break, a resistor in series with it drops nothing); the capacitor's V equals the drop across the element it sits across; then Q = CV, U = ½CV².",
+   "trap": "Using the battery emf instead of the resistor's drop; counting a resistor that is in the dead capacitor branch; ignoring internal resistance.",
+   "level": "2",
+   "shape": "chain",
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2019": 1,
+    "2021": 2,
+    "2022": 1,
+    "2023": 1,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 5.537,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-KK0gyQH82W8shqIoykYob",
+    "jee-hostserver001-1kte0dvz3",
+    "pyq-jm-2021-08-31-s1-q27",
+    "pyq-jm-2022-07-27-s2-phy-25",
+    "pyq-jm-2023-04-13-s2-q56",
+    "pyq-jm-2026-01-21-s2-q43",
+    "pyq-jm-2026-04-05-s2-q37",
+    "pyq-jm-2026-04-08-s2-phy-49"
+   ],
+   "topic": "Capacitors in DC Circuits",
+   "subtopic": "Capacitor in a steady-state circuit with resistors and batteries",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 1,
+    "medium": 6,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Capacitors in DC Circuits",
+   "bhokal_subtopic": "Capacitor in a steady-state circuit with resistors and batteries",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "circuit with battery, resistors and a capacitor in one branch"
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 7)",
+   "variants": [
+    "charge on a capacitor across one resistor in steady state",
+    "charge on the upper plate for a given circuit",
+    "potential difference across the capacitor in a steady-state circuit",
+    "HARD: more than one branch in the circuit, find charge"
+   ],
+   "anchor": "pyq-jm-2026-01-21-s2-q43",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2026-01-21-s2-q43-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-08-31-s1-q27",
+    "medium": "pyq-jm-2026-01-21-s2-q43",
+    "hard": "pyq-jm-2026-04-08-s2-phy-49"
+   }
+  },
+  {
+   "id": "EP42",
+   "name": "Steady-state circuit: capacitors between nodes of a resistor network",
+   "deciding_idea": "Find node potentials of the resistor network with capacitor branches removed; the capacitor (or series pair, with a galvanometer or a shorting wire) takes the potential difference between its two nodes.",
+   "trap": "Assuming a capacitor across a diagonal sees the battery voltage; missing that a wire or zero-current galvanometer shorts a branch.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 3
+   },
+   "last": 2024,
+   "importance": 1.92,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lsf29y5g",
+    "pyq-jm-2024-01-29-s2-q51",
+    "pyq-jm-2024-02-01-s2-phy-15"
+   ],
+   "topic": "Capacitors in DC Circuits",
+   "subtopic": "Capacitor in a steady-state circuit with resistors and batteries",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 67,
+   "bhokal_topic": "Capacitors in DC Circuits",
+   "bhokal_subtopic": "Capacitor in a steady-state circuit with resistors and batteries",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "resistor network with a capacitor, galvanometer or a shorting wire between nodes"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "HARD: capacitor between two nodes of a resistor network",
+    "HARD: galvanometer in a circuit with capacitors, ratio of charges",
+    "HARD: square loop wire with a battery and an internal resistance, charge on a capacitor"
+   ],
+   "anchor": "pyq-jm-2024-01-29-s2-q51",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2024-01-29-s2-q51-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2024-01-29-s2-q51"
+   }
+  },
+  {
+   "id": "EP43",
+   "name": "RC circuit: exponential charging and discharging, time constant RC (formula or graph)",
+   "deciding_idea": "Discharge q = q0·e^(−t/RC) (V and E fall the same way, U ∝ q² falls twice as fast); charging V = V0(1 − e^(−t/RC)); time for a fraction = RC·ln(ratio); on a graph τ is where the value is 37% (discharge) or 63% (charge), and the curve never jumps or runs straight.",
+   "trap": "Using the same time for energy and charge fractions; mixing the charging and discharging forms; reading τ at the half value; ln 2 versus ½.",
+   "level": "2",
+   "shape": "numerical",
+   "n_all": 8,
+   "n_2019_26": 6,
+   "years": {
+    "2010": 1,
+    "2012": 1,
+    "2020": 1,
+    "2021": 3,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.367,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-HtWT6Zb6CiRWcsU2",
+    "jee-hostserver001-C9HGa3gABDwNQm4vob1qpqahkk8fhkhtw",
+    "pyq-jm-2020-09-06-s1-q11",
+    "jee-hostserver001-1kryupm2e",
+    "jee-hostserver001-1ktmpgub8",
+    "pyq-jm-2021-07-27-s1-phy-07",
+    "jee-hostserver001-1l54uvv2l",
+    "jee-hostserver001-lv7v4hb7"
+   ],
+   "topic": "Capacitors in DC Circuits",
+   "subtopic": "Charging and discharging an RC circuit: time constant",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 33,
+   "bhokal_topic": "Capacitors in DC Circuits",
+   "bhokal_subtopic": "Charging and discharging an RC circuit: time constant",
+   "topic_source": "model",
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "graph of voltage or charge against time"
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "variety: time for the field or charge to fall to a fraction (log); charging current or voltage after some time; graph of V against t for charging and discharging; HARD: capacitor discharging while a decaying sample is linked (time constants compared)",
+   "variants": [
+    "time for the field or charge to fall to a fraction (log)",
+    "charging current or voltage after some time",
+    "graph of V against t for charging and discharging",
+    "HARD: capacitor discharging while a decaying sample is linked (time constants compared)",
+    "energy falling to a fraction in time"
+   ],
+   "anchor": "jee-hostserver001-lv7v4hb7",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1kryupm2e",
+    "medium": "jee-hostserver001-lv7v4hb7",
+    "hard": "pyq-jm-2021-07-27-s1-phy-07"
+   }
+  },
+  {
+   "id": "EP45",
+   "name": "Field from a potential function or V–x graph: E = −dV/dx (each component)",
+   "deciding_idea": "E_x = −∂V/∂x, E_y = −∂V/∂y: differentiate V with respect to each coordinate, put in the point, keep the minus sign; on a V–x graph E is minus the slope; E points towards falling V.",
+   "trap": "Dropping the minus sign; differentiating one variable only; giving the magnitude when a vector is asked.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "2026 held-out Q185; asked several times before (field from V(x,y,z), V–x graph)",
+   "question_ids": [
+    "pyq-jm-2026-04-06-s2-phy-37"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Relation between electric field and potential: E = -dV/dx and gradient",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Relation between electric field and potential: E = -dV/dx and gradient",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "field components from V = 5(x²-y²) at a point",
+    "field from a V-x graph slope"
+   ],
+   "anchor": "pyq-jm-2026-04-06-s2-phy-37",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2026-04-06-s2-phy-37.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-06-s2-phy-37"
+   }
+  },
+  {
+   "id": "EP46",
+   "name": "Potential difference and work in a position-dependent field: ΔV = −∫E·dr",
+   "deciding_idea": "For a field that changes with position integrate each component between the end points: V_B − V_A = −∫E_x dx − ∫E_y dy − ∫E_z dz; work by the field = q∫E·dr, independent of the path.",
+   "trap": "Multiplying E at one point by the distance as if the field were uniform; sign of ΔV; wrong order of limits.",
+   "level": "2-3",
+   "shape": "numerical",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 2.5,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "2026 held-out Q167, Q184",
+   "question_ids": [
+    "pyq-jm-2026-01-22-s1-q40",
+    "pyq-jm-2026-04-06-s1-q49"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Relation between electric field and potential: E = -dV/dx and gradient",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Relation between electric field and potential: E = -dV/dx and gradient",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "work done in a field E = Ax i + By j between two points",
+    "potential difference by integrating each component"
+   ],
+   "anchor": "pyq-jm-2026-01-22-s1-q40",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2026-01-22-s1-q40.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s1-q40"
+   }
+  },
+  {
+   "id": "EP47",
+   "name": "Potential energy of charges in an external field: qV(r), plus the pair term",
+   "deciding_idea": "A charge at a point of external potential V has energy qV; for two charges U = q1V(r1) + q2V(r2) + kq1q2/r12, with V(r) of the external field found first (for E = A/r², V = A/r).",
+   "trap": "Leaving out the mutual pair term or the external terms; using E instead of V; sign of the negative charge's term.",
+   "level": "2-3",
+   "shape": "numerical",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "NCERT section 2.8 (example 2.5); 2026 held-out Q173 (drafter had it in EP10)",
+   "question_ids": [
+    "pyq-jm-2026-01-23-s2-q41"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Electrostatic potential energy of a system of point charges",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Electrostatic potential energy of a system of point charges",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "HARD: two charges in an external field, energy = qV plus pair term"
+   ],
+   "anchor": "pyq-jm-2026-01-23-s2-q41",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2026-01-23-s2-q41.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-23-s2-q41"
+   }
+  },
+  {
+   "id": "EP48",
+   "name": "Potential of several point charges by scalar addition; point of zero potential",
+   "deciding_idea": "Add kq/r of every charge with its sign and no directions; V can be non-zero where E is zero (centre of a regular polygon of like charges) and zero where E is not (between unlike charges: q1/r1 = |q2|/r2, one point inside and one outside the pair).",
+   "trap": "Adding like vectors so that symmetric contributions cancel; finding only one of the two zero-potential points; mixing up E = 0 and V = 0.",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "2026 held-out Q168 (drafter had it in EP03); NCERT example 2.2; a standard paper item",
+   "question_ids": [
+    "pyq-jm-2026-01-22-s2-q37"
+   ],
+   "topic": "Electric Potential and Potential Energy",
+   "subtopic": "Electric potential of point charges and systems of charges",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "bhokal_topic": "Electric Potential and Potential Energy",
+   "bhokal_subtopic": "Electric potential of point charges and systems of charges",
+   "topic_source": "model",
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "regular polygon with equal charges at its vertices"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "potential at the centre of a pentagon of like charges (E zero, V not)",
+    "point where V is zero"
+   ],
+   "anchor": "pyq-jm-2026-01-22-s2-q37",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2026-01-22-s2-q37-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-22-s2-q37"
+   }
+  },
+  {
+   "id": "EP49",
+   "name": "Earthed conductor in a system: V = 0 fixes its charge",
+   "deciding_idea": "Earthing does not make the charge zero, it makes the potential zero: write the conductor's potential as the sum of all kq/r and set it to zero to find the charge that flows (earthed outer shell around charge q takes −q; earthed inner shell of radius a inside a shell of radius b with charge Q takes −Qa/b).",
+   "trap": "Putting the charge of the earthed body equal to zero; assuming an earthed inner shell takes −Q.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus / standard; Bhokal skill 'Earthing and concentric conducting shells' exists but no stored question earths a shell; teacher to confirm a JEE Main year",
+   "question_ids": [],
+   "topic": "",
+   "subtopic": "",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "bhokal",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "earthed sphere near a point charge: induced charge from V = 0",
+    "earthed shell around a charged sphere"
+   ]
+  },
+  {
+   "id": "EP50",
+   "name": "Capacitors in series: voltage shared as 1/C, safe maximum voltage of the combination",
+   "deciding_idea": "Series capacitors carry the same charge, so V divides inversely as C and the smallest C (or lowest rating) breaks first: the largest safe Q is the smallest of C_i·V_i(max), and V_max = Q_safe/C_eq.",
+   "trap": "Adding the individual voltage ratings; assuming equal voltage on each.",
+   "level": "2-3",
+   "shape": "numerical",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus / standard (NCERT exercise type on rated capacitors); teacher to confirm a JEE Main year",
+   "question_ids": [],
+   "topic": "",
+   "subtopic": "",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "bhokal",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "voltage division across series capacitors of different C",
+    "maximum safe voltage of a series pair from the ratings"
+   ]
+  },
+  {
+   "id": "EP51",
+   "name": "Capacitor circuit with more than one battery or a switch: loop rule and charge conservation on isolated plates",
+   "deciding_idea": "Write Σ(q/C) = Σ emf round each loop and keep the total charge on every isolated set of plates (island) fixed; charge that flows through a switch or battery = change in the charge of the plate joined to it.",
+   "trap": "Treating the capacitors as plain series/parallel when two batteries act; forgetting charge already on the plates before the switch is closed.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus / standard: capacitor circuits with a switch moved or a second cell appear in JEE Main (2019-2022 shifts); not in Bhokal's set here, teacher to confirm",
+   "question_ids": [],
+   "topic": "",
+   "subtopic": "",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "bhokal",
+   "picture": {
+    "need": "yes",
+    "share": 0,
+    "what": "circuit with two batteries, capacitors and a switch"
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "circuit with two batteries and capacitors, charges from the loop rule",
+    "switch closed: charge flowing through it from conservation on isolated plates"
+   ]
+  },
+  {
+   "id": "EP52",
+   "name": "Electric force plus gravity: effective gravity and constant-force motion",
+   "deciding_idea": "A uniform field adds a constant force qE: use g_eff as the vector sum of g and qE/m (pendulum period, straight path from rest), or resolve forces on an incline with friction, or balance qE against weight for an oil drop.",
+   "trap": "Adding g and qE/m arithmetically instead of as vectors; forgetting the change in normal force and friction on an incline.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Coulomb's Law and Electric Field of Point Charges",
+   "subtopic": "Charged particle in a uniform electric field: acceleration and path",
+   "topic_source": "model",
+   "variants": [
+    "pendulum bob between capacitor plates: period with g_eff",
+    "charged mass released from a table edge in a horizontal field: trajectory",
+    "HARD: block on an incline in a horizontal field with friction",
+    "HARD: oil drop balanced between horizontal plates"
+   ],
+   "test_count_model": 2,
+   "picture": {
+    "need": "yes",
+    "share": 75,
+    "what": "pendulum between plates, block on an incline in a horizontal field, or mass leaving a table edge"
+   },
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "beyond_nta_text: asked 2019, 2020, 2021, 2026 (the sister Electric Charges and Fields map also holds the idea as EF30/31/33)",
+   "question_ids": [
+    "jee-hostserver001-q8jqIBO8zn1wh5ntAT3rsa0w2w9jwzlnauu",
+    "pyq-jm-2020-09-02-s2-q03",
+    "jee-hostserver001-inrVo1wwTLtiVNCR161klum8c8m",
+    "pyq-jm-2026-04-02-s2-q39"
+   ],
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.05,
+   "asked_2019_26": true,
+   "bhokal_topic": "Coulomb's Law and Electric Field of Point Charges",
+   "bhokal_subtopic": "Charged particle in a uniform electric field: acceleration and path",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 75,
+   "test_count": 2,
+   "test_count_reason": "variety: pendulum bob between capacitor plates: period with g_eff; charged mass released from a table edge in a horizontal field: trajectory; HARD: block on an incline in a horizontal field with friction; HARD: oil drop balanced between horizontal plates",
+   "anchor": "pyq-jm-2020-09-02-s2-q03",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electrostatic-potential-capacitance/anchor_imgs/pyq-jm-2020-09-02-s2-q03-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2020-09-02-s2-q03",
+    "hard": "jee-hostserver001-inrVo1wwTLtiVNCR161klum8c8m"
+   }
+  },
+  {
+   "id": "EP53",
+   "name": "Charged particle entering a transverse uniform field (deflection)",
+   "deciding_idea": "Components are independent: the component along the plates is unchanged (time = L/v_x), the perpendicular one gets a = qE/m; the path is a parabola inside and a straight tangent line outside.",
+   "trap": "Changing the horizontal speed; forgetting the straight-line path after the field; charge sign and mass of the electron.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Coulomb's Law and Electric Field of Point Charges",
+   "subtopic": "Charged particle in a uniform electric field: acceleration and path",
+   "topic_source": "model",
+   "variants": [
+    "electron between two plates: deflection or exit angle from length and speed",
+    "kinetic energy and angle of entry versus exit angle",
+    "HARD: particle moving along X entering a field region, find its path or speed"
+   ],
+   "test_count_model": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "particle entering the region between parallel plates with its path"
+   },
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "beyond_nta_text: asked 2020, 2021, 2025 (sister map EF32 holds the idea)",
+   "question_ids": [
+    "pyq-jm-2020-09-02-s1-q11",
+    "jee-hostserver001-8mMYaSEC4GjYUZ5vUt1klt27t1f",
+    "jee-hostserver001-m6qvbt5l"
+   ],
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.59,
+   "asked_2019_26": true,
+   "bhokal_topic": "Coulomb's Law and Electric Field of Point Charges",
+   "bhokal_subtopic": "Charged particle in a uniform electric field: acceleration and path",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 33,
+   "test_count": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6qvbt5l",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6qvbt5l",
+    "hard": "pyq-jm-2020-09-02-s1-q11"
+   }
+  },
+  {
+   "id": "EP54",
+   "name": "Flux through a closed surface: enclosed charge from Gauss's law",
+   "deciding_idea": "Flux through a closed surface = q_enclosed/ε0, so a surface round one plate of a charged capacitor carries Q/ε0 = CV/ε0; for a given flux density D the enclosed charge is the divergence of D times the small volume.",
+   "trap": "Taking the flux as zero for a surface round one plate; leaving out the ε0; forgetting the volume factor for a tiny enclosed region.",
+   "level": "2",
+   "shape": "chain",
+   "topic": "Electric Flux and Gauss's Law",
+   "subtopic": "Gauss's law for closed surfaces: flux and enclosed charge",
+   "topic_source": "model",
+   "variants": [
+    "flux through a closed surface enclosing the positive plate of a charged capacitor",
+    "charge enclosed in a tiny volume from a given flux density D (divergence)"
+   ],
+   "test_count_model": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "asked 2021, 2023 under this chapter's tag; Gauss's law is in the syllabus",
+   "question_ids": [
+    "jee-hostserver001-1lgswsttc",
+    "jee-hostserver001-1krsxmb0y"
+   ],
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.84,
+   "asked_2019_26": true,
+   "bhokal_topic": "Electric Flux and Gauss's Law",
+   "bhokal_subtopic": "Gauss's law for closed surfaces: flux and enclosed charge",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgswsttc",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgswsttc",
+    "medium": "jee-hostserver001-1krsxmb0y"
+   }
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 162,
+  "real_mix": {
+   "easy": 32,
+   "medium": 50,
+   "hard": 18
+  },
+  "real_pic_share": 34,
+  "anchor_mix": {
+   "easy": 32,
+   "medium": 50,
+   "hard": 18
+  },
+  "n_anchors": 60,
+  "types_in_scope": 63,
+  "types_test_count_2": 11,
+  "questions_if_all_asked": 74,
+  "types_picture_yes": 17,
+  "types_picture_depends": 9
+ },
+ "upgrade": {
+  "date": "2026-12-09",
+  "gap_notes": {
+   "Electric Dipole > Dipole in a non-uniform field: force from nearby charges and line charges": "out of the 2024+ syllabus: dipole near a line charge and the line-charge surface density belong to Electric Charges and Fields; not asked since 2021 (EP13b stays out of scope)",
+   "Capacitance and Dielectrics > Capacitance: definition, units and capacitance of an isolated conductor": "covered by EP18a; the one unplaced question (jee-hostserver001-1ks0klvx5, matching dimensional formulae) is a Bhokal mis-tag: belongs to Units and Dimensions",
+   "Coulomb's Law and Electric Field of Point Charges > Charged particle in a uniform electric field: acceleration and path": "covered by EP52 and EP53 (asked 2025, 2026)",
+   "Electric Flux and Gauss's Law > Gauss's law for closed surfaces: flux and enclosed charge": "covered by EP54"
+  },
+  "notes": "Added EP52, EP53 (force on a charged particle in a uniform field, asked 2025-26) and EP54 (flux through a closed surface) so no asked question is unplaced. EP16/EP17 stay as empty out-of-scope shells. 10 types carry test_count 2.",
+  "warnings": []
+ }
+}

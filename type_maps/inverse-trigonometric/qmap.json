@@ -1,0 +1,417 @@
+{
+"Q001": {
+"id": "jee-hostserver001-KkxLSqZpDRwCLbbj",
+"year": "2002",
+"skill": "Double and triple angle forms: 2tan\u207b\u00b9x, 2sin\u207b\u00b9x, 2cos\u207b\u00b9x, 3sin\u207b\u00b9x"
+},
+"Q002": {
+"id": "jee-hostserver001-uudnlgNnuCb2c1ku",
+"year": "2003",
+"skill": "Double and triple angle forms: 2tan\u207b\u00b9x, 2sin\u207b\u00b9x, 2cos\u207b\u00b9x, 3sin\u207b\u00b9x"
+},
+"Q003": {
+"id": "jee-hostserver001-VgRPBRM1vhbktxrx",
+"year": "2005",
+"skill": "Finding a value from a given relation between inverse trigonometric terms"
+},
+"Q004": {
+"id": "jee-hostserver001-1TDQHlhEobjkoJLP",
+"year": "2007",
+"skill": "Solving equations that add or subtract inverse trigonometric terms to a constant"
+},
+"Q005": {
+"id": "jee-hostserver001-IgvCQgf8GDVXARHa",
+"year": "2008",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q006": {
+"id": "jee-hostserver001-1AVHKdvqPiPIR7eBWvXeh",
+"year": "2017",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q007": {
+"id": "jee-hostserver001-59dUaVXasYJWZEiRdguhw",
+"year": "2019",
+"skill": "Solving equations that add or subtract inverse trigonometric terms to a constant"
+},
+"Q008": {
+"id": "jee-hostserver001-6LQjR16XBRAFABZMYrmun",
+"year": "2019",
+"skill": "Simplifying sin\u207b\u00b9(sin x), cos\u207b\u00b9(cos x), tan\u207b\u00b9(tan x) when x is outside the principal branch"
+},
+"Q009": {
+"id": "jee-hostserver001-8ggGtIclV7LzC4NVgY3rsa0w2w9jx6ge0vw",
+"year": "2019",
+"skill": "Sum and difference of inverse sines and inverse cosines"
+},
+"Q010": {
+"id": "jee-hostserver001-XPZSMXZi1ZlGHmdnVX3rsa0w2w9jx2gxojq",
+"year": "2019",
+"skill": "Finding a value from a given relation between inverse trigonometric terms"
+},
+"Q011": {
+"id": "jee-hostserver001-wQwDqvp4mARIPRuzLBD6U",
+"year": "2019",
+"skill": "Sum of inverse tangent series by telescoping"
+},
+"Q012": {
+"id": "jee-hostserver001-P82eExl9uoiR298CyCjgy2xukfg71qct",
+"year": "2020",
+"skill": "Sum of inverse tangent series by telescoping"
+},
+"Q013": {
+"id": "jee-hostserver001-UKJTY6DgHPShPaIPIOjgy2xukf0y124i",
+"year": "2020",
+"skill": "Sum and difference of inverse sines and inverse cosines"
+},
+"Q014": {
+"id": "jee-hostserver001-nLj5VndTCR1FFqA1CBjgy2xukewsg59s",
+"year": "2020",
+"skill": "Domain of a function containing inverse trigonometric functions"
+},
+"Q015": {
+"id": "jee-hostserver001-1krpwpsl7",
+"year": "2021",
+"skill": "Equations that force boundary values or have very limited range"
+},
+"Q016": {
+"id": "jee-hostserver001-1krrolzup",
+"year": "2021",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q017": {
+"id": "jee-hostserver001-1ktei3u10",
+"year": "2021",
+"skill": "Finding a value from a given relation between inverse trigonometric terms"
+},
+"Q018": {
+"id": "jee-hostserver001-1ktfwajo8",
+"year": "2021",
+"skill": "Range of a function containing inverse trigonometric functions"
+},
+"Q019": {
+"id": "jee-hostserver001-1ktnznemb",
+"year": "2021",
+"skill": "Simplifying sin\u207b\u00b9(sin x), cos\u207b\u00b9(cos x), tan\u207b\u00b9(tan x) when x is outside the principal branch"
+},
+"Q020": {
+"id": "jee-hostserver001-1nIy9Pldg3q5vC5Kur1kmjakoz4",
+"year": "2021",
+"skill": "Solving equations that add or subtract inverse trigonometric terms to a constant"
+},
+"Q021": {
+"id": "jee-hostserver001-j9QMKExBDBcaXztP8N1kmjbau49",
+"year": "2021",
+"skill": "Sum of inverse tangent series by telescoping"
+},
+"Q022": {
+"id": "jee-hostserver001-r1lgCyi2I37gkOBHCY1kmix729h",
+"year": "2021",
+"skill": "Solving equations that add or subtract inverse trigonometric terms to a constant"
+},
+"Q023": {
+"id": "jee-hostserver001-y6Fc34VqoMktCyXZqP1kmkm3flo",
+"year": "2021",
+"skill": "Greatest integer function inside inverse trigonometric functions"
+},
+"Q024": {
+"id": "pyq-jm-2021-02-24-s2-q74",
+"year": "2021",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q025": {
+"id": "pyq-jm-2021-02-25-s2-q79",
+"year": "2021",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q026": {
+"id": "pyq-jm-2021-02-26-s1-mat-A10",
+"year": "2021",
+"skill": "Finding a value from a given relation between inverse trigonometric terms"
+},
+"Q027": {
+"id": "pyq-jm-2021-02-26-s2-mat-A08",
+"year": "2021",
+"skill": "Infinite series and sequences linked with inverse trigonometric functions"
+},
+"Q028": {
+"id": "pyq-jm-2021-08-26-s2-q77",
+"year": "2021",
+"skill": "Sum of inverse tangent series by telescoping"
+},
+"Q029": {
+"id": "pyq-jm-2021-08-31-s2-q79",
+"year": "2021",
+"skill": "Domain of a function containing inverse trigonometric functions"
+},
+"Q030": {
+"id": "jee-hostserver001-1l5464te0",
+"year": "2022",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q031": {
+"id": "jee-hostserver001-1l5c13084",
+"year": "2022",
+"skill": "Maximum and minimum of expressions in powers of inverse trigonometric functions"
+},
+"Q032": {
+"id": "jee-hostserver001-1l5vzrho2",
+"year": "2022",
+"skill": "Complementary, negative-argument and reciprocal relations of inverse trigonometric functions"
+},
+"Q033": {
+"id": "jee-hostserver001-1l5w0n374",
+"year": "2022",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q034": {
+"id": "jee-hostserver001-1l6kib0jf",
+"year": "2022",
+"skill": "Greatest integer function inside inverse trigonometric functions"
+},
+"Q035": {
+"id": "jee-hostserver001-1l6m5b57u",
+"year": "2022",
+"skill": "Solving equations that add or subtract inverse trigonometric terms to a constant"
+},
+"Q036": {
+"id": "jee-hostserver001-1l6nm2vtd",
+"year": "2022",
+"skill": "Range of a function containing inverse trigonometric functions"
+},
+"Q037": {
+"id": "pyq-jm-2022-06-25-s2-mat-19",
+"year": "2022",
+"skill": "Principal value of an inverse trigonometric expression at standard angles"
+},
+"Q038": {
+"id": "pyq-jm-2022-06-26-s2-mat-19",
+"year": "2022",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q039": {
+"id": "pyq-jm-2022-06-27-s1-mat-19",
+"year": "2022",
+"skill": "Simplifying sin\u207b\u00b9(sin x), cos\u207b\u00b9(cos x), tan\u207b\u00b9(tan x) when x is outside the principal branch"
+},
+"Q040": {
+"id": "pyq-jm-2022-06-27-s2-mat-18",
+"year": "2022",
+"skill": "Sum of inverse tangent series by telescoping"
+},
+"Q041": {
+"id": "pyq-jm-2022-06-28-s2-mat-18",
+"year": "2022",
+"skill": "Sum of inverse tangent series by telescoping"
+},
+"Q042": {
+"id": "pyq-jm-2022-07-25-s2-mat-30",
+"year": "2022",
+"skill": "Finding a value from a given relation between inverse trigonometric terms"
+},
+"Q043": {
+"id": "pyq-jm-2022-07-26-s1-mat-19",
+"year": "2022",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q044": {
+"id": "pyq-jm-2022-07-26-s2-mat-16",
+"year": "2022",
+"skill": "Finding a value from a given relation between inverse trigonometric terms"
+},
+"Q045": {
+"id": "pyq-jm-2022-07-27-s1-mat-21",
+"year": "2022",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q046": {
+"id": "pyq-jm-2022-07-28-s1-mat-02",
+"year": "2022",
+"skill": "Domain of a function containing inverse trigonometric functions"
+},
+"Q047": {
+"id": "jee-hostserver001-1ldprk1i1",
+"year": "2023",
+"skill": "Simplifying sin\u207b\u00b9(sin x), cos\u207b\u00b9(cos x), tan\u207b\u00b9(tan x) when x is outside the principal branch"
+},
+"Q048": {
+"id": "jee-hostserver001-1ldv37zch",
+"year": "2023",
+"skill": "Solving equations that add or subtract inverse trigonometric terms to a constant"
+},
+"Q049": {
+"id": "jee-hostserver001-1ldyay4yl",
+"year": "2023",
+"skill": "Principal value of an inverse trigonometric expression at standard angles"
+},
+"Q050": {
+"id": "jee-hostserver001-1lgvqqyhz",
+"year": "2023",
+"skill": "Domain of a function containing inverse trigonometric functions"
+},
+"Q051": {
+"id": "jee-hostserver001-ldo7xp9f",
+"year": "2023",
+"skill": "Equations that force boundary values or have very limited range"
+},
+"Q052": {
+"id": "jee-hostserver001-lgnwv1sg",
+"year": "2023",
+"skill": "Domain of a function containing inverse trigonometric functions"
+},
+"Q053": {
+"id": "pyq-jm-2023-04-13-s1-q30",
+"year": "2023",
+"skill": "Solving equations that add or subtract inverse trigonometric terms to a constant"
+},
+"Q054": {
+"id": "pyq-jm-2023-04-13-s2-q30",
+"year": "2023",
+"skill": "Double and triple angle forms: 2tan\u207b\u00b9x, 2sin\u207b\u00b9x, 2cos\u207b\u00b9x, 3sin\u207b\u00b9x"
+},
+"Q055": {
+"id": "jee-hostserver001-jaoe38c1lscmv27h",
+"year": "2024",
+"skill": "Solving equations that add or subtract inverse trigonometric terms to a constant"
+},
+"Q056": {
+"id": "jee-hostserver001-jaoe38c1lsd4basi",
+"year": "2024",
+"skill": "Simplifying sin\u207b\u00b9(sin x), cos\u207b\u00b9(cos x), tan\u207b\u00b9(tan x) when x is outside the principal branch"
+},
+"Q057": {
+"id": "jee-hostserver001-jaoe38c1lse4tf9q",
+"year": "2024",
+"skill": "Finding a value from a given relation between inverse trigonometric terms"
+},
+"Q058": {
+"id": "jee-hostserver001-jaoe38c1lsfkxule",
+"year": "2024",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q059": {
+"id": "jee-hostserver001-luxwcnzi",
+"year": "2024",
+"skill": "Solving equations that add or subtract inverse trigonometric terms to a constant"
+},
+"Q060": {
+"id": "jee-hostserver001-lv0vxckz",
+"year": "2024",
+"skill": "Domain of a function containing inverse trigonometric functions"
+},
+"Q061": {
+"id": "jee-hostserver001-lv2erz4o",
+"year": "2024",
+"skill": "Finding a value from a given relation between inverse trigonometric terms"
+},
+"Q062": {
+"id": "jee-hostserver001-lvc57nxl",
+"year": "2024",
+"skill": "Sum and difference of inverse tangents: tan\u207b\u00b9x \u00b1 tan\u207b\u00b9y"
+},
+"Q063": {
+"id": "jee-hostserver001-m6qvbtij",
+"year": "2025",
+"skill": "Maximum and minimum of expressions in powers of inverse trigonometric functions"
+},
+"Q064": {
+"id": "jee-hostserver001-m6rib8xo",
+"year": "2025",
+"skill": "Greatest integer function inside inverse trigonometric functions"
+},
+"Q065": {
+"id": "jee-hostserver001-m6srmy7r",
+"year": "2025",
+"skill": "Simplifying sin\u207b\u00b9(sin x), cos\u207b\u00b9(cos x), tan\u207b\u00b9(tan x) when x is outside the principal branch"
+},
+"Q066": {
+"id": "jee-hostserver001-m6v43aqx",
+"year": "2025",
+"skill": "Sum and difference of inverse tangents: tan\u207b\u00b9x \u00b1 tan\u207b\u00b9y"
+},
+"Q067": {
+"id": "jee-hostserver001-m9fnusnf",
+"year": "2025",
+"skill": "Sum of inverse tangent series by telescoping"
+},
+"Q068": {
+"id": "jee-hostserver001-m9ghxm1z",
+"year": "2025",
+"skill": "Simplifying inverse trigonometric expressions by a trigonometric substitution"
+},
+"Q069": {
+"id": "jee2025-jee_main_2025_2401_s1_q25",
+"year": "2025",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q070": {
+"id": "jee2025-jee_main_2025_2901_s1_q23",
+"year": "2025",
+"skill": "Solving equations that add or subtract inverse trigonometric terms to a constant"
+},
+"Q071": {
+"id": "pyq-jm-2025-01-28-s1-mat-10",
+"year": "2025",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q072": {
+"id": "pyq-jm-2025-04-02-s2-mat-23",
+"year": "2025",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q073": {
+"id": "pyq-jm-2025-04-08-s2-mat-17",
+"year": "2025",
+"skill": "Simplifying inverse trigonometric expressions by a trigonometric substitution"
+},
+"Q074": {
+"id": "pyq-jm-2026-01-21-s1-q17",
+"year": "2026",
+"skill": "Domain of a function containing inverse trigonometric functions"
+},
+"Q075": {
+"id": "pyq-jm-2026-01-21-s2-q21",
+"year": "2026",
+"skill": "Maximum and minimum of expressions in powers of inverse trigonometric functions"
+},
+"Q076": {
+"id": "pyq-jm-2026-01-22-s1-q13",
+"year": "2026",
+"skill": "Solving equations that add or subtract inverse trigonometric terms to a constant"
+},
+"Q077": {
+"id": "pyq-jm-2026-01-22-s2-q03",
+"year": "2026",
+"skill": "Domain of a function containing inverse trigonometric functions"
+},
+"Q078": {
+"id": "pyq-jm-2026-01-24-s2-q09",
+"year": "2026",
+"skill": "Domain of a function containing inverse trigonometric functions"
+},
+"Q079": {
+"id": "pyq-jm-2026-01-28-s1-q22",
+"year": "2026",
+"skill": "Solving equations that add or subtract inverse trigonometric terms to a constant"
+},
+"Q080": {
+"id": "pyq-jm-2026-01-28-s2-q16",
+"year": "2026",
+"skill": "Trigonometric ratio of a sum or multiple of inverse trigonometric angles"
+},
+"Q081": {
+"id": "pyq-jm-2026-04-04-s1-q16",
+"year": "2026",
+"skill": "Simplifying inverse trigonometric expressions by a trigonometric substitution"
+},
+"Q082": {
+"id": "pyq-jm-2026-04-05-s1-q24",
+"year": "2026",
+"skill": "Sum of inverse tangent series by telescoping"
+},
+"Q083": {
+"id": "pyq-jm-2026-04-06-s1-q13",
+"year": "2026",
+"skill": "Sum and difference of inverse tangents: tan\u207b\u00b9x \u00b1 tan\u207b\u00b9y"
+}
+}

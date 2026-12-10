@@ -1,0 +1,143 @@
+[
+ {
+  "id": "det-ct-01",
+  "question": "Let $A=\\begin{bmatrix}1&2&3\\\\0&2&1\\\\0&0&-1\\end{bmatrix}$ and $B=\\operatorname{adj}(\\operatorname{adj}A)$. The sum of all the entries of the matrix $B-A$ is",
+  "options": {
+   "A": "$-72$",
+   "B": "$-24$",
+   "C": "$0$",
+   "D": "$24$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "det-ct-03",
+  "question": "Let $A$ be a $3\\times3$ real matrix such that $A^2=2A$ and $A\\neq2I$, where $I$ is the identity matrix of order $3$. Which one of the following is necessarily true?",
+  "options": {
+   "A": "$|A|=0$",
+   "B": "$|A|=8$",
+   "C": "$|A-2I|=0$",
+   "D": "$A=O$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "det-ct-05",
+  "question": "If $\\begin{vmatrix}x&y&z\\\\p&q&r\\\\a&b&c\\end{vmatrix}=4$, then $\\begin{vmatrix}y&z&x\\\\b+2q&c+2r&a+2p\\\\-3q&-3r&-3p\\end{vmatrix}$ is equal to",
+  "options": {
+   "A": "$-12$",
+   "B": "$-4$",
+   "C": "$12$",
+   "D": "$108$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "det-ct-07",
+  "question": "For all real $\\alpha,\\beta,\\gamma,\\delta$, the determinant $\\begin{vmatrix}\\cos\\alpha&\\cos(\\alpha+\\beta)&\\cos(\\alpha+2\\beta)\\\\\\cos\\gamma&\\cos(\\gamma+\\beta)&\\cos(\\gamma+2\\beta)\\\\\\cos\\delta&\\cos(\\delta+\\beta)&\\cos(\\delta+2\\beta)\\end{vmatrix}$ is equal to",
+  "options": {
+   "A": "$0$",
+   "B": "$1$",
+   "C": "$\\cos\\beta$",
+   "D": "$2\\cos\\beta$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "det-ct-09",
+  "question": "For non-zero real numbers $a,b,c$, let $\\Delta(x)=\\begin{vmatrix}x+a&x&x\\\\x&x+b&x\\\\x&x&x+c\\end{vmatrix}$. If $\\Delta(1)=11$ and $\\Delta(-1)=-5$, then $\\frac1a+\\frac1b+\\frac1c$ is equal to",
+  "options": {
+   "A": "$-\\frac{8}{3}$",
+   "B": "$\\frac{3}{8}$",
+   "C": "$\\frac{8}{3}$",
+   "D": "$\\frac{11}{3}$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "det-ct-11",
+  "question": "Let $f(\\theta)=\\begin{vmatrix}1&\\sin\\theta&1\\\\\\sin\\theta&1&\\cos\\theta\\\\1&\\cos\\theta&1\\end{vmatrix}$. The set of all values of $f(\\theta)$ for $\\theta\\in\\left[\\frac{\\pi}{6},\\frac{\\pi}{2}\\right]$ is",
+  "options": {
+   "A": "$[-2,\\,0]$",
+   "B": "$\\left[-1,\\,\\frac{\\sqrt3}{2}-1\\right]$",
+   "C": "$[-1,\\,0]$",
+   "D": "$[0,\\,1]$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "det-ct-13",
+  "question": "The points $A(k,\\,2k)$, $B(2,\\,3)$ and $C(4,\\,k)$ are the vertices of a triangle of area $3$ square units. The product of all the real values of $k$ is",
+  "options": {
+   "A": "$6$",
+   "B": "$18$",
+   "C": "$108$",
+   "D": "$135$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "det-ct-15",
+  "question": "If the system of equations $x+\\alpha y+2z=3$, $2x-y+z=1$, $4x+3y+\\beta z=7$ has infinitely many solutions, then $\\alpha\\beta$ is equal to",
+  "options": {
+   "A": "$3$",
+   "B": "$5$",
+   "C": "$8$",
+   "D": "$10$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "det-ct-17",
+  "question": "Consider the system of equations $x+2y-z=m$, $2x-y+3z=m^2$, $4x+3y+z=m+6$, where $m\\in\\mathbb{R}$. The sum of the squares of all the values of $m$ for which the system is consistent is",
+  "options": {
+   "A": "$4$",
+   "B": "$6$",
+   "C": "$12$",
+   "D": "$13$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "det-ct-19",
+  "question": "The system of equations $x+2y-z=0$, $3x-y+2z=0$, $kx+y+z=0$ has a non-trivial solution $(x,y,z)$. Then $k+\\dfrac{x+y}{z}$ is equal to",
+  "options": {
+   "A": "$-\\frac{26}{7}$",
+   "B": "$-\\frac{10}{21}$",
+   "C": "$\\frac{26}{7}$",
+   "D": "$\\frac{30}{7}$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "det-ct-21",
+  "question": "Consider the system of equations $x+2y-z=3$, $2x+y+z=3$, $y-z=1$. The number of its solutions $(x,y,z)$ for which $x,y,z$ are all integers and $x^2+y^2+z^2\\le30$ is",
+  "options": {
+   "A": "$1$",
+   "B": "$5$",
+   "C": "$6$",
+   "D": "$7$"
+  },
+  "kind": "mcq"
+ },
+ {
+  "id": "det-ct-23",
+  "question": "Let $A$ be a $3\\times3$ matrix with $|A|=2$, and let $M=\\operatorname{adj}\\big(\\operatorname{adj}(A^2)\\big)\\,(\\operatorname{adj}A)^{-1}$. If $|\\operatorname{adj}M|=2^{k}$, then $k$ is equal to ______.",
+  "kind": "numerical"
+ },
+ {
+  "id": "det-ct-25",
+  "question": "The number of $2\\times2$ matrices $A$ with integer entries such that $AA^{T}=10I$ and $|A|>0$ is ______.",
+  "kind": "numerical"
+ },
+ {
+  "id": "det-ct-27",
+  "question": "For $k=0,1,2,3,4$, let $S_k=1^k+2^k+4^k$. The value of $\\begin{vmatrix}S_0&S_1&S_2\\\\S_1&S_2&S_3\\\\S_2&S_3&S_4\\end{vmatrix}$ is ______.",
+  "kind": "numerical"
+ },
+ {
+  "id": "det-ct-29",
+  "question": "If the system of equations $x-y+2z=1$, $2x+y-z=4$, $x+5y+\\lambda z=\\mu$ has infinitely many solutions, then $\\lambda^2+\\mu^2$ is equal to ______.",
+  "kind": "numerical"
+ }
+]

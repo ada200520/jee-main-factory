@@ -1,0 +1,447 @@
+{
+"Q001": {
+"id": "jee-hostserver001-4sIot5QGUtwc9g6c",
+"year": "2003",
+"skill": "Dehydration of alcohols: E1 mechanism, Saytzeff rule, rearrangement, alkene versus ether"
+},
+"Q002": {
+"id": "jee-hostserver001-rKpvjN3h9RhkMatE",
+"year": "2003",
+"skill": "Hydrogen bonding and physical properties: boiling point, solubility and steam volatility"
+},
+"Q003": {
+"id": "jee-hostserver001-wD7xPfbcf8ctAFRK",
+"year": "2004",
+"skill": "Alcohols from carbonyl compounds: LiAlH4 and NaBH4 reduction, Grignard addition"
+},
+"Q004": {
+"id": "jee-hostserver001-7Mv4P7zHHsSe0WjW",
+"year": "2006",
+"skill": "Acidic character of alcohols and phenols: pKa order, substituent effects, reaction with Na and Grignard reagent"
+},
+"Q005": {
+"id": "pyq-aieee-2006-04-30-chem-p613c0n053",
+"year": "2006",
+"skill": "Electrophilic substitution in phenols and aryl ethers: bromination, nitration, sulphonation"
+},
+"Q006": {
+"id": "jee-hostserver001-4HLMIyteMTWXUX9g",
+"year": "2009",
+"skill": "Reimer-Tiemann and Kolbe-Schmidt reactions of phenol"
+},
+"Q007": {
+"id": "pyq-aieee-2010-04-25-chem-p605c1n017",
+"year": "2010",
+"skill": "Converting alcohols to alkyl halides: HX, Lucas reagent, PCl5, SOCl2 and red P with HI"
+},
+"Q008": {
+"id": "pyq-aieee-2011-05-01-chem-p605c0n015",
+"year": "2011",
+"skill": "Dehydration of alcohols: E1 mechanism, Saytzeff rule, rearrangement, alkene versus ether"
+},
+"Q009": {
+"id": "pyq-aieee-2011-05-01-chem-p610c1n020",
+"year": "2011",
+"skill": "Electrophilic substitution in phenols and aryl ethers: bromination, nitration, sulphonation"
+},
+"Q010": {
+"id": "jee-hostserver001-nzFCxAyY4jwP8rrB",
+"year": "2012",
+"skill": "Hydrogen bonding and physical properties: boiling point, solubility and steam volatility"
+},
+"Q011": {
+"id": "jee-hostserver001-OF4fQ69S9QNL7Qbo",
+"year": "2013",
+"skill": "Converting alcohols to alkyl halides: HX, Lucas reagent, PCl5, SOCl2 and red P with HI"
+},
+"Q012": {
+"id": "pyq-jm-2014-04-06-chem-p604c0n004",
+"year": "2014",
+"skill": "Oxidation of primary, secondary and tertiary alcohols: PCC, CrO3, KMnO4, Cu at 573 K"
+},
+"Q013": {
+"id": "pyq-jm-2014-04-06-chem-p648c0n001",
+"year": "2014",
+"skill": "Reimer-Tiemann and Kolbe-Schmidt reactions of phenol"
+},
+"Q014": {
+"id": "jee-hostserver001-0xVdcFmwK7EJXT4nkWYJI",
+"year": "2016",
+"skill": "Alcohols from carbonyl compounds: LiAlH4 and NaBH4 reduction, Grignard addition"
+},
+"Q015": {
+"id": "jee-hostserver001-tdjhEQYgwwe1qxvNtV9Ih",
+"year": "2016",
+"skill": "Acidic character of alcohols and phenols: pKa order, substituent effects, reaction with Na and Grignard reagent"
+},
+"Q016": {
+"id": "jee-hostserver001-0T30OIGXiLWPby3zBj4re",
+"year": "2019",
+"skill": "Alcohols from carbonyl compounds: LiAlH4 and NaBH4 reduction, Grignard addition"
+},
+"Q017": {
+"id": "pyq-jm-2019-01-09-s2-che-30",
+"year": "2019",
+"skill": "Preparation of phenol: cumene process, Dow process, diazonium salts, sulphonic acid fusion"
+},
+"Q018": {
+"id": "pyq-jm-2019-01-10-s2-che-30",
+"year": "2019",
+"skill": "Preparation of ethers: Williamson synthesis and choice of reagents"
+},
+"Q019": {
+"id": "pyq-jm-2019-01-11-s1-che-11",
+"year": "2019",
+"skill": "Electrophilic substitution in phenols and aryl ethers: bromination, nitration, sulphonation"
+},
+"Q020": {
+"id": "pyq-jm-2019-01-12-s2-che-07",
+"year": "2019",
+"skill": "Alcohols from carbonyl compounds: LiAlH4 and NaBH4 reduction, Grignard addition"
+},
+"Q021": {
+"id": "jee-hostserver001-3G6dabpylT237sDCoJ7k9k2k5h0ozpj",
+"year": "2020",
+"skill": "Acidic character of alcohols and phenols: pKa order, substituent effects, reaction with Na and Grignard reagent"
+},
+"Q022": {
+"id": "jee-hostserver001-T7Are9JtWbXBKZG9ekjgy2xukg4n4p3l",
+"year": "2020",
+"skill": "Reimer-Tiemann and Kolbe-Schmidt reactions of phenol"
+},
+"Q023": {
+"id": "pyq-jm-2020-09-02-s1-q43",
+"year": "2020",
+"skill": "Cleavage of ethers by HI and HBr: SN1 or SN2 and the site of cleavage"
+},
+"Q024": {
+"id": "pyq-jm-2020-09-02-s2-q43",
+"year": "2020",
+"skill": "Cleavage of ethers by HI and HBr: SN1 or SN2 and the site of cleavage"
+},
+"Q025": {
+"id": "pyq-jm-2020-09-02-s2-q45",
+"year": "2020",
+"skill": "Chemical tests to distinguish alcohols, phenols, acids, aldehydes and ketones"
+},
+"Q026": {
+"id": "pyq-jm-2020-09-04-s2-q44",
+"year": "2020",
+"skill": "Dehydration of alcohols: E1 mechanism, Saytzeff rule, rearrangement, alkene versus ether"
+},
+"Q027": {
+"id": "jee-hostserver001-1krq6uo5j",
+"year": "2021",
+"skill": "Alcohols from carbonyl compounds: LiAlH4 and NaBH4 reduction, Grignard addition"
+},
+"Q028": {
+"id": "jee-hostserver001-1ks1i6qcq",
+"year": "2021",
+"skill": "Dehydration of alcohols: E1 mechanism, Saytzeff rule, rearrangement, alkene versus ether"
+},
+"Q029": {
+"id": "jee-hostserver001-1kteci83s",
+"year": "2021",
+"skill": "Preparation of ethers: Williamson synthesis and choice of reagents"
+},
+"Q030": {
+"id": "jee-hostserver001-3S1G0WJPmCpX2z10Ng1klurc923",
+"year": "2021",
+"skill": "Chemical tests to distinguish alcohols, phenols, acids, aldehydes and ketones"
+},
+"Q031": {
+"id": "jee-hostserver001-NKOpVAGoGWm7IuwX5F1kludvp91",
+"year": "2021",
+"skill": "Hydrogen bonding and physical properties: boiling point, solubility and steam volatility"
+},
+"Q032": {
+"id": "jee-hostserver001-xsynSPB8peLQHp5nqg1kludyyt8",
+"year": "2021",
+"skill": "Chemical tests to distinguish alcohols, phenols, acids, aldehydes and ketones"
+},
+"Q033": {
+"id": "pyq-jm-2021-02-24-s1-q44",
+"year": "2021",
+"skill": "Converting alcohols to alkyl halides: HX, Lucas reagent, PCl5, SOCl2 and red P with HI"
+},
+"Q034": {
+"id": "pyq-jm-2021-02-24-s2-q50",
+"year": "2021",
+"skill": "Making and reducing aldehydes and ketones: Rosenmund, Stephen, Etard, Clemmensen, Wolff-Kishner"
+},
+"Q035": {
+"id": "pyq-jm-2021-02-26-s1-che-18",
+"year": "2021",
+"skill": "Electrophilic substitution in phenols and aryl ethers: bromination, nitration, sulphonation"
+},
+"Q036": {
+"id": "pyq-jm-2021-02-26-s2-che-14",
+"year": "2021",
+"skill": "Converting alcohols to alkyl halides: HX, Lucas reagent, PCl5, SOCl2 and red P with HI"
+},
+"Q037": {
+"id": "pyq-jm-2021-07-27-s1-che-A04",
+"year": "2021",
+"skill": "Dehydration of alcohols: E1 mechanism, Saytzeff rule, rearrangement, alkene versus ether"
+},
+"Q038": {
+"id": "pyq-jm-2021-07-27-s2-che-14",
+"year": "2021",
+"skill": "Converting alcohols to alkyl halides: HX, Lucas reagent, PCl5, SOCl2 and red P with HI"
+},
+"Q039": {
+"id": "pyq-jm-2021-08-26-s1-q46",
+"year": "2021",
+"skill": "Electrophilic substitution in phenols and aryl ethers: bromination, nitration, sulphonation"
+},
+"Q040": {
+"id": "pyq-jm-2021-08-26-s2-q50",
+"year": "2021",
+"skill": "Electrophilic substitution in phenols and aryl ethers: bromination, nitration, sulphonation"
+},
+"Q041": {
+"id": "pyq-jm-2021-08-27-s2-q41",
+"year": "2021",
+"skill": "Preparation of ethers: Williamson synthesis and choice of reagents"
+},
+"Q042": {
+"id": "pyq-jm-2021-08-31-s1-q46",
+"year": "2021",
+"skill": "Dehydration of alcohols: E1 mechanism, Saytzeff rule, rearrangement, alkene versus ether"
+},
+"Q043": {
+"id": "pyq-jm-2021-09-01-s2-q45",
+"year": "2021",
+"skill": "Alcohols from alkyl halides, esters and amines; manufacture and uses of methanol and ethanol"
+},
+"Q044": {
+"id": "jee-hostserver001-1l549ulcc",
+"year": "2022",
+"skill": "Acidic character of alcohols and phenols: pKa order, substituent effects, reaction with Na and Grignard reagent"
+},
+"Q045": {
+"id": "jee-hostserver001-1l54zeapq",
+"year": "2022",
+"skill": "Classification, IUPAC names and isomers of alcohols, phenols and ethers"
+},
+"Q046": {
+"id": "jee-hostserver001-1l58eqla0",
+"year": "2022",
+"skill": "Electrophilic substitution in phenols and aryl ethers: bromination, nitration, sulphonation"
+},
+"Q047": {
+"id": "jee-hostserver001-1l5bdivfj",
+"year": "2022",
+"skill": "Oxidation of primary, secondary and tertiary alcohols: PCC, CrO3, KMnO4, Cu at 573 K"
+},
+"Q048": {
+"id": "jee-hostserver001-1l6e1u9l1",
+"year": "2022",
+"skill": "Dehydration of alcohols: E1 mechanism, Saytzeff rule, rearrangement, alkene versus ether"
+},
+"Q049": {
+"id": "jee-hostserver001-1l6gqp075",
+"year": "2022",
+"skill": "Electrophilic substitution in phenols and aryl ethers: bromination, nitration, sulphonation"
+},
+"Q050": {
+"id": "jee-hostserver001-1l6i5icdc",
+"year": "2022",
+"skill": "Preparation of phenol: cumene process, Dow process, diazonium salts, sulphonic acid fusion"
+},
+"Q051": {
+"id": "pyq-jm-2022-06-25-s1-che-17",
+"year": "2022",
+"skill": "Preparation of phenol: cumene process, Dow process, diazonium salts, sulphonic acid fusion"
+},
+"Q052": {
+"id": "pyq-jm-2022-06-26-s2-che-13",
+"year": "2022",
+"skill": "Alcohols from alkenes: hydration, hydroboration-oxidation and oxymercuration-demercuration"
+},
+"Q053": {
+"id": "pyq-jm-2022-06-28-s2-che-14",
+"year": "2022",
+"skill": "Dehydration of alcohols: E1 mechanism, Saytzeff rule, rearrangement, alkene versus ether"
+},
+"Q054": {
+"id": "pyq-jm-2022-06-29-s2-che-30",
+"year": "2022",
+"skill": "Aldol condensation and Cannizzaro reaction: role of alpha-hydrogen"
+},
+"Q055": {
+"id": "pyq-jm-2022-07-27-s2-che-13",
+"year": "2022",
+"skill": "Cleavage of ethers by HI and HBr: SN1 or SN2 and the site of cleavage"
+},
+"Q056": {
+"id": "pyq-jm-2022-07-28-s1-che-15",
+"year": "2022",
+"skill": "Preparation of phenol: cumene process, Dow process, diazonium salts, sulphonic acid fusion"
+},
+"Q057": {
+"id": "pyq-jm-2022-07-28-s2-che-14",
+"year": "2022",
+"skill": "Cleavage of ethers by HI and HBr: SN1 or SN2 and the site of cleavage"
+},
+"Q058": {
+"id": "jee-hostserver001-1ldu1ahil",
+"year": "2023",
+"skill": "Properties of ethers: Lewis basicity, oxonium salts, peroxide formation"
+},
+"Q059": {
+"id": "jee-hostserver001-1ldukx6yj",
+"year": "2023",
+"skill": "Nucleophilic addition to aldehydes and ketones: HCN, NaHSO3, NH2OH, phenylhydrazine, 2,4-DNP"
+},
+"Q060": {
+"id": "jee-hostserver001-1lgvurueq",
+"year": "2023",
+"skill": "Alcohols from alkenes: hydration, hydroboration-oxidation and oxymercuration-demercuration"
+},
+"Q061": {
+"id": "jee-hostserver001-1lgyh8qi0",
+"year": "2023",
+"skill": "Preparation of ethers: Williamson synthesis and choice of reagents"
+},
+"Q062": {
+"id": "jee-hostserver001-1lh02rkk8",
+"year": "2023",
+"skill": "Hydrogen bonding and physical properties: boiling point, solubility and steam volatility"
+},
+"Q063": {
+"id": "pyq-jm-2023-04-08-s2-q75",
+"year": "2023",
+"skill": "Electrophilic substitution in phenols and aryl ethers: bromination, nitration, sulphonation"
+},
+"Q064": {
+"id": "jee-hostserver001-jaoe38c1lsc5fpk2",
+"year": "2024",
+"skill": "Acidic character of alcohols and phenols: pKa order, substituent effects, reaction with Na and Grignard reagent"
+},
+"Q065": {
+"id": "jee-hostserver001-jaoe38c1lscrdfwx",
+"year": "2024",
+"skill": "Chemical tests to distinguish alcohols, phenols, acids, aldehydes and ketones"
+},
+"Q066": {
+"id": "jee-hostserver001-jaoe38c1lse7anlk",
+"year": "2024",
+"skill": "Acidic character of alcohols and phenols: pKa order, substituent effects, reaction with Na and Grignard reagent"
+},
+"Q067": {
+"id": "jee-hostserver001-jaoe38c1lse7rplh",
+"year": "2024",
+"skill": "Acidic character of alcohols and phenols: pKa order, substituent effects, reaction with Na and Grignard reagent"
+},
+"Q068": {
+"id": "jee-hostserver001-jaoe38c1lsfpbasr",
+"year": "2024",
+"skill": "Reimer-Tiemann and Kolbe-Schmidt reactions of phenol"
+},
+"Q069": {
+"id": "jee-hostserver001-lv3xmax0",
+"year": "2024",
+"skill": "Acidic character of alcohols and phenols: pKa order, substituent effects, reaction with Na and Grignard reagent"
+},
+"Q070": {
+"id": "jee-hostserver001-lv7v49oe",
+"year": "2024",
+"skill": "Electrophilic substitution in phenols and aryl ethers: bromination, nitration, sulphonation"
+},
+"Q071": {
+"id": "pyq-jm-2024-01-27-s2-che-69",
+"year": "2024",
+"skill": "Alcohols from alkenes: hydration, hydroboration-oxidation and oxymercuration-demercuration"
+},
+"Q072": {
+"id": "pyq-jm-2024-01-27-s2-che-71",
+"year": "2024",
+"skill": "Cleavage of ethers by HI and HBr: SN1 or SN2 and the site of cleavage"
+},
+"Q073": {
+"id": "pyq-jm-2024-01-29-s2-q61",
+"year": "2024",
+"skill": "Acidic character of alcohols and phenols: pKa order, substituent effects, reaction with Na and Grignard reagent"
+},
+"Q074": {
+"id": "pyq-jm-2024-01-30-s2-che-02",
+"year": "2024",
+"skill": "Reimer-Tiemann and Kolbe-Schmidt reactions of phenol"
+},
+"Q075": {
+"id": "pyq-jm-2024-02-01-s2-che-11",
+"year": "2024",
+"skill": "Hydrogen bonding and physical properties: boiling point, solubility and steam volatility"
+},
+"Q076": {
+"id": "pyq-jm-2024-04-04-s2-che-06",
+"year": "2024",
+"skill": "Classification, IUPAC names and isomers of alcohols, phenols and ethers"
+},
+"Q077": {
+"id": "pyq-jm-2024-04-05-s2-che-10",
+"year": "2024",
+"skill": "Converting alcohols to alkyl halides: HX, Lucas reagent, PCl5, SOCl2 and red P with HI"
+},
+"Q078": {
+"id": "pyq-jm-2024-04-09-s1-che-17",
+"year": "2024",
+"skill": "Alcohols from alkenes: hydration, hydroboration-oxidation and oxymercuration-demercuration"
+},
+"Q079": {
+"id": "jee-hostserver001-m6t9xwxk",
+"year": "2025",
+"skill": "Hydrogen bonding and physical properties: boiling point, solubility and steam volatility"
+},
+"Q080": {
+"id": "jee-hostserver001-m9e5ja21",
+"year": "2025",
+"skill": "Hydrogen bonding and physical properties: boiling point, solubility and steam volatility"
+},
+"Q081": {
+"id": "pyq-jm-2025-04-04-s2-che-13",
+"year": "2025",
+"skill": "Alcohols from alkyl halides, esters and amines; manufacture and uses of methanol and ethanol"
+},
+"Q082": {
+"id": "pyq-jm-2026-01-22-s1-q66",
+"year": "2026",
+"skill": "Reimer-Tiemann and Kolbe-Schmidt reactions of phenol"
+},
+"Q083": {
+"id": "pyq-jm-2026-01-22-s2-q64",
+"year": "2026",
+"skill": "Alcohols from carbonyl compounds: LiAlH4 and NaBH4 reduction, Grignard addition"
+},
+"Q084": {
+"id": "pyq-jm-2026-01-23-s2-q54",
+"year": "2026",
+"skill": "Cleavage of ethers by HI and HBr: SN1 or SN2 and the site of cleavage"
+},
+"Q085": {
+"id": "pyq-jm-2026-01-24-s1-q53",
+"year": "2026",
+"skill": "Esterification and acetylation of alcohols and phenols"
+},
+"Q086": {
+"id": "pyq-jm-2026-01-24-s1-q59",
+"year": "2026",
+"skill": "Chemical tests to distinguish alcohols, phenols, acids, aldehydes and ketones"
+},
+"Q087": {
+"id": "pyq-jm-2026-01-28-s1-q66",
+"year": "2026",
+"skill": "Reimer-Tiemann and Kolbe-Schmidt reactions of phenol"
+},
+"Q088": {
+"id": "pyq-jm-2026-04-04-s1-q66",
+"year": "2026",
+"skill": "Acidic character of alcohols and phenols: pKa order, substituent effects, reaction with Na and Grignard reagent"
+},
+"Q089": {
+"id": "pyq-jm-2026-04-06-s2-che-66",
+"year": "2026",
+"skill": "Cleavage of ethers by HI and HBr: SN1 or SN2 and the site of cleavage"
+}
+}

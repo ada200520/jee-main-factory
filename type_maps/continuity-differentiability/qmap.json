@@ -1,0 +1,902 @@
+{
+"Q001": {
+"id": "jee-hostserver001-3Ip6iYJnQvKQ2klv",
+"year": "2002",
+"skill": "Functional equations f(x + y) = ... and their derivative"
+},
+"Q002": {
+"id": "jee-hostserver001-PmgTOqs8pMxk3diI",
+"year": "2003",
+"skill": "Special behaviour at zero: x^n sin(1/x), x|x| and exponentials of 1/x"
+},
+"Q003": {
+"id": "jee-hostserver001-0qO7zPDbm3sJgFcz",
+"year": "2004",
+"skill": "Trigonometric and inverse trigonometric limits by identities and substitution"
+},
+"Q004": {
+"id": "jee-hostserver001-jmcGBPjprXE1bdtL",
+"year": "2006",
+"skill": "Logarithmic differentiation"
+},
+"Q005": {
+"id": "jee-hostserver001-O9Pfkq9XuIbELScm",
+"year": "2007",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q006": {
+"id": "jee-hostserver001-01SDTRQZ8xp9Z4WJ",
+"year": "2008",
+"skill": "Special behaviour at zero: x^n sin(1/x), x|x| and exponentials of 1/x"
+},
+"Q007": {
+"id": "jee-hostserver001-lYKxaNHOCAaR6Yxj",
+"year": "2009",
+"skill": "Implicit differentiation"
+},
+"Q008": {
+"id": "jee-hostserver001-lmUN4HWdFdPr7roD",
+"year": "2011",
+"skill": "Derivative of an inverse function"
+},
+"Q009": {
+"id": "jee-hostserver001-vgUhS2v8cEKHz8Ex",
+"year": "2012",
+"skill": "Rolle's theorem: conditions, value of c and roots of the derivative"
+},
+"Q010": {
+"id": "jee-hostserver001-cOntCBTD82jRclEC",
+"year": "2013",
+"skill": "Derivatives of inverse trigonometric functions by substitution"
+},
+"Q011": {
+"id": "jee-hostserver001-mgG2EkWdjrRPzc2r",
+"year": "2014",
+"skill": "Derivative of an inverse function"
+},
+"Q012": {
+"id": "jee-hostserver001-RtZ9MK0tEqbtwJlp",
+"year": "2015",
+"skill": "Finding constants so a piecewise function is differentiable"
+},
+"Q013": {
+"id": "jee-hostserver001-dTkaSbOpd0NkpeiE",
+"year": "2016",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q014": {
+"id": "jee-hostserver001-hF8RmsEat5uIVIgrYz5HO",
+"year": "2016",
+"skill": "Finding constants so a piecewise function is differentiable"
+},
+"Q015": {
+"id": "jee-hostserver001-ktLYuFU6rv2nIELWJagcv",
+"year": "2016",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q016": {
+"id": "jee-hostserver001-a7PCNBHZY1NukfT9vwNCx",
+"year": "2017",
+"skill": "Proving differential relations among y, y' and y''"
+},
+"Q017": {
+"id": "jee-hostserver001-oPx9mrcOVu1a3ZqfY3d42",
+"year": "2017",
+"skill": "Finding a function from a relation involving f, f' and f(1/x)"
+},
+"Q018": {
+"id": "jee-hostserver001-yy401t5DTBxS3W73",
+"year": "2017",
+"skill": "Derivatives of inverse trigonometric functions by substitution"
+},
+"Q019": {
+"id": "jee-hostserver001-C8sdKeF0ryQ9Msh5eBUCc",
+"year": "2018",
+"skill": "Second derivative of explicit, implicit and parametric functions"
+},
+"Q020": {
+"id": "jee-hostserver001-DhiE82brjsITwGqGoJmYl",
+"year": "2018",
+"skill": "Derivatives of standard functions with product, quotient and chain rules"
+},
+"Q021": {
+"id": "jee-hostserver001-WaMVJei76O03McRXFgNSd",
+"year": "2018",
+"skill": "Derivatives of inverse trigonometric functions by substitution"
+},
+"Q022": {
+"id": "jee-hostserver001-ppH8dXaEhhGCho4t",
+"year": "2018",
+"skill": "Differentiability of |f(x)| and f(|x|): non-differentiable points"
+},
+"Q023": {
+"id": "jee-hostserver001-wztfeePIP7DfsJ4eiSWl3",
+"year": "2018",
+"skill": "Algebraic limits by factorising and rationalising"
+},
+"Q024": {
+"id": "jee-hostserver001-00UBMw9xgFLk3qTNH0S2d",
+"year": "2019",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q025": {
+"id": "jee-hostserver001-E1UPnoGMUo46JcFfe7wpS",
+"year": "2019",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q026": {
+"id": "jee-hostserver001-HrO6IQwQJN5Eo4N4zJ3rsa0w2w9jx220fw8",
+"year": "2019",
+"skill": "Derivatives of standard functions with product, quotient and chain rules"
+},
+"Q027": {
+"id": "jee-hostserver001-Ne604P2uiWuSdG4XwJ3rsa0w2w9jx5deh3j",
+"year": "2019",
+"skill": "Second derivative of explicit, implicit and parametric functions"
+},
+"Q028": {
+"id": "jee-hostserver001-OjgfQrxVeltiW0ZoZE3rsa0w2w9jwxut8on",
+"year": "2019",
+"skill": "Differentiability of |f(x)| and f(|x|): non-differentiable points"
+},
+"Q029": {
+"id": "jee-hostserver001-TCbtDz0RxmdD0SVTI218hoxe66ijvwvjoqb",
+"year": "2019",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q030": {
+"id": "jee-hostserver001-ghiwTEg0WvaIpfIxQkmJb",
+"year": "2019",
+"skill": "Second derivative of explicit, implicit and parametric functions"
+},
+"Q031": {
+"id": "jee-hostserver001-iZbnjQ958X1XbdDcn9Kdv",
+"year": "2019",
+"skill": "Differentiability of |f(x)| and f(|x|): non-differentiable points"
+},
+"Q032": {
+"id": "jee-hostserver001-nJGKt5gcnsbeag2W6jFE6",
+"year": "2019",
+"skill": "Derivatives of standard functions with product, quotient and chain rules"
+},
+"Q033": {
+"id": "jee-hostserver001-oMWsMZ2BcQMVesDBdN3ng",
+"year": "2019",
+"skill": "Implicit differentiation"
+},
+"Q034": {
+"id": "jee-hostserver001-txkv94d31U1ZqKVvm4wJ2",
+"year": "2019",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q035": {
+"id": "jee-hostserver001-udGIdarrHkh9036m2n3rsa0w2w9jxb3mi6x",
+"year": "2019",
+"skill": "Derivative of one function with respect to another"
+},
+"Q036": {
+"id": "jee-hostserver001-yrQAhYb5CYLwaNHm7fLB7",
+"year": "2019",
+"skill": "Points of discontinuity of modulus, greatest integer, fractional part and signum functions"
+},
+"Q037": {
+"id": "jee-hostserver001-DdF7R8tTzx4Kv40prc7k9k2k5khz7tx",
+"year": "2020",
+"skill": "Derivative of an inverse function"
+},
+"Q038": {
+"id": "jee-hostserver001-Dv3KDCMR2csVxH0QHWjgy2xukf8zrqqn",
+"year": "2020",
+"skill": "Implicit differentiation"
+},
+"Q039": {
+"id": "jee-hostserver001-JDlJzbuL7enwokKQJU7k9k2k5k6v2n8",
+"year": "2020",
+"skill": "Second derivative of explicit, implicit and parametric functions"
+},
+"Q040": {
+"id": "jee-hostserver001-Qnulz8PdgvmSS14jDPjgy2xukfg792co",
+"year": "2020",
+"skill": "Finding constants so a piecewise function is differentiable"
+},
+"Q041": {
+"id": "jee-hostserver001-fd5wbl11yciwuHmLja7k9k2k5e29bcc",
+"year": "2020",
+"skill": "Implicit differentiation"
+},
+"Q042": {
+"id": "jee-hostserver001-fskTSdIfHZmkcWjazCjgy2xukfak0lbu",
+"year": "2020",
+"skill": "Relation between continuity and differentiability, and domain of f'"
+},
+"Q043": {
+"id": "jee-hostserver001-hI9jZChLQ9ZIKlSkxWjgy2xukg38e1e8",
+"year": "2020",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q044": {
+"id": "jee-hostserver001-hdTiOWFqbqx1gGwexE7k9k2k5hiwqze",
+"year": "2020",
+"skill": "Lagrange's mean value theorem: applicability, value of c and inequalities"
+},
+"Q045": {
+"id": "jee-hostserver001-hojNfgyrlIYlVlbyLXjgy2xukf8zuozg",
+"year": "2020",
+"skill": "Functional equations f(x + y) = ... and their derivative"
+},
+"Q046": {
+"id": "jee-hostserver001-jKg7va9mIxQ9FIreIH7k9k2k5fnompn",
+"year": "2020",
+"skill": "Implicit differentiation"
+},
+"Q047": {
+"id": "jee-hostserver001-k2z9XqI4UQVKoU9SK7jgy2xukfxgleez",
+"year": "2020",
+"skill": "Special behaviour at zero: x^n sin(1/x), x|x| and exponentials of 1/x"
+},
+"Q048": {
+"id": "jee-hostserver001-kPxln5RHIGisQJ1WD17k9k2k5e4fsyg",
+"year": "2020",
+"skill": "Derivatives of standard functions with product, quotient and chain rules"
+},
+"Q049": {
+"id": "jee-hostserver001-o7hlhlRCMBt3fIKQdBjgy2xukezff9hs",
+"year": "2020",
+"skill": "Derivatives of inverse trigonometric functions by substitution"
+},
+"Q050": {
+"id": "jee-hostserver001-s3JCuNr7c41ktbzUE9jgy2xukfqf5mcc",
+"year": "2020",
+"skill": "Derivative of one function with respect to another"
+},
+"Q051": {
+"id": "jee-hostserver001-tmzgtioYKrhGyobz5kjgy2xukg38nmd4",
+"year": "2020",
+"skill": "Rolle's theorem: conditions, value of c and roots of the derivative"
+},
+"Q052": {
+"id": "jee-hostserver001-xrX2b9GpaeqoQ7utJtjgy2xukf0qq2t5",
+"year": "2020",
+"skill": "Second derivative of explicit, implicit and parametric functions"
+},
+"Q053": {
+"id": "jee-hostserver001-zx9Jvq6OgUw6bi7xYi7k9k2k5itocz7",
+"year": "2020",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q054": {
+"id": "pyq-jm-2020-09-02-s1-q59",
+"year": "2020",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q055": {
+"id": "jee-hostserver001-0uHZpf1JbjDDpEOZKe1kluxgk8f",
+"year": "2021",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q056": {
+"id": "jee-hostserver001-1krpzg126",
+"year": "2021",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q057": {
+"id": "jee-hostserver001-1krq1tmci",
+"year": "2021",
+"skill": "The 1-to-infinity form: limits of (1 + f(x))^g(x)"
+},
+"Q058": {
+"id": "jee-hostserver001-1krrqx6yp",
+"year": "2021",
+"skill": "Limits of sums and sequences as n tends to infinity"
+},
+"Q059": {
+"id": "jee-hostserver001-1krrwrbii",
+"year": "2021",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q060": {
+"id": "jee-hostserver001-1krrxiqlj",
+"year": "2021",
+"skill": "Finding constants or a function from a given limit"
+},
+"Q061": {
+"id": "jee-hostserver001-1krubclxp",
+"year": "2021",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q062": {
+"id": "jee-hostserver001-1krxlb5jm",
+"year": "2021",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q063": {
+"id": "jee-hostserver001-1ks0dcadh",
+"year": "2021",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q064": {
+"id": "jee-hostserver001-1ktbc8v27",
+"year": "2021",
+"skill": "Derivatives of inverse trigonometric functions by substitution"
+},
+"Q065": {
+"id": "jee-hostserver001-1ktbitz1b",
+"year": "2021",
+"skill": "Second derivative of explicit, implicit and parametric functions"
+},
+"Q066": {
+"id": "jee-hostserver001-1ktcxxctq",
+"year": "2021",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q067": {
+"id": "jee-hostserver001-1ktipaq58",
+"year": "2021",
+"skill": "Differentiability of |f(x)| and f(|x|): non-differentiable points"
+},
+"Q068": {
+"id": "jee-hostserver001-1ktk9w00p",
+"year": "2021",
+"skill": "Rolle's theorem: conditions, value of c and roots of the derivative"
+},
+"Q069": {
+"id": "jee-hostserver001-G51JVSYGYUdeZKBExi1klt9xprc",
+"year": "2021",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q070": {
+"id": "jee-hostserver001-VY62ViQI22I2zXz9wn1kmhxcjph",
+"year": "2021",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q071": {
+"id": "jee-hostserver001-Xf9fFqIdYJZD5on2nB1kmm49510",
+"year": "2021",
+"skill": "Functional equations f(x + y) = ... and their derivative"
+},
+"Q072": {
+"id": "jee-hostserver001-dTxhqnR9k40ZyMN5n31kmizqg2q",
+"year": "2021",
+"skill": "Continuity of sums, products, quotients and composites of functions"
+},
+"Q073": {
+"id": "jee-hostserver001-latsm1x3m4CNbZCrVO1kmknb7se",
+"year": "2021",
+"skill": "Limits of sums and sequences as n tends to infinity"
+},
+"Q074": {
+"id": "jee-hostserver001-nOdMVjSHQppilEI1PC1kmlj3ysh",
+"year": "2021",
+"skill": "Finding constants so a piecewise function is differentiable"
+},
+"Q075": {
+"id": "pyq-jm-2021-02-24-s1-q69",
+"year": "2021",
+"skill": "Points of discontinuity of modulus, greatest integer, fractional part and signum functions"
+},
+"Q076": {
+"id": "pyq-jm-2021-02-25-s1-mat-06",
+"year": "2021",
+"skill": "Differentiability of |f(x)| and f(|x|): non-differentiable points"
+},
+"Q077": {
+"id": "pyq-jm-2021-02-26-s1-mat-16",
+"year": "2021",
+"skill": "Trigonometric and inverse trigonometric limits by identities and substitution"
+},
+"Q078": {
+"id": "pyq-jm-2021-03-17-s1-q89",
+"year": "2021",
+"skill": "Derivatives of inverse trigonometric functions by substitution"
+},
+"Q079": {
+"id": "pyq-jm-2021-03-18-s2-q72",
+"year": "2021",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q080": {
+"id": "pyq-jm-2021-07-22-s2-q65",
+"year": "2021",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q081": {
+"id": "pyq-jm-2021-07-25-s1-q65",
+"year": "2021",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q082": {
+"id": "pyq-jm-2021-07-25-s2-q72",
+"year": "2021",
+"skill": "Differentiability at a point: first principles, LHD and RHD"
+},
+"Q083": {
+"id": "pyq-jm-2021-07-25-s2-q90",
+"year": "2021",
+"skill": "Finding constants or a function from a given limit"
+},
+"Q084": {
+"id": "pyq-jm-2021-07-27-s1-mat-17",
+"year": "2021",
+"skill": "Limits of sums and sequences as n tends to infinity"
+},
+"Q085": {
+"id": "pyq-jm-2021-08-26-s1-q82",
+"year": "2021",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q086": {
+"id": "pyq-jm-2021-08-27-s1-q84",
+"year": "2021",
+"skill": "Proving differential relations among y, y' and y''"
+},
+"Q087": {
+"id": "pyq-jm-2021-08-27-s2-q67",
+"year": "2021",
+"skill": "Derivatives of inverse trigonometric functions by substitution"
+},
+"Q088": {
+"id": "pyq-jm-2021-08-31-s1-q68",
+"year": "2021",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q089": {
+"id": "jee-hostserver001-1l54ubqt9",
+"year": "2022",
+"skill": "Rolle's theorem: conditions, value of c and roots of the derivative"
+},
+"Q090": {
+"id": "jee-hostserver001-1l55hacch",
+"year": "2022",
+"skill": "Continuity of sums, products, quotients and composites of functions"
+},
+"Q091": {
+"id": "jee-hostserver001-1l56u56af",
+"year": "2022",
+"skill": "Derivative of an inverse function"
+},
+"Q092": {
+"id": "jee-hostserver001-1l57o8xuz",
+"year": "2022",
+"skill": "Proving differential relations among y, y' and y''"
+},
+"Q093": {
+"id": "jee-hostserver001-1l589h9sz",
+"year": "2022",
+"skill": "Finding constants so a piecewise function is differentiable"
+},
+"Q094": {
+"id": "jee-hostserver001-1l58f5paa",
+"year": "2022",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q095": {
+"id": "jee-hostserver001-1l58gt0p9",
+"year": "2022",
+"skill": "Functional equations f(x + y) = ... and their derivative"
+},
+"Q096": {
+"id": "jee-hostserver001-1l59l625z",
+"year": "2022",
+"skill": "Continuity of sums, products, quotients and composites of functions"
+},
+"Q097": {
+"id": "jee-hostserver001-1l5ai1at2",
+"year": "2022",
+"skill": "Derivative of an inverse function"
+},
+"Q098": {
+"id": "jee-hostserver001-1l5ai4x49",
+"year": "2022",
+"skill": "Finding a function from a relation involving f, f' and f(1/x)"
+},
+"Q099": {
+"id": "jee-hostserver001-1l5b7z89d",
+"year": "2022",
+"skill": "Points of discontinuity of modulus, greatest integer, fractional part and signum functions"
+},
+"Q100": {
+"id": "jee-hostserver001-1l5banuqb",
+"year": "2022",
+"skill": "Derivatives of inverse trigonometric functions by substitution"
+},
+"Q101": {
+"id": "jee-hostserver001-1l5c2bcte",
+"year": "2022",
+"skill": "Points of discontinuity of modulus, greatest integer, fractional part and signum functions"
+},
+"Q102": {
+"id": "jee-hostserver001-1l5w0zq08",
+"year": "2022",
+"skill": "Finding constants or a function from a given limit"
+},
+"Q103": {
+"id": "jee-hostserver001-1l6dv4a68",
+"year": "2022",
+"skill": "Finding constants or a function from a given limit"
+},
+"Q104": {
+"id": "jee-hostserver001-1l6dxbjjs",
+"year": "2022",
+"skill": "Differentiability of greatest integer and fractional part functions"
+},
+"Q105": {
+"id": "jee-hostserver001-1l6hy9kbq",
+"year": "2022",
+"skill": "Derivatives of exponential and logarithmic functions"
+},
+"Q106": {
+"id": "jee-hostserver001-1l6klla1m",
+"year": "2022",
+"skill": "Second derivative of explicit, implicit and parametric functions"
+},
+"Q107": {
+"id": "jee-hostserver001-1l6nlhfp1",
+"year": "2022",
+"skill": "Continuity of functions defined by a limit or an infinite series"
+},
+"Q108": {
+"id": "pyq-jm-2022-06-25-s2-mat-14",
+"year": "2022",
+"skill": "Parametric differentiation: dy/dx from x(t) and y(t)"
+},
+"Q109": {
+"id": "pyq-jm-2022-07-28-s2-mat-08",
+"year": "2022",
+"skill": "Second derivative of explicit, implicit and parametric functions"
+},
+"Q110": {
+"id": "jee-hostserver001-1ldo5zk2p",
+"year": "2023",
+"skill": "Logarithmic differentiation"
+},
+"Q111": {
+"id": "jee-hostserver001-1ldon088o",
+"year": "2023",
+"skill": "Derivatives of standard functions with product, quotient and chain rules"
+},
+"Q112": {
+"id": "jee-hostserver001-1ldoofa8p",
+"year": "2023",
+"skill": "Finding a function from a relation involving f, f' and f(1/x)"
+},
+"Q113": {
+"id": "jee-hostserver001-1ldr770hb",
+"year": "2023",
+"skill": "Functional equations f(x + y) = ... and their derivative"
+},
+"Q114": {
+"id": "jee-hostserver001-1ldswyfk5",
+"year": "2023",
+"skill": "Functional equations f(x + y) = ... and their derivative"
+},
+"Q115": {
+"id": "jee-hostserver001-1ldwx6r58",
+"year": "2023",
+"skill": "Finding a function from a relation involving f, f' and f(1/x)"
+},
+"Q116": {
+"id": "jee-hostserver001-1ldybn6xt",
+"year": "2023",
+"skill": "Special behaviour at zero: x^n sin(1/x), x|x| and exponentials of 1/x"
+},
+"Q117": {
+"id": "jee-hostserver001-1lgq0jgd2",
+"year": "2023",
+"skill": "Finding a function from a relation involving f, f' and f(1/x)"
+},
+"Q118": {
+"id": "jee-hostserver001-1lgzxhecr",
+"year": "2023",
+"skill": "Second derivative of explicit, implicit and parametric functions"
+},
+"Q119": {
+"id": "jee-hostserver001-ldoa27ax",
+"year": "2023",
+"skill": "Limits at infinity of polynomials, rational functions and surds"
+},
+"Q120": {
+"id": "jee-hostserver001-ldqw6aac",
+"year": "2023",
+"skill": "Limits involving greatest integer, fractional part, modulus and signum"
+},
+"Q121": {
+"id": "jee-hostserver001-lgnx6vt2",
+"year": "2023",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q122": {
+"id": "pyq-jm-2023-04-06-s1-q09",
+"year": "2023",
+"skill": "Implicit differentiation"
+},
+"Q123": {
+"id": "pyq-jm-2023-04-08-s1-q10",
+"year": "2023",
+"skill": "Standard trigonometric limits: sin x/x, tan x/x and (1 - cos x)/x^2"
+},
+"Q124": {
+"id": "pyq-jm-2023-04-13-s1-q07",
+"year": "2023",
+"skill": "Limits of sums and sequences as n tends to infinity"
+},
+"Q125": {
+"id": "pyq-jm-2023-04-13-s2-q09",
+"year": "2023",
+"skill": "Finding constants or a function from a given limit"
+},
+"Q126": {
+"id": "jee-hostserver001-1lsg3xnzo",
+"year": "2024",
+"skill": "Functional equations f(x + y) = ... and their derivative"
+},
+"Q127": {
+"id": "jee-hostserver001-1lsg8vyuz",
+"year": "2024",
+"skill": "Rolle's theorem: conditions, value of c and roots of the derivative"
+},
+"Q128": {
+"id": "jee-hostserver001-1lsgcplix",
+"year": "2024",
+"skill": "Finding constants so a piecewise function is differentiable"
+},
+"Q129": {
+"id": "jee-hostserver001-jaoe38c1lsd4ro0j",
+"year": "2024",
+"skill": "Differentiability of |f(x)| and f(|x|): non-differentiable points"
+},
+"Q130": {
+"id": "jee-hostserver001-jaoe38c1lse5crz0",
+"year": "2024",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q131": {
+"id": "jee-hostserver001-jaoe38c1lsey8r3c",
+"year": "2024",
+"skill": "Derivatives of standard functions with product, quotient and chain rules"
+},
+"Q132": {
+"id": "jee-hostserver001-jaoe38c1lsfkl66w",
+"year": "2024",
+"skill": "Second derivative of explicit, implicit and parametric functions"
+},
+"Q133": {
+"id": "jee-hostserver001-lsamze84",
+"year": "2024",
+"skill": "Limits involving greatest integer, fractional part, modulus and signum"
+},
+"Q134": {
+"id": "jee-hostserver001-lsaowab9",
+"year": "2024",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q135": {
+"id": "jee-hostserver001-lsaq12m0",
+"year": "2024",
+"skill": "Limits involving greatest integer, fractional part, modulus and signum"
+},
+"Q136": {
+"id": "jee-hostserver001-lsbkoryy",
+"year": "2024",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q137": {
+"id": "jee-hostserver001-lsble0m7",
+"year": "2024",
+"skill": "Finding a function from a relation involving f, f' and f(1/x)"
+},
+"Q138": {
+"id": "jee-hostserver001-luxwdj6m",
+"year": "2024",
+"skill": "Proving differential relations among y, y' and y''"
+},
+"Q139": {
+"id": "jee-hostserver001-luy6z53a",
+"year": "2024",
+"skill": "Derivatives of standard functions with product, quotient and chain rules"
+},
+"Q140": {
+"id": "jee-hostserver001-luy9clcn",
+"year": "2024",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q141": {
+"id": "jee-hostserver001-lv0vxcdq",
+"year": "2024",
+"skill": "Derivative of an inverse function"
+},
+"Q142": {
+"id": "jee-hostserver001-lv0vxdd3",
+"year": "2024",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q143": {
+"id": "jee-hostserver001-lv0vxdko",
+"year": "2024",
+"skill": "Algebraic limits by factorising and rationalising"
+},
+"Q144": {
+"id": "jee-hostserver001-lv2eqvf0",
+"year": "2024",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q145": {
+"id": "jee-hostserver001-lv2er9ry",
+"year": "2024",
+"skill": "Rolle's theorem: conditions, value of c and roots of the derivative"
+},
+"Q146": {
+"id": "jee-hostserver001-lv3ve5z1",
+"year": "2024",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q147": {
+"id": "jee-hostserver001-lv3vec6m",
+"year": "2024",
+"skill": "The 1-to-infinity form: limits of (1 + f(x))^g(x)"
+},
+"Q148": {
+"id": "jee-hostserver001-lv7v3k5y",
+"year": "2024",
+"skill": "Finding constants or a function from a given limit"
+},
+"Q149": {
+"id": "jee-hostserver001-lv7v3v83",
+"year": "2024",
+"skill": "Finding a function from a relation involving f, f' and f(1/x)"
+},
+"Q150": {
+"id": "jee-hostserver001-lv9s204y",
+"year": "2024",
+"skill": "Derivatives of standard functions with product, quotient and chain rules"
+},
+"Q151": {
+"id": "jee-hostserver001-lv9s207h",
+"year": "2024",
+"skill": "Points of discontinuity of modulus, greatest integer, fractional part and signum functions"
+},
+"Q152": {
+"id": "jee-hostserver001-lv9s20md",
+"year": "2024",
+"skill": "Standard trigonometric limits: sin x/x, tan x/x and (1 - cos x)/x^2"
+},
+"Q153": {
+"id": "jee-hostserver001-lvb294td",
+"year": "2024",
+"skill": "Derivatives of standard functions with product, quotient and chain rules"
+},
+"Q154": {
+"id": "jee-hostserver001-lvc57b43",
+"year": "2024",
+"skill": "Special behaviour at zero: x^n sin(1/x), x|x| and exponentials of 1/x"
+},
+"Q155": {
+"id": "pyq-jm-2024-01-27-s2-mat-02",
+"year": "2024",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q156": {
+"id": "pyq-jm-2024-02-01-s2-q02",
+"year": "2024",
+"skill": "Differentiability of |f(x)| and f(|x|): non-differentiable points"
+},
+"Q157": {
+"id": "pyq-jm-2024-02-01-s2-q22",
+"year": "2024",
+"skill": "Derivatives of standard functions with product, quotient and chain rules"
+},
+"Q158": {
+"id": "jee-hostserver001-m6ulvivi",
+"year": "2025",
+"skill": "Finding a function from a relation involving f, f' and f(1/x)"
+},
+"Q159": {
+"id": "jee-hostserver001-m6v42h6z",
+"year": "2025",
+"skill": "Finding a function from a relation involving f, f' and f(1/x)"
+},
+"Q160": {
+"id": "jee-hostserver001-m9dunoaq",
+"year": "2025",
+"skill": "Functional equations f(x + y) = ... and their derivative"
+},
+"Q161": {
+"id": "jee-hostserver001-m9ghxm38",
+"year": "2025",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q162": {
+"id": "jee2025-jee_main_2025_02apr_s1_q05",
+"year": "2025",
+"skill": "Functional equations f(x + y) = ... and their derivative"
+},
+"Q163": {
+"id": "jee2025-jee_main_2025_2201_s1_q08",
+"year": "2025",
+"skill": "Functional equations f(x + y) = ... and their derivative"
+},
+"Q164": {
+"id": "jee2025-jee_main_2025_2301_s1_q19",
+"year": "2025",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q165": {
+"id": "jee2025-jee_main_2025_2401_s2_q07",
+"year": "2025",
+"skill": "Differentiability of greatest integer and fractional part functions"
+},
+"Q166": {
+"id": "pyq-jm-2025-01-28-s1-mat-21",
+"year": "2025",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q167": {
+"id": "pyq-jm-2026-01-21-s2-q06",
+"year": "2026",
+"skill": "Finding a function from a relation involving f, f' and f(1/x)"
+},
+"Q168": {
+"id": "pyq-jm-2026-01-21-s2-q23",
+"year": "2026",
+"skill": "Limits of sums and sequences as n tends to infinity"
+},
+"Q169": {
+"id": "pyq-jm-2026-01-22-s2-q04",
+"year": "2026",
+"skill": "Points of discontinuity of modulus, greatest integer, fractional part and signum functions"
+},
+"Q170": {
+"id": "pyq-jm-2026-01-23-s2-q11",
+"year": "2026",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q171": {
+"id": "pyq-jm-2026-01-24-s1-q12",
+"year": "2026",
+"skill": "Finding constants so a piecewise function is differentiable"
+},
+"Q172": {
+"id": "pyq-jm-2026-01-24-s1-q14",
+"year": "2026",
+"skill": "Limits by series expansion of standard functions"
+},
+"Q173": {
+"id": "pyq-jm-2026-01-24-s2-q16",
+"year": "2026",
+"skill": "Finding constants so a piecewise function is continuous"
+},
+"Q174": {
+"id": "pyq-jm-2026-01-24-s2-q19",
+"year": "2026",
+"skill": "Finding constants or a function from a given limit"
+},
+"Q175": {
+"id": "pyq-jm-2026-04-02-s2-q25",
+"year": "2026",
+"skill": "Points of discontinuity of modulus, greatest integer, fractional part and signum functions"
+},
+"Q176": {
+"id": "pyq-jm-2026-04-04-s1-q17",
+"year": "2026",
+"skill": "Finding a function from a relation involving f, f' and f(1/x)"
+},
+"Q177": {
+"id": "pyq-jm-2026-04-04-s1-q25",
+"year": "2026",
+"skill": "Differentiability of max, min and composite piecewise functions"
+},
+"Q178": {
+"id": "pyq-jm-2026-04-04-s2-q22",
+"year": "2026",
+"skill": "Differentiability of |f(x)| and f(|x|): non-differentiable points"
+},
+"Q179": {
+"id": "pyq-jm-2026-04-05-s1-q19",
+"year": "2026",
+"skill": "Functional equations f(x + y) = ... and their derivative"
+},
+"Q180": {
+"id": "pyq-jm-2026-04-05-s2-q20",
+"year": "2026",
+"skill": "Finding a function from a relation involving f, f' and f(1/x)"
+}
+}

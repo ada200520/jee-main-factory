@@ -1,0 +1,732 @@
+{
+"Q001": {
+"id": "jee-hostserver001-4nLFC4HQ4tyheKRV",
+"year": "2002",
+"skill": "Kinetic and potential energy at a given displacement or time"
+},
+"Q002": {
+"id": "jee-hostserver001-MFDKspc0MnNCPOLv",
+"year": "2002",
+"skill": "Time period of a simple pendulum"
+},
+"Q003": {
+"id": "jee-hostserver001-U23891NbmcviFxD9",
+"year": "2002",
+"skill": "Springs in series, parallel and cut springs"
+},
+"Q004": {
+"id": "jee-hostserver001-8prRwQnTYiNrCcsA",
+"year": "2003",
+"skill": "Amplitude, phase and initial conditions of x = A sin(\u03c9t + \u03c6)"
+},
+"Q005": {
+"id": "jee-hostserver001-nj1E14ufjeMxKVxU",
+"year": "2003",
+"skill": "Kinetic and potential energy at a given displacement or time"
+},
+"Q006": {
+"id": "jee-hostserver001-sbsnGQLplnIDSD1j",
+"year": "2003",
+"skill": "Time period of a simple pendulum"
+},
+"Q007": {
+"id": "jee-hostserver001-w8ha9w1H1yXKnYQh",
+"year": "2003",
+"skill": "Time period of a spring-mass system"
+},
+"Q008": {
+"id": "jee-hostserver001-06Xs52fuhsUOl4iW",
+"year": "2004",
+"skill": "Kinetic and potential energy at a given displacement or time"
+},
+"Q009": {
+"id": "jee-hostserver001-65Tec9CL2BozjP1E",
+"year": "2004",
+"skill": "Pendulum in an accelerating frame or with an extra force"
+},
+"Q010": {
+"id": "jee-hostserver001-DwvQomzRTsQjLmej",
+"year": "2004",
+"skill": "Forced oscillations and resonance"
+},
+"Q011": {
+"id": "jee-hostserver001-jbXo9c9iN9BAcsPy",
+"year": "2004",
+"skill": "Springs in series, parallel and cut springs"
+},
+"Q012": {
+"id": "jee-hostserver001-6uyRBI1wBMOJBn9Y",
+"year": "2005",
+"skill": "Condition for SHM: restoring force and equation of motion"
+},
+"Q013": {
+"id": "jee-hostserver001-UyF3fOCwppXJBgLo",
+"year": "2005",
+"skill": "Recognising SHM from a given displacement function"
+},
+"Q014": {
+"id": "jee-hostserver001-YeqfjfzgZ2NMPf7Q",
+"year": "2005",
+"skill": "Time period of a simple pendulum"
+},
+"Q015": {
+"id": "jee-hostserver001-J8uRzrAhyPfJjsch",
+"year": "2006",
+"skill": "Maximum speed and maximum acceleration"
+},
+"Q016": {
+"id": "jee-hostserver001-ebtUyonKOJW3vNQj",
+"year": "2006",
+"skill": "Time taken between two positions of SHM"
+},
+"Q017": {
+"id": "jee-hostserver001-2PhZcY8YjfpiVK8t",
+"year": "2007",
+"skill": "Position, velocity and phase at a given instant"
+},
+"Q018": {
+"id": "jee-hostserver001-LzZpukGgNRPtGq8G",
+"year": "2007",
+"skill": "Amplitude, phase and initial conditions of x = A sin(\u03c9t + \u03c6)"
+},
+"Q019": {
+"id": "jee-hostserver001-pByDQlRirgmfmwsq",
+"year": "2007",
+"skill": "Graphs and averages of kinetic and potential energy"
+},
+"Q020": {
+"id": "jee-hostserver001-YgHkasDCKsJtSxFH",
+"year": "2011",
+"skill": "Phase difference between two oscillating particles"
+},
+"Q021": {
+"id": "jee-hostserver001-nc8I9HTKAlvVNXMY",
+"year": "2011",
+"skill": "Collisions and added masses in oscillating systems"
+},
+"Q022": {
+"id": "jee-hostserver001-0biZwoHVNUIxBTRk",
+"year": "2015",
+"skill": "Time period of a simple pendulum"
+},
+"Q023": {
+"id": "jee-hostserver001-4aY9Zg26IPzekAJj8MjXe",
+"year": "2016",
+"skill": "Block on a block or platform: contact and slipping limits"
+},
+"Q024": {
+"id": "jee-hostserver001-jejAjmwC6yYZiJYj",
+"year": "2016",
+"skill": "Velocity and acceleration at a given displacement"
+},
+"Q025": {
+"id": "jee-hostserver001-q0JavxzwOukBQqLiO4Uvl",
+"year": "2016",
+"skill": "Phase difference between two oscillating particles"
+},
+"Q026": {
+"id": "jee-hostserver001-J0ztRZyOpDhCkCo5Py6tj",
+"year": "2017",
+"skill": "Springs in series, parallel and cut springs"
+},
+"Q027": {
+"id": "jee-hostserver001-eAYBP42rGLjuQR2SS2H9g",
+"year": "2017",
+"skill": "Maximum speed and maximum acceleration"
+},
+"Q028": {
+"id": "jee-hostserver001-CTJxDgKJxL1pyelJYoyhf",
+"year": "2018",
+"skill": "Position, velocity and phase at a given instant"
+},
+"Q029": {
+"id": "jee-hostserver001-wIrfCSO0LoC6EEX0BUqZP",
+"year": "2018",
+"skill": "Collisions and added masses in oscillating systems"
+},
+"Q030": {
+"id": "jee-hostserver001-BIB7dgP8SnMAN9yyLiocZ",
+"year": "2019",
+"skill": "Amplitude, phase and initial conditions of x = A sin(\u03c9t + \u03c6)"
+},
+"Q031": {
+"id": "jee-hostserver001-BYsxQYSbAykOPe28jcSIQ",
+"year": "2019",
+"skill": "Torsional pendulum and angular SHM"
+},
+"Q032": {
+"id": "jee-hostserver001-R70yewfdGLHeUwBVHXqNz",
+"year": "2019",
+"skill": "Pendulum at different places and pendulum clocks"
+},
+"Q033": {
+"id": "jee-hostserver001-XpymcNq7IaX5vgnpWBR4G",
+"year": "2019",
+"skill": "Torsional pendulum and angular SHM"
+},
+"Q034": {
+"id": "jee-hostserver001-h9jlYSnorP6W5PIDbR1TC",
+"year": "2019",
+"skill": "Position where kinetic energy equals potential energy or has a given ratio"
+},
+"Q035": {
+"id": "jee-hostserver001-hwSXkF7lcurZVhTMigBzk",
+"year": "2019",
+"skill": "Floating bodies and liquid columns"
+},
+"Q036": {
+"id": "pyq-jm-2019-01-09-s1-phy-28",
+"year": "2019",
+"skill": "Torsional pendulum and angular SHM"
+},
+"Q037": {
+"id": "pyq-jm-2019-01-10-s2-phy-03",
+"year": "2019",
+"skill": "Velocity and acceleration at a given displacement"
+},
+"Q038": {
+"id": "jee-hostserver001-38P6BbDb1DA1trTd3vjgy2xukf3qtlip",
+"year": "2020",
+"skill": "Collisions and added masses in oscillating systems"
+},
+"Q039": {
+"id": "jee-hostserver001-F5IDR67uID3EyumOBp7k9k2k5hgtxa6",
+"year": "2020",
+"skill": "Time period of a simple pendulum"
+},
+"Q040": {
+"id": "jee-hostserver001-T22xjk5EZvVaBxf9n77k9k2k5kupnnb",
+"year": "2020",
+"skill": "Constant extra force on a spring oscillator: gravity, lift, incline, rotating disc"
+},
+"Q041": {
+"id": "pyq-jm-2020-09-06-s2-q10",
+"year": "2020",
+"skill": "Vertical spring oscillations"
+},
+"Q042": {
+"id": "jee-hostserver001-1krqc9uhv",
+"year": "2021",
+"skill": "Velocity and acceleration at a given displacement"
+},
+"Q043": {
+"id": "jee-hostserver001-1krsvn5pi",
+"year": "2021",
+"skill": "Time period of a simple pendulum"
+},
+"Q044": {
+"id": "jee-hostserver001-1krw6gaab",
+"year": "2021",
+"skill": "Kinetic and potential energy at a given displacement or time"
+},
+"Q045": {
+"id": "jee-hostserver001-1krywgvzm",
+"year": "2021",
+"skill": "Position where kinetic energy equals potential energy or has a given ratio"
+},
+"Q046": {
+"id": "jee-hostserver001-1ks0katmf",
+"year": "2021",
+"skill": "Kinetic and potential energy at a given displacement or time"
+},
+"Q047": {
+"id": "jee-hostserver001-1ks1ajbf0",
+"year": "2021",
+"skill": "Velocity and acceleration at a given displacement"
+},
+"Q048": {
+"id": "jee-hostserver001-1ktbvioxk",
+"year": "2021",
+"skill": "Amplitude, phase and initial conditions of x = A sin(\u03c9t + \u03c6)"
+},
+"Q049": {
+"id": "jee-hostserver001-1ktfnvvxh",
+"year": "2021",
+"skill": "Amplitude, phase and initial conditions of x = A sin(\u03c9t + \u03c6)"
+},
+"Q050": {
+"id": "jee-hostserver001-1kth5pmux",
+"year": "2021",
+"skill": "Position where kinetic energy equals potential energy or has a given ratio"
+},
+"Q051": {
+"id": "jee-hostserver001-1ktjobzfj",
+"year": "2021",
+"skill": "Pendulum in an accelerating frame or with an extra force"
+},
+"Q052": {
+"id": "jee-hostserver001-1ktjpuusx",
+"year": "2021",
+"skill": "Graphs and averages of kinetic and potential energy"
+},
+"Q053": {
+"id": "jee-hostserver001-4J2JMncafkZuGsDoO01klt2zt3w",
+"year": "2021",
+"skill": "Springs in series, parallel and cut springs"
+},
+"Q054": {
+"id": "jee-hostserver001-5nvIqbcRtSrVqlqPO91klt2xeyn",
+"year": "2021",
+"skill": "Amplitude, phase and initial conditions of x = A sin(\u03c9t + \u03c6)"
+},
+"Q055": {
+"id": "jee-hostserver001-9I5Qk79S5teMX13cDS1kmj25mzo",
+"year": "2021",
+"skill": "Position where kinetic energy equals potential energy or has a given ratio"
+},
+"Q056": {
+"id": "jee-hostserver001-AAufQa38qwmRel8etd1kmlhlvfe",
+"year": "2021",
+"skill": "Time period of a simple pendulum"
+},
+"Q057": {
+"id": "jee-hostserver001-FsHhtR64PT7qW01aGE1kmlw7pej",
+"year": "2021",
+"skill": "Recognising SHM from a given displacement function"
+},
+"Q058": {
+"id": "jee-hostserver001-Xzhqs0lNtgLt4m6Ogy1klt31oz2",
+"year": "2021",
+"skill": "Maximum speed and maximum acceleration"
+},
+"Q059": {
+"id": "jee-hostserver001-ZCo7nN4rxMmJbPzPGs1kltin1hk",
+"year": "2021",
+"skill": "Springs in series, parallel and cut springs"
+},
+"Q060": {
+"id": "jee-hostserver001-b287D16YoPT48A5Ui71klrnt483",
+"year": "2021",
+"skill": "Graphs of x, v and a against time and against each other"
+},
+"Q061": {
+"id": "jee-hostserver001-e8YRS1dC8UJySCKeTk1klry90x0",
+"year": "2021",
+"skill": "Time period of a simple pendulum"
+},
+"Q062": {
+"id": "jee-hostserver001-fz2CdSfh9kQeBYn46B1klunlynu",
+"year": "2021",
+"skill": "Velocity and acceleration at a given displacement"
+},
+"Q063": {
+"id": "jee-hostserver001-hD12lNb0C5ziDINBjA1klthpg5z",
+"year": "2021",
+"skill": "Motion through a tunnel in Earth and other gravitational or electric forces"
+},
+"Q064": {
+"id": "jee-hostserver001-n2pzyKmh8p6bT9jrLG1kmkrnuqk",
+"year": "2021",
+"skill": "Time taken between two positions of SHM"
+},
+"Q065": {
+"id": "jee-hostserver001-rCX9fIpzCJjNkEfGtf1kmhntg12",
+"year": "2021",
+"skill": "Pendulum in an accelerating frame or with an extra force"
+},
+"Q066": {
+"id": "jee-hostserver001-z3Q9KUwuSIlVdPQJO01klune0zd",
+"year": "2021",
+"skill": "Graphs of x, v and a against time and against each other"
+},
+"Q067": {
+"id": "pyq-jm-2021-02-24-s1-q11",
+"year": "2021",
+"skill": "Collisions and added masses in oscillating systems"
+},
+"Q068": {
+"id": "pyq-jm-2021-02-24-s2-q07",
+"year": "2021",
+"skill": "Springs in series, parallel and cut springs"
+},
+"Q069": {
+"id": "pyq-jm-2021-02-26-s2-phy-16",
+"year": "2021",
+"skill": "Pendulum at different places and pendulum clocks"
+},
+"Q070": {
+"id": "pyq-jm-2021-03-16-s2-q06",
+"year": "2021",
+"skill": "Damped oscillations"
+},
+"Q071": {
+"id": "pyq-jm-2021-03-17-s1-q28",
+"year": "2021",
+"skill": "Springs in series, parallel and cut springs"
+},
+"Q072": {
+"id": "pyq-jm-2021-03-17-s2-q06",
+"year": "2021",
+"skill": "Maximum speed and maximum acceleration"
+},
+"Q073": {
+"id": "pyq-jm-2021-07-22-s2-q09",
+"year": "2021",
+"skill": "Amplitude, phase and initial conditions of x = A sin(\u03c9t + \u03c6)"
+},
+"Q074": {
+"id": "pyq-jm-2021-07-25-s1-q22",
+"year": "2021",
+"skill": "Collisions and added masses in oscillating systems"
+},
+"Q075": {
+"id": "pyq-jm-2021-08-27-s1-q09",
+"year": "2021",
+"skill": "Graphs and averages of kinetic and potential energy"
+},
+"Q076": {
+"id": "jee-hostserver001-1l54813lr",
+"year": "2022",
+"skill": "Velocity and acceleration at a given displacement"
+},
+"Q077": {
+"id": "jee-hostserver001-1l54v46ak",
+"year": "2022",
+"skill": "Time period of a simple pendulum"
+},
+"Q078": {
+"id": "jee-hostserver001-1l568jzrd",
+"year": "2022",
+"skill": "Perpendicular SHMs and Lissajous figures"
+},
+"Q079": {
+"id": "jee-hostserver001-1l56uvlyh",
+"year": "2022",
+"skill": "Position, velocity and phase at a given instant"
+},
+"Q080": {
+"id": "jee-hostserver001-1l56w5v5f",
+"year": "2022",
+"skill": "Time taken between two positions of SHM"
+},
+"Q081": {
+"id": "jee-hostserver001-1l57q9zaw",
+"year": "2022",
+"skill": "Time taken between two positions of SHM"
+},
+"Q082": {
+"id": "jee-hostserver001-1l58bke0g",
+"year": "2022",
+"skill": "Pendulum in an accelerating frame or with an extra force"
+},
+"Q083": {
+"id": "jee-hostserver001-1l6gmqiah",
+"year": "2022",
+"skill": "Graphs of x, v and a against time and against each other"
+},
+"Q084": {
+"id": "jee-hostserver001-1l6jjeoyt",
+"year": "2022",
+"skill": "Collisions and added masses in oscillating systems"
+},
+"Q085": {
+"id": "jee-hostserver001-1l6ntvsk9",
+"year": "2022",
+"skill": "Potential energy function and small oscillations about equilibrium"
+},
+"Q086": {
+"id": "jee-hostserver001-1l6p4qe4d",
+"year": "2022",
+"skill": "Pendulum in an accelerating frame or with an extra force"
+},
+"Q087": {
+"id": "jee-hostserver001-1l6rivslm",
+"year": "2022",
+"skill": "Pendulum in an accelerating frame or with an extra force"
+},
+"Q088": {
+"id": "pyq-jm-2022-06-24-s2-phy-06",
+"year": "2022",
+"skill": "Maximum speed and maximum acceleration"
+},
+"Q089": {
+"id": "pyq-jm-2022-07-25-s2-phy-27",
+"year": "2022",
+"skill": "Resultant of two SHMs along the same line with the same frequency"
+},
+"Q090": {
+"id": "pyq-jm-2022-07-26-s2-phy-10",
+"year": "2022",
+"skill": "Springs in series, parallel and cut springs"
+},
+"Q091": {
+"id": "pyq-jm-2022-07-28-s2-phy-06",
+"year": "2022",
+"skill": "Pendulum at different places and pendulum clocks"
+},
+"Q092": {
+"id": "jee-hostserver001-1ldohglfg",
+"year": "2023",
+"skill": "Position where kinetic energy equals potential energy or has a given ratio"
+},
+"Q093": {
+"id": "jee-hostserver001-1ldpm3li8",
+"year": "2023",
+"skill": "Kinetic and potential energy at a given displacement or time"
+},
+"Q094": {
+"id": "jee-hostserver001-1ldr2x650",
+"year": "2023",
+"skill": "Graphs and averages of kinetic and potential energy"
+},
+"Q095": {
+"id": "jee-hostserver001-1ldsbkkq8",
+"year": "2023",
+"skill": "Maximum speed and maximum acceleration"
+},
+"Q096": {
+"id": "jee-hostserver001-1ldtxfpwr",
+"year": "2023",
+"skill": "Time taken between two positions of SHM"
+},
+"Q097": {
+"id": "jee-hostserver001-1lduh9rsm",
+"year": "2023",
+"skill": "Pendulum at different places and pendulum clocks"
+},
+"Q098": {
+"id": "jee-hostserver001-1ldws9wn6",
+"year": "2023",
+"skill": "Time period of a spring-mass system"
+},
+"Q099": {
+"id": "jee-hostserver001-1lgp0iu9i",
+"year": "2023",
+"skill": "Position where kinetic energy equals potential energy or has a given ratio"
+},
+"Q100": {
+"id": "jee-hostserver001-1lgq3fgwd",
+"year": "2023",
+"skill": "Kinetic and potential energy at a given displacement or time"
+},
+"Q101": {
+"id": "jee-hostserver001-1lgvsdlu3",
+"year": "2023",
+"skill": "Maximum speed and maximum acceleration"
+},
+"Q102": {
+"id": "jee-hostserver001-1lgxxnshu",
+"year": "2023",
+"skill": "Amplitude, phase and initial conditions of x = A sin(\u03c9t + \u03c6)"
+},
+"Q103": {
+"id": "jee-hostserver001-1lh31mrk8",
+"year": "2023",
+"skill": "Time period of a simple pendulum"
+},
+"Q104": {
+"id": "jee-hostserver001-ldqw7fqd",
+"year": "2023",
+"skill": "Velocity and acceleration at a given displacement"
+},
+"Q105": {
+"id": "pyq-jm-2023-04-06-s1-q43",
+"year": "2023",
+"skill": "Springs in series, parallel and cut springs"
+},
+"Q106": {
+"id": "pyq-jm-2023-04-08-s2-q32",
+"year": "2023",
+"skill": "Amplitude, phase and initial conditions of x = A sin(\u03c9t + \u03c6)"
+},
+"Q107": {
+"id": "pyq-jm-2023-04-12-s1-q40",
+"year": "2023",
+"skill": "Kinetic and potential energy at a given displacement or time"
+},
+"Q108": {
+"id": "jee-hostserver001-jaoe38c1lsc4fpbd",
+"year": "2024",
+"skill": "Velocity and acceleration at a given displacement"
+},
+"Q109": {
+"id": "jee-hostserver001-jaoe38c1lse6u1qm",
+"year": "2024",
+"skill": "Velocity and acceleration at a given displacement"
+},
+"Q110": {
+"id": "jee-hostserver001-jaoe38c1lsf2apoc",
+"year": "2024",
+"skill": "Kinetic and potential energy at a given displacement or time"
+},
+"Q111": {
+"id": "jee-hostserver001-jaoe38c1lsfm9nix",
+"year": "2024",
+"skill": "Time taken between two positions of SHM"
+},
+"Q112": {
+"id": "jee-hostserver001-lsana2vl",
+"year": "2024",
+"skill": "Time period of a spring-mass system"
+},
+"Q113": {
+"id": "jee-hostserver001-luxwem36",
+"year": "2024",
+"skill": "Time period of a spring-mass system"
+},
+"Q114": {
+"id": "jee-hostserver001-luz2u43a",
+"year": "2024",
+"skill": "Velocity and acceleration at a given displacement"
+},
+"Q115": {
+"id": "jee-hostserver001-lv2eqxt5",
+"year": "2024",
+"skill": "Position, velocity and phase at a given instant"
+},
+"Q116": {
+"id": "jee-hostserver001-lv3veg1w",
+"year": "2024",
+"skill": "Kinetic and potential energy at a given displacement or time"
+},
+"Q117": {
+"id": "jee-hostserver001-lv7v4o88",
+"year": "2024",
+"skill": "Pendulum at different places and pendulum clocks"
+},
+"Q118": {
+"id": "jee-hostserver001-lvc57pgs",
+"year": "2024",
+"skill": "Maximum speed and maximum acceleration"
+},
+"Q119": {
+"id": "pyq-jm-2024-01-31-s2-phy-29",
+"year": "2024",
+"skill": "Springs in series, parallel and cut springs"
+},
+"Q120": {
+"id": "pyq-jm-2024-02-01-s1-phy-02",
+"year": "2024",
+"skill": "Pendulum at different places and pendulum clocks"
+},
+"Q121": {
+"id": "pyq-jm-2024-04-04-s2-phy-14",
+"year": "2024",
+"skill": "Total energy: how it scales with mass, frequency and amplitude"
+},
+"Q122": {
+"id": "jee-hostserver001-m6qirec5",
+"year": "2025",
+"skill": "Maximum speed and maximum acceleration"
+},
+"Q123": {
+"id": "jee-hostserver001-m6rp5ulc",
+"year": "2025",
+"skill": "Pendulum at different places and pendulum clocks"
+},
+"Q124": {
+"id": "jee-hostserver001-m9do37oc",
+"year": "2025",
+"skill": "Velocity and acceleration at a given displacement"
+},
+"Q125": {
+"id": "jee-hostserver001-m9ghxm9b",
+"year": "2025",
+"skill": "Time period of a simple pendulum"
+},
+"Q126": {
+"id": "jee2025-jee_main_2025_02apr_s1_q37",
+"year": "2025",
+"skill": "Resultant of two SHMs along the same line with the same frequency"
+},
+"Q127": {
+"id": "jee2025-jee_main_2025_2301_s1_q41",
+"year": "2025",
+"skill": "Floating bodies and liquid columns"
+},
+"Q128": {
+"id": "jee2025-jee_main_2025_2801_s2_q31",
+"year": "2025",
+"skill": "Amplitude, phase and initial conditions of x = A sin(\u03c9t + \u03c6)"
+},
+"Q129": {
+"id": "jee2025-jee_main_2025_2901_s1_q41",
+"year": "2025",
+"skill": "Pendulum at different places and pendulum clocks"
+},
+"Q130": {
+"id": "pyq-jm-2025-01-24-s2-q30",
+"year": "2025",
+"skill": "Graphs and averages of kinetic and potential energy"
+},
+"Q131": {
+"id": "pyq-jm-2025-04-03-s1-phy-01",
+"year": "2025",
+"skill": "Block on a block or platform: contact and slipping limits"
+},
+"Q132": {
+"id": "pyq-jm-2026-01-21-s2-q36",
+"year": "2026",
+"skill": "Graphs and averages of kinetic and potential energy"
+},
+"Q133": {
+"id": "pyq-jm-2026-01-22-s1-q41",
+"year": "2026",
+"skill": "Pendulum in an accelerating frame or with an extra force"
+},
+"Q134": {
+"id": "pyq-jm-2026-01-22-s2-q31",
+"year": "2026",
+"skill": "Time period of a simple pendulum"
+},
+"Q135": {
+"id": "pyq-jm-2026-01-23-s1-q41",
+"year": "2026",
+"skill": "Time period of a simple pendulum"
+},
+"Q136": {
+"id": "pyq-jm-2026-01-24-s1-q31",
+"year": "2026",
+"skill": "Springs in series, parallel and cut springs"
+},
+"Q137": {
+"id": "pyq-jm-2026-01-24-s1-q33",
+"year": "2026",
+"skill": "Floating bodies and liquid columns"
+},
+"Q138": {
+"id": "pyq-jm-2026-01-28-s1-q48",
+"year": "2026",
+"skill": "Position, velocity and phase at a given instant"
+},
+"Q139": {
+"id": "pyq-jm-2026-01-28-s2-q45",
+"year": "2026",
+"skill": "Collisions and added masses in oscillating systems"
+},
+"Q140": {
+"id": "pyq-jm-2026-04-02-s2-q45",
+"year": "2026",
+"skill": "Position, velocity and phase at a given instant"
+},
+"Q141": {
+"id": "pyq-jm-2026-04-04-s1-q48",
+"year": "2026",
+"skill": "Velocity and acceleration at a given displacement"
+},
+"Q142": {
+"id": "pyq-jm-2026-04-04-s2-q35",
+"year": "2026",
+"skill": "Physical (compound) pendulum"
+},
+"Q143": {
+"id": "pyq-jm-2026-04-05-s2-q35",
+"year": "2026",
+"skill": "Recognising SHM from a given displacement function"
+},
+"Q144": {
+"id": "pyq-jm-2026-04-06-s1-q37",
+"year": "2026",
+"skill": "Time taken between two positions of SHM"
+},
+"Q145": {
+"id": "pyq-jm-2026-04-06-s2-phy-36",
+"year": "2026",
+"skill": "Vertical spring oscillations"
+},
+"Q146": {
+"id": "pyq-jm-2026-04-08-s2-phy-37",
+"year": "2026",
+"skill": "Springs in series, parallel and cut springs"
+}
+}

@@ -1,0 +1,757 @@
+{
+"Q001": {
+"id": "jee-hostserver001-xG2EBDunp2W3GzgQ",
+"year": "2002",
+"skill": "General properties of electromagnetic waves"
+},
+"Q002": {
+"id": "jee-hostserver001-jCRQrB6VurpfAStv",
+"year": "2004",
+"skill": "Electromagnetic wave entering a dielectric medium"
+},
+"Q003": {
+"id": "jee-hostserver001-y8OHX2USJUdhvFvW",
+"year": "2004",
+"skill": "Radiation pressure and force on absorbing and reflecting surfaces"
+},
+"Q004": {
+"id": "jee-hostserver001-K9vgBPLdLg2CsG9j",
+"year": "2006",
+"skill": "Energy density of an electromagnetic wave"
+},
+"Q005": {
+"id": "jee-hostserver001-0wLwhn6cgC3UkhIR",
+"year": "2012",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q006": {
+"id": "jee-hostserver001-4c5niHBpA9z8BUuz",
+"year": "2013",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q007": {
+"id": "jee-hostserver001-282LzDMYWQcD2x5P",
+"year": "2014",
+"skill": "Energy density of an electromagnetic wave"
+},
+"Q008": {
+"id": "jee-hostserver001-MdoFpfEwQALFcvucqsvSB",
+"year": "2014",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q009": {
+"id": "jee-hostserver001-k7ytCLWB74M9WShStuaww",
+"year": "2014",
+"skill": "Order and ranges of the electromagnetic spectrum"
+},
+"Q010": {
+"id": "jee-hostserver001-nQtB2JGrvzWCy68tx2sRj",
+"year": "2014",
+"skill": "Energy density of an electromagnetic wave"
+},
+"Q011": {
+"id": "jee-hostserver001-6w6lQuuDWsYO91LpgAp50",
+"year": "2016",
+"skill": "Order and ranges of the electromagnetic spectrum"
+},
+"Q012": {
+"id": "jee-hostserver001-E6BKvbsKQ4NY5NWUO6QFe",
+"year": "2016",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q013": {
+"id": "jee-hostserver001-5vHGPLXaXO7wEvKW1xmXB",
+"year": "2017",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q014": {
+"id": "jee-hostserver001-oMiaCnABqPIHciDAaCaFC",
+"year": "2017",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q015": {
+"id": "jee-hostserver001-0Wbpv63JwP2DxfnRkBNk1",
+"year": "2019",
+"skill": "Energy density of an electromagnetic wave"
+},
+"Q016": {
+"id": "jee-hostserver001-B4h15SmLI1oiMVNjgrcgK",
+"year": "2019",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q017": {
+"id": "jee-hostserver001-C2BB46HIaHRpRBwZuExwp",
+"year": "2019",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q018": {
+"id": "jee-hostserver001-H7wcIWefcCVwIWMeIqsoL",
+"year": "2019",
+"skill": "Radiation pressure and force on absorbing and reflecting surfaces"
+},
+"Q019": {
+"id": "jee-hostserver001-P0WbmgrjOu7wPyt29yZyJ",
+"year": "2019",
+"skill": "Electromagnetic wave entering a dielectric medium"
+},
+"Q020": {
+"id": "jee-hostserver001-PsPvuNusKi6XOgeKA4XQ2",
+"year": "2019",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q021": {
+"id": "jee-hostserver001-TjqrGqGQBr1N4wheYCOUn",
+"year": "2019",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q022": {
+"id": "jee-hostserver001-V3bZ7JTDqq0H2lEDHj3rsa0w2w9jwzjtoa5",
+"year": "2019",
+"skill": "Radiation pressure and force on absorbing and reflecting surfaces"
+},
+"Q023": {
+"id": "jee-hostserver001-WoEjBb6TS1MN0rAZJazT7",
+"year": "2019",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q024": {
+"id": "jee-hostserver001-amgMUaNdXU3Gg6NY7J3rsa0w2w9jx6qdavc",
+"year": "2019",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q025": {
+"id": "jee-hostserver001-gJvYizNTcQVvWKiIF9I8P",
+"year": "2019",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q026": {
+"id": "jee-hostserver001-puOt4a2DT6bNbLLn7S18hoxe66ijvznkqu6",
+"year": "2019",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q027": {
+"id": "jee-hostserver001-xqMtPR5EhmDNdUJo613rsa0w2w9jx3o70xv",
+"year": "2019",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q028": {
+"id": "jee-hostserver001-1FaB6PXo2jufHbi6fPjgy2xukf6dxkff",
+"year": "2020",
+"skill": "Order and ranges of the electromagnetic spectrum"
+},
+"Q029": {
+"id": "jee-hostserver001-2fu620cxEZwIT2qKGqjgy2xukexrl14m",
+"year": "2020",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q030": {
+"id": "jee-hostserver001-B1LCvQE5DtsMKP0cLJjgy2xukf3v4mfs",
+"year": "2020",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q031": {
+"id": "jee-hostserver001-EbHIkuASeOhQAXqWBI7k9k2k5f970fh",
+"year": "2020",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q032": {
+"id": "jee-hostserver001-HyCaeOcNWIDUKna9s97k9k2k5l1tg9x",
+"year": "2020",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q033": {
+"id": "jee-hostserver001-KZFlhDyck55AuP9tKijgy2xukfewe6if",
+"year": "2020",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q034": {
+"id": "jee-hostserver001-KtdVH1xq0D0pZMPsVKjgy2xukfxnxzld",
+"year": "2020",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q035": {
+"id": "jee-hostserver001-a1MqrQXt4uNz66BZM27k9k2k5i7uvtf",
+"year": "2020",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q036": {
+"id": "jee-hostserver001-bP9cEHcrjWMrP7atGljgy2xukfaju4vh",
+"year": "2020",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q037": {
+"id": "jee-hostserver001-eOSqxQ3fk1N3k8MNARjgy2xukeuuwq8h",
+"year": "2020",
+"skill": "Energy density of an electromagnetic wave"
+},
+"Q038": {
+"id": "jee-hostserver001-j4bezf75HbErwCQpP8jgy2xukfl2kjj2",
+"year": "2020",
+"skill": "Order and ranges of the electromagnetic spectrum"
+},
+"Q039": {
+"id": "jee-hostserver001-khhPnOKuzztVxQ3cpjjgy2xukf14w4zh",
+"year": "2020",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q040": {
+"id": "jee-hostserver001-lBP1uqrgpsW4RQjldT7k9k2k5dqw8pe",
+"year": "2020",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q041": {
+"id": "jee-hostserver001-lK7D0NhsPKaMPgSnrh7k9k2k5hgokbk",
+"year": "2020",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q042": {
+"id": "jee-hostserver001-1krqb8ril",
+"year": "2021",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q043": {
+"id": "jee-hostserver001-1krsucbx4",
+"year": "2021",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q044": {
+"id": "jee-hostserver001-1kruly8xw",
+"year": "2021",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q045": {
+"id": "jee-hostserver001-1ktag20eg",
+"year": "2021",
+"skill": "Radiation pressure and force on absorbing and reflecting surfaces"
+},
+"Q046": {
+"id": "jee-hostserver001-1ktbnruai",
+"year": "2021",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q047": {
+"id": "jee-hostserver001-1kte6j88r",
+"year": "2021",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q048": {
+"id": "jee-hostserver001-1ktfojayy",
+"year": "2021",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q049": {
+"id": "jee-hostserver001-1kth6e908",
+"year": "2021",
+"skill": "Energy density of an electromagnetic wave"
+},
+"Q050": {
+"id": "jee-hostserver001-1ktjp2itf",
+"year": "2021",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q051": {
+"id": "jee-hostserver001-1ktmpsv5d",
+"year": "2021",
+"skill": "Electromagnetic wave entering a dielectric medium"
+},
+"Q052": {
+"id": "jee-hostserver001-3c4eolf0hGdecIPLjE1kmj4bxcs",
+"year": "2021",
+"skill": "Radiation pressure and force on absorbing and reflecting surfaces"
+},
+"Q053": {
+"id": "jee-hostserver001-4pGMJe7sGmmXJrQfvD1kltk6r8u",
+"year": "2021",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q054": {
+"id": "jee-hostserver001-7wGYP8oBZmpaPHqp421kmlvdfre",
+"year": "2021",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q055": {
+"id": "jee-hostserver001-BUn4ZIxEiwIbjPs3uF1klrord1l",
+"year": "2021",
+"skill": "Electromagnetic wave entering a dielectric medium"
+},
+"Q056": {
+"id": "jee-hostserver001-INnagC7ldNSMlgnAfP1kmhovr2p",
+"year": "2021",
+"skill": "Energy density of an electromagnetic wave"
+},
+"Q057": {
+"id": "jee-hostserver001-K3jHRRzJrO3vnyrNVH1klrimo97",
+"year": "2021",
+"skill": "Electromagnetic wave entering a dielectric medium"
+},
+"Q058": {
+"id": "jee-hostserver001-O3jI5IHglvDMs9OL6h1kmkqzygi",
+"year": "2021",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q059": {
+"id": "jee-hostserver001-oq6jfusfmyOTHVVEz31kmhol9dz",
+"year": "2021",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q060": {
+"id": "jee-hostserver001-w6k4Dp7xKRzdYTeAkh1kmkcicua",
+"year": "2021",
+"skill": "Displacement current in a capacitor"
+},
+"Q061": {
+"id": "jee-hostserver001-z6QXxTMVv3AwSf32Cj1klt3ogw7",
+"year": "2021",
+"skill": "Wavelength, frequency and photon energy of radiation"
+},
+"Q062": {
+"id": "jee-hostserver001-zYlLM2PrkgSuI0D0J61kmkc59oz",
+"year": "2021",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q063": {
+"id": "pyq-jm-2021-02-24-s2-q13",
+"year": "2021",
+"skill": "Sources of electromagnetic waves and Hertz experiment"
+},
+"Q064": {
+"id": "pyq-jm-2021-07-20-s1-phy-17",
+"year": "2021",
+"skill": "Displacement current in a capacitor"
+},
+"Q065": {
+"id": "pyq-jm-2021-07-27-s1-phy-A10",
+"year": "2021",
+"skill": "Electromagnetic wave entering a dielectric medium"
+},
+"Q066": {
+"id": "jee-hostserver001-1l547xmzx",
+"year": "2022",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q067": {
+"id": "jee-hostserver001-1l54vu5to",
+"year": "2022",
+"skill": "Displacement current in a capacitor"
+},
+"Q068": {
+"id": "jee-hostserver001-1l55kidqb",
+"year": "2022",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q069": {
+"id": "jee-hostserver001-1l569d42t",
+"year": "2022",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q070": {
+"id": "jee-hostserver001-1l56v7nwq",
+"year": "2022",
+"skill": "Speed of light from permittivity and permeability"
+},
+"Q071": {
+"id": "jee-hostserver001-1l57q65ka",
+"year": "2022",
+"skill": "Order and ranges of the electromagnetic spectrum"
+},
+"Q072": {
+"id": "jee-hostserver001-1l58c4m2t",
+"year": "2022",
+"skill": "General properties of electromagnetic waves"
+},
+"Q073": {
+"id": "jee-hostserver001-1l59p8cqw",
+"year": "2022",
+"skill": "Speed of light from permittivity and permeability"
+},
+"Q074": {
+"id": "jee-hostserver001-1l5akrd1g",
+"year": "2022",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q075": {
+"id": "jee-hostserver001-1l5bc6h11",
+"year": "2022",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q076": {
+"id": "jee-hostserver001-1l5c3zqv4",
+"year": "2022",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q077": {
+"id": "jee-hostserver001-1l6dywbms",
+"year": "2022",
+"skill": "Displacement current in a capacitor"
+},
+"Q078": {
+"id": "jee-hostserver001-1l6f4smf8",
+"year": "2022",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q079": {
+"id": "jee-hostserver001-1l6gk7gfd",
+"year": "2022",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q080": {
+"id": "jee-hostserver001-1l6i0kafr",
+"year": "2022",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q081": {
+"id": "jee-hostserver001-1l6nsuzar",
+"year": "2022",
+"skill": "Radiation pressure and force on absorbing and reflecting surfaces"
+},
+"Q082": {
+"id": "jee-hostserver001-1l6riap6v",
+"year": "2022",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q083": {
+"id": "pyq-jm-2022-06-26-s1-phy-15",
+"year": "2022",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q084": {
+"id": "pyq-jm-2022-06-26-s2-phy-15",
+"year": "2022",
+"skill": "Order and ranges of the electromagnetic spectrum"
+},
+"Q085": {
+"id": "pyq-jm-2022-07-26-s1-phy-02",
+"year": "2022",
+"skill": "Wavelength, frequency and photon energy of radiation"
+},
+"Q086": {
+"id": "pyq-jm-2022-07-27-s2-phy-15",
+"year": "2022",
+"skill": "General properties of electromagnetic waves"
+},
+"Q087": {
+"id": "jee-hostserver001-1ldnw4zqr",
+"year": "2023",
+"skill": "Energy density of an electromagnetic wave"
+},
+"Q088": {
+"id": "jee-hostserver001-1ldog4ddy",
+"year": "2023",
+"skill": "Sources of electromagnetic waves and Hertz experiment"
+},
+"Q089": {
+"id": "jee-hostserver001-1ldpncw54",
+"year": "2023",
+"skill": "Electromagnetic wave entering a dielectric medium"
+},
+"Q090": {
+"id": "jee-hostserver001-1ldr379ya",
+"year": "2023",
+"skill": "Radiation pressure and force on absorbing and reflecting surfaces"
+},
+"Q091": {
+"id": "jee-hostserver001-1ldsa8zxf",
+"year": "2023",
+"skill": "General properties of electromagnetic waves"
+},
+"Q092": {
+"id": "jee-hostserver001-1ldspc6fa",
+"year": "2023",
+"skill": "General properties of electromagnetic waves"
+},
+"Q093": {
+"id": "jee-hostserver001-1ldtxzrmx",
+"year": "2023",
+"skill": "Maxwell's four equations and their meaning"
+},
+"Q094": {
+"id": "jee-hostserver001-1lduhw3w4",
+"year": "2023",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q095": {
+"id": "jee-hostserver001-1ldyelb09",
+"year": "2023",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q096": {
+"id": "jee-hostserver001-1lgozyf20",
+"year": "2023",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q097": {
+"id": "jee-hostserver001-1lgrhh4x2",
+"year": "2023",
+"skill": "Order and ranges of the electromagnetic spectrum"
+},
+"Q098": {
+"id": "jee-hostserver001-1lgswh6t1",
+"year": "2023",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q099": {
+"id": "jee-hostserver001-1lgvrnazv",
+"year": "2023",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q100": {
+"id": "jee-hostserver001-1lgxwty7j",
+"year": "2023",
+"skill": "Energy density of an electromagnetic wave"
+},
+"Q101": {
+"id": "jee-hostserver001-1lh25dl4z",
+"year": "2023",
+"skill": "Energy density of an electromagnetic wave"
+},
+"Q102": {
+"id": "jee-hostserver001-1lh2zrxuq",
+"year": "2023",
+"skill": "Energy density of an electromagnetic wave"
+},
+"Q103": {
+"id": "jee-hostserver001-ldo6iorp",
+"year": "2023",
+"skill": "Visible and ultraviolet light: sources and uses"
+},
+"Q104": {
+"id": "jee-hostserver001-ldqvfxpf",
+"year": "2023",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q105": {
+"id": "pyq-jm-2023-04-13-s1-q42",
+"year": "2023",
+"skill": "Maxwell's four equations and their meaning"
+},
+"Q106": {
+"id": "jee-hostserver001-1lsgdfsz5",
+"year": "2024",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q107": {
+"id": "jee-hostserver001-jaoe38c1lsc3rg5e",
+"year": "2024",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q108": {
+"id": "jee-hostserver001-jaoe38c1lscpkphx",
+"year": "2024",
+"skill": "Radiation pressure and force on absorbing and reflecting surfaces"
+},
+"Q109": {
+"id": "jee-hostserver001-jaoe38c1lsd5dntd",
+"year": "2024",
+"skill": "General properties of electromagnetic waves"
+},
+"Q110": {
+"id": "jee-hostserver001-jaoe38c1lsflup2v",
+"year": "2024",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q111": {
+"id": "jee-hostserver001-lsan1vgp",
+"year": "2024",
+"skill": "Wavelength, frequency and photon energy of radiation"
+},
+"Q112": {
+"id": "jee-hostserver001-luxweb5k",
+"year": "2024",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q113": {
+"id": "jee-hostserver001-luy9clsu",
+"year": "2024",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q114": {
+"id": "jee-hostserver001-lv0vxsz4",
+"year": "2024",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q115": {
+"id": "jee-hostserver001-lv2erjny",
+"year": "2024",
+"skill": "Order and ranges of the electromagnetic spectrum"
+},
+"Q116": {
+"id": "jee-hostserver001-lv5gsw9i",
+"year": "2024",
+"skill": "Radiation pressure and force on absorbing and reflecting surfaces"
+},
+"Q117": {
+"id": "jee-hostserver001-lv9s20u5",
+"year": "2024",
+"skill": "Order and ranges of the electromagnetic spectrum"
+},
+"Q118": {
+"id": "jee-hostserver001-lvb29elu",
+"year": "2024",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q119": {
+"id": "jee-hostserver001-lvc57nqe",
+"year": "2024",
+"skill": "Speed of light from permittivity and permeability"
+},
+"Q120": {
+"id": "pyq-jm-2024-01-31-s1-phy-10",
+"year": "2024",
+"skill": "Energy density of an electromagnetic wave"
+},
+"Q121": {
+"id": "pyq-jm-2024-02-01-s1-phy-08",
+"year": "2024",
+"skill": "Displacement current in a capacitor"
+},
+"Q122": {
+"id": "pyq-jm-2024-04-05-s1-phy-20",
+"year": "2024",
+"skill": "Displacement current in a capacitor"
+},
+"Q123": {
+"id": "jee-hostserver001-m6rjs1lu",
+"year": "2025",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q124": {
+"id": "jee-hostserver001-m6srn3vo",
+"year": "2025",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q125": {
+"id": "jee-hostserver001-m6w9nsib",
+"year": "2025",
+"skill": "Energy density of an electromagnetic wave"
+},
+"Q126": {
+"id": "jee-hostserver001-m9e4ngdo",
+"year": "2025",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q127": {
+"id": "jee2025-jee_main_2025_2201_s2_q48",
+"year": "2025",
+"skill": "Displacement current in a capacitor"
+},
+"Q128": {
+"id": "jee2025-jee_main_2025_2301_s2_q27",
+"year": "2025",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q129": {
+"id": "jee2025-jee_main_2025_2301_s2_q45",
+"year": "2025",
+"skill": "Displacement current in a capacitor"
+},
+"Q130": {
+"id": "jee2025-jee_main_2025_2801_s1_q32",
+"year": "2025",
+"skill": "Energy density of an electromagnetic wave"
+},
+"Q131": {
+"id": "jee2025-jee_main_2025_2801_s2_q40",
+"year": "2025",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q132": {
+"id": "jee2025-jee_main_2025_2901_s1_q36",
+"year": "2025",
+"skill": "Momentum carried by an electromagnetic wave"
+},
+"Q133": {
+"id": "jee2025-jee_main_2025_2901_s2_q36",
+"year": "2025",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q134": {
+"id": "jee2025-jee_main_2025_2901_s2_q49",
+"year": "2025",
+"skill": "Displacement current in a capacitor"
+},
+"Q135": {
+"id": "pyq-jm-2025-04-04-s2-phy-21",
+"year": "2025",
+"skill": "Speed of light from permittivity and permeability"
+},
+"Q136": {
+"id": "pyq-jm-2026-01-21-s1-q33",
+"year": "2026",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q137": {
+"id": "pyq-jm-2026-01-21-s2-q46",
+"year": "2026",
+"skill": "Displacement current in a capacitor"
+},
+"Q138": {
+"id": "pyq-jm-2026-01-22-s1-q49",
+"year": "2026",
+"skill": "Electromagnetic wave entering a dielectric medium"
+},
+"Q139": {
+"id": "pyq-jm-2026-01-22-s2-q43",
+"year": "2026",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q140": {
+"id": "pyq-jm-2026-01-23-s1-q44",
+"year": "2026",
+"skill": "Maxwell's four equations and their meaning"
+},
+"Q141": {
+"id": "pyq-jm-2026-01-23-s1-q49",
+"year": "2026",
+"skill": "Intensity and power of electromagnetic radiation"
+},
+"Q142": {
+"id": "pyq-jm-2026-01-23-s2-q32",
+"year": "2026",
+"skill": "Speed of light from permittivity and permeability"
+},
+"Q143": {
+"id": "pyq-jm-2026-01-24-s1-q43",
+"year": "2026",
+"skill": "Sources of electromagnetic waves and Hertz experiment"
+},
+"Q144": {
+"id": "pyq-jm-2026-01-28-s1-q33",
+"year": "2026",
+"skill": "Electromagnetic wave entering a dielectric medium"
+},
+"Q145": {
+"id": "pyq-jm-2026-01-28-s2-q41",
+"year": "2026",
+"skill": "Equation of a plane electromagnetic wave"
+},
+"Q146": {
+"id": "pyq-jm-2026-04-02-s1-q43",
+"year": "2026",
+"skill": "Ratio of electric and magnetic field amplitudes"
+},
+"Q147": {
+"id": "pyq-jm-2026-04-02-s2-q37",
+"year": "2026",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q148": {
+"id": "pyq-jm-2026-04-04-s2-q40",
+"year": "2026",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q149": {
+"id": "pyq-jm-2026-04-05-s1-q37",
+"year": "2026",
+"skill": "Displacement current in a capacitor"
+},
+"Q150": {
+"id": "pyq-jm-2026-04-06-s2-phy-31",
+"year": "2026",
+"skill": "Transverse nature and directions of E, B and propagation"
+},
+"Q151": {
+"id": "pyq-jm-2026-04-08-s2-phy-38",
+"year": "2026",
+"skill": "Wavelength, frequency and photon energy of radiation"
+}
+}

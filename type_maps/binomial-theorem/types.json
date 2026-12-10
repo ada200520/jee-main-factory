@@ -1,0 +1,1927 @@
+{
+ "chapter": "Binomial Theorem",
+ "subject": "Mathematics",
+ "slug": "binomial-theorem",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Merged same-idea types: constant term and equal coefficients into BT02; BT06 into BT08 (consecutive-term ratio); count/sum/trinomial rational terms into BT10; G.P.-sum remainder into BT18; weighted Vandermonde into BT29; p,q-from-coefficients into BT31. Split BT18 (mod m^2, last two digits = BT36) and BT28 (denominator r+1 = BT37, asked twice in 2026). Added BT38 number of terms (JEE Main 2014, 2016). Q165 placed in BT34 (hockey stick + absorption combo), Q172 to BT29, Q170 to BT21. BT17 out of syllabus. Unsure: the 2024 syllabus wording dropped 'properties of binomial coefficients' and never names the multinomial theorem, yet both were asked 2024-26, so kept. BT05/BT07 are cross-chapter (AM-GM, logs) but kept as recurring JEE patterns. Q139 is also BT37.",
+ "held_out_fit": "13/14 = 93%",
+ "n_types": 30,
+ "n_questions_placed": 175,
+ "warnings": [],
+ "types": [
+  {
+   "id": "BT01",
+   "name": "General term T(r+1) and a term from the end",
+   "deciding_idea": "Write T(r+1)=nCr a^(n-r) b^r; the k-th term from the end of an n+1 term expansion is the (n-k+2)-th from the start.",
+   "trap": "Counting from the end with an off-by-one; ignoring signs/powers in the terms.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "General term and particular terms",
+   "subtopic": "General term T(r+1) and a term at a given position",
+   "variants": [
+    "term at a given position from the start",
+    "k-th term from the end compared with the same term from the start",
+    "coefficients of 7th and 13th terms"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.152,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgsvbm4o",
+    "jee-hostserver001-lsamwj6p"
+   ],
+   "bhokal_topic": "General term and particular terms",
+   "bhokal_subtopic": "General term T(r+1) and a term at a given position",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsamwj6p",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lsamwj6p",
+    "hard": "jee-hostserver001-1lgsvbm4o"
+   }
+  },
+  {
+   "id": "BT02",
+   "name": "Coefficient of x^k or the constant term from T(r+1) (incl. reverse and two expansions)",
+   "deciding_idea": "Set the net power of x in T(r+1) equal to the asked power (0 for the constant term), solve for an integer r in 0..n and read the term; with an unknown in the base or exponent, or two expansions to compare, write each coefficient this way and solve the equation.",
+   "trap": "Exponent slips with fractional/negative powers; dropping the sign (-1)^r or the numeric factors a^(n-r) b^r; r not an integer means the term does not exist; nCr = nC(n-r) gives a second n.",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "General term and particular terms",
+   "subtopic": "Coefficient of a given power of x in one expansion",
+   "variants": [
+    "coefficient of x^k or the constant term with integer powers (level 1)",
+    "fractional or negative powers, numeric factors in the base, [alpha] of the constant term (level 2)",
+    "unknown constant or exponent in the base found from a given coefficient or constant term (level 3)",
+    "coefficient of x^k in one expansion equals that of x^-k in another: relation such as ab = 1 (level 3)",
+    "smallest n for which a coefficient equals nC23 (symmetry trap), sum of coefficients of all positive powers with unknown exponent, or the prime-power form 5^k*l of a coefficient (level 4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 26,
+   "n_2019_26": 25,
+   "years": {
+    "2005": 1,
+    "2019": 1,
+    "2020": 3,
+    "2021": 3,
+    "2022": 3,
+    "2023": 12,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 11.891,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-rTXLqH9tIJS0LPKw",
+    "jee-hostserver001-yO8G2rHmbJfQTsDYPk3rsa0w2w9jx23emrp",
+    "jee-hostserver001-57I50P6FMvU7vioAmejgy2xukfjjs70u",
+    "jee-hostserver001-9JtYhkWW4qfFVXr41hjgy2xukf443l60",
+    "jee-hostserver001-mfa9gcoLNQtl4I0BUejgy2xukg0d0dyo",
+    "jee-hostserver001-1krubh7ej",
+    "jee-hostserver001-1ks07cgn0",
+    "jee-hostserver001-1ktisyc5x",
+    "jee-hostserver001-1l54uczwv",
+    "jee-hostserver001-1l57p2f15",
+    "pyq-jm-2022-06-27-s2-mat-24",
+    "jee-hostserver001-1ldo7goz9",
+    "jee-hostserver001-1ldptjmpy",
+    "jee-hostserver001-1ldr72ghg",
+    "jee-hostserver001-1ldswsczz",
+    "jee-hostserver001-1lgowbuor",
+    "jee-hostserver001-1lgq11k4d",
+    "jee-hostserver001-1lgxt15ef",
+    "jee-hostserver001-1lgyliytd",
+    "jee-hostserver001-1lh00ko4t",
+    "jee-hostserver001-1lh2xsi9y",
+    "jee-hostserver001-ldoavd66",
+    "pyq-jm-2023-04-06-s1-q24",
+    "jee-hostserver001-luxwdx5b",
+    "jee-hostserver001-lv3vef7y",
+    "pyq-jm-2026-04-04-s2-q09"
+   ],
+   "bhokal_topic": "General term and particular terms",
+   "bhokal_subtopic": "Coefficient of a given power of x in one expansion",
+   "topic_source": "model",
+   "n_real_19_26": 25,
+   "real_levels": {
+    "easy": 2,
+    "medium": 17,
+    "hard": 6
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 25 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-04-04-s2-q09",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/binomial-theorem/anchor_imgs/pyq-jm-2026-04-04-s2-q09.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgowbuor",
+    "medium": "pyq-jm-2026-04-04-s2-q09",
+    "hard": "jee-hostserver001-1lgq11k4d"
+   }
+  },
+  {
+   "id": "BT04",
+   "name": "Simplify a fractional base to a two-term binomial, then take the term",
+   "deciding_idea": "Before expanding, simplify the base: (x+1)/(x^(2/3)-x^(1/3)+1) = x^(1/3)+1 (sum of cubes) and (x-1)/(x-sqrt x) = 1 + x^(-1/2), so the base is x^(1/3) - x^(-1/2); then use T(r+1).",
+   "trap": "Expanding the unsimplified base; sign slip when the two 1s cancel (the base is x^(1/3) - x^(-1/2), not x^(1/3) + x^(-1/2)).",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "General term and particular terms",
+   "subtopic": "Term independent of x (constant term)",
+   "variants": [
+    "term independent of x of the simplified base (answer 210) - level 3",
+    "coefficient of a negative power such as x^-5 of the same base, with the condition x != 0, 1 - level 4"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2013": 1,
+    "2017": 1,
+    "2021": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.845,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3Hpkd6AMmJo5duCX",
+    "jee-hostserver001-MegnCy5y6WH4JxsjLHqWr",
+    "jee-hostserver001-1krw3ge50",
+    "jee-hostserver001-YzDnj4t7QGMWPSQlHa1kmm40p2r",
+    "jee2025-jee_main_2025_02apr_s1_q06"
+   ],
+   "bhokal_topic": "General term and particular terms",
+   "bhokal_subtopic": "Term independent of x (constant term)",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_02apr_s1_q06",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/binomial-theorem/anchor_imgs/jee2025-jee_main_2025_02apr_s1_q06.png",
+   "anchors_by_level": {
+    "hard": "jee2025-jee_main_2025_02apr_s1_q06"
+   }
+  },
+  {
+   "id": "BT05",
+   "name": "Max / min of a constant term that depends on a parameter",
+   "deciding_idea": "The constant term comes out as a function of a free parameter (x in (0,1), or alpha, beta tied by a constraint); write it as one expression and optimise it with AM-GM or calculus under the constraint.",
+   "trap": "Treating the constant term as a fixed number; using AM-GM without splitting the constraint's terms so that equality can hold (alpha^3/2 + alpha^3/2 + beta^2/3 ...).",
+   "level": "4",
+   "shape": "chain",
+   "topic": "General term and particular terms",
+   "subtopic": "Term independent of x (constant term)",
+   "variants": [
+    "constant term = c*x*sqrt(1-x) type, maximise over x in (0,1) by calculus - level 4",
+    "alpha^3 + beta^2 = 4 (or 1/a^2 + 1/b^3 = 4) constraint, max or min of the constant term by weighted AM-GM - level 4"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 1.409,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-teMqBnHZQ2oEeeo2dBjgy2xukewmb3vi",
+    "pyq-jm-2021-02-26-s1-mat-A02",
+    "jee-hostserver001-1l5vzfdaf",
+    "jee-hostserver001-1l6dx5rjl"
+   ],
+   "bhokal_topic": "General term and particular terms",
+   "bhokal_subtopic": "Term independent of x (constant term)",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l5vzfdaf",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l5vzfdaf"
+   }
+  },
+  {
+   "id": "BT08",
+   "name": "Find n (or x, a/b) from conditions on consecutive terms or coefficients",
+   "deciding_idea": "T(r+1)/T(r) = ((n-r+1)/r)*(b/a) turns each given ratio, A.P., equality or zero-sum of neighbouring terms into a linear equation in n and r (or x); solve, then answer the asked term.",
+   "trap": "k-th term has r = k-1; for (1+2x)^n or (x + a/x^2)^n the coefficient carries the numeric factor; the A.P. condition gives a quadratic, keep only integer n, r.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "General term and particular terms",
+   "subtopic": "Finding n, x or the base from given terms or coefficients",
+   "variants": [
+    "sum of the first three coefficients gives n, then a coefficient (level 2)",
+    "two coefficients equal, or two terms summing to zero, give n or a/b (level 3)",
+    "three consecutive coefficients in a given ratio such as 2:5:12, possibly with 2^r in the base (level 3)",
+    "three consecutive coefficients in A.P. (max n), or 2nd, 3rd, 4th terms given as numbers -> n, x, y; then the largest coefficient or constant term (level 4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 13,
+   "n_2019_26": 11,
+   "years": {
+    "2005": 1,
+    "2007": 1,
+    "2020": 2,
+    "2021": 2,
+    "2023": 3,
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 6.269,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-cpKuiseKzcfD4PcY",
+    "jee-hostserver001-nV7NCqS5hYaVuBUA",
+    "pyq-jm-2020-09-02-s2-q71",
+    "pyq-jm-2020-09-04-s2-q56",
+    "jee-hostserver001-1krzrliu5",
+    "jee-hostserver001-3EvGB4JDbb7CRrEJIt1kmknn38u",
+    "jee-hostserver001-1ldswq8el",
+    "jee-hostserver001-1ldwxmgwd",
+    "jee-hostserver001-1lgsubacw",
+    "jee-hostserver001-lv2eqvbz",
+    "jee-hostserver001-lvc57np0",
+    "jee2025-jee_main_2025_2401_s2_q12",
+    "pyq-jm-2026-04-05-s1-q23"
+   ],
+   "bhokal_topic": "General term and particular terms",
+   "bhokal_subtopic": "Finding n, x or the base from given terms or coefficients",
+   "topic_source": "model",
+   "n_real_19_26": 11,
+   "real_levels": {
+    "easy": 0,
+    "medium": 6,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 11 times in 2019-26 (cut 7)",
+   "anchor": "jee2025-jee_main_2025_2401_s2_q12",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/binomial-theorem/anchor_imgs/jee2025-jee_main_2025_2401_s2_q12.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2401_s2_q12",
+    "hard": "pyq-jm-2026-04-05-s1-q23"
+   }
+  },
+  {
+   "id": "BT07",
+   "name": "Term whose x has a logarithm in the exponent",
+   "deciding_idea": "The given term equals a value; take log of both sides after writing T(r+1) with x^(log x) so the equation becomes a quadratic in log x.",
+   "trap": "Not taking log of both sides (the equation becomes a quadratic in log x); keeping a root that breaks x in N or x > 0.",
+   "level": "4",
+   "shape": "chain",
+   "topic": "General term and particular terms",
+   "subtopic": "Finding n, x or the base from given terms or coefficients",
+   "variants": [
+    "fourth term of (2/x + x^(log8 x))^6",
+    "ninth term with 3^(log3 sqrt(...)) type terms",
+    "x in natural numbers"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.865,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3TQ0nlDrlHmOpomuWHpzD",
+    "jee-hostserver001-1krxgk2ja",
+    "jee-hostserver001-H3IeTt4KAIUgRCZ0P31kmjb2rhf"
+   ],
+   "bhokal_topic": "General term and particular terms",
+   "bhokal_subtopic": "Finding n, x or the base from given terms or coefficients",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krxgk2ja",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1krxgk2ja"
+   }
+  },
+  {
+   "id": "BT10",
+   "name": "Rational / integral terms: count them or add them",
+   "deciding_idea": "T(r+1) is rational (integral) only when every radical exponent is an integer: solve the divisibility conditions on r in 0..n (LCM step), then count those r or evaluate and add those terms.",
+   "trap": "Forgetting r = 0 or r = n; total terms is n+1; irrational = (n+1) - rational; in a trinomial base, applying one binomial T(r+1) and missing cases.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "General term and particular terms",
+   "subtopic": "Rational, integral and irrational terms in an expansion",
+   "variants": [
+    "number of integral / rational terms for a big n (level 2)",
+    "number of irrational terms, or least n giving exactly 33 integral terms (level 3)",
+    "sum of all rational terms of (2^(1/3) + 3^(1/4))^12 or (2 + sqrt3)^8 (level 3)",
+    "sum of rational terms of (1 + 2^(1/3) + 3^(1/2))^6 via the multinomial term (level 4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 12,
+   "n_2019_26": 12,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 3,
+    "2023": 1,
+    "2024": 2,
+    "2025": 4
+   },
+   "last": 2025,
+   "importance": 7.247,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-SVFbx781jSVe3AbPjftul",
+    "jee-hostserver001-dPu5jf9EUPJ9Gi2nwLjgy2xukf0wsoo1",
+    "jee-hostserver001-1krq0nwdb",
+    "jee-hostserver001-1krz59pdx",
+    "jee-hostserver001-jHrylvcW7IqT8Wci3y1kmhx5zo4",
+    "jee-hostserver001-1lguwzu1x",
+    "jee-hostserver001-1lsgcji8h",
+    "jee-hostserver001-lv0vxd0y",
+    "jee-hostserver001-m6srmtrr",
+    "jee-hostserver001-m9dmtesk",
+    "jee-hostserver001-m9fnuqwq",
+    "jee2025-jee_main_2025_2301_s1_q23"
+   ],
+   "bhokal_topic": "General term and particular terms",
+   "bhokal_subtopic": "Rational, integral and irrational terms in an expansion",
+   "topic_source": "model",
+   "n_real_19_26": 12,
+   "real_levels": {
+    "easy": 2,
+    "medium": 8,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 12 times in 2019-26 (cut 7)",
+   "anchor": "jee-hostserver001-m9dmtesk",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9dmtesk",
+    "medium": "jee-hostserver001-m9fnuqwq",
+    "hard": "jee-hostserver001-m6srmtrr"
+   }
+  },
+  {
+   "id": "BT13",
+   "name": "Middle term(s) of an expansion",
+   "deciding_idea": "Middle term is T(n/2+1) for even n, two middle terms for odd n; then evaluate or compare coefficients.",
+   "trap": "Using the wrong index; forgetting two middle terms for odd n.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Middle term and greatest term",
+   "subtopic": "Middle term(s) of an expansion",
+   "variants": [
+    "middle-term coefficients of (1+ax)^m and (1-ax)^k equal, find a (level 2)",
+    "middle term equals a given value, solve x (level 3)",
+    "ratio of the middle coefficient of (1+x)^20 to the sum of the two middle coefficients of (1+x)^19 (level 2)",
+    "middle-term coefficients of three expansions in A.P., or a middle term combined with the odd-power coefficient sum (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2004": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.716,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-SwstiO1vnflVEJ5e",
+    "jee-hostserver001-AcHYxPg1DlPdQGa51uedV",
+    "jee-hostserver001-1krw2nhf2",
+    "jee-hostserver001-1l6novn6c",
+    "jee-hostserver001-1ldsfiyxc",
+    "pyq-jm-2026-04-06-s1-q08"
+   ],
+   "bhokal_topic": "Middle term and greatest term",
+   "bhokal_subtopic": "Middle term(s) of an expansion",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-06-s1-q08",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/binomial-theorem/anchor_imgs/pyq-jm-2026-04-06-s1-q08.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krw2nhf2",
+    "medium": "pyq-jm-2026-04-06-s1-q08",
+    "hard": "jee-hostserver001-1ldsfiyxc"
+   }
+  },
+  {
+   "id": "BT14",
+   "name": "Greatest coefficient (and the middle coefficient)",
+   "deciding_idea": "Greatest binomial coefficient is nC(n/2) (n even) or nC((n-1)/2) (n odd); get n from the sum of coefficients, A.P. condition etc.",
+   "trap": "Confusing greatest coefficient with greatest term; when the base has numbers (1+2x)^n the largest coefficient is not nC(n/2); rejecting the excluded root (n != 10) of the A.P. condition.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Middle term and greatest term",
+   "subtopic": "Greatest term and greatest coefficient",
+   "variants": [
+    "sum of coefficients 2^n given -> n -> nC(n/2) (level 2)",
+    "n found first from three coefficients in A.P. (one root excluded), then the largest coefficient (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-09-01-s2-q86",
+    "jee2025-jee_main_2025_2401_s1_q18"
+   ],
+   "bhokal_topic": "Middle term and greatest term",
+   "bhokal_subtopic": "Greatest term and greatest coefficient",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-09-01-s2-q86",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/binomial-theorem/anchor_imgs/pyq-jm-2021-09-01-s2-q86.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-09-01-s2-q86",
+    "hard": "jee2025-jee_main_2025_2401_s1_q18"
+   }
+  },
+  {
+   "id": "BT15",
+   "name": "Greatest term of an expansion for a given x",
+   "deciding_idea": "Compare T(r+1)/T(r) with 1 at the given x; find the r where the sequence stops increasing; use it for the least n.",
+   "trap": "Mixing this with greatest coefficient; boundary case ratio exactly 1.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Middle term and greatest term",
+   "subtopic": "Greatest term and greatest coefficient",
+   "variants": [
+    "numerically greatest term of (a+bx)^n at a given x: |T(r+1)/T(r)| >= 1 (level 3)",
+    "reverse: the k-th term is greatest at a given x, find the least n, then a ratio of coefficients (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-07-27-s2-mat-23"
+   ],
+   "bhokal_topic": "Middle term and greatest term",
+   "bhokal_subtopic": "Greatest term and greatest coefficient",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-07-27-s2-mat-23",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/binomial-theorem/anchor_imgs/pyq-jm-2022-07-27-s2-mat-23.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2022-07-27-s2-mat-23"
+   }
+  },
+  {
+   "id": "BT16",
+   "name": "Bound or compare large powers by expanding (1+small)^n",
+   "deciding_idea": "Expand (1+1/n)^n (positive integer index): every term is positive and the sum stays below 1+1+1/2+1/4+... = 3, so it lies in (2,3); comparisons like 101^50 vs 99^50+100^50 follow by expanding (100 +/- 1)^50.",
+   "trap": "Rounding to e = 2.718 and answering 2 or 4; treating a huge n as making the value huge.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Applications of the binomial theorem",
+   "subtopic": "Approximations and binomial series for a fractional or negative index",
+   "variants": [
+    "integer just greater than (1+0.0001)^10000 or (1+10^-100)^(10^100) (level 2)",
+    "which is larger, 99^50 + 100^50 or 101^50 (older AIEEE; level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.332,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-5d6Ld5edVvT7r0SH",
+    "jee-hostserver001-1krzmg688"
+   ],
+   "bhokal_topic": "Applications of the binomial theorem",
+   "bhokal_subtopic": "Approximations and binomial series for a fractional or negative index",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krzmg688",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1krzmg688"
+   }
+  },
+  {
+   "id": "BT17",
+   "name": "Fractional / negative index series: terms, sign and approximation",
+   "deciding_idea": "For (1+x)^m with m fractional or negative the series is infinite; use the generalised coefficient m(m-1).../r! to find sign changes, or truncate at the second order when b/a is tiny.",
+   "trap": "Treating it as a terminating expansion; wrong sign change position.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Applications of the binomial theorem",
+   "subtopic": "Approximations and binomial series for a fractional or negative index",
+   "variants": [
+    "first negative term of (1+x)^(27/5)",
+    "approximation by neglecting cubes of b/a",
+    "coefficient a_n in 1/((1-ax)(1-bx))"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2003": 1,
+    "2006": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.345,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Binomial series for a fractional or negative index and approximations dropping (b/a)^3 are outside the NTA syllabus (positive integral index only); asked 2003, 2006 and once in 2021.",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-5xKBLBPPtldLjMPl",
+    "jee-hostserver001-hI198LyRc6DYt2by",
+    "jee-hostserver001-1krvyf364"
+   ],
+   "bhokal_topic": "Applications of the binomial theorem",
+   "bhokal_subtopic": "Approximations and binomial series for a fractional or negative index",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "BT18",
+   "name": "Remainder or fractional part of a large power: base = multiple of m +/- 1",
+   "deciding_idea": "Write the base (or a small power of it) as km +/- 1 and expand: every term except the last is divisible by m, so the remainder is (+/-1)^n (times leftover factors); fractional part {a^n/m} = remainder/m.",
+   "trap": "Leaving -1 as the remainder (add m); a poor choice of the power that is +/-1 mod m; for a sum of powers, reducing each power to a different modulus.",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Applications of the binomial theorem",
+   "subtopic": "Remainder and last digits of a large power",
+   "variants": [
+    "a^n mod a small number, or a tower power like 64^(32^32) mod 9 (level 1)",
+    "fractional part {2^403/15}, composite modulus such as 35 or 21 (level 2)",
+    "sum or difference of two powers mod m, or one number to two moduli (level 3)",
+    "number of two-digit n with 3^n + 7^n a multiple of 10 (level 3)",
+    "remainder of a G.P. sum of powers after closing the sum (level 4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 23,
+   "n_2019_26": 21,
+   "years": {
+    "2009": 1,
+    "2017": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 4,
+    "2022": 6,
+    "2023": 5,
+    "2024": 2,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 10.237,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-PmsYoXcOZSnaCuzH",
+    "jee-hostserver001-njUyy7DYscXbuI3Jxazra",
+    "jee-hostserver001-hSlHFjRByfCzOzj87g1j0",
+    "pyq-jm-2020-09-06-s1-q56",
+    "pyq-jm-2021-02-25-s2-q83",
+    "pyq-jm-2021-02-25-s2-q87",
+    "pyq-jm-2021-03-17-s1-q83",
+    "pyq-jm-2021-08-27-s2-q83",
+    "jee-hostserver001-1l587i0nd",
+    "jee-hostserver001-1l5c0s15h",
+    "jee-hostserver001-1l6f0uwiw",
+    "jee-hostserver001-1l6jb84eh",
+    "jee-hostserver001-1l6m5vk3w",
+    "jee-hostserver001-1ldptern1",
+    "jee-hostserver001-1ldu60obo",
+    "jee-hostserver001-1lgoy2e8y",
+    "jee-hostserver001-1lgpy5uw8",
+    "jee-hostserver001-1lgvpgm7l",
+    "jee-hostserver001-jaoe38c1lsfl8i9p",
+    "jee-hostserver001-luy9clej",
+    "jee-hostserver001-m6qhln2i",
+    "jee-hostserver001-m9e5j6gp",
+    "jee-hostserver001-1l5ai3wa2"
+   ],
+   "bhokal_topic": "Applications of the binomial theorem",
+   "bhokal_subtopic": "Remainder and last digits of a large power",
+   "topic_source": "model",
+   "n_real_19_26": 21,
+   "real_levels": {
+    "easy": 10,
+    "medium": 10,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 21 times in 2019-26 (cut 7)",
+   "anchor": "jee-hostserver001-m9e5j6gp",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9e5j6gp",
+    "medium": "jee-hostserver001-m6qhln2i",
+    "hard": "jee-hostserver001-1l5ai3wa2"
+   }
+  },
+  {
+   "id": "BT36",
+   "name": "Last two digits / remainder mod m^2: keep the last two terms",
+   "deciding_idea": "For a modulus like 100, 49 or 8, write the base as km +/- 1 (or km +/- a): terms with (km)^2 vanish, so the remainder comes from the last two terms, n*km*(+/-1)^(n-1) + (+/-1)^n.",
+   "trap": "Keeping only the last term (right mod m, wrong mod m^2); not reducing the n*km term modulo m^2.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Applications of the binomial theorem",
+   "subtopic": "Remainder and last digits of a large power",
+   "variants": [
+    "last two digits (or their product) of a power like 1919^1919 (level 3)",
+    "remainder of a G.P. sum needing 3^2022 mod 100 (level 3)",
+    "19^200 + 23^200 mod 49 as (21 -/+ 2)^200, then 2^21 = (7+1)^7 mod 49 (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 1,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5bb3q9d",
+    "jee-hostserver001-1ldoo7i54",
+    "pyq-jm-2025-04-08-s2-mat-21"
+   ],
+   "bhokal_topic": "Applications of the binomial theorem",
+   "bhokal_subtopic": "Remainder and last digits of a large power",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-04-08-s2-mat-21",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/binomial-theorem/anchor_imgs/pyq-jm-2025-04-08-s2-mat-21.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l5bb3q9d",
+    "hard": "pyq-jm-2025-04-08-s2-mat-21"
+   }
+  },
+  {
+   "id": "BT20",
+   "name": "Divisibility of an expression by a number or its factors",
+   "deciding_idea": "Add and subtract terms so the expression is a sum of a^n-b^n pieces, each divisible by a-b; or expand (1+144)^k kind of binomial forms to show divisibility.",
+   "trap": "Judging divisibility from small n only; not factoring a^n - b^n.",
+   "level": "3-4",
+   "shape": "statements",
+   "topic": "Applications of the binomial theorem",
+   "subtopic": "Divisibility of expressions by powers of a number",
+   "variants": [
+    "a^n - b^n divisible by a - b: 25^190 - 19^190 - 8^190 + 2^190 by grouping (level 3)",
+    "statements: 13*13^n - 12n - 13 divisible by 144, 2023^2022 - 1999^2022 by 8 (level 3)",
+    "greatest k with 49^k + 1 a factor of a G.P. sum (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.286,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-y6YAjngUyXiNUzKKBU7k9k2k5e343pn",
+    "jee-hostserver001-1lgyl43d6",
+    "jee-hostserver001-1lh2y2hd7"
+   ],
+   "bhokal_topic": "Applications of the binomial theorem",
+   "bhokal_subtopic": "Divisibility of expressions by powers of a number",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgyl43d6",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lh2y2hd7",
+    "hard": "jee-hostserver001-1lgyl43d6"
+   }
+  },
+  {
+   "id": "BT21",
+   "name": "Integer and fractional part of (sqrt a + b)^n",
+   "deciding_idea": "With f = (sqrt a + b)^n and its conjugate g = (b - sqrt a)^n or (sqrt a - b)^n in (0,1), f + g or f - g is an integer; this fixes the integer part [f] and its parity.",
+   "trap": "Forgetting that 0<g<1; sign of conjugate.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Applications of the binomial theorem",
+   "subtopic": "Integer and fractional parts of (sqrt(a)+b)^n",
+   "variants": [
+    "integral part of (7+4 sqrt3)^25 is odd (statement form, 2026; level 3)",
+    "compare [x] for (8 sqrt3 + 13)^13 and (7 sqrt2 + 9)^9 (level 4)",
+    "(5+2 sqrt6)^n = I + f, value of (I+f)(1-f) (syllabus; level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.762,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ldqy761e",
+    "pyq-jm-2026-01-28-s2-q03"
+   ],
+   "bhokal_topic": "Applications of the binomial theorem",
+   "bhokal_subtopic": "Integer and fractional parts of (sqrt(a)+b)^n",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s2-q03",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/binomial-theorem/anchor_imgs/pyq-jm-2026-01-28-s2-q03.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-28-s2-q03"
+   }
+  },
+  {
+   "id": "BT22",
+   "name": "Sum and difference of conjugate expansions (a+b)^n +/- (a-b)^n",
+   "deciding_idea": "The sum doubles the even-r terms, the difference doubles the odd-r terms; read off the asked coefficient from the surviving terms.",
+   "trap": "Using all terms instead of alternate ones; fractional n.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Binomial theorem and expansion",
+   "subtopic": "Sum and difference of conjugate expansions (a+b)^n and (a-b)^n",
+   "variants": [
+    "(sqrt3+1)^(2n) - (sqrt3-1)^(2n) is an even/irrational number (level 2)",
+    "coefficients of x^4 and x^2 in (x+sqrt(x^2-1))^6 + (x-sqrt(x^2-1))^6 (level 2)",
+    "sum of coefficients of odd-degree terms in (x+sqrt(x^3-1))^5 + (x-sqrt(x^3-1))^5 (JEE Main 2018; level 3)",
+    "those coefficients then used in a pair of linear equations (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2012": 1,
+    "2020": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.306,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-MdI6myzXplT0kKOP",
+    "jee-hostserver001-whKykbRukRrJZDlsAZ7k9k2k5hjr4v7",
+    "jee-hostserver001-m6rp5uud"
+   ],
+   "bhokal_topic": "Binomial theorem and expansion",
+   "bhokal_subtopic": "Sum and difference of conjugate expansions (a+b)^n and (a-b)^n",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6rp5uud",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6rp5uud"
+   }
+  },
+  {
+   "id": "BT23",
+   "name": "Sums of alternate or every-k-th coefficients with powers via complex numbers",
+   "deciding_idea": "A sum like sum (-3)^(r-1) nC(2r-1), nC0 - nC2 + nC4 - ..., or nC0 + nC3 + nC6 + ... is the real/imaginary part of (1 + i sqrt3)^n, (1+i)^n or an average over cube roots of unity; evaluate with the polar form.",
+   "trap": "Summing term by term; wrong power of i or omega; forgetting to divide by sqrt3 (or 3) at the end.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Binomial theorem and expansion",
+   "subtopic": "Sum and difference of conjugate expansions (a+b)^n and (a-b)^n",
+   "variants": [
+    "alpha = 1 + sum (-3)^(r-1) 12C(2r-1), then used in another chapter (distance of a point from a line) - level 4",
+    "nC0 - nC2 + nC4 - ... = 2^(n/2) cos(n pi/4) via (1+i)^n (syllabus; level 3)",
+    "nC0 + nC3 + nC6 + ... via 1, omega, omega^2 (syllabus; level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m6w9o12b",
+    "jee2025-jee_main_2025_2801_s1_q21"
+   ],
+   "bhokal_topic": "Binomial theorem and expansion",
+   "bhokal_subtopic": "Sum and difference of conjugate expansions (a+b)^n and (a-b)^n",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6w9o12b",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-m6w9o12b"
+   }
+  },
+  {
+   "id": "BT24",
+   "name": "Symmetry and ratio identities of neighbouring coefficients",
+   "deciding_idea": "Use nCr = nC(n-r), nCr/nC(r-1) = (n-r+1)/r and nCr + nC(r-1) = (n+1)Cr to turn a relation, ratio or product of coefficients into a simple expression in n and r.",
+   "trap": "From nCr = nCs taking only r = s (the other case is r + s = n); ratio written upside down.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Properties and sums of binomial coefficients",
+   "subtopic": "Identities among binomial coefficients: Pascal's rule and symmetry",
+   "variants": [
+    "coefficients of x^p and x^q in (1+x)^(p+q) are equal (level 1)",
+    "(n-1)Cr = (k^2-8) nC(r+1) gives 0 < (r+1)/n <= 1, so a range of k (level 3)",
+    "sum of (nC(i-1)/(nCi + nC(i-1)))^3 = sum (i/(n+1))^3 (JEE Main 2019; level 3)",
+    "product of (1/15Cr + 1/15C(r+1)) by Pascal + ratio identity (2026; level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2002": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.895,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-v11RSlXUNBj0iZzn",
+    "jee-hostserver001-lsbl0a9f",
+    "pyq-jm-2026-01-21-s2-q22"
+   ],
+   "bhokal_topic": "Properties and sums of binomial coefficients",
+   "bhokal_subtopic": "Identities among binomial coefficients: Pascal's rule and symmetry",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsbl0a9f",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lsbl0a9f",
+    "hard": "pyq-jm-2026-01-21-s2-q22"
+   }
+  },
+  {
+   "id": "BT25",
+   "name": "Hockey-stick (Pascal's rule) sums of binomial coefficients",
+   "deciding_idea": "Repeated Pascal's rule nCr + nC(r-1) = n+1Cr collapses a sum with a shifting upper index.",
+   "trap": "Applying symmetric sum formulas instead; missing end terms.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Properties and sums of binomial coefficients",
+   "subtopic": "Identities among binomial coefficients: Pascal's rule and symmetry",
+   "variants": [
+    "Σ 50-r C6, r=0..20",
+    "40C0+41C1+...+60C20 equals m/n times 60C20"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.672,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-04-s1-q55",
+    "pyq-jm-2022-06-26-s2-mat-26"
+   ],
+   "bhokal_topic": "Properties and sums of binomial coefficients",
+   "bhokal_subtopic": "Identities among binomial coefficients: Pascal's rule and symmetry",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-26-s2-mat-26",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/binomial-theorem/anchor_imgs/pyq-jm-2022-06-26-s2-mat-26.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-26-s2-mat-26",
+    "hard": "pyq-jm-2020-09-04-s1-q55"
+   }
+  },
+  {
+   "id": "BT26",
+   "name": "Sum of coefficients and even/odd coefficient sums (x=1, x=-1)",
+   "deciding_idea": "Put x=1 (and x=-1) in the polynomial to get total, even-power or odd-power coefficient sums; mean = sum/count.",
+   "trap": "Putting x = 1 when only positive/even powers are asked (subtract the constant term or use x = -1 too); in factorial-form sums not multiplying by n! first.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Properties and sums of binomial coefficients",
+   "subtopic": "Sum of coefficients: putting x = 1, x = -1 or another value",
+   "variants": [
+    "sum of all coefficients A, B of two expansions compared (level 1)",
+    "mean of a set of coefficients, or sum of coefficients of positive even powers (level 2-3)",
+    "a1 + a3 + ... - 11 a2 in (1+x+x^2)^10 using x = 1 and x = -1 (level 4)",
+    "1/25! + 1/(3! 23!) + ... : multiply by 26! to get the odd-index sum 2^25 (2026; level 3)",
+    "sum of coefficients of integral powers of x in (1 - 2 sqrt x)^50 (JEE Main 2015; level 3)",
+    "half sum by symmetry: (21C1 - 10C1) + ... + (21C10 - 10C10) = 2^20 - 2^10 (JEE Main 2017; level 3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2021": 1,
+    "2022": 2,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.549,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-16-s1-q72",
+    "jee-hostserver001-1l59l7q3l",
+    "pyq-jm-2022-07-28-s2-mat-24",
+    "jee-hostserver001-1lguwxkf8",
+    "jee-hostserver001-lsbl8y41",
+    "jee-hostserver001-m9ghxlu2",
+    "jee-hostserver001-m9gxgbpd",
+    "pyq-jm-2026-01-24-s1-q11"
+   ],
+   "bhokal_topic": "Properties and sums of binomial coefficients",
+   "bhokal_subtopic": "Sum of coefficients: putting x = 1, x = -1 or another value",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 7)",
+   "anchor": "jee-hostserver001-1lguwxkf8",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsbl8y41",
+    "medium": "jee-hostserver001-1lguwxkf8",
+    "hard": "pyq-jm-2026-01-24-s1-q11"
+   }
+  },
+  {
+   "id": "BT27",
+   "name": "Binomial sums with weights x^r or geometric powers (evaluate (1+x)^n at a value)",
+   "deciding_idea": "A weighted sum like Σ nCr/10^r or Σ(-1)^k nCk (1/2)^k is (1+x)^n at the weight x; split a combined weight into pieces.",
+   "trap": "Wrong x value; mixing r and r+1 indices.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Properties and sums of binomial coefficients",
+   "subtopic": "Sum of coefficients: putting x = 1, x = -1 or another value",
+   "variants": [
+    "Σ (r+3)/2^r 9Cr",
+    "Σ((10^(r+1)-1)/10^r) 11C(r+1)",
+    "Σ(-1)^k nCk [(1/2)^k+(3/4)^k+...]"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-16-s2-q87",
+    "jee-hostserver001-m9fnuqxj",
+    "pyq-jm-2025-04-02-s2-mat-13"
+   ],
+   "bhokal_topic": "Properties and sums of binomial coefficients",
+   "bhokal_subtopic": "Sum of coefficients: putting x = 1, x = -1 or another value",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9fnuqxj",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-m9fnuqxj"
+   }
+  },
+  {
+   "id": "BT28",
+   "name": "Binomial sums with a factor r, r^2, r(r-1) or (ar+b)",
+   "deciding_idea": "Use r*nCr = n*(n-1)C(r-1) and r(r-1)*nCr = n(n-1)*(n-2)C(r-2) (split r^2 = r(r-1) + r), or differentiate (1+x)^n, to turn the weighted sum into plain sums of coefficients.",
+   "trap": "Using the r identity for r^2 without splitting; index shift of the lower limit; alternating signs left over.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Properties and sums of binomial coefficients",
+   "subtopic": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)",
+   "variants": [
+    "sum r^2 nCr = n(n+1)2^(n-2), then factorise 2^m 3^n 5^k (level 2)",
+    "weights (2r+1) or (n-r) via symmetry, then solve for n (level 3)",
+    "alternating sum with r(r-1) and a shifted lower index (level 4)",
+    "an r-weighted alternating sum plus a partial odd-index sum (level 4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 4,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.951,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s1-q64",
+    "pyq-jm-2021-02-26-s1-mat-03",
+    "pyq-jm-2021-07-25-s2-q83",
+    "pyq-jm-2021-08-26-s1-q66",
+    "pyq-jm-2024-04-08-s1-mat-27",
+    "jee-hostserver001-m9dwffr7",
+    "jee-hostserver001-m9fnuslx"
+   ],
+   "bhokal_topic": "Properties and sums of binomial coefficients",
+   "bhokal_subtopic": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 7)",
+   "anchor": "jee-hostserver001-m9dwffr7",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9fnuslx",
+    "hard": "jee-hostserver001-m9dwffr7"
+   }
+  },
+  {
+   "id": "BT37",
+   "name": "Binomial sums with a denominator r+1: absorb into (n+1)C(r+1) or integrate",
+   "deciding_idea": "nCr/(r+1) = (n+1)C(r+1)/(n+1) (or integrate (1+x)^n), so sum nCr x^r/(r+1) becomes a plain sum of (n+1)C coefficients; then use the full, alternate or half sum.",
+   "trap": "Forgetting the missing (n+1)C0 term; wrong integration limits when weights like (-2)^r appear; for a half range, not using symmetry of (n+1)C.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Properties and sums of binomial coefficients",
+   "subtopic": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)",
+   "variants": [
+    "sum nCr/(r+1) = (2^(n+1) - 1)/(n+1) (level 2-3)",
+    "odd-index terms only, sum 11C(2r+1)/(2r+2) (level 4)",
+    "weights (-2)^r/(r+1) give P_n, then a further sum over n (level 4)",
+    "half range 100C50/51 + ... + 100C100/101 by symmetry (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.5,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2201_s1_q22",
+    "pyq-jm-2026-01-22-s2-q11",
+    "pyq-jm-2026-01-23-s1-q20"
+   ],
+   "bhokal_topic": "Properties and sums of binomial coefficients",
+   "bhokal_subtopic": "Sums of binomial coefficients with a factor r, r^2 or 1/(r+1)",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s2-q11",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/binomial-theorem/anchor_imgs/pyq-jm-2026-01-22-s2-q11.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-22-s2-q11"
+   }
+  },
+  {
+   "id": "BT29",
+   "name": "Sums of products of two binomial coefficients (Vandermonde)",
+   "deciding_idea": "A sum of mCr * nC(k-r) with a fixed index total is the coefficient of x^k in (1+x)^m (1+x)^n = (m+n)Ck (so sum (nCr)^2 = 2nCn); first absorb a weight like 1/(k+1) or r into the coefficients so a plain product sum remains.",
+   "trap": "The index total must be constant (rewrite nCk as nC(n-k)); boundary terms under the zero convention; applying Vandermonde before removing the weight.",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Properties and sums of binomial coefficients",
+   "subtopic": "Sums of squares and products of binomial coefficients",
+   "variants": [
+    "sum (20Ck)^2 or sum 6Cr 6C(6-r) (level 1)",
+    "coefficients 1, 3, 3, 1 = 3Ck so 30C(30-r) + 3*30C(31-r) + 3*30C(32-r) + 30C(33-r) = 33Cr (level 2)",
+    "sums A_k of products with the zero convention (level 3)",
+    "weighted: sum (nCk)^2/(k+1), sum r^2 (nCr)^2 / nC(r-1) (level 4)",
+    "alternating sum (-1)^r (nCr)^2 or the double sum over i<j of nCi nCj (syllabus; level 3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 3,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.873,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-17-s2-q76",
+    "pyq-jm-2021-08-26-s2-q83",
+    "pyq-jm-2021-08-27-s1-q80",
+    "jee-hostserver001-1lsg5bloa",
+    "pyq-jm-2025-01-22-s2-mat-23",
+    "pyq-jm-2026-04-02-s2-q06"
+   ],
+   "bhokal_topic": "Properties and sums of binomial coefficients",
+   "bhokal_subtopic": "Sums of squares and products of binomial coefficients",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: sum (20Ck)^2 or sum 6Cr 6C(6-r) (level 1); coefficients 1, 3, 3, 1 = 3Ck so 30C(30-r) + 3*30C(31-r) + 3*30C(32-r) + 30C(33-r) = 33Cr (level 2); sums A_k of products with the zero convention (level 3); weighted: sum (nCk)^2/(k+1), sum r^2 (nCr)^2 / nC(r-1) (level 4)",
+   "anchor": "pyq-jm-2026-04-02-s2-q06",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/binomial-theorem/anchor_imgs/pyq-jm-2026-04-02-s2-q06.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-03-17-s2-q76",
+    "medium": "pyq-jm-2026-04-02-s2-q06",
+    "hard": "pyq-jm-2025-01-22-s2-mat-23"
+   }
+  },
+  {
+   "id": "BT31",
+   "name": "Coefficient in a product of expansions (forward, or unknowns from given coefficients)",
+   "deciding_idea": "The coefficient of x^k in a product is the sum over pairs (r, s) with matching total power of the products of the two coefficients; when exponents p, q or a, b, c are unknown, write the first few coefficients this way and solve.",
+   "trap": "Missing a pair (r, s); the sign of the (1-x)^q terms; the cross term -pq in the x^2 coefficient; not first rewriting a perfect-cube base (1 + 3/x + 3/x^2 + 1/x^3) = (1 + 1/x)^3.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Products and multinomial expansions",
+   "subtopic": "Coefficient of x^k in a product or sum of expansions",
+   "variants": [
+    "polynomial times a binomial: coefficient or constant term, (1+x)(1-x)^n (level 2)",
+    "product of three expansions, or a perfect-cube base rewritten first (level 3)",
+    "coefficients of x and x^2 in (1+x)^p (1-x)^q given -> p, q, then another coefficient (level 3-4)",
+    "unknown quadratic factor (ax^2+bx+c)(1-2x)^26 from given coefficients (2026; JEE Main 2014 similar) (level 4)",
+    "coefficients of x, x^2, x^3 in (1+x^2)^2 (1+x)^n in A.P. -> n (level 4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 12,
+   "n_2019_26": 11,
+   "years": {
+    "2004": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 2,
+    "2023": 1,
+    "2024": 3,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 7.296,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0TpOHs7adCRBwUIj",
+    "jee-hostserver001-toC7gwkJsULkHFwpDn3rsa0w2w9jxb4rh40",
+    "pyq-jm-2021-07-20-s2-mat-05",
+    "jee-hostserver001-1l55h6lp9",
+    "pyq-jm-2022-07-26-s1-mat-25",
+    "jee-hostserver001-1lgvpl71w",
+    "jee-hostserver001-jaoe38c1lse5rrmq",
+    "jee-hostserver001-lsapwdnz",
+    "jee-hostserver001-lv7v47v9",
+    "jee2025-jee_main_2025_2301_s2_q11",
+    "pyq-jm-2026-01-21-s1-q01",
+    "pyq-jm-2026-01-23-s1-q19"
+   ],
+   "bhokal_topic": "Products and multinomial expansions",
+   "bhokal_subtopic": "Coefficient of x^k in a product or sum of expansions",
+   "topic_source": "model",
+   "n_real_19_26": 11,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 8
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 11 times in 2019-26 (cut 7)",
+   "anchor": "pyq-jm-2026-01-21-s1-q01",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/binomial-theorem/anchor_imgs/pyq-jm-2026-01-21-s1-q01.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2301_s2_q11",
+    "hard": "pyq-jm-2026-01-21-s1-q01"
+   }
+  },
+  {
+   "id": "BT32",
+   "name": "Combine factors using (1-x)(1+x+x^2)=1-x^3",
+   "deciding_idea": "Pair (1-x) with (1+x+x^2) to get 1-x^3 and expand the new binomial; the asked coefficient then comes from one or two terms.",
+   "trap": "Expanding (1+x+x^2)^n directly; sign errors.",
+   "level": "4",
+   "shape": "chain",
+   "topic": "Products and multinomial expansions",
+   "subtopic": "Coefficient of x^k in a product or sum of expansions",
+   "variants": [
+    "coefficient of x^18 in (1+x)(1-x)^10(1+x+x^2)^9",
+    "coefficient of x^256 in (1-x)^101(x^2+x+1)^100",
+    "coefficient of x^2012 in (1-x)^2008 (1+x+x^2)^2007"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.177,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-PTfHNLUxmzZnbpCIRr3rsa0w2w9jx5ztehd",
+    "pyq-jm-2021-07-20-s1-mat-14",
+    "jee-hostserver001-jaoe38c1lscoeie7"
+   ],
+   "bhokal_topic": "Products and multinomial expansions",
+   "bhokal_subtopic": "Coefficient of x^k in a product or sum of expansions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lscoeie7",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-jaoe38c1lscoeie7"
+   }
+  },
+  {
+   "id": "BT34",
+   "name": "Coefficient in a sum of a series of binomial powers",
+   "deciding_idea": "Close the series first: a G.P. of binomials with ratio x/(x+a) or (x+b)/(x+a) sums to ((x+a)^n - (x+b)^n)/(a-b) type forms, and sum (1+x)^k gives coefficients sum kCr = hockey stick; with a weight k use k*kCr = (r+1)(k+1)C(r+1) - kCr; then read the coefficient from one or two binomials.",
+   "trap": "Wrong number of terms in the series; dividing by x (or (a-b)) shifts the power by one; dropping the first or last term of a truncated series.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Products and multinomial expansions",
+   "subtopic": "Coefficient of x^k in a product or sum of expansions",
+   "variants": [
+    "sum x^k (5+x)^(500-k): coefficient of x^101 (level 3)",
+    "(x+3)^(n-1) + (x+3)^(n-2)(x+2) + ... : sum of all coefficients beta^n - gamma^n (level 3)",
+    "truncated series x^2(1+x)^98 + ... + x^54(1+x)^46, or the sum of two coefficients (level 4)",
+    "sum (1+x)^k + (1+kx)^100 with an unknown k: hockey stick then solve (level 4)",
+    "weighted sum (1+x) + 2(1+x)^2 + ... + 100(1+x)^100 (2026; level 4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2022": 1,
+    "2024": 2,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 5.44,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l59jwnfk",
+    "jee-hostserver001-jaoe38c1lsd577xu",
+    "pyq-jm-2024-04-09-s1-mat-06",
+    "pyq-jm-2026-01-28-s2-q06",
+    "pyq-jm-2026-04-04-s1-q09",
+    "pyq-jm-2026-01-22-s1-q18"
+   ],
+   "bhokal_topic": "Products and multinomial expansions",
+   "bhokal_subtopic": "Coefficient of x^k in a product or sum of expansions",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 6
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: sum x^k (5+x)^(500-k): coefficient of x^101 (level 3); (x+3)^(n-1) + (x+3)^(n-2)(x+2) + ... : sum of all coefficients beta^n - gamma^n (level 3); truncated series x^2(1+x)^98 + ... + x^54(1+x)^46, or the sum of two coefficients (level 4); sum (1+x)^k + (1+kx)^100 with an unknown k: hockey stick then solve (level 4)",
+   "anchor": "pyq-jm-2026-01-28-s2-q06",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/binomial-theorem/anchor_imgs/pyq-jm-2026-01-28-s2-q06.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-28-s2-q06"
+   }
+  },
+  {
+   "id": "BT35",
+   "name": "Multinomial (trinomial) coefficient",
+   "deciding_idea": "Coefficient of x^k in (a+bx+cx^2)^n is Σ n!/(p!q!r!) a^p b^q c^r over (p,q,r) with p+q+r=n and exponent condition.",
+   "trap": "Missing a (p,q,r) triple; wrong multinomial factor.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Products and multinomial expansions",
+   "subtopic": "Multinomial theorem and trinomial expansions",
+   "variants": [
+    "coefficient of x^4 in (1+x+x^2)^10",
+    "ratio a7/a13 for (2x^2+3x+4)^10",
+    "constant term in (2x+1/x^7+3x^2)^5",
+    "coefficient of x^7 in (1-x+2x^3)^10",
+    "find a+b+c from p1 and p2"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2020": 2,
+    "2021": 1,
+    "2022": 1,
+    "2023": 3
+   },
+   "last": 2023,
+   "importance": 2.798,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-mSr47psylDpWgZwl9xjgy2xukf8zzatb",
+    "jee-hostserver001-n2K8x8uBYrxmQfciha7k9k2k5itwjym",
+    "jee-hostserver001-1ktkde0y0",
+    "jee-hostserver001-1l545j8gt",
+    "jee-hostserver001-1ldv2styk",
+    "jee-hostserver001-1lgxwe9tk",
+    "jee-hostserver001-lgnxjgya"
+   ],
+   "bhokal_topic": "Products and multinomial expansions",
+   "bhokal_subtopic": "Multinomial theorem and trinomial expansions",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 7)",
+   "anchor": "jee-hostserver001-1lgxwe9tk",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgxwe9tk",
+    "hard": "jee-hostserver001-1ldv2styk"
+   }
+  },
+  {
+   "id": "BT38",
+   "name": "Number of distinct terms in an expansion",
+   "deciding_idea": "Count terms after like powers combine: (a+b)^n + (a-b)^n keeps only alternate terms, a product that collapses (e.g. (1+x)(1+x^3)^100) is counted after simplifying, and a trinomial (a+b+c)^n has (n+2)C2 terms.",
+   "trap": "Answering n+1 without combining like terms; counting cancelled odd terms; in (1 - 2/x + 4/x^2)^n the terms are distinct, so (n+2)C2 = 28 gives n = 6.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Binomial theorem and expansion",
+   "subtopic": "Number of terms in an expansion",
+   "variants": [
+    "(1+x)^101 (1+x^2-x)^100 = (1+x)(1+x^3)^100 has 202 terms (level 3)",
+    "number of terms 28 in (1 - 2/x + 4/x^2)^n -> n, then the sum of coefficients 729 (level 3)",
+    "terms of (a + b)^n + (a - b)^n, or distinct powers of (x + 1/x + x^2 + 1/x^2)^n (level 2-3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2014 ((1+x)^101(1+x^2-x)^100: 202 terms); JEE Main 2016 ((1-2/x+4/x^2)^n with 28 terms, sum of coefficients 729); not in Bhokal (no 2014-16 papers)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 162,
+  "real_mix": {
+   "easy": 12,
+   "medium": 39,
+   "hard": 49
+  },
+  "real_pic_share": 0,
+  "anchor_mix": {
+   "easy": 11,
+   "medium": 39,
+   "hard": 50
+  },
+  "n_anchors": 28,
+  "types_in_scope": 29,
+  "types_test_count_2": 10,
+  "questions_if_all_asked": 39,
+  "types_picture_yes": 0,
+  "types_picture_depends": 0
+ }
+}

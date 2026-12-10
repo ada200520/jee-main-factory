@@ -1,0 +1,1629 @@
+{
+ "chapter": "Chemical Equilibrium",
+ "subject": "Chemistry",
+ "slug": "chemical-equilibrium",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Split CEX02 (vapour-pressure sums / statements on physical equilibria / Henry's law graph) and CEX18 (solve x from K / new equilibrium after adding a species: 3 of the 14 in-chapter 2026 questions). Merged CEX05 into CEX06, CEX13 into CEX14, CEX21 into CEX20 and CEX23 into CEX22 (same deciding idea; inert gas, fractional coefficients and approximations kept as level-4 variants). Q083 (G vs extent graph, 2026) stays in CEX25 as its hard, pictured variant. Added CEX28 (alpha from vapour density, syllabus only). The 5 real gaps are ionic-equilibrium subtopics on Bhokal mis-tags Q034, Q036, Q040, Q056, Q089, Q092 (Ionic Equilibrium map), left unplaced. Teacher check: CEX19 scope, CEX28.",
+ "held_out_fit": "14/16 = 87.5% (14/14 = 100% of in-chapter questions)",
+ "n_types": 27,
+ "n_questions_placed": 92,
+ "warnings": [],
+ "types": [
+  {
+   "id": "CEX01",
+   "name": "Reading equilibrium from rate-time or concentration-time graphs",
+   "deciding_idea": "At equilibrium the forward and reverse rates become equal (not zero) and every concentration becomes constant (not equal to the others); pick the graph that shows exactly this.",
+   "trap": "A graph where the rates fall to zero, cross over, or where reactant and product concentrations become equal to each other.",
+   "level": "1",
+   "shape": "graph",
+   "topic": "Dynamic Equilibrium",
+   "subtopic": "Reversible reactions and the dynamic nature of chemical equilibrium",
+   "variants": [
+    "L1: forward (a) and reverse (b) rate vs time curves that meet and stay level",
+    "L1: concentration vs time curves of H2, I2 and HI that level off at different values",
+    "L1-2: concentration-time graph with a species added mid-way (spike, then a new constant level)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "Rate vs time curves of the forward and reverse reactions, or concentration vs time curves of reactants and products, drawn as the four options"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-04-s1-q28",
+    "pyq-jm-2025-01-24-s2-q61"
+   ],
+   "bhokal_topic": "Dynamic Equilibrium",
+   "bhokal_subtopic": "Reversible reactions and the dynamic nature of chemical equilibrium",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-01-24-s2-q61",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2025-01-24-s2-q61-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-01-24-s2-q61"
+   }
+  },
+  {
+   "id": "CEX02a",
+   "name": "Liquid-vapour equilibrium: vapour moles fixed by the vapour pressure",
+   "deciding_idea": "While liquid remains the vapour pressure is fixed at a given T, so moles of vapour = p_vap V / RT; all the liquid is gone once this equals the total moles taken.",
+   "trap": "Treating all the liquid as vapour, or keeping the vapour pressure constant after the last liquid has evaporated.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Dynamic Equilibrium",
+   "subtopic": "Equilibrium in physical processes: melting, evaporation and dissolution",
+   "variants": [
+    "L2: moles of water in the vapour phase in a flask with some liquid",
+    "L3: volume at which the last of the liquid evaporates"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2010": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.438,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2010-04-25-chem-p112c0n015",
+    "jee-hostserver001-1l54z1uy4"
+   ],
+   "bhokal_topic": "Dynamic Equilibrium",
+   "bhokal_subtopic": "Equilibrium in physical processes: melting, evaporation and dissolution",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l54z1uy4",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l54z1uy4"
+   }
+  },
+  {
+   "id": "CEX02b",
+   "name": "Characteristics of physical equilibria",
+   "deciding_idea": "Physical equilibria are dynamic, need a closed system at a fixed temperature, and show a constant measurable property (vapour pressure, melting point at a given pressure, solubility at a given temperature) whose size shows the extent.",
+   "trap": "Accepting that all parameters become equal at equilibrium, that it can exist in an open system, or that the opposing processes stop.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Dynamic Equilibrium",
+   "subtopic": "Equilibrium in physical processes: melting, evaporation and dissolution",
+   "variants": [
+    "L1-2: count the correct statements on physical equilibria",
+    "L1: solid-liquid at the melting point, sublimation of iodine, a saturated solution",
+    "L2: effect of pressure on the melting point of ice (Le Chatelier on a physical equilibrium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgyhl1dn"
+   ],
+   "bhokal_topic": "Dynamic Equilibrium",
+   "bhokal_subtopic": "Equilibrium in physical processes: melting, evaporation and dissolution",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgyhl1dn",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgyhl1dn"
+   }
+  },
+  {
+   "id": "CEX02c",
+   "name": "Henry's law: gas solubility against pressure and temperature",
+   "deciding_idea": "The solubility of a gas is proportional to its partial pressure (p = K_H x); a gas dissolves less as T rises, so K_H increases with temperature.",
+   "trap": "Thinking K_H falls with temperature because solubility falls (K_H and solubility move in opposite directions).",
+   "level": "2",
+   "shape": "graph",
+   "topic": "Dynamic Equilibrium",
+   "subtopic": "Equilibrium in physical processes: melting, evaporation and dissolution",
+   "variants": [
+    "L2: pick the graph of K_H (at 1 bar) vs temperature for gases in water",
+    "L1-2: CO2 in soda water: solubility with pressure and temperature"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "K_H (at 1 bar) vs temperature curves for several gases in water, drawn as the four options"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2025-04-02-s1-che-02"
+   ],
+   "bhokal_topic": "Dynamic Equilibrium",
+   "bhokal_subtopic": "Equilibrium in physical processes: melting, evaporation and dissolution",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-04-02-s1-che-02",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2025-04-02-s1-che-02-option-a.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-04-02-s1-che-02"
+   }
+  },
+  {
+   "id": "CEX03",
+   "name": "Law of mass action: write Kc and substitute equilibrium concentrations",
+   "deciding_idea": "Kc = product of [products]^coefficient over product of [reactants]^coefficient, using equilibrium concentrations; its unit is (mol L^-1)^dn.",
+   "trap": "Using initial instead of equilibrium values, not raising to the coefficient, inverting the ratio, or giving the wrong unit.",
+   "level": "1",
+   "shape": "numerical",
+   "topic": "Equilibrium Constant",
+   "subtopic": "Law of mass action and the expression for Kc",
+   "variants": [
+    "L1: Kc from given equilibrium concentrations (N2O4/NO2, N2/H2/NH3)",
+    "L1: unit of Kc or Kp from dn"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2003": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.646,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-SS6zCGlJmHjYxkXJ",
+    "pyq-jm-2024-01-29-s2-q83"
+   ],
+   "bhokal_topic": "Equilibrium Constant",
+   "bhokal_subtopic": "Law of mass action and the expression for Kc",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-01-29-s2-q83",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2024-01-29-s2-q83.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-29-s2-q83"
+   }
+  },
+  {
+   "id": "CEX04",
+   "name": "K = k_forward / k_backward from a rate law with a reverse term",
+   "deciding_idea": "At equilibrium the net rate is zero, so k_f[reactants] = k_b[products] and K = k_f / k_b, read off the two terms of the given rate law.",
+   "trap": "Inverting the ratio (k_b/k_f) or multiplying the two rate constants.",
+   "level": "2",
+   "shape": "numerical",
+   "topic": "Equilibrium Constant",
+   "subtopic": "Law of mass action and the expression for Kc",
+   "variants": [
+    "L2: rate law written with a forward and a backward term; find K"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-26-s2-q57"
+   ],
+   "bhokal_topic": "Equilibrium Constant",
+   "bhokal_subtopic": "Law of mass action and the expression for Kc",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-08-26-s2-q57",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2021-08-26-s2-q57.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-08-26-s2-q57"
+   }
+  },
+  {
+   "id": "CEX06",
+   "name": "Heterogeneous equilibria: only gases (and solutes) enter K; Kp from the gas pressures",
+   "deciding_idea": "Pure solids and liquids have constant activity and are left out of K, so Kp is the product of the gas partial pressures only, which come from the total pressure split by stoichiometry or from PV = nRT.",
+   "trap": "Putting the solid in K, or forgetting a gas already present in the flask before the solid decomposes (NH4HS into NH3 at 0.50 atm).",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Equilibrium Constant",
+   "subtopic": "Heterogeneous equilibria: pure solids and liquids in K",
+   "variants": [
+    "L1: write K for a solid or liquid + gas reaction (P4(s) + 5O2 -> P4O10(s))",
+    "L1-2: Kp from the pressure of the only gas (A(s) -> M(s) + 1/2 O2)",
+    "L2: XY(s) -> X(g) + Y(g), Kp from the total pressure (each gas P/2)",
+    "L3: NH4HS with mass, % decomposed, flask volume and T (PV = nRT first)",
+    "L3: solid decomposing into a flask already holding one product gas"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 3,
+   "years": {
+    "2004": 1,
+    "2005": 1,
+    "2016": 1,
+    "2019": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.989,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-FOPtW9AewX3ZEoEr",
+    "jee-hostserver001-ufl7V9IaTO6yQwmK",
+    "jee-hostserver001-ax46xkqWgYsItJK5jVP6o",
+    "pyq-jm-2019-01-10-s2-che-19",
+    "jee-hostserver001-1ks1ixqw8",
+    "pyq-jm-2021-08-27-s2-q57"
+   ],
+   "bhokal_topic": "Equilibrium Constant",
+   "bhokal_subtopic": "Heterogeneous equilibria: pure solids and liquids in K",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: L1: write K for a solid or liquid + gas reaction (P4(s) + 5O2 -> P4O10(s)); L1-2: Kp from the pressure of the only gas (A(s) -> M(s) + 1/2 O2); L2: XY(s) -> X(g) + Y(g), Kp from the total pressure (each gas P/2); L3: NH4HS with mass, % decomposed, flask volume and T (PV = nRT first)",
+   "anchor": "pyq-jm-2021-08-27-s2-q57",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2021-08-27-s2-q57.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ks1ixqw8",
+    "medium": "pyq-jm-2021-08-27-s2-q57"
+   }
+  },
+  {
+   "id": "CEX07",
+   "name": "Coupled equilibria sharing one gas",
+   "deciding_idea": "A gas common to two equilibria has ONE partial pressure that must satisfy both K expressions at the same time; write both and solve them together.",
+   "trap": "Adding the two K values, or treating the common gas as two separate pressures.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Equilibrium Constant",
+   "subtopic": "Heterogeneous equilibria: pure solids and liquids in K",
+   "variants": [
+    "L2-3: one equilibrium fixes the common gas (CaCO3 -> CaO + CO2 fixes pCO2), the second then gives the other gas (C + CO2 -> 2CO)",
+    "L4: two solids dissociating at once with a common gas: total pressure = 2*sqrt(K1 + K2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.46,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-12-s1-che-04",
+    "pyq-jm-2026-04-08-s2-che-75"
+   ],
+   "bhokal_topic": "Equilibrium Constant",
+   "bhokal_subtopic": "Heterogeneous equilibria: pure solids and liquids in K",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2019-01-12-s1-che-04",
+   "anchor_level": "hard",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2019-01-12-s1-che-04.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-08-s2-che-75",
+    "hard": "pyq-jm-2019-01-12-s1-che-04"
+   }
+  },
+  {
+   "id": "CEX08",
+   "name": "Kp = Kc(RT)^dn with dn counted over gases only",
+   "deciding_idea": "Kp = Kc(RT)^dn where dn = gas moles of products minus gas moles of reactants (solids and liquids not counted), with R in units matching the pressure unit.",
+   "trap": "Counting solids in dn, the wrong sign of dn, or R in the wrong units (0.0821 L atm vs 0.083 L bar vs 8.314 J).",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Equilibrium Constant",
+   "subtopic": "Kp and Kc: expressions and conversion between them",
+   "variants": [
+    "L1: Kp/Kc ratio or the power x for a given reaction",
+    "L1: Kc from Kp (or Kp from Kc) numerically",
+    "L1-2: reaction with solids, dn from gases only (Fe2N + H2)",
+    "L2: temperature from a given Kp and Kc pair",
+    "L2: gas coefficients x and y from given Kp and Kc values at T (Kp/Kc = (RT)^dn)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 11,
+   "n_2019_26": 7,
+   "years": {
+    "2002": 1,
+    "2004": 1,
+    "2005": 1,
+    "2014": 1,
+    "2020": 1,
+    "2021": 2,
+    "2023": 1,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.05,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-zIzC0tNqd3aPhBvL",
+    "jee-hostserver001-xnMc4pIlDWh0AoYp",
+    "jee-hostserver001-es64H9nSDhNRSnA4",
+    "jee-hostserver001-I2FfcEHEOHxjLXgs",
+    "jee-hostserver001-KYfGgwFztyUfWPCoG2jgy2xukft7tr3c",
+    "jee-hostserver001-1krt6vg2f",
+    "jee-hostserver001-5FwMvVp0Oixhc7DsGj1kmkjmcj4",
+    "jee-hostserver001-1ldpqfe1q",
+    "jee-hostserver001-jaoe38c1lsfk477k",
+    "jee-hostserver001-lvb2a7x3",
+    "pyq-jm-2026-01-23-s1-q60"
+   ],
+   "bhokal_topic": "Equilibrium Constant",
+   "bhokal_subtopic": "Kp and Kc: expressions and conversion between them",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 6,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-23-s1-q60",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2026-01-23-s1-q60.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsfk477k",
+    "medium": "pyq-jm-2026-01-23-s1-q60"
+   }
+  },
+  {
+   "id": "CEX09",
+   "name": "Reverse, scale and add reactions: the new K",
+   "deciding_idea": "Reversing a reaction gives 1/K, multiplying it by n gives K^n (dividing by n gives the n-th root), adding reactions multiplies their K values and subtracting divides them.",
+   "trap": "Adding K values instead of multiplying, or squaring instead of taking a root when the coefficients are divided.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Equilibrium Constant",
+   "subtopic": "Combining and reversing reactions: how K changes",
+   "variants": [
+    "L1: reverse and/or multiply one reaction (K -> 1/K, K^n, K^(1/n))",
+    "L2: chain or sum of two or three steps (X -> Y -> Z -> W)",
+    "L3: target reaction built from three given equilibria by reversing, scaling and adding (NH3 oxidation from K1, K2, K3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 11,
+   "n_2019_26": 9,
+   "years": {
+    "2006": 1,
+    "2008": 1,
+    "2019": 1,
+    "2020": 2,
+    "2022": 1,
+    "2023": 1,
+    "2024": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 5.465,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2006-04-30-chem-p170c1n069",
+    "jee-hostserver001-iZjadyhBb82AiAfg",
+    "pyq-jm-2019-01-09-s2-che-13",
+    "jee-hostserver001-dfT78WspfSOKCkAFl9jgy2xukg3fgqra",
+    "pyq-jm-2020-09-04-s2-q28",
+    "jee-hostserver001-1l6gsi05h",
+    "jee-hostserver001-1ldsdsiwh",
+    "jee-hostserver001-lv2er9pz",
+    "jee-hostserver001-lv5gspnf",
+    "pyq-jm-2026-04-04-s1-q55",
+    "pyq-jm-2026-04-08-s2-che-55"
+   ],
+   "bhokal_topic": "Equilibrium Constant",
+   "bhokal_subtopic": "Combining and reversing reactions: how K changes",
+   "topic_source": "model",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 5,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-04-04-s1-q55",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2026-04-04-s1-q55.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-04-s1-q55",
+    "medium": "pyq-jm-2026-04-08-s2-che-55"
+   }
+  },
+  {
+   "id": "CEX10",
+   "name": "Properties of K: depends only on temperature; what its size means",
+   "deciding_idea": "K changes only with temperature (rises with T for an endothermic reaction, falls for an exothermic one); a large K means the reaction goes nearly to completion but says nothing about speed, and pressure, inert gas, concentration or catalyst leave K unchanged.",
+   "trap": "Saying a large K means no catalyst is needed, or that a pressure or concentration change alters K.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Equilibrium Constant",
+   "subtopic": "Properties of the equilibrium constant: size of K and what it depends on",
+   "variants": [
+    "L1-2: pick the incorrect statement about a reaction with given dH and K",
+    "L1: predict the extent from the size of K (K > 10^3 products dominate, K < 10^-3 reactants dominate)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-d02h5fIw8PMD42WGT93rsa0w2w9jx0x1gkb"
+   ],
+   "bhokal_topic": "Equilibrium Constant",
+   "bhokal_subtopic": "Properties of the equilibrium constant: size of K and what it depends on",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-d02h5fIw8PMD42WGT93rsa0w2w9jx0x1gkb",
+   "anchor_level": "easy",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-d02h5fIw8PMD42WGT93rsa0w2w9jx0x1gkb"
+   }
+  },
+  {
+   "id": "CEX11",
+   "name": "Adding a pure solid or liquid does not shift equilibrium",
+   "deciding_idea": "Le Chatelier's principle acts through concentrations and partial pressures; changing the amount of a pure solid or liquid does not change its activity, so it does not disturb the equilibrium, while adding or removing a gas or solute does.",
+   "trap": "Shifting the equilibrium when more solid (Fe2O3, carbon, CaCO3) is added or some is removed.",
+   "level": "1",
+   "shape": "single",
+   "topic": "Le Chatelier's Principle",
+   "subtopic": "Le Chatelier's principle: adding or removing a reactant or product",
+   "variants": [
+    "L1: which change will not disturb the blast-furnace equilibrium Fe2O3(s) + 3CO -> 2Fe + 3CO2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lv7v4nyl"
+   ],
+   "bhokal_topic": "Le Chatelier's Principle",
+   "bhokal_subtopic": "Le Chatelier's principle: adding or removing a reactant or product",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv7v4nyl",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv7v4nyl"
+   }
+  },
+  {
+   "id": "CEX12",
+   "name": "Pressure or volume change: shift by dn(gas), none when dn = 0",
+   "deciding_idea": "Compression shifts the equilibrium to the side with fewer gas moles and expansion to more; when dn(gas) = 0 a volume change does nothing; for a dn > 0 dissociation the degree of dissociation falls as the total pressure rises (alpha = sqrt(Kp/(Kp + p)) for A -> B + C).",
+   "trap": "Expecting a shift when dn = 0, or thinking Kp itself changes with pressure.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Le Chatelier's Principle",
+   "subtopic": "Effect of pressure and volume change on equilibrium",
+   "variants": [
+    "L1: which equilibrium is unaffected by a volume change (dn = 0)",
+    "L2: effect of total pressure on alpha, with the limits Kp >> p (alpha near 1) and p >> Kp (alpha near 0)",
+    "L1-2: larger vessel at the same T raises the degree of dissociation"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.005,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lAbL1dOH9madyBTF",
+    "jee-hostserver001-m9e5j5jp"
+   ],
+   "bhokal_topic": "Le Chatelier's Principle",
+   "bhokal_subtopic": "Effect of pressure and volume change on equilibrium",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9e5j5jp",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9e5j5jp"
+   }
+  },
+  {
+   "id": "CEX14",
+   "name": "Le Chatelier: direction of shift for concentration, pressure and temperature (maximum yield)",
+   "deciding_idea": "The equilibrium shifts to oppose each change: adding a reactant or removing a product drives it forward, higher pressure favours fewer gas moles, higher temperature favours the endothermic direction (and only temperature changes K); combine these for the best-yield conditions.",
+   "trap": "Choosing a high temperature or a catalyst to raise the yield of an exothermic reaction.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Le Chatelier's Principle",
+   "subtopic": "Conditions for maximum yield: combining pressure, temperature and concentration",
+   "variants": [
+    "L1: best temperature and pressure for an exothermic forward reaction (2SO2 + O2, Haber)",
+    "L1: which change increases the amount of product (ClF3)",
+    "L1-2: count the factors that raise the yield of SO3",
+    "L1-2: direction of shift when T is lowered for an endothermic reaction (N2O4 -> 2NO2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 2,
+   "years": {
+    "2003": 1,
+    "2005": 1,
+    "2020": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.789,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3F69yMnkhThKnTAU",
+    "pyq-aieee-2005-05-08-chem-p174c0n019",
+    "jee-hostserver001-Wymv2TIWJaheArgnEdjgy2xukfi6jvls",
+    "jee-hostserver001-ldqy3up7"
+   ],
+   "bhokal_topic": "Le Chatelier's Principle",
+   "bhokal_subtopic": "Conditions for maximum yield: combining pressure, temperature and concentration",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ldqy3up7",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-ldqy3up7"
+   }
+  },
+  {
+   "id": "CEX15",
+   "name": "A catalyst changes neither K nor the equilibrium composition",
+   "deciding_idea": "A catalyst lowers the barrier for both directions equally, so equilibrium is reached sooner but K and the equilibrium composition stay the same, whether the catalyst is homogeneous or heterogeneous.",
+   "trap": "Accepting that a homogeneous catalyst can change the equilibrium composition, or that a catalyst raises the yield.",
+   "level": "1",
+   "shape": "statements",
+   "topic": "Le Chatelier's Principle",
+   "subtopic": "Catalyst and inert gas: what shifts equilibrium and what does not",
+   "variants": [
+    "L1: two statements (Statement I / II) on what a catalyst can and cannot change"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m9fnus61"
+   ],
+   "bhokal_topic": "Le Chatelier's Principle",
+   "bhokal_subtopic": "Catalyst and inert gas: what shifts equilibrium and what does not",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9fnus61",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9fnus61"
+   }
+  },
+  {
+   "id": "CEX16",
+   "name": "Inert gas: no shift at constant volume, shift to more gas moles at constant pressure",
+   "deciding_idea": "At constant volume an inert gas leaves every partial pressure unchanged, so nothing shifts; at constant pressure the volume grows, partial pressures fall, and the equilibrium shifts to the side with more gas moles.",
+   "trap": "Treating constant-volume and constant-pressure addition alike, or confusing a shift with a change in K.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Le Chatelier's Principle",
+   "subtopic": "Catalyst and inert gas: what shifts equilibrium and what does not",
+   "variants": [
+    "L2: xenon added to PCl5 -> PCl3 + Cl2 at constant T and p: which concentration changes",
+    "L2-3: how to increase the decomposition of N2O4 (options mixing T, P and inert gas at constant V or P)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2018": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.168,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ujFoukI0ZKA9R7QeWXVur",
+    "pyq-jm-2025-04-03-s1-che-17"
+   ],
+   "bhokal_topic": "Le Chatelier's Principle",
+   "bhokal_subtopic": "Catalyst and inert gas: what shifts equilibrium and what does not",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-04-03-s1-che-17",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2025-04-03-s1-che-17.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-04-03-s1-che-17"
+   }
+  },
+  {
+   "id": "CEX17",
+   "name": "ICE table: Kc from initial amounts and one equilibrium amount",
+   "deciding_idea": "From the one equilibrium quantity given, use the stoichiometric ratios to get every equilibrium amount, convert to concentrations (divide by volume unless dn = 0) and substitute in Kc.",
+   "trap": "Using moles instead of concentrations when dn is not 0, the wrong stoichiometric multiple, or misreading a percentage that reacts.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Equilibrium Calculations",
+   "subtopic": "Kc from initial and equilibrium amounts in a vessel",
+   "variants": [
+    "L1-2: initial moles and one equilibrium amount in a given volume (H2 + I2 -> 2HI, 2NOCl)",
+    "L2: percentage of a reactant that reacts (CO + H2O, 40% of the water)",
+    "L3: only ratios given (initial B = 1.5 x A, A and B equal at equilibrium)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2022": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.905,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-12-s1-che-28",
+    "jee-hostserver001-FBD5i44Aa7d4LIF4CCjgy2xukfq9iah8",
+    "jee-hostserver001-1l57szlay",
+    "jee-hostserver001-1lgsza2h5",
+    "jee-hostserver001-1lgv10uu5"
+   ],
+   "bhokal_topic": "Equilibrium Calculations",
+   "bhokal_subtopic": "Kc from initial and equilibrium amounts in a vessel",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-1lgsza2h5",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgsza2h5",
+    "medium": "jee-hostserver001-1lgv10uu5"
+   }
+  },
+  {
+   "id": "CEX18a",
+   "name": "Equilibrium amounts from K and initial amounts (solve for x)",
+   "deciding_idea": "Write K in terms of the unknown change x from the initial amounts (check Q against K first when products are present at the start) and solve: a perfect square when dn = 0, otherwise a quadratic with the physically sensible root.",
+   "trap": "Taking the wrong direction when all species are present at the start, or keeping the root that makes a concentration negative.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Equilibrium Calculations",
+   "subtopic": "Equilibrium concentrations from K and initial amounts",
+   "variants": [
+    "L2: perfect-square case, dn = 0, all species 1 M at the start",
+    "L3: quadratic (PCl5 with Kc and initial moles)",
+    "L2-3: inert gas present: partial pressures of the inert gas and a product at equilibrium (He + A -> B)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.233,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krutyzlo",
+    "jee-hostserver001-1ktcry9cn",
+    "pyq-jm-2021-07-27-s1-che-03",
+    "pyq-jm-2026-04-06-s1-q57"
+   ],
+   "bhokal_topic": "Equilibrium Calculations",
+   "bhokal_subtopic": "Equilibrium concentrations from K and initial amounts",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-04-06-s1-q57",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2026-04-06-s1-q57.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-06-s1-q57"
+   }
+  },
+  {
+   "id": "CEX18b",
+   "name": "New equilibrium after adding a species (K stays the same)",
+   "deciding_idea": "Get K from the first equilibrium, take the old equilibrium amounts plus what was added as the new start, decide the direction (Q vs K) and solve again with the same K.",
+   "trap": "Recomputing K, or letting the added species keep its full amount instead of partly reacting back.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Equilibrium Calculations",
+   "subtopic": "Equilibrium concentrations from K and initial amounts",
+   "variants": [
+    "L2-3: product added (X2 + Y2 -> 2Z at 3, 3, 9 mol, then 10 mol Z added)",
+    "L2-3: both reactants added (P2 + Q2 -> 2PQ at 2, 2, 2 mol, then 1 mol each)",
+    "L2: A -> B, 0.1 mol A added, new concentrations (linear)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 3.75,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2026-01-23-s2-q75",
+    "pyq-jm-2026-01-24-s2-q62",
+    "pyq-jm-2026-01-28-s2-q61"
+   ],
+   "bhokal_topic": "Equilibrium Calculations",
+   "bhokal_subtopic": "Equilibrium concentrations from K and initial amounts",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: L2-3: product added (X2 + Y2 -> 2Z at 3, 3, 9 mol, then 10 mol Z added); L2-3: both reactants added (P2 + Q2 -> 2PQ at 2, 2, 2 mol, then 1 mol each); L2: A -> B, 0.1 mol A added, new concentrations (linear)",
+   "anchor": "pyq-jm-2026-01-23-s2-q75",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2026-01-23-s2-q75.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-23-s2-q75"
+   }
+  },
+  {
+   "id": "CEX19",
+   "name": "Complex formation constant: free metal ion with excess ligand",
+   "deciding_idea": "With a huge formation constant nearly all the metal ion is complexed: take [complex] = total metal, get the free ligand (or free metal) from K_f, and add back the ligand locked in the complex.",
+   "trap": "Forgetting the two NH3 bound per Ag+ in the complex when finding the ligand to add.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Equilibrium Calculations",
+   "subtopic": "Equilibrium concentrations from K and initial amounts",
+   "variants": [
+    "L3: free Ag+ left after a known excess of NH3 is added",
+    "L4: moles of NH3 to add to bring Ag+ down to a given concentration"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-27-s1-q54"
+   ],
+   "bhokal_topic": "Equilibrium Calculations",
+   "bhokal_subtopic": "Equilibrium concentrations from K and initial amounts",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-08-27-s1-q54",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2021-08-27-s1-q54.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2021-08-27-s1-q54"
+   }
+  },
+  {
+   "id": "CEX20",
+   "name": "Degree of dissociation alpha, total pressure and Kp",
+   "deciding_idea": "Write the moles after dissociation (1 - alpha, ..., total 1 + alpha*dn), turn them into mole fraction x total pressure, and relate Kp, alpha and P; use the relation either as an expression or to get a number.",
+   "trap": "Wrong total moles with fractional coefficients (A -> B + 1/2 C), using the initial instead of the equilibrium total pressure, or not using the small-alpha (or p(NH3) << P) approximation when told.",
+   "level": "1-4",
+   "shape": "numerical",
+   "topic": "Equilibrium Calculations",
+   "subtopic": "Degree of dissociation, total pressure and Kp",
+   "variants": [
+    "L1: partial pressure of a product in terms of alpha and P (PCl5)",
+    "L2: Kp from a special condition (equal numbers of Cl2 and Cl at 1 atm), or Kp in terms of a and x",
+    "L2-3: alpha from Kp and P with the small-alpha approximation (H2O -> H2 + 1/2 O2)",
+    "L3-4: ratio of the total pressures of two reactions with the same alpha and different Kp",
+    "L4: Kp(alpha, P) for A -> B + 1/2 C (fractional coefficient)",
+    "L4: NH3 dissociation with fractional coefficients or with p(NH3) << P, alpha or p(NH3) in terms of Kp and P"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 8,
+   "years": {
+    "2006": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 5.611,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-7T1O7dmxQQdrgE6B",
+    "jee-hostserver001-7Wlg8vyQeUZ8Nfndzb1Ko",
+    "jee-hostserver001-aYXsHNIdb8o9MrAUiR1klrgxhot",
+    "jee-hostserver001-1l5c689au",
+    "jee-hostserver001-1ldoltihj",
+    "pyq-jm-2024-01-31-s2-che-11",
+    "jee-hostserver001-m9dv9df7",
+    "pyq-jm-2026-01-23-s1-q73",
+    "pyq-jm-2026-04-05-s2-q56"
+   ],
+   "bhokal_topic": "Equilibrium Calculations",
+   "bhokal_subtopic": "Degree of dissociation, total pressure and Kp",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-23-s1-q73",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2026-01-23-s1-q73.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-aYXsHNIdb8o9MrAUiR1klrgxhot",
+    "medium": "pyq-jm-2026-04-05-s2-q56",
+    "hard": "pyq-jm-2026-01-23-s1-q73"
+   }
+  },
+  {
+   "id": "CEX22",
+   "name": "Kp from the total pressure: pressure/mole ICE with every gas counted",
+   "deciding_idea": "At fixed V and T pressure is proportional to moles, so the change in total pressure (or the total moles from PV = nRT) gives the extent; each partial pressure = mole fraction x total pressure, counting inert gas and unreacted partners in the total but not in Kp.",
+   "trap": "Leaving the inert gas (N2, Ar) or an unreacted partner out of the total moles, or using the initial pressure as the equilibrium one.",
+   "level": "1-4",
+   "shape": "numerical",
+   "topic": "Equilibrium Calculations",
+   "subtopic": "Kp from initial pressures and total pressure at equilibrium",
+   "variants": [
+    "L1-2: fraction decomposed from the rise in total pressure (A -> 2B + C, 450 -> 720 mm Hg)",
+    "L2: one gas's equilibrium pressure from the total (CO2 + graphite -> 2CO, 0.5 -> 0.8 atm)",
+    "L2-3: Kp from initial moles (or mass), V, T and the equilibrium total pressure (AB2, N2O5)",
+    "L2-3: Kp from equilibrium moles and total pressure via mole fractions (2NO + O2, 0.6 mol O2 left)",
+    "L4: inert gas in the vessel (PCl5 with N2 or Ar), total pressure given",
+    "L4: unknown amount of a reactant added until a given total pressure (H2 into CO for CH3OH), standard Kp"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 10,
+   "n_2019_26": 10,
+   "years": {
+    "2021": 1,
+    "2022": 3,
+    "2023": 1,
+    "2025": 5
+   },
+   "last": 2025,
+   "importance": 7.068,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-nfBK2z0vo8pk8hKlIF1klueivgm",
+    "jee-hostserver001-1l5bdwvkz",
+    "jee-hostserver001-1l6nxtp6c",
+    "pyq-jm-2022-06-29-s2-che-04",
+    "jee-hostserver001-1lgvveuca",
+    "jee-hostserver001-m6ulvpb1",
+    "jee-hostserver001-m9dunqdt",
+    "jee2025-jee_main_2025_02apr_s1_q73",
+    "jee2025-jee_main_2025_2401_s1_q71",
+    "pyq-jm-2025-01-22-s1-che-02"
+   ],
+   "bhokal_topic": "Equilibrium Calculations",
+   "bhokal_subtopic": "Kp from initial pressures and total pressure at equilibrium",
+   "topic_source": "model",
+   "n_real_19_26": 10,
+   "real_levels": {
+    "easy": 1,
+    "medium": 4,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 10 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-m9dunqdt",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgvveuca",
+    "medium": "jee-hostserver001-m6ulvpb1",
+    "hard": "jee-hostserver001-m9dunqdt"
+   }
+  },
+  {
+   "id": "CEX24",
+   "name": "Reaction quotient Q versus K: direction of net reaction",
+   "deciding_idea": "Compute Q from the present (not equilibrium) concentrations and compare it with K (or use dG = dG° + RT ln Q): Q < K goes forward, Q > K goes backward, Q = K is at equilibrium.",
+   "trap": "Reversing the direction rule, or computing K from dG° with the wrong sign before comparing.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Reaction Quotient and Gibbs Energy",
+   "subtopic": "Gibbs energy and the equilibrium constant",
+   "variants": [
+    "L2: Q from given concentrations against a given K",
+    "L3: K from dG° first (2A -> B + C), then Q versus K",
+    "L2-3: Q just after a sudden volume change (Q = K x factor) and the direction it then moves"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2015": 1
+   },
+   "last": 2015,
+   "importance": 0.086,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-slcAxWaeZqwRmZga"
+   ],
+   "bhokal_topic": "Reaction Quotient and Gibbs Energy",
+   "bhokal_subtopic": "Gibbs energy and the equilibrium constant",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-slcAxWaeZqwRmZga",
+   "anchor_level": "medium",
+   "anchor_year": "2015",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-slcAxWaeZqwRmZga"
+   }
+  },
+  {
+   "id": "CEX25",
+   "name": "dG°, K and the Gibbs energy vs extent curve (qualitative)",
+   "deciding_idea": "dG° < 0 means K > 1, dG° = 0 means K = 1, dG° > 0 means K < 1; a positive dG° still gives some products, because equilibrium sits at the minimum of G on the G vs extent-of-reaction curve and neither direction goes to completion.",
+   "trap": "Reading a positive dG° as 'no reaction at all' or 'the reverse goes to completion'.",
+   "level": "1-4",
+   "shape": "statements",
+   "topic": "Reaction Quotient and Gibbs Energy",
+   "subtopic": "Gibbs energy and the equilibrium constant",
+   "variants": [
+    "L1: pick the incorrect dG°-K match",
+    "L3-4: read dG° and the equilibrium point from a G vs extent-of-reaction graph (N2O4 -> 2NO2) and judge statements"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "Gibbs energy vs extent of reaction curve with G of pure reactant and pure product and the minimum at equilibrium (graph form only)"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.46,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-bkjyti2pc4gu9E5DFQ3rsa0w2w9jx83y3v4",
+    "pyq-jm-2026-01-21-s1-q67"
+   ],
+   "bhokal_topic": "Reaction Quotient and Gibbs Energy",
+   "bhokal_subtopic": "Gibbs energy and the equilibrium constant",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 50,
+   "test_count_model": 2,
+   "test_count_reason": "variety: L1: pick the incorrect dG°-K match; L3-4: read dG° and the equilibrium point from a G vs extent-of-reaction graph (N2O4 -> 2NO2) and judge statements",
+   "anchor": "jee-hostserver001-bkjyti2pc4gu9E5DFQ3rsa0w2w9jx83y3v4",
+   "anchor_level": "easy",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-bkjyti2pc4gu9E5DFQ3rsa0w2w9jx83y3v4",
+    "hard": "pyq-jm-2026-01-21-s1-q67"
+   }
+  },
+  {
+   "id": "CEX26",
+   "name": "dG° = -RT ln K, numerically",
+   "deciding_idea": "Convert between dG° and K with dG° = -RT ln K = -2.303RT log K (K from the equilibrium composition, or dG°r from dG°f values first), then use K for the equilibrium composition.",
+   "trap": "Sign error, ln vs log, J vs kJ, or using the percent dissociation itself as K.",
+   "level": "1-4",
+   "shape": "numerical",
+   "topic": "Reaction Quotient and Gibbs Energy",
+   "subtopic": "Gibbs energy and the equilibrium constant",
+   "variants": [
+    "L1: dG° from a given K and T (K = 100, answer as -xR)",
+    "L2-3: K from dG°, then the equilibrium amount of B in A -> B",
+    "L2-3: dG° from percent dissociation (40% of HI; 75% of X2Y4 at 1 atm via Kp)",
+    "L4: dG°r from dG°f values -> K -> degree of dissociation at a given total pressure (A2 -> 2A)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.565,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-9T536VrN9LRuXuLDCM1kmhuu6ix",
+    "jee-hostserver001-xmZT1EdrCNadwwxMjU1klrhbyaj",
+    "jee-hostserver001-1l58k9znq",
+    "pyq-jm-2026-01-22-s1-q74",
+    "pyq-jm-2026-04-06-s2-che-74"
+   ],
+   "bhokal_topic": "Reaction Quotient and Gibbs Energy",
+   "bhokal_subtopic": "Gibbs energy and the equilibrium constant",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-04-06-s2-che-74",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2026-04-06-s2-che-74.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-xmZT1EdrCNadwwxMjU1klrhbyaj",
+    "medium": "pyq-jm-2026-04-06-s2-che-74",
+    "hard": "pyq-jm-2026-01-22-s1-q74"
+   }
+  },
+  {
+   "id": "CEX27",
+   "name": "Van't Hoff: dH° from K at two temperatures or from log K vs 1/T",
+   "deciding_idea": "log(K2/K1) = (dH°/2.303R)(1/T1 - 1/T2), so the slope of log K vs 1/T is -dH°/(2.303R); then dG° = -RT ln K at each temperature.",
+   "trap": "Using °C instead of K, the wrong sign of dH°, or forgetting 2.303 when the data are in log10.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Reaction Quotient and Gibbs Energy",
+   "subtopic": "Effect of temperature on K: Van't Hoff equation",
+   "variants": [
+    "L3: dH°, dG°(T1) and dG°(T2) from K at two temperatures",
+    "L2: dH°/R from a table of log Kp vs 1/T (slope x 2.303)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-06-s1-q41",
+    "pyq-jm-2026-04-05-s1-q74"
+   ],
+   "bhokal_topic": "Reaction Quotient and Gibbs Energy",
+   "bhokal_subtopic": "Effect of temperature on K: Van't Hoff equation",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-05-s1-q74",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/chemical-equilibrium/anchor_imgs/pyq-jm-2026-04-05-s1-q74.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-05-s1-q74"
+   }
+  },
+  {
+   "id": "CEX28",
+   "name": "Degree of dissociation from vapour density (observed molar mass)",
+   "deciding_idea": "Dissociation raises the number of gas particles, so the observed vapour density falls: alpha = (D - d)/((n - 1)d), with D the theoretical and d the observed vapour density and n the particles from one molecule.",
+   "trap": "Mixing molar mass and vapour density (M = 2 x VD), or using the wrong n.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Equilibrium Calculations",
+   "subtopic": "Degree of dissociation, total pressure and Kp",
+   "variants": [
+    "L2: alpha of N2O4 or PCl5 from the observed vapour density",
+    "L2-3: moles of NO2 in a given mass of an N2O4/NO2 mixture of known vapour density",
+    "L3: Kp from the alpha found by vapour density at a given total pressure"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (standard degree-of-dissociation method for gas equilibria such as N2O4 -> 2NO2 and PCl5; AIEEE-era idea, not seen in Bhokal 2019-26)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 81,
+  "real_mix": {
+   "easy": 36,
+   "medium": 47,
+   "hard": 17
+  },
+  "real_pic_share": 5,
+  "anchor_mix": {
+   "easy": 38,
+   "medium": 46,
+   "hard": 15
+  },
+  "n_anchors": 26,
+  "types_in_scope": 27,
+  "types_test_count_2": 10,
+  "questions_if_all_asked": 37,
+  "types_picture_yes": 2,
+  "types_picture_depends": 1
+ }
+}

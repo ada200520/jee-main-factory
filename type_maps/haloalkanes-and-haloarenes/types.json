@@ -1,0 +1,2112 @@
+{
+ "chapter": "Haloalkanes and Haloarenes",
+ "subject": "Chemistry",
+ "slug": "haloalkanes-and-haloarenes",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Six splits (density vs C-X dipole; arene conditions vs radical site; nucleophilicity vs solvent polarity; name-reaction recall vs synthesis chains; anti-periplanar E2 vs bulky-base Hofmann; AgNO3 sp2 rule vs structure deduction), HH20 merged into HH09, HH22 rebuilt as conjugation-beats-Saytzeff. Moves: Q020, Q007 to HH26; Q028 to HH29; Q035 to HH14; Q069 to HH22; Q087 to HH18; 2026 Q092 to HH33. Added 3 syllabus types with no Bhokal question (HH35 from alcohols, HH36 haloarene EAS, HH37 monochlorination counts). Unsure: image-only stems Q007 (moved from memory of AIEEE 2006), Q022, Q042, Q047, Q049, Q072. Corey-House, Ag coupling, anti-periplanar E2, t-BuOK and neighbouring-group are beyond NCERT but asked, kept. Benzyne: no type (outside NCERT, never asked). Teacher: is HH37 here or Hydrocarbons?",
+ "held_out_fit": "7/8 = 88%",
+ "n_types": 36,
+ "n_questions_placed": 96,
+ "warnings": [],
+ "types": [
+  {
+   "id": "HH01",
+   "name": "Classifying halides: alkyl, allylic, benzylic, vinylic, aryl (and naming them)",
+   "deciding_idea": "Look at the carbon that carries X and its neighbour: sp3 C next to C=C = allylic, sp3 C next to a ring = benzylic, sp2 C of C=C = vinylic, sp2 C of a ring = aryl; then name by IUPAC.",
+   "trap": "Calling CH2=CH-CH2Cl a halide on an sp2 carbon (X is on sp3, it is allylic) or calling ring-CH2X an aryl halide",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Classification, nomenclature and physical properties",
+   "subtopic": "Naming and classifying haloalkanes and haloarenes",
+   "variants": [
+    "pick the vinylic / allylic / benzylic halide among drawn structures",
+    "assertion-reason on the definition of an allyl halide (X on sp3 carbon next to C=C)",
+    "classify 1/2/3 degree or give the IUPAC name of a simple halide"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "candidate halide structures drawn as options"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.28,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lsgygvg4",
+    "pyq-jm-2024-01-30-s1-che-09"
+   ],
+   "bhokal_topic": "Classification, nomenclature and physical properties",
+   "bhokal_subtopic": "Naming and classifying haloalkanes and haloarenes",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-01-30-s1-che-09",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2024-01-30-s1-che-09-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-30-s1-che-09"
+   }
+  },
+  {
+   "id": "HH02",
+   "name": "Boiling point, melting point and density order of halides",
+   "deciding_idea": "Boiling point and density rise with halogen mass and number (RI > RBr > RCl > RF; CCl4 > CHCl3 > CH2Cl2), boiling point falls with branching, and the para-dihalobenzene melts highest by symmetry.",
+   "trap": "Ordering boiling points by dipole moment, or forgetting that branching lowers bp while para symmetry raises mp",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Classification, nomenclature and physical properties",
+   "subtopic": "Physical properties and dipole moment of halogen compounds",
+   "variants": [
+    "decreasing density of chloro/bromo/iodo compounds",
+    "boiling points of isomeric butyl bromides (branching)",
+    "melting points of o/m/p-dichlorobenzene"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "structures or formulae of the compounds compared"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-25-s2-q43"
+   ],
+   "bhokal_topic": "Classification, nomenclature and physical properties",
+   "bhokal_subtopic": "Physical properties and dipole moment of halogen compounds",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-07-25-s2-q43",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2021-07-25-s2-q43-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-07-25-s2-q43"
+   }
+  },
+  {
+   "id": "HH30",
+   "name": "Nature of the C-X bond: polarity, bond length / strength and dipole moment",
+   "deciding_idea": "C-X bond length rises and bond enthalpy falls from F to I (so reactivity RI > RBr > RCl > RF); a molecule's dipole is the vector sum of bond dipoles (charge x length), so CH3Cl > CH3F and symmetric molecules cancel to zero.",
+   "trap": "Ranking dipole by electronegativity alone (CH3F above CH3Cl) or missing cancellation in trans, para or symmetric molecules",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Classification, nomenclature and physical properties",
+   "subtopic": "Physical properties and dipole moment of halogen compounds",
+   "variants": [
+    "pair with both members having non-zero dipole (cis/trans-butene, CH2Cl2/CHCl3, o/m/p-dichlorobenzene)",
+    "dipole order CH3Cl > CH3F > CH3Br > CH3I (trap)",
+    "C-X bond length / enthalpy order and its effect on reactivity"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgyhghbp"
+   ],
+   "bhokal_topic": "Classification, nomenclature and physical properties",
+   "bhokal_subtopic": "Physical properties and dipole moment of halogen compounds",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgyhghbp",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgyhghbp"
+   }
+  },
+  {
+   "id": "HH03",
+   "name": "Conditions decide where chlorine goes on an arene: light/heat vs Lewis acid in the dark",
+   "deciding_idea": "Cl2 or Br2 with UV light or heat is a radical reaction that substitutes the side-chain (benzylic) H of toluene or adds to benzene (C6H6Cl6), while Cl2 with FeCl3/AlCl3 in the dark substitutes the ring at o/p.",
+   "trap": "Using Cl2/AlCl3 for a side-chain product, or expecting chlorobenzene from benzene + Cl2 in sunlight",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Preparation of haloalkanes and haloarenes",
+   "subtopic": "Free-radical halogenation: alkanes, allylic and benzylic positions, NBS and toluene",
+   "variants": [
+    "reagent and condition for toluene to benzyl chloride / benzotrichloride",
+    "benzene + Cl2 in sunlight: product (BHC) and its H count",
+    "toluene with Cl2/FeCl3 vs Cl2/hv: ring vs side-chain product"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "starting arene and product drawn"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-RE6l7z2cbCKAixju8T1kmiulz5l",
+    "jee-hostserver001-1l6gspr6x"
+   ],
+   "bhokal_topic": "Preparation of haloalkanes and haloarenes",
+   "bhokal_subtopic": "Free-radical halogenation: alkanes, allylic and benzylic positions, NBS and toluene",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-RE6l7z2cbCKAixju8T1kmiulz5l",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/jee-hostserver001-RE6l7z2cbCKAixju8T1kmiulz5l-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6gspr6x",
+    "medium": "jee-hostserver001-RE6l7z2cbCKAixju8T1kmiulz5l"
+   }
+  },
+  {
+   "id": "HH31",
+   "name": "Free-radical halogenation of alkanes: which hydrogen is replaced",
+   "deciding_idea": "The halogen replaces the H whose removal gives the most stable radical (3 > 2 > 1 degree, allylic/benzylic best); Br2 is highly selective for that site while Cl2 is not, so Cl2 product share = reactivity x number of H; NBS brominates the allylic/benzylic position.",
+   "trap": "Taking the product from the most numerous H when Br2 is used, or treating Cl2 as selective as Br2",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Preparation of haloalkanes and haloarenes",
+   "subtopic": "Free-radical halogenation: alkanes, allylic and benzylic positions, NBS and toluene",
+   "variants": [
+    "major product of Br2/hv on (excess) isobutane or another branched alkane",
+    "NBS allylic or benzylic bromination product",
+    "percentage of each monochloro product from relative reactivity 5 : 3.8 : 1 x number of H (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "products drawn as options"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-26-s1-q42"
+   ],
+   "bhokal_topic": "Preparation of haloalkanes and haloarenes",
+   "bhokal_subtopic": "Free-radical halogenation: alkanes, allylic and benzylic positions, NBS and toluene",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-08-26-s1-q42",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2021-08-26-s1-q42-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-08-26-s1-q42"
+   }
+  },
+  {
+   "id": "HH04",
+   "name": "Markovnikov addition of HX decided by carbocation stability (incl. EWG reversal)",
+   "deciding_idea": "H+ adds so that the more stable carbocation forms: a donor (OR, NR2, alkyl) next to the cation stabilises it, an EWG (CF3, NO2, NR3+) destabilises it, so the addition then looks anti-Markovnikov.",
+   "trap": "Applying 'H goes to the carbon with more H' mechanically to CF3-CH=CH2 or to a ring alkene carrying OCH3 / NO2",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Preparation of haloalkanes and haloarenes",
+   "subtopic": "Addition of HX, X2 and HOX to alkenes: Markovnikov rule, peroxide effect and halohydrins",
+   "variants": [
+    "simple alkene + HCl / HBr major product (level 1)",
+    "which alkene gives anti-Markovnikov product with HCl (F3C-CH=CH2)",
+    "substituted cyclohexene (OCH3 and NO2) + HCl then NaI/acetone (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "alkene structure"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.537,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lq85iCEuexDvaQkD2cVT6",
+    "pyq-jm-2021-02-25-s1-che-18"
+   ],
+   "bhokal_topic": "Preparation of haloalkanes and haloarenes",
+   "bhokal_subtopic": "Addition of HX, X2 and HOX to alkenes: Markovnikov rule, peroxide effect and halohydrins",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-25-s1-che-18",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2021-02-25-s1-che-18-stem.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lq85iCEuexDvaQkD2cVT6",
+    "hard": "pyq-jm-2021-02-25-s1-che-18"
+   }
+  },
+  {
+   "id": "HH05",
+   "name": "Peroxide (Kharasch) effect: anti-Markovnikov HBr",
+   "deciding_idea": "Only HBr with peroxide goes via radical, Br on less substituted carbon; HCl/HI do not",
+   "trap": "Applying it to HCl; forgetting stereoisomer counting after",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Preparation of haloalkanes and haloarenes",
+   "subtopic": "Addition of HX, X2 and HOX to alkenes: Markovnikov rule, peroxide effect and halohydrins",
+   "variants": [
+    "HBr/peroxide product",
+    "count stereoisomers of product (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "alkene structure"
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2017": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.462,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ubQhYAu8evYWN8lF",
+    "pyq-jm-2021-07-20-s2-che-11"
+   ],
+   "bhokal_topic": "Preparation of haloalkanes and haloarenes",
+   "bhokal_subtopic": "Addition of HX, X2 and HOX to alkenes: Markovnikov rule, peroxide effect and halohydrins",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-07-20-s2-che-11",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2021-07-20-s2-che-11-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-07-20-s2-che-11"
+   }
+  },
+  {
+   "id": "HH06",
+   "name": "Preparing haloarenes: diazonium routes (Sandmeyer, Gattermann, Balz-Schiemann, KI), never phenol + HX",
+   "deciding_idea": "Aryl halides come from ArN2+ (Cu2X2 / Cu+HX for Cl, Br; HBF4 then heat for F; KI for I) or from ring halogenation; the OH of phenol cannot be replaced by X.",
+   "trap": "Making fluoro- or iodobenzene by Sandmeyer, or replacing phenol's OH with HX",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Preparation of haloalkanes and haloarenes",
+   "subtopic": "Preparation of haloarenes: ring halogenation, Sandmeyer, Gattermann and Balz-Schiemann rea...",
+   "variants": [
+    "laboratory route to fluorobenzene (Balz-Schiemann)",
+    "assertion-reason: aryl halides cannot be made from phenol (C-O partial double bond)",
+    "count halobenzenes in a list that Sandmeyer can make (Cl, Br yes; F, I no)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "list of halobenzenes or the diazonium scheme"
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2006": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.292,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jTckFpJDgkfdLvSi",
+    "jee-hostserver001-jaoe38c1lsfjymym",
+    "pyq-jm-2024-04-05-s1-che-28"
+   ],
+   "bhokal_topic": "Preparation of haloalkanes and haloarenes",
+   "bhokal_subtopic": "Preparation of haloarenes: ring halogenation, Sandmeyer, Gattermann and Balz-Schiemann reactions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-05-s1-che-28",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2024-04-05-s1-che-28-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-05-s1-che-28"
+   }
+  },
+  {
+   "id": "HH07",
+   "name": "SN2 reactivity order (sterics, substrate, leaving group)",
+   "deciding_idea": "SN2 rate falls with steric crowding at carbon: CH3 > 1 > 2 > 3; benzyl/allyl faster",
+   "trap": "Ranking by carbocation stability (that is SN1), or forgetting that neopentyl, though 1 degree, is very slow",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Nucleophilic substitution in haloalkanes",
+   "subtopic": "SN2 reactivity of haloalkanes: steric hindrance, substrate type and leaving group",
+   "variants": [
+    "order of SN2 reactivity of methyl/1/2/3 degree chlorides",
+    "fastest SN2 among drawn halides",
+    "assertion-reason: benzyl bromide reacts faster by SN2 than ethyl bromide (conjugated transition state)",
+    "neopentyl halide practically inert to SN2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "structures compared"
+   },
+   "n_all": 5,
+   "n_2019_26": 2,
+   "years": {
+    "2005": 1,
+    "2007": 1,
+    "2014": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.372,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-GhBslikI5bMiNL8W",
+    "jee-hostserver001-nuKrwIrs6tRqH8DK",
+    "pyq-jm-2014-04-06-chem-p581c0n001",
+    "jee-hostserver001-luz2ux53",
+    "pyq-jm-2024-04-08-s1-che-02"
+   ],
+   "bhokal_topic": "Nucleophilic substitution in haloalkanes",
+   "bhokal_subtopic": "SN2 reactivity of haloalkanes: steric hindrance, substrate type and leaving group",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-luz2ux53",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-08-s1-che-02",
+    "medium": "jee-hostserver001-luz2ux53"
+   }
+  },
+  {
+   "id": "HH08",
+   "name": "SN1 reactivity: rank halides by carbocation stability",
+   "deciding_idea": "SN1 rate follows the stability of the carbocation formed: 3 > 2 > 1 degree, benzylic and allylic by resonance, +R/+I ring groups (p-OCH3) raise it and -R groups (p-NO2) lower it; a bridgehead or rigid cation that cannot become planar is very slow.",
+   "trap": "Ranking by SN2 sterics, or ranking a rigid bridgehead halide high just because it is tertiary",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Nucleophilic substitution in haloalkanes",
+   "subtopic": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolys...",
+   "variants": [
+    "order of SN1 reactivity of given bromides",
+    "which halide gives a precipitate with AgNO3 most readily (most stable cation)",
+    "statement pair: benzyl vs ethyl chloride (resonance vs hyperconjugation)",
+    "substituted benzyl halides (p-OCH3, p-CH3, H, p-NO2) ranked (hard)",
+    "rigid / bridgehead halides vs open-chain tertiary (hard: cation cannot be planar)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 75,
+    "what": "structures of the halides being ranked"
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2010": 1,
+    "2020": 1,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 4.04,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-pt0ngDNZPnGnjyIX",
+    "pyq-jm-2020-09-04-s2-q40",
+    "pyq-jm-2026-01-21-s2-q65",
+    "pyq-jm-2026-01-22-s1-q65",
+    "pyq-jm-2026-04-02-s1-q64"
+   ],
+   "bhokal_topic": "Nucleophilic substitution in haloalkanes",
+   "bhokal_subtopic": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolysis",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 75,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-21-s2-q65",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2026-01-21-s2-q65-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-02-s1-q64",
+    "hard": "pyq-jm-2026-01-21-s2-q65"
+   }
+  },
+  {
+   "id": "HH09",
+   "name": "Carbocation rearrangement before capture or loss of H+ (SN1 solvolysis and E1 / acid dehydration)",
+   "deciding_idea": "Once a carbocation forms, a 1,2-H or 1,2-methyl shift (or ring expansion) gives a more stable cation; the solvent then attacks it (SN1) or H+ is lost to give the most substituted alkene (E1).",
+   "trap": "Writing the unrearranged ether, alcohol or alkene from the original skeleton",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Nucleophilic substitution in haloalkanes",
+   "subtopic": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolys...",
+   "variants": [
+    "3-bromo-2,2-dimethylbutane in ethanol: methyl shift then 2-ethoxy-2,3-dimethylbutane",
+    "neopentyl alcohol with acid: 85:15 alkenes after a methyl shift",
+    "side-chain cation next to a ring (ring expansion possible)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "substrate and answer options drawn as skeletal structures"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.23,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-04-s1-q44",
+    "pyq-jm-2021-07-20-s1-che-12",
+    "pyq-jm-2024-04-09-s2-che-10"
+   ],
+   "bhokal_topic": "Nucleophilic substitution in haloalkanes",
+   "bhokal_subtopic": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolysis",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 67,
+   "test_count_model": 2,
+   "test_count_reason": "variety: 3-bromo-2,2-dimethylbutane in ethanol: methyl shift then 2-ethoxy-2,3-dimethylbutane; neopentyl alcohol with acid: 85:15 alkenes after a methyl shift; side-chain cation next to a ring (ring expansion possible)",
+   "anchor": "pyq-jm-2024-04-09-s2-che-10",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2024-04-09-s2-che-10-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-09-s2-che-10"
+   }
+  },
+  {
+   "id": "HH10",
+   "name": "Neighbouring lone pair speeds substitution of a primary halide (O or N assistance)",
+   "deciding_idea": "An O or N lone pair next to (or two carbons from) C-X stabilises the cation by resonance or first displaces X internally (cyclic ion), so this primary halide reacts fast by SN1 / hydrolyses faster than its carbon analogue.",
+   "trap": "Calling every primary halide SN2-only, or ignoring the internal (neighbouring-group) substitution",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Nucleophilic substitution in haloalkanes",
+   "subtopic": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolys...",
+   "variants": [
+    "statement: CH3-O-CH2-Cl undergoes SN1 though primary",
+    "statement pair: Et2N-CH2CH2-Cl hydrolyses faster than Et2CH-CH2CH2-Cl via a cyclic aziridinium ion (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "structures compared"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2801_s1_q64",
+    "pyq-jm-2025-01-22-s1-che-11"
+   ],
+   "bhokal_topic": "Nucleophilic substitution in haloalkanes",
+   "bhokal_subtopic": "SN1 reactivity of haloalkanes: carbocation stability, solvolysis rate and ease of hydrolysis",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2801_s1_q64",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/jee2025-jee_main_2025_2801_s1_q64-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-01-22-s1-che-11",
+    "hard": "jee2025-jee_main_2025_2801_s1_q64"
+   }
+  },
+  {
+   "id": "HH11",
+   "name": "SN1 vs SN2: mechanism steps, rate law, conditions favouring each",
+   "deciding_idea": "Read substrate + nucleophile + solvent to choose the path; SN1 first order, SN2 second order",
+   "trap": "Using one factor only",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Nucleophilic substitution in haloalkanes",
+   "subtopic": "SN1 and SN2 mechanisms: steps, rate law and conditions that favour each",
+   "variants": [
+    "SN1 ion-pair scheme",
+    "strong nucleophile with secondary halide",
+    "predict major product (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "reaction scheme"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.312,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-03-s1-che-17",
+    "pyq-jm-2022-06-27-s1-che-15",
+    "jee-hostserver001-1lsg7n4xi"
+   ],
+   "bhokal_topic": "Nucleophilic substitution in haloalkanes",
+   "bhokal_subtopic": "SN1 and SN2 mechanisms: steps, rate law and conditions that favour each",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 67,
+   "test_count_model": 2,
+   "test_count_reason": "variety: SN1 ion-pair scheme; strong nucleophile with secondary halide; predict major product (hard)",
+   "anchor": "pyq-jm-2020-09-03-s1-che-17",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2020-09-03-s1-che-17-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lsg7n4xi",
+    "medium": "pyq-jm-2020-09-03-s1-che-17",
+    "hard": "pyq-jm-2022-06-27-s1-che-15"
+   }
+  },
+  {
+   "id": "HH12",
+   "name": "Nucleophilicity and leaving-group order",
+   "deciding_idea": "Same attacking atom: nucleophilicity follows basicity (RO- > OH- > PhO- > CH3COO- > ClO4-), an anion beats its conjugate acid; down a group in a protic solvent (water, methanol) the larger, less solvated ion is the better nucleophile and leaving group (I- > Br- > Cl- > F-), so NaI speeds hydrolysis of RCl.",
+   "trap": "Ranking F- above I- in a protic solvent, or putting resonance-stabilised PhO- / CH3COO- above an alkoxide",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Nucleophilic substitution in haloalkanes",
+   "subtopic": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (...",
+   "variants": [
+    "order of O-nucleophiles with CH3Br (by basicity)",
+    "order in methanol including I- and F- (solvation reversal, hard)",
+    "assertion-reason: NaI catalyses hydrolysis of an alkyl chloride",
+    "anion vs neutral pair (NH2- > NH3, OH- > H2O)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 1,
+    "2023": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.422,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-26-s2-che-11",
+    "jee-hostserver001-1ldyfs5ir",
+    "pyq-jm-2026-01-21-s2-q61",
+    "pyq-jm-2026-01-22-s1-q51"
+   ],
+   "bhokal_topic": "Nucleophilic substitution in haloalkanes",
+   "bhokal_subtopic": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-22-s1-q51",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2026-01-22-s1-q51.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-21-s2-q61",
+    "medium": "pyq-jm-2026-01-22-s1-q51"
+   }
+  },
+  {
+   "id": "HH32",
+   "name": "Solvent polarity and the rate of substitution",
+   "deciding_idea": "A more polar (protic) solvent speeds a step that creates or concentrates charge (SN1 ionisation, neutral + neutral to ions) and slows one that spreads or destroys charge; polar aprotic solvents (DMSO, DMF, acetone) speed SN2 with anionic nucleophiles.",
+   "trap": "Saying every substitution goes faster in a more polar solvent",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Nucleophilic substitution in haloalkanes",
+   "subtopic": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (...",
+   "variants": [
+    "statement pair: which conversion goes better in the less vs the more polar medium",
+    "choose the solvent that favours SN1 vs SN2",
+    "effect of water vs acetone on t-BuCl solvolysis rate"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "the two reactions being compared"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2401_s1_q62"
+   ],
+   "bhokal_topic": "Nucleophilic substitution in haloalkanes",
+   "bhokal_subtopic": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2401_s1_q62",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/jee2025-jee_main_2025_2401_s1_q62-stem.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2401_s1_q62"
+   }
+  },
+  {
+   "id": "HH13",
+   "name": "Ambident nucleophiles: CN-/NO2- with Na/K vs Ag salts",
+   "deciding_idea": "Ionic (KCN, NaNO2) attacks via C/O-free end giving nitrile/nitrite; covalent AgCN, AgNO2 attacks via N giving isocyanide/nitro",
+   "trap": "Forgetting that the metal decides the product",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Nucleophilic substitution in haloalkanes",
+   "subtopic": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (...",
+   "variants": [
+    "KCN vs AgCN",
+    "AgNO2 vs KNO2",
+    "chain with AgCN after HCl (hard form)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 57,
+    "what": "reaction scheme"
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2024": 2,
+    "2025": 3
+   },
+   "last": 2025,
+   "importance": 4.817,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-09-s1-che-09",
+    "jee-hostserver001-eYgdeMnpmJqMuzfVFA1kmm0j0rh",
+    "jee-hostserver001-jaoe38c1lsfpev1i",
+    "pyq-jm-2024-02-01-s1-che-02",
+    "pyq-jm-2025-01-24-s2-q62",
+    "pyq-jm-2025-01-28-s1-che-05",
+    "pyq-jm-2025-01-28-s2-che-18"
+   ],
+   "bhokal_topic": "Nucleophilic substitution in haloalkanes",
+   "bhokal_subtopic": "Nucleophiles and leaving groups: nucleophilicity order, solvent effect and ambident ions (KCN versus AgCN)",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 5,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 57,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2025-01-28-s2-che-18",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2025-01-28-s2-che-18-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-01-24-s2-q62",
+    "medium": "pyq-jm-2025-01-28-s2-che-18"
+   }
+  },
+  {
+   "id": "HH14",
+   "name": "Named halide reactions: match name, reagent and product",
+   "deciding_idea": "Recall each named reaction's reagent and product: Finkelstein (NaI/acetone, RCl to RI), Swarts (AgF, Hg2F2, CoF2, SbF3 to RF), Sandmeyer (Cu2X2 on ArN2+), Gattermann (Cu/HX), Wurtz (Na/ether, R-R), Fittig (Ar-Ar), Wurtz-Fittig (Ar-R).",
+   "trap": "Swapping Swarts and Finkelstein, or Fittig and Wurtz-Fittig",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Nucleophilic substitution in haloalkanes",
+   "subtopic": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen ...",
+   "variants": [
+    "best way to make an alkyl fluoride (Swarts)",
+    "match name reaction with reagent / catalyst",
+    "match name reaction with a product (ethylbenzene, ethyl iodide, cyanobenzene)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2015": 1,
+    "2021": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.664,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-7dmKpmZoRmckHRGv",
+    "jee2025-jee_main_2025_2301_s1_q58",
+    "pyq-jm-2026-04-04-s1-q65",
+    "pyq-jm-2021-02-26-s2-che-A04"
+   ],
+   "bhokal_topic": "Nucleophilic substitution in haloalkanes",
+   "bhokal_subtopic": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen exchange",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "test_count_model": 2,
+   "test_count_reason": "variety: best way to make an alkyl fluoride (Swarts); match name reaction with reagent / catalyst; match name reaction with a product (ethylbenzene, ethyl iodide, cyanobenzene)",
+   "anchor": "pyq-jm-2026-04-04-s1-q65",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2026-04-04-s1-q65.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-04-s1-q65"
+   }
+  },
+  {
+   "id": "HH33",
+   "name": "Synthesis chains from a haloalkane: choose or track the reagent sequence",
+   "deciding_idea": "Use the halide as the electrophile to build the target (CN- adds one carbon and hydrolysis gives the acid; acetylide or alkoxide gives alkyne or ether), or eliminate it first to an alkene and use alkene chemistry (hydroboration-oxidation, oxidation) to move the function; the order of steps decides the product.",
+   "trap": "Oxidising or hydroborating before the elimination, or losing count of carbons added by CN-",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Nucleophilic substitution in haloalkanes",
+   "subtopic": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen ...",
+   "variants": [
+    "acetylide + 1-bromopropane: identify A and B",
+    "C2H5Br through alc KOH, Br2, KCN, hydrolysis to succinic acid",
+    "correct reagent order: NaOEt, then B2H6/H2O2, then Jones reagent (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "reaction scheme with blanks, or start and end structures"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.53,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-01-30-s1-che-17",
+    "pyq-jm-2024-02-01-s2-che-18",
+    "pyq-jm-2026-01-23-s1-q59"
+   ],
+   "bhokal_topic": "Nucleophilic substitution in haloalkanes",
+   "bhokal_subtopic": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen exchange",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-01-30-s1-che-17",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2024-01-30-s1-che-17-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-30-s1-che-17",
+    "hard": "pyq-jm-2026-01-23-s1-q59"
+   }
+  },
+  {
+   "id": "HH15",
+   "name": "Hydrolysis with aq alkali: product by halide type (gem, benzal, allyl, aryl)",
+   "deciding_idea": "gem-dihalide gives carbonyl (loses water), acyl halide gives acid, aryl halide inert; count features of product",
+   "trap": "Expecting a diol or alcohol from gem-dihalide",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Nucleophilic substitution in haloalkanes",
+   "subtopic": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen ...",
+   "variants": [
+    "aq KOH giving acetaldehyde",
+    "count pi electrons of product",
+    "major product of NaOH/H2O"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "reactant shown"
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2009": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.072,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1NDiQGdoBtjRd5jW",
+    "pyq-jm-2022-06-24-s2-che-29",
+    "pyq-jm-2024-04-06-s2-che-04"
+   ],
+   "bhokal_topic": "Nucleophilic substitution in haloalkanes",
+   "bhokal_subtopic": "Converting haloalkanes with common reagents: ethers, alcohols, amines, esters and halogen exchange",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-06-s2-che-04",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2024-04-06-s2-che-04-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-06-24-s2-che-29",
+    "medium": "pyq-jm-2024-04-06-s2-che-04"
+   }
+  },
+  {
+   "id": "HH16",
+   "name": "Stereochemical outcome of SN1 and SN2 (inversion, racemisation, retention)",
+   "deciding_idea": "SN2 = inversion (stereospecific); SN1 = racemisation; ion-pair gives partial",
+   "trap": "Saying racemisation for SN2",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Nucleophilic substitution in haloalkanes",
+   "subtopic": "Stereochemistry: chiral centres, optical isomers, inversion, retention and racemisation",
+   "variants": [
+    "statements on stereochemistry",
+    "racemisation via SbCl5 carbocation",
+    "product stereochemistry of chiral halide (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "chiral substrate shown"
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2013": 1,
+    "2022": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.745,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2013-04-07-chem-p270c1n004",
+    "pyq-jm-2022-07-25-s1-che-14",
+    "pyq-jm-2024-01-27-s1-che-01",
+    "pyq-jm-2024-04-08-s2-che-06"
+   ],
+   "bhokal_topic": "Nucleophilic substitution in haloalkanes",
+   "bhokal_subtopic": "Stereochemistry: chiral centres, optical isomers, inversion, retention and racemisation",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 33,
+   "test_count_model": 2,
+   "test_count_reason": "variety: statements on stereochemistry; racemisation via SbCl5 carbocation; product stereochemistry of chiral halide (hard)",
+   "anchor": "pyq-jm-2024-01-27-s1-che-01",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2024-01-27-s1-che-01.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-27-s1-che-01",
+    "hard": "pyq-jm-2022-07-25-s1-che-14"
+   }
+  },
+  {
+   "id": "HH17",
+   "name": "Chiral centres in a haloalkane: find or count them",
+   "deciding_idea": "A carbon with four different groups (H and D count as different) is chiral; write each isomer and count such carbons.",
+   "trap": "Missing that D differs from H, or counting a carbon with two identical alkyl groups",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Nucleophilic substitution in haloalkanes",
+   "subtopic": "Stereochemistry: chiral centres, optical isomers, inversion, retention and racemisation",
+   "variants": [
+    "which C4H8DBr isomer has two chiral carbons",
+    "number of chiral carbons / optical isomers of a named haloalkane"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldu0kss8"
+   ],
+   "bhokal_topic": "Nucleophilic substitution in haloalkanes",
+   "bhokal_subtopic": "Stereochemistry: chiral centres, optical isomers, inversion, retention and racemisation",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldu0kss8",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldu0kss8"
+   }
+  },
+  {
+   "id": "HH18",
+   "name": "Saytzeff rule: the more substituted alkene from dehydrohalogenation",
+   "deciding_idea": "Alcoholic KOH or alkoxide removes a beta-H to give the more substituted (more hyperconjugated) alkene as major; identify that alkene in a single step or after a preceding step.",
+   "trap": "Choosing the less substituted alkene, or substituting instead of eliminating with a tertiary halide and OH- in ethanol",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Elimination and reactions with metals",
+   "subtopic": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carboc...",
+   "variants": [
+    "2-bromobutane: predominantly 2-butene",
+    "statement on Saytzeff/Hofmann labels for pent-2-ene vs pent-1-ene",
+    "tertiary cyclic halide with OH- in ethanol",
+    "HBr addition then alc KOH on a ring with C=O (hard)",
+    "numerical: mass of a later product from 2-bromopentane with given yields"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "reactant shown"
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2005": 1,
+    "2019": 2,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.806,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-wPDTgc0fl8jSpE8V",
+    "pyq-jm-2019-01-11-s1-che-23",
+    "pyq-jm-2019-01-12-s2-che-30",
+    "pyq-jm-2021-08-31-s2-q41",
+    "pyq-jm-2022-07-28-s1-che-16",
+    "pyq-jm-2024-04-05-s2-che-03",
+    "pyq-jm-2025-04-02-s2-che-21"
+   ],
+   "bhokal_topic": "Elimination and reactions with metals",
+   "bhokal_subtopic": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 1,
+    "medium": 4,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2025-04-02-s2-che-21",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2025-04-02-s2-che-21-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-05-s2-che-03",
+    "medium": "pyq-jm-2025-04-02-s2-che-21",
+    "hard": "pyq-jm-2019-01-11-s1-che-23"
+   }
+  },
+  {
+   "id": "HH19",
+   "name": "E2 mechanism: one step, second order, anti-periplanar H decides the alkene in rings",
+   "deciding_idea": "E2 removes H and X together, so it needs a strong base (rate = k[RX][base]) and a beta-H anti-periplanar (trans-diaxial in rings) to X; if the H that would give the Saytzeff or conjugated alkene is cis to X, the other alkene forms.",
+   "trap": "Taking the conjugated / more substituted alkene when its H is cis to Br",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Elimination and reactions with metals",
+   "subtopic": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carboc...",
+   "variants": [
+    "trans-2-phenyl-1-bromocyclopentane + alc KOH gives 3-phenylcyclopentene",
+    "cyclohexyl halide where only one beta-H is trans-diaxial",
+    "E1 vs E2 statements: rate law, intermediate, base strength"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2006": 1
+   },
+   "last": 2006,
+   "importance": 0.012,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2006-04-30-chem-p583c1n038"
+   ],
+   "bhokal_topic": "Elimination and reactions with metals",
+   "bhokal_subtopic": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-aieee-2006-04-30-chem-p583c1n038",
+   "anchor_level": "hard",
+   "anchor_year": "2006",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-aieee-2006-04-30-chem-p583c1n038.png",
+   "anchors_by_level": {
+    "hard": "pyq-aieee-2006-04-30-chem-p583c1n038"
+   }
+  },
+  {
+   "id": "HH34",
+   "name": "Bulky base gives the Hofmann (less substituted) alkene",
+   "deciding_idea": "A bulky base such as (CH3)3CO-K+ removes the most accessible H (on CH3 or CH2), so the less substituted Hofmann alkene is major, unlike alc KOH or acid dehydration which give Saytzeff.",
+   "trap": "Writing the Saytzeff (endocyclic, more substituted) alkene for t-BuOK",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Elimination and reactions with metals",
+   "subtopic": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carboc...",
+   "variants": [
+    "1-chloro-1-methylcyclohexane with t-BuOK vs 1-methylcyclohexanol with H3PO4",
+    "2-bromo-2-methylbutane with t-BuOK vs EtO-"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "cyclic substrates and reagents drawn"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-16-s1-q44"
+   ],
+   "bhokal_topic": "Elimination and reactions with metals",
+   "bhokal_subtopic": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-03-16-s1-q44",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2021-03-16-s1-q44-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2021-03-16-s1-q44"
+   }
+  },
+  {
+   "id": "HH21",
+   "name": "Substitution or elimination: medium, base and substrate decide",
+   "deciding_idea": "Aqueous KOH (solvated OH- acts as nucleophile) substitutes to an alcohol; alcoholic KOH or alkoxide (strong base) eliminates to an alkene; a tertiary halide eliminates even with alkoxide, so a Williamson ether needs a primary halide.",
+   "trap": "Calling aq KOH an elimination, or making a tert-butyl ether from t-BuCl + NaOCH3",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Elimination and reactions with metals",
+   "subtopic": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carboc...",
+   "variants": [
+    "statement pair on aq vs alc KOH",
+    "chain: 1-bromopropane, alc KOH, HBr, aq KOH gives propan-2-ol",
+    "count H in the products of EtBr with NaOH in ethanol vs water",
+    "tertiary halide + alkoxide gives alkene, not ether",
+    "multi-statement set on alkyl halide behaviour"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.53,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lse7c0dv",
+    "pyq-jm-2024-01-31-s1-che-26",
+    "jee-hostserver001-m9fnuuqd",
+    "pyq-jm-2026-04-02-s2-q65"
+   ],
+   "bhokal_topic": "Elimination and reactions with metals",
+   "bhokal_subtopic": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 4 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-m9fnuuqd",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9fnuuqd",
+    "medium": "pyq-jm-2026-04-02-s2-q65"
+   }
+  },
+  {
+   "id": "HH22",
+   "name": "Conjugation beats Saytzeff in elimination",
+   "deciding_idea": "When elimination can form a C=C conjugated with a benzene ring, another C=C or a C=O, that conjugated alkene (or, from a dihalide with excess base, the conjugated diene) is major even if it is less substituted.",
+   "trap": "Choosing the more substituted but non-conjugated alkene",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Elimination and reactions with metals",
+   "subtopic": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carboc...",
+   "variants": [
+    "2-bromo-3-methyl-1-phenylbutane + alc KOH gives the styrene-type alkene",
+    "dibromide + excess KOH/EtOH gives the diene conjugated with phenyl (hard)",
+    "halide beta to C=O gives the alpha,beta-unsaturated carbonyl"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "substrate drawn (skeletal structure)"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2025-01-28-s2-che-17",
+    "pyq-jm-2024-04-04-s2-che-09"
+   ],
+   "bhokal_topic": "Elimination and reactions with metals",
+   "bhokal_subtopic": "Elimination to alkenes: dehydrohalogenation, alcohol dehydration, Saytzeff rule and carbocation rearrangement",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-01-28-s2-che-17",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2025-01-28-s2-che-17-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2024-04-04-s2-che-09",
+    "hard": "pyq-jm-2025-01-28-s2-che-17"
+   }
+  },
+  {
+   "id": "HH23",
+   "name": "Grignard reagent: formation and destruction by active hydrogen",
+   "deciding_idea": "RX + Mg/dry ether gives RMgX (C-I > C-Br > C-Cl reacts first); water or any active H turns it into RH of the same skeleton, so count halides with that skeleton or identify R from the gas evolved.",
+   "trap": "Counting a halide whose carbon skeleton differs, or forgetting that water destroys RMgX",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Elimination and reactions with metals",
+   "subtopic": "Grignard reagent and metal coupling: Wurtz, Wurtz-Fittig and Corey-House reactions",
+   "variants": [
+    "number of RBr isomers giving 2-methylbutane with Mg then H2O",
+    "which C-X of a dihalide reacts first with excess Mg",
+    "gas volume per gram from RMgX + water identifies R, then onward chain to a molar mass (numerical, hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "reactant shown"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.578,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s1-q43",
+    "jee2025-jee_main_2025_2201_s2_q52",
+    "pyq-jm-2026-04-05-s2-q72"
+   ],
+   "bhokal_topic": "Elimination and reactions with metals",
+   "bhokal_subtopic": "Grignard reagent and metal coupling: Wurtz, Wurtz-Fittig and Corey-House reactions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 33,
+   "test_count_model": 2,
+   "test_count_reason": "variety: number of RBr isomers giving 2-methylbutane with Mg then H2O; which C-X of a dihalide reacts first with excess Mg; gas volume per gram from RMgX + water identifies R, then onward chain to a molar mass (numerical, hard)",
+   "anchor": "jee2025-jee_main_2025_2201_s2_q52",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/jee2025-jee_main_2025_2201_s2_q52.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2201_s2_q52",
+    "hard": "pyq-jm-2026-04-05-s2-q72"
+   }
+  },
+  {
+   "id": "HH24",
+   "name": "Coupling reactions: Wurtz, Wurtz-Fittig, Corey-House, silver coupling",
+   "deciding_idea": "Identify which two carbon fragments join (R-R, Ar-R, R-R' by R2CuLi); gem-trihalide with Ag gives alkyne",
+   "trap": "Mixing Wurtz (R-R) with Fittig (Ar-Ar) and Wurtz-Fittig (Ar-R); expecting an alkene from R2CuLi",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Elimination and reactions with metals",
+   "subtopic": "Grignard reagent and metal coupling: Wurtz, Wurtz-Fittig and Corey-House reactions",
+   "variants": [
+    "R-X + R2CuLi",
+    "CH3CCl3 + Ag",
+    "sequence of halogen reactions giving P"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "reaction scheme"
+   },
+   "n_all": 4,
+   "n_2019_26": 2,
+   "years": {
+    "2005": 1,
+    "2014": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.733,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-QFmlPkcfmI30FWXJ",
+    "jee-hostserver001-QKjkxVH5bPaZitm7",
+    "pyq-jm-2021-08-27-s1-q43",
+    "pyq-jm-2021-08-31-s2-q43"
+   ],
+   "bhokal_topic": "Elimination and reactions with metals",
+   "bhokal_subtopic": "Grignard reagent and metal coupling: Wurtz, Wurtz-Fittig and Corey-House reactions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-08-27-s1-q43",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2021-08-27-s1-q43-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-08-27-s1-q43",
+    "medium": "pyq-jm-2021-08-31-s2-q43"
+   }
+  },
+  {
+   "id": "HH25",
+   "name": "Nucleophilic substitution in haloarenes: activation by EWG, Dow process",
+   "deciding_idea": "o/p nitro groups stabilise the Meisenheimer anion so reactivity rises; unactivated chlorobenzene needs 623 K, 300 atm",
+   "trap": "Ranking by leaving group alone; ignoring meta position",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Reactions of haloarenes",
+   "subtopic": "Nucleophilic reactivity of haloarenes: resonance, nitro-group effect, benzyne, Dow process...",
+   "variants": [
+    "order of reactivity of chloro-nitrobenzenes with NaOH",
+    "which C-Br is replaced in 1,2-dibromo-4-nitrobenzene (the one o/p to NO2)",
+    "conditions for chlorobenzene to phenol (623 K, 300 atm)",
+    "which compound gives a yellow AgI precipitate after NaOH, dil HNO3, AgNO3"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "substituted benzenes shown"
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 3,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.495,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktb4qore",
+    "jee-hostserver001-kEoWBrlhNKzQ3BMs6p1kmj79kkb",
+    "pyq-jm-2021-02-24-s2-q45",
+    "pyq-jm-2023-04-08-s2-q73",
+    "pyq-jm-2025-01-29-s1-che-15"
+   ],
+   "bhokal_topic": "Reactions of haloarenes",
+   "bhokal_subtopic": "Nucleophilic reactivity of haloarenes: resonance, nitro-group effect, benzyne, Dow process and AgNO3 test",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 2,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-kEoWBrlhNKzQ3BMs6p1kmj79kkb",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/jee-hostserver001-kEoWBrlhNKzQ3BMs6p1kmj79kkb-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-kEoWBrlhNKzQ3BMs6p1kmj79kkb",
+    "medium": "pyq-jm-2025-01-29-s1-che-15"
+   }
+  },
+  {
+   "id": "HH26",
+   "name": "Aryl and vinyl C-X does not ionise: AgNO3 test and which halogen reacts",
+   "deciding_idea": "Halogen on an sp2 carbon (aryl, vinyl) has partial double-bond character, so it gives no AgX precipitate and is not substituted under ordinary conditions; alkyl, allylic and benzylic C-X react, so in a molecule with both only the side-chain halogen is replaced.",
+   "trap": "Expecting AgCl from chlorobenzene, vinyl chloride, CHCl3 or CCl4",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Reactions of haloarenes",
+   "subtopic": "Nucleophilic reactivity of haloarenes: resonance, nitro-group effect, benzyne, Dow process...",
+   "variants": [
+    "which compound gives no precipitate with AgNO3",
+    "which compound gives a precipitate (t-BuCl vs CHCl3, CCl4, vinyl chloride)",
+    "halobenzyl halide + NaCN/DMF: only the benzylic X is replaced"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "structures of the halides (aryl, vinyl, allylic, benzylic)"
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2006": 1,
+    "2019": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.733,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2023-04-11-s2-q74",
+    "jee-hostserver001-yJbMVAdqAXHeDT2BqQ3rsa0w2w9jx97q3kk",
+    "pyq-aieee-2006-04-30-chem-p583c1n039"
+   ],
+   "bhokal_topic": "Nucleophilic substitution in haloalkanes",
+   "bhokal_subtopic": "Nucleophilic reactivity of haloarenes: resonance, nitro-group effect, benzyne, Dow process and AgNO3 test",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-yJbMVAdqAXHeDT2BqQ3rsa0w2w9jx97q3kk",
+   "anchor_level": "easy",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-yJbMVAdqAXHeDT2BqQ3rsa0w2w9jx97q3kk",
+    "medium": "pyq-jm-2023-04-11-s2-q74"
+   }
+  },
+  {
+   "id": "HH29",
+   "name": "Deduce the halide from formula, molar mass and test results",
+   "deciding_idea": "Get the formula from composition or vapour volume, then read each test: AgNO3 precipitate = side-chain halogen, KMnO4 to benzoic / phthalic acid = number and position of side chains, optical activity = chiral carbon, ozonolysis products = position of C=C.",
+   "trap": "Forgetting that a ring Br survives oxidation (p-bromobenzoic acid) or that an anhydride-forming diacid means ortho",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Classification, nomenclature and physical properties",
+   "subtopic": "Deducing a halide's structure from formula, molar mass and tests",
+   "variants": [
+    "C8H9Br: AgNO3 precipitate + oxidation to an acid that forms an anhydride",
+    "two C8H9Br isomers from % composition: benzoic vs p-bromobenzoic acid, one optically active",
+    "chloro compound from vapour volume at STP + aldehydes on ozonolysis (numerical)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "answer options drawn as structures; data given in words"
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2013": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.792,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2013-04-07-chem-p585c1n004",
+    "pyq-jm-2022-06-29-s2-che-15",
+    "jee-hostserver001-1ktctgwvp"
+   ],
+   "bhokal_topic": "Reactions of haloarenes",
+   "bhokal_subtopic": "Nucleophilic reactivity of haloarenes: resonance, nitro-group effect, benzyne, Dow process and AgNO3 test",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-29-s2-che-15",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/haloalkanes-and-haloarenes/anchor_imgs/pyq-jm-2022-06-29-s2-che-15-option-a.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2022-06-29-s2-che-15"
+   }
+  },
+  {
+   "id": "HH27",
+   "name": "Haloform / iodoform reaction: which compounds respond",
+   "deciding_idea": "Needs CH3CO- or CH3CH(OH)- unit; I2/NaOH oxidises then cleaves",
+   "trap": "Including tertiary-alcohol-like or isobutyl alcohol",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Polyhalogen compounds and the haloform reaction",
+   "subtopic": "Haloform and iodoform reaction: which compounds respond and what forms",
+   "variants": [
+    "pick the compound that does not give iodoform"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2012": 1
+   },
+   "last": 2012,
+   "importance": 0.044,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-WRAcl0x7FhcNvp4Z"
+   ],
+   "bhokal_topic": "Polyhalogen compounds and the haloform reaction",
+   "bhokal_subtopic": "Haloform and iodoform reaction: which compounds respond and what forms",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-WRAcl0x7FhcNvp4Z",
+   "anchor_level": "easy",
+   "anchor_year": "2012",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-WRAcl0x7FhcNvp4Z"
+   }
+  },
+  {
+   "id": "HH28",
+   "name": "Polyhalogen compounds: CHCl3, CCl4, DDT, freons - preparation, uses, environment",
+   "deciding_idea": "Recall facts: DDT from chlorobenzene + chloral, non-biodegradable; count Cl atoms of named compounds",
+   "trap": "Confusing DDT with biodegradable or fertiliser",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Polyhalogen compounds and the haloform reaction",
+   "subtopic": "Chloroform, CCl4, freons, DDT and iodoform: preparation, reactions, uses and environmental...",
+   "variants": [
+    "DDT: synthesis from chlorobenzene + chloral and non-biodegradable nature",
+    "count Cl atoms in gammexene, chloropicrin, chloral, freon-12",
+    "chloroform oxidised to phosgene in air: stored in dark bottles with ethanol",
+    "freons and ozone depletion; uses of CCl4 and iodoform"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2004": 1,
+    "2012": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.563,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-rktozxqKIS8O2y9i",
+    "jee-hostserver001-uvAs196tZzWdZf85",
+    "jee-hostserver001-ldo9onxy"
+   ],
+   "bhokal_topic": "Polyhalogen compounds and the haloform reaction",
+   "bhokal_subtopic": "Chloroform, CCl4, freons, DDT and iodoform: preparation, reactions, uses and environmental effects",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ldo9onxy",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-ldo9onxy"
+   }
+  },
+  {
+   "id": "HH35",
+   "name": "Haloalkanes from alcohols: choosing the reagent",
+   "deciding_idea": "Replace OH by X with HX/ZnCl2 (3 > 2 > 1 degree), PCl3, PCl5, red P/X2 or SOCl2; SOCl2 is best because SO2 and HCl escape as gases leaving pure RCl; the method fails for phenol.",
+   "trap": "Choosing a reagent whose by-product (H3PO3, POCl3) must be separated, or assuming 1 degree alcohols react fast with HCl/ZnCl2",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Preparation of haloalkanes and haloarenes",
+   "subtopic": "From alcohols: HX/ZnCl2, PX3, PCl5 and SOCl2",
+   "variants": [
+    "best reagent for pure alkyl chloride (SOCl2)",
+    "by-products of PCl5 / PCl3 / SOCl2",
+    "order of alcohol reactivity with HCl and ZnCl2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus: NCERT 'from alcohols' (preparation of haloalkanes); no Bhokal question tagged to this chapter (Lucas-test items sit under Alcohols)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "HH36",
+   "name": "Electrophilic substitution of haloarenes: deactivating but ortho/para directing",
+   "deciding_idea": "Halogen withdraws by -I (ring reacts slower than benzene) but donates by +R to o/p, so chlorobenzene gives o- and p-products (para major) in halogenation, nitration, sulphonation and Friedel-Crafts.",
+   "trap": "Calling Cl meta-directing because it deactivates, or activating because it is o/p directing",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Reactions of haloarenes",
+   "subtopic": "Electrophilic substitution in haloarenes",
+   "variants": [
+    "major product of chlorobenzene with CH3Cl/AlCl3, HNO3/H2SO4 or Cl2/FeCl3",
+    "assertion-reason: chlorobenzene is less reactive than benzene yet o/p directing",
+    "EAS rate order: anisole > benzene > chlorobenzene > nitrobenzene"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 0,
+    "what": "substituted benzene products as options"
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus: NCERT haloarenes, electrophilic substitution; AIEEE/JEE Main statement items (year not confirmed); no Bhokal question tagged here",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "HH37",
+   "name": "Counting monohalogenation products of an alkane (structural and stereo)",
+   "deciding_idea": "Each set of equivalent hydrogens gives one structural monohalide; then add stereoisomers for each product that has a new chiral centre (an enantiomer pair).",
+   "trap": "Counting equivalent hydrogens twice, or forgetting the enantiomer pair of a chiral product",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Preparation of haloalkanes and haloarenes",
+   "subtopic": "Free-radical halogenation: alkanes, allylic and benzylic positions, NBS and toluene",
+   "variants": [
+    "number of structural monochloro products of 2-methylbutane (4)",
+    "the same including stereoisomers (6)",
+    "number of chiral / optically active monochloro products (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main numericals count monochlorination products incl. stereoisomers (2020s; Bhokal tags them under Hydrocarbons/Isomerism); NCERT free-radical halogenation",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 78,
+  "real_mix": {
+   "easy": 45,
+   "medium": 38,
+   "hard": 17
+  },
+  "real_pic_share": 62,
+  "anchor_mix": {
+   "easy": 42,
+   "medium": 39,
+   "hard": 18
+  },
+  "n_anchors": 33,
+  "types_in_scope": 36,
+  "types_test_count_2": 11,
+  "questions_if_all_asked": 47,
+  "types_picture_yes": 10,
+  "types_picture_depends": 18
+ }
+}

@@ -1,0 +1,647 @@
+{
+"Q001": {
+"id": "jee-hostserver001-k3MJZWxo319I8veN",
+"year": "2004",
+"skill": "Orthogonal circles and angle of intersection"
+},
+"Q002": {
+"id": "jee-hostserver001-4lEUAEKUXUmcORcA",
+"year": "2005",
+"skill": "Orthogonal circles and angle of intersection"
+},
+"Q003": {
+"id": "jee-hostserver001-3U5RrWuDdNdu7DGZ",
+"year": "2006",
+"skill": "Equation of a circle from centre, radius or diameter data"
+},
+"Q004": {
+"id": "jee-hostserver001-YnQUn55VJcVWDi9o",
+"year": "2006",
+"skill": "Locus of the midpoints of chords"
+},
+"Q005": {
+"id": "jee-hostserver001-erkEpvhy5MhZbgZh",
+"year": "2008",
+"skill": "Centre and radius from the general equation of a circle"
+},
+"Q006": {
+"id": "jee-hostserver001-ExtzD08AoBipFNWA",
+"year": "2009",
+"skill": "Locus problems that lead to a circle"
+},
+"Q007": {
+"id": "jee-hostserver001-6ss2xEl1EvF1sipa",
+"year": "2010",
+"skill": "Position of a line with respect to a circle"
+},
+"Q008": {
+"id": "jee-hostserver001-JQOYhImF3TPwcQ2r",
+"year": "2012",
+"skill": "Circles touching the axes or lying in a quadrant"
+},
+"Q009": {
+"id": "jee-hostserver001-53q58LReyCXabFV0",
+"year": "2015",
+"skill": "Mirror image of a circle or point in a line"
+},
+"Q010": {
+"id": "jee-hostserver001-KGtTt7pYyTrsPHIXJGpXP",
+"year": "2016",
+"skill": "Circles touching the axes or lying in a quadrant"
+},
+"Q011": {
+"id": "jee-hostserver001-wr3znUdfJFsVkS7T",
+"year": "2016",
+"skill": "Chord properties and basic theorems of a circle"
+},
+"Q012": {
+"id": "jee-hostserver001-Bb1rY9owBIJLvGWfcTGpH",
+"year": "2017",
+"skill": "Chord properties and basic theorems of a circle"
+},
+"Q013": {
+"id": "jee-hostserver001-NN0JSJAcrtZgFuxsgmSCP",
+"year": "2017",
+"skill": "Length of tangent and power of a point"
+},
+"Q014": {
+"id": "jee-hostserver001-RKxAtAiPnPuYZZifgEV7R",
+"year": "2017",
+"skill": "Greatest and least distance from a point to a circle"
+},
+"Q015": {
+"id": "jee-hostserver001-0D5SbWICmfbrSiS6nhSKX",
+"year": "2018",
+"skill": "Circles touching a given circle"
+},
+"Q016": {
+"id": "jee-hostserver001-61W16N54NVigiXQdvP8G4",
+"year": "2019",
+"skill": "Length of the chord cut off by a line"
+},
+"Q017": {
+"id": "jee-hostserver001-bwfEFliy0nuIS6V14kpQ2",
+"year": "2019",
+"skill": "Equation of a tangent to a circle"
+},
+"Q018": {
+"id": "jee-hostserver001-dGyz2Ms65BQBVjVOx30tZ",
+"year": "2019",
+"skill": "Circle with triangles and squares: incircle, circumcircle, inscribed figures"
+},
+"Q019": {
+"id": "jee-hostserver001-ezwzoSZQrfXnvICEWi3rsa0w2w9jx5zq07t",
+"year": "2019",
+"skill": "Orthogonal circles and angle of intersection"
+},
+"Q020": {
+"id": "jee-hostserver001-8Hmto3n9u9rvWrSaFljgy2xukfqcq27h",
+"year": "2020",
+"skill": "Length of the chord cut off by a line"
+},
+"Q021": {
+"id": "jee-hostserver001-EfmKOioHmsuvP1wBRvjgy2xukf0zcypw",
+"year": "2020",
+"skill": "Equation of a circle from centre, radius or diameter data"
+},
+"Q022": {
+"id": "pyq-jm-2020-09-02-s1-q74",
+"year": "2020",
+"skill": "Position of a line with respect to a circle"
+},
+"Q023": {
+"id": "pyq-jm-2020-09-04-s2-q65",
+"year": "2020",
+"skill": "Family of circles through intersections: S + \u03bbS' = 0 and S + \u03bbL = 0"
+},
+"Q024": {
+"id": "pyq-jm-2020-09-04-s2-q74",
+"year": "2020",
+"skill": "Parametric form of a circle"
+},
+"Q025": {
+"id": "jee-hostserver001-0m8EX9yisbE45d5O431klrmflld",
+"year": "2021",
+"skill": "Locus problems that lead to a circle"
+},
+"Q026": {
+"id": "jee-hostserver001-1kru4cxvo",
+"year": "2021",
+"skill": "Position of a point with respect to a circle"
+},
+"Q027": {
+"id": "jee-hostserver001-1kryesdeh",
+"year": "2021",
+"skill": "Intercepts cut by a circle on the coordinate axes"
+},
+"Q028": {
+"id": "jee-hostserver001-1ks09eg6q",
+"year": "2021",
+"skill": "Equation of a circle from centre, radius or diameter data"
+},
+"Q029": {
+"id": "jee-hostserver001-1ks0au11w",
+"year": "2021",
+"skill": "Greatest and least distance from a point to a circle"
+},
+"Q030": {
+"id": "jee-hostserver001-1ktbehi2f",
+"year": "2021",
+"skill": "Length of the chord cut off by a line"
+},
+"Q031": {
+"id": "jee-hostserver001-1ktbiovly",
+"year": "2021",
+"skill": "Locus problems that lead to a circle"
+},
+"Q032": {
+"id": "jee-hostserver001-1ktd2kuim",
+"year": "2021",
+"skill": "Family of circles through intersections: S + \u03bbS' = 0 and S + \u03bbL = 0"
+},
+"Q033": {
+"id": "jee-hostserver001-9DizyxVsY5PYMF4DAQ1kluxkl2d",
+"year": "2021",
+"skill": "Locus problems that lead to a circle"
+},
+"Q034": {
+"id": "jee-hostserver001-OavNaE5a4W4jEIN4sj1klugtqbo",
+"year": "2021",
+"skill": "Chord properties and basic theorems of a circle"
+},
+"Q035": {
+"id": "jee-hostserver001-ZkMgZkefk4fu6UwEbm1kmixaf77",
+"year": "2021",
+"skill": "Intercepts cut by a circle on the coordinate axes"
+},
+"Q036": {
+"id": "jee-hostserver001-pEYxJxihaVS8EGPeEO1kluvq0eh",
+"year": "2021",
+"skill": "Greatest and least distance from a point to a circle"
+},
+"Q037": {
+"id": "jee-hostserver001-yqOGL0vZWY5owc1JTs1kmliqxwh",
+"year": "2021",
+"skill": "Centre and radius from the general equation of a circle"
+},
+"Q038": {
+"id": "pyq-jm-2021-02-24-s1-q88",
+"year": "2021",
+"skill": "Chord properties and basic theorems of a circle"
+},
+"Q039": {
+"id": "pyq-jm-2021-03-16-s1-q89",
+"year": "2021",
+"skill": "Circles touching a given circle"
+},
+"Q040": {
+"id": "pyq-jm-2021-03-17-s1-q74",
+"year": "2021",
+"skill": "Equation of a tangent to a circle"
+},
+"Q041": {
+"id": "pyq-jm-2021-03-17-s1-q75",
+"year": "2021",
+"skill": "Relative position of two circles and number of common tangents"
+},
+"Q042": {
+"id": "pyq-jm-2021-03-17-s1-q86",
+"year": "2021",
+"skill": "Relative position of two circles and number of common tangents"
+},
+"Q043": {
+"id": "pyq-jm-2021-03-17-s2-q73",
+"year": "2021",
+"skill": "Circle with triangles and squares: incircle, circumcircle, inscribed figures"
+},
+"Q044": {
+"id": "pyq-jm-2021-03-17-s2-q78",
+"year": "2021",
+"skill": "Pair of tangents from an external point"
+},
+"Q045": {
+"id": "pyq-jm-2021-03-18-s1-q75",
+"year": "2021",
+"skill": "Relative position of two circles and number of common tangents"
+},
+"Q046": {
+"id": "pyq-jm-2021-03-18-s2-q74",
+"year": "2021",
+"skill": "Circles touching a given circle"
+},
+"Q047": {
+"id": "pyq-jm-2021-07-20-s2-mat-06",
+"year": "2021",
+"skill": "Greatest and least distance from a point to a circle"
+},
+"Q048": {
+"id": "pyq-jm-2021-07-27-s1-mat-20",
+"year": "2021",
+"skill": "Chord of contact and polar of a point"
+},
+"Q049": {
+"id": "pyq-jm-2021-08-27-s1-q86",
+"year": "2021",
+"skill": "Centre and radius from the general equation of a circle"
+},
+"Q050": {
+"id": "pyq-jm-2021-08-27-s2-q85",
+"year": "2021",
+"skill": "Equation of a tangent to a circle"
+},
+"Q051": {
+"id": "pyq-jm-2021-08-31-s1-q86",
+"year": "2021",
+"skill": "Position of a line with respect to a circle"
+},
+"Q052": {
+"id": "pyq-jm-2021-08-31-s2-q88",
+"year": "2021",
+"skill": "Chord of contact and polar of a point"
+},
+"Q053": {
+"id": "jee-hostserver001-1l54bapov",
+"year": "2022",
+"skill": "Circle with triangles and squares: incircle, circumcircle, inscribed figures"
+},
+"Q054": {
+"id": "jee-hostserver001-1l55j0dpj",
+"year": "2022",
+"skill": "Chord properties and basic theorems of a circle"
+},
+"Q055": {
+"id": "jee-hostserver001-1l56r83vp",
+"year": "2022",
+"skill": "Circles touching the axes or lying in a quadrant"
+},
+"Q056": {
+"id": "jee-hostserver001-1l57p6r2o",
+"year": "2022",
+"skill": "Circle through given points: circumcircle and centre on a line"
+},
+"Q057": {
+"id": "jee-hostserver001-1l5ajotbj",
+"year": "2022",
+"skill": "Equation of a circle from centre, radius or diameter data"
+},
+"Q058": {
+"id": "jee-hostserver001-1l6hyv47p",
+"year": "2022",
+"skill": "Equation of a circle from centre, radius or diameter data"
+},
+"Q059": {
+"id": "jee-hostserver001-1l6jdc4r8",
+"year": "2022",
+"skill": "Intercepts cut by a circle on the coordinate axes"
+},
+"Q060": {
+"id": "jee-hostserver001-1l6m5uq0x",
+"year": "2022",
+"skill": "Chord properties and basic theorems of a circle"
+},
+"Q061": {
+"id": "jee-hostserver001-1l6p3thnw",
+"year": "2022",
+"skill": "Mirror image of a circle or point in a line"
+},
+"Q062": {
+"id": "jee-hostserver001-1l6rfz5ti",
+"year": "2022",
+"skill": "Chord of contact and polar of a point"
+},
+"Q063": {
+"id": "jee-hostserver001-1l6rg5oz4",
+"year": "2022",
+"skill": "Position of a point with respect to a circle"
+},
+"Q064": {
+"id": "pyq-jm-2022-06-24-s2-mat-27",
+"year": "2022",
+"skill": "Length of the chord cut off by a line"
+},
+"Q065": {
+"id": "pyq-jm-2022-06-25-s1-mat-01",
+"year": "2022",
+"skill": "Equation of a circle from centre, radius or diameter data"
+},
+"Q066": {
+"id": "pyq-jm-2022-06-25-s2-mat-10",
+"year": "2022",
+"skill": "Locus problems that lead to a circle"
+},
+"Q067": {
+"id": "pyq-jm-2022-06-26-s1-mat-12",
+"year": "2022",
+"skill": "Circle through given points: circumcircle and centre on a line"
+},
+"Q068": {
+"id": "pyq-jm-2022-06-27-s2-mat-29",
+"year": "2022",
+"skill": "Normal to a circle"
+},
+"Q069": {
+"id": "pyq-jm-2022-06-29-s1-mat-19",
+"year": "2022",
+"skill": "Chord of contact and polar of a point"
+},
+"Q070": {
+"id": "pyq-jm-2022-07-25-s1-mat-28",
+"year": "2022",
+"skill": "Equation of a circle from centre, radius or diameter data"
+},
+"Q071": {
+"id": "pyq-jm-2022-07-25-s2-mat-28",
+"year": "2022",
+"skill": "Circles touching a given circle"
+},
+"Q072": {
+"id": "pyq-jm-2022-07-27-s2-mat-12",
+"year": "2022",
+"skill": "Equation of a tangent to a circle"
+},
+"Q073": {
+"id": "pyq-jm-2022-07-28-s2-mat-13",
+"year": "2022",
+"skill": "Chord of contact and polar of a point"
+},
+"Q074": {
+"id": "jee-hostserver001-1ldsuhn1h",
+"year": "2023",
+"skill": "Chord of contact and polar of a point"
+},
+"Q075": {
+"id": "jee-hostserver001-1ldv1zshn",
+"year": "2023",
+"skill": "Mirror image of a circle or point in a line"
+},
+"Q076": {
+"id": "jee-hostserver001-1ldwwp6i8",
+"year": "2023",
+"skill": "Locus of the midpoints of chords"
+},
+"Q077": {
+"id": "jee-hostserver001-1lgrgje37",
+"year": "2023",
+"skill": "Length of the chord cut off by a line"
+},
+"Q078": {
+"id": "jee-hostserver001-1lgvq76au",
+"year": "2023",
+"skill": "Locus problems that lead to a circle"
+},
+"Q079": {
+"id": "jee-hostserver001-1lgxvzvzw",
+"year": "2023",
+"skill": "Locus problems that lead to a circle"
+},
+"Q080": {
+"id": "jee-hostserver001-1lh00nw5i",
+"year": "2023",
+"skill": "Mirror image of a circle or point in a line"
+},
+"Q081": {
+"id": "jee-hostserver001-1lh23ruwz",
+"year": "2023",
+"skill": "Position of a point with respect to a circle"
+},
+"Q082": {
+"id": "jee-hostserver001-1lh23y6we",
+"year": "2023",
+"skill": "Circles touching the axes or lying in a quadrant"
+},
+"Q083": {
+"id": "jee-hostserver001-ldoa8b8u",
+"year": "2023",
+"skill": "Locus of the midpoints of chords"
+},
+"Q084": {
+"id": "pyq-jm-2023-04-13-s1-q15",
+"year": "2023",
+"skill": "Chord of contact and polar of a point"
+},
+"Q085": {
+"id": "pyq-jm-2023-04-15-s1-q13",
+"year": "2023",
+"skill": "Relative position of two circles and number of common tangents"
+},
+"Q086": {
+"id": "jee-hostserver001-1lsg53zah",
+"year": "2024",
+"skill": "Common chord and radical axis"
+},
+"Q087": {
+"id": "jee-hostserver001-1lsg8yeao",
+"year": "2024",
+"skill": "Relative position of two circles and number of common tangents"
+},
+"Q088": {
+"id": "jee-hostserver001-jaoe38c1lsconj9i",
+"year": "2024",
+"skill": "Equation of a tangent to a circle"
+},
+"Q089": {
+"id": "jee-hostserver001-jaoe38c1lse5ofy4",
+"year": "2024",
+"skill": "Chord properties and basic theorems of a circle"
+},
+"Q090": {
+"id": "jee-hostserver001-jaoe38c1lsf0k4jf",
+"year": "2024",
+"skill": "Position of a line with respect to a circle"
+},
+"Q091": {
+"id": "jee-hostserver001-lsbkwd8l",
+"year": "2024",
+"skill": "Circle through given points: circumcircle and centre on a line"
+},
+"Q092": {
+"id": "jee-hostserver001-luy9clii",
+"year": "2024",
+"skill": "Circles touching a given circle"
+},
+"Q093": {
+"id": "jee-hostserver001-lv0vxc6v",
+"year": "2024",
+"skill": "Circle with triangles and squares: incircle, circumcircle, inscribed figures"
+},
+"Q094": {
+"id": "jee-hostserver001-lv2eruuk",
+"year": "2024",
+"skill": "Length of the chord cut off by a line"
+},
+"Q095": {
+"id": "jee-hostserver001-lv3ve68b",
+"year": "2024",
+"skill": "Mirror image of a circle or point in a line"
+},
+"Q096": {
+"id": "jee-hostserver001-lv5grw3t",
+"year": "2024",
+"skill": "Circles touching a given circle"
+},
+"Q097": {
+"id": "jee-hostserver001-lv7v3k7d",
+"year": "2024",
+"skill": "Greatest and least distance from a point to a circle"
+},
+"Q098": {
+"id": "jee-hostserver001-lv9s1zqi",
+"year": "2024",
+"skill": "Common chord and radical axis"
+},
+"Q099": {
+"id": "jee-hostserver001-lv9s1zub",
+"year": "2024",
+"skill": "Circles touching the axes or lying in a quadrant"
+},
+"Q100": {
+"id": "jee-hostserver001-lvb294qv",
+"year": "2024",
+"skill": "Circle with triangles and squares: incircle, circumcircle, inscribed figures"
+},
+"Q101": {
+"id": "jee-hostserver001-lvc57bdz",
+"year": "2024",
+"skill": "Circle with triangles and squares: incircle, circumcircle, inscribed figures"
+},
+"Q102": {
+"id": "pyq-jm-2024-02-01-s2-q16",
+"year": "2024",
+"skill": "Locus of the midpoints of chords"
+},
+"Q103": {
+"id": "pyq-jm-2024-04-09-s1-mat-14",
+"year": "2024",
+"skill": "Equation of a circle from centre, radius or diameter data"
+},
+"Q104": {
+"id": "jee-hostserver001-m6qhovza",
+"year": "2025",
+"skill": "Circle through given points: circumcircle and centre on a line"
+},
+"Q105": {
+"id": "jee-hostserver001-m6srn69c",
+"year": "2025",
+"skill": "Length of the chord cut off by a line"
+},
+"Q106": {
+"id": "jee-hostserver001-m6ulvp8z",
+"year": "2025",
+"skill": "Mirror image of a circle or point in a line"
+},
+"Q107": {
+"id": "jee-hostserver001-m9e5j5yz",
+"year": "2025",
+"skill": "Circles touching a given circle"
+},
+"Q108": {
+"id": "jee-hostserver001-m9ghxm2m",
+"year": "2025",
+"skill": "Position of a line with respect to a circle"
+},
+"Q109": {
+"id": "jee-hostserver001-m9gxgb8u",
+"year": "2025",
+"skill": "Circle through given points: circumcircle and centre on a line"
+},
+"Q110": {
+"id": "jee2025-jee_main_2025_02apr_s1_q25",
+"year": "2025",
+"skill": "Circles touching the axes or lying in a quadrant"
+},
+"Q111": {
+"id": "jee2025-jee_main_2025_2201_s1_q15",
+"year": "2025",
+"skill": "Circle through given points: circumcircle and centre on a line"
+},
+"Q112": {
+"id": "jee2025-jee_main_2025_2201_s1_q16",
+"year": "2025",
+"skill": "Relative position of two circles and number of common tangents"
+},
+"Q113": {
+"id": "jee2025-jee_main_2025_2301_s1_q21",
+"year": "2025",
+"skill": "Length of the chord cut off by a line"
+},
+"Q114": {
+"id": "jee2025-jee_main_2025_2301_s2_q23",
+"year": "2025",
+"skill": "Equation of a circle from centre, radius or diameter data"
+},
+"Q115": {
+"id": "jee2025-jee_main_2025_2401_s1_q14",
+"year": "2025",
+"skill": "Mirror image of a circle or point in a line"
+},
+"Q116": {
+"id": "jee2025-jee_main_2025_2801_s1_q02",
+"year": "2025",
+"skill": "Intercepts cut by a circle on the coordinate axes"
+},
+"Q117": {
+"id": "jee2025-jee_main_2025_2901_s1_q20",
+"year": "2025",
+"skill": "Length of the chord cut off by a line"
+},
+"Q118": {
+"id": "pyq-jm-2026-01-21-s1-q10",
+"year": "2026",
+"skill": "Pair of tangents from an external point"
+},
+"Q119": {
+"id": "pyq-jm-2026-01-21-s1-q19",
+"year": "2026",
+"skill": "Centre and radius from the general equation of a circle"
+},
+"Q120": {
+"id": "pyq-jm-2026-01-22-s1-q10",
+"year": "2026",
+"skill": "Relative position of two circles and number of common tangents"
+},
+"Q121": {
+"id": "pyq-jm-2026-01-23-s2-q10",
+"year": "2026",
+"skill": "Family of circles through intersections: S + \u03bbS' = 0 and S + \u03bbL = 0"
+},
+"Q122": {
+"id": "pyq-jm-2026-01-24-s1-q17",
+"year": "2026",
+"skill": "Locus problems that lead to a circle"
+},
+"Q123": {
+"id": "pyq-jm-2026-01-28-s1-q02",
+"year": "2026",
+"skill": "Chord with a given midpoint: equation T = S\u2081"
+},
+"Q124": {
+"id": "pyq-jm-2026-04-02-s1-q24",
+"year": "2026",
+"skill": "Intercepts cut by a circle on the coordinate axes"
+},
+"Q125": {
+"id": "pyq-jm-2026-04-02-s2-q10",
+"year": "2026",
+"skill": "Length of the chord cut off by a line"
+},
+"Q126": {
+"id": "pyq-jm-2026-04-04-s1-q13",
+"year": "2026",
+"skill": "Chord with a given midpoint: equation T = S\u2081"
+},
+"Q127": {
+"id": "pyq-jm-2026-04-04-s2-q06",
+"year": "2026",
+"skill": "Intercepts cut by a circle on the coordinate axes"
+},
+"Q128": {
+"id": "pyq-jm-2026-04-05-s2-q11",
+"year": "2026",
+"skill": "Length of tangent and power of a point"
+},
+"Q129": {
+"id": "pyq-jm-2026-04-06-s1-q22",
+"year": "2026",
+"skill": "Length of the chord cut off by a line"
+}
+}

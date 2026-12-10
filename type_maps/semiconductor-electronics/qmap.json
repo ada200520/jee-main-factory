@@ -1,0 +1,727 @@
+{
+"Q001": {
+"id": "jee-hostserver001-2Ll365INyRjoiOpD",
+"year": "2002",
+"skill": "Classifying metals, semiconductors and insulators by band gap"
+},
+"Q002": {
+"id": "jee-hostserver001-CwzupXnlzhxjZIQe",
+"year": "2002",
+"skill": "Effect of temperature on resistance and conductivity of metals and semiconductors"
+},
+"Q003": {
+"id": "jee-hostserver001-mujjQqukBDM6jkKE",
+"year": "2002",
+"skill": "Classifying metals, semiconductors and insulators by band gap"
+},
+"Q004": {
+"id": "jee-hostserver001-gL9KCiEII2AT3bmM",
+"year": "2003",
+"skill": "Effect of temperature on resistance and conductivity of metals and semiconductors"
+},
+"Q005": {
+"id": "jee-hostserver001-OE5KoPFX8MX81RjU",
+"year": "2004",
+"skill": "Effect of temperature on resistance and conductivity of metals and semiconductors"
+},
+"Q006": {
+"id": "jee-hostserver001-U6tsWDrJ7NVU2Xkl",
+"year": "2004",
+"skill": "Energy bands in solids: valence band, conduction band and forbidden gap"
+},
+"Q007": {
+"id": "jee-hostserver001-faDTBUTygXo4dUD2",
+"year": "2004",
+"skill": "Forward and reverse bias of a p-n junction"
+},
+"Q008": {
+"id": "jee-hostserver001-C3FYWZMsAxsD6Oos",
+"year": "2005",
+"skill": "Full-wave and bridge rectifiers: conduction path and output"
+},
+"Q009": {
+"id": "jee-hostserver001-9PHB1DWhe3WP0H5p",
+"year": "2006",
+"skill": "Current and drift in a semiconductor crystal: I = n e A v_d and conductivity"
+},
+"Q010": {
+"id": "jee-hostserver001-Uyg4SJDH1WaEMxG9",
+"year": "2006",
+"skill": "Classifying metals, semiconductors and insulators by band gap"
+},
+"Q011": {
+"id": "jee-hostserver001-7ZH7XpyPcDiA0CDv",
+"year": "2007",
+"skill": "Classifying metals, semiconductors and insulators by band gap"
+},
+"Q012": {
+"id": "jee-hostserver001-skiXcQVLCCxbWjaN",
+"year": "2010",
+"skill": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit"
+},
+"Q013": {
+"id": "jee-hostserver001-BLQak8nJn2ejQEGlyaQXO",
+"year": "2017",
+"skill": "Current and drift in a semiconductor crystal: I = n e A v_d and conductivity"
+},
+"Q014": {
+"id": "jee-hostserver001-1KiRxab1D9QG0ICg",
+"year": "2018",
+"skill": "Circuits with a real diode having a forward voltage drop"
+},
+"Q015": {
+"id": "jee-hostserver001-3FCFNUd2nnRYlSLD9uXAl",
+"year": "2019",
+"skill": "Ideal diode in a circuit: deciding whether it conducts and finding the current"
+},
+"Q016": {
+"id": "jee-hostserver001-3JJSmIMeakj9PeaAVogH8",
+"year": "2019",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q017": {
+"id": "jee-hostserver001-91pexCA4JxwJr49DQKftG",
+"year": "2019",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q018": {
+"id": "jee-hostserver001-HvowV4O87x8yHivlUq3rsa0w2w9jwzgxe4x",
+"year": "2019",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q019": {
+"id": "jee-hostserver001-K4ghSQUMkqxYrQQIz7Xso",
+"year": "2019",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q020": {
+"id": "jee-hostserver001-fPj9XXyRDkFr8wbs4hNd6",
+"year": "2019",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q021": {
+"id": "jee-hostserver001-kIaHPpe7UD2cHGNnkgfiE",
+"year": "2019",
+"skill": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit"
+},
+"Q022": {
+"id": "jee-hostserver001-slYhwAHR6GTNecnIcrAMQ",
+"year": "2019",
+"skill": "Current and drift in a semiconductor crystal: I = n e A v_d and conductivity"
+},
+"Q023": {
+"id": "pyq-jm-2019-01-09-s2-phy-18",
+"year": "2019",
+"skill": "Circuits with a real diode having a forward voltage drop"
+},
+"Q024": {
+"id": "pyq-jm-2019-01-10-s2-phy-24",
+"year": "2019",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q025": {
+"id": "pyq-jm-2019-01-12-s2-phy-11",
+"year": "2019",
+"skill": "Regions of operation: cut-off, active and saturation"
+},
+"Q026": {
+"id": "jee-hostserver001-HydtyOe5zKb5oswrCajgy2xukfaw9mzj",
+"year": "2020",
+"skill": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit"
+},
+"Q027": {
+"id": "jee-hostserver001-ICqUWbAOPejxd9Jby2jgy2xukff4sbr7",
+"year": "2020",
+"skill": "Photodiode: reverse bias operation and light detection"
+},
+"Q028": {
+"id": "jee-hostserver001-LnRZ1avI0pLVSq6I8Njgy2xukf3r7m2l",
+"year": "2020",
+"skill": "Photodiode: reverse bias operation and light detection"
+},
+"Q029": {
+"id": "jee-hostserver001-MYfBE4uQklII9RvoaWjgy2xukexy21vc",
+"year": "2020",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q030": {
+"id": "jee-hostserver001-NkMK9F3ClpsfmbrBzz7k9k2k5f5gum2",
+"year": "2020",
+"skill": "Ideal diode in a circuit: deciding whether it conducts and finding the current"
+},
+"Q031": {
+"id": "jee-hostserver001-PMQIGV1VZ0s4XAiblrjgy2xukf22zwt6",
+"year": "2020",
+"skill": "Circuits with a real diode having a forward voltage drop"
+},
+"Q032": {
+"id": "jee-hostserver001-YUA7ZKVooE2ORZaY9A7k9k2k5hhynu8",
+"year": "2020",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q033": {
+"id": "jee-hostserver001-l5xdYu2f8RSot64rM47k9k2k5l1xcks",
+"year": "2020",
+"skill": "Ideal diode in a circuit: deciding whether it conducts and finding the current"
+},
+"Q034": {
+"id": "pyq-jm-2020-09-04-s1-q19",
+"year": "2020",
+"skill": "Zener diode: reverse breakdown and I-V characteristic"
+},
+"Q035": {
+"id": "jee-hostserver001-1krswlx8f",
+"year": "2021",
+"skill": "Photodiode: reverse bias operation and light detection"
+},
+"Q036": {
+"id": "jee-hostserver001-1krue19mo",
+"year": "2021",
+"skill": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit"
+},
+"Q037": {
+"id": "jee-hostserver001-1krwcvx69",
+"year": "2021",
+"skill": "Carrier concentrations in doped semiconductors: n_e n_h = n_i^2"
+},
+"Q038": {
+"id": "jee-hostserver001-1ktabxh9e",
+"year": "2021",
+"skill": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit"
+},
+"Q039": {
+"id": "jee-hostserver001-1ktafk570",
+"year": "2021",
+"skill": "Doping: n-type and p-type semiconductors, donors and acceptors"
+},
+"Q040": {
+"id": "jee-hostserver001-1kth0v03a",
+"year": "2021",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q041": {
+"id": "jee-hostserver001-1ktjo1m3f",
+"year": "2021",
+"skill": "Gate action of switch, diode and LED circuits"
+},
+"Q042": {
+"id": "jee-hostserver001-4VFas0wAjDFpbGMt8l1kmiolrnz",
+"year": "2021",
+"skill": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit"
+},
+"Q043": {
+"id": "jee-hostserver001-POLbelq3lA3PN4CQZN1kmj3sbm7",
+"year": "2021",
+"skill": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit"
+},
+"Q044": {
+"id": "jee-hostserver001-UiU9YbKf6soIzmQNQv1klt37dvv",
+"year": "2021",
+"skill": "Doping: n-type and p-type semiconductors, donors and acceptors"
+},
+"Q045": {
+"id": "jee-hostserver001-gto7vHKQZCIJZj9IbI1krplf2eu",
+"year": "2021",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q046": {
+"id": "jee-hostserver001-jIw1z4N6LLwQg21tFN1klryd8n4",
+"year": "2021",
+"skill": "Circuits with a real diode having a forward voltage drop"
+},
+"Q047": {
+"id": "jee-hostserver001-jdWes30fJbnpbXzk2z1kmk7von0",
+"year": "2021",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q048": {
+"id": "jee-hostserver001-u8ujECKdBMbuaHpCXw1klthilgm",
+"year": "2021",
+"skill": "LED: working, forward bias and colour from the band gap"
+},
+"Q049": {
+"id": "pyq-jm-2021-02-24-s1-q16",
+"year": "2021",
+"skill": "Current gains alpha and beta: beta = alpha/(1 - alpha)"
+},
+"Q050": {
+"id": "pyq-jm-2021-02-24-s1-q28",
+"year": "2021",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q051": {
+"id": "pyq-jm-2021-02-24-s2-q18",
+"year": "2021",
+"skill": "Zener diode: reverse breakdown and I-V characteristic"
+},
+"Q052": {
+"id": "pyq-jm-2021-02-24-s2-q19",
+"year": "2021",
+"skill": "Transistor structure: n-p-n and p-n-p, emitter, base and collector"
+},
+"Q053": {
+"id": "pyq-jm-2021-02-24-s2-q20",
+"year": "2021",
+"skill": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit"
+},
+"Q054": {
+"id": "pyq-jm-2021-02-25-s2-q20",
+"year": "2021",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q055": {
+"id": "pyq-jm-2021-02-26-s1-phy-03",
+"year": "2021",
+"skill": "Ideal diode in a circuit: deciding whether it conducts and finding the current"
+},
+"Q056": {
+"id": "pyq-jm-2021-02-26-s2-phy-06",
+"year": "2021",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q057": {
+"id": "pyq-jm-2021-02-26-s2-phy-A09",
+"year": "2021",
+"skill": "Output waveform of a gate for given input pulses"
+},
+"Q058": {
+"id": "pyq-jm-2021-03-16-s1-q24",
+"year": "2021",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q059": {
+"id": "pyq-jm-2021-03-16-s1-q27",
+"year": "2021",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q060": {
+"id": "pyq-jm-2021-03-18-s2-q15",
+"year": "2021",
+"skill": "Current gains alpha and beta: beta = alpha/(1 - alpha)"
+},
+"Q061": {
+"id": "pyq-jm-2021-03-18-s2-q25",
+"year": "2021",
+"skill": "Common-emitter characteristics: input and output resistance, ac gain"
+},
+"Q062": {
+"id": "pyq-jm-2021-07-27-s1-phy-03",
+"year": "2021",
+"skill": "Current gains alpha and beta: beta = alpha/(1 - alpha)"
+},
+"Q063": {
+"id": "pyq-jm-2021-07-27-s2-phy-A09",
+"year": "2021",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q064": {
+"id": "pyq-jm-2021-08-26-s2-q04",
+"year": "2021",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q065": {
+"id": "pyq-jm-2021-08-26-s2-q22",
+"year": "2021",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q066": {
+"id": "pyq-jm-2021-08-27-s1-q20",
+"year": "2021",
+"skill": "Regions of operation: cut-off, active and saturation"
+},
+"Q067": {
+"id": "pyq-jm-2021-08-27-s1-q21",
+"year": "2021",
+"skill": "Ideal diode in a circuit: deciding whether it conducts and finding the current"
+},
+"Q068": {
+"id": "pyq-jm-2021-08-27-s2-q17",
+"year": "2021",
+"skill": "Current gains alpha and beta: beta = alpha/(1 - alpha)"
+},
+"Q069": {
+"id": "pyq-jm-2021-08-27-s2-q30",
+"year": "2021",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q070": {
+"id": "pyq-jm-2021-08-31-s2-q18",
+"year": "2021",
+"skill": "Full-wave and bridge rectifiers: conduction path and output"
+},
+"Q071": {
+"id": "pyq-jm-2021-09-01-s2-q03",
+"year": "2021",
+"skill": "Ideal diode in a circuit: deciding whether it conducts and finding the current"
+},
+"Q072": {
+"id": "jee-hostserver001-1l54vrih4",
+"year": "2022",
+"skill": "Electric field and barrier potential across the depletion layer"
+},
+"Q073": {
+"id": "jee-hostserver001-1l569qy6b",
+"year": "2022",
+"skill": "Forward and reverse bias of a p-n junction"
+},
+"Q074": {
+"id": "jee-hostserver001-1l5al0nmq",
+"year": "2022",
+"skill": "Photodiode: reverse bias operation and light detection"
+},
+"Q075": {
+"id": "jee-hostserver001-1l6e0cyeq",
+"year": "2022",
+"skill": "LED: working, forward bias and colour from the band gap"
+},
+"Q076": {
+"id": "jee-hostserver001-1l6p6iamg",
+"year": "2022",
+"skill": "Electric field and barrier potential across the depletion layer"
+},
+"Q077": {
+"id": "pyq-jm-2022-06-24-s1-phy-23",
+"year": "2022",
+"skill": "Common-emitter amplifier: voltage gain, power gain and phase"
+},
+"Q078": {
+"id": "pyq-jm-2022-06-24-s2-phy-25",
+"year": "2022",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q079": {
+"id": "pyq-jm-2022-06-25-s2-phy-18",
+"year": "2022",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q080": {
+"id": "pyq-jm-2022-06-25-s2-phy-30",
+"year": "2022",
+"skill": "Common-emitter amplifier: voltage gain, power gain and phase"
+},
+"Q081": {
+"id": "pyq-jm-2022-06-26-s1-phy-19",
+"year": "2022",
+"skill": "I-V characteristic of a diode: knee voltage and dynamic resistance"
+},
+"Q082": {
+"id": "pyq-jm-2022-06-26-s1-phy-28",
+"year": "2022",
+"skill": "Ideal diode in a circuit: deciding whether it conducts and finding the current"
+},
+"Q083": {
+"id": "pyq-jm-2022-06-26-s2-phy-19",
+"year": "2022",
+"skill": "Common-emitter amplifier: voltage gain, power gain and phase"
+},
+"Q084": {
+"id": "pyq-jm-2022-06-27-s1-phy-19",
+"year": "2022",
+"skill": "Output waveform of a gate for given input pulses"
+},
+"Q085": {
+"id": "pyq-jm-2022-06-27-s2-phy-19",
+"year": "2022",
+"skill": "Transistor as a switch: Vin versus Vout and ON-OFF condition"
+},
+"Q086": {
+"id": "pyq-jm-2022-06-27-s2-phy-30",
+"year": "2022",
+"skill": "Circuits with a real diode having a forward voltage drop"
+},
+"Q087": {
+"id": "pyq-jm-2022-06-28-s2-phy-19",
+"year": "2022",
+"skill": "Circuits with a real diode having a forward voltage drop"
+},
+"Q088": {
+"id": "pyq-jm-2022-06-28-s2-phy-22",
+"year": "2022",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q089": {
+"id": "pyq-jm-2022-06-29-s1-phy-28",
+"year": "2022",
+"skill": "Common-emitter amplifier: voltage gain, power gain and phase"
+},
+"Q090": {
+"id": "pyq-jm-2022-07-25-s1-phy-20",
+"year": "2022",
+"skill": "Gate action of switch, diode and LED circuits"
+},
+"Q091": {
+"id": "pyq-jm-2022-07-25-s2-phy-26",
+"year": "2022",
+"skill": "Ideal diode in a circuit: deciding whether it conducts and finding the current"
+},
+"Q092": {
+"id": "pyq-jm-2022-07-27-s2-phy-19",
+"year": "2022",
+"skill": "Common-emitter characteristics: input and output resistance, ac gain"
+},
+"Q093": {
+"id": "pyq-jm-2022-07-28-s1-phy-19",
+"year": "2022",
+"skill": "Solar cell: photovoltaic action and its I-V characteristic"
+},
+"Q094": {
+"id": "jee-hostserver001-1ldnwyq76",
+"year": "2023",
+"skill": "Zener diode: reverse breakdown and I-V characteristic"
+},
+"Q095": {
+"id": "jee-hostserver001-1ldof5th4",
+"year": "2023",
+"skill": "Doping: n-type and p-type semiconductors, donors and acceptors"
+},
+"Q096": {
+"id": "jee-hostserver001-1ldpjvejn",
+"year": "2023",
+"skill": "Effect of temperature on resistance and conductivity of metals and semiconductors"
+},
+"Q097": {
+"id": "jee-hostserver001-1ldspis14",
+"year": "2023",
+"skill": "LED: working, forward bias and colour from the band gap"
+},
+"Q098": {
+"id": "jee-hostserver001-1ldtz0elt",
+"year": "2023",
+"skill": "Formation of a p-n junction: diffusion, drift and depletion layer"
+},
+"Q099": {
+"id": "jee-hostserver001-1ldycd6au",
+"year": "2023",
+"skill": "Photodiode: reverse bias operation and light detection"
+},
+"Q100": {
+"id": "jee-hostserver001-1lh2zx3wy",
+"year": "2023",
+"skill": "Forward and reverse bias of a p-n junction"
+},
+"Q101": {
+"id": "jee-hostserver001-luy9cm5p",
+"year": "2024",
+"skill": "LED: working, forward bias and colour from the band gap"
+},
+"Q102": {
+"id": "jee-hostserver001-lvb295bj",
+"year": "2024",
+"skill": "Doping: n-type and p-type semiconductors, donors and acceptors"
+},
+"Q103": {
+"id": "pyq-jm-2024-01-27-s2-phy-35",
+"year": "2024",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q104": {
+"id": "pyq-jm-2024-01-29-s2-q47",
+"year": "2024",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q105": {
+"id": "pyq-jm-2024-01-30-s1-phy-14",
+"year": "2024",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q106": {
+"id": "pyq-jm-2024-01-30-s2-phy-15",
+"year": "2024",
+"skill": "Circuits with a real diode having a forward voltage drop"
+},
+"Q107": {
+"id": "pyq-jm-2024-01-31-s1-phy-02",
+"year": "2024",
+"skill": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit"
+},
+"Q108": {
+"id": "pyq-jm-2024-01-31-s2-phy-19",
+"year": "2024",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q109": {
+"id": "pyq-jm-2024-04-04-s1-phy-17",
+"year": "2024",
+"skill": "Ideal diode in a circuit: deciding whether it conducts and finding the current"
+},
+"Q110": {
+"id": "pyq-jm-2024-04-04-s2-phy-04",
+"year": "2024",
+"skill": "Forward and reverse bias of a p-n junction"
+},
+"Q111": {
+"id": "pyq-jm-2024-04-04-s2-phy-06",
+"year": "2024",
+"skill": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit"
+},
+"Q112": {
+"id": "pyq-jm-2024-04-05-s1-phy-02",
+"year": "2024",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q113": {
+"id": "pyq-jm-2024-04-05-s2-phy-12",
+"year": "2024",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q114": {
+"id": "pyq-jm-2024-04-08-s1-phy-14",
+"year": "2024",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q115": {
+"id": "pyq-jm-2024-04-08-s2-phy-28",
+"year": "2024",
+"skill": "Zener diode: reverse breakdown and I-V characteristic"
+},
+"Q116": {
+"id": "pyq-jm-2024-04-09-s2-phy-08",
+"year": "2024",
+"skill": "Zener diode: reverse breakdown and I-V characteristic"
+},
+"Q117": {
+"id": "pyq-jm-2024-04-09-s2-phy-20",
+"year": "2024",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q118": {
+"id": "jee-hostserver001-m6ulvizl",
+"year": "2025",
+"skill": "Solar cell: photovoltaic action and its I-V characteristic"
+},
+"Q119": {
+"id": "jee-hostserver001-m9dunqgb",
+"year": "2025",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q120": {
+"id": "jee-hostserver001-m9ghxmry",
+"year": "2025",
+"skill": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit"
+},
+"Q121": {
+"id": "jee2025-jee_main_2025_02apr_s1_q42",
+"year": "2025",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q122": {
+"id": "pyq-jm-2025-01-22-s1-phy-06",
+"year": "2025",
+"skill": "Forward and reverse bias of a p-n junction"
+},
+"Q123": {
+"id": "pyq-jm-2025-01-28-s1-phy-12",
+"year": "2025",
+"skill": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit"
+},
+"Q124": {
+"id": "pyq-jm-2025-01-29-s2-phy-18",
+"year": "2025",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q125": {
+"id": "pyq-jm-2025-04-03-s1-phy-03",
+"year": "2025",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q126": {
+"id": "pyq-jm-2025-04-03-s2-phy-18",
+"year": "2025",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q127": {
+"id": "pyq-jm-2025-04-07-s1-phy-10",
+"year": "2025",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q128": {
+"id": "pyq-jm-2025-04-08-s2-phy-07",
+"year": "2025",
+"skill": "Ideal diode in a circuit: deciding whether it conducts and finding the current"
+},
+"Q129": {
+"id": "pyq-jm-2026-01-21-s1-q43",
+"year": "2026",
+"skill": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit"
+},
+"Q130": {
+"id": "pyq-jm-2026-01-22-s1-q39",
+"year": "2026",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q131": {
+"id": "pyq-jm-2026-01-22-s2-q28",
+"year": "2026",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q132": {
+"id": "pyq-jm-2026-01-23-s2-q27",
+"year": "2026",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q133": {
+"id": "pyq-jm-2026-01-24-s1-q47",
+"year": "2026",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q134": {
+"id": "pyq-jm-2026-01-24-s2-q37",
+"year": "2026",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q135": {
+"id": "pyq-jm-2026-01-28-s1-q39",
+"year": "2026",
+"skill": "Circuits with a real diode having a forward voltage drop"
+},
+"Q136": {
+"id": "pyq-jm-2026-01-28-s2-q32",
+"year": "2026",
+"skill": "Gate action of switch, diode and LED circuits"
+},
+"Q137": {
+"id": "pyq-jm-2026-04-02-s2-q30",
+"year": "2026",
+"skill": "Boolean algebra: De Morgan laws and the single gate equivalent to a circuit"
+},
+"Q138": {
+"id": "pyq-jm-2026-04-04-s1-q38",
+"year": "2026",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q139": {
+"id": "pyq-jm-2026-04-04-s1-q42",
+"year": "2026",
+"skill": "Forward and reverse bias of a p-n junction"
+},
+"Q140": {
+"id": "pyq-jm-2026-04-04-s2-q45",
+"year": "2026",
+"skill": "Forward and reverse bias of a p-n junction"
+},
+"Q141": {
+"id": "pyq-jm-2026-04-04-s2-q46",
+"year": "2026",
+"skill": "Zener voltage regulator: currents through series resistor, Zener and load"
+},
+"Q142": {
+"id": "pyq-jm-2026-04-05-s1-q45",
+"year": "2026",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q143": {
+"id": "pyq-jm-2026-04-05-s2-q45",
+"year": "2026",
+"skill": "Formation of a p-n junction: diffusion, drift and depletion layer"
+},
+"Q144": {
+"id": "pyq-jm-2026-04-06-s2-phy-43",
+"year": "2026",
+"skill": "Output of a combination of gates for given inputs"
+},
+"Q145": {
+"id": "pyq-jm-2026-04-08-s2-phy-45",
+"year": "2026",
+"skill": "Output waveform of a gate for given input pulses"
+}
+}

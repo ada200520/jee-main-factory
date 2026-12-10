@@ -1,0 +1,2653 @@
+{
+ "chapter": "Application of Derivatives",
+ "subject": "Mathematics",
+ "slug": "application-of-derivatives",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "37 -> 44 types (39 in syllabus). AD15 merged into AD11 (same classify-the-stationary-point idea). Splits: AD08, AD19 (limit condition), AD24, AD26. Added AD38 max slope (Q076), AD39 cusp/no-sign-change exceptions (Q115, Q135), AD40 monotonic-helper inequalities and AD41 applied cost/time (no Bhokal question). Moves: Q101 to AD32, Q070/Q093 (Rolle) to AD33, Q059 to AD18, Q143 to AD11, Q010 to AD28, Q106 to AD03 (rest of it is parabola tangents, a Bhokal mis-tag), 2026 Q165/Q166 to AD04. Rolle, LMVT and tangent/normal types out of syllabus (2024 list; matches the continuity map). Unsure: AD25 uses ellipse tangents from conics (kept); approximations not in JEE syllabus, not added. Teacher: check AD40/AD41 are worth a test slot.",
+ "held_out_fit": "4/4 = 100%",
+ "n_types": 44,
+ "n_questions_placed": 167,
+ "warnings": [],
+ "types": [
+  {
+   "id": "AD01",
+   "name": "Related rates of solids (sphere, cone, melting, filling)",
+   "deciding_idea": "Write V or S in one variable using the given shape ratio, differentiate w.r.t. t, plug the instant values.",
+   "trap": "Using the original radius instead of the changing one; forgetting the ice layer is outer radius minus 10; keeping both r and h in a cone instead of eliminating one.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Rate of change and approximations",
+   "subtopic": "Related rates for growing, shrinking and melting solids",
+   "variants": [
+    "sphere or balloon: volume or surface-area rate gives dr/dt or r at a later time (level 2)",
+    "ice or ice-cream layer of uniform thickness on a ball melting at a given rate: thickness rate from the outer radius (level 3)",
+    "inverted cone filled at a constant rate: level rise, r eliminated with the semi-vertical angle (level 3)",
+    "cone: rate of the wet curved surface area, needs slant height and h as a function of time (level 4)",
+    "rate of one quantity with respect to another, e.g. dV/dS through r (level 2)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 7,
+   "years": {
+    "2005": 1,
+    "2012": 1,
+    "2019": 2,
+    "2022": 3,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.701,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-eSua2dp9jsk4cv3A",
+    "jee-hostserver001-ZlHAOfk1vBZtgBRm",
+    "jee-hostserver001-j6dKprjfuC9iNtm3Qv18hoxe66ijvwuw2ce",
+    "jee-hostserver001-kaw0SkAcvfOydLXkka3rsa0w2w9jx1zj510",
+    "jee-hostserver001-1l5c0t4qw",
+    "jee-hostserver001-m6t9xsvp",
+    "jee2025-jee_main_2025_2301_s2_q09",
+    "jee-hostserver001-1l6kljqrp",
+    "pyq-jm-2022-06-25-s2-mat-11"
+   ],
+   "bhokal_topic": "Rate of change and approximations",
+   "bhokal_subtopic": "Related rates for growing, shrinking and melting solids",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1l5c0t4qw",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l5c0t4qw",
+    "hard": "jee-hostserver001-m6t9xsvp"
+   }
+  },
+  {
+   "id": "AD02",
+   "name": "Related rates in plane geometry: points on curves, ladders, shadows, pursuit",
+   "deciding_idea": "Write the fixed relation between the two moving quantities (curve equation, Pythagoras for a ladder, similar triangles for a shadow, gap as a function of t), differentiate it with respect to t and put in the given rate.",
+   "trap": "Equating coordinates to rates on a curve; for a shadow using the man's distance instead of the shadow tip; differentiating before the relation is fixed.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Rate of change and approximations",
+   "subtopic": "Related rates for moving points, ladders, shadows and particles on curves",
+   "variants": [
+    "point on a parabola whose ordinate grows twice as fast as the abscissa (level 2)",
+    "ladder sliding down a wall: rate of the top from the rate of the foot (level 2)",
+    "man walking away from a lamp post: rate of the shadow length or tip (level 3)",
+    "pursuit with acceleration: gap quadratic in t, meeting time (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 0,
+   "years": {
+    "2004": 1,
+    "2005": 1
+   },
+   "last": 2005,
+   "importance": 0.017,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-5hg8moK4Iyz89JC7",
+    "jee-hostserver001-ljle24hk"
+   ],
+   "bhokal_topic": "Rate of change and approximations",
+   "bhokal_subtopic": "Related rates for moving points, ladders, shadows and particles on curves",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ljle24hk",
+   "anchor_level": "medium",
+   "anchor_year": "2005",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-ljle24hk"
+   }
+  },
+  {
+   "id": "AD03",
+   "name": "Monotonic intervals from the sign of f'",
+   "deciding_idea": "Find f', factor it, make a sign chart and read the interval where f' is >=0 or <=0 (domain excluded points).",
+   "trap": "Missing points where f' is undefined (x^(2/3)) or the domain breaks of rational and log functions; reading an interval across a pole as one interval; treating a zero of f' without sign change as a turn.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Increasing and decreasing functions",
+   "subtopic": "Intervals where a function increases or decreases",
+   "variants": [
+    "polynomial or rational f: plain sign chart (level 1)",
+    "trig composite (sin^4 x + cos^4 x, tan^-1(sin x + cos x)) on a given interval (level 2)",
+    "x^x or x e^(x(1-x)): log or exponential factor (level 2)",
+    "turning point read from given increasing/decreasing intervals, then used elsewhere (level 3)",
+    "f first found from a functional equation such as 5f(x)+4f(1/x) = x^2 - 2 (level 3)",
+    "log of a modulus with a pole, or a cusp x^(2/3) inside the interval (level 3-4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 15,
+   "n_2019_26": 11,
+   "years": {
+    "2005": 1,
+    "2007": 1,
+    "2016": 1,
+    "2017": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 2,
+    "2022": 3,
+    "2024": 3,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 5.541,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ty77dtcxjHwzLQg",
+    "jee-hostserver001-jaXMH0IezPGTzEA1",
+    "jee-hostserver001-1hCumHByo0ZaOkXiKDLcf",
+    "jee-hostserver001-QxDDYKNpsGnt8PZt0K0rq",
+    "jee-hostserver001-XB56wgM0Ps8wqSh3VSc4L",
+    "jee-hostserver001-5qPzYxvBb1sYWL6hEVjgy2xukf0vzp5w",
+    "jee-hostserver001-1krvrw9s4",
+    "jee-hostserver001-mQLintGwdQfFf2qnw61kmiw0lr1",
+    "jee-hostserver001-1l5vzpx90",
+    "jee-hostserver001-1l6nm1791",
+    "jee-hostserver001-jaoe38c1lsfkgqg0",
+    "jee-hostserver001-lsaps6wb",
+    "jee-hostserver001-lvc57uea",
+    "jee-hostserver001-m9dmr7qo",
+    "jee-hostserver001-1l6gjnyuy"
+   ],
+   "bhokal_topic": "Increasing and decreasing functions",
+   "bhokal_subtopic": "Intervals where a function increases or decreases",
+   "topic_source": "model",
+   "n_real_19_26": 11,
+   "real_levels": {
+    "easy": 3,
+    "medium": 6,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 11 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-m9dmr7qo",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9dmr7qo",
+    "medium": "jee-hostserver001-1l5vzpx90",
+    "hard": "jee-hostserver001-lsaps6wb"
+   }
+  },
+  {
+   "id": "AD04",
+   "name": "Monotonicity of piecewise and modulus functions: each piece, then the joint",
+   "deciding_idea": "Remove the modulus or split the cases, get the sign of f' on each piece, and test the joining point separately (continuity and one-sided derivatives) before joining intervals.",
+   "trap": "Uniting intervals across a break without checking the joint; differentiating |.| as if smooth; an oscillating sin(1/x) piece that still keeps one sign of f' on each side.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Increasing and decreasing functions",
+   "subtopic": "Intervals where a function increases or decreases",
+   "variants": [
+    "two- or three-piece polynomial/exponential function: increasing interval across x = 0 (level 2)",
+    "|log x| - |x - 1|: differentiable at the joint plus increasing/decreasing statements (level 3)",
+    "|t + 1|/t^2 for t < 0: largest decreasing interval, then used in a second function (level 4)",
+    "|x|(2 - sin(1/x)): monotonic on each side despite the oscillation (level 4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 3,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.483,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krtbxxgh",
+    "jee-hostserver001-4M0JODSlLdB22Grotz1kmkn7lpe",
+    "jee-hostserver001-blzO06JKs65FBoRsOx1klrlnsa6",
+    "pyq-jm-2026-01-24-s1-q23",
+    "pyq-jm-2026-01-24-s2-q02"
+   ],
+   "bhokal_topic": "Increasing and decreasing functions",
+   "bhokal_subtopic": "Intervals where a function increases or decreases",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: two- or three-piece polynomial/exponential function: increasing interval across x = 0 (level 2); |log x| - |x - 1|: differentiable at the joint plus increasing/decreasing statements (level 3); |t + 1|/t^2 for t < 0: largest decreasing interval, then used in a second function (level 4); |x|(2 - sin(1/x)): monotonic on each side despite the oscillation (level 4)",
+   "anchor": "pyq-jm-2026-01-24-s1-q23",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-derivatives/anchor_imgs/pyq-jm-2026-01-24-s1-q23.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s2-q02",
+    "hard": "pyq-jm-2026-01-24-s1-q23"
+   }
+  },
+  {
+   "id": "AD05",
+   "name": "Sign of an unfactorable f': settle it with f'' or a standard inequality",
+   "deciding_idea": "When f' mixes trig or log with polynomials, show its sign by differentiating again (f' is monotone, so its end value decides) or by a known inequality such as sin x < x or ln(1+x) < x.",
+   "trap": "Plugging a few values instead of proving the sign; forgetting the end value f'(0) that the f'' argument needs; mixing up 'f is increasing' with 'f' is increasing' in two-statement questions.",
+   "level": "3-4",
+   "shape": "statements",
+   "topic": "Increasing and decreasing functions",
+   "subtopic": "Intervals where a function increases or decreases",
+   "variants": [
+    "ln(1+x)/x is decreasing: helper numerator x/(1+x) - ln(1+x) (level 3)",
+    "f' factorises as (2x - 1)(x - sin x), sign of x - sin x known (level 3)",
+    "two statements: f increasing and f' decreasing for sin x + 3x - (2/pi)(x^2 + x) on [0, pi/2] (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.23,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-R9J8afK3LpQfSZFxYhjgy2xukez6upin",
+    "jee-hostserver001-iyKGHbJgw1CgsdT1FY1klrf64yg",
+    "pyq-jm-2024-04-05-s1-mat-05"
+   ],
+   "bhokal_topic": "Increasing and decreasing functions",
+   "bhokal_subtopic": "Intervals where a function increases or decreases",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-05-s1-mat-05",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-derivatives/anchor_imgs/pyq-jm-2024-04-05-s1-mat-05.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2024-04-05-s1-mat-05"
+   }
+  },
+  {
+   "id": "AD06",
+   "name": "Parameter for which a function is monotonic",
+   "deciding_idea": "Translate monotonic on an interval/all R into f'>=0 (or <=0) there and solve for the parameter (discriminant or extreme of the ratio).",
+   "trap": "Using strict vs non-strict wrongly; testing only the endpoints; forgetting the interval end is a root of f'.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Increasing and decreasing functions",
+   "subtopic": "Monotonic function with a parameter",
+   "variants": [
+    "quadratic increasing on [1,2]",
+    "cubic increasing for all R via discriminant",
+    "sqrt expression increasing on [0,3] then maximum",
+    "interval endpoint fixes the parameter, second function decreasing interval (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.947,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-EJjlcBzmev4ZccS9XX3rsa0w2w9jx5ejv28",
+    "pyq-jm-2021-08-31-s1-q83",
+    "jee-hostserver001-1l5bavxs8",
+    "jee-hostserver001-m6v42lew",
+    "jee2025-jee_main_2025_2401_s2_q05"
+   ],
+   "bhokal_topic": "Increasing and decreasing functions",
+   "bhokal_subtopic": "Monotonic function with a parameter",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6v42lew",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l5bavxs8",
+    "hard": "jee-hostserver001-m6v42lew"
+   }
+  },
+  {
+   "id": "AD07",
+   "name": "Monotonicity of f(x)+f(a-x) using f''>0",
+   "deciding_idea": "phi' = f'(x) - f'(a-x); since f'' > 0, f' increases so the sign changes at the midpoint.",
+   "trap": "Assuming f is monotone; getting the turning point wrong when coefficients are not symmetric (3f(x/3)+f(3-x)).",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Increasing and decreasing functions",
+   "subtopic": "Conclusions from a given derivative or functional inequality",
+   "variants": [
+    "phi=f(x)+f(2-x)",
+    "g=f(x)+f(1-x) then arctan sum",
+    "g=3f(x/3)+f(3-x) turning point (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.362,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-kHdxiJODeiP3oavxynlS5",
+    "pyq-jm-2023-04-10-s2-q09",
+    "jee-hostserver001-jaoe38c1lscngs3o"
+   ],
+   "bhokal_topic": "Increasing and decreasing functions",
+   "bhokal_subtopic": "Conclusions from a given derivative or functional inequality",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lscngs3o",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-kHdxiJODeiP3oavxynlS5",
+    "hard": "jee-hostserver001-jaoe38c1lscngs3o"
+   }
+  },
+  {
+   "id": "AD08a",
+   "name": "Bound f and f' from given bounds on f' and f''",
+   "deciding_idea": "Integrate (or apply the mean-value idea to) the given bounds f' >= m, f'' >= k from the known point to get bounds on f'(b) and f(b).",
+   "trap": "Bounding in the wrong direction when b is left of the known point; using f' >= 1 alone for f(5) instead of the stronger bound that comes from f''.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Increasing and decreasing functions",
+   "subtopic": "Conclusions from a given derivative or functional inequality",
+   "variants": [
+    "f(2) = 8, f'(2) = 5, f' >= 1, f'' >= 4: which bound on f(5) + f'(5) holds (level 4)",
+    "f' >= k on [a, b] with f(a) known: least possible f(b) (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-FBiTnaSpw8Lymvky7rjgy2xukf8z47kh"
+   ],
+   "bhokal_topic": "Increasing and decreasing functions",
+   "bhokal_subtopic": "Conclusions from a given derivative or functional inequality",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-FBiTnaSpw8Lymvky7rjgy2xukf8z47kh",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-FBiTnaSpw8Lymvky7rjgy2xukf8z47kh"
+   }
+  },
+  {
+   "id": "AD08b",
+   "name": "Inequality valid for all x, y: swap x and y to force f",
+   "deciding_idea": "Write the inequality for (x, y) and for (y, x); together they force equality (or, divided by x - y with y -> x, they force f'), which gives f' and then f.",
+   "trap": "Using only one ordering and ending with an inequality, not f'; dropping the constant of integration when f itself is needed.",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Increasing and decreasing functions",
+   "subtopic": "Conclusions from a given derivative or functional inequality",
+   "variants": [
+    "f(x) - f(y) >= ln(x/y) + x - y: f'(x) = 1/x + 1, then a sum over x = 1/n^2 (level 4)",
+    "|f(x) - f(y)| <= (x - y)^2: f' = 0, so f is constant (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lsblgir9"
+   ],
+   "bhokal_topic": "Increasing and decreasing functions",
+   "bhokal_subtopic": "Conclusions from a given derivative or functional inequality",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsblgir9",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-lsblgir9"
+   }
+  },
+  {
+   "id": "AD09",
+   "name": "Strictly monotonic functions: one-one, onto, inequalities, limits",
+   "deciding_idea": "A strictly monotonic function is one-one: compare inputs instead of outputs, or find range from end values.",
+   "trap": "Applying inequality direction wrongly for decreasing g; not using monotonic bounds for the limit squeeze.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Increasing and decreasing functions",
+   "subtopic": "Strictly monotonic, one-one and inverse functions",
+   "variants": [
+    "f(g(a)) > f(g(b)) reduces to g(a) vs g(b)",
+    "range of e^(x^3-3x+1) on (-inf,-1]",
+    "limit f(5x)/f(x) squeezed by monotonicity (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.69,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-25-s1-mat-13",
+    "jee-hostserver001-jaoe38c1lsd4jja0",
+    "jee-hostserver001-jaoe38c1lsd4mvvi"
+   ],
+   "bhokal_topic": "Increasing and decreasing functions",
+   "bhokal_subtopic": "Strictly monotonic, one-one and inverse functions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsd4jja0",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-jaoe38c1lsd4jja0"
+   }
+  },
+  {
+   "id": "AD10",
+   "name": "Stationary and critical points: existence, count, absence",
+   "deciding_idea": "Critical points are where f'=0 or f' does not exist; count them or demand none.",
+   "trap": "Counting only f'=0; for 'no critical point' forgetting the condition is on the sign of f' including a parameter-dependent amplitude.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Critical points and local extrema",
+   "subtopic": "Stationary and critical points",
+   "variants": [
+    "count critical points of (x-2)^(2/3)(2x+1)",
+    "parameter range for no critical point (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.28,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-luxwdep3",
+    "jee-hostserver001-lv5grwiz"
+   ],
+   "bhokal_topic": "Critical points and local extrema",
+   "bhokal_subtopic": "Stationary and critical points",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv5grwiz",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv5grwiz",
+    "hard": "jee-hostserver001-luxwdep3"
+   }
+  },
+  {
+   "id": "AD11",
+   "name": "Local maxima and minima of a given function: solve f' = 0 and classify",
+   "deciding_idea": "Find the stationary points, then classify each by the sign change of f' or by the sign of f''; read local maximum/minimum points or values.",
+   "trap": "Using f'' at a point where it is 0; losing a chain factor (sin x in a polynomial of cos x) and so missing stationary points; giving a local value when the absolute value is asked.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Critical points and local extrema",
+   "subtopic": "First and second derivative tests for local maxima and minima",
+   "variants": [
+    "x/2 + 2/x or a quartic: points of local max and min (level 1)",
+    "cubic x^3 - px + q with three real roots: where max and min lie (level 2)",
+    "function built from a determinant or a scalar triple product, then sum of max and min values (level 3)",
+    "f(x)/g(x) with substitution t = x - 1/x: local minimum value (level 3)",
+    "polynomial in cos x on (0, 2pi): number of local maxima, chain factor sin x (level 4)",
+    "local minimum point depending on lambda must satisfy a rational inequality (level 4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 5,
+   "years": {
+    "2006": 1,
+    "2008": 1,
+    "2018": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.277,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-BPl54gj84e83x2jD",
+    "jee-hostserver001-U4dcftyIinHNo7sg",
+    "jee-hostserver001-YesRI3v7YkrCJy2r",
+    "jee-hostserver001-bsO11rG2h8VURkIcQKDH2",
+    "pyq-jm-2020-09-04-s1-q67",
+    "jee-hostserver001-1krpwaqea",
+    "jee-hostserver001-luy9clmh",
+    "jee-hostserver001-lv5grwlv"
+   ],
+   "bhokal_topic": "Critical points and local extrema",
+   "bhokal_subtopic": "Second derivative test and higher-order derivative test",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: x/2 + 2/x or a quartic: points of local max and min (level 1); cubic x^3 - px + q with three real roots: where max and min lie (level 2); function built from a determinant or a scalar triple product, then sum of max and min values (level 3); f(x)/g(x) with substitution t = x - 1/x: local minimum value (level 3)",
+   "anchor": "jee-hostserver001-luy9clmh",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1krpwaqea",
+    "hard": "jee-hostserver001-luy9clmh"
+   }
+  },
+  {
+   "id": "AD12",
+   "name": "Monotonicity and extrema of a function defined by an integral",
+   "deciding_idea": "f'(x) is the integrand at the upper limit times the derivative of that limit (Leibniz rule); the sign changes of this product give increase, decrease, maxima and minima.",
+   "trap": "Forgetting the chain factor 2x for the upper limit x^2 (it adds the point x = 0); counting zeros of the integrand that lie outside the given interval.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Critical points and local extrema",
+   "subtopic": "First derivative test for local maxima and minima",
+   "variants": [
+    "integral of sqrt(t) sin t from 0 to x: local max and min on (0, 5pi/2) (level 2)",
+    "integral up to x^2 of (t^2 - 8t + 15)e^t: number of local maxima and minima (level 3)",
+    "interval where an integral-defined function increases (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2011": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.035,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Lcf95duImInmLqTv",
+    "jee-hostserver001-m6rp62j4"
+   ],
+   "bhokal_topic": "Critical points and local extrema",
+   "bhokal_subtopic": "First derivative test for local maxima and minima",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6rp62j4",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6rp62j4"
+   }
+  },
+  {
+   "id": "AD13",
+   "name": "Local extremum of a variable power u(x)^v(x): take logs",
+   "deciding_idea": "Take the log of f (or substitute t = sin^2 x), differentiate, find the stationary point and evaluate f there.",
+   "trap": "Differentiating u^v by the power rule; forgetting to exponentiate back to the value of f; ignoring the domain of sin x.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Critical points and local extrema",
+   "subtopic": "First derivative test for local maxima and minima",
+   "variants": [
+    "(2/x)^(x^2), x > 0: local maximum value (level 3)",
+    "(c/(2 sin x))^(sin^2 x): substitute t = sin^2 x, value then an expression (level 4)",
+    "x^(1/x) greatest at x = e: compare n^(1/n) terms (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktcydszh",
+    "pyq-jm-2023-04-12-s1-q09"
+   ],
+   "bhokal_topic": "Critical points and local extrema",
+   "bhokal_subtopic": "First derivative test for local maxima and minima",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2023-04-12-s1-q09",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-derivatives/anchor_imgs/pyq-jm-2023-04-12-s1-q09.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2023-04-12-s1-q09"
+   }
+  },
+  {
+   "id": "AD14",
+   "name": "Parameter condition on where extrema lie",
+   "deciding_idea": "Convert 'maximum for x<0, minimum for x>0' or 'exactly one max and one min' into conditions on the roots of f' (sign, distinctness).",
+   "trap": "Using only the discriminant and ignoring root signs/location; forgetting lambda=0 case.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Critical points and local extrema",
+   "subtopic": "First derivative test for local maxima and minima",
+   "variants": [
+    "roots of f' of opposite sign gives p range",
+    "exactly one max and one min with trig and parameter (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.774,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-bWXZpKvMYXQpzsJPLljgy2xukg38i6xk",
+    "jee-hostserver001-1ldu57hdx"
+   ],
+   "bhokal_topic": "Critical points and local extrema",
+   "bhokal_subtopic": "First derivative test for local maxima and minima",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldu57hdx",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldu57hdx",
+    "hard": "jee-hostserver001-bWXZpKvMYXQpzsJPLljgy2xukg38i6xk"
+   }
+  },
+  {
+   "id": "AD16",
+   "name": "Points of inflection and concavity",
+   "deciding_idea": "Inflection = f'' changes sign; f' increasing/decreasing intervals come from the sign of f''.",
+   "trap": "Treating f''=0 as automatically inflection; sign of f'' near x=0 for |x| functions.",
+   "level": "3-4",
+   "shape": "statements",
+   "topic": "Critical points and local extrema",
+   "subtopic": "Points of inflection and concavity",
+   "variants": [
+    "x cos^-1(-sin|x|) f' behaviour",
+    "3^((x^2-2)^3+4) P, Q, R statements (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.672,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Zpp13XvDvvswz7dWtl7k9k2k5gzwf3e",
+    "jee-hostserver001-1l6p31rwv"
+   ],
+   "bhokal_topic": "Critical points and local extrema",
+   "bhokal_subtopic": "Points of inflection and concavity",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6p31rwv",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l6p31rwv"
+   }
+  },
+  {
+   "id": "AD17",
+   "name": "Local extrema of modulus, piecewise and greatest-integer functions",
+   "deciding_idea": "Sketch/analyse each branch, then test kinks and breaks directly from the left/right behaviour.",
+   "trap": "Ignoring the kink point of |.|; applying derivative test at a non-differentiable point; counting maxima/minima in the wrong number.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Critical points and local extrema",
+   "subtopic": "Local extrema of piecewise, modulus and greatest integer functions",
+   "variants": [
+    "local min at the break with parameter k",
+    "|(x-1)(x^2-2x-3)| + x - 3 count of minima and maxima",
+    "piecewise sum of local minimum values",
+    "||x+2| - 2|x|| count (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2010": 1,
+    "2022": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.438,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-20SUnhwmW0otvw8z",
+    "jee-hostserver001-1l59lf1ub",
+    "jee-hostserver001-m6w9o8s1",
+    "jee-hostserver001-m9gxgb7g"
+   ],
+   "bhokal_topic": "Critical points and local extrema",
+   "bhokal_subtopic": "Local extrema of piecewise, modulus and greatest integer functions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9gxgb7g",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6w9o8s1",
+    "hard": "jee-hostserver001-m9gxgb7g"
+   }
+  },
+  {
+   "id": "AD18",
+   "name": "Find constants from extremum or turning-point data, then use them",
+   "deciding_idea": "Put f'(x0) = 0 at each given extreme or turning point (or use the given extreme value), solve for the constants, then classify or evaluate what is asked.",
+   "trap": "Mixing up which point is the maximum and which the minimum (p^2 = q only works one way); forgetting a > 0; using f(x0) = 0 instead of f'(x0) = 0.",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Critical points and local extrema",
+   "subtopic": "Finding unknown constants or the function from extremum and tangent data",
+   "variants": [
+    "max at p and min at q with p^2 = q, or x1 x2 relation (2x^3 - 9ax^2 + 12a^2 x + 1): find a (level 2)",
+    "x = -1, 2 extreme points of a log|x| + b x^2 + x: a, b (level 1)",
+    "critical point given: find a, then the nature of the other point (level 2)",
+    "two functions with a common extreme point (level 3)",
+    "minimum value given (5x^2/2 + alpha/x^5 has min 14): alpha (level 2)",
+    "increasing in (0,1] and decreasing in [1,5): f'(1) = 0 fixes a, then a root of another equation (level 4)",
+    "f increasing then decreasing at x0 fixes a; classify the extremum of a second function (level 1)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 10,
+   "n_2019_26": 8,
+   "years": {
+    "2003": 1,
+    "2014": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 4.436,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xIrzYEUCC29YS3QC",
+    "jee-hostserver001-uhpBt8tZl7jVNmvk",
+    "jee-hostserver001-ZG73oFifL0rz2mngI3jgy2xukfqc6v02",
+    "jee-hostserver001-ldqwo36h",
+    "pyq-jm-2024-04-08-s2-mat-14",
+    "jee2025-jee_main_2025_02apr_s1_q15",
+    "pyq-jm-2025-04-04-s2-mat-20",
+    "jee-hostserver001-G8bQuG05kI5WhxXcgg9bh",
+    "jee-hostserver001-1l6m63rp3",
+    "jee-hostserver001-1krpzb31f"
+   ],
+   "bhokal_topic": "Critical points and local extrema",
+   "bhokal_subtopic": "Finding unknown constants or the function from extremum and tangent data",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 1,
+    "medium": 6,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1krpzb31f",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krpzb31f",
+    "medium": "jee2025-jee_main_2025_02apr_s1_q15",
+    "hard": "jee-hostserver001-G8bQuG05kI5WhxXcgg9bh"
+   }
+  },
+  {
+   "id": "AD19a",
+   "name": "Rebuild a polynomial from its critical points and values",
+   "deciding_idea": "Write f' from its known zeros (f' = k(x - a)(x - b)...) or take a general polynomial, integrate, and fix the constants from the given values or touching conditions; then evaluate.",
+   "trap": "Forgetting the leading constant k or the constant of integration; reading 'touches the x-axis at P' as only y(P) = 0 (y'(P) = 0 too); in f(x) = x^3 - 3x^2 - (3/2)f''(2)x + f''(1) not differentiating first to find the self-referenced numbers.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Critical points and local extrema",
+   "subtopic": "Finding unknown constants or the function from extremum and tangent data",
+   "variants": [
+    "cubic with a local max value and a local min value given: p(0) (level 2)",
+    "cubic with f(1), f(-1) given, min at 1 and f' min at -1: f(3) (level 3)",
+    "quartic with extreme points -1, 0, 1: solve f(x) = f(0) (level 3)",
+    "curve touches the x-axis at P and has a given slope at Q (level 3)",
+    "cubic vanishing at -3, extrema at 1 and -1 and an integral given (level 4)",
+    "f defined with its own f''(1), f''(2): differentiate, solve, then sum of local minimum values (level 4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2019": 1,
+    "2020": 2,
+    "2021": 3,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 2.127,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-H7ek3BudnKTxOUvEFo54m",
+    "jee-hostserver001-1lBNcIAtmid94BAZmo7k9k2k5hkbtc7",
+    "jee-hostserver001-Bss5ARx998ScyyRnSIjgy2xukewssjfx",
+    "jee-hostserver001-1krrsddj5",
+    "jee-hostserver001-1ktkevgzw",
+    "pyq-jm-2021-03-18-s2-q85",
+    "pyq-jm-2022-07-25-s1-mat-07"
+   ],
+   "bhokal_topic": "Critical points and local extrema",
+   "bhokal_subtopic": "Finding unknown constants or the function from extremum and tangent data",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 6
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2022-07-25-s1-mat-07",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-derivatives/anchor_imgs/pyq-jm-2022-07-25-s1-mat-07.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-Bss5ARx998ScyyRnSIjgy2xukewssjfx",
+    "hard": "pyq-jm-2022-07-25-s1-mat-07"
+   }
+  },
+  {
+   "id": "AD19b",
+   "name": "Polynomial fixed by a limit at 0 plus its critical points",
+   "deciding_idea": "A finite limit of f(x)/x^k as x -> 0 kills every term below x^k and fixes the x^k coefficient; the critical points then fix the rest (f' = c x^m (x^2 - 1) style).",
+   "trap": "Keeping the constant or linear terms; reading lim (2 + f(x)/x^3) = 4 as f(x)/x^3 -> 4 instead of 2; wrong degree count after the limit.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Critical points and local extrema",
+   "subtopic": "Finding unknown constants or the function from extremum and tangent data",
+   "variants": [
+    "degree 4, extrema at 1 and 2, lim [1 + f(x)/x^2] = 3: f(2) (level 3)",
+    "degree 5, critical points +-1, lim f(x)/x^3 given: f(2) - f(-2) (level 4)",
+    "degree 6 monic, extrema +-1, lim f(x)/x^3 = 1: 5f(2) (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2015": 1,
+    "2020": 1,
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.926,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-JAEcF3gxW0HGEZRy",
+    "jee-hostserver001-mmwaTQKip2yYQJU89z7k9k2k5fo9w02",
+    "jee-hostserver001-8ssmAtzXibYG3PMlMr1kls5x94e",
+    "pyq-jm-2026-04-02-s2-q18"
+   ],
+   "bhokal_topic": "Critical points and local extrema",
+   "bhokal_subtopic": "Finding unknown constants or the function from extremum and tangent data",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-02-s2-q18",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-derivatives/anchor_imgs/pyq-jm-2026-04-02-s2-q18.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-02-s2-q18"
+   }
+  },
+  {
+   "id": "AD20",
+   "name": "Absolute extrema of a smooth function on a closed interval",
+   "deciding_idea": "Compare f at critical points inside the interval with f at the endpoints; the interval itself may be defined by an inequality.",
+   "trap": "Skipping an endpoint; forgetting to solve the interval from x^2+30<=11x; local vs absolute.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Absolute extrema and range",
+   "subtopic": "Absolute maximum and minimum on a closed interval",
+   "variants": [
+    "cubic on a closed interval: M and m (level 1)",
+    "interval given as an inequality such as x^2 + 30 <= 11x (level 2)",
+    "(x + 3)^2 (x - 2)^3 on [-4, 4] or x^2025 - x^2000 on [0, 1] (level 3)",
+    "f(x) = (x^2 - 2x + 7)e^(cubic): the exponent decides (level 3)",
+    "quartic with only x = 0 as root of P' and P(-1) < P(1) (level 4)",
+    "critical points from given data, then absolute values with a log term (level 4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 7,
+   "years": {
+    "2009": 1,
+    "2018": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.539,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-h0h4CCP2OjJaHXK7",
+    "jee-hostserver001-rkBBF51Mq0IdrNDlgz0jp",
+    "jee-hostserver001-tOS3ma3QAHGsURo5qS5KT",
+    "jee-hostserver001-axb7TtMHVL2HxjaxWs1kmko64sd",
+    "jee-hostserver001-1l6dv7vz2",
+    "jee-hostserver001-1lgq0kk6g",
+    "jee-hostserver001-1lsg4fvwc",
+    "jee-hostserver001-m9e5j745",
+    "pyq-jm-2026-01-22-s1-q16"
+   ],
+   "bhokal_topic": "Absolute extrema and range",
+   "bhokal_subtopic": "Absolute maximum and minimum on a closed interval",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1lsg4fvwc",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lsg4fvwc",
+    "hard": "pyq-jm-2026-01-22-s1-q16"
+   }
+  },
+  {
+   "id": "AD21",
+   "name": "Absolute extrema with modulus or greatest integer",
+   "deciding_idea": "Split the modulus at its zeros and compare candidate values on each piece and at the kinks.",
+   "trap": "Differentiating |.| as if smooth; forgetting kink points as candidates.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Absolute extrema and range",
+   "subtopic": "Absolute maximum and minimum on a closed interval",
+   "variants": [
+    "|x^2-5x+6| - 3x + 2",
+    "|3x-x^2+2| - x with sqrt(17) kink",
+    "|2x^2+3x-2| + sin x cos x",
+    "|5x-7| + [x^2+2x] (hardest, greatest integer jumps)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 3,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.741,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l589itwu",
+    "jee-hostserver001-1l5c1bifq",
+    "pyq-jm-2022-07-25-s2-mat-24",
+    "jee-hostserver001-1ldo4vr0v"
+   ],
+   "bhokal_topic": "Absolute extrema and range",
+   "bhokal_subtopic": "Absolute maximum and minimum on a closed interval",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l589itwu",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldo4vr0v",
+    "hard": "jee-hostserver001-1l589itwu"
+   }
+  },
+  {
+   "id": "AD22",
+   "name": "Range or extreme value of a one-variable trig, inverse-trig or surd expression",
+   "deciding_idea": "Reduce to one variable on its true domain (substitute t = sin x, or differentiate) and compare the stationary values with the end values or limits.",
+   "trap": "Ignoring the domain (sin x in (0,1), x in [-1,1], surds needing 2 <= x <= 4); missing that inverse-trig terms are monotonic so the range comes from the end values.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Absolute extrema and range",
+   "subtopic": "Maximum, minimum and range of trigonometric, inverse trigonometric and exponential express...",
+   "variants": [
+    "4/sin x + 1/(1 - sin x) = alpha has a solution: least alpha (level 2)",
+    "3 sqrt(x - 2) + sqrt(4 - x): minimum and maximum (level 3)",
+    "2cos^-1 x + 4cot^-1 x - 3x^2 - 2x + 10 on [-1, 1]: range [a, b] (level 4)",
+    "maximum distance from the origin of a parametric (trig) curve (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2002": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.382,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-i0c95WVQI0WQ06dx",
+    "jee-hostserver001-XCWdLnNu3Bl74gtzgZ1klri0zmo",
+    "jee-hostserver001-1l58a7w47",
+    "jee-hostserver001-lv2er3i1"
+   ],
+   "bhokal_topic": "Absolute extrema and range",
+   "bhokal_subtopic": "Maximum, minimum and range of trigonometric, inverse trigonometric and exponential expressions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv2er3i1",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-XCWdLnNu3Bl74gtzgZ1klri0zmo",
+    "hard": "jee-hostserver001-lv2er3i1"
+   }
+  },
+  {
+   "id": "AD23",
+   "name": "Largest area of a figure inscribed in a curve, triangle or rectangle",
+   "deciding_idea": "Choose one variable for the free vertex, write the area, and maximise (symmetry fixes the other vertices).",
+   "trap": "Using two variables without relating them; area of triangle with both vertices (x,y), (-x,y); angle parametrisation for rectangle in rectangle.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Optimization problems",
+   "subtopic": "Greatest area and least perimeter of plane figures",
+   "variants": [
+    "rectangle in an ellipse or under a parabola with base on the x-axis (level 2)",
+    "triangle of greatest area in a circle, or with vertex at the origin and two vertices on a parabola (level 2)",
+    "rectangle in the region between a parabola and a line x = k (level 3)",
+    "rectangle inscribed in an equilateral triangle, figure given (level 3)",
+    "rectangle in the region x <= y <= 9 - (11/3)x^2 (level 4)",
+    "rectangle ABCD tilted inside rectangle PQRS: area as a function of the angle (level 4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 14,
+    "what": "only for a rectangle inscribed in an equilateral triangle (base on a side) or one rectangle tilted inside another; ellipse, parabola, circle and region cases are written in words"
+   },
+   "n_all": 8,
+   "n_2019_26": 7,
+   "years": {
+    "2005": 1,
+    "2020": 1,
+    "2021": 2,
+    "2024": 3,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.847,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2tGr74lgODUL42wb",
+    "jee-hostserver001-HBKNx1NQFioVfmrFstjgy2xukfahe3zt",
+    "pyq-jm-2021-02-26-s2-mat-20",
+    "pyq-jm-2021-07-25-s2-q89",
+    "jee-hostserver001-1lsg91cac",
+    "jee-hostserver001-lv3vef38",
+    "jee-hostserver001-lv7v3jz2",
+    "jee-hostserver001-m6ulviwm"
+   ],
+   "bhokal_topic": "Optimization problems",
+   "bhokal_subtopic": "Greatest area and least perimeter of plane figures",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 3
+   },
+   "pic_share": 14,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1lsg91cac",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lsg91cac",
+    "hard": "jee-hostserver001-m6ulviwm"
+   }
+  },
+  {
+   "id": "AD24a",
+   "name": "Wire cut into two shapes: least (or greatest) total area",
+   "deciding_idea": "Let one piece be x, write each shape's area from its perimeter (square side x/4, circle radius, hexagon or triangle side), add, and set the derivative of the sum to zero; the greatest total is at an end (all wire to one shape).",
+   "trap": "Wrong area of the regular hexagon (3*sqrt(3)/2 a^2) or the equilateral triangle (sqrt(3)/4 a^2); giving the piece length when the side or a ratio is asked; calling the stationary point a maximum.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Optimization problems",
+   "subtopic": "Greatest area and least perimeter of plane figures",
+   "variants": [
+    "square and circle: side-to-radius relation at the minimum (level 2)",
+    "square and equilateral triangle: side or ratio at the minimum (level 3)",
+    "square and regular hexagon: length of the square piece (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2016": 1,
+    "2021": 2,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.172,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jrSbPCcMERZCP1ui",
+    "jee-hostserver001-1ktbihwcy",
+    "jee-hostserver001-1kteodvui",
+    "jee-hostserver001-1l545dst9"
+   ],
+   "bhokal_topic": "Optimization problems",
+   "bhokal_subtopic": "Greatest area and least perimeter of plane figures",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l545dst9",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l545dst9"
+   }
+  },
+  {
+   "id": "AD24b",
+   "name": "Fixed fence around one figure: greatest area",
+   "deciding_idea": "Write the area with the fence length as the constraint (sector: 2r + l = P and area = rl/2; two equal sides x at angle theta: area = x^2 sin(theta)/2) and maximise in one variable.",
+   "trap": "Writing the sector area with theta in degrees; fencing the river side too; fixing the wrong variable.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Optimization problems",
+   "subtopic": "Greatest area and least perimeter of plane figures",
+   "variants": [
+    "circular sector with perimeter P: greatest area P^2/16 (level 2)",
+    "park with two equal fenced sides and a river bank: greatest area (level 2)",
+    "rectangle of fixed perimeter: the square gives the greatest area (level 1)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 0,
+   "years": {
+    "2006": 1,
+    "2017": 1
+   },
+   "last": 2017,
+   "importance": 0.146,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-AEdU5WTln3rLzwom",
+    "jee-hostserver001-JRHASG5PZuMAMaza"
+   ],
+   "bhokal_topic": "Optimization problems",
+   "bhokal_subtopic": "Greatest area and least perimeter of plane figures",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-JRHASG5PZuMAMaza",
+   "anchor_level": "medium",
+   "anchor_year": "2017",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-JRHASG5PZuMAMaza"
+   }
+  },
+  {
+   "id": "AD25",
+   "name": "Minimum area or intercept sum of a triangle cut by a line",
+   "deciding_idea": "Write the line (through a fixed point, or tangent at a parametric point), find its intercepts, form area or sum, and minimise.",
+   "trap": "Using wrong parametrisation of the tangent; minimising a product when asked for sum.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Optimization problems",
+   "subtopic": "Greatest area and least perimeter of plane figures",
+   "variants": [
+    "line through (1,2) least area triangle",
+    "tangent to ellipse: sum of intercepts minimum at theta",
+    "tangent to ellipse minimum area kab (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2012": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.699,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-wyiDjCvI5NPRr2DZ",
+    "pyq-jm-2021-03-18-s2-q68",
+    "pyq-jm-2021-08-27-s1-q87"
+   ],
+   "bhokal_topic": "Optimization problems",
+   "bhokal_subtopic": "Greatest area and least perimeter of plane figures",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-03-18-s2-q68",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-derivatives/anchor_imgs/pyq-jm-2021-03-18-s2-q68.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2021-03-18-s2-q68"
+   }
+  },
+  {
+   "id": "AD26a",
+   "name": "Nearest or farthest point of a curve from a fixed point",
+   "deciding_idea": "Write the squared distance from the fixed point to a general point of the curve in one variable (or a parameter) and extremise it within the curve's allowed range.",
+   "trap": "Using a value outside the curve (y beyond the ellipse); missing that the extreme can sit at a vertex; forgetting the square root at the end.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Optimization problems",
+   "subtopic": "Nearest point and shortest distance problems",
+   "variants": [
+    "origin to y = x^2 - 4: minimum distance (level 2)",
+    "farthest point of an ellipse from a point on its axis: PQ^2 (level 3)",
+    "nearest point of a parabola to a point on its axis (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2016": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.37,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-byueGoFmiFA0tNnAffoxb",
+    "jee-hostserver001-hOgXPc5U67INRRRyO9jgy2xukfg6uw39"
+   ],
+   "bhokal_topic": "Optimization problems",
+   "bhokal_subtopic": "Nearest point and shortest distance problems",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-hOgXPc5U67INRRRyO9jgy2xukfg6uw39",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-hOgXPc5U67INRRRyO9jgy2xukfg6uw39"
+   }
+  },
+  {
+   "id": "AD26b",
+   "name": "Shortest distance from a curve to a line or a circle",
+   "deciding_idea": "To a line, the nearest point has tangent slope equal to the line's slope; to a circle, minimise the distance from its centre to the curve (normal through the centre) and subtract the radius; an expression like (sqrt(...) - a)^2 + (x - b)^2 is a squared distance to a circle.",
+   "trap": "Forgetting to subtract the radius; not seeing that the square-root expression is only a semicircle, so the extremes come from the centre line or the arc's ends.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Optimization problems",
+   "subtopic": "Nearest point and shortest distance problems",
+   "variants": [
+    "point of y = x^2 + 7x + 2 nearest to y = 3x - 3, then the normal there (level 2)",
+    "shortest distance between a parabola and a circle (level 4)",
+    "max and min of (sqrt(8x - x^2 - 12) - 4)^2 + (x - 7)^2 read as a distance to a semicircle (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.902,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-02-s1-q64",
+    "jee-hostserver001-lv9s20kb",
+    "jee-hostserver001-m9gxgbv7"
+   ],
+   "bhokal_topic": "Optimization problems",
+   "bhokal_subtopic": "Nearest point and shortest distance problems",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9gxgbv7",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2020-09-02-s1-q64",
+    "hard": "jee-hostserver001-m9gxgbv7"
+   }
+  },
+  {
+   "id": "AD27",
+   "name": "Extremise a sum of distances along a segment or line",
+   "deciding_idea": "Write the quantity in one variable along the segment/line and use its minimum, or compare endpoints for maximum.",
+   "trap": "Missing that the maximum may be at an endpoint of the allowed t.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Optimization problems",
+   "subtopic": "Nearest point and shortest distance problems",
+   "variants": [
+    "MD^2+MC^2 on AB between two poles",
+    "triangle perimeter with C(t,4) max and min (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.774,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-06-s1-q73",
+    "jee-hostserver001-lgnz80z6"
+   ],
+   "bhokal_topic": "Optimization problems",
+   "bhokal_subtopic": "Nearest point and shortest distance problems",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-06-s1-q73",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/application-of-derivatives/anchor_imgs/pyq-jm-2020-09-06-s1-q73.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2020-09-06-s1-q73",
+    "hard": "jee-hostserver001-lgnz80z6"
+   }
+  },
+  {
+   "id": "AD28",
+   "name": "Extreme value of a two-variable expression under a constraint",
+   "deciding_idea": "Use the constraint to write the expression in one variable (or a trig substitution, or weighted AM-GM) and extremise it.",
+   "trap": "Maximising each variable separately; ignoring positivity; for x y^4 on x + y = k the maximum is at y = 4x, not x = y.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Optimization problems",
+   "subtopic": "Extremum of an expression under a constraint",
+   "variants": [
+    "p + q when p^2 + q^2 = 1: trig substitution (level 1)",
+    "x y^2 or x^2 y when 2x + 3y = k (level 2)",
+    "x y^4 maximum on the line through (k, 0) and (0, k): which line the point lies on (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2007": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.424,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5vzjzdv",
+    "jee-hostserver001-SOofWOrrmqiZbPr1"
+   ],
+   "bhokal_topic": "Optimization problems",
+   "bhokal_subtopic": "Applied optimisation: cost, profit, revenue and time",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l5vzjzdv",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l5vzjzdv"
+   }
+  },
+  {
+   "id": "AD29",
+   "name": "Solid of greatest volume or least surface under a fixed constraint",
+   "deciding_idea": "Write the volume (or surface) of the cone or cylinder in one variable using the constraint (inscribed in a sphere: r^2 = h(2R - h); fixed slant height; fixed volume or surface) and extremise.",
+   "trap": "Wrong sphere relation for a cone (r^2 = h(2R - h)) versus a cylinder (r^2 = R^2 - h^2/4); answering h when the curved surface area is asked.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Optimization problems",
+   "subtopic": "Greatest volume and least surface area of solids",
+   "variants": [
+    "cylinder of greatest volume in a sphere: its height (level 2)",
+    "cone of greatest volume in a sphere, then its curved surface area (level 3)",
+    "cone with fixed slant height: greatest volume (level 3)",
+    "closed cylinder of fixed volume: least surface when h = 2r (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2018": 1,
+    "2019": 2
+   },
+   "last": 2019,
+   "importance": 0.587,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-45nNp849vryhuiO8gPGhJ",
+    "jee-hostserver001-2wavbu9DmtWZrZAiqfr4E",
+    "jee-hostserver001-U1DtFitPjt3mM5fLmUIkD"
+   ],
+   "bhokal_topic": "Optimization problems",
+   "bhokal_subtopic": "Greatest volume and least surface area of solids",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-2wavbu9DmtWZrZAiqfr4E",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-2wavbu9DmtWZrZAiqfr4E",
+    "hard": "jee-hostserver001-U1DtFitPjt3mM5fLmUIkD"
+   }
+  },
+  {
+   "id": "AD30",
+   "name": "Open box from a sheet: maximum volume and its surface",
+   "deciding_idea": "Volume of the folded box V = x(a-2x)(b-2x); maximise x, then compute asked quantity.",
+   "trap": "Taking larger root of V' = 0 outside (0, min(a,b)/2); forgetting the box has no top for surface area.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Optimization problems",
+   "subtopic": "Greatest volume and least surface area of solids",
+   "variants": [
+    "square sheet 30 cm then total surface area",
+    "rectangular a x b general x (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktg2hnod",
+    "jee-hostserver001-1lgxt9s39"
+   ],
+   "bhokal_topic": "Optimization problems",
+   "bhokal_subtopic": "Greatest volume and least surface area of solids",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgxt9s39",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgxt9s39",
+    "hard": "jee-hostserver001-1ktg2hnod"
+   }
+  },
+  {
+   "id": "AD31",
+   "name": "Number of real roots when f is strictly monotonic",
+   "deciding_idea": "If f' has a fixed sign (odd polynomial, e^x terms) there is exactly one root; locate it by sign change.",
+   "trap": "Counting complex roots; not proving f' is positive; ignoring the domain [1/2,1].",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Mean value theorems and roots of equations",
+   "subtopic": "Number of real roots of an equation using monotonicity and extrema",
+   "variants": [
+    "x^7+5x^3+3x+1 = 0 number of solutions",
+    "e^(4x)+2e^(3x)-e^x-6 roots",
+    "polynomial degree 5 root in (a,a+1) (hardest)",
+    "4sqrt2x^3-3sqrt2x-1 on [1/2,1] and cos(pi/12)",
+    "cos x - x + 1 only one root statement"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2008": 1,
+    "2021": 2,
+    "2022": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.363,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ecU4XGHCPdnGACZd",
+    "jee-hostserver001-1ktio607h",
+    "jee-hostserver001-jnHf1y8tK5XeR4tPda1kluz1e2i",
+    "jee-hostserver001-1l566qk0u",
+    "jee-hostserver001-jaoe38c1lsf073t9",
+    "jee-hostserver001-lv5gt1vv"
+   ],
+   "bhokal_topic": "Mean value theorems and roots of equations",
+   "bhokal_subtopic": "Number of real roots of an equation using monotonicity and extrema",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv5gt1vv",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l566qk0u",
+    "medium": "jee-hostserver001-lv5gt1vv",
+    "hard": "jee-hostserver001-jaoe38c1lsf073t9"
+   }
+  },
+  {
+   "id": "AD32",
+   "name": "Number of real roots using local extrema values",
+   "deciding_idea": "Find local max/min of the polynomial and use their signs (and IVT) to count the crossings; for 'three distinct roots' put the parameter between the two extreme values.",
+   "trap": "Counting turning points not crossings; forgetting end behaviour; equal extreme value gives a repeated root.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Mean value theorems and roots of equations",
+   "subtopic": "Number of real roots of an equation using monotonicity and extrema",
+   "variants": [
+    "3x^4 + 4x^3 - 12x^2 + 4 = 0: distinct real roots (level 2)",
+    "x^5 - 20x^3 + 50x + 2: crossings of the x-axis (level 3)",
+    "5x^3 - 15x - a = 0 has three distinct roots: a between the two extreme values (level 3)",
+    "2^x - x^2 and its derivative: number of zeros of each (level 4)",
+    "NOT-correct statement among: monotonic intervals, f(x) = k has exactly two solutions, a root in (e, e+1) by sign change (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.889,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kteoog7u",
+    "jee-hostserver001-1lh2zk9lq",
+    "jee-hostserver001-jaoe38c1lsf0sbol",
+    "jee2025-jee_main_2025_2301_s1_q25",
+    "jee-hostserver001-1l5c19dx8"
+   ],
+   "bhokal_topic": "Mean value theorems and roots of equations",
+   "bhokal_subtopic": "Number of real roots of an equation using monotonicity and extrema",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsf0sbol",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2301_s1_q25",
+    "hard": "jee-hostserver001-jaoe38c1lsf0sbol"
+   }
+  },
+  {
+   "id": "AD33",
+   "name": "Rolle's theorem: equal end values force f'(c) = 0",
+   "deciding_idea": "Impose f(a) = f(b) (and the stated c with f'(c) = 0) to find the constants, or use the equal values to claim a zero of f' (and by IVT other values of f') inside the interval.",
+   "trap": "Skipping the condition f(a) = f(b); claiming existence statements without checking the range of f' on the interval.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Mean value theorems and roots of equations",
+   "subtopic": "Rolle's theorem",
+   "variants": [
+    "Rolle on [1,2] with f'(4/3) = 0: (a, b) (level 2)",
+    "f(2) = f(4) = 0: statements on where f' takes the values -1 and 0 in (2, 4) (level 4)"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 3
+   },
+   "last": 2021,
+   "importance": 0.983,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Rolle's theorem was removed from the NTA JEE Main syllabus from 2024 (applications of derivatives = rate of change, monotonicity, maxima and minima); last asked 2021",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-25-s1-mat-14",
+    "jee-hostserver001-1kto3gifb",
+    "pyq-jm-2021-09-01-s2-q67"
+   ],
+   "bhokal_topic": "Increasing and decreasing functions",
+   "bhokal_subtopic": "Intervals where a function increases or decreases",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "AD34",
+   "name": "Lagrange mean value theorem: find c",
+   "deciding_idea": "Set f'(c) = (f(b)-f(a))/(b-a) and solve for c.",
+   "trap": "Reading average speed attained as the midpoint without computing.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Mean value theorems and roots of equations",
+   "subtopic": "Lagrange's mean value theorem",
+   "variants": [
+    "average speed of car attained at c (quadratic)",
+    "c for x log x on [1,e]"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 2
+   },
+   "last": 2020,
+   "importance": 0.524,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Lagrange's mean value theorem was removed from the NTA JEE Main syllabus from 2024; last asked 2020",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-cMYWcwhlFTJFfWbA6Ejgy2xukfw0x33e",
+    "pyq-jm-2020-09-06-s2-q59"
+   ],
+   "bhokal_topic": "Mean value theorems and roots of equations",
+   "bhokal_subtopic": "Lagrange's mean value theorem",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "AD35",
+   "name": "Equation of tangent or normal at a point, or parallel to a line",
+   "deciding_idea": "Differentiate (often implicitly), find the slope at the point, write tangent y-y0 = m(x-x0) or normal -1/m, or impose slope condition.",
+   "trap": "Using tangent slope for the normal; implicit differentiation with y in the exponent; forgetting the point must lie on the curve.",
+   "level": "1-4",
+   "shape": "chain",
+   "topic": "Tangents and normals",
+   "subtopic": "Equation of tangent and normal at a point or with a given slope",
+   "variants": [
+    "y = x + sin y parallel to a given chord",
+    "normal of (1+x)^(2y)+cos^2(sin^-1 x) at x=0 (hardest)",
+    "which curve has the given line as tangent",
+    "find a,b,c from tangent at origin and a point",
+    "tangent at (a,b) for x^n family"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2020": 2,
+    "2021": 2,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.589,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Tangents and normals (calculus) were removed from the NTA JEE Main syllabus from 2024; last asked 2022",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-02-s1-q60",
+    "pyq-jm-2020-09-02-s2-q60",
+    "pyq-jm-2021-02-24-s2-q64",
+    "pyq-jm-2021-02-24-s2-q70",
+    "pyq-jm-2022-06-26-s1-mat-09"
+   ],
+   "bhokal_topic": "Tangents and normals",
+   "bhokal_subtopic": "Equation of tangent and normal at a point or with a given slope",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "AD36",
+   "name": "Tangent through a given or external point, and tangent meeting the curve again",
+   "deciding_idea": "Take a general point (t,f(t)), form its tangent, and impose the given condition (passes through a point, meets the curve again) to find t.",
+   "trap": "Taking the given external point as the point of tangency; missing the second intersection (cubic factor (x-t)^2).",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Tangents and normals",
+   "subtopic": "Tangents from an external point and tangent-normal combinations",
+   "variants": [
+    "tangent to y=x^3 at t meets curve again, ratio point",
+    "tangent of cubic passes through origin, check which curve it lies on",
+    "tangent from a point to parabola whose normal is intercept form (hardest)"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Tangents and normals (calculus) were removed from the NTA JEE Main syllabus from 2024; last asked 2022",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s1-q75",
+    "pyq-jm-2022-06-24-s1-mat-11"
+   ],
+   "bhokal_topic": "Tangents and normals",
+   "bhokal_subtopic": "Equation of tangent and normal at a point or with a given slope",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "AD37",
+   "name": "Angle between curves, orthogonality and touching curves",
+   "deciding_idea": "Find the point of intersection, compute both slopes, then use tan(angle) = |(m1-m2)/(1+m1m2)| or m1*m2 = -1.",
+   "trap": "Using slopes at different points; for orthogonal ellipses use the confocal condition a-b = c-d.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Tangents and normals",
+   "subtopic": "Angle between two curves, orthogonal and touching curves",
+   "variants": [
+    "x=y^4 and xy=k right angle gives (4k)^6",
+    "ellipse and circle x^2+y^2=ab angle",
+    "confocal-type orthogonality a-b=c-d (hardest)"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 3
+   },
+   "last": 2021,
+   "importance": 0.983,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Angle between curves (tangents and normals) was removed from the NTA JEE Main syllabus from 2024; last asked 2021",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-25-s1-mat-15",
+    "pyq-jm-2021-02-25-s2-q85",
+    "pyq-jm-2021-08-31-s2-q66"
+   ],
+   "bhokal_topic": "Tangents and normals",
+   "bhokal_subtopic": "Angle between two curves, orthogonal and touching curves",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "AD38",
+   "name": "Greatest or least slope of a curve: extremise f', not f",
+   "deciding_idea": "The slope is f'(x); set f''(x) = 0 and check the sign change of f'' (or f''') to find where the slope is greatest or least, then give the point or the slope.",
+   "trap": "Setting f'(x) = 0, which extremises f, not the slope; giving x when the point (x, y) or the slope value is asked.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Critical points and local extrema",
+   "subtopic": "Second derivative test and higher-order derivative test",
+   "variants": [
+    "point of maximum slope of a quartic (level 2)",
+    "greatest slope of y = -x^3 + 3x^2 + 9x - 27 (level 2)",
+    "least slope with a parameter, and where it occurs (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "Q076 (2021); classic NCERT/AIEEE item (greatest slope of y = -x^3 + 3x^2 + 9x - 27)",
+   "question_ids": [
+    "jee-hostserver001-cPe9u55dm7F2RKDxWx1kluh1ma0"
+   ],
+   "bhokal_topic": "Critical points and local extrema",
+   "bhokal_subtopic": "Second derivative test and higher-order derivative test",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-cPe9u55dm7F2RKDxWx1kluh1ma0",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-cPe9u55dm7F2RKDxWx1kluh1ma0"
+   }
+  },
+  {
+   "id": "AD39",
+   "name": "Extremum exceptions: cusp where f' does not exist, or f' = 0 without a sign change",
+   "deciding_idea": "A point is an extremum only where f' changes sign: a cusp where f' does not exist can be one, and a stationary point from an even power in f' is not; decide by one-sided signs or by the parity of the powers.",
+   "trap": "Calling every root of f' an extremum; skipping x = 0 in 2x + 3x^(2/3) because f'(0) does not exist; not checking n even versus odd in (x - 3)^n1 (x - 5)^n2.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Critical points and local extrema",
+   "subtopic": "First derivative test for local maxima and minima",
+   "variants": [
+    "2x + 3x^(2/3): local max at -1 and local min at the cusp 0 (level 2)",
+    "f' given as (x - 1)^2 (x - 2)^3 (x - 3): count extrema (level 3)",
+    "(x - 3)^n1 (x - 5)^n2: which statement on extrema is NOT true, by parity of n1, n2 (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.05,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "Q115 (2022), Q135 (2024)",
+   "question_ids": [
+    "pyq-jm-2022-06-29-s2-mat-06",
+    "jee-hostserver001-jaoe38c1lsfksmfv"
+   ],
+   "bhokal_topic": "Critical points and local extrema",
+   "bhokal_subtopic": "First derivative test for local maxima and minima",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsfksmfv",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lsfksmfv",
+    "hard": "pyq-jm-2022-06-29-s2-mat-06"
+   }
+  },
+  {
+   "id": "AD40",
+   "name": "Compare two numbers or prove an inequality with a monotonic helper function",
+   "deciding_idea": "Build the helper whose monotonicity settles the claim (ln x / x for a^b versus b^a, tan x / x or sin x / x, ln(1 + x) versus x), find where it increases or decreases, and compare its values.",
+   "trap": "Comparing by rough decimals instead of the helper; using the helper across a turning point (ln x / x turns at e).",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Increasing and decreasing functions",
+   "subtopic": "Inequalities and comparisons from monotonic functions",
+   "variants": [
+    "e^pi versus pi^e (or 2^3 versus 3^2) via ln x / x, greatest at e (level 2)",
+    "for 0 < x < pi/2: sin x > 2x/pi or tan x / x versus x / sin x (level 3)",
+    "x/(1 + x) < ln(1 + x) < x for x > 0 inside a statement question (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus: standard monotonicity application (NCERT 6.3 'prove that' items); JEE Main uses it inside statement options (2020 ln(1+x)/x, 2022 NOT-correct options); no standalone Bhokal question",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "AD41",
+   "name": "Applied optimisation: cost, time or profit in one variable",
+   "deciding_idea": "Write the quantity to optimise (cost of a journey, time, profit) from the story as a function of one variable, differentiate, and keep only a root the real situation allows.",
+   "trap": "Minimising the cost per hour instead of the cost per journey (divide by the speed); dropping the fixed cost; keeping a negative or impossible root.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Optimization problems",
+   "subtopic": "Applied optimisation: cost, profit, revenue and time",
+   "variants": [
+    "running cost a + b v^2 per hour: most economical speed for a fixed distance (level 3)",
+    "profit = revenue - cost from a demand law: units for maximum profit (level 2)",
+    "least time to reach a point with two different speeds on two stretches (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (NCERT applied maxima-minima); Bhokal has this subtopic but its only tagged question (Q103) is pure algebra",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 139,
+  "real_mix": {
+   "easy": 5,
+   "medium": 40,
+   "hard": 55
+  },
+  "real_pic_share": 1,
+  "anchor_mix": {
+   "easy": 5,
+   "medium": 41,
+   "hard": 54
+  },
+  "n_anchors": 37,
+  "types_in_scope": 39,
+  "types_test_count_2": 8,
+  "questions_if_all_asked": 47,
+  "types_picture_yes": 0,
+  "types_picture_depends": 1
+ }
+}

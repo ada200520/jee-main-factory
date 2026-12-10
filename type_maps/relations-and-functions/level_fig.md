@@ -1,0 +1,57 @@
+# Relations and Functions: toughness and pictures
+
+Real JEE Main 2019-26: 145 questions, easy/medium/hard 4/45/51 %, pictures 0%. Anchors (46 types): 4/46/50 %. In scope 48 types, 11 asked twice -> 59 questions if every type is asked; pictures: yes 0 types, depends 0.
+
+Bhokal levels: easy = 1-2, medium = 3, hard = 4-5 (= our L1-2 / L3 / L4). Write each question EXACTLY AS HARD AS its anchor.
+
+| type | topic > subtopic | map level | real E/M/H | picture | x | anchor (level, year, picture) |
+|---|---|---|---|---|---|---|
+| RF01 Substituting a value or a related expression into the formul | Function basics and domain > Meaning of a function and evaluating it at given v | 2-3 | 0/4/0 | no 0% | 1 | jee-hostserver001-1l6jeicx4 (medium, 2022, no fig) |
+| RF35 Function defined only at whole numbers (nPr, nCr): finite do | Function basics and domain > Meaning of a function and evaluating it at given v | 2-3 | 0/1/0 | no 0% | 1 | jee-hostserver001-twJaTXmPzxEKgG6b (medium, 2004, no fig) |
+| RF02 Pair-sum symmetry f(x) + f(a - x) = constant in a long sum | Function basics and domain > Meaning of a function and evaluating it at given v | 3-4 | 0/0/5 | no 0% | 2 | jee-hostserver001-m6ulvpm1 (hard, 2025, no fig) |
+| RF03 Domain: roots, fractions and modulus (intersect every condit | Function basics and domain > Domain of algebraic functions: roots, fractions an | 1-3 | 1/2/0 | no 0% | 1 | jee-hostserver001-m9e5j1ha (medium, 2025, no fig) |
+| RF36 Domain with the greatest integer [x] alone: solve for the in | Function basics and domain > Domain of algebraic functions: roots, fractions an | 2-4 | 0/1/1 | no 0% | 1 | pyq-jm-2021-07-20-s1-mat-12 (hard, 2021, no fig) |
+| RF04 Domain: logarithms (argument, base and nested layers) | Function basics and domain > Domain of logarithmic and exponential functions, i | 2-4 | 0/3/3 | no 0% | 2 | pyq-jm-2026-04-02-s1-q21 (hard, 2026, no fig) |
+| RF05 Domain: sin^-1 or cos^-1 of an expression (-1 <= g(x) <= 1), | Function basics and domain > Domain of trigonometric and inverse trigonometric  | 2-4 | 0/2/5 | no 0% | 2 | pyq-jm-2026-01-22-s1-q06 (hard, 2026, no fig) |
+| RF06 Domain: cosec^-1 or sec^-1 (needs |g(x)| >= 1, the opposite  | Function basics and domain > Domain of trigonometric and inverse trigonometric  | 2-3 | 0/2/0 | no 0% | 1 | jee-hostserver001-gQxMfOaeoMVTTKD7A61kmlivagb (medium, 2021, no fig) |
+| RF37 Domain: a condition on the VALUE of an inverse-trig function | Function basics and domain > Domain of trigonometric and inverse trigonometric  | 2-3 | 0/2/0 | no 0% | 1 | pyq-jm-2022-06-29-s1-mat-15 (medium, 2022, no fig) |
+| RF38 Domain when x and [x] sit together inside sin^-1 or cos^-1:  | Function basics and domain > Domain of trigonometric and inverse trigonometric  | 3-4 | 0/0/2 | no 0% | 1 | pyq-jm-2026-04-04-s1-q01 (hard, 2026, no fig) |
+| RF07 Domain and range of f o g: the inner output must fit the out | Composite and inverse functions > Domain and range of a composite function | 3-4 | 0/0/4 | no 0% | 2 | jee-hostserver001-m6srmy6o (hard, 2025, no fig) |
+| RF08 Range of trigonometric expressions (bounded sin and cos) | Range and extreme values > Range of trigonometric expressions | 1-4 | 1/1/1 | no 0% | 1 | jee-hostserver001-luxwcbm5 (medium, 2024, no fig) |
+| RF09 Range of a rational function by y = f(x) and discriminant >= | Range and extreme values > Range of quadratic and rational functions | 2-4 | 0/1/1 | no 0% | 1 | jee-hostserver001-ldo7i3kx (hard, 2023, no fig) |
+| RF10 Range of step-type functions ([x], ceiling, {x}, signum): wo | Range and extreme values > Range of functions with modulus, greatest integer  | 2-4 | 0/2/2 | no 0% | 1 | jee-hostserver001-1ldprz63h (hard, 2023, no fig) |
+| RF11 Range of a log, exponential or inverse-trig of an inner expr | Range and extreme values > Range of exponential, logarithmic and inverse trig | 2-4 | 0/2/1 | no 0% | 1 | jee-hostserver001-1lgoxs5ux (medium, 2023, no fig) |
+| RF12 Greatest and least values by squaring, AM-GM or a known peak | Range and extreme values > Greatest and least values of a function by bounds  | 2-4 | 0/1/1 | no 0% | 1 | jee-hostserver001-ldqy1wog (medium, 2023, no fig) |
+| RF13 Finding the co-domain (or set) that makes f onto: co-domain  | Types of functions > Onto, into and many-one functions: classifying and | 2-4 | 0/1/1 | no 0% | 1 | jee-hostserver001-dfuBeaBmWfo5qPrwGI18hoxe66ijvwpyj7h (medium, 2019, no fig) |
+| RF14 Classifying a real formula function: one-one or many-one, on | Types of functions > Onto, into and many-one functions: classifying and | 2-4 | 0/5/1 | no 0% | 2 | jee-hostserver001-m6v43dd6 (medium, 2025, no fig) |
+| RF15 Classifying a function on the natural numbers given by a rul | Types of functions > Onto, into and many-one functions: classifying and | 1-3 | 1/2/0 | no 0% | 1 | jee-hostserver001-1l56640do (medium, 2022, no fig) |
+| RF16 Image and pre-image of a set under a function | Types of functions > Image and preimage of a set under a function | 2-3 | 0/1/0 | no 0% | 1 | jee-hostserver001-9RGTj3z7ViLdFImDSD3rsa0w2w9jwxrfvb9 (medium, 2019, no fig) |
+| RF17 Counting one-one and many-one functions (nPm, total minus on | Types of functions > Counting functions between finite sets | 2-3 | 0/4/0 | no 0% | 1 | jee2025-jee_main_2025_2201_s2_q06 (medium, 2025, no fig) |
+| RF40 Counting onto functions by inclusion-exclusion | Types of functions > Counting functions between finite sets | 2-4 | 0/1/2 | no 0% | 1 | pyq-jm-2026-01-23-s2-q17 (hard, 2026, no fig) |
+| RF41 Counting functions with a separate condition on each element | Types of functions > Counting functions between finite sets | 1-3 | 1/2/0 | no 0% | 1 | jee-hostserver001-1lsgcodrp (medium, 2024, no fig) |
+| RF18 Counting functions with an equation linking a few values (f( | Types of functions > Counting functions between finite sets | 2-4 | 0/4/3 | no 0% | 2 | jee-hostserver001-lv7v4o17 (medium, 2024, no fig) |
+| RF19 Counting functions under a structural rule (f(mn) = f(m)f(n) | Types of functions > Counting functions between finite sets | 3-4 | 0/0/5 | no 0% | 2 | jee-hostserver001-1ldr7zkxa (hard, 2023, no fig) |
+| RF20 Evaluating a composite directly (right order, then solve or  | Composite and inverse functions > Composite functions: evaluating fog and gof | 2-4 | 0/0/1 | no 0% | 1 | jee-hostserver001-l6ARTWKmS9no4QtJ6Q3rsa0w2w9jx5c382k (hard, 2019, no fig) |
+| RF21 Finding an unknown function from a given composite | Composite and inverse functions > Composite functions: evaluating fog and gof | 2-4 | 0/2/1 | no 0% | 1 | jee-hostserver001-1lgpyd2rn (medium, 2023, no fig) |
+| RF22 Finding the inverse function and using its values | Composite and inverse functions > Finding the inverse function and its values | 2-4 | 0/1/3 | no 0% | 2 | jee-hostserver001-1ldv2y8dq (hard, 2023, no fig) |
+| RF23 One-one and onto behaviour of a composition (invertibility s | Composite and inverse functions > Invertibility: bijection test and one-one or onto  | 1-4 | 1/0/1 | no 0% | 1 | jee-hostserver001-1krzn2o7b (easy, 2021, no fig) |
+| RF24 Repeated composition f^n: find the cycle or the pattern and  | Composite and inverse functions > Repeated compositions and fixed points | 3-4 | 0/1/3 | no 0% | 1 | jee-hostserver001-lv2erz8l (hard, 2024, no fig) |
+| RF44 Self-inverse functions f(f(x)) = x (Mobius with a + d = 0, ( | Composite and inverse functions > Repeated compositions and fixed points | 2-4 | 0/3/2 | no 0% | 1 | jee-hostserver001-jaoe38c1lse52f1r (medium, 2024, no fig) |
+| RF25 Even and odd functions: testing with f(-x) and using the sym | Even-odd and periodic functions > Even and odd functions: testing, properties and de | 1-4 | 0/0/1 | no 0% | 1 | jee-hostserver001-1l6m66fbv (hard, 2022, no fig) |
+| RF45 Writing a function as even part + odd part | Even-odd and periodic functions > Even and odd functions: testing, properties and de | 2-3 | 0/1/0 | no 0% | 1 | jee-hostserver001-7Gxl5AoOoGNHBVk7crwGB (medium, 2019, no fig) |
+| RF26 Period of trigonometric expressions and spotting a non-perio | Even-odd and periodic functions > Periodic functions: period of expressions and peri | 1-3 | 1/1/0 | no 0% | 1 | jee-hostserver001-bIuxRNjZnQV19sc9 (easy, 2002, no fig) |
+| RF27 Additive equation f(x+y) = f(x) + f(y): f(n) = n f(1), then  | Functional equations > Exponential-type equations f(x+y) = f(x)f(y) and a | 1-4 | 1/2/1 | no 0% | 1 | jee-hostserver001-luy9clgk (medium, 2024, no fig) |
+| RF28 Exponential equation f(x+y) = f(x) f(y) (or 2 f(x) f(y)): f( | Functional equations > Exponential-type equations f(x+y) = f(x)f(y) and a | 2-4 | 0/5/2 | no 0% | 2 | pyq-jm-2026-01-22-s2-q18 (medium, 2026, no fig) |
+| RF29 Other functional relations: plug special values or subtract  | Functional equations > Functional equations solved by substituting specia | 3-4 | 0/0/3 | no 0% | 1 | jee-hostserver001-1ldsf1d3h (hard, 2023, no fig) |
+| RF30 f(x) with f of a partner argument (1/x, k/x, 1/(1-x)): repla | Functional equations > Functional equations with f(x) and f of a related  | 2-4 | 0/1/4 | no 0% | 2 | pyq-jm-2026-01-24-s2-q12 (hard, 2026, no fig) |
+| RF31 Polynomial (or given form) fixed by its values or conditions | Functional equations > Determining a function of assumed form from given  | 2-4 | 0/2/3 | no 0% | 1 | jee-hostserver001-1l54ug8v8 (hard, 2022, no fig) |
+| RF46 Quadratic-type equation f(x+y) = f(x) + f(y) + (xy term or c | Functional equations > Determining a function of assumed form from given  | 2-4 | 0/1/3 | no 0% | 1 | jee-hostserver001-m6w9ob7s (hard, 2025, no fig) |
+| RF47 Polynomial with f(x) f(1/x) = f(x) + f(1/x): f(x) = 1 + x^n  | Functional equations > Determining a function of assumed form from given  | 3-4 | 0/0/1 | no 0% | 1 | jee2025-jee_main_2025_2801_s2_q20 (hard, 2025, no fig) |
+| RF32 Equations in [x] and {x}: write x = [x] + {x} and case on th | Special functions and graphs > Fractional part function: values, properties and e | 3-4 | 0/0/1 | no 0% | 1 | jee-hostserver001-lv7v47tt (hard, 2024, no fig) |
+| RF33 Binary operations: closure, associativity, identity | Relations and binary operations > Binary operations: closure, commutativity, associa | 2-3 | 0/1/0 | no 0% | 0 | - (, , no fig) |
+| RF34 Checking a relation for reflexive, symmetric, transitive (eq | Relations and binary operations > Reflexive, symmetric, transitive and equivalence r | 2-3 | 0/1/0 | no 0% | 1 | jee2025-jee_main_2025_2901_s1_q01 (medium, 2025, no fig) |
+| RF39 Composite of piecewise or modulus functions: split by where  | Composite and inverse functions > Composite functions: evaluating fog and gof | 3-4 | 0/1/3 | no 0% | 2 | jee-hostserver001-jaoe38c1lseypzri (hard, 2024, no fig) |
+| RF42 Counting increasing or order-constrained functions: choose t | Types of functions > Counting functions between finite sets | 3-4 | 0/0/2 | no 0% | 1 | pyq-jm-2026-01-21-s1-q08 (hard, 2026, no fig) |
+| RF43 Solving f(x) = f^-1(x): for an increasing f the meeting poin | Composite and inverse functions > Finding the inverse function and its values | 2-4 | 0/0/1 | no 0% | 1 | pyq-jm-2026-04-04-s2-q01 (hard, 2026, no fig) |
+| RF48 Period from a functional condition (f(x+a) = -f(x), f(x) + f | Even-odd and periodic functions > Periodic functions: period of expressions and peri | 2-3 | 0/0/0 | no 0% | 1 | - (, , no fig) |
+| RF49 Sum of greatest-integer terms: find where the value jumps an | Special functions and graphs > Greatest integer function: values and sums | 2-3 | 0/0/0 | no 0% | 1 | - (, , no fig) |

@@ -1,0 +1,1359 @@
+{
+ "chapter": "Differential Equations",
+ "subject": "Mathematics",
+ "slug": "differential-equations",
+ "source": "type_maps/differential-equations/types.json (final map; in_syllabus of DE03, DE04, DE34 set to \"no\", see changes)",
+ "T_in_scope": 42,
+ "N": 30,
+ "duration_minutes": 120,
+ "N_rule": "nearest ten of 42/1.25 = 33.6 -> 30",
+ "combos": [
+  [
+   "DE01",
+   "DE32"
+  ],
+  [
+   "DE06",
+   "DE28"
+  ],
+  [
+   "DE09",
+   "DE31"
+  ],
+  [
+   "DE10b",
+   "DE24"
+  ],
+  [
+   "DE14",
+   "DE25a"
+  ],
+  [
+   "DE11a",
+   "DE13"
+  ],
+  [
+   "DE11b",
+   "DE27"
+  ],
+  [
+   "DE11c",
+   "DE30"
+  ],
+  [
+   "DE15",
+   "DE23b"
+  ],
+  [
+   "DE16a",
+   "DE25b"
+  ],
+  [
+   "DE18c",
+   "DE29"
+  ],
+  [
+   "DE20",
+   "DE23a"
+  ]
+ ],
+ "out_of_test": [
+  {
+   "id": "DE02",
+   "name": "Order and degree of the DE of a given family (needs the elimination)",
+   "reason": "order and degree of the DE of a family = formation of DEs (dropped from the 2024 NTA text); last asked 2021, so OUT by the owner rule (keep only if asked since 2024)"
+  },
+  {
+   "id": "DE33",
+   "name": "Order = number of essential arbitrary constants (combine dependent constants first)",
+   "reason": "order = number of essential constants = formation of DEs (dropped from the 2024 NTA text); never asked (n_all 0), so OUT"
+  }
+ ],
+ "merged": [
+  {
+   "id": "DE18a",
+   "into": "DE16a",
+   "reason": "P = k g'/g with IF = g^k is one deciding idea (audit 28 Nov); scored once, in Q13"
+  }
+ ],
+ "dropped": [],
+ "changes_to_map": [
+  "DE18a merged into DE16a (same deciding idea: P = k g'/g, IF = g^k); its slot now tests DE26 (uniqueness), which Q5 did not really test.",
+  "DE03, DE04 (formation of DEs) and DE34 (second-order equation): in_syllabus \"yes\" -> \"no\" (not in the 2024 NTA text); kept because asked in 2024 / 2024 / 2025; tagged beyond_nta_text."
+ ],
+ "types": [
+  {
+   "id": "DE07",
+   "name": "Plain variable separable with a condition",
+   "deciding_idea": "Put all y with dy and all x with dx, integrate both sides, fix the constant (or read the slope) from the given point.",
+   "trap": "Losing the constant or the modulus, wrong partial fractions, discarding constant solutions (y=0, y=3) when told the slope is never zero.",
+   "level": "2",
+   "shape": "chain",
+   "n_all": 16,
+   "n_2019_26": 15,
+   "years": {
+    "2017": 1,
+    "2020": 3,
+    "2021": 2,
+    "2022": 1,
+    "2024": 5,
+    "2025": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 9.686,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3DimCCnBbdBvLDmU",
+    "jee-hostserver001-Alm5jY7wF8yGlWtkEhjgy2xukfg6y95k",
+    "jee-hostserver001-F9aA9i4QzNhF9tJ7FRjgy2xukewqnyxo",
+    "jee-hostserver001-tmiZPxBRjz9RFOLOorjgy2xukf0wlgsw",
+    "jee-hostserver001-1krpwxwmo",
+    "pyq-jm-2021-07-25-s2-q86",
+    "jee-hostserver001-1l54b68mh",
+    "jee-hostserver001-jaoe38c1lscnd6h3",
+    "jee-hostserver001-jaoe38c1lsf0v366",
+    "jee-hostserver001-luy6z5jr",
+    "jee-hostserver001-lv5grwhw",
+    "jee-hostserver001-lvb29503",
+    "jee-hostserver001-m6srmyj6",
+    "jee2025-jee_main_2025_2301_s1_q16",
+    "pyq-jm-2026-04-02-s1-q17",
+    "pyq-jm-2026-04-02-s1-q20"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 5
+  },
+  {
+   "id": "DE15",
+   "name": "Linear first-order with easy P (constant, k/x, k/(x-a), 1/x^2)",
+   "deciding_idea": "Divide so that y' has coefficient 1, read P; IF = e^(kx), x^k, (x-a)^k or e^(-1/x); y.IF = int Q.IF dx (often the left side is already d(x^k y)).",
+   "trap": "Not normalising the coefficient of y'; sign of P when the y term is on the right; P = 1/x^2 giving e^(-1/x), not a power; by-parts constant.",
+   "level": "2",
+   "shape": "chain",
+   "n_all": 17,
+   "n_2019_26": 17,
+   "years": {
+    "2019": 4,
+    "2020": 1,
+    "2021": 5,
+    "2023": 1,
+    "2024": 3,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 8.671,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-4oqPlOolimDvLDBtcZSne",
+    "jee-hostserver001-gfALgYQ98fXlovzfMCNBL",
+    "jee-hostserver001-m4gBqYct3UWqiju5XSOgB",
+    "jee-hostserver001-whv5C9v72fNRcGazLVCKP",
+    "jee-hostserver001-ZIxbIoXkm0TQKzuPeRjgy2xukf7fd26d",
+    "jee-hostserver001-1krrtqgzm",
+    "jee-hostserver001-1krzqf052",
+    "jee-hostserver001-1ktelne7i",
+    "jee-hostserver001-1kto2tuh8",
+    "jee-hostserver001-bKLPl8x59ic5sk0Yvo1kls4nhfs",
+    "jee-hostserver001-1ldyb0ayc",
+    "jee-hostserver001-lsapuxwg",
+    "jee-hostserver001-lv0vxdf0",
+    "jee-hostserver001-lv7v4l5j",
+    "jee2025-jee_main_2025_2401_s2_q03",
+    "pyq-jm-2026-01-23-s1-q13",
+    "pyq-jm-2026-01-28-s2-q07"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 26
+  },
+  {
+   "id": "DE17",
+   "name": "Linear in x: treat x as the dependent variable, dx/dy + P(y) x = Q(y)",
+   "deciding_idea": "y appears non-linearly (y^2, tan^-1 y, log y) but x appears only to the first power: write dx/dy + P(y)x = Q(y) and use the IF in y (1/y, e^(tan^-1 y), e^(-1/y), (ln cos y)^3, sqrt(ln(y+2))).",
+   "trap": "Forcing y as the dependent variable; inverting dy/dx wrongly; a hard IF in y on top (ln of a function).",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 14,
+   "n_2019_26": 12,
+   "years": {
+    "2003": 1,
+    "2017": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 2,
+    "2023": 2,
+    "2024": 1,
+    "2025": 4
+   },
+   "last": 2025,
+   "importance": 7.423,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-40MGPqbhsQ7TtAf7",
+    "jee-hostserver001-GpKQ8v7At6kinAXrSFQ1D",
+    "jee-hostserver001-bnqqrySjL2UYF3KIS73rsa0w2w9jx61ln0t",
+    "jee-hostserver001-nXpEQlCFiYbA3EetYk7k9k2k5fmqk1a",
+    "jee-hostserver001-1ktfzz14c",
+    "jee-hostserver001-1l56r5w5b",
+    "jee-hostserver001-1l5c1gfi6",
+    "jee-hostserver001-1lgyq0yd0",
+    "jee-hostserver001-lgnwbvoh",
+    "jee-hostserver001-lsan508v",
+    "jee-hostserver001-m6qvb5pc",
+    "jee-hostserver001-m6rp5p19",
+    "jee2025-jee_main_2025_2201_s1_q13",
+    "jee2025-jee_main_2025_2201_s2_q19"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 15
+  },
+  {
+   "id": "DE16a",
+   "name": "Linear with P = k tan x or k cot x: IF = sec^k x / sin^k x (or the left side is already (y sin x)')",
+   "deciding_idea": "Divide by cos x or sin x so that y' has coefficient 1; P = k tan x gives IF = sec^k x, P = k cot x gives sin^k x; often the left side is already the derivative of y.sin x or y.cos x.",
+   "trap": "e^(int tan x) = sec x, not cos x; P = -tan x; a disguised P such as 1/(sin x cos x) or tan x + 1/x (IF = x sec x); by-parts on the right side.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 12,
+   "n_2019_26": 11,
+   "years": {
+    "2018": 1,
+    "2019": 2,
+    "2020": 1,
+    "2021": 2,
+    "2023": 2,
+    "2024": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 6.419,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-pTriHBV8FwZPwKpL",
+    "jee-hostserver001-99dcQh1k3EskUV7L8m18hoxe66ijvwuqtuw",
+    "jee-hostserver001-WM9oDlLJMOCMmXalVp3rsa0w2w9jx2e44h5",
+    "jee-hostserver001-lY7025GtrZtfgaBgayjgy2xukfqbmwrl",
+    "jee-hostserver001-kpDSmbBYYMbv7EOUwD1kmivvbvq",
+    "jee-hostserver001-lFggJKW2JqxolmUfMm1kmkni3ai",
+    "jee-hostserver001-1ldonlzbl",
+    "jee-hostserver001-1lh23pwxa",
+    "jee-hostserver001-jaoe38c1lse53x0f",
+    "jee-hostserver001-m6qhow2e",
+    "jee2025-jee_main_2025_2401_s2_q25",
+    "pyq-jm-2026-04-05-s2-q25"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 13
+  },
+  {
+   "id": "DE11a",
+   "name": "Homogeneous: ratio of same-degree polynomials, y = vx (or x = vy)",
+   "deciding_idea": "Every term of numerator and denominator has the same degree (2 or 3): put y = vx (x = vy when dx/dy is simpler), separate, integrate in v by partial fractions or f'/f, put v = y/x back.",
+   "trap": "Cubic over cubic with a partial-fraction step; y(1) = 0 making v = 0 at the start; the x = vy choice when the y^2 term multiplies dx; the answer asked as 'value of x where y = e'.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 13,
+   "n_2019_26": 11,
+   "years": {
+    "2008": 1,
+    "2018": 1,
+    "2019": 1,
+    "2020": 2,
+    "2022": 3,
+    "2023": 3,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.575,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-66nkD6pi4hLZiTbu",
+    "jee-hostserver001-VuYSuUBxWNrRV8TBiQUqF",
+    "jee-hostserver001-6DatEBrFx1erLJNC8l48B",
+    "jee-hostserver001-7QEBB1pQGhFomq6Gq07k9k2k5khh7r2",
+    "jee-hostserver001-CJeQnQDQYP7JggZKtwjgy2xukezevy28",
+    "jee-hostserver001-1l59kklkn",
+    "jee-hostserver001-1l5aj3huu",
+    "jee-hostserver001-1l6f3egjv",
+    "jee-hostserver001-1ldwwrqe8",
+    "jee-hostserver001-ldoa5dpt",
+    "jee-hostserver001-ldqy3vn1",
+    "jee-hostserver001-luy6z4dh",
+    "pyq-jm-2026-04-02-s2-q20"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 9
+  },
+  {
+   "id": "DE29",
+   "name": "Integral equation: differentiate to get a DE (initial value hidden in the equation)",
+   "deciding_idea": "Differentiate both sides (Leibniz) to remove the integral, read the initial value by putting x = lower limit in the original equation, then solve the first-order DE.",
+   "trap": "A given f(1) that is redundant or must agree with the hidden value; x inside the integrand (int (x-t)f(t)dt) needing expansion first; wrong Leibniz term.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2022": 1,
+    "2023": 1,
+    "2025": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.172,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5aihggo",
+    "jee-hostserver001-1lgxw1kmc",
+    "jee-hostserver001-m6ulvps6",
+    "jee-hostserver001-m9fnuqvz",
+    "jee2025-jee_main_2025_2401_s1_q22",
+    "pyq-jm-2026-01-22-s1-q03"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 27
+  },
+  {
+   "id": "DE18d",
+   "name": "Linear: the integral of P is not a log, so IF = e^(g(x)) (e^(tan^-1 x), e^(2 sqrt x), e^((sin^-1)^2/2))",
+   "deciding_idea": "P = 1/(1+x^2), 1/sqrt x, sin^-1(x/2)/sqrt(4-x^2): int P is g(x) itself, IF = e^g, and the right side is integrated with the substitution t = g(x).",
+   "trap": "Writing the IF as tan^-1 x instead of e^(tan^-1 x); not substituting t = g(x) in the right-side integral (it needs by-parts in t).",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2024": 1,
+    "2025": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.89,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lvc58e2y",
+    "jee-hostserver001-m6rj1w7b",
+    "jee2025-jee_main_2025_2801_s2_q23",
+    "jee-hostserver001-m9d95rpt",
+    "pyq-jm-2026-01-21-s1-q18"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 18
+  },
+  {
+   "id": "DE21",
+   "name": "Equation linear in a function of y: z = e^y, sin y, tan y, cos y, x ln x",
+   "deciding_idea": "f'(y) y' + P f(y) = Q: substitute z = f(y) (e^y, e^(sin y), tan y, cos y, or u = x ln x) to get a linear equation in z.",
+   "trap": "Substituting z = y; missing the chain-rule factor; wrong multiplier (divide by cos^2 y, multiply by sin y).",
+   "level": "3-4",
+   "shape": "chain",
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2020": 1,
+    "2021": 3,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.647,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-f8xBCCaONb1L3fooym7k9k2k5e4i3rk",
+    "jee-hostserver001-1krw1vsqv",
+    "jee-hostserver001-pUtaxcN4gjjvU9lCae1kluhugkr",
+    "pyq-jm-2021-08-26-s2-q68",
+    "jee-hostserver001-1lh2y4an3",
+    "jee-hostserver001-lv3ve44l",
+    "jee-hostserver001-m9fnushf",
+    "pyq-jm-2026-01-28-s1-q05"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 22
+  },
+  {
+   "id": "DE25b",
+   "name": "Definite integral of the solution, usually over symmetric limits (second ask on a solved DE)",
+   "deciding_idea": "Solve, split y(x) into odd and even parts, drop the odd part over [-a, a] and integrate the rest; or use a given value of the integral to fix a parameter.",
+   "trap": "Integrating the odd part; a wrong constant from the condition at 0; sqrt(1-x^2) pieces needing x = sin t; also counts under the solving type.",
+   "level": "3-4",
+   "shape": "chain",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 1,
+    "2022": 2,
+    "2025": 3
+   },
+   "last": 2025,
+   "importance": 4.147,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s2-q78",
+    "jee-hostserver001-1l55hnalo",
+    "pyq-jm-2022-07-26-s2-mat-10",
+    "jee-hostserver001-m6rp5uzy",
+    "jee-hostserver001-m9dom6h0",
+    "jee2025-jee_main_2025_2201_s2_q25"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 13
+  },
+  {
+   "id": "DE20",
+   "name": "Bernoulli equation y' + Py = Q y^n",
+   "deciding_idea": "Divide by y^n and substitute z = y^(1-n) (or the same with x as dependent variable, or after t = tan x) to reach a linear equation.",
+   "trap": "Not recognising the y^n term; wrong exponent in z = y^(1-n); sign of the new P.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 12,
+   "n_2019_26": 8,
+   "years": {
+    "2004": 1,
+    "2010": 1,
+    "2016": 2,
+    "2019": 1,
+    "2021": 3,
+    "2023": 3,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 3.619,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-16rF0FrylxZOUJ23",
+    "jee-hostserver001-D1AbY8Kr3F4ppiWw",
+    "jee-hostserver001-Pbkc9ctwhFJQbquk",
+    "jee-hostserver001-rnmxkZT2jG9mNT3hkCdZl",
+    "jee-hostserver001-w6OVOrATIUVFYzelDa3rsa0w2w9jxad1o9s",
+    "jee-hostserver001-OYJBP5zm1ymXBECXsW1kmm2hyx0",
+    "jee-hostserver001-wCQAbEV5LRYfKdBkJK1klta5pz7",
+    "pyq-jm-2021-02-26-s2-mat-A06",
+    "jee-hostserver001-1ldo6zp5b",
+    "jee-hostserver001-1ldv2gz1b",
+    "jee-hostserver001-1lgreaalg",
+    "jee-hostserver001-jaoe38c1lsd4y5kd"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 21
+  },
+  {
+   "id": "DE16b",
+   "name": "Linear with P = k sec^2 x (or k cos x): IF = e^(k tan x) (or e^(k sin x))",
+   "deciding_idea": "P is the derivative of tan x or sin x: IF = e^(k tan x) / e^(k sin x); integrate the right side with t = tan x (or sin x), usually by parts in t.",
+   "trap": "3tan^2 x + 3 is 3sec^2 x; writing the IF as tan x; forgetting the sec^2 x needed for the substitution.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.46,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-6tKArwY0tvD0aNwYof3rsa0w2w9jwxjytgt",
+    "jee-hostserver001-m9e5j2ai",
+    "jee-hostserver001-m9gxgead",
+    "pyq-jm-2026-01-21-s2-q08"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 14
+  },
+  {
+   "id": "DE18b",
+   "name": "Linear: rational P that needs cancelling or partial fractions before integrating",
+   "deciding_idea": "P is a ratio of polynomials (or fractional powers): cancel the common factor or split into partial fractions, integrate term by term, and the IF is a product/quotient of simple factors such as sqrt((x-1)/(x+1)) or x^5/(x^5+1).",
+   "trap": "A common factor that cancels to k/x (x + x^(1/4) over x^2 + x^(5/4)); a cubic denominator to factorise; sign of (1-x^2) for x>2; the modulus in |x-1|.",
+   "level": "3-4",
+   "shape": "chain",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 2,
+    "2022": 2,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.237,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-zgBCh2waK1nNexvl3j1kmkmayl5",
+    "pyq-jm-2021-07-27-s2-mat-13",
+    "jee-hostserver001-1l6nmgd64",
+    "jee-hostserver001-1l6reeqh6",
+    "jee-hostserver001-1lgsvopsl",
+    "pyq-jm-2026-04-06-s1-q25"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 17
+  },
+  {
+   "id": "DE08",
+   "name": "Hidden separable: factorise, index laws or an identity first",
+   "deciding_idea": "The right side is a product f(x)g(y) only after factorising ((1+x^2)(1+y^2), (x-1)(y+1)), splitting a^(x+y)=a^x a^y, using sin(A+B)+sin(A-B), exponentiating log(y')=3x+4y, or seeing d(y+2^y).",
+   "trap": "Trying to separate before factorising; mis-splitting exponentials; missing that the numerator is the derivative of the denominator.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 10,
+   "n_2019_26": 10,
+   "years": {
+    "2020": 2,
+    "2021": 7,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 3.228,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-FcgPlMWlchDinxtwe8jgy2xukfuup2te",
+    "jee-hostserver001-MGtqO8KBavSCQxZMCxjgy2xukf49d1w5",
+    "jee-hostserver001-1krtc61w8",
+    "jee-hostserver001-1ks08wi98",
+    "jee-hostserver001-1ks0d8x6g",
+    "jee-hostserver001-1ktiqwm6u",
+    "jee-hostserver001-1ktk7ci6b",
+    "jee-hostserver001-LuPXuk1HHbq1nBRiX91kmjaiiev",
+    "pyq-jm-2021-07-27-s2-mat-10",
+    "jee-hostserver001-1l57od20u"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 6
+  },
+  {
+   "id": "DE18c",
+   "name": "Linear: P = k/(x ln x) or g'/(g ln g), so IF = (ln g)^k",
+   "deciding_idea": "See that 1/(x ln x) is the derivative of ln(ln x): IF = ln x, sqrt(ln x) for ln x^2, (ln cos x)^k, ln(tan x^2).",
+   "trap": "ln x^2 = 2 ln x gives k = 1/2 (IF = sqrt(ln x)); the condition is given at x = 1/e or x = 1 where ln x is negative or zero; nested log of a trig function.",
+   "level": "3-4",
+   "shape": "chain",
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2015": 1,
+    "2022": 1,
+    "2023": 2,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.159,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3IxYLRiMUbRQ20y2",
+    "jee-hostserver001-1ldsej5cp",
+    "jee-hostserver001-1lh00e9y0",
+    "jee-hostserver001-lvc57baa",
+    "jee-hostserver001-m6qhjxed",
+    "jee-hostserver001-1l6jeco5d"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 27
+  },
+  {
+   "id": "DE18f",
+   "name": "Linear: P is a sum of two pieces, so the IF is a product",
+   "deciding_idea": "Split P into (constant) + f'/f or f1'/f1 + f2'/f2 (2 + 2/(x-1), 8 + 4cot 2x, the log-derivative of (x^2+e^x)/x^2): IF = e^(ax) f^k or f1.f2 (or a quotient).",
+   "trap": "Treating an improper fraction 2x/(x-1) as a pure log-derivative; missing that a messy P is the log-derivative of a quotient; losing one factor of the IF.",
+   "level": "4",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.069,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l54trkcq",
+    "jee-hostserver001-1l6m5qs9v",
+    "jee-hostserver001-m9e5j6bm",
+    "pyq-jm-2026-04-04-s2-q19"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 20
+  },
+  {
+   "id": "DE24",
+   "name": "Maximum, minimum or monotonic behaviour of the solution (second ask on a solved DE)",
+   "deciding_idea": "Solve for y(x), then set y' = 0 (the DE itself gives y' at any point), check the sign change and evaluate y or the asked expression there.",
+   "trap": "Max versus min not checked; a critical point outside the domain or interval; asking about z(x) = x^2 y - e^x instead of y; also counts under the solving type.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2022": 3,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.016,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-rJ5WtqxjQSBlMYGc2qARC",
+    "jee-hostserver001-14bMOFYlViUBQmzhHc1kmhz8mfm",
+    "jee-hostserver001-1l58fd3hx",
+    "jee-hostserver001-1l5aiqgx8",
+    "jee-hostserver001-1l6gifynu",
+    "pyq-jm-2026-01-23-s2-q25"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 8
+  },
+  {
+   "id": "DE10a",
+   "name": "Substitution v = ax + by + c to make it separable (includes parallel-line ratios)",
+   "deciding_idea": "A linear combination (x-y, y+3x, y-x, x+y+2, 2x+3y) repeats: put v = that combination, dv/dx = a + b dy/dx, and the equation separates (or becomes Bernoulli in v).",
+   "trap": "Forgetting the 'a' in dv/dx; (a1x+b1y+c1)/(a2x+b2y+c2) with a1/a2 = b1/b2 (parallel lines: no shift of origin possible); leaving v in the answer; a max/min ask on top.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2024": 3
+   },
+   "last": 2024,
+   "importance": 2.72,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-SLAMDiu8qktuVsRJRGr1U",
+    "jee-hostserver001-CQkbH0sdSO5KhngAxZjgy2xukfak59l5",
+    "jee-hostserver001-1krvymhco",
+    "jee-hostserver001-lsaoufup",
+    "jee-hostserver001-lsbld6tf",
+    "jee-hostserver001-lv2erh30"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 7
+  },
+  {
+   "id": "DE06",
+   "name": "dy/dx = f(x) only: the differential equation is trivial, the integral is the question",
+   "deciding_idea": "After rearranging there is no y on the right: integrate once; the work is simplifying the integrand (half-angle of cos^-1, a quartic that is (x^2+x+1)^2+1, e^x substitution) and using the given point; includes rate word problems with dV/dt = f(t).",
+   "trap": "Integrating before simplifying; dropping the constant; in word problems, using the rate formula as the value.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 7,
+   "n_2019_26": 5,
+   "years": {
+    "2011": 1,
+    "2013": 1,
+    "2021": 1,
+    "2022": 2,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.517,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2QP8dFoEGMElvV1X",
+    "jee-hostserver001-DbbeUvxqz32HCdYr",
+    "pyq-jm-2021-07-20-s2-mat-21",
+    "jee-hostserver001-1l58asnrg",
+    "jee-hostserver001-1l6dvizf8",
+    "jee-hostserver001-1lsgaiiyb",
+    "jee-hostserver001-lv0vxcw0"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 4
+  },
+  {
+   "id": "DE25a",
+   "name": "Area bounded by the solved curve (second ask on a solved DE)",
+   "deciding_idea": "Solve, recognise the curve (circle, parabola, x sin(ln x), a line pair) and get the area by geometry (pi r^2, parabola-chord) or by integrating between its roots; a given area can fix the constant.",
+   "trap": "Solving for a circle and then integrating instead of using pi r^2; wrong roots or sign of the region; the area being the given datum, not the ask; also counts under the solving type.",
+   "level": "3-4",
+   "shape": "chain",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2021": 4,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.463,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krpvi530",
+    "jee-hostserver001-4O6TNg78va9YhAAeY01kmm45bsy",
+    "jee-hostserver001-HhbaQBEeiFLbPqxKu21kmhzaf0v",
+    "jee-hostserver001-VXhDzKmEPb3kiJilUw1kmiwnrph",
+    "jee-hostserver001-1ldonc42m",
+    "jee-hostserver001-lv9s20im"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 25
+  },
+  {
+   "id": "DE11b",
+   "name": "Homogeneous: y/x sits inside a log or trig function",
+   "deciding_idea": "The equation contains log y - log x, sin(y/x), cos(y/x) or tan(y/x): it is dy/dx = F(y/x) even though it is not a polynomial ratio; y = vx (or x = vy for sin(x/y)) leaves an easy integral.",
+   "trap": "Not combining log y - log x into log(y/x); the dx/dy form with x/y; the constant written inside the answer as alpha/2.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2005": 1,
+    "2024": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.289,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-HRaARJOMPWqSETh4",
+    "jee-hostserver001-jaoe38c1lse5genw",
+    "jee-hostserver001-jaoe38c1lsfknrcy",
+    "jee-hostserver001-m6t9xsxp"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 10
+  },
+  {
+   "id": "DE28",
+   "name": "Functional equation f(x+y)=..., f(xy)=... gives an exponential or constant",
+   "deciding_idea": "Put special values (y = 0, x = 0) to get f' = c f (so f = e^(cx)) or f constant; then use the resulting function (sum, area, DE for y).",
+   "trap": "Not determining f(0)/f'(0); trying to guess a polynomial; missing that f(0) != 0 forces f = 1.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-nQ2qPM0JLVO25SzPZYJlB",
+    "jee-hostserver001-m6qvazd8",
+    "jee-hostserver001-m6qvbcmp"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 4
+  },
+  {
+   "id": "DE09",
+   "name": "Exponential growth, decay and cooling: dy/dt = k(y - c)",
+   "deciding_idea": "Autonomous linear rate law: y - c = A e^(kt); get k from a second condition; the equilibrium c shifts the variable.",
+   "trap": "Using y = A e^(kt) without shifting by c; sign of k; log algebra when t is asked from a ratio.",
+   "level": "2",
+   "shape": "chain",
+   "n_all": 7,
+   "n_2019_26": 4,
+   "years": {
+    "2011": 1,
+    "2012": 1,
+    "2014": 1,
+    "2021": 2,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.083,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-MRSMdUCqIIT55v0x",
+    "jee-hostserver001-8gKnz0SCzC0mtk67",
+    "jee-hostserver001-FCSYRKqNo2ber6iq",
+    "jee-hostserver001-XwxnZARFYQL78w2sdv1kluh41v8",
+    "jee-hostserver001-vjTquFf7G6Ehes6d2o1klretipy",
+    "jee-hostserver001-jaoe38c1lsd4l5na",
+    "jee-hostserver001-lsbkktpn"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 24
+  },
+  {
+   "id": "DE11c",
+   "name": "Homogeneous with a radical: x dy - y dx = sqrt(x^2 +/- y^2) dx",
+   "deciding_idea": "Degree-1 homogeneous with sqrt(x^2 + y^2), sqrt(y^2 + 16x^2) or sqrt(x^2 - y^2): y = vx gives dv/sqrt(1+v^2) or dv/sqrt(1-v^2), so ln(v + sqrt(1+v^2)) = ln x + c or sin^-1 v = ln x + c.",
+   "trap": "Taking sqrt(x^2) = x without the x > 0 condition; wrong standard integral; clearing the radical to get y explicitly (y + sqrt(x^2+y^2) = c x^2).",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.069,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l544jesq",
+    "jee-hostserver001-1l6m54xbg",
+    "pyq-jm-2026-01-22-s1-q11"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 11
+  },
+  {
+   "id": "DE23b",
+   "name": "Long-run or end-point limit of the solution (second ask on a solved DE)",
+   "deciding_idea": "Solve fully, then take the limit as x -> infinity or 0+ by comparing growth of the terms; the limit can be the same for every value of the constant.",
+   "trap": "Wrong dominant term; the special case alpha = beta in e^(-alpha t) versus e^(-beta t); 0 x infinity forms such as x f(1/x) or e^x y(x); also counts under the solving type.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2022": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.643,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-rgDzuaCRMrRjOzCFUmhTo",
+    "jee-hostserver001-1l6p1qk2v",
+    "jee-hostserver001-1ldsuyode",
+    "jee-hostserver001-1ldu5k41z"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 26
+  },
+  {
+   "id": "DE03",
+   "name": "Forming the DE of a one-parameter family",
+   "deciding_idea": "Differentiate once and eliminate the single parameter (including families defined by geometry: circles through two points, centre on a line, y^2=4a(x+a)).",
+   "trap": "Leaving the parameter in, sign slips while eliminating, taking two constants when the geometry leaves only one.",
+   "level": "2",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.377,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-18-s1-q74",
+    "pyq-jm-2022-07-28-s2-mat-12",
+    "jee-hostserver001-lv9s20hz"
+   ],
+   "beyond_nta_text": true,
+   "test_q": 2
+  },
+  {
+   "id": "DE23a",
+   "name": "The condition is a limit or 'stays finite' statement: it fixes the constant",
+   "deciding_idea": "Write the general solution, then choose c so that the stated limit holds (kill the growing term e^x or e^(3x), or match lim x.y(x) = 1); only then evaluate.",
+   "trap": "Hunting for a point condition; keeping the growing term; using the given y(0) to fix c when it actually fixes another parameter (alpha).",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.377,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-26-s1-q76",
+    "jee-hostserver001-1l6i02qdj",
+    "jee-hostserver001-luxweoxi"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 21
+  },
+  {
+   "id": "DE18e",
+   "name": "Linear: int P is too hard to do directly; the exponent on the right side gives the IF",
+   "deciding_idea": "The right side carries e^(h(x)): differentiate h to confirm h' = -P (or +P), so IF = e^(-h) (or e^(h)) and the product y.IF integrates at once.",
+   "trap": "Trying to integrate P head-on (2cos^4 x - cos 2x in a denominator, x^5 tan^-1(x^3)/(1+x^6)^(3/2)); sign of the exponent; e^x(x^2-2) needing int e^x(f+f').",
+   "level": "4",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.331,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l58ffh9e",
+    "pyq-jm-2022-06-29-s1-mat-02",
+    "jee-hostserver001-1ldr6om0l"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 19
+  },
+  {
+   "id": "DE22",
+   "name": "Slope of the tangent or normal is stated in words: write the DE and solve",
+   "deciding_idea": "Tangent slope = dy/dx, normal slope = -dx/dy; 'proportional to' brings an extra constant fixed by a second point; all normals through a fixed point means a circle centred there.",
+   "trap": "Giving the slope of the NORMAL so that students set it equal to dy/dx; two unknowns (k and c) needing both points.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 1.147,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-26-s2-mat-08",
+    "pyq-jm-2022-06-24-s2-mat-19",
+    "pyq-jm-2022-07-25-s2-mat-11"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 29
+  },
+  {
+   "id": "DE13",
+   "name": "Non-parallel linear-fractional equation: shift of origin",
+   "deciding_idea": "dy/dx = (a1x+b1y+c1)/(a2x+b2y+c2) with intersecting lines: shift the origin to the intersection (h,k); the equation becomes homogeneous.",
+   "trap": "Solving the intersection wrongly; using y = vx before shifting; sign slips in the log/tan^-1 constants.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.05,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6reae56",
+    "jee-hostserver001-jaoe38c1lscot4sr"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 9
+  },
+  {
+   "id": "DE14",
+   "name": "Linear-fractional DE whose solution must be a circle (fix the parameters)",
+   "deciding_idea": "The DE is exact; the solution is a circle only when the x^2 and y^2 coefficients are equal and there is no xy term, which fixes the constants; then use centre and radius.",
+   "trap": "Trying to solve for the curve first; missing the exactness; not using the through-point condition after the circle condition.",
+   "level": "4",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.05,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-27-s1-mat-04",
+    "jee-hostserver001-lvb294oh"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 25
+  },
+  {
+   "id": "DE34",
+   "name": "Second-order equation reduced to first order (f'' = f, y'' = g(x))",
+   "deciding_idea": "f'' = f: put g = f' + f (g' = g, so g = A e^x) or multiply by 2f' to get (f')^2 = f^2 + c, then solve the first-order equation with f(0), f'(0); y'' = g(x): integrate twice with two conditions.",
+   "trap": "Using only one condition; picking the wrong sign of f' (f' >= 0 is given for that); oddness f(0) = 0 already used.",
+   "level": "4",
+   "shape": "chain",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2025 (Q203), asked under the rationalised syllabus although second-order equations are not listed: unsure, see notes.",
+   "question_ids": [
+    "jee2025-jee_main_2025_02apr_s1_q21"
+   ],
+   "beyond_nta_text": true,
+   "test_q": 30
+  },
+  {
+   "id": "DE04",
+   "name": "Forming the DE of a two-parameter family (second order)",
+   "deciding_idea": "Count the truly free constants (fixed latus rectum leaves only h,k; y=c1 f(x)+c2), differentiate twice and eliminate both; y=c1 f+c2 gives y''/y' = f''/f'.",
+   "trap": "Differentiating only once, treating a fixed quantity (latus rectum length) as a free constant, not finding f(x) first when it is defined by an area.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.968,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-27-s2-q72",
+    "pyq-jm-2024-04-08-s1-mat-06"
+   ],
+   "beyond_nta_text": true,
+   "test_q": 3
+  },
+  {
+   "id": "DE26",
+   "name": "Distinct solutions of the same DE never meet (uniqueness)",
+   "deciding_idea": "Two different solution curves of the same first-order DE cannot share a point (same initial value would make them identical); or solve both and see e^x = 0 is impossible.",
+   "trap": "Assuming they must cross; solving partially and counting wrong roots.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6jbvr6c",
+    "jee-hostserver001-1lgpxupwa"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 16
+  },
+  {
+   "id": "DE10b",
+   "name": "Spot a total differential: y dx + x dy = d(xy), dy + g'(x) dx = d(y + g(x)), x dy - y dx forms",
+   "deciding_idea": "A group of terms is the exact differential of a combination (xy, y/x, x/y, x^2+y^2, y + 2 sin x): rename it v and the equation becomes separable in v and x.",
+   "trap": "Expanding instead of grouping; wrong sign in d(y/x) = (x dy - y dx)/x^2 versus d(x/y); not seeing that -2cos x is the derivative that completes y + 2 sin x.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lguu2d04",
+    "jee-hostserver001-1kteisxmb"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 8
+  },
+  {
+   "id": "DE12",
+   "name": "Weighted homogeneous: x/y^2 (or y^2 as one variable)",
+   "deciding_idea": "The equation becomes homogeneous when y^2 is treated as one variable: x/y^2 repeats, so x = v y^2 (or t = y^2) gives a separable equation.",
+   "trap": "Applying y = vx (fails); not seeing the weight of y^2.",
+   "level": "4",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 0.819,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6dvn1zt",
+    "pyq-jm-2022-06-28-s2-mat-10"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 12
+  },
+  {
+   "id": "DE27",
+   "name": "Derivative-definition limit becomes a DE",
+   "deciding_idea": "Evaluate the limit as a derivative (L'Hopital/difference quotient, r -> x) to get f'(x) in terms of f(x) and x, then solve that DE (linear/Bernoulli/homogeneous).",
+   "trap": "Differentiating the wrong variable; treating x as constant; wrong sign from t - x.",
+   "level": "3-4",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2016": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.747,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Od8wAhtRzk2KVNfWDLjdG",
+    "pyq-jm-2024-01-29-s2-q24"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 10
+  },
+  {
+   "id": "DE05",
+   "name": "Verify a given solution / recover the equation's coefficients",
+   "deciding_idea": "Substitute the given function (or implicit relation) into the DE, differentiating implicitly as needed, and match coefficients.",
+   "trap": "Wrong implicit differentiation; forgetting the DE must hold identically for all x.",
+   "level": "2",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2017": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.396,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Sj0uUY7qhaROkJ948JmxM",
+    "pyq-jm-2020-09-06-s2-q63"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 23
+  },
+  {
+   "id": "DE19",
+   "name": "Linear DE with a piecewise forcing function: continuity at the break",
+   "deciding_idea": "Solve on each piece of f(x) and join the two solutions by continuity of y at the break point.",
+   "trap": "Using the original condition on the second piece; not matching y at x = 1.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2018": 1
+   },
+   "last": 2018,
+   "importance": 0.168,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-4ZhNCSi2n4lmKWbz65tcb"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 28
+  },
+  {
+   "id": "DE01",
+   "name": "Order and degree of a given equation (clear radicals and fractional powers first)",
+   "deciding_idea": "Order = highest derivative present; degree = power of that derivative after the equation is made a polynomial in its derivatives (raise both sides to clear fractional powers).",
+   "trap": "Reading the degree off (1+3y')^(2/3) without cubing; giving the power of a lower derivative.",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2002": 1
+   },
+   "last": 2002,
+   "importance": 0.005,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-v1C52TlUog2JpJ03"
+   ],
+   "beyond_nta_text": false,
+   "test_q": 1
+  },
+  {
+   "id": "DE30",
+   "name": "Curve from an intercept or length property of its tangent/normal (x - y/y', y - x y', subtangent, subnormal)",
+   "deciding_idea": "Write the tangent/normal at (x, y), read its x- or y-intercept (x - y/y', y - x y'; for the normal x + y y'), the subtangent y/y' or subnormal y y', turn the stated property (intercept = k times abscissa, point of contact bisects the intercept, triangle area) into a DE and solve.",
+   "trap": "Mixing the tangent's and the normal's intercept; sign of the intercept; forgetting 'bisected at the point of contact' gives x y' = -y (xy = c).",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "AIEEE 2007 (normal at P meets the x-axis at G, OG = twice the abscissa of P); intercept/bisected-tangent forms are standard in JEE Main shifts 2019-23 that Bhokal does not hold; NCERT-style geometric application.",
+   "question_ids": [],
+   "beyond_nta_text": false,
+   "test_q": 11
+  },
+  {
+   "id": "DE31",
+   "name": "Rate word problem that is NOT exponential: dy/dt proportional to a power of y or to a geometric quantity",
+   "deciding_idea": "Translate the statement (drop evaporates at a rate proportional to its surface area, tank drains at a rate proportional to sqrt(h), rate proportional to the square of the amount) into dy/dt = k y^n, separate and use two readings.",
+   "trap": "Assuming exponential decay by habit; dV/dt proportional to surface gives dr/dt = constant (linear, not exponential); sign of k; time to empty is finite.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (separable applications, NCERT Ex 9.4 style); IIT-JEE 2003 tank draining; not confirmed in a JEE Main paper.",
+   "question_ids": [],
+   "beyond_nta_text": false,
+   "test_q": 24
+  },
+  {
+   "id": "DE32",
+   "name": "Degree not defined: the equation is not a polynomial in its derivatives",
+   "deciding_idea": "If a derivative sits inside sin, cos, e^, log or similar (sin(y') + y'' = x, e^(y'') = ...), the order is still the highest derivative but the degree is not defined.",
+   "trap": "Answering degree 1; the reverse trap where the derivative can be freed (log(y') = 3x+4y gives y' = e^(3x+4y), degree 1).",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (order and degree, NCERT Ex 9.1); not confirmed in a JEE Main paper.",
+   "question_ids": [],
+   "beyond_nta_text": false,
+   "test_q": 1
+  }
+ ]
+}

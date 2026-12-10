@@ -1,0 +1,362 @@
+{
+"Q001": {
+"id": "jee-hostserver001-bUz5bDaiqt75drYS",
+"year": "2002",
+"skill": "Recognising redox reactions and their types: combination, decomposition, displacement, combustion"
+},
+"Q002": {
+"id": "jee-hostserver001-vmryv46T98UL1Lk5",
+"year": "2006",
+"skill": "Species oxidised, species reduced, oxidising agent and reducing agent in a reaction"
+},
+"Q003": {
+"id": "pyq-aieee-2006-04-30-chem-p505c0n040",
+"year": "2006",
+"skill": "Disproportionation and comproportionation reactions"
+},
+"Q004": {
+"id": "pyq-aieee-2008-04-27-chem-p017c0n013",
+"year": "2008",
+"skill": "Titrations with potassium permanganate and potassium dichromate"
+},
+"Q005": {
+"id": "pyq-aieee-2011-05-01-chem-p017c0n008",
+"year": "2011",
+"skill": "Titrations with potassium permanganate and potassium dichromate"
+},
+"Q006": {
+"id": "pyq-jm-2013-04-07-chem-p212c1n016",
+"year": "2013",
+"skill": "Ion-electron (half-reaction) method in acidic medium"
+},
+"Q007": {
+"id": "jee-hostserver001-6gt8nqdfhZsoiXTH",
+"year": "2014",
+"skill": "Hydrogen peroxide as oxidising and reducing agent"
+},
+"Q008": {
+"id": "jee-hostserver001-AZIQSjpVsC1nOZTE",
+"year": "2017",
+"skill": "Recognising redox reactions and their types: combination, decomposition, displacement, combustion"
+},
+"Q009": {
+"id": "jee-hostserver001-ILZMXBbS6Wf9jXCoyj6rP",
+"year": "2019",
+"skill": "Comparing and ordering oxidation states and choosing a compound or formula with a given state"
+},
+"Q010": {
+"id": "jee-hostserver001-DD98dZed5YgA5ZUouyjgy2xukfchmxk0",
+"year": "2020",
+"skill": "Normality, molarity and number of equivalents: conversions and preparing solutions"
+},
+"Q011": {
+"id": "jee-hostserver001-fJgmdZRvqRLiiFd7mUjgy2xukevksjwi",
+"year": "2020",
+"skill": "Acid-base neutralisation and other volumetric calculations with normality"
+},
+"Q012": {
+"id": "jee-hostserver001-slYLNkJOzOyAXojifajgy2xukfq9pezo",
+"year": "2020",
+"skill": "n-factor in a specific reaction: disproportionation, salts with two active atoms and given products"
+},
+"Q013": {
+"id": "jee-hostserver001-uNrZvCorxnp4BUjUHOjgy2xukeyh0ywx",
+"year": "2020",
+"skill": "Oxidation number of the central atom in oxoacids, oxoanions and oxides"
+},
+"Q014": {
+"id": "jee-hostserver001-uOActAkQoaumecjQJo7k9k2k5epwqeu",
+"year": "2020",
+"skill": "Recognising redox reactions and their types: combination, decomposition, displacement, combustion"
+},
+"Q015": {
+"id": "jee-hostserver001-vlhjHX6yKGZg6V7YU07k9k2k5idmyit",
+"year": "2020",
+"skill": "Can a species act as oxidant, reductant or both: highest and lowest oxidation state"
+},
+"Q016": {
+"id": "pyq-jm-2020-09-04-s2-q49",
+"year": "2020",
+"skill": "Hydrogen peroxide as oxidising and reducing agent"
+},
+"Q017": {
+"id": "jee-hostserver001-1krxb954p",
+"year": "2021",
+"skill": "Change in oxidation number and electrons transferred, finding the product's oxidation state"
+},
+"Q018": {
+"id": "jee-hostserver001-1krz034xm",
+"year": "2021",
+"skill": "Oxidation number in compounds with peroxy, S-S, P-P or P-H links and average oxidation number"
+},
+"Q019": {
+"id": "jee-hostserver001-1ks1jhofn",
+"year": "2021",
+"skill": "Titrations with potassium permanganate and potassium dichromate"
+},
+"Q020": {
+"id": "jee-hostserver001-91lPBnmet4BGfbFKjY1kmiunroc",
+"year": "2021",
+"skill": "Can a species act as oxidant, reductant or both: highest and lowest oxidation state"
+},
+"Q021": {
+"id": "jee-hostserver001-9KUPMuqvsxidkPpuBO1klue8sl2",
+"year": "2021",
+"skill": "Oxidation number of the central atom in oxoacids, oxoanions and oxides"
+},
+"Q022": {
+"id": "jee-hostserver001-9qj8Tm9aeBraxksqGm1kmm1cgbf",
+"year": "2021",
+"skill": "Comparing and ordering oxidation states and choosing a compound or formula with a given state"
+},
+"Q023": {
+"id": "jee-hostserver001-jR6G1U3lIXmR5hprc61klsc56n9",
+"year": "2021",
+"skill": "Acid-base neutralisation and other volumetric calculations with normality"
+},
+"Q024": {
+"id": "pyq-jm-2021-02-24-s1-q57",
+"year": "2021",
+"skill": "Balancing in basic medium and finding the sum of coefficients"
+},
+"Q025": {
+"id": "pyq-jm-2021-02-25-s1-che-02",
+"year": "2021",
+"skill": "Law of equivalence: reacting ratio of oxidant and reductant"
+},
+"Q026": {
+"id": "pyq-jm-2021-02-25-s1-che-A02",
+"year": "2021",
+"skill": "Hydrogen peroxide as oxidising and reducing agent"
+},
+"Q027": {
+"id": "pyq-jm-2021-03-16-s1-q57",
+"year": "2021",
+"skill": "Ion-electron (half-reaction) method in acidic medium"
+},
+"Q028": {
+"id": "pyq-jm-2021-07-20-s1-che-20",
+"year": "2021",
+"skill": "Disproportionation and comproportionation reactions"
+},
+"Q029": {
+"id": "jee-hostserver001-1l55oahmw",
+"year": "2022",
+"skill": "Titrations with potassium permanganate and potassium dichromate"
+},
+"Q030": {
+"id": "jee-hostserver001-1l59rrtym",
+"year": "2022",
+"skill": "Acid-base neutralisation and other volumetric calculations with normality"
+},
+"Q031": {
+"id": "jee-hostserver001-1l6i6eqso",
+"year": "2022",
+"skill": "Iodometric and iodimetric titrations"
+},
+"Q032": {
+"id": "jee-hostserver001-1l6ku767y",
+"year": "2022",
+"skill": "Acid-base neutralisation and other volumetric calculations with normality"
+},
+"Q033": {
+"id": "pyq-jm-2022-06-26-s2-che-08",
+"year": "2022",
+"skill": "Disproportionation and comproportionation reactions"
+},
+"Q034": {
+"id": "pyq-jm-2022-06-28-s2-che-11",
+"year": "2022",
+"skill": "Oxidation number in compounds with peroxy, S-S, P-P or P-H links and average oxidation number"
+},
+"Q035": {
+"id": "pyq-jm-2022-07-25-s1-che-08",
+"year": "2022",
+"skill": "Hydrogen peroxide as oxidising and reducing agent"
+},
+"Q036": {
+"id": "pyq-jm-2022-07-26-s1-che-08",
+"year": "2022",
+"skill": "Disproportionation and comproportionation reactions"
+},
+"Q037": {
+"id": "pyq-jm-2022-07-27-s1-che-28",
+"year": "2022",
+"skill": "Change in oxidation number and electrons transferred, finding the product's oxidation state"
+},
+"Q038": {
+"id": "pyq-jm-2022-07-27-s2-che-27",
+"year": "2022",
+"skill": "Hydrogen peroxide as oxidising and reducing agent"
+},
+"Q039": {
+"id": "jee-hostserver001-1ldolmvvn",
+"year": "2023",
+"skill": "Oxidation number of the central atom in oxoacids, oxoanions and oxides"
+},
+"Q040": {
+"id": "jee-hostserver001-1ldpq62ve",
+"year": "2023",
+"skill": "Oxidation number in compounds with peroxy, S-S, P-P or P-H links and average oxidation number"
+},
+"Q041": {
+"id": "jee-hostserver001-1lduligif",
+"year": "2023",
+"skill": "Acid-base neutralisation and other volumetric calculations with normality"
+},
+"Q042": {
+"id": "jee-hostserver001-1lgp3h0ep",
+"year": "2023",
+"skill": "Ion-electron (half-reaction) method in acidic medium"
+},
+"Q043": {
+"id": "jee-hostserver001-1lgys8ty2",
+"year": "2023",
+"skill": "Acid-base neutralisation and other volumetric calculations with normality"
+},
+"Q044": {
+"id": "jee-hostserver001-1lgyt55ii",
+"year": "2023",
+"skill": "Oxidation state of the metal in coordination complexes and double salts"
+},
+"Q045": {
+"id": "jee-hostserver001-1lh27pci2",
+"year": "2023",
+"skill": "Recognising redox reactions and their types: combination, decomposition, displacement, combustion"
+},
+"Q046": {
+"id": "pyq-jm-2023-04-10-s2-q88",
+"year": "2023",
+"skill": "Oxidation number of the central atom in oxoacids, oxoanions and oxides"
+},
+"Q047": {
+"id": "jee-hostserver001-jaoe38c1lscrqpvw",
+"year": "2024",
+"skill": "Can a species act as oxidant, reductant or both: highest and lowest oxidation state"
+},
+"Q048": {
+"id": "jee-hostserver001-jaoe38c1lsda2rjf",
+"year": "2024",
+"skill": "Rules for oxidation number and assigning it in simple compounds and ions"
+},
+"Q049": {
+"id": "jee-hostserver001-jaoe38c1lsda6dnv",
+"year": "2024",
+"skill": "Ion-electron (half-reaction) method in acidic medium"
+},
+"Q050": {
+"id": "jee-hostserver001-jaoe38c1lsfjzybv",
+"year": "2024",
+"skill": "Change in oxidation number and electrons transferred, finding the product's oxidation state"
+},
+"Q051": {
+"id": "jee-hostserver001-lsbmpghu",
+"year": "2024",
+"skill": "Ion-electron (half-reaction) method in acidic medium"
+},
+"Q052": {
+"id": "jee-hostserver001-lv0vyra5",
+"year": "2024",
+"skill": "Titrations with potassium permanganate and potassium dichromate"
+},
+"Q053": {
+"id": "pyq-jm-2024-01-30-s1-che-29",
+"year": "2024",
+"skill": "Balancing in basic medium and finding the sum of coefficients"
+},
+"Q054": {
+"id": "pyq-jm-2024-02-01-s2-che-12",
+"year": "2024",
+"skill": "Oxidation and reduction in organic reactions: hydrogenation, SeO2 oxidation, carbon oxidation state"
+},
+"Q055": {
+"id": "pyq-jm-2024-04-06-s2-che-12",
+"year": "2024",
+"skill": "Can a species act as oxidant, reductant or both: highest and lowest oxidation state"
+},
+"Q056": {
+"id": "pyq-jm-2024-04-08-s1-che-09",
+"year": "2024",
+"skill": "Electrochemical series and standard reduction potentials"
+},
+"Q057": {
+"id": "pyq-jm-2024-04-08-s1-che-14",
+"year": "2024",
+"skill": "Disproportionation and comproportionation reactions"
+},
+"Q058": {
+"id": "pyq-jm-2024-04-08-s1-che-17",
+"year": "2024",
+"skill": "Species oxidised, species reduced, oxidising agent and reducing agent in a reaction"
+},
+"Q059": {
+"id": "jee-hostserver001-m6w9o93c",
+"year": "2025",
+"skill": "Titrations with potassium permanganate and potassium dichromate"
+},
+"Q060": {
+"id": "jee-hostserver001-m9ghxnw0",
+"year": "2025",
+"skill": "Change in oxidation number and electrons transferred, finding the product's oxidation state"
+},
+"Q061": {
+"id": "jee2025-jee_main_2025_2801_s1_q68",
+"year": "2025",
+"skill": "Titrations with potassium permanganate and potassium dichromate"
+},
+"Q062": {
+"id": "pyq-jm-2025-01-22-s2-che-20",
+"year": "2025",
+"skill": "Disproportionation and comproportionation reactions"
+},
+"Q063": {
+"id": "pyq-jm-2025-01-28-s1-che-03",
+"year": "2025",
+"skill": "Recognising redox reactions and their types: combination, decomposition, displacement, combustion"
+},
+"Q064": {
+"id": "pyq-jm-2026-01-21-s1-q56",
+"year": "2026",
+"skill": "Disproportionation and comproportionation reactions"
+},
+"Q065": {
+"id": "pyq-jm-2026-01-22-s2-q63",
+"year": "2026",
+"skill": "Electrochemical series and standard reduction potentials"
+},
+"Q066": {
+"id": "pyq-jm-2026-01-23-s2-q63",
+"year": "2026",
+"skill": "Change in oxidation number and electrons transferred, finding the product's oxidation state"
+},
+"Q067": {
+"id": "pyq-jm-2026-01-23-s2-q73",
+"year": "2026",
+"skill": "Titrations with potassium permanganate and potassium dichromate"
+},
+"Q068": {
+"id": "pyq-jm-2026-01-28-s1-q71",
+"year": "2026",
+"skill": "Iodometric and iodimetric titrations"
+},
+"Q069": {
+"id": "pyq-jm-2026-01-28-s1-q75",
+"year": "2026",
+"skill": "Ion-electron (half-reaction) method in acidic medium"
+},
+"Q070": {
+"id": "pyq-jm-2026-04-04-s1-q56",
+"year": "2026",
+"skill": "Law of equivalence: reacting ratio of oxidant and reductant"
+},
+"Q071": {
+"id": "pyq-jm-2026-04-05-s1-q58",
+"year": "2026",
+"skill": "Oxidation number of oxygen, hydrogen and metals in peroxides, superoxides, fluorides and hydrides"
+},
+"Q072": {
+"id": "pyq-jm-2026-04-06-s2-che-73",
+"year": "2026",
+"skill": "Iodometric and iodimetric titrations"
+}
+}

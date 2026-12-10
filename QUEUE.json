@@ -1,0 +1,434 @@
+[
+{
+"slug": "integrals",
+"stem": "integrals",
+"subject": "Mathematics",
+"chapter": "Integrals",
+"rank": 1,
+"T": 53,
+"x2": 7
+},
+{
+"slug": "rotational-motion",
+"stem": "rotational_motion",
+"subject": "Physics",
+"chapter": "System of Particles and Rotational Motion",
+"rank": 5,
+"T": 60,
+"x2": 6
+},
+{
+"slug": "electrostatic-potential-capacitance",
+"stem": "electrostatic_potential_capacitance",
+"subject": "Physics",
+"chapter": "Electrostatic Potential and Capacitance",
+"rank": 21,
+"T": 63,
+"x2": 11
+},
+{
+"slug": "quadratic-equations",
+"stem": "quadratic_equations",
+"subject": "Mathematics",
+"chapter": "Quadratic Equations and Inequalities",
+"rank": 23,
+"T": 47,
+"x2": 6
+},
+{
+"slug": "moving-charges-magnetism",
+"stem": "moving_charges_magnetism",
+"subject": "Physics",
+"chapter": "Moving Charges and Magnetism",
+"rank": 27,
+"T": 46,
+"x2": 10
+},
+{
+"slug": "relations-and-functions",
+"stem": "relations_and_functions",
+"subject": "Mathematics",
+"chapter": "Relations and Functions",
+"rank": 28,
+"T": 48,
+"x2": 11
+},
+{
+"slug": "probability",
+"stem": "probability",
+"subject": "Mathematics",
+"chapter": "Probability",
+"rank": 30,
+"T": 45,
+"x2": 10
+},
+{
+"slug": "application-of-integrals",
+"stem": "application_of_integrals",
+"subject": "Mathematics",
+"chapter": "Application of Integrals",
+"rank": 31,
+"T": 28,
+"x2": 11
+},
+{
+"slug": "purification-organic",
+"stem": "purification_organic",
+"subject": "Chemistry",
+"chapter": "Purification and Characterisation of Organic Compounds",
+"rank": 32,
+"T": 39,
+"x2": 7
+},
+{
+"slug": "complex-numbers",
+"stem": "complex_numbers",
+"subject": "Mathematics",
+"chapter": "Complex Numbers",
+"rank": 33,
+"T": 49,
+"x2": 6
+},
+{
+"slug": "binomial-theorem",
+"stem": "binomial_theorem",
+"subject": "Mathematics",
+"chapter": "Binomial Theorem",
+"rank": 34,
+"T": 29,
+"x2": 10
+},
+{
+"slug": "continuity-differentiability",
+"stem": "continuity_differentiability",
+"subject": "Mathematics",
+"chapter": "Continuity and Differentiability",
+"rank": 35,
+"T": 50,
+"x2": 5
+},
+{
+"slug": "solutions",
+"stem": "solutions",
+"subject": "Chemistry",
+"chapter": "Solutions",
+"rank": 36,
+"T": 39,
+"x2": 14
+},
+{
+"slug": "aldehydes-ketones-acids",
+"stem": "aldehydes_ketones_acids",
+"subject": "Chemistry",
+"chapter": "Aldehydes, Ketones and Carboxylic Acids",
+"rank": 37,
+"T": 40,
+"x2": 9
+},
+{
+"slug": "sets-and-relations",
+"stem": "sets_and_relations",
+"subject": "Mathematics",
+"chapter": "Sets and Relations",
+"rank": 39,
+"T": 37,
+"x2": 11
+},
+{
+"slug": "matrices",
+"stem": "matrices",
+"subject": "Mathematics",
+"chapter": "Matrices",
+"rank": 40,
+"T": 37,
+"x2": 14
+},
+{
+"slug": "biomolecules",
+"stem": "biomolecules",
+"subject": "Chemistry",
+"chapter": "Biomolecules",
+"rank": 41,
+"T": 39,
+"x2": 16
+},
+{
+"slug": "amines",
+"stem": "amines",
+"subject": "Chemistry",
+"chapter": "Amines and Other Nitrogen Compounds",
+"rank": 42,
+"T": 30,
+"x2": 12
+},
+{
+"slug": "work-power-and-energy",
+"stem": "work_power_and_energy",
+"subject": "Physics",
+"chapter": "Work, Power and Energy",
+"rank": 43,
+"T": 40,
+"x2": 12
+},
+{
+"slug": "laws-of-motion",
+"stem": "laws_of_motion",
+"subject": "Physics",
+"chapter": "Laws of Motion",
+"rank": 44,
+"T": 39,
+"x2": 12
+},
+{
+"slug": "electromagnetic-waves",
+"stem": "electromagnetic_waves",
+"subject": "Physics",
+"chapter": "Electromagnetic Waves",
+"rank": 45,
+"T": 34,
+"x2": 10
+},
+{
+"slug": "trigonometric-functions",
+"stem": "trigonometric_functions",
+"subject": "Mathematics",
+"chapter": "Trigonometric Functions",
+"rank": 46,
+"T": 31,
+"x2": 11
+},
+{
+"slug": "semiconductor-electronics",
+"stem": "semiconductor_electronics",
+"subject": "Physics",
+"chapter": "Semiconductor Electronics",
+"rank": 47,
+"T": 27,
+"x2": 6
+},
+{
+"slug": "thermodynamics-physics",
+"stem": "thermodynamics_physics",
+"subject": "Physics",
+"chapter": "Thermodynamics",
+"rank": 48,
+"T": 31,
+"x2": 8
+},
+{
+"slug": "motion-in-a-plane",
+"stem": "motion_in_a_plane",
+"subject": "Physics",
+"chapter": "Motion in a Plane",
+"rank": 49,
+"T": 49,
+"x2": 6
+},
+{
+"slug": "kinetic-theory",
+"stem": "kinetic_theory",
+"subject": "Physics",
+"chapter": "Kinetic Theory",
+"rank": 50,
+"T": 35,
+"x2": 11
+},
+{
+"slug": "circles",
+"stem": "circles",
+"subject": "Mathematics",
+"chapter": "Circles",
+"rank": 51,
+"T": 31,
+"x2": 12
+},
+{
+"slug": "gravitation",
+"stem": "gravitation",
+"subject": "Physics",
+"chapter": "Gravitation",
+"rank": 52,
+"T": 41,
+"x2": 9
+},
+{
+"slug": "parabola",
+"stem": "parabola",
+"subject": "Mathematics",
+"chapter": "Parabola",
+"rank": 53,
+"T": 26,
+"x2": 15
+},
+{
+"slug": "application-of-derivatives",
+"stem": "application_of_derivatives",
+"subject": "Mathematics",
+"chapter": "Application of Derivatives",
+"rank": 54,
+"T": 39,
+"x2": 8
+},
+{
+"slug": "haloalkanes-and-haloarenes",
+"stem": "haloalkanes_and_haloarenes",
+"subject": "Chemistry",
+"chapter": "Haloalkanes and Haloarenes",
+"rank": 55,
+"T": 36,
+"x2": 11
+},
+{
+"slug": "alternating-current",
+"stem": "alternating_current",
+"subject": "Physics",
+"chapter": "Alternating Current",
+"rank": 56,
+"T": 39,
+"x2": 10
+},
+{
+"slug": "electromagnetic-induction",
+"stem": "electromagnetic_induction",
+"subject": "Physics",
+"chapter": "Electromagnetic Induction",
+"rank": 57,
+"T": 42,
+"x2": 7
+},
+{
+"slug": "oscillations",
+"stem": "oscillations",
+"subject": "Physics",
+"chapter": "Oscillations",
+"rank": 58,
+"T": 42,
+"x2": 8
+},
+{
+"slug": "limits",
+"stem": "limits",
+"subject": "Mathematics",
+"chapter": "Limits",
+"rank": 60,
+"T": 35,
+"x2": 11
+},
+{
+"slug": "mechanical-properties-of-solids",
+"stem": "mechanical_properties_of_solids",
+"subject": "Physics",
+"chapter": "Mechanical Properties of Solids",
+"rank": 62,
+"T": 32,
+"x2": 9
+},
+{
+"slug": "ellipse",
+"stem": "ellipse",
+"subject": "Mathematics",
+"chapter": "Ellipse",
+"rank": 63,
+"T": 27,
+"x2": 13
+},
+{
+"slug": "chemical-equilibrium",
+"stem": "chemical_equilibrium",
+"subject": "Chemistry",
+"chapter": "Chemical Equilibrium",
+"rank": 64,
+"T": 27,
+"x2": 10
+},
+{
+"slug": "hyperbola",
+"stem": "hyperbola",
+"subject": "Mathematics",
+"chapter": "Hyperbola",
+"rank": 66,
+"T": 25,
+"x2": 8
+},
+{
+"slug": "ionic-equilibrium",
+"stem": "ionic_equilibrium",
+"subject": "Chemistry",
+"chapter": "Ionic Equilibrium",
+"rank": 67,
+"T": 35,
+"x2": 8
+},
+{
+"slug": "motion-in-a-straight-line",
+"stem": "motion_in_a_straight_line",
+"subject": "Physics",
+"chapter": "Motion in a Straight Line",
+"rank": 68,
+"T": 37,
+"x2": 10
+},
+{
+"slug": "waves",
+"stem": "waves",
+"subject": "Physics",
+"chapter": "Waves",
+"rank": 69,
+"T": 26,
+"x2": 11
+},
+{
+"slug": "hydrocarbons",
+"stem": "hydrocarbons",
+"subject": "Chemistry",
+"chapter": "Hydrocarbons",
+"rank": 70,
+"T": 30,
+"x2": 6
+},
+{
+"slug": "inverse-trigonometric",
+"stem": "inverse_trigonometric",
+"subject": "Mathematics",
+"chapter": "Inverse Trigonometric Functions",
+"rank": 71,
+"T": 24,
+"x2": 12
+},
+{
+"slug": "p-block-15-18",
+"stem": "p_block_15_18",
+"subject": "Chemistry",
+"chapter": "p-Block Elements (Group 15 to 18)",
+"rank": 72,
+"T": 28,
+"x2": 7
+},
+{
+"slug": "alcohols-phenols-and-ethers",
+"stem": "alcohols_phenols_and_ethers",
+"subject": "Chemistry",
+"chapter": "Alcohols, Phenols and Ethers",
+"rank": 73,
+"T": 29,
+"x2": 11
+},
+{
+"slug": "redox-reactions",
+"stem": "redox_reactions",
+"subject": "Chemistry",
+"chapter": "Redox Reactions",
+"rank": 74,
+"T": 28,
+"x2": 11
+},
+{
+"slug": "thermal-properties-of-matter",
+"stem": "thermal_properties_of_matter",
+"subject": "Physics",
+"chapter": "Thermal Properties of Matter",
+"rank": 75,
+"T": 36,
+"x2": 10
+}
+]

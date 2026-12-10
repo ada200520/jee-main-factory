@@ -1,0 +1,597 @@
+{
+"Q001": {
+"id": "jee-hostserver001-ljafxwvp",
+"year": "2004",
+"skill": "Reflexive, symmetric and transitive: relation listed as pairs"
+},
+"Q002": {
+"id": "jee-hostserver001-ljaeehms",
+"year": "2005",
+"skill": "Reflexive, symmetric and transitive: relation listed as pairs"
+},
+"Q003": {
+"id": "jee-hostserver001-ljadq9q3",
+"year": "2006",
+"skill": "Properties of relations on ordered pairs, functions and geometric objects"
+},
+"Q004": {
+"id": "jee-hostserver001-jRE7pdboFFzdk15T",
+"year": "2008",
+"skill": "Properties of a relation on numbers given by a formula"
+},
+"Q005": {
+"id": "jee-hostserver001-ljalzt2e",
+"year": "2009",
+"skill": "Algebra of sets: laws and simplifying set expressions"
+},
+"Q006": {
+"id": "jee-hostserver001-WSabZw5gL3VAFWgcOz1qpqahkk8e9ppyl",
+"year": "2012",
+"skill": "Disjoint sets and partitions of a set into groups"
+},
+"Q007": {
+"id": "jee-hostserver001-l91h0jo8",
+"year": "2015",
+"skill": "Subsets, proper subsets and the number of subsets 2^n"
+},
+"Q008": {
+"id": "jee-hostserver001-ITWzRryGcqebgm3ACxWNT",
+"year": "2016",
+"skill": "Roster form, set-builder form and elements of a described set"
+},
+"Q009": {
+"id": "jee-hostserver001-CJSlXy9fvMO64kYVWmKoJ",
+"year": "2018",
+"skill": "Reflexive, symmetric and transitive: relation listed as pairs"
+},
+"Q010": {
+"id": "jee-hostserver001-DFFepIdax5IrxuOX",
+"year": "2018",
+"skill": "Intervals and regions: operations on sets of real numbers and points in the plane"
+},
+"Q011": {
+"id": "jee-hostserver001-O7qOj5q59aigrfqtMA3rsa0w2w9jxae4toq",
+"year": "2019",
+"skill": "Algebra of sets: laws and simplifying set expressions"
+},
+"Q012": {
+"id": "jee-hostserver001-WCJJppkqk0JTLAItniIrv",
+"year": "2019",
+"skill": "Subsets, proper subsets and the number of subsets 2^n"
+},
+"Q013": {
+"id": "jee-hostserver001-bm95iHHu7AMPxaoEUQ18hoxe66ijvwvu5os",
+"year": "2019",
+"skill": "Two-set counting: n(A union B) word problems"
+},
+"Q014": {
+"id": "jee-hostserver001-l7sKsDq2kn1zBOJ3jUvQF",
+"year": "2019",
+"skill": "Three-set counting by inclusion-exclusion"
+},
+"Q015": {
+"id": "jee-hostserver001-qjItDZ6yIHBa8CspKAyI4",
+"year": "2019",
+"skill": "Subsets, proper subsets and the number of subsets 2^n"
+},
+"Q016": {
+"id": "jee-hostserver001-0lH3KaKfqfK9WMpOSp7k9k2k5kheoi8",
+"year": "2020",
+"skill": "Intervals and regions: operations on sets of real numbers and points in the plane"
+},
+"Q017": {
+"id": "jee-hostserver001-1p4U7IKhG25B9jE6nSjgy2xukfakf6tf",
+"year": "2020",
+"skill": "Three-set counting by inclusion-exclusion"
+},
+"Q018": {
+"id": "jee-hostserver001-3iz5nbJtSww5lL4Sg9jgy2xukfxgtuou",
+"year": "2020",
+"skill": "Subsets, proper subsets and the number of subsets 2^n"
+},
+"Q019": {
+"id": "jee-hostserver001-A6axaqgESreYfYvDBFjgy2xukfg6ejul",
+"year": "2020",
+"skill": "Least and greatest possible overlap and range of counts"
+},
+"Q020": {
+"id": "jee-hostserver001-B2HRGK7dEczQF7C94Njgy2xukf0qgrp2",
+"year": "2020",
+"skill": "Intervals and regions: operations on sets of real numbers and points in the plane"
+},
+"Q021": {
+"id": "jee-hostserver001-D2PrxSbbi6MwpADcmujgy2xukf8zgpnm",
+"year": "2020",
+"skill": "Least and greatest possible overlap and range of counts"
+},
+"Q022": {
+"id": "jee-hostserver001-Ped5VSnU29ThaR3uOOjgy2xukf3yias0",
+"year": "2020",
+"skill": "Properties of a relation on numbers given by a formula"
+},
+"Q023": {
+"id": "jee-hostserver001-mW5EIn2EI2rmTjurp27k9k2k5foidxf",
+"year": "2020",
+"skill": "Two-set counting: n(A union B) word problems"
+},
+"Q024": {
+"id": "pyq-jm-2020-09-02-s1-q51",
+"year": "2020",
+"skill": "Relation from A to B: elements, domain, range and inverse"
+},
+"Q025": {
+"id": "jee-hostserver001-1krxllilh",
+"year": "2021",
+"skill": "Properties of a relation on numbers given by a formula"
+},
+"Q026": {
+"id": "jee-hostserver001-1krygqgjj",
+"year": "2021",
+"skill": "Union, intersection, difference and symmetric difference of given sets"
+},
+"Q027": {
+"id": "jee-hostserver001-1ktbcom3g",
+"year": "2021",
+"skill": "Least and greatest possible overlap and range of counts"
+},
+"Q028": {
+"id": "jee-hostserver001-1ktep0ng3",
+"year": "2021",
+"skill": "Intervals and regions: operations on sets of real numbers and points in the plane"
+},
+"Q029": {
+"id": "jee-hostserver001-1ktipm2vd",
+"year": "2021",
+"skill": "Properties of a relation on numbers given by a formula"
+},
+"Q030": {
+"id": "jee-hostserver001-Cy64jNuK5iXgalKmT51kmiwrnp6",
+"year": "2021",
+"skill": "Equivalence relations, equivalence classes and congruence modulo n"
+},
+"Q031": {
+"id": "jee-hostserver001-ElJhwaKkT1JdIO9sfl1kmhw02h6",
+"year": "2021",
+"skill": "Roster form, set-builder form and elements of a described set"
+},
+"Q032": {
+"id": "jee-hostserver001-UWZpD3f8zFp3ctRl2Z1kmm3f6jr",
+"year": "2021",
+"skill": "Properties of relations on ordered pairs, functions and geometric objects"
+},
+"Q033": {
+"id": "jee-hostserver001-XyHNmjyUgZXbsPIFQb1kmjb97ia",
+"year": "2021",
+"skill": "Venn diagrams: drawing, reading and shading regions"
+},
+"Q034": {
+"id": "jee-hostserver001-cS4oUt1tfL1cKkH1tC1klughovj",
+"year": "2021",
+"skill": "Properties of relations on ordered pairs, functions and geometric objects"
+},
+"Q035": {
+"id": "jee-hostserver001-iQP8FXc5rG0uqHHQlB1klrjjed5",
+"year": "2021",
+"skill": "Union, intersection, difference and symmetric difference of given sets"
+},
+"Q036": {
+"id": "pyq-jm-2021-07-22-s2-q88",
+"year": "2021",
+"skill": "Roster form, set-builder form and elements of a described set"
+},
+"Q037": {
+"id": "pyq-jm-2021-08-27-s2-q61",
+"year": "2021",
+"skill": "Number of relations from A to B, with or without given pairs"
+},
+"Q038": {
+"id": "jee-hostserver001-1l54578k2",
+"year": "2022",
+"skill": "Equivalence relations, equivalence classes and congruence modulo n"
+},
+"Q039": {
+"id": "jee-hostserver001-1l55h1x3k",
+"year": "2022",
+"skill": "Properties of a relation on numbers given by a formula"
+},
+"Q040": {
+"id": "jee-hostserver001-1l567giit",
+"year": "2022",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q041": {
+"id": "jee-hostserver001-1l58apr54",
+"year": "2022",
+"skill": "Union, intersection, difference and symmetric difference of given sets"
+},
+"Q042": {
+"id": "jee-hostserver001-1l5bb3057",
+"year": "2022",
+"skill": "Roster form, set-builder form and elements of a described set"
+},
+"Q043": {
+"id": "jee-hostserver001-1l6f35cin",
+"year": "2022",
+"skill": "Subsets, proper subsets and the number of subsets 2^n"
+},
+"Q044": {
+"id": "jee-hostserver001-1l6hzials",
+"year": "2022",
+"skill": "Subsets, proper subsets and the number of subsets 2^n"
+},
+"Q045": {
+"id": "jee-hostserver001-1l6m5n24e",
+"year": "2022",
+"skill": "Properties of a relation on numbers given by a formula"
+},
+"Q046": {
+"id": "jee-hostserver001-1l6p0j53w",
+"year": "2022",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q047": {
+"id": "jee-hostserver001-1l6p3rlat",
+"year": "2022",
+"skill": "Union, intersection, difference and symmetric difference of given sets"
+},
+"Q048": {
+"id": "pyq-jm-2022-07-27-s1-mat-01",
+"year": "2022",
+"skill": "Properties of a relation on numbers given by a formula"
+},
+"Q049": {
+"id": "jee-hostserver001-1ldo4r397",
+"year": "2023",
+"skill": "Properties of relations on ordered pairs, functions and geometric objects"
+},
+"Q050": {
+"id": "jee-hostserver001-1ldomayox",
+"year": "2023",
+"skill": "Properties of a relation on numbers given by a formula"
+},
+"Q051": {
+"id": "jee-hostserver001-1ldprx4f6",
+"year": "2023",
+"skill": "Properties of relations on ordered pairs, functions and geometric objects"
+},
+"Q052": {
+"id": "jee-hostserver001-1ldr6q8ea",
+"year": "2023",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q053": {
+"id": "jee-hostserver001-1ldselj5c",
+"year": "2023",
+"skill": "Properties of a relation on numbers given by a formula"
+},
+"Q054": {
+"id": "jee-hostserver001-1ldv2tpr1",
+"year": "2023",
+"skill": "Subsets, proper subsets and the number of subsets 2^n"
+},
+"Q055": {
+"id": "jee-hostserver001-1ldwxc9aj",
+"year": "2023",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q056": {
+"id": "jee-hostserver001-1ldyavo47",
+"year": "2023",
+"skill": "Properties of a relation on numbers given by a formula"
+},
+"Q057": {
+"id": "jee-hostserver001-1lgoxyjgf",
+"year": "2023",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q058": {
+"id": "jee-hostserver001-1lgrgm8hz",
+"year": "2023",
+"skill": "Counting relations with given properties"
+},
+"Q059": {
+"id": "jee-hostserver001-1lgsumb17",
+"year": "2023",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q060": {
+"id": "jee-hostserver001-1lguwarzq",
+"year": "2023",
+"skill": "Three-set counting by inclusion-exclusion"
+},
+"Q061": {
+"id": "jee-hostserver001-1lgvqdfo3",
+"year": "2023",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q062": {
+"id": "jee-hostserver001-1lgxwachw",
+"year": "2023",
+"skill": "Roster form, set-builder form and elements of a described set"
+},
+"Q063": {
+"id": "jee-hostserver001-1lgyld2f2",
+"year": "2023",
+"skill": "Reflexive, symmetric and transitive: relation listed as pairs"
+},
+"Q064": {
+"id": "jee-hostserver001-1lh00d5h8",
+"year": "2023",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q065": {
+"id": "jee-hostserver001-1lh23u6jh",
+"year": "2023",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q066": {
+"id": "jee-hostserver001-lgnzb2hr",
+"year": "2023",
+"skill": "Roster form, set-builder form and elements of a described set"
+},
+"Q067": {
+"id": "jee-hostserver001-lgnzfh40",
+"year": "2023",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q068": {
+"id": "jee-hostserver001-1lsg59rbo",
+"year": "2024",
+"skill": "Counting relations with given properties"
+},
+"Q069": {
+"id": "jee-hostserver001-jaoe38c1lscn4dk2",
+"year": "2024",
+"skill": "Subsets, proper subsets and the number of subsets 2^n"
+},
+"Q070": {
+"id": "jee-hostserver001-jaoe38c1lsd55mch",
+"year": "2024",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q071": {
+"id": "jee-hostserver001-jaoe38c1lse5zdng",
+"year": "2024",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q072": {
+"id": "jee-hostserver001-jaoe38c1lseymk2g",
+"year": "2024",
+"skill": "Properties of relations on ordered pairs, functions and geometric objects"
+},
+"Q073": {
+"id": "jee-hostserver001-jaoe38c1lsfkhne6",
+"year": "2024",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q074": {
+"id": "jee-hostserver001-lsam6kw5",
+"year": "2024",
+"skill": "Properties of relations on ordered pairs, functions and geometric objects"
+},
+"Q075": {
+"id": "jee-hostserver001-lsaqc1qh",
+"year": "2024",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q076": {
+"id": "jee-hostserver001-lsbkh6se",
+"year": "2024",
+"skill": "Properties of relations on ordered pairs, functions and geometric objects"
+},
+"Q077": {
+"id": "jee-hostserver001-luy9cl8m",
+"year": "2024",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q078": {
+"id": "jee-hostserver001-lv0vxdqq",
+"year": "2024",
+"skill": "Least and greatest possible overlap and range of counts"
+},
+"Q079": {
+"id": "jee-hostserver001-lv3vefnm",
+"year": "2024",
+"skill": "Properties of relations on ordered pairs, functions and geometric objects"
+},
+"Q080": {
+"id": "jee-hostserver001-lvc57b2n",
+"year": "2024",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q081": {
+"id": "jee-hostserver001-lvc57bbi",
+"year": "2024",
+"skill": "Two-set counting: n(A union B) word problems"
+},
+"Q082": {
+"id": "pyq-jm-2024-04-04-s2-mat-04",
+"year": "2024",
+"skill": "Properties of relations on ordered pairs, functions and geometric objects"
+},
+"Q083": {
+"id": "pyq-jm-2024-04-06-s2-mat-02",
+"year": "2024",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q084": {
+"id": "jee-hostserver001-m6qh2n9o",
+"year": "2025",
+"skill": "Relation from A to B: elements, domain, range and inverse"
+},
+"Q085": {
+"id": "jee-hostserver001-m6qhz0hl",
+"year": "2025",
+"skill": "Properties of a relation on numbers given by a formula"
+},
+"Q086": {
+"id": "jee-hostserver001-m6t9xslh",
+"year": "2025",
+"skill": "Properties of relations on ordered pairs, functions and geometric objects"
+},
+"Q087": {
+"id": "jee-hostserver001-m6t9xss4",
+"year": "2025",
+"skill": "Intervals and regions: operations on sets of real numbers and points in the plane"
+},
+"Q088": {
+"id": "jee-hostserver001-m6ulvp9j",
+"year": "2025",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q089": {
+"id": "jee-hostserver001-m6w9o8yy",
+"year": "2025",
+"skill": "Equivalence relations, equivalence classes and congruence modulo n"
+},
+"Q090": {
+"id": "jee-hostserver001-m9dmjlge",
+"year": "2025",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q091": {
+"id": "jee-hostserver001-m9dul8v0",
+"year": "2025",
+"skill": "Intervals and regions: operations on sets of real numbers and points in the plane"
+},
+"Q092": {
+"id": "jee-hostserver001-m9dunod0",
+"year": "2025",
+"skill": "Properties of relations on ordered pairs, functions and geometric objects"
+},
+"Q093": {
+"id": "jee-hostserver001-m9e5j1eu",
+"year": "2025",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q094": {
+"id": "jee-hostserver001-m9e5j7co",
+"year": "2025",
+"skill": "Counting relations with given properties"
+},
+"Q095": {
+"id": "jee-hostserver001-m9e5j7ge",
+"year": "2025",
+"skill": "Subsets, proper subsets and the number of subsets 2^n"
+},
+"Q096": {
+"id": "jee-hostserver001-m9fnuqnh",
+"year": "2025",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q097": {
+"id": "jee-hostserver001-m9fnusbs",
+"year": "2025",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q098": {
+"id": "jee-hostserver001-m9ghxlif",
+"year": "2025",
+"skill": "Intervals and regions: operations on sets of real numbers and points in the plane"
+},
+"Q099": {
+"id": "jee-hostserver001-m9gxgco1",
+"year": "2025",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q100": {
+"id": "jee2025-jee_main_2025_02apr_s1_q07",
+"year": "2025",
+"skill": "Properties of relations on ordered pairs, functions and geometric objects"
+},
+"Q101": {
+"id": "jee2025-jee_main_2025_2201_s1_q03",
+"year": "2025",
+"skill": "Equivalence relations, equivalence classes and congruence modulo n"
+},
+"Q102": {
+"id": "jee2025-jee_main_2025_2201_s1_q18",
+"year": "2025",
+"skill": "Roster form, set-builder form and elements of a described set"
+},
+"Q103": {
+"id": "jee2025-jee_main_2025_2201_s2_q23",
+"year": "2025",
+"skill": "Counting relations with given properties"
+},
+"Q104": {
+"id": "jee2025-jee_main_2025_2301_s1_q07",
+"year": "2025",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q105": {
+"id": "jee2025-jee_main_2025_2301_s2_q15",
+"year": "2025",
+"skill": "Intervals and regions: operations on sets of real numbers and points in the plane"
+},
+"Q106": {
+"id": "jee2025-jee_main_2025_2301_s2_q20",
+"year": "2025",
+"skill": "Equivalence relations, equivalence classes and congruence modulo n"
+},
+"Q107": {
+"id": "jee2025-jee_main_2025_2801_s1_q15",
+"year": "2025",
+"skill": "Properties of a relation on numbers given by a formula"
+},
+"Q108": {
+"id": "pyq-jm-2026-01-21-s1-q06",
+"year": "2026",
+"skill": "Counting relations with given properties"
+},
+"Q109": {
+"id": "pyq-jm-2026-01-21-s1-q22",
+"year": "2026",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q110": {
+"id": "pyq-jm-2026-01-21-s2-q01",
+"year": "2026",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q111": {
+"id": "pyq-jm-2026-01-21-s2-q05",
+"year": "2026",
+"skill": "Intervals and regions: operations on sets of real numbers and points in the plane"
+},
+"Q112": {
+"id": "pyq-jm-2026-01-22-s1-q09",
+"year": "2026",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q113": {
+"id": "pyq-jm-2026-01-22-s2-q12",
+"year": "2026",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q114": {
+"id": "pyq-jm-2026-01-23-s1-q16",
+"year": "2026",
+"skill": "Fewest pairs to add to reach a property or equivalence relation"
+},
+"Q115": {
+"id": "pyq-jm-2026-01-23-s2-q07",
+"year": "2026",
+"skill": "Equivalence relations, equivalence classes and congruence modulo n"
+},
+"Q116": {
+"id": "pyq-jm-2026-01-24-s1-q06",
+"year": "2026",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q117": {
+"id": "pyq-jm-2026-01-24-s2-q25",
+"year": "2026",
+"skill": "Disjoint sets and partitions of a set into groups"
+},
+"Q118": {
+"id": "pyq-jm-2026-04-02-s2-q21",
+"year": "2026",
+"skill": "Counting the elements of a relation defined by a rule"
+},
+"Q119": {
+"id": "pyq-jm-2026-04-05-s2-q21",
+"year": "2026",
+"skill": "Counting the elements of a relation defined by a rule"
+}
+}

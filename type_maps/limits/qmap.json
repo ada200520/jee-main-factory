@@ -1,0 +1,672 @@
+{
+"Q001": {
+"id": "jee-hostserver001-jQEkUesKCe4vxz8X",
+"year": "2003",
+"skill": "Trigonometric limits needing identities and substitution"
+},
+"Q002": {
+"id": "jee-hostserver001-NJEFjGuNFNugq1vY",
+"year": "2005",
+"skill": "Standard limits sin x/x, tan x/x and (1 - cos x)/x^2"
+},
+"Q003": {
+"id": "jee-hostserver001-U9v6NjxKosuCkmhk",
+"year": "2005",
+"skill": "Limits written as a derivative f'(a)"
+},
+"Q004": {
+"id": "jee-hostserver001-err9ct1D8q5A5Tge",
+"year": "2005",
+"skill": "Derivative values from functional relations and the chain rule"
+},
+"Q005": {
+"id": "jee-hostserver001-jUvwcp4tbFocqlD1",
+"year": "2007",
+"skill": "Types of discontinuity: removable, jump and infinite"
+},
+"Q006": {
+"id": "jee-hostserver001-PuCPbTskQL6G76Mb",
+"year": "2011",
+"skill": "Existence of a limit: left-hand and right-hand limits"
+},
+"Q007": {
+"id": "jee-hostserver001-K2B3XCHyhhQxaDGa",
+"year": "2013",
+"skill": "Standard limits sin x/x, tan x/x and (1 - cos x)/x^2"
+},
+"Q008": {
+"id": "jee-hostserver001-wmvCA4BOiiEDsFrU",
+"year": "2014",
+"skill": "Trigonometric limits needing identities and substitution"
+},
+"Q009": {
+"id": "jee-hostserver001-R1Gk6O2WAxXViPUh",
+"year": "2015",
+"skill": "Standard limits sin x/x, tan x/x and (1 - cos x)/x^2"
+},
+"Q010": {
+"id": "jee-hostserver001-59WFqj1zr1H1BHbGnna5X",
+"year": "2016",
+"skill": "Limits by series expansion"
+},
+"Q011": {
+"id": "jee-hostserver001-nFuvyJlrfDgLfn04",
+"year": "2016",
+"skill": "The 1 to the power infinity form"
+},
+"Q012": {
+"id": "jee-hostserver001-qkqEIPW5oUqkmilbNPzuL",
+"year": "2016",
+"skill": "The 1 to the power infinity form"
+},
+"Q013": {
+"id": "jee-hostserver001-oKPTJbDBgTv4QOlEtDpJg",
+"year": "2017",
+"skill": "Constants that make a piecewise function continuous"
+},
+"Q014": {
+"id": "jee-hostserver001-wLgGeNX26Y861NCnho4cC",
+"year": "2017",
+"skill": "Limits with roots: rationalisation and binomial approximation"
+},
+"Q015": {
+"id": "jee-hostserver001-JcX96L117UGDKvIsATAfR",
+"year": "2018",
+"skill": "Limits by series expansion"
+},
+"Q016": {
+"id": "jee-hostserver001-L9hsA4UrY7uaEooFI7Xug",
+"year": "2018",
+"skill": "Finding unknown constants from a given limit"
+},
+"Q017": {
+"id": "jee-hostserver001-LyYVn5Xz5QYZhjEVYw7qG",
+"year": "2018",
+"skill": "Points of non-differentiability of modulus and greatest integer functions"
+},
+"Q018": {
+"id": "jee-hostserver001-RWZ8zTUsm0YzRTvqcemcN",
+"year": "2018",
+"skill": "The 1 to the power infinity form"
+},
+"Q019": {
+"id": "jee-hostserver001-WtrrL787R3wCQZqP",
+"year": "2018",
+"skill": "Limits with greatest integer, fractional part and modulus"
+},
+"Q020": {
+"id": "jee-hostserver001-3hyv1yKOaRDf7sWOv23rsa0w2w9jwxrvaa6",
+"year": "2019",
+"skill": "Limits of 0/0 rational functions by factorisation"
+},
+"Q021": {
+"id": "jee-hostserver001-5lu85xMvzqpVj7b8OfEQ8",
+"year": "2019",
+"skill": "The 1 to the power infinity form"
+},
+"Q022": {
+"id": "jee-hostserver001-EvdzNUS9OvijXzGchQf93",
+"year": "2019",
+"skill": "Limits with greatest integer, fractional part and modulus"
+},
+"Q023": {
+"id": "jee-hostserver001-HYXw2jZ1xzLywGWiYZrVQ",
+"year": "2019",
+"skill": "Limits involving inverse trigonometric functions"
+},
+"Q024": {
+"id": "jee-hostserver001-M9bWcFHcnYf7eCFffvkjG",
+"year": "2019",
+"skill": "Standard limits sin x/x, tan x/x and (1 - cos x)/x^2"
+},
+"Q025": {
+"id": "jee-hostserver001-Mjg8JDXWkk9XV53FaN3r3",
+"year": "2019",
+"skill": "Limits with greatest integer, fractional part and modulus"
+},
+"Q026": {
+"id": "jee-hostserver001-MnT35fZqunH4z67MqKLbB",
+"year": "2019",
+"skill": "Limits with greatest integer, fractional part and modulus"
+},
+"Q027": {
+"id": "jee-hostserver001-RJPBYHj7M347weF0yn3rsa0w2w9jxb3yvjl",
+"year": "2019",
+"skill": "Limits of 0/0 rational functions by factorisation"
+},
+"Q028": {
+"id": "jee-hostserver001-fG7JGryJ49wVQOWIzE1lB",
+"year": "2019",
+"skill": "Derivative values from functional relations and the chain rule"
+},
+"Q029": {
+"id": "jee-hostserver001-m9GFj6XbKauU5vPk0j9WR",
+"year": "2019",
+"skill": "Constants that make a piecewise function continuous"
+},
+"Q030": {
+"id": "jee-hostserver001-sX1MfZeJPUdVnpCXpDYX5",
+"year": "2019",
+"skill": "Limits with roots: rationalisation and binomial approximation"
+},
+"Q031": {
+"id": "jee-hostserver001-605rQcjA9lhdt5uZLM7k9k2k5k6lz22",
+"year": "2020",
+"skill": "Continuity with greatest integer, fractional part and modulus"
+},
+"Q032": {
+"id": "jee-hostserver001-6GVqfQiZB8zwXJZLZS7k9k2k5e4r5pg",
+"year": "2020",
+"skill": "Limits of 0/0 rational functions by factorisation"
+},
+"Q033": {
+"id": "jee-hostserver001-9ZFCv3vcgoXxoGMIksjgy2xukfjjuex1",
+"year": "2020",
+"skill": "Continuity with greatest integer, fractional part and modulus"
+},
+"Q034": {
+"id": "jee-hostserver001-CbTrUE9Q2rPhXV8fxzjgy2xukfjjo939",
+"year": "2020",
+"skill": "Standard limits sin x/x, tan x/x and (1 - cos x)/x^2"
+},
+"Q035": {
+"id": "jee-hostserver001-FBNwrp6wuHYjAyCO6Pjgy2xukezaisy8",
+"year": "2020",
+"skill": "The 1 to the power infinity form"
+},
+"Q036": {
+"id": "jee-hostserver001-LCqQPEx1rXZyyJNIHG7k9k2k5fp3lto",
+"year": "2020",
+"skill": "Constants that make a piecewise function continuous"
+},
+"Q037": {
+"id": "jee-hostserver001-N2VlnkwaNhHCXerce6jgy2xukewticxv",
+"year": "2020",
+"skill": "Limits of 0/0 rational functions by factorisation"
+},
+"Q038": {
+"id": "jee-hostserver001-NQ1pUMPuqzxQ3JslnJjgy2xukfah3nal",
+"year": "2020",
+"skill": "Limits written as a derivative f'(a)"
+},
+"Q039": {
+"id": "jee-hostserver001-Q0KAqKgD9KG5tr0MYv7k9k2k5e4n2c9",
+"year": "2020",
+"skill": "Points of non-differentiability of modulus and greatest integer functions"
+},
+"Q040": {
+"id": "jee-hostserver001-QQ2Lw8UucYICcFIsyS7k9k2k5ita4xf",
+"year": "2020",
+"skill": "Rolle's theorem and Lagrange's mean value theorem"
+},
+"Q041": {
+"id": "jee-hostserver001-t00z1tGGAJXa8Rxka5jgy2xukfqbtvgj",
+"year": "2020",
+"skill": "Standard exponential and logarithmic limits"
+},
+"Q042": {
+"id": "jee-hostserver001-wcEtMRsaibecOeOmm3jgy2xukf0x5uc1",
+"year": "2020",
+"skill": "Limits with greatest integer, fractional part and modulus"
+},
+"Q043": {
+"id": "jee-hostserver001-1ks08g1ia",
+"year": "2021",
+"skill": "Constants that make a piecewise function continuous"
+},
+"Q044": {
+"id": "jee-hostserver001-1ktg3wzp1",
+"year": "2021",
+"skill": "Limits at infinity of algebraic functions"
+},
+"Q045": {
+"id": "jee-hostserver001-1ktoau6kf",
+"year": "2021",
+"skill": "Limits written as a derivative f'(a)"
+},
+"Q046": {
+"id": "jee-hostserver001-1ktoc7wu0",
+"year": "2021",
+"skill": "Continuity with greatest integer, fractional part and modulus"
+},
+"Q047": {
+"id": "jee-hostserver001-2ZjqG1divjp9n1jn1B1kmhvs8fg",
+"year": "2021",
+"skill": "Limits of sums and series by telescoping"
+},
+"Q048": {
+"id": "jee-hostserver001-5A659Mvl7seLH4Q37Z1kmiwihi3",
+"year": "2021",
+"skill": "Derivative values from functional relations and the chain rule"
+},
+"Q049": {
+"id": "jee-hostserver001-BJ4mdrETo7ewozsDTW1klta44r9",
+"year": "2021",
+"skill": "Finding unknown constants from a given limit"
+},
+"Q050": {
+"id": "jee-hostserver001-IiJVI2bm82owjrynl21kmjcls4g",
+"year": "2021",
+"skill": "Limits by series expansion"
+},
+"Q051": {
+"id": "jee-hostserver001-K9MKlxYQfb5W0pceJy1klrisk9y",
+"year": "2021",
+"skill": "Limits of sums and series by telescoping"
+},
+"Q052": {
+"id": "jee-hostserver001-OthbyCL4SlClGBaQfD1kmix3tnd",
+"year": "2021",
+"skill": "Constants that make a piecewise function continuous"
+},
+"Q053": {
+"id": "jee-hostserver001-ZnqJ1UOMHCkoMDoY6E1kluvnyb9",
+"year": "2021",
+"skill": "Limits written as a derivative f'(a)"
+},
+"Q054": {
+"id": "jee-hostserver001-gr60nFENdvz6ErSCTo1kmhzpkqe",
+"year": "2021",
+"skill": "Finding unknown constants from a given limit"
+},
+"Q055": {
+"id": "jee-hostserver001-owmdXqRf8g9VE2IoDB1kmja76au",
+"year": "2021",
+"skill": "Limits involving inverse trigonometric functions"
+},
+"Q056": {
+"id": "jee-hostserver001-yESaXThRJN9Sg4L4Rs1kls4zfqx",
+"year": "2021",
+"skill": "The 1 to the power infinity form"
+},
+"Q057": {
+"id": "pyq-jm-2021-02-26-s1-mat-14",
+"year": "2021",
+"skill": "Derivative values from functional relations and the chain rule"
+},
+"Q058": {
+"id": "pyq-jm-2021-03-16-s1-q70",
+"year": "2021",
+"skill": "Local maxima, minima and points of inflection"
+},
+"Q059": {
+"id": "pyq-jm-2021-03-17-s2-q65",
+"year": "2021",
+"skill": "Trigonometric limits needing identities and substitution"
+},
+"Q060": {
+"id": "pyq-jm-2021-03-18-s1-q72",
+"year": "2021",
+"skill": "Limits by series expansion"
+},
+"Q061": {
+"id": "pyq-jm-2021-07-27-s1-mat-18",
+"year": "2021",
+"skill": "Limits written as a derivative f'(a)"
+},
+"Q062": {
+"id": "pyq-jm-2021-07-27-s2-mat-A06",
+"year": "2021",
+"skill": "Rolle's theorem and Lagrange's mean value theorem"
+},
+"Q063": {
+"id": "pyq-jm-2021-08-26-s2-q65",
+"year": "2021",
+"skill": "Limits of sums and series by telescoping"
+},
+"Q064": {
+"id": "pyq-jm-2021-08-27-s1-q65",
+"year": "2021",
+"skill": "Limits by series expansion"
+},
+"Q065": {
+"id": "pyq-jm-2021-08-31-s1-q67",
+"year": "2021",
+"skill": "Trigonometric limits needing identities and substitution"
+},
+"Q066": {
+"id": "pyq-jm-2021-08-31-s2-q67",
+"year": "2021",
+"skill": "The 1 to the power infinity form"
+},
+"Q067": {
+"id": "jee-hostserver001-1l55j1jkd",
+"year": "2022",
+"skill": "Finding unknown constants from a given limit"
+},
+"Q068": {
+"id": "jee-hostserver001-1l56u4jaa",
+"year": "2022",
+"skill": "Limits with greatest integer, fractional part and modulus"
+},
+"Q069": {
+"id": "jee-hostserver001-1l57o3waq",
+"year": "2022",
+"skill": "Limits with greatest integer, fractional part and modulus"
+},
+"Q070": {
+"id": "jee-hostserver001-1l58f4816",
+"year": "2022",
+"skill": "Limits by series expansion"
+},
+"Q071": {
+"id": "jee-hostserver001-1l6ggcf4g",
+"year": "2022",
+"skill": "Continuity and functional equations"
+},
+"Q072": {
+"id": "jee-hostserver001-1l6ggon0k",
+"year": "2022",
+"skill": "Constants that make a piecewise function continuous"
+},
+"Q073": {
+"id": "jee-hostserver001-1l6ggrtzq",
+"year": "2022",
+"skill": "Constants that make a piecewise function continuous"
+},
+"Q074": {
+"id": "jee-hostserver001-1l6gh1jfg",
+"year": "2022",
+"skill": "Local maxima, minima and points of inflection"
+},
+"Q075": {
+"id": "jee-hostserver001-1l6hy7n8m",
+"year": "2022",
+"skill": "Finding unknown constants from a given limit"
+},
+"Q076": {
+"id": "jee-hostserver001-1l6m6jj6x",
+"year": "2022",
+"skill": "Rolle's theorem and Lagrange's mean value theorem"
+},
+"Q077": {
+"id": "jee-hostserver001-1l6m6yoet",
+"year": "2022",
+"skill": "The 1 to the power infinity form"
+},
+"Q078": {
+"id": "jee-hostserver001-1l6p17ava",
+"year": "2022",
+"skill": "Finding unknown constants from a given limit"
+},
+"Q079": {
+"id": "jee-hostserver001-1l6p2shrs",
+"year": "2022",
+"skill": "Points of non-differentiability of modulus and greatest integer functions"
+},
+"Q080": {
+"id": "jee-hostserver001-1l6rdzvet",
+"year": "2022",
+"skill": "Constants that make a piecewise function continuous"
+},
+"Q081": {
+"id": "jee-hostserver001-1l6rfufia",
+"year": "2022",
+"skill": "Points of non-differentiability of modulus and greatest integer functions"
+},
+"Q082": {
+"id": "pyq-jm-2022-06-25-s2-mat-05",
+"year": "2022",
+"skill": "Limits with roots: rationalisation and binomial approximation"
+},
+"Q083": {
+"id": "pyq-jm-2022-06-26-s1-mat-06",
+"year": "2022",
+"skill": "Limits involving inverse trigonometric functions"
+},
+"Q084": {
+"id": "pyq-jm-2022-06-29-s2-mat-05",
+"year": "2022",
+"skill": "Trigonometric limits needing identities and substitution"
+},
+"Q085": {
+"id": "pyq-jm-2022-07-25-s2-mat-06",
+"year": "2022",
+"skill": "Trigonometric limits needing identities and substitution"
+},
+"Q086": {
+"id": "pyq-jm-2022-07-27-s1-mat-26",
+"year": "2022",
+"skill": "Tangents and normals to a curve"
+},
+"Q087": {
+"id": "jee-hostserver001-1ldswip6v",
+"year": "2023",
+"skill": "Standard limits sin x/x, tan x/x and (1 - cos x)/x^2"
+},
+"Q088": {
+"id": "jee-hostserver001-1ldv1f3qc",
+"year": "2023",
+"skill": "Limits at infinity of algebraic functions"
+},
+"Q089": {
+"id": "jee-hostserver001-1ldwwk58p",
+"year": "2023",
+"skill": "Limits with greatest integer, fractional part and modulus"
+},
+"Q090": {
+"id": "jee-hostserver001-1ldyaxaot",
+"year": "2023",
+"skill": "Sandwich (squeeze) theorem"
+},
+"Q091": {
+"id": "jee-hostserver001-1lgrgpa4y",
+"year": "2023",
+"skill": "Continuity with greatest integer, fractional part and modulus"
+},
+"Q092": {
+"id": "jee-hostserver001-1lguuf2hr",
+"year": "2023",
+"skill": "Continuity with greatest integer, fractional part and modulus"
+},
+"Q093": {
+"id": "jee-hostserver001-1lgxw8rjx",
+"year": "2023",
+"skill": "Points of non-differentiability of modulus and greatest integer functions"
+},
+"Q094": {
+"id": "jee-hostserver001-1lgylxsd8",
+"year": "2023",
+"skill": "Standard limits sin x/x, tan x/x and (1 - cos x)/x^2"
+},
+"Q095": {
+"id": "jee-hostserver001-1lh22m2xj",
+"year": "2023",
+"skill": "Limits of sums and series by telescoping"
+},
+"Q096": {
+"id": "jee-hostserver001-1lh23sso3",
+"year": "2023",
+"skill": "Points of non-differentiability of modulus and greatest integer functions"
+},
+"Q097": {
+"id": "jee-hostserver001-jaoe38c1lscnb2gp",
+"year": "2024",
+"skill": "Finding unknown constants from a given limit"
+},
+"Q098": {
+"id": "jee-hostserver001-jaoe38c1lsd53rxf",
+"year": "2024",
+"skill": "Finding unknown constants from a given limit"
+},
+"Q099": {
+"id": "jee-hostserver001-jaoe38c1lse4rgly",
+"year": "2024",
+"skill": "Standard exponential and logarithmic limits"
+},
+"Q100": {
+"id": "jee-hostserver001-lsbkqsz3",
+"year": "2024",
+"skill": "Limits with roots: rationalisation and binomial approximation"
+},
+"Q101": {
+"id": "jee-hostserver001-luxwdeld",
+"year": "2024",
+"skill": "The 1 to the power infinity form"
+},
+"Q102": {
+"id": "jee-hostserver001-lvb294ya",
+"year": "2024",
+"skill": "Continuity with greatest integer, fractional part and modulus"
+},
+"Q103": {
+"id": "pyq-jm-2024-04-05-s1-mat-17",
+"year": "2024",
+"skill": "Derivative values from functional relations and the chain rule"
+},
+"Q104": {
+"id": "pyq-jm-2024-04-06-s2-mat-06",
+"year": "2024",
+"skill": "Limits at infinity of algebraic functions"
+},
+"Q105": {
+"id": "jee-hostserver001-m6qhcwz5",
+"year": "2025",
+"skill": "Limits of sums and series by telescoping"
+},
+"Q106": {
+"id": "jee-hostserver001-m6qignmp",
+"year": "2025",
+"skill": "Limits with greatest integer, fractional part and modulus"
+},
+"Q107": {
+"id": "jee-hostserver001-m6rj1w35",
+"year": "2025",
+"skill": "Limits of sums and series by telescoping"
+},
+"Q108": {
+"id": "jee-hostserver001-m6rp6juo",
+"year": "2025",
+"skill": "The 1 to the power infinity form"
+},
+"Q109": {
+"id": "jee-hostserver001-m6srn0eh",
+"year": "2025",
+"skill": "Constants that make a piecewise function continuous"
+},
+"Q110": {
+"id": "jee-hostserver001-m6t9xsqc",
+"year": "2025",
+"skill": "The 1 to the power infinity form"
+},
+"Q111": {
+"id": "jee-hostserver001-m6ulvpby",
+"year": "2025",
+"skill": "Limits with roots: rationalisation and binomial approximation"
+},
+"Q112": {
+"id": "jee-hostserver001-m9dmbz1i",
+"year": "2025",
+"skill": "Limits by series expansion"
+},
+"Q113": {
+"id": "jee-hostserver001-m9dunqlt",
+"year": "2025",
+"skill": "Finding unknown constants from a given limit"
+},
+"Q114": {
+"id": "jee-hostserver001-m9dwhuoc",
+"year": "2025",
+"skill": "Limits by series expansion"
+},
+"Q115": {
+"id": "jee-hostserver001-m9dwpu7z",
+"year": "2025",
+"skill": "Limits with roots: rationalisation and binomial approximation"
+},
+"Q116": {
+"id": "jee-hostserver001-m9e5j16q",
+"year": "2025",
+"skill": "Finding unknown constants from a given limit"
+},
+"Q117": {
+"id": "jee-hostserver001-m9e5j693",
+"year": "2025",
+"skill": "Standard exponential and logarithmic limits"
+},
+"Q118": {
+"id": "jee-hostserver001-m9e5j7el",
+"year": "2025",
+"skill": "Continuity with greatest integer, fractional part and modulus"
+},
+"Q119": {
+"id": "jee-hostserver001-m9fnuqt7",
+"year": "2025",
+"skill": "Constants that make a piecewise function continuous"
+},
+"Q120": {
+"id": "jee-hostserver001-m9fnusyr",
+"year": "2025",
+"skill": "The 1 to the power infinity form"
+},
+"Q121": {
+"id": "jee-hostserver001-m9ghxl9l",
+"year": "2025",
+"skill": "Limit of a sequence given by a recurrence or functional relation"
+},
+"Q122": {
+"id": "jee-hostserver001-m9ghxlxp",
+"year": "2025",
+"skill": "Finding unknown constants from a given limit"
+},
+"Q123": {
+"id": "jee-hostserver001-m9gxgblc",
+"year": "2025",
+"skill": "The 1 to the power infinity form"
+},
+"Q124": {
+"id": "jee2025-jee_main_2025_02apr_s1_q17",
+"year": "2025",
+"skill": "Finding unknown constants from a given limit"
+},
+"Q125": {
+"id": "jee2025-jee_main_2025_2901_s1_q21",
+"year": "2025",
+"skill": "Limits with greatest integer, fractional part and modulus"
+},
+"Q126": {
+"id": "pyq-jm-2026-01-21-s1-q03",
+"year": "2026",
+"skill": "L'Hopital's rule"
+},
+"Q127": {
+"id": "pyq-jm-2026-01-21-s2-q11",
+"year": "2026",
+"skill": "Monotonicity: increasing and decreasing functions"
+},
+"Q128": {
+"id": "pyq-jm-2026-01-22-s2-q17",
+"year": "2026",
+"skill": "Finding unknown constants from a given limit"
+},
+"Q129": {
+"id": "pyq-jm-2026-01-23-s1-q05",
+"year": "2026",
+"skill": "Constants that make a piecewise function continuous"
+},
+"Q130": {
+"id": "pyq-jm-2026-01-28-s1-q11",
+"year": "2026",
+"skill": "Limits by series expansion"
+},
+"Q131": {
+"id": "pyq-jm-2026-04-02-s1-q16",
+"year": "2026",
+"skill": "Finding unknown constants from a given limit"
+},
+"Q132": {
+"id": "pyq-jm-2026-04-04-s2-q12",
+"year": "2026",
+"skill": "Absolute maximum and minimum on a closed interval"
+},
+"Q133": {
+"id": "pyq-jm-2026-04-05-s1-q17",
+"year": "2026",
+"skill": "Standard limits sin x/x, tan x/x and (1 - cos x)/x^2"
+},
+"Q134": {
+"id": "pyq-jm-2026-04-05-s2-q17",
+"year": "2026",
+"skill": "Standard limits sin x/x, tan x/x and (1 - cos x)/x^2"
+}
+}

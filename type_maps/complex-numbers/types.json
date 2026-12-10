@@ -1,0 +1,3041 @@
+{
+ "chapter": "Complex Numbers",
+ "subject": "Mathematics",
+ "slug": "complex-numbers",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Draft sound on big families, loose at the edges: 6 splits (CN17, CN25, CN29, CN30, CN33, CN41), 3 new types (CN42 max argument by tangent, CN43 polynomial with complex factor, CN44 ray arg(z-z0)), 8 train questions moved to the type whose idea they use, CN16 idea corrected (no reflection needed). Unsure: square root of a complex number (CN08) and triangle inequality (CN12, CN14) left the printed 2024 syllabus, but 2024-26 papers still needed them, so kept; De Moivre/omega never printed yet asked yearly. CN25b (Q134) is a Quadratic Equations question. CN44 evidence is from memory. Teacher: check CN27 vs CN29a boundary and CN04 at two questions.",
+ "held_out_fit": "11/14 = 79%",
+ "n_types": 50,
+ "n_questions_placed": 169,
+ "warnings": [],
+ "types": [
+  {
+   "id": "CN01",
+   "name": "Powers of i and of (1+i)/(1-i): period 4",
+   "deciding_idea": "i^n depends only on n mod 4, and (1+i)/(1-i) = i; reduce the exponent mod 4 (or find the smallest power that returns 1).",
+   "trap": "Least n must satisfy every condition at once (m/2 and n/3 both multiples of 4); i^(n!) is 1 for every n >= 4, so only the first three terms matter.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Algebra of complex numbers",
+   "subtopic": "Powers of i and sums of powers of i",
+   "variants": [
+    "(1+i)/(1-i) = i, least n or general x with power = 1",
+    "ratio of roots of x^2-2x+2=0 is i, least n",
+    "sum of (1 - i^(n!)) over n = 1..m",
+    "matrix with i whose power must be the identity (period 8, hard)",
+    "sum of consecutive powers of i: four in a row cancel"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2003": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.445,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ZDaEWjLQBunSbbEG",
+    "jee-hostserver001-noAYQK9TnN7SiKwnAIFy2",
+    "jee-hostserver001-DLDIcZtF5DiyreYTGnjgy2xukf0zyu08",
+    "jee-hostserver001-1krw3pbyy",
+    "jee-hostserver001-lv5gsy4m"
+   ],
+   "bhokal_topic": "Algebra of complex numbers",
+   "bhokal_subtopic": "Powers of i and sums of powers of i",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv5gsy4m",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv5gsy4m",
+    "hard": "jee-hostserver001-1krw3pbyy"
+   }
+  },
+  {
+   "id": "CN02",
+   "name": "Reduce to a + ib and use the two parts",
+   "deciding_idea": "Multiply out, or rationalise with the conjugate of the denominator, to reach a + ib; then use the real and imaginary parts as asked.",
+   "trap": "i^2 = -1 sign slips in a cube or a conjugate product; when the parts carry sin and cos, the max/min needs the range of a sin 2t + b cos 2t + c, not separate maxima.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Algebra of complex numbers",
+   "subtopic": "Sum, product and quotient of complex numbers in a+ib form",
+   "variants": [
+    "cube of a + ib, read x and y (medium)",
+    "z^(1/3) = p + iq, then x/p + y/q in terms of p^2 - q^2 (AIEEE 2004)",
+    "product of two numbers with sin t, cos t coefficients, then max + min of (real + imaginary) (hard, 2025)",
+    "two-part numerical: count solutions of |1-i|^x = 2^x and simplify a long quotient to get |z|/arg z (hard, 2024)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.85,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-GpTWf3x6bsc54rlvWQCvy",
+    "jee-hostserver001-jaoe38c1lse5qzoe",
+    "jee-hostserver001-m9fnuslc"
+   ],
+   "bhokal_topic": "Algebra of complex numbers",
+   "bhokal_subtopic": "Sum, product and quotient of complex numbers in a+ib form",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9fnuslc",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-GpTWf3x6bsc54rlvWQCvy",
+    "hard": "jee-hostserver001-m9fnuslc"
+   }
+  },
+  {
+   "id": "CN03",
+   "name": "Conjugate and its properties",
+   "deciding_idea": "conj(z1 z2) = conj(z1) conj(z2), conj(1/z) = 1/conj(z), and z^n + conj(z)^n = 2 Re(z^n): conjugate the whole expression term by term.",
+   "trap": "The question gives the CONJUGATE and asks the number (conjugate back); in z^5 + conj(z)^5 only the even powers of i survive.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Algebra of complex numbers",
+   "subtopic": "Conjugate of a complex number and its properties",
+   "variants": [
+    "conjugate of 1/(i-1)",
+    "z^5+conj(z)^5 = 2Re(z^5) via expansion"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2008": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.428,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-PM4qMlStSHAcQdgu",
+    "jee-hostserver001-1l6p0k7zx"
+   ],
+   "bhokal_topic": "Algebra of complex numbers",
+   "bhokal_subtopic": "Conjugate of a complex number and its properties",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6p0k7zx",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6p0k7zx"
+   }
+  },
+  {
+   "id": "CN04",
+   "name": "Ratio with sin t or cos t purely imaginary (or real part given): solve for the angle",
+   "deciding_idea": "Multiply by the conjugate of the denominator, set the real part to 0 (or to the given value) to get sin^2 t or cos^2 t, then list every angle in the stated interval.",
+   "trap": "Missing angles in the interval (both signs of sin t, all quadrants, end points open or closed); purely imaginary also needs the imaginary part non-zero.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Algebra of complex numbers",
+   "subtopic": "Equality of complex numbers and finding unknown constants",
+   "variants": [
+    "one value of t (medium)",
+    "sum of all t in an interval such as (-pi/2, pi) or [-pi, 2pi] (medium)",
+    "real part zero, then a trig expression in t (medium)",
+    "real part equal to a given number, sum of t^2 (medium, 2025)",
+    "two angles, each from its own ratio, set of pairs and a sum over it (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2016": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.206,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-pqnhDHvUErLFbUUw",
+    "jee-hostserver001-QOeM4OKvohAunsfuxvotj",
+    "pyq-jm-2021-07-27-s2-mat-02",
+    "pyq-jm-2022-07-27-s2-mat-02",
+    "jee-hostserver001-1lgyl12p4",
+    "jee-hostserver001-lv3ve9bf",
+    "jee-hostserver001-m9dm9zkg"
+   ],
+   "bhokal_topic": "Algebra of complex numbers",
+   "bhokal_subtopic": "Equality of complex numbers and finding unknown constants",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 5,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-m9dm9zkg",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9dm9zkg",
+    "hard": "pyq-jm-2022-07-27-s2-mat-02"
+   }
+  },
+  {
+   "id": "CN05",
+   "name": "Equate real and imaginary parts to find unknown real constants",
+   "deciding_idea": "Put the given z (or z = x + iy) into the equation, clear the denominator, and equate real parts and imaginary parts: two real equations give the unknowns.",
+   "trap": "|z + 1| is a real number, not complex; a natural-number or non-zero condition picks one value; cross-multiplying without checking the excluded points.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Algebra of complex numbers",
+   "subtopic": "Equality of complex numbers and finding unknown constants",
+   "variants": [
+    "linear equation (x + iy)(a + ib) = c + id type, find x and y (easy form)",
+    "Im z known in a bilinear equation with a natural number n (medium)",
+    "|z + 1| = alpha z + beta (1 + i) with z given (medium)",
+    "ratio of two quadratics in z is real at z = alpha + ki, find alpha (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.362,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgswb5vn",
+    "jee-hostserver001-jaoe38c1lsf02zvt",
+    "jee-hostserver001-gKYuo8JqpDeuA0UDsG3rsa0w2w9jxb3ta1h"
+   ],
+   "bhokal_topic": "Algebra of complex numbers",
+   "bhokal_subtopic": "Equality of complex numbers and finding unknown constants",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsf02zvt",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lsf02zvt",
+    "hard": "jee-hostserver001-1lgswb5vn"
+   }
+  },
+  {
+   "id": "CN06",
+   "name": "Linear equation mixing z and a modulus: |z + a| = z + c",
+   "deciding_idea": "The modulus is a real number, so with z = x + iy the imaginary parts fix y at once; the real parts then give one equation with a square root for x.",
+   "trap": "After squaring, a root that makes the real side negative must be thrown out.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Algebra of complex numbers",
+   "subtopic": "Equations mixing z, its modulus and its conjugate",
+   "variants": [
+    "|z| + z = 3 + i, find |z| (easy)",
+    "|z + 2| = z + 4(1 + i), then a quadratic with roots alpha+beta and alpha*beta (medium)",
+    "z + sqrt2 |z + 1| + i = 0 type, find |z|"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.722,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ogP6rmBUumLbGPZQG5z8i",
+    "jee-hostserver001-1lgzzx8yo"
+   ],
+   "bhokal_topic": "Algebra of complex numbers",
+   "bhokal_subtopic": "Equations mixing z, its modulus and its conjugate",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ogP6rmBUumLbGPZQG5z8i",
+   "anchor_level": "easy",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-ogP6rmBUumLbGPZQG5z8i",
+    "medium": "jee-hostserver001-1lgzzx8yo"
+   }
+  },
+  {
+   "id": "CN07",
+   "name": "Nonlinear equation in z and conj z: find ALL solutions",
+   "deciding_idea": "Take the modulus of both sides to get the possible |z| (0 or one fixed value), then multiply by z (z conj z = |z|^2) to get z^n = constant; or put z = x + iy and solve the two real equations. Then count or add over all solutions.",
+   "trap": "Losing z = 0 on dividing by z; counting only real or only non-real roots; ignoring a stated exclusion (z non-zero, xy non-zero).",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Algebra of complex numbers",
+   "subtopic": "Equations mixing z, its modulus and its conjugate",
+   "variants": [
+    "z^2 + k conj z = 0: number of solutions or sum of |z|^2 (0 and three points on a circle)",
+    "conj z = i z^2: area of the polygon of the non-real roots (hard)",
+    "mixed terms such as conj z = i(z^2 + Re conj z) or conj z = iz^2 + z^2 - z, by x + iy (hard)",
+    "z^2 = i|z|^2 gives a line (locus form, medium)",
+    "(conj z)^2 + |z| = 0: sum and product of the non-zero solutions",
+    "z^2 = conj z * 2^(1-|z|) forces |z| = 1 and z^3 = 1, then a second condition (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 10,
+   "n_2019_26": 10,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 4,
+    "2023": 1,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.27,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-KD70hRFZdAQ2A6EDwzjgy2xukg3931gx",
+    "jee-hostserver001-1kru4nljk",
+    "jee-hostserver001-1l55j8k9n",
+    "jee-hostserver001-1l57ntha9",
+    "jee-hostserver001-1l6jennth",
+    "pyq-jm-2022-07-28-s2-mat-28",
+    "jee-hostserver001-1lgow71ev",
+    "jee-hostserver001-1lsgajjz4",
+    "jee-hostserver001-lv0vxdau",
+    "pyq-jm-2026-01-22-s2-q14"
+   ],
+   "bhokal_topic": "Algebra of complex numbers",
+   "bhokal_subtopic": "Equations mixing z, its modulus and its conjugate",
+   "topic_source": "model",
+   "n_real_19_26": 10,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 6
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 10 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-22-s2-q14",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2026-01-22-s2-q14.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lsgajjz4",
+    "hard": "pyq-jm-2026-01-22-s2-q14"
+   }
+  },
+  {
+   "id": "CN08",
+   "name": "Square root of a complex number; quadratic with complex coefficients solved fully",
+   "deciding_idea": "sqrt(a + ib) = +-(p + iq) from p^2 - q^2 = a, 2pq = b, p^2 + q^2 = |a + ib|. A quadratic with complex coefficients is solved by the usual formula with this square root of the discriminant, giving the actual roots.",
+   "trap": "Sign of pq must match the sign of b; both +- roots count; roots of a complex-coefficient quadratic are NOT conjugates, so |z1|^2 + |z2|^2 or Re z1 Re z2 + Im z1 Im z2 needs the actual roots, not Vieta.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Algebra of complex numbers",
+   "subtopic": "Square root of a complex number",
+   "variants": [
+    "imaginary part of sqrt(3 + 2 sqrt(-54)) - sqrt(3 - 2 sqrt(-54)): all sign cases (hard)",
+    "solve z^2 + 4z - (1 + 12i) = 0, then |z1|^2 + |z2|^2 (2026, medium)",
+    "roots alpha + i beta and gamma + i delta of a complex-coefficient quadratic, then alpha*gamma + beta*delta (2025, medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jO4bSQV4DP64o4Ji8Ljgy2xukezaaujn",
+    "pyq-jm-2026-04-05-s2-q02",
+    "jee2025-jee_main_2025_2801_s2_q07"
+   ],
+   "bhokal_topic": "Quadratic equations",
+   "bhokal_subtopic": "Quadratic equations with complex roots",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-05-s2-q02",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2026-04-05-s2-q02.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-05-s2-q02",
+    "hard": "jee-hostserver001-jO4bSQV4DP64o4Ji8Ljgy2xukezaaujn"
+   }
+  },
+  {
+   "id": "CN09",
+   "name": "Modulus of a product, quotient or power without expanding",
+   "deciding_idea": "|z1 z2| = |z1||z2|, |z1/z2| = |z1|/|z2|, |z^n| = |z|^n: take the modulus factor by factor; a ratio of modulus 1 means |numerator| = |denominator|.",
+   "trap": "Splitting |z1 + z2| as |z1| + |z2|; expanding a long product instead of multiplying the moduli.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Modulus and argument",
+   "subtopic": "Modulus of a complex number and its properties",
+   "variants": [
+    "|(1+i)(1+2i)...(1+ni)|^2 = product of (1+k^2) = given number, find n (2026, medium)",
+    "all points (alpha + i)/(alpha - i) lie on |w| = 1 (easy)",
+    "|alpha^8 + beta^8| when alpha^2 = beta^2 is known from the equation (medium)",
+    "modulus given, find a real parameter a, then conj z (2019)",
+    "unit-modulus ratio plus a circle condition with ab < 0, greatest-integer answer (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2022": 1,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.381,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-BSbow338TPfoEJmZ5O7Hf",
+    "jee-hostserver001-1l544xjnb",
+    "jee-hostserver001-1ldo6c5al",
+    "pyq-jm-2026-01-24-s2-q22"
+   ],
+   "bhokal_topic": "Modulus and argument",
+   "bhokal_subtopic": "Modulus of a complex number and its properties",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s2-q22",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2026-01-24-s2-q22.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-BSbow338TPfoEJmZ5O7Hf",
+    "medium": "pyq-jm-2026-01-24-s2-q22",
+    "hard": "jee-hostserver001-1ldo6c5al"
+   }
+  },
+  {
+   "id": "CN10",
+   "name": "Modulus and argument conditions on two numbers: write z in terms of w",
+   "deciding_idea": "arg(z1 z2)=arg z1+arg z2, arg(conj z) = -arg z; combine with a modulus relation to identify z in terms of w",
+   "trap": "arg(conj z) = -arg z and arg(1/w) = -arg w; a difference of 3pi/2 must be brought back into the principal range (-pi, pi].",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Modulus and argument",
+   "subtopic": "Argument of a complex number and its properties",
+   "variants": [
+    "|z| = |w| and arg z + arg w = pi, so z = -conj w (medium)",
+    "|zw| = 1 and arg z - arg w = pi/2, so conj(z) w = -i (medium)",
+    "conj z + i conj w = 0 with arg(zw) = pi, find arg z (hard)",
+    "difference 3pi/2, then the argument of (1 - 2 conj(z) w)/(1 + 3 conj(z) w) (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2003": 1,
+    "2004": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.346,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-6qtmLybxMm3QFvTz",
+    "jee-hostserver001-WOIIo6OF6hpOrGnb",
+    "jee-hostserver001-9qdSyFDNne1uVHsv",
+    "pyq-jm-2021-07-20-s1-mat-11"
+   ],
+   "bhokal_topic": "Modulus and argument",
+   "bhokal_subtopic": "Argument of a complex number and its properties",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-07-20-s1-mat-11",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2021-07-20-s1-mat-11.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2021-07-20-s1-mat-11"
+   }
+  },
+  {
+   "id": "CN11",
+   "name": "Polar form and principal argument",
+   "deciding_idea": "Convert to r(cos theta + i sin theta) and fix the principal argument by the quadrant of the point",
+   "trap": "tan of an obtuse angle is negative, so the sign of each part and hence the quadrant changes; r must come out positive (2 sec(3pi/8), not 2 sec(5pi/8)).",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Modulus and argument",
+   "subtopic": "Polar form and Euler form",
+   "variants": [
+    "polar form of (i - 1)/(cos pi/3 + i sin pi/3) (medium)",
+    "modulus and amplitude of 2 - 2i tan(5pi/8): tan is negative there (hard)",
+    "simplify a long quotient to a + ib first, then (12/pi) arg z (2023)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.152,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ldo8iriz",
+    "jee-hostserver001-jaoe38c1lsfkvcni"
+   ],
+   "bhokal_topic": "Modulus and argument",
+   "bhokal_subtopic": "Polar form and Euler form",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsfkvcni",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-ldo8iriz",
+    "hard": "jee-hostserver001-jaoe38c1lsfkvcni"
+   }
+  },
+  {
+   "id": "CN12",
+   "name": "Equality case of the triangle inequality",
+   "deciding_idea": "|z1+z2|=|z1|+|z2| iff same argument; |z1-z2| = ||z1|-|z2|| iff opposite; apply to simplify a locus or a statement",
+   "trap": "Equality needs the SAME direction (argument difference 0), not equal moduli; |z1 - z2| = |z1| + |z2| needs opposite directions (difference pi).",
+   "level": "1-4",
+   "shape": "statements",
+   "topic": "Modulus and argument",
+   "subtopic": "Triangle inequality and greatest and least values of a modulus",
+   "variants": [
+    "|z1 + z2| = |z1| + |z2|, so arg z1 - arg z2 = 0 (easy)",
+    "|z^2 - 1| = |z|^2 + 1, so z^2 is a negative real: imaginary axis (medium)",
+    "statement pair: sum of two unit vectors z/|z| has modulus at most 2, beside a false identity (hard, 2024)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2004": 1,
+    "2005": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.657,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-UC6Gh9o9Zew8zAns",
+    "jee-hostserver001-HB8aSQvg51aWaI5u",
+    "pyq-jm-2024-04-05-s1-mat-14"
+   ],
+   "bhokal_topic": "Modulus and argument",
+   "bhokal_subtopic": "Triangle inequality and greatest and least values of a modulus",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-05-s1-mat-14",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2024-04-05-s1-mat-14.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2024-04-05-s1-mat-14"
+   }
+  },
+  {
+   "id": "CN13",
+   "name": "Greatest / least |z - a| over a disc, circle or ring",
+   "deciding_idea": "The extreme points lie on the line through a and the centre: distance from a to the centre plus or minus the radius.",
+   "trap": "First divide to read centre and radius (|2z - 3(1+i)| = 2|z - 3(1+i)/2|); for a ring or the outside of a disc the nearest point may be on the other circle, or the minimum is 0 when a is inside the region.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Modulus and argument",
+   "subtopic": "Triangle inequality and greatest and least values of a modulus",
+   "variants": [
+    "|z + 4| <= 3, max |z + 1| (easy)",
+    "|z| <= 1, min |z + (3+4i)/2| (easy)",
+    "point a + ib where max |3iz + 6| is attained (medium)",
+    "ring 3 <= |2z - 3(1+i)| <= 7, least distance to an outside point (2026, medium)",
+    "|z| >= 2, least |z + 1/2| (2014)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2007": 1,
+    "2021": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.232,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-dTNQj6NpNJcqoBXF",
+    "jee-hostserver001-1ktoaywlm",
+    "jee-hostserver001-lsam3k7w",
+    "pyq-jm-2026-01-23-s1-q18"
+   ],
+   "bhokal_topic": "Modulus and argument",
+   "bhokal_subtopic": "Triangle inequality and greatest and least values of a modulus",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsam3k7w",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsam3k7w",
+    "medium": "pyq-jm-2026-01-23-s1-q18"
+   }
+  },
+  {
+   "id": "CN14",
+   "name": "Extreme |z| given |z - k/z| = c",
+   "deciding_idea": "| |z| - k/|z| | <= |z - k/z| = c: with r = |z| this is a quadratic inequality r^2 - cr - k <= 0, whose larger root is the greatest |z|.",
+   "trap": "Using |z - k/z| <= |z| + k/|z| (true but useless); the least |z| comes from the other inequality r^2 + cr - k >= 0.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Modulus and argument",
+   "subtopic": "Triangle inequality and greatest and least values of a modulus",
+   "variants": [
+    "|z-4/z|=2 max |z|",
+    "|z-1/z|=2 max |z|"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2009": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.432,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-LhUeHRBHKbPCLuNY",
+    "jee-hostserver001-1l6rdnyvc"
+   ],
+   "bhokal_topic": "Modulus and argument",
+   "bhokal_subtopic": "Triangle inequality and greatest and least values of a modulus",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6rdnyvc",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6rdnyvc"
+   }
+  },
+  {
+   "id": "CN15",
+   "name": "Range of |z| on the diamond |Re z| + |Im z| = k",
+   "deciding_idea": "|Re z| + |Im z| = k is a square with corners on the axes: |z| runs from k/sqrt2 (mid-side) up to k (corner), so any value outside that range is impossible.",
+   "trap": "Allowing every |z| up to k (forgetting the lower limit k/sqrt2), or reading the locus as a circle.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Modulus and argument",
+   "subtopic": "Triangle inequality and greatest and least values of a modulus",
+   "variants": [
+    "value that |z| cannot take for k = 4 (2020, medium)",
+    "greatest and least |z| on the diamond"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lOLmjWCdgMiaiJ2BWW7k9k2k5khn9k5"
+   ],
+   "bhokal_topic": "Modulus and argument",
+   "bhokal_subtopic": "Triangle inequality and greatest and least values of a modulus",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lOLmjWCdgMiaiJ2BWW7k9k2k5khn9k5",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lOLmjWCdgMiaiJ2BWW7k9k2k5khn9k5"
+   }
+  },
+  {
+   "id": "CN16",
+   "name": "Least value of |z - a| + |z - b|",
+   "deciding_idea": "For free z, |z - a| + |z - b| >= |a - b| with equality anywhere on the segment ab, so the minimum is the distance between the two fixed points.",
+   "trap": "Differentiating or forcing an ellipse; if z is restricted to a line (say the real axis) with a and b on the same side, one point must be reflected in the line first.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Modulus and argument",
+   "subtopic": "Triangle inequality and greatest and least values of a modulus",
+   "variants": [
+    "minimum given as 5 sqrt2, find p in the point p sqrt2 i (2022, medium)",
+    "direct minimum for two given points",
+    "z on the real axis and both points above it: reflect one point (one more step)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6f0l8mz"
+   ],
+   "bhokal_topic": "Modulus and argument",
+   "bhokal_subtopic": "Triangle inequality and greatest and least values of a modulus",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6f0l8mz",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6f0l8mz"
+   }
+  },
+  {
+   "id": "CN17a",
+   "name": "Square the modulus: |w|^2 = w conj w to factorise a condition",
+   "deciding_idea": "Square both sides, write each |.|^2 as the number times its conjugate, expand and factorise into (|z1|^2 - a)(|z2|^2 - b) = 0.",
+   "trap": "The stated exclusion (z2 not unimodular, z1 and z2 distinct) decides which factor is zero; never cancel a factor that can vanish.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Modulus and argument",
+   "subtopic": "Identities on |z1+z2| and |z1-z2| and unit-modulus numbers",
+   "variants": [
+    "|(z1 - 2 z2)/(1/2 - z1 conj z2)| = 2, so |z1| = 1 or |z2| = 1/2 (2024, hard)",
+    "(z1 - 2 z2)/(2 - z1 conj z2) unimodular and z2 not unimodular: z1 on a circle of radius 2 (JEE Main 2015)",
+    "|z1 + z2|^2 + |z1 - z2|^2 = 2(|z1|^2 + |z2|^2) to find a missing modulus",
+    "|z1 + z2|^2 = |z1|^2 + |z2|^2 means z1 conj z2 is purely imaginary"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-04-06-s2-mat-09"
+   ],
+   "bhokal_topic": "Modulus and argument",
+   "bhokal_subtopic": "Identities on |z1+z2| and |z1-z2| and unit-modulus numbers",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-06-s2-mat-09",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2024-04-06-s2-mat-09.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2024-04-06-s2-mat-09"
+   }
+  },
+  {
+   "id": "CN17b",
+   "name": "Numbers of modulus 1: conj z = 1/z and z = cos t + i sin t",
+   "deciding_idea": "On |z| = 1 replace conj z by 1/z (or write z = cos t + i sin t), so z/conj z = cis 2t and every expression with conjugates collapses or becomes a trig equation.",
+   "trap": "|2 cos 2t| = 1 has 8 solutions in one full turn, not 4; z1 conj z2 has argument t1 - t2, not t1 + t2.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Modulus and argument",
+   "subtopic": "Identities on |z1+z2| and |z1-z2| and unit-modulus numbers",
+   "variants": [
+    "number of z with |z| = 1 and |z/conj z + conj z/z| = 1 (2025, medium)",
+    "three points on the unit circle with given arguments: |z1 conj z2 + z2 conj z3 + z3 conj z1|^2 (2025, medium)",
+    "|z1| = |z2| = |z3| = |1/z1 + 1/z2 + 1/z3| = 1, so |z1 + z2 + z3| = 1 (AIEEE)",
+    "Im((w - 1)/w) with |w| = 1 is Im w itself (2024, hard)",
+    "an equation with conj z and a real k on |z| = 1 collapses to a value of k, then a distance (2025, hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2024": 1,
+    "2025": 4
+   },
+   "last": 2025,
+   "importance": 4.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m6qvbw1f",
+    "jee2025-jee_main_2025_2201_s1_q11",
+    "jee2025-jee_main_2025_2301_s2_q13",
+    "jee2025-jee_main_2025_02apr_s1_q19",
+    "jee-hostserver001-lv5gsxx4"
+   ],
+   "bhokal_topic": "Modulus and argument",
+   "bhokal_subtopic": "Identities on |z1+z2| and |z1-z2| and unit-modulus numbers",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6qvbw1f",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6qvbw1f",
+    "hard": "jee2025-jee_main_2025_02apr_s1_q19"
+   }
+  },
+  {
+   "id": "CN18",
+   "name": "Cube roots of unity: 1 + w + w^2 = 0 and w^3 = 1 to reduce an expression",
+   "deciding_idea": "Replace 1 + w by -w^2 (and so on) and w^3 by 1 until the expression is A + Bw, a determinant value, or a simple equation such as z^3 = constant.",
+   "trap": "1 + w = -w^2 (the sign); A + Bw form needs w^2 replaced by -1 - w; a number given as 2w + 1 = sqrt(-3) is still a cube root of unity.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "De Moivre's theorem and roots of unity",
+   "subtopic": "Cube roots of unity: properties of omega",
+   "variants": [
+    "(1 + w)^7 = A + Bw (easy)",
+    "(2 + w)^4 = a + bw (medium)",
+    "roots of (x - 1)^3 + 8 = 0 as 1 - 2w^k (medium)",
+    "determinant with w entries equal to 3k, find k (hard)",
+    "cyclic forms a + bw + cw^2: multiplying by w permutes them, so their 20th powers add to zero (2026, hard)",
+    "determinant gives z^3 = 1, then count integer pairs (a, b) with |z - a| = |z + b| (2025, hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 4,
+   "years": {
+    "2005": 1,
+    "2011": 1,
+    "2017": 1,
+    "2020": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.331,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-b3Gq6JEgA0LBu57T",
+    "jee-hostserver001-4T8jQpKN8qkvEKvH",
+    "jee-hostserver001-9MmkhQB3ccxn864L",
+    "jee-hostserver001-5MdWZd7KqONKCwZmNrjgy2xukfagwe44",
+    "jee-hostserver001-lsblk2wv",
+    "jee-hostserver001-m6qi9jn4",
+    "pyq-jm-2026-01-22-s1-q22"
+   ],
+   "bhokal_topic": "De Moivre's theorem and roots of unity",
+   "bhokal_subtopic": "Cube roots of unity: properties of omega",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s1-q22",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2026-01-22-s1-q22.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lsblk2wv",
+    "hard": "pyq-jm-2026-01-22-s1-q22"
+   }
+  },
+  {
+   "id": "CN19",
+   "name": "High powers and block sums with w (roots of z^2 + z + 1 or z^2 - z + 1)",
+   "deciding_idea": "Roots of z^2 + z + 1 = 0 are w, w^2 (period 3); roots of z^2 - z + 1 = 0 are -w, -w^2 (period 6). Reduce every exponent mod the period; z^n + 1/z^n repeats as -1, -1, 2, so add block by block.",
+   "trap": "Using period 3 for z^2 - z + 1 = 0; when n is a multiple of 3 the term is 2, not -1; the leftover terms after the last full block.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "De Moivre's theorem and roots of unity",
+   "subtopic": "High powers and series of omega and roots of z^2+z+1=0 or z^2-z+1=0",
+   "variants": [
+    "alpha^101 + beta^107 for x^2 - x + 1 = 0 (medium)",
+    "sum of (z^n + 1/z^n)^k for n = 1..N with k = 2, 3 or 4 (medium to hard)",
+    "find N from the value of the sum (2025)",
+    "argument of 3 + 6i z0^81 - 3i z0^93 (easy)",
+    "number of common roots of z^1985 + z^100 + 1 and a cubic with root w",
+    "geometric series in w: (1 + a) sum of a^(2k) and sum of a^(3k) (2020)",
+    "alternating sign form z^n + (-1)^n / z^n"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 6,
+   "years": {
+    "2006": 1,
+    "2018": 1,
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.016,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-dBRnY1IywoUv56wj",
+    "jee-hostserver001-15Ymvfe9vqnI6Ico",
+    "jee-hostserver001-xAltR1yM4WVfFWDJ7KLTZ",
+    "jee-hostserver001-1ktbgurkn",
+    "jee-hostserver001-1l58gy62s",
+    "jee-hostserver001-1lsg3wb0w",
+    "jee-hostserver001-m9fnut0f",
+    "pyq-jm-2026-01-21-s1-q02"
+   ],
+   "bhokal_topic": "De Moivre's theorem and roots of unity",
+   "bhokal_subtopic": "High powers and series of omega and roots of z^2+z+1=0 or z^2-z+1=0",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 1,
+    "medium": 4,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-21-s1-q02",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2026-01-21-s1-q02.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-xAltR1yM4WVfFWDJ7KLTZ",
+    "medium": "pyq-jm-2026-01-21-s1-q02",
+    "hard": "jee-hostserver001-1ktbgurkn"
+   }
+  },
+  {
+   "id": "CN20",
+   "name": "De Moivre: a high power through polar form",
+   "deciding_idea": "Write each factor in polar form, raise to the power, then simplify angles to read the answer",
+   "trap": "Wrong quadrant for the argument (-1 + i sqrt3 is 2pi/3, 1 - i is -pi/4); moduli of numerator and denominator raised to different powers must be tracked separately.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "De Moivre's theorem and roots of unity",
+   "subtopic": "De Moivre's theorem for powers of complex numbers",
+   "variants": [
+    "least n with (ratio)^n = 1 (easy)",
+    "least n making (2i)^n/(1 - i)^(n-2) a positive integer (hard)",
+    "(sqrt3 + i)^100 = 2^99 (p + iq), then an equation with roots built from p, q",
+    "sum of two quotients of 21st and 24th powers, then a second step with the integer part (hard)",
+    "z = cis(pi/6): value of (1 + iz + z^5 + iz^8)^9 or (z^201 - i)^8",
+    "z^n + conj(z)^n = 2 r^n cos(n theta): sign of the real part (2019)",
+    "locus fixes w first, then least n with w^n real (hard, two ideas)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 8,
+   "years": {
+    "2018": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 4,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.712,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-iKRTnQicxSDJmfsnrrpYO",
+    "jee-hostserver001-3MeWrbrvU6nSZ6rQ0zoop",
+    "jee-hostserver001-jZ7ETjEkx74JNPhvsujgy2xukfqax1w7",
+    "jee-hostserver001-1ktd1lmo6",
+    "jee-hostserver001-1ktd50jva",
+    "jee-hostserver001-ZH8p2PoFt0hgYa1xTs1klrms6yw",
+    "pyq-jm-2021-03-16-s1-q81",
+    "jee-hostserver001-1ldyaoer4",
+    "pyq-jm-2026-01-23-s2-q16"
+   ],
+   "bhokal_topic": "De Moivre's theorem and roots of unity",
+   "bhokal_subtopic": "De Moivre's theorem for powers of complex numbers",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1ldyaoer4",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-23-s2-q16",
+    "hard": "jee-hostserver001-1ldyaoer4"
+   }
+  },
+  {
+   "id": "CN21",
+   "name": "Unit-modulus shortcut (1 + w)/(1 + conj w) = w, then De Moivre",
+   "deciding_idea": "For |w| = 1, (1 + w)/(1 + conj w) = w (multiply top and bottom by w). So the quotient is just w, written as cis of an angle, and its power follows from De Moivre.",
+   "trap": "sin a + i cos a is cis(pi/2 - a), not cis a; rationalising the quotient directly is long and error-prone.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "De Moivre's theorem and roots of unity",
+   "subtopic": "De Moivre's theorem for powers of complex numbers",
+   "variants": [
+    "((1 + sin(2pi/9) + i cos(2pi/9))/(1 + sin(2pi/9) - i cos(2pi/9)))^3 (2020, hard)",
+    "arg((1 + z)/(1 + conj z)) for |z| = 1 and arg z = theta (JEE Main 2013, easier)",
+    "((1 + cos t + i sin t)/(1 + cos t - i sin t))^n = cos nt + i sin nt"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-LLy49LlJXzSsk8gnfijgy2xukewspm3b"
+   ],
+   "bhokal_topic": "De Moivre's theorem and roots of unity",
+   "bhokal_subtopic": "De Moivre's theorem for powers of complex numbers",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-LLy49LlJXzSsk8gnfijgy2xukewspm3b",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-LLy49LlJXzSsk8gnfijgy2xukewspm3b"
+   }
+  },
+  {
+   "id": "CN22",
+   "name": "nth roots of unity: sum zero, product and factor form",
+   "deciding_idea": "The n roots of z^n = 1 are cis(2k pi/n); they add to 0 and x^n - 1 = product of (x - alpha_k). Rewrite the given sum as (sum of all the roots) minus the missing root.",
+   "trap": "sin t + i cos t = i(cos t - i sin t): pull out i first; a sum starting at k = 1 misses the root 1.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "De Moivre's theorem and roots of unity",
+   "subtopic": "nth roots of unity: sum, product and factorisation",
+   "variants": [
+    "sum over k = 1..10 of (sin 2k pi/11 + i cos 2k pi/11) = -i (2006)",
+    "product of (2 - alpha_k) = 2^n - 1 from the factor form",
+    "roots of z^n = (z + 1)^n lie on the line Re z = -1/2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2006": 1
+   },
+   "last": 2006,
+   "importance": 0.012,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Ppy3N7ZDNZ9Ix0Av"
+   ],
+   "bhokal_topic": "De Moivre's theorem and roots of unity",
+   "bhokal_subtopic": "nth roots of unity: sum, product and factorisation",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-Ppy3N7ZDNZ9Ix0Av",
+   "anchor_level": "medium",
+   "anchor_year": "2006",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-Ppy3N7ZDNZ9Ix0Av"
+   }
+  },
+  {
+   "id": "CN23",
+   "name": "Real-coefficient quadratic with non-real roots: a conjugate pair",
+   "deciding_idea": "Real coefficients force roots p + iq and p - iq: sum = 2p = -b/a, product = p^2 + q^2 = |z|^2 = c/a, and the discriminant is negative.",
+   "trap": "The product of the roots is |z|^2, so a modulus condition fixes b or c directly; forgetting D < 0 gives the wrong range (beta > 1 for roots on Re z = 1).",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Quadratic equations",
+   "subtopic": "Quadratic equations with complex roots",
+   "variants": [
+    "one root 1 - 2i given, find alpha - beta (easy)",
+    "both roots on the line Re z = 1: beta in (1, infinity) (hard)",
+    "conjugate roots satisfying |z + 1| = 2 sqrt10, find b (hard)",
+    "solve z^2 + 4z + 16 = 0 and add |z + sqrt3 i|^2 over the roots (2026, easy)",
+    "cubic with real coefficients and one non-real root given"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2011": 1,
+    "2020": 1,
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.875,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0Bf9X9z2dXZJuQpg",
+    "jee-hostserver001-LNvcjihjOACPdCzciI7k9k2k5grsymq",
+    "jee-hostserver001-zRF8sEwtoachGxzvEr1klt7y6a1",
+    "pyq-jm-2026-04-04-s2-q02"
+   ],
+   "bhokal_topic": "Quadratic equations",
+   "bhokal_subtopic": "Quadratic equations with complex roots",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s2-q02",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2026-04-04-s2-q02.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-04-s2-q02",
+    "hard": "jee-hostserver001-LNvcjihjOACPdCzciI7k9k2k5grsymq"
+   }
+  },
+  {
+   "id": "CN24",
+   "name": "Symmetric functions and power sums of the roots (Vieta / recurrence)",
+   "deciding_idea": "From S = alpha + beta and P = alpha*beta build what is asked: alpha^2 + beta^2 = S^2 - 2P, alpha^3 + beta^3 = S^3 - 3PS, or lower high powers with the equation itself. It works the same with complex coefficients.",
+   "trap": "With complex coefficients the roots are not conjugates, so |alpha|^2 is not alpha*beta; in a ratio of power sums use the equation to factor (for example alpha^4 = constant) instead of computing powers.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Quadratic equations",
+   "subtopic": "Sum and product of roots, symmetric functions and new equations",
+   "variants": [
+    "z1 + z2 and z1^3 + z2^3 given, find z1 z2, then |z1^4 + z2^4| (hard)",
+    "ratio of power sums for 2z^2 - 3z - 2i = 0, real part (hard)",
+    "an equation in z that reduces to a quadratic: sum of all possible z^2 = S^2 - 2P (medium)",
+    "alpha^6 + alpha^4 + beta^4 - 5 alpha^2 using alpha^2 = alpha - 2 (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2024": 2,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.28,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lsf0qr88",
+    "pyq-jm-2024-01-31-s2-q15",
+    "jee-hostserver001-m6ulv94k",
+    "jee-hostserver001-m9fnuqyc"
+   ],
+   "bhokal_topic": "Quadratic equations",
+   "bhokal_subtopic": "Sum and product of roots, symmetric functions and new equations",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6ulv94k",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9fnuqyc",
+    "hard": "jee-hostserver001-m6ulv94k"
+   }
+  },
+  {
+   "id": "CN25a",
+   "name": "Inequality in |z| alone: put |z| = t >= 0",
+   "deciding_idea": "z appears only through |z|: set t = |z| >= 0, simplify the log or exponential (it is monotonic), solve the real inequality for t and read the least or greatest |z|.",
+   "trap": "A base between 0 and 1 reverses the inequality; t >= 0 removes the negative branch; the constant side (log of a modulus such as |5 sqrt7 + 9i| = 16) must be evaluated first.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Modulus and argument",
+   "subtopic": "Modulus of a complex number and its properties",
+   "variants": [
+    "exp(((|z|+3)(|z|-1)/(|z|+1)) ln 2) >= log base sqrt2 of |5 sqrt7 + 9i|: least |z| (2021, hard)",
+    "log of a rational expression in |z| less than a constant: the disc |z| < r"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ye1emd881Y8Z3i9nuW1kmiwzsy1"
+   ],
+   "bhokal_topic": "Quadratic equations",
+   "bhokal_subtopic": "Quadratic expressions and quadratic inequalities",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ye1emd881Y8Z3i9nuW1kmiwzsy1",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-ye1emd881Y8Z3i9nuW1kmiwzsy1"
+   }
+  },
+  {
+   "id": "CN25b",
+   "name": "Range of a real rational function by the discriminant (not a complex-number type)",
+   "deciding_idea": "Put y = f(x), cross-multiply to a quadratic in x and use D >= 0 for real x to get the range of y.",
+   "trap": "Forgetting the case where the coefficient of x^2 becomes zero.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Quadratic equations",
+   "subtopic": "Quadratic expressions and quadratic inequalities",
+   "variants": [
+    "max + min of (2x^2 - 3x + 8)/(2x^2 + 3x + 8) (2024, hard)"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Not a complex-number question (Bhokal mis-tag): range of a real rational function belongs to the Quadratic Equations chapter map; in JEE syllabus there, not asked from this chapter.",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-04-04-s1-mat-05"
+   ],
+   "bhokal_topic": "Quadratic equations",
+   "bhokal_subtopic": "Quadratic expressions and quadratic inequalities",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "CN26",
+   "name": "Locus |z - z1| = k |z - z2|: bisector line (k = 1) or circle (k not 1)",
+   "deciding_idea": "k=1 gives the perpendicular bisector (line); k not 1 gives an Apollonius circle; find its centre and radius",
+   "trap": "For k not 1 the centre is NOT the midpoint: square and collect to x^2 + y^2 + ...; with conj z the centre's imaginary part flips sign; a bisector that touches |z| = r gives one point only.",
+   "level": "1-4",
+   "shape": "single",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Locus |z-z1| = k|z-z2|: line or circle",
+   "variants": [
+    "|z - i| = |z - 1| is a line through the origin (easy)",
+    "|(z - 2)/(z - 3)| = 2: centre and radius (medium)",
+    "bisector together with |z| = r, then another modulus or the point (medium)",
+    "three equal distances |z - i| = |z + i| = |z - 1|: one point (easy)",
+    "conj z in place of z, centre C, then a triangle area gives alpha (2025, hard)",
+    "bisector and an Apollonius circle together, sum of |z|^2 over the common points (2026, hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 10,
+   "n_2019_26": 8,
+   "years": {
+    "2005": 1,
+    "2017": 1,
+    "2019": 1,
+    "2020": 1,
+    "2022": 1,
+    "2023": 2,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.939,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-de5FYCyGl5T5tbGQ",
+    "jee-hostserver001-qbXThOdgWHTXG1fujwjj9",
+    "jee-hostserver001-tVlWLwS9cygf8yUxA83rsa0w2w9jx5d7bm9",
+    "jee-hostserver001-5XxcQkY9Tu2ZkHWYwQ7k9k2k5ip2n7v",
+    "jee-hostserver001-1l6hxiqss",
+    "jee-hostserver001-1ldomvcuf",
+    "jee-hostserver001-1ldu5cviu",
+    "jee-hostserver001-m6srn68u",
+    "pyq-jm-2026-01-24-s1-q09",
+    "jee-hostserver001-lsbkg21j"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Locus |z-z1| = k|z-z2|: line or circle",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 2,
+    "medium": 4,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1ldomvcuf",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsbkg21j",
+    "medium": "jee-hostserver001-1ldomvcuf",
+    "hard": "pyq-jm-2026-01-24-s1-q09"
+   }
+  },
+  {
+   "id": "CN27",
+   "name": "Ratio (z - a)/(z - b) real or purely imaginary: line through a, b or circle on diameter ab",
+   "deciding_idea": "(z - a)/(z - b) real means z, a, b are collinear (a line); purely imaginary (real part zero) means angle azb is 90 degrees, a circle with ab as diameter. Then use that line or circle for what is asked.",
+   "trap": "The point b (and a, for purely imaginary) is excluded, which decides statements like 'exactly two elements'; real gives the line and imaginary the circle, not the other way round.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Locus from an argument condition",
+   "variants": [
+    "ratio real: which statement about the line is NOT correct (medium)",
+    "purely imaginary: least or greatest distance from the circle to a point (medium to hard)",
+    "(z - alpha)/(z + alpha) purely imaginary with |z| = 2, so alpha = +-2 (medium)",
+    "z^2/(z - 1) real: real axis or a circle (hard)",
+    "two statements counting points of |z| = 1 with a real or imaginary ratio (2025, hard)",
+    "circle from the ratio combined with a second curve x + y^2 = 0 (hard)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 7,
+   "years": {
+    "2012": 1,
+    "2019": 1,
+    "2021": 2,
+    "2023": 2,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.573,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-zrx1He6H0PulM6MQ",
+    "jee-hostserver001-1kteil093",
+    "jee-hostserver001-1ktk9aapu",
+    "jee-hostserver001-1lgvpa470",
+    "jee-hostserver001-luxwe3b8",
+    "jee-hostserver001-m9e5j6r9",
+    "jee-hostserver001-2kgwaW5saoEQDxFpBDSmf",
+    "jee-hostserver001-1lgxw4now"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Locus from an argument condition",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1lgvpa470",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgvpa470",
+    "hard": "jee-hostserver001-m9e5j6r9"
+   }
+  },
+  {
+   "id": "CN28",
+   "name": "Locus arg((z-a)/(z-b)) = constant (arc of a circle)",
+   "deciding_idea": "arg((z - a)/(z - b)) = theta means the segment ab subtends the angle theta at z: an arc of a circle through a and b, on one side of ab only; its centre and radius follow from the angle 2 theta at the centre.",
+   "trap": "Taking the full circle instead of the arc",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Locus from an argument condition",
+   "variants": [
+    "arg((z - 1)/(z + 1)) = pi/4: centre and radius (hard)",
+    "arc, then the least distance squared to an outside point (hard)",
+    "half-plane |(z+1)/(z-1)| < 1 with the arc for 2pi/3: is the intersection empty, an arc, or part of it (hard)",
+    "bisector |z + 2| = |z - 2| with an arc condition: single point, |z|^2 (2026, hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.315,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktbe0f2q",
+    "jee-hostserver001-1ktirzvls",
+    "jee-hostserver001-1l587df22",
+    "pyq-jm-2026-04-04-s1-q03"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Locus from an argument condition",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s1-q03",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2026-04-04-s1-q03.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-04-s1-q03"
+   }
+  },
+  {
+   "id": "CN29a",
+   "name": "Re or Im of (az + b)/(cz + d) equal to a constant: circle or line by x + iy",
+   "deciding_idea": "Put z = x + iy, multiply by the conjugate of the denominator, take the real (or imaginary) part and set it equal to the constant: a circle or line in x, y; read centre, radius, diameter or intercepts.",
+   "trap": "The zero of the denominator is excluded (hence 'part of a circle'); divide by the coefficient of x^2 + y^2 before reading the radius; options mix radius and diameter.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Complex equation of a line and of a circle",
+   "variants": [
+    "Im((iz - 2)/(z - i)) + 1 = 0: radius (medium)",
+    "Re((z - 1)/(2z + i)) = 1: circle with a given diameter (medium)",
+    "Re(u) + Im(u) = 1 with a parameter k, chord of length 5 on the y-axis gives k (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2017": 1,
+    "2020": 2
+   },
+   "last": 2020,
+   "importance": 0.659,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-r2VEe8qSKWNdEek63f6ds",
+    "jee-hostserver001-TBLslHD22EPp6lLBJjjgy2xukf8z8vmo",
+    "jee-hostserver001-sDfdRhll5oVpjbpMGu7k9k2k5e2q3wg"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Complex equation of a line and of a circle",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-TBLslHD22EPp6lLBJjjgy2xukf8z8vmo",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-sDfdRhll5oVpjbpMGu7k9k2k5e2q3wg",
+    "hard": "jee-hostserver001-TBLslHD22EPp6lLBJjjgy2xukf8z8vmo"
+   }
+  },
+  {
+   "id": "CN29b",
+   "name": "Lines and circles written with z and conj z: centre, radius, slope",
+   "deciding_idea": "conj(a) z + a conj z + d = 0 is a line; z conj z + conj(a) z + a conj z + d = 0 is a circle with centre -a and radius sqrt(|a|^2 - d); |z - p|^2 +- |z - q|^2 = k opens to a circle or a line. Use z + conj z = 2x and z - conj z = 2iy when easier.",
+   "trap": "Divide by the coefficient of |z|^2 first, and the radius needs |a|^2 - d >= 0; the centre is -a, not a; lines 'normal to a circle' pass through its centre.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Complex equation of a line and of a circle",
+   "variants": [
+    "condition for a|z|^2 + conj(alpha) z + alpha conj z + d = 0 to be a circle (medium)",
+    "two normals meet at the centre, a tangent line gives the radius (hard)",
+    "|z - alpha|^2 + |z - beta|^2 = 2 lambda has radius sqrt(lambda - 1): find |alpha - beta| (hard)",
+    "|z - z1|^2 - |z - z2|^2 = |z1 - z2|^2 is a line: intercepts (2023)",
+    "Re(z^2) + 2(Im z)^2 + 2 Re z = 0 is a circle, then a line through its centre (medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 3,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.495,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-krFSobiivVYaEzRzw11kmlinglj",
+    "jee-hostserver001-mhVOjrFE4VXwW6yfRE1kls4xtsd",
+    "pyq-jm-2021-07-25-s2-q81",
+    "jee-hostserver001-1lh2z0axk"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Complex equation of a line and of a circle",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lh2z0axk",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-krFSobiivVYaEzRzw11kmlinglj",
+    "hard": "jee-hostserver001-1lh2z0axk"
+   }
+  },
+  {
+   "id": "CN30a",
+   "name": "Sum or difference of distances from two fixed points: ellipse, hyperbola, segment or nothing",
+   "deciding_idea": "|z - a| + |z - b| = k is an ellipse with foci a, b and major axis k when k > |a - b| (the segment when equal, nothing when less); a constant difference less than |a - b| is a hyperbola. Then use its centre, vertices and axes.",
+   "trap": "Not comparing k with |a - b|; the farthest or nearest point of the ellipse from a point on its axis is a VERTEX (centre plus or minus k/2), not a focus.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Ellipse and hyperbola loci from sums and differences of distances",
+   "variants": [
+    "centre of a circle touching two given circles externally: difference of distances is constant, a hyperbola (hard)",
+    "greatest |z1 - z2| for z1 in a disc and z2 on an ellipse with the same axis (2026, hard)",
+    "|z - 1| + |z + 1| = 2 is only the segment from -1 to 1",
+    "eccentricity or axis lengths of |z - a| + |z - b| = k"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.255,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-zfiW9PrjVIHHJFRs",
+    "pyq-jm-2026-01-28-s2-q18"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Ellipse and hyperbola loci from sums and differences of distances",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s2-q18",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2026-01-28-s2-q18.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-28-s2-q18"
+   }
+  },
+  {
+   "id": "CN30b",
+   "name": "Image curve: locus of w = f(z) while z moves on a circle",
+   "deciding_idea": "Put z = r cis t into w (for example w = z + 1/z), separate the x and y of w and eliminate t; or solve z in terms of w and use |z| = r.",
+   "trap": "For |z| = 1, z + 1/z is only the real segment [-2, 2]; for r not 1 the semi-axes are r + 1/r and |r - 1/r|, not r and 1/r.",
+   "level": "2-4",
+   "shape": "statements",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Ellipse and hyperbola loci from sums and differences of distances",
+   "variants": [
+    "z + 1/z for |z| = 4: statements on the ellipse's axes, foci, eccentricity (2023, hard)",
+    "w = (z - 1)/(z + 1) for |z| = 1: Re w = 0 (AIEEE 2003, easier)",
+    "z = 3z1/(2z2) + 2z2/(3z1) with 3|z1| = 4|z2|: possible |z| (2019)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldpswr3h"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Intersection and shortest distance between two loci",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldpswr3h",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ldpswr3h"
+   }
+  },
+  {
+   "id": "CN31",
+   "name": "Simple region defined by one inequality",
+   "deciding_idea": "Read a half-plane or a parabola-region from |z-a|<|z-b| or |z|-Re z <= 1",
+   "trap": "Dropping the inequality direction",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Regions defined by inequalities, intersection of sets and areas",
+   "variants": [
+    "|z - 4| < |z - 2| is the half-plane Re z > 3 (easy)",
+    "|z| - Re z <= 1 is the inside of a parabola y^2 <= 2x + 1 (medium)",
+    "Re or Im of a simple expression positive: which half-plane or disc"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.267,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xG2EPTYG5Tf9yrpg",
+    "pyq-jm-2020-09-06-s1-q51"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Regions defined by inequalities, intersection of sets and areas",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-06-s1-q51",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2020-09-06-s1-q51.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2020-09-06-s1-q51"
+   }
+  },
+  {
+   "id": "CN32",
+   "name": "Disc cut by a half-plane: nearest / farthest point from a given point",
+   "deciding_idea": "The region is a disc cut by a line (z(1+i) + conj z (1-i) = 2(x - y)). The extreme point from P is on the line through P and the centre if that point survives the cut; otherwise it is a corner where the line meets the circle.",
+   "trap": "Using centre-distance plus or minus radius when that end point lies in the removed part of the disc; wrong conversion of the z, conj z form to x and y.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Regions defined by inequalities, intersection of sets and areas",
+   "variants": [
+    "max |z - a|^2 over the cut disc, answer alpha + beta sqrt2 (hard)",
+    "both the max point z1 and the min point z2, then a combination of |z1|^2 and |z2|^2 (hard)",
+    "closest point alpha + i beta of the region to a point outside, 25(alpha + beta) (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2021": 2,
+    "2022": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.115,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-t3QY3WP7FQprViAD1n1kluybz0d",
+    "pyq-jm-2021-07-27-s2-mat-A07",
+    "jee-hostserver001-1l545wee0",
+    "jee-hostserver001-1l5bay6xr",
+    "jee-hostserver001-lsaq2wp0"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Regions defined by inequalities, intersection of sets and areas",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsaq2wp0",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-lsaq2wp0"
+   }
+  },
+  {
+   "id": "CN33a",
+   "name": "Area of a region cut from a disc by lines or rays",
+   "deciding_idea": "Convert each condition to x, y (a disc and half-planes); the region is a sector or a segment: area = r^2 theta/2 for a sector, plus or minus a triangle, with the angle from where the lines meet the circle or from their slopes.",
+   "trap": "A chord not through the centre cuts a segment, not a sector; the angle between two boundary lines through the centre comes from their slopes (a 60 degree line and the y-axis give 30 degrees, not 60).",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Regions defined by inequalities, intersection of sets and areas",
+   "variants": [
+    "disc with a slanted half-plane and Im z >= 0: area (hard)",
+    "disc of radius 5 with Im((z + 1 - sqrt3 i)/(1 - sqrt3 i)) >= 0 and Re z >= 0: sector area (hard)",
+    "a line cuts the disc |z - 3| <= 1 into two parts: difference of the areas (2025, hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.28,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lv2er3qp",
+    "jee-hostserver001-lv9s1zxt",
+    "jee-hostserver001-m6rp5p3h"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Regions defined by inequalities, intersection of sets and areas",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6rp5p3h",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-m6rp5p3h"
+   }
+  },
+  {
+   "id": "CN33b",
+   "name": "How many points satisfy all the conditions: none, one, two or infinitely many",
+   "deciding_idea": "Draw every set; a circle (curve) meeting closed regions can leave just a touching point or a corner, so test the boundary points one by one before answering.",
+   "trap": "A circle with Re z >= 5 and |Im z| >= 4 type regions can survive at exactly one point; an intersection of regions is infinite, an intersection with a curve may be finite.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Regions defined by inequalities, intersection of sets and areas",
+   "variants": [
+    "S1 (disc), S2 and S3 (half-planes): is the intersection a singleton, two points, infinite or empty (2021, medium)",
+    "S1 a circle with two half-plane type sets: number of elements (2021, hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-tYCQViOYWriDal2fUG1kmklebtf",
+    "pyq-jm-2021-07-27-s1-mat-13"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Regions defined by inequalities, intersection of sets and areas",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-tYCQViOYWriDal2fUG1kmklebtf",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-tYCQViOYWriDal2fUG1kmklebtf",
+    "hard": "pyq-jm-2021-07-27-s1-mat-13"
+   }
+  },
+  {
+   "id": "CN34",
+   "name": "Lattice points in a region (integer coordinates)",
+   "deciding_idea": "Count a+ib with integer a,b in an annulus or disc; list them and add squares of moduli",
+   "trap": "Missing the boundary points",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Regions defined by inequalities, intersection of sets and areas",
+   "variants": [
+    "number of integer points with 1<|z-3+2i|<..",
+    "sum of squares of moduli of lattice points"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.05,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l567v516",
+    "jee-hostserver001-luy9clkm"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Regions defined by inequalities, intersection of sets and areas",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-luy9clkm",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-luy9clkm"
+   }
+  },
+  {
+   "id": "CN35",
+   "name": "Least / greatest distance between two discs or circles (or a circle and a line)",
+   "deciding_idea": "Least distance = distance between centres minus both radii (0 if they overlap); greatest = distance between centres plus both radii.",
+   "trap": "Subtracting only one radius; not noticing that the regions overlap or that one circle lies inside the other (then least = R - d - r).",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Intersection and shortest distance between two loci",
+   "variants": [
+    "two discs, least |z1 - z2| (easy)",
+    "|z1| = 9 and |z2 - 3 - 4i| = 4, least distance with one circle inside the other (medium)",
+    "greatest |z1 - z2| = d + r1 + r2",
+    "a circle and a line: distance from the centre to the line minus the radius"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-LrLuK5pVFXqE5Ymzxn9Vn",
+    "jee-hostserver001-m6qhjxh1",
+    "jee2025-jee_main_2025_2901_s1_q09"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Intersection and shortest distance between two loci",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6qhjxh1",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6qhjxh1",
+    "medium": "jee-hostserver001-LrLuK5pVFXqE5Ymzxn9Vn"
+   }
+  },
+  {
+   "id": "CN36",
+   "name": "Do two loci meet? Count the common points (circle with an arc, ellipse, ring, segment)",
+   "deciding_idea": "Reduce each condition to a known curve (circle, arc, ellipse, ring, axis or segment), then compare the centre distance with the radii or test the key points (vertices, end points) to decide 0, 1 or 2 common points, or the least gap.",
+   "trap": "An arg condition keeps only an arc, so a circle cutting the full circle twice may meet the arc once or never; internal touching (d = R - r) gives exactly one point.",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Intersection and shortest distance between two loci",
+   "variants": [
+    "|z| = 3 with the arc arg(z - 1) - arg(z + 1) = pi/4 (hard)",
+    "circle and ellipse |z| + |z - 4| = 6: number of common points (hard)",
+    "ring A and the part of a circle lying in it: empty, finite or infinite (hard)",
+    "a strange modulus equation that reduces to an axis plus a segment, then least distance to a circle (hard)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 4
+   },
+   "last": 2022,
+   "importance": 1.638,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l54akox4",
+    "jee-hostserver001-1l56q2sx0",
+    "jee-hostserver001-1l5c0riod",
+    "jee-hostserver001-1l6m60fcu"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Intersection and shortest distance between two loci",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l54akox4",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l54akox4"
+   }
+  },
+  {
+   "id": "CN37",
+   "name": "Find the common point(s) of two loci and compute with them",
+   "deciding_idea": "Solve the line with the circle (for two circles, subtract to get the common chord; if d = r1 + r2 they touch at one point on the line of centres) to get the actual points, then evaluate the asked sum or expression.",
+   "trap": "Touching gives ONE point; z(...) + conj z(...) forms must be converted to x, y correctly; a ratio-type set has excluded points.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Intersection and shortest distance between two loci",
+   "variants": [
+    "circle and line, sum of |z|^2 over the common points (medium)",
+    "points of greatest and least |z| on the chord, then |sqrt2 z1 - z2|^2 (hard)",
+    "a ratio equal to 1 reduces to a line with points removed, cut with a circle (hard)",
+    "two equal circles touching externally: z is the midpoint of the centres, then a cubic in z (2026, medium)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.402,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldsg85m1",
+    "jee-hostserver001-lsaognvr",
+    "jee-hostserver001-m9ghxm5j",
+    "pyq-jm-2026-01-28-s1-q12"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Intersection and shortest distance between two loci",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s1-q12",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2026-01-28-s1-q12.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-28-s1-q12",
+    "hard": "jee-hostserver001-lsaognvr"
+   }
+  },
+  {
+   "id": "CN38",
+   "name": "Equilateral triangle from complex numbers",
+   "deciding_idea": "Equilateral iff z1^2+z2^2+z3^2 = z1z2+z2z3+z3z1, or origin case gives a^2=3b; centroid case",
+   "trap": "With the origin as a vertex, z1^2 + z2^2 = z1 z2 gives a^2 = 3b (not a^2 = b or a^2 = 4b); about the centroid the squares add to 0, not to 3 z0^2.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Geometry of complex numbers",
+   "subtopic": "Triangles and quadrilaterals from complex numbers",
+   "variants": [
+    "origin, Z1, Z2 equilateral with Z^2 + aZ + b = 0: a^2 = 3b (hard)",
+    "centroid z0: sum of (z_k - z0)^2 = 0 (2025, medium)",
+    "|z1| = |z2| = |z3| and z1 + z2 + z3 = 0 means equilateral"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2003": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.006,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-EwK1sFRumluyqFqZ",
+    "pyq-jm-2025-04-03-s2-mat-15"
+   ],
+   "bhokal_topic": "Geometry of complex numbers",
+   "bhokal_subtopic": "Triangles and quadrilaterals from complex numbers",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-04-03-s2-mat-15",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2025-04-03-s2-mat-15.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-04-03-s2-mat-15"
+   }
+  },
+  {
+   "id": "CN39",
+   "name": "Triangle or square from complex numbers: sides, angle at a vertex, area",
+   "deciding_idea": "Use modulus and argument to compute side lengths, area 1/2|z1||z2| sin angle, or the type of quadrilateral",
+   "trap": "arg z - arg w = pi/2 makes the angle at the origin 90 degrees (area = |z||w|/2); multiplying by i turns by 90 degrees without changing length, so z, iz, z + iz is a right isosceles triangle of area |z|^2/2.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Geometry of complex numbers",
+   "subtopic": "Triangles and quadrilaterals from complex numbers",
+   "variants": [
+    "z, conj z, ... vertices of a polygon",
+    "area with w=1-sqrt3 i, arg z - arg w = pi/2",
+    "A(z), B(iz), C(z+iz)",
+    "O,z1,z2 with arg shift pi/6"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2021": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.918,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-yuHYXrHeBUXqF0AGxgjgy2xukfg7cet7",
+    "jee-hostserver001-ACZzZlXbS3L9a3R9ns1kmm2z0b8",
+    "jee-hostserver001-Y5JJ3LyDE1P4FfE39O1kmjbgw76",
+    "jee2025-jee_main_2025_2801_s1_q07"
+   ],
+   "bhokal_topic": "Geometry of complex numbers",
+   "bhokal_subtopic": "Triangles and quadrilaterals from complex numbers",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ACZzZlXbS3L9a3R9ns1kmm2z0b8",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-ACZzZlXbS3L9a3R9ns1kmm2z0b8",
+    "hard": "jee2025-jee_main_2025_2801_s1_q07"
+   }
+  },
+  {
+   "id": "CN40",
+   "name": "Rotation and angle between lines",
+   "deciding_idea": "Multiply by e^{i theta} to rotate; use arg((z3-z1)/(z2-z1)) for the angle between lines; circle chords and perpendiculars",
+   "trap": "Anticlockwise is multiplication by cis(+theta), clockwise by cis(-theta); rotate about the given vertex (z - z0), not about the origin; a right isosceles triangle has two possible third vertices and Re z < 0 picks one.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Geometry of complex numbers",
+   "subtopic": "Rotation and angle between lines using complex numbers",
+   "variants": [
+    "rotate a vector by 45 degrees",
+    "chord perpendicular to another, find arg",
+    "right-angled isosceles triangle from origin",
+    "rotation by right angle then another point"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.659,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-16-s1-q67",
+    "jee-hostserver001-1l5aj6yrj",
+    "jee-hostserver001-1l6ggfmy6",
+    "jee-hostserver001-1lgutz71b"
+   ],
+   "bhokal_topic": "Geometry of complex numbers",
+   "bhokal_subtopic": "Rotation and angle between lines using complex numbers",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgutz71b",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgutz71b",
+    "hard": "jee-hostserver001-1l5aj6yrj"
+   }
+  },
+  {
+   "id": "CN41a",
+   "name": "Least value of a sum of squared distances |z - a|^2 + |z - b|^2 + |z - c|^2",
+   "deciding_idea": "Write z = x + iy and complete the squares in x and y; the minimum is at the centroid (a + b + c)/3.",
+   "trap": "Confusing it with the sum of plain distances (where the centroid is not the answer); the question then asks an expression in z0 and the minimum value, so both are needed.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Geometry of complex numbers",
+   "subtopic": "Points, distance, section formula and collinearity",
+   "variants": [
+    "minimum v0 of |z|^2 + |z - 3|^2 + |z - 6i|^2 at z0, then an expression in z0 and v0 (2022, hard)",
+    "two-point form |z - a|^2 + |z - b|^2: least at the midpoint"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6jb3png"
+   ],
+   "bhokal_topic": "Geometry of complex numbers",
+   "bhokal_subtopic": "Points, distance, section formula and collinearity",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6jb3png",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l6jb3png"
+   }
+  },
+  {
+   "id": "CN41b",
+   "name": "Point on a line through z0: z = z0 + t(z1 - z0), with a length condition",
+   "deciding_idea": "Collinear with z0 and z1 means z2 - z0 = t(z1 - z0) for a real t; the length condition fixes |t|, and both signs of t (both sides of z0) must be tried.",
+   "trap": "Taking only the point on the same side as z1; using |z2| in place of |z2 - z0| in the product condition.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Geometry of complex numbers",
+   "subtopic": "Points, distance, section formula and collinearity",
+   "variants": [
+    "|z1 - z0||z2 - z0| = 1 with z2 outside the circle and collinear: the smaller |z2|^2 (2023, hard)",
+    "point dividing the join of z1 and z2 in a ratio m : n (section formula)",
+    "three points collinear when (z3 - z1)/(z2 - z1) is real"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgrehu31"
+   ],
+   "bhokal_topic": "Geometry of complex numbers",
+   "bhokal_subtopic": "Points, distance, section formula and collinearity",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgrehu31",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1lgrehu31"
+   }
+  },
+  {
+   "id": "CN42",
+   "name": "Greatest / least argument of z on a disc: tangent from the origin",
+   "deciding_idea": "arg z is extreme where a line from the origin TOUCHES the circle |z - c| = r: tangent length sqrt(|c|^2 - r^2) and sin(angle with Oc) = r/|c| give the touching point; then evaluate what is asked.",
+   "trap": "Taking the top point c + ir of the circle instead of the touching point; the touching point has |z| = tangent length, not |c|.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Modulus and argument",
+   "subtopic": "Argument of a complex number and its properties",
+   "variants": [
+    "|z - 5| <= 3, z with the greatest principal argument is (16 + 12i)/5, then a modulus expression (2026, hard)",
+    "|z - 25i| <= 15: greatest and least arg z",
+    "difference between the greatest and least argument = 2 arcsin(r/|c|)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (held-out Q157); classic |z - 25i| <= 15 argument problem",
+   "question_ids": [
+    "pyq-jm-2026-01-21-s2-q02"
+   ],
+   "bhokal_topic": "Locus and regions in the Argand plane",
+   "bhokal_subtopic": "Regions defined by inequalities, intersection of sets and areas",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s2-q02",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2026-01-21-s2-q02.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-21-s2-q02"
+   }
+  },
+  {
+   "id": "CN43",
+   "name": "Polynomial divisible by a quadratic with non-real roots",
+   "deciding_idea": "If p(x) is divisible by x^2 + k (or x^2 + x + 1), its non-real roots +-i sqrt k (or w, w^2) satisfy p: substitute the root and set real and imaginary parts to zero, or write p = (x^2 + k)(x + a) and compare coefficients.",
+   "trap": "Every coefficient must stay in its allowed range (c = 2a <= 20 allows only a <= 10); both the real-part and the imaginary-part condition must hold.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Polynomial equations",
+   "subtopic": "Polynomial division, remainder and factors using complex roots",
+   "variants": [
+    "count cubics x^3 + ax^2 + bx + c with natural a, b, c <= 20 divisible by x^2 + 2 (2026, medium)",
+    "a polynomial in high powers divisible by x^2 + x + 1: substitute w",
+    "remainder on division by x^2 + 1: put x = i to get Ax + B"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (held-out Q164)",
+   "question_ids": [
+    "pyq-jm-2026-01-28-s1-q03"
+   ],
+   "bhokal_topic": "Polynomial equations",
+   "bhokal_subtopic": "Polynomial division, remainder and factors using complex roots",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s1-q03",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/complex-numbers/anchor_imgs/pyq-jm-2026-01-28-s1-q03.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-28-s1-q03"
+   }
+  },
+  {
+   "id": "CN44",
+   "name": "arg(z - z0) = alpha: a ray from z0 (direction of the join)",
+   "deciding_idea": "arg(z - z0) = alpha puts z on the half-line from z0 at angle alpha (z0 itself excluded); arg(z1 - z2) = alpha says the join of z2 to z1 has slope tan alpha. Write y - y0 = tan alpha (x - x0) on the correct side and combine with the other locus.",
+   "trap": "It is a half-line, not the whole line: a meeting point on the other side of z0 is rejected; arg(z1 - z2) is not arg z1 - arg z2.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Locus and regions in the Argand plane",
+   "subtopic": "Locus from an argument condition",
+   "variants": [
+    "Re z = |z - 1| for z1 and z2 (a parabola) with arg(z1 - z2) = pi/6: Im(z1 + z2) (JEE Main Sep 2020, hard)",
+    "ray arg(z - 1) = pi/4 meeting a circle: the point, or how many points",
+    "sector pi/4 <= arg z <= 3pi/4 inside a disc: area or extreme |z - a|"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main Sep 2020 (Re z1 = |z1 - 1|, Re z2 = |z2 - 1|, arg(z1 - z2) = pi/6; from memory, not in Bhokal); standard NTA-syllabus idea (argument, Argand plane)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 144,
+  "real_mix": {
+   "easy": 7,
+   "medium": 46,
+   "hard": 46
+  },
+  "real_pic_share": 0,
+  "anchor_mix": {
+   "easy": 8,
+   "medium": 46,
+   "hard": 46
+  },
+  "n_anchors": 48,
+  "types_in_scope": 49,
+  "types_test_count_2": 6,
+  "questions_if_all_asked": 55,
+  "types_picture_yes": 0,
+  "types_picture_depends": 0
+ }
+}

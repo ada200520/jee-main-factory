@@ -1,0 +1,2285 @@
+{
+ "chapter": "Purification and Characterisation of Organic Compounds",
+ "subject": "Chemistry",
+ "slug": "purification-organic",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "23 draft types became 39. Fixed a wrong idea (PCO03: carbon is needed to make NaCN; phenylhydrazine does give the test) and a wrong trap (PCO22a: nitrate does give brown fumes). Halogen and sulphur Carius sums merged (one gravimetric idea, asked twice). Added from 2026: phosphorus, empirical formula, by-difference, fractionating-column principle. Unsure: PCO05b biomolecule tests (not in NTA practical list, asked 2021); PCO28 and PCO29 have no Bhokal question (evidence from memory). PCO22a, PCO22b, PCO23, PCO30, PCO31 are salt-analysis ideas Bhokal tagged here: keep one copy when that map is made. Teacher: check the Q101 key and whether Kjeldahl failing for diazonium salts should stay.",
+ "held_out_fit": "19/25 = 76%",
+ "n_types": 39,
+ "n_questions_placed": 109,
+ "warnings": [],
+ "types": [
+  {
+   "id": "PCO01a",
+   "name": "Sodium fusion: what it does and which elements it shows",
+   "deciding_idea": "Fusing with sodium turns the covalently bound N, S, halogen and P into ionic NaCN, Na2S, NaX and Na3PO4, which dissolve in water and can be tested; C, H and O are not detected this way.",
+   "trap": "Listing oxygen or carbon among the detected elements; thinking the tests are done on the covalent compound itself; a second statement with the wrong colour for a compound having both N and S.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Qualitative analysis of organic compounds",
+   "subtopic": "Lassaigne's sodium fusion extract: preparation and chemistry",
+   "variants": [
+    "which set of elements can be detected (level 1)",
+    "why fusion is needed: covalent to ionic (level 1)",
+    "two statements, one on the principle and one on a test result (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-27-s2-che-A02",
+    "jee-hostserver001-m6srmtog"
+   ],
+   "bhokal_topic": "Qualitative analysis of organic compounds",
+   "bhokal_subtopic": "Detection of nitrogen, sulphur, halogens and phosphorus",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6srmtog",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6srmtog"
+   }
+  },
+  {
+   "id": "PCO01b",
+   "name": "Halogen test on the extract: boil with HNO3, then read the silver halide or the layer colour",
+   "deciding_idea": "Before AgNO3 the extract is boiled with dilute HNO3 to destroy NaCN and Na2S (they would give AgCN and Ag2S); then AgCl is white and dissolves in NH4OH, AgBr is pale yellow and sparingly soluble, AgI is yellow and insoluble; with chlorine water and CHCl3 or CS2 the layer turns orange-brown for bromine and violet for iodine.",
+   "trap": "Saying HNO3 dissolves the silver halide or AgCN; adding HCl or H2SO4 instead; reading a violet layer as bromine and then using the molar mass of AgBr.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Qualitative analysis of organic compounds",
+   "subtopic": "Detection of nitrogen, sulphur, halogens and phosphorus",
+   "variants": [
+    "which acid is added before AgNO3 (level 1)",
+    "why the extract is boiled with HNO3 (level 1-2)",
+    "name the halogen from the precipitate colour and its solubility in ammonia (level 2)",
+    "halogen named only by the layer test, then used in a Carius calculation (level 3, asked 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.218,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-eJAPTCE9w0uar3r1Yi1kltbrhig",
+    "pyq-jm-2024-01-30-s1-che-19",
+    "pyq-jm-2026-01-22-s1-q75"
+   ],
+   "bhokal_topic": "Qualitative analysis of organic compounds",
+   "bhokal_subtopic": "Lassaigne's sodium fusion extract: preparation and chemistry",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s1-q75",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2026-01-22-s1-q75.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-30-s1-che-19",
+    "medium": "pyq-jm-2026-01-22-s1-q75"
+   }
+  },
+  {
+   "id": "PCO02a",
+   "name": "Lassaigne tests: product and colour for each element",
+   "deciding_idea": "Each element has one product to remember: N gives Prussian blue Fe4[Fe(CN)6]3, S gives violet Na4[Fe(CN)5NOS] with sodium nitroprusside or black PbS with lead acetate, a halogen gives AgX with AgNO3, P gives yellow ammonium phosphomolybdate; carbon and hydrogen are shown with CuO (CO2 and H2O).",
+   "trap": "Swapping the nitroprusside reagent Na2[Fe(CN)5NO] with its violet product Na4[Fe(CN)5NOS]; choosing Na3[Fe(CN)6] or Fe(CN)3 for Prussian blue; matching CuO with nitrogen.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Qualitative analysis of organic compounds",
+   "subtopic": "Detection of nitrogen, sulphur, halogens and phosphorus",
+   "variants": [
+    "formula of the coloured product for N or S (level 1)",
+    "match element with reagent or product, four rows (level 2)",
+    "match test or observation with the species detected, including CuO for carbon (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2004": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.257,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-vWJP5CEhPwDZ6pFu",
+    "pyq-jm-2021-03-16-s2-q41",
+    "jee-hostserver001-1l56bamt0",
+    "jee-hostserver001-1lh29g8bx"
+   ],
+   "bhokal_topic": "Qualitative analysis of organic compounds",
+   "bhokal_subtopic": "Detection of nitrogen, sulphur, halogens and phosphorus",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lh29g8bx",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lh29g8bx"
+   }
+  },
+  {
+   "id": "PCO02b",
+   "name": "N and S together: blood-red thiocyanate, and what excess sodium changes",
+   "deciding_idea": "When the compound has both N and S the fusion gives NaSCN, which gives a blood-red colour with Fe3+ and no Prussian blue; with excess sodium NaSCN breaks into NaCN and Na2S, so the separate N and S tests work again.",
+   "trap": "Expecting Prussian blue from a compound that has both N and S; not noticing that a named compound (sulphanilic acid, thiourea) contains both elements.",
+   "level": "1-3",
+   "shape": "statements",
+   "topic": "Qualitative analysis of organic compounds",
+   "subtopic": "Detection of nitrogen, sulphur, halogens and phosphorus",
+   "variants": [
+    "two statements on NaSCN and on excess sodium (level 1-2)",
+    "a named compound: see that it has both N and S, so a red colour (level 2-3)",
+    "colour expected with iron salts when N and S are both present (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l58e0ehp",
+    "jee-hostserver001-1ldo20ob0"
+   ],
+   "bhokal_topic": "Qualitative analysis of organic compounds",
+   "bhokal_subtopic": "Lassaigne's sodium fusion extract: preparation and chemistry",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldo20ob0",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l58e0ehp",
+    "medium": "jee-hostserver001-1ldo20ob0"
+   }
+  },
+  {
+   "id": "PCO03",
+   "name": "Which nitrogen compound answers Lassaigne's test (carbon is needed to make NaCN)",
+   "deciding_idea": "The nitrogen test works only if the compound has carbon as well as nitrogen, because sodium must form NaCN; hydrazine, hydroxylamine and ammonium salts have no carbon and fail, and diazonium salts lose N2 on heating; so check each formula for C, N and halogen.",
+   "trap": "Assuming every nitrogen compound gives the test; rejecting phenylhydrazine or urea, which do contain carbon; forgetting that a hydrochloride still gives the halogen test.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Qualitative analysis of organic compounds",
+   "subtopic": "Detection of nitrogen, sulphur, halogens and phosphorus",
+   "variants": [
+    "pick the nitrogen compound that does not give the test (level 1-2)",
+    "from four hydrochlorides pick the one that gives both the nitrogen and the halogen test (level 2-3)",
+    "diazonium salt statement: nitrogen lost as N2 before fusion (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.152,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldsqs6x7",
+    "pyq-jm-2024-04-04-s1-che-13"
+   ],
+   "bhokal_topic": "Qualitative analysis of organic compounds",
+   "bhokal_subtopic": "Detection of nitrogen, sulphur, halogens and phosphorus",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldsqs6x7",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-04-s1-che-13",
+    "medium": "jee-hostserver001-1ldsqs6x7"
+   }
+  },
+  {
+   "id": "PCO04",
+   "name": "Phosphorus detection",
+   "deciding_idea": "P is oxidised to phosphate (Na2O2 fusion), boiled with HNO3, then ammonium molybdate gives yellow precipitate.",
+   "trap": "Giving the yellow ammonium molybdate result to sulphur or a halogen; using the nitrogen or sulphur reagents for phosphorus.",
+   "level": "1",
+   "shape": "single",
+   "topic": "Qualitative analysis of organic compounds",
+   "subtopic": "Detection of nitrogen, sulphur, halogens and phosphorus",
+   "variants": [
+    "Na2O2 fusion, boil with HNO3, ammonium molybdate gives a yellow precipitate: name the element (level 1)",
+    "phosphorus row inside a match of elements with reagents (level 1)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-vbaXCPN3LsEMzZwTEp3rsa0w2w9jx4ziqff"
+   ],
+   "bhokal_topic": "Qualitative analysis of organic compounds",
+   "bhokal_subtopic": "Detection of nitrogen, sulphur, halogens and phosphorus",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-vbaXCPN3LsEMzZwTEp3rsa0w2w9jx4ziqff",
+   "anchor_level": "easy",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-vbaXCPN3LsEMzZwTEp3rsa0w2w9jx4ziqff"
+   }
+  },
+  {
+   "id": "PCO05a",
+   "name": "Functional-group tests: reagent, group detected and what is seen",
+   "deciding_idea": "Recall the one-to-one link between each test, the group it detects and the observation: Baeyer (pink KMnO4 colour goes) and Br2 water for unsaturation, ceric ammonium nitrate red colour for alcoholic OH, neutral FeCl3 violet and phthalein dye pink for phenol, 2,4-DNP orange precipitate for carbonyl, Tollens silver mirror, Fehling red precipitate and Schiff pink for aldehyde, NaHCO3 effervescence for carboxyl, carbylamine for primary amine, Hinsberg and Lucas reagents.",
+   "trap": "Swapping two observations in a match (red colour of ceric ammonium nitrate against the red precipitate of Fehling); giving FeCl3 to alcoholic OH; forgetting that neutral FeCl3 also detects acetate ion.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Qualitative analysis of organic compounds",
+   "subtopic": "Chemical tests for organic functional groups",
+   "variants": [
+    "match test with the group identified (level 1-2)",
+    "match test with the observation (level 2)",
+    "match named test or method with its reagent, e.g. Lucas, Hinsberg (level 2)",
+    "what one reagent detects, e.g. neutral FeCl3 (level 1)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2020": 1,
+    "2022": 1,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.202,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Vs7hwvcmskHCHu42F9jgy2xukg4m6vst",
+    "jee-hostserver001-luxzq9e3",
+    "jee-hostserver001-lv3xmb2m",
+    "pyq-jm-2026-01-23-s1-q69",
+    "jee-hostserver001-1l5w6gv56"
+   ],
+   "bhokal_topic": "Qualitative analysis of organic compounds",
+   "bhokal_subtopic": "Chemical tests for organic functional groups",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 5,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-23-s1-q69",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2026-01-23-s1-q69.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-23-s1-q69"
+   }
+  },
+  {
+   "id": "PCO05b",
+   "name": "Carbohydrate and protein tests: Seliwanoff, Barfoed, Benedict, Biuret, Xanthoproteic",
+   "deciding_idea": "Recall which biomolecule each named test picks out and its reagent: Seliwanoff for ketoses, Barfoed and Benedict (copper reagents) for reducing sugars, Molisch for any carbohydrate, Biuret (copper) for peptide bonds, Xanthoproteic (conc. HNO3, yellow) and ninhydrin for proteins and amino acids.",
+   "trap": "Counting Seliwanoff (resorcinol and HCl) as a copper reagent; swapping the ketose test with the protein test.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Qualitative analysis of organic compounds",
+   "subtopic": "Chemical tests for organic functional groups",
+   "variants": [
+    "which test does not use a copper reagent (level 2)",
+    "two tests and what each identifies, respectively (level 1)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktfskbwi",
+    "jee-hostserver001-oi6jDGS4mmZ38RLMZ61klusopw1"
+   ],
+   "bhokal_topic": "Qualitative analysis of organic compounds",
+   "bhokal_subtopic": "Chemical tests for organic functional groups",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktfskbwi",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ktfskbwi"
+   }
+  },
+  {
+   "id": "PCO05c",
+   "name": "Which test will this compound answer: find the functional group in the structure first",
+   "deciding_idea": "Read the given structure or named compound (drug, amino acid side chain, isomer), list its functional groups, then decide which tests it gives: phenol for FeCl3 or phthalein dye, C=C for Baeyer, primary amine for carbylamine, COOH for NaHCO3, aldehyde for Tollens, CH3CO- or CH3CH(OH)- for iodoform, any aldehyde or ketone for 2,4-DNP.",
+   "trap": "Giving Tollens to a ketone; forgetting that a benzene ring gives a sooty flame but not Baeyer's test; missing a second group in a big molecule; reading an amide as an amine.",
+   "level": "2-4",
+   "shape": "statements",
+   "topic": "Qualitative analysis of organic compounds",
+   "subtopic": "Chemical tests for organic functional groups",
+   "variants": [
+    "match four drugs or four amino acids with the test for their side group (level 2-3)",
+    "match reagents with drawn structures (level 2)",
+    "which drawn compound gives a named colour test (level 2)",
+    "hard: four isomers and five statements, every test checked on every structure (level 4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 60,
+    "what": "skeletal structures of the compounds, as a list in the stem or as the four options"
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2023": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.549,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-4e0uOE2k00zUIZ3eVaKLW",
+    "pyq-jm-2023-04-08-s1-q79",
+    "pyq-jm-2026-04-06-s1-q70",
+    "pyq-jm-2026-01-28-s1-q68",
+    "pyq-jm-2021-02-24-s1-q40"
+   ],
+   "bhokal_topic": "Qualitative analysis of organic compounds",
+   "bhokal_subtopic": "Chemical tests for organic functional groups",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 1
+   },
+   "pic_share": 60,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2023-04-08-s1-q79",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2023-04-08-s1-q79-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2023-04-08-s1-q79",
+    "hard": "pyq-jm-2026-01-28-s1-q68"
+   }
+  },
+  {
+   "id": "PCO06",
+   "name": "Tell two compounds apart with one reagent",
+   "deciding_idea": "The right reagent must react visibly with one compound of the pair and not with the other: neutral FeCl3 for a phenol against an acid or alcohol, NaHCO3 for an acid against a phenol, Tollens or iodoform for aldehyde against ketone, carbylamine or Hinsberg for primary against secondary amine, bromine water or Baeyer for an unsaturated compound.",
+   "trap": "Choosing a reagent that reacts with both (NaOH dissolves phenol and benzoic acid) or with neither.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Qualitative analysis of organic compounds",
+   "subtopic": "Chemical tests for organic functional groups",
+   "variants": [
+    "one pair, four reagents (level 2)",
+    "match four pairs with four distinguishing reagents (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2011": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.285,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-RoaWGv7xoIOnOfUP",
+    "pyq-jm-2026-04-02-s1-q67"
+   ],
+   "bhokal_topic": "Qualitative analysis of organic compounds",
+   "bhokal_subtopic": "Chemical tests for organic functional groups",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-02-s1-q67",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2026-04-02-s1-q67.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-02-s1-q67"
+   }
+  },
+  {
+   "id": "PCO07",
+   "name": "Identify the unknown compound from a chain of test clues",
+   "deciding_idea": "Turn each clue into a fact about the molecule (formula or molar mass from analysis data, acidic or basic nature, the group each test shows) and keep only the structure that satisfies all of them.",
+   "trap": "Stopping at the first clue that fits; taking an amine salt for a free amine; ignoring the molar mass or the percentage data.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Qualitative analysis of organic compounds",
+   "subtopic": "Chemical tests for organic functional groups",
+   "variants": [
+    "amine salt: acidic solution, molar mass by titration, free amine with NaOH, azo dye after HNO2 and phenol (level 4)",
+    "percentage composition gives the formula, then HNO2 and one more test fix the structure (level 3-4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "candidate structures as the four options (the stem itself is in words)"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.66,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-07-27-s2-che-16",
+    "pyq-jm-2026-01-28-s2-q60"
+   ],
+   "bhokal_topic": "Qualitative analysis of organic compounds",
+   "bhokal_subtopic": "Chemical tests for organic functional groups",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s2-q60",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2026-01-28-s2-q60-option-a.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-28-s2-q60"
+   }
+  },
+  {
+   "id": "PCO08",
+   "name": "Kjeldahl percentage of N",
+   "deciding_idea": "Moles of NH3 = equivalents of acid actually used up (acid taken minus acid left over, with H2SO4 counting 2 per mole); %N = 14 x moles of NH3 x 100 / mass of compound, i.e. 1.4 x normality x volume in mL / mass.",
+   "trap": "Forgetting the 2 for H2SO4; using the acid taken instead of the acid neutralised by ammonia when a back-titration is given.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Quantitative analysis of organic compounds",
+   "subtopic": "Kjeldahl's method for nitrogen",
+   "variants": [
+    "ammonia neutralises a given volume of H2SO4 directly (level 1-2)",
+    "excess acid back-titrated with NaOH (level 2)",
+    "percentage of N given, find the volume of acid (level 2)",
+    "compound named (e.g. urea): nitrogen from its formula, then the acid needed (level 3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2010": 1,
+    "2021": 1,
+    "2022": 2,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.065,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-YDElZ5AcFtk5IWMd",
+    "jee-hostserver001-1krxcl7xz",
+    "jee-hostserver001-1l54a8ghz",
+    "jee-hostserver001-1l6e2geb6",
+    "jee-hostserver001-lsapcdp1",
+    "pyq-jm-2026-01-22-s2-q66"
+   ],
+   "bhokal_topic": "Quantitative analysis of organic compounds",
+   "bhokal_subtopic": "Kjeldahl's method for nitrogen",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 2,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-1l54a8ghz",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-22-s2-q66",
+    "medium": "jee-hostserver001-1l54a8ghz"
+   }
+  },
+  {
+   "id": "PCO09a",
+   "name": "Kjeldahl's method: which compounds it fails for",
+   "deciding_idea": "Kjeldahl works only when the nitrogen can be turned into ammonium sulphate; it fails for nitrogen in nitro, azo and azoxy groups and in a ring (pyridine, quinoline), and for diazonium salts.",
+   "trap": "Assuming it works for every nitrogen compound; not working out the reaction product first (nitrobenzene reduced to aniline now works, aniline diazotised now fails).",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Quantitative analysis of organic compounds",
+   "subtopic": "Kjeldahl's method for nitrogen",
+   "variants": [
+    "choose the drawn compound for which it works or fails (level 1-2)",
+    "two statements on pyridine (level 2)",
+    "products of given reactions: find each product, then judge (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "structures of the nitrogen compounds (as options or in reaction schemes)"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.23,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-03-s1-che-03",
+    "pyq-jm-2021-03-17-s2-q42",
+    "pyq-jm-2024-04-08-s2-che-17"
+   ],
+   "bhokal_topic": "Quantitative analysis of organic compounds",
+   "bhokal_subtopic": "Kjeldahl's method for nitrogen",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 67,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-03-s1-che-03",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2020-09-03-s1-che-03-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-03-17-s2-q42",
+    "medium": "pyq-jm-2020-09-03-s1-che-03"
+   }
+  },
+  {
+   "id": "PCO09b",
+   "name": "Kjeldahl's method: the steps and the job of each reagent",
+   "deciding_idea": "The compound is digested with conc. H2SO4 to give ammonium sulphate, with K2SO4 added to raise the boiling point and CuSO4 as catalyst; NaOH then frees NH3, which is absorbed in a known excess of standard acid, and the acid left over is titrated.",
+   "trap": "Calling CuSO4 an oxidising agent; saying the ammonia is absorbed in NaOH; mixing the method up with Dumas (N2 gas).",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Quantitative analysis of organic compounds",
+   "subtopic": "Kjeldahl's method for nitrogen",
+   "variants": [
+    "role of CuSO4 or K2SO4 (level 1)",
+    "order of the steps, or what absorbs the ammonia (level 1-2)",
+    "statement pair that swaps Kjeldahl with Dumas (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lsbm5rqa"
+   ],
+   "bhokal_topic": "Quantitative analysis of organic compounds",
+   "bhokal_subtopic": "Kjeldahl's method for nitrogen",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsbm5rqa",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsbm5rqa"
+   }
+  },
+  {
+   "id": "PCO10",
+   "name": "Dumas percentage of N from gas volume",
+   "deciding_idea": "Correct N2 volume to STP using P1V1/T1 = P2V2/T2 (subtract aqueous tension if collected over water), then % N = 28 x V(STP)/22400 x 100/mass.",
+   "trap": "Not converting to STP; forgetting aqueous tension when gas is over water; confusing mm Hg with atm",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Quantitative analysis of organic compounds",
+   "subtopic": "Dumas method for nitrogen",
+   "variants": [
+    "volume of N2 given at STP (level 1)",
+    "volume at another temperature and pressure: convert to STP (level 2)",
+    "collected over water: subtract the aqueous tension first (level 2-3)",
+    "collected over KOH solution with a vapour pressure given (level 3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2021": 1,
+    "2022": 2,
+    "2025": 4,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 6.397,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-16-s2-q60",
+    "jee-hostserver001-1l5be4gje",
+    "jee-hostserver001-1l6nxx4l6",
+    "jee-hostserver001-m9e5j4jx",
+    "jee-hostserver001-m9fc9cqj",
+    "pyq-jm-2025-04-03-s2-che-20",
+    "pyq-jm-2025-04-04-s1-che-21",
+    "pyq-jm-2026-01-24-s1-q74"
+   ],
+   "bhokal_topic": "Quantitative analysis of organic compounds",
+   "bhokal_subtopic": "Dumas method for nitrogen",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 1,
+    "medium": 7,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-24-s1-q74",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2026-01-24-s1-q74.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l5be4gje",
+    "medium": "pyq-jm-2026-01-24-s1-q74"
+   }
+  },
+  {
+   "id": "PCO11a",
+   "name": "Dumas combustion equation: moles of CuO and products",
+   "deciding_idea": "CxHyNz + (2x + y/2) CuO gives x CO2 + y/2 H2O + z/2 N2 + (2x + y/2) Cu, so every carbon needs 2 CuO and every two hydrogens need 1; write the molecular formula first.",
+   "trap": "Counting CuO only for carbon; a wrong molecular formula from the name; forgetting to multiply by the moles of sample.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Quantitative analysis of organic compounds",
+   "subtopic": "Dumas method for nitrogen",
+   "variants": [
+    "read x, y or z of the general equation for a given formula (level 2)",
+    "hard: molecular formula from an IUPAC name, moles from mass, then total moles of CuO (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktjzb958",
+    "pyq-jm-2021-08-27-s1-q60"
+   ],
+   "bhokal_topic": "Quantitative analysis of organic compounds",
+   "bhokal_subtopic": "Dumas method for nitrogen",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktjzb958",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ktjzb958",
+    "hard": "pyq-jm-2021-08-27-s1-q60"
+   }
+  },
+  {
+   "id": "PCO11b",
+   "name": "Dumas method: what happens in the tube",
+   "deciding_idea": "The compound is heated with CuO in a stream of CO2; nitrogen comes out as N2, any nitrogen oxides are reduced back to N2 by a hot copper gauze, and the gas is collected over concentrated KOH, which absorbs the CO2.",
+   "trap": "Saying the gas is passed over CuO again; describing Kjeldahl (ammonium sulphate with conc. H2SO4) as the Dumas method.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Quantitative analysis of organic compounds",
+   "subtopic": "Dumas method for nitrogen",
+   "variants": [
+    "what the gases are passed over (level 1)",
+    "two statements, one describing the wrong method (level 2)",
+    "why KOH is used to collect the gas (level 1)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ldo9h8z1",
+    "jee2025-jee_main_2025_2401_s1_q58"
+   ],
+   "bhokal_topic": "Quantitative analysis of organic compounds",
+   "bhokal_subtopic": "Dumas method for nitrogen",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2401_s1_q58",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/jee2025-jee_main_2025_2401_s1_q58.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2401_s1_q58"
+   }
+  },
+  {
+   "id": "PCO12",
+   "name": "Carius calculation: % halogen from AgX or % sulphur from BaSO4",
+   "deciding_idea": "All of the element ends up in one weighed precipitate, so % element = (atomic mass / molar mass of precipitate) x (mass of precipitate / mass of compound) x 100, with AgCl 143.5, AgBr 188, AgI 235 and BaSO4 233.",
+   "trap": "Using the molar mass of the wrong silver halide; inverting the ratio when the percentage is given; being pulled off by extra data (chlorine used, molar mass of the compound).",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Quantitative analysis of organic compounds",
+   "subtopic": "Carius method for halogens, sulphur and phosphorus",
+   "variants": [
+    "AgBr or AgCl to % halogen (level 1)",
+    "BaSO4 to % sulphur (level 1)",
+    "percentage given: find the mass of compound or of precipitate (level 2)",
+    "sample given in moles with its molar mass, or with unused extra data (level 2)",
+    "answer asked as x 10^-1 % (level 1-2)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 17,
+   "n_2019_26": 17,
+   "years": {
+    "2020": 1,
+    "2021": 4,
+    "2022": 3,
+    "2023": 1,
+    "2025": 4,
+    "2026": 4
+   },
+   "last": 2026,
+   "importance": 12.314,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-zqq0NUXE5kyepMrmXkjgy2xukfuqaifd",
+    "jee-hostserver001-1krz2iayo",
+    "jee-hostserver001-1ktcrjxc7",
+    "pyq-jm-2021-07-20-s2-che-24",
+    "pyq-jm-2021-08-27-s1-q59",
+    "jee-hostserver001-1l56bwcjk",
+    "jee-hostserver001-1l56z33me",
+    "jee-hostserver001-1l5w6zu0x",
+    "jee-hostserver001-1lgp3frp5",
+    "jee2025-jee_main_2025_2301_s1_q73",
+    "jee2025-jee_main_2025_2401_s2_q71",
+    "jee2025-jee_main_2025_2901_s2_q72",
+    "pyq-jm-2025-01-22-s1-che-22",
+    "pyq-jm-2026-01-21-s1-q57",
+    "pyq-jm-2026-01-23-s2-q52",
+    "pyq-jm-2026-01-28-s2-q54",
+    "pyq-jm-2026-04-04-s2-q75"
+   ],
+   "bhokal_topic": "Quantitative analysis of organic compounds",
+   "bhokal_subtopic": "Carius method for halogens, sulphur and phosphorus",
+   "topic_source": "model",
+   "n_real_19_26": 17,
+   "real_levels": {
+    "easy": 7,
+    "medium": 10,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 17 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-23-s2-q52",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2026-01-23-s2-q52.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-21-s1-q57",
+    "medium": "pyq-jm-2026-01-23-s2-q52"
+   }
+  },
+  {
+   "id": "PCO14",
+   "name": "Carius method: reagents, and which method estimates which element",
+   "deciding_idea": "In a sealed Carius tube the compound is heated with fuming HNO3 (with AgNO3 for a halogen, giving AgX); sulphur becomes H2SO4 and is weighed as BaSO4, phosphorus becomes H3PO4 and is weighed as Mg2P2O7; nitrogen is never done by Carius but by Dumas or Kjeldahl, and carbon and hydrogen by combustion.",
+   "trap": "Saying Carius estimates nitrogen; picking a compound that does not contain the element being estimated.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Quantitative analysis of organic compounds",
+   "subtopic": "Carius method for halogens, sulphur and phosphorus",
+   "variants": [
+    "reagent present with fuming HNO3 (level 1)",
+    "false statement on which method estimates which element (level 1)",
+    "acid and precipitate described: pick the compound that contains that element (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.167,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krrj9hoe",
+    "jee-hostserver001-jQeKAfN0dgQh2Avyxi1kluc9c0i",
+    "jee-hostserver001-1lgvuy2lf"
+   ],
+   "bhokal_topic": "Quantitative analysis of organic compounds",
+   "bhokal_subtopic": "Carius method for halogens, sulphur and phosphorus",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgvuy2lf",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgvuy2lf"
+   }
+  },
+  {
+   "id": "PCO15",
+   "name": "Combustion (Liebig) analysis: % C from CO2 and % H from H2O",
+   "deciding_idea": "%C = (12/44) x mass of CO2 x 100 / mass of compound and %H = (2/18) x mass of H2O x 100 / mass of compound; water is the gain of the CaCl2 tube and CO2 the gain of the KOH tube.",
+   "trap": "Using 1/18 for hydrogen; swapping the two absorption tubes.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Quantitative analysis of organic compounds",
+   "subtopic": "Combustion analysis: percentage of carbon, hydrogen and oxygen",
+   "variants": [
+    "% C from the mass of CO2 (level 1)",
+    "% H from the mass of H2O (level 1)",
+    "masses given as the gain of the CaCl2 tube and the potash tube (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2025-04-03-s1-che-21"
+   ],
+   "bhokal_topic": "Quantitative analysis of organic compounds",
+   "bhokal_subtopic": "Combustion analysis: percentage of carbon, hydrogen and oxygen",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-04-03-s1-che-21",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2025-04-03-s1-che-21.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-04-03-s1-che-21"
+   }
+  },
+  {
+   "id": "PCO16",
+   "name": "Rf value calculation",
+   "deciding_idea": "Rf = distance moved by the spot / distance moved by the solvent front (dimensionless, always below 1).",
+   "trap": "Measuring from the solvent front instead of the base line; dividing the solvent distance by the spot distance (Rf above 1).",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Purification of organic compounds",
+   "subtopic": "Chromatography: types, principle and Rf value",
+   "variants": [
+    "two distances given in words (level 1)",
+    "drawn paper chromatogram: read the distances for spots A and B (level 2)",
+    "answer asked as x 10^-1 (level 1)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "paper chromatogram or TLC plate with base line, spots and solvent front"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.968,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-25-s1-che-10",
+    "jee-hostserver001-1lsgz9w97"
+   ],
+   "bhokal_topic": "Purification of organic compounds",
+   "bhokal_subtopic": "Chromatography: types, principle and Rf value",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-25-s1-che-10",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2021-02-25-s1-che-10-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-02-25-s1-che-10"
+   }
+  },
+  {
+   "id": "PCO17a",
+   "name": "Chromatography: adsorption or partition, and what each phase is",
+   "deciding_idea": "Column and thin-layer chromatography separate by differential adsorption on a solid (silica gel, alumina); paper chromatography is partition chromatography, where the stationary phase is the water held in the paper, not the paper itself; the moving solvent is the mobile phase.",
+   "trap": "Counting paper chromatography as adsorption; calling the paper itself the stationary phase.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Purification of organic compounds",
+   "subtopic": "Chromatography: types, principle and Rf value",
+   "variants": [
+    "which techniques work by differential adsorption (level 1)",
+    "two statements on the stationary phase in partition and paper chromatography (level 2)",
+    "match adsorbent, mobile phase and adsorbate with given substances (level 2)",
+    "how colourless spots are seen: UV light, iodine, ninhydrin for amino acids (level 1-2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lsfmvcwt",
+    "pyq-jm-2025-01-29-s2-che-19"
+   ],
+   "bhokal_topic": "Purification of organic compounds",
+   "bhokal_subtopic": "Chromatography: types, principle and Rf value",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-01-29-s2-che-19",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2025-01-29-s2-che-19.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-01-29-s2-che-19"
+   }
+  },
+  {
+   "id": "PCO17b",
+   "name": "Rf and polarity: the more strongly adsorbed compound moves less",
+   "deciding_idea": "On silica or alumina the more polar compound is held more strongly, so it has the smaller Rf and leaves a column later; Rf is a ratio with no unit, is below 1, and changes with the solvent and the adsorbent.",
+   "trap": "Giving the polar compound the higher Rf; giving Rf a unit; saying Rf is the same in every solvent; an Rf above 1.",
+   "level": "1-3",
+   "shape": "statements",
+   "topic": "Purification of organic compounds",
+   "subtopic": "Chromatography: types, principle and Rf value",
+   "variants": [
+    "pick the correct statement about Rf, polarity or order of elution (level 1-2)",
+    "two statements on the unit of Rf and its dependence on solvent (level 1)",
+    "a reaction turns the compound into a more polar product: choose its new Rf (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.218,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-03-17-s1-q41",
+    "jee-hostserver001-lvb29ww2",
+    "pyq-jm-2026-04-06-s1-q63"
+   ],
+   "bhokal_topic": "Purification of organic compounds",
+   "bhokal_subtopic": "Chromatography: types, principle and Rf value",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-06-s1-q63",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2026-04-06-s1-q63.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lvb29ww2",
+    "medium": "pyq-jm-2026-04-06-s1-q63"
+   }
+  },
+  {
+   "id": "PCO18",
+   "name": "Choosing the distillation: simple, fractional, reduced pressure or steam",
+   "deciding_idea": "Simple distillation for liquids whose boiling points differ widely, fractional for close boiling points, reduced pressure for a liquid that decomposes at or below its boiling point (glycerol), steam distillation for a steam-volatile, water-immiscible substance (aniline, o-nitrophenol, essential oils); an azeotrope cannot be separated by fractional distillation.",
+   "trap": "Simple distillation for glycerol because its boiling point is far from water's; saying aniline is miscible with water; forgetting that only the ortho nitrophenol is steam volatile.",
+   "level": "1-3",
+   "shape": "statements",
+   "topic": "Purification of organic compounds",
+   "subtopic": "Distillation under reduced pressure and steam distillation",
+   "variants": [
+    "name the technique for a described substance (level 1)",
+    "match four techniques with what they separate (level 2)",
+    "set of statements that includes an azeotrope or mixed melting point statement (level 2)",
+    "steam-volatile product of a reaction (o-nitrophenol), then a calculation on it (level 3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2024": 3,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 5.67,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lscqgzqj",
+    "jee-hostserver001-lvc57nu2",
+    "pyq-jm-2024-01-31-s2-che-15",
+    "pyq-jm-2026-04-05-s1-q73",
+    "pyq-jm-2026-04-02-s1-q63",
+    "pyq-jm-2026-04-05-s2-q62"
+   ],
+   "bhokal_topic": "Purification of organic compounds",
+   "bhokal_subtopic": "Distillation under reduced pressure and steam distillation",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 4,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-04-02-s1-q63",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2026-04-02-s1-q63.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-02-s1-q63",
+    "medium": "pyq-jm-2026-04-05-s1-q73"
+   }
+  },
+  {
+   "id": "PCO19",
+   "name": "Acid-base extraction: which layer holds which compound",
+   "deciding_idea": "An acid or a base turns one component into a water-soluble salt: aqueous NaOH or NaHCO3 pulls a carboxylic acid into the water layer (NaOH also pulls a phenol, NaHCO3 does not), aqueous HCl pulls an amine; neutral compounds stay in the organic layer.",
+   "trap": "Sending the amine into the NaOH layer; forgetting that phenol is not extracted by NaHCO3; answering for the wrong layer.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Purification of organic compounds",
+   "subtopic": "Differential extraction and separating funnel",
+   "variants": [
+    "three-component mixture, one reagent: what stays in the organic layer (level 1-2)",
+    "two-step scheme (NaHCO3, then HCl): name the compound in each layer (level 3)",
+    "phenol against carboxylic acid with NaHCO3 (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m9emhgxm"
+   ],
+   "bhokal_topic": "Purification of organic compounds",
+   "bhokal_subtopic": "Differential extraction and separating funnel",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9emhgxm",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9emhgxm"
+   }
+  },
+  {
+   "id": "PCO20",
+   "name": "Primary standards: which substances qualify and why",
+   "deciding_idea": "A primary standard is available pure, is stable in air (not hygroscopic, not oxidised, does not absorb CO2), dissolves in water, reacts completely and has a high molar mass: oxalic acid, potassium hydrogen phthalate, borax, anhydrous Na2CO3, K2Cr2O7, Mohr's salt; NaOH, HCl, KMnO4, Na2Cr2O7 (hygroscopic) and FeSO4 (oxidised by air) are not.",
+   "trap": "Calling NaOH or KMnO4 a primary standard; treating Na2Cr2O7 like K2Cr2O7; saying a primary standard should have a low molar mass or be insoluble; rejecting every hydrated salt.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Practical chemistry: preparations, titrations and analysis",
+   "subtopic": "Titrimetric experiments: standard solutions, indicators and end points",
+   "variants": [
+    "which listed substance is the primary standard for NaOH (level 1)",
+    "which of five should not be used (level 2)",
+    "K2Cr2O7 against Na2Cr2O7 statement pair (level 1-2)",
+    "correct statements on the properties a primary standard needs (level 2)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2018": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 4.82,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xTN9Z6PmV9viFCY4Vf974",
+    "jee-hostserver001-1lgyh4w33",
+    "pyq-jm-2025-04-03-s2-che-15",
+    "jee-hostserver001-lsbm7sp8",
+    "pyq-jm-2026-01-22-s2-q68",
+    "pyq-jm-2026-04-05-s1-q70"
+   ],
+   "bhokal_topic": "Practical chemistry: preparations, titrations and analysis",
+   "bhokal_subtopic": "Titrimetric experiments: standard solutions, indicators and end points",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 5,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2026-01-22-s2-q68",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2026-01-22-s2-q68.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-22-s2-q68"
+   }
+  },
+  {
+   "id": "PCO21a",
+   "name": "Titration calculation: equivalents at the end point",
+   "deciding_idea": "At the end point equivalents of titrant = equivalents of analyte: n1 M1 V1 = n2 M2 V2 with the n-factor of each (KMnO4 in acid 5, Fe2+ 1, oxalic acid 2, NaOH 1), using the concordant burette reading.",
+   "trap": "Dropping the n-factor (taking KMnO4 to Fe2+ as 1 to 1); averaging all burette readings instead of taking the concordant one; giving molarity when grams per litre is asked.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Practical chemistry: preparations, titrations and analysis",
+   "subtopic": "Titrimetric experiments: standard solutions, indicators and end points",
+   "variants": [
+    "KMnO4 against Fe2+: molarity, then strength in g per litre (level 2-3)",
+    "NaOH against oxalic acid with five burette readings (level 2-3)",
+    "KMnO4 against oxalic acid (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kteeq84j",
+    "jee-hostserver001-7eI6PFdZ82UWCpGuFN1kltcc74s"
+   ],
+   "bhokal_topic": "Practical chemistry: preparations, titrations and analysis",
+   "bhokal_subtopic": "Titrimetric experiments: standard solutions, indicators and end points",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1kteeq84j",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1kteeq84j"
+   }
+  },
+  {
+   "id": "PCO21b",
+   "name": "KMnO4 titrations with oxalic acid and Mohr's salt: equation and conditions",
+   "deciding_idea": "In dilute H2SO4, 2 KMnO4 react with 5 oxalic acid or 10 Fe2+ (MnO4- goes to Mn2+); KMnO4 is its own indicator (colourless to permanent light pink), oxalic acid is warmed to 60-70 C but Mohr's salt is not, and HCl or HNO3 cannot replace H2SO4.",
+   "trap": "Forgetting the water of crystallisation when counting water molecules (Mohr's salt is a hexahydrate); using HCl as the acid; heating the Mohr's salt solution.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Practical chemistry: preparations, titrations and analysis",
+   "subtopic": "Titrimetric experiments: standard solutions, indicators and end points",
+   "variants": [
+    "mole ratio of KMnO4 to oxalic acid or Fe2+ (level 2)",
+    "why dilute H2SO4 and not HCl or HNO3; why oxalic acid is warmed (level 2)",
+    "colour change at the end point, self-indicator (level 1-2)",
+    "hard: write the full equation with the hydrated salt and count a product such as water (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgq4slas"
+   ],
+   "bhokal_topic": "Practical chemistry: preparations, titrations and analysis",
+   "bhokal_subtopic": "Titrimetric experiments: standard solutions, indicators and end points",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgq4slas",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1lgq4slas"
+   }
+  },
+  {
+   "id": "PCO22a",
+   "name": "Salt heated with conc. H2SO4 (with or without MnO2): which gas and colour",
+   "deciding_idea": "Chloride gives colourless HCl (greenish-yellow Cl2 only when MnO2 is added), bromide gives reddish-brown Br2, iodide gives violet I2, nitrate gives brown NO2, fluoride gives colourless HF.",
+   "trap": "Expecting a coloured gas from chloride without MnO2 or from fluoride; forgetting that nitrate does give brown fumes.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Practical chemistry: preparations, titrations and analysis",
+   "subtopic": "Qualitative analysis of inorganic anions, cations and organic acid salts",
+   "variants": [
+    "which salt gives a named coloured gas with MnO2 and H2SO4 (level 1)",
+    "which of four salts gives no coloured vapour, answered through its molar mass (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.28,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-01-31-s1-che-21",
+    "pyq-jm-2024-04-04-s2-che-03"
+   ],
+   "bhokal_topic": "Practical chemistry: preparations, titrations and analysis",
+   "bhokal_subtopic": "Qualitative analysis of inorganic anions, cations and organic acid salts",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-04-04-s2-che-03",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2024-04-04-s2-che-03.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-04-s2-che-03",
+    "medium": "pyq-jm-2024-01-31-s1-che-21"
+   }
+  },
+  {
+   "id": "PCO22b",
+   "name": "Chromyl chloride test for chloride",
+   "deciding_idea": "A chloride heated with K2Cr2O7 and conc. H2SO4 gives orange-red CrO2Cl2 vapour, which gives yellow Na2CrO4 in NaOH; this gives yellow PbCrO4 with lead acetate or, with acid, amyl alcohol and H2O2, blue CrO5 in which Cr is still +6; bromide and iodide do not give the test.",
+   "trap": "Giving Cr +10 in CrO5 (it has two peroxo groups); expecting the test from a bromide or iodide.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Practical chemistry: preparations, titrations and analysis",
+   "subtopic": "Qualitative analysis of inorganic anions, cations and organic acid salts",
+   "variants": [
+    "oxidation state of Cr in the blue compound (level 2)",
+    "identify the vapour, the yellow solution and the precipitate in the sequence (level 2-3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lsfjhjvg"
+   ],
+   "bhokal_topic": "Practical chemistry: preparations, titrations and analysis",
+   "bhokal_subtopic": "Qualitative analysis of inorganic anions, cations and organic acid salts",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsfjhjvg",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lsfjhjvg"
+   }
+  },
+  {
+   "id": "PCO23",
+   "name": "Nitrate and nitrite: brown ring and Griess tests",
+   "deciding_idea": "Nitrate gives the brown ring [Fe(H2O)5NO]2+ with fresh FeSO4 and conc. H2SO4; nitrite gives brown fumes even with dilute acid and a red azo dye with sulphanilic acid and 1-naphthylamine (Griess test).",
+   "trap": "Giving the Griess reagent to nitrate; missing the second clue that identifies the cation of the salt.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Practical chemistry: preparations, titrations and analysis",
+   "subtopic": "Qualitative analysis of inorganic anions, cations and organic acid salts",
+   "variants": [
+    "species detected by sulphanilic acid and 1-naphthylamine (level 1)",
+    "salt identified from brown fumes, brown ring and a sulphide precipitate (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krq5ta5x",
+    "jee-hostserver001-u5GKPkAaQknjdjCcLb1kmlmfej6"
+   ],
+   "bhokal_topic": "Practical chemistry: preparations, titrations and analysis",
+   "bhokal_subtopic": "Qualitative analysis of inorganic anions, cations and organic acid salts",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-u5GKPkAaQknjdjCcLb1kmlmfej6",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-u5GKPkAaQknjdjCcLb1kmlmfej6",
+    "medium": "jee-hostserver001-1krq5ta5x"
+   }
+  },
+  {
+   "id": "PCO24",
+   "name": "Percentage of oxygen (or the last element) by difference",
+   "deciding_idea": "Find the percentage of every element that was measured (C from CO2, H from H2O, halogen or S from Carius, N from Dumas or Kjeldahl) and subtract the total from 100 to get the element that was not measured.",
+   "trap": "Leaving one measured element out of the sum; swapping the CaCl2 tube (water) and the potash tube (CO2); not noticing that the two analyses used different sample masses.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Quantitative analysis of organic compounds",
+   "subtopic": "Combustion analysis: percentage of carbon, hydrogen and oxygen",
+   "variants": [
+    "compound of C, H and O: tube gains given, find % O (level 2-3)",
+    "two methods on two sample masses (Carius for Br, combustion for C): find % H (level 3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 2.5,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026, two questions (Q095 % O from tube gains; Q097 % H after Carius + combustion)",
+   "question_ids": [
+    "pyq-jm-2026-01-24-s2-q74",
+    "pyq-jm-2026-01-28-s1-q74"
+   ],
+   "bhokal_topic": "Quantitative analysis of organic compounds",
+   "bhokal_subtopic": "Combustion analysis: percentage of carbon, hydrogen and oxygen",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s2-q74",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2026-01-24-s2-q74.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s2-q74"
+   }
+  },
+  {
+   "id": "PCO25",
+   "name": "Empirical and molecular formula from analysis data",
+   "deciding_idea": "Divide each percentage by the atomic mass, then by the smallest value, to get the simplest whole-number ratio (multiply up if a .5 appears); molecular formula = n x empirical formula with n = molar mass / empirical mass; or work back from a formula to check a measured percentage.",
+   "trap": "Rounding 2.5 : 2 : 1 instead of doubling it; forgetting the element found by difference; using a mass where a percentage is needed.",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Quantitative analysis of organic compounds",
+   "subtopic": "Empirical formula from percentage composition",
+   "variants": [
+    "percentages given: find the empirical formula or an atom count (level 2)",
+    "one analysis result must match one of four structures (level 2)",
+    "molecular formula from empirical formula and molar mass (level 2-3)",
+    "hard: Carius mass gives % Br, add the given % C, get H by difference, ratio needs doubling (level 4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "candidate structures as the four options when the answer is a compound"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2020 (Q010), 2026 (Q103, hard); empirical and molecular formula are named in the NTA syllabus",
+   "question_ids": [
+    "pyq-jm-2026-04-04-s1-q73",
+    "pyq-jm-2020-09-02-s1-q40"
+   ],
+   "bhokal_topic": "Quantitative analysis of organic compounds",
+   "bhokal_subtopic": "Empirical formula from percentage composition",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-02-s1-q40",
+   "anchor_level": "easy",
+   "anchor_year": "2020",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2020-09-02-s1-q40-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2020-09-02-s1-q40",
+    "hard": "pyq-jm-2026-04-04-s1-q73"
+   }
+  },
+  {
+   "id": "PCO26",
+   "name": "Phosphorus estimation: Mg2P2O7 or ammonium phosphomolybdate",
+   "deciding_idea": "%P = (62/222) x mass of Mg2P2O7 x 100 / mass of compound, because one Mg2P2O7 holds two P atoms; if weighed as ammonium phosphomolybdate (NH4)3PO4.12MoO3 the factor is 31/1877.",
+   "trap": "Using 31 instead of 62 for Mg2P2O7; using the molar mass of the wrong precipitate.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Quantitative analysis of organic compounds",
+   "subtopic": "Carius method for halogens, sulphur and phosphorus",
+   "variants": [
+    "mass of Mg2P2O7 to % P (level 1-2)",
+    "mass of ammonium phosphomolybdate to % P (level 2)",
+    "percentage given: find the mass of precipitate (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (Q087); both formulas are in NCERT",
+   "question_ids": [
+    "pyq-jm-2026-01-21-s2-q55"
+   ],
+   "bhokal_topic": "Quantitative analysis of organic compounds",
+   "bhokal_subtopic": "Carius method for halogens, sulphur and phosphorus",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s2-q55",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2026-01-21-s2-q55.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-21-s2-q55"
+   }
+  },
+  {
+   "id": "PCO27",
+   "name": "How distillation separates: fractionating column and steam",
+   "deciding_idea": "A liquid boils when its vapour pressure equals the outside pressure; in a fractionating column the vapour of the higher-boiling liquid condenses first, so the rising vapour gets richer in the lower-boiling liquid, which distils over first; in steam distillation the vapour pressures of water and the substance add up, so the mixture boils below 373 K.",
+   "trap": "Saying the rising vapour becomes richer in the high-boiling component; saying the substance in steam distillation boils at its own boiling point.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Purification of organic compounds",
+   "subtopic": "Simple and fractional distillation of miscible liquids",
+   "variants": [
+    "two statements on what condenses first and what the rising vapour is rich in (level 1-2)",
+    "two close-boiling liquids: which method and which distils first (level 2)",
+    "steam distillation: sum of the vapour pressures equals atmospheric pressure (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (Q110); JEE Main Jan 2020 isohexane / 3-methylpentane 'which distils first' (from memory)",
+   "question_ids": [
+    "pyq-jm-2026-04-08-s2-che-62"
+   ],
+   "bhokal_topic": "Purification of organic compounds",
+   "bhokal_subtopic": "Simple and fractional distillation of miscible liquids",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-08-s2-che-62",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2026-04-08-s2-che-62.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-08-s2-che-62"
+   }
+  },
+  {
+   "id": "PCO28",
+   "name": "Sublimation, crystallisation or extraction: which fits the mixture",
+   "deciding_idea": "Sublimation separates a solid that sublimes (naphthalene, camphor, benzoic acid, iodine) from one that does not; crystallisation needs a solvent in which the compound dissolves when hot but hardly when cold; differential extraction pulls a compound out of water into an immiscible organic solvent in which it is more soluble.",
+   "trap": "Sublimation for a pair where both or neither sublime; choosing a solvent that dissolves the compound in the cold; extracting with a solvent that mixes with water (ethanol).",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Purification of organic compounds",
+   "subtopic": "Sublimation, crystallisation and differential extraction",
+   "variants": [
+    "match mixture with technique (sugar in water, aniline in water, toluene in water) (level 2)",
+    "which solid mixture is separated by sublimation (level 1)",
+    "property a crystallisation solvent must have (level 1-2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main Jan 2019 match of water mixtures with technique (from memory); NTA syllabus names crystallisation, sublimation and differential extraction",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "PCO29",
+   "name": "Choice of indicator for an acid-base titration",
+   "deciding_idea": "The indicator's colour-change range must lie on the steep part of the titration curve: phenolphthalein (pH 8.3 to 10, colourless to pink) for a weak acid with a strong base, methyl orange (pH 3.1 to 4.4, red to yellow) for a strong acid with a weak base, either for strong with strong; phenolphthalein is itself a weak acid and methyl orange a weak base.",
+   "trap": "Phenolphthalein for a weak-base titration; calling phenolphthalein a weak base; stating the colour change the wrong way round.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Practical chemistry: preparations, titrations and analysis",
+   "subtopic": "Titrimetric experiments: standard solutions, indicators and end points",
+   "variants": [
+    "suitable indicator for a named acid-base pair (level 1-2)",
+    "two statements on which indicator suits which titration (level 2)",
+    "colour at the end point when the base is in the burette (level 1)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "Statement halves of Q061 (2024) and Q105 (2026); JEE Main July 2022 indicator statements (from memory); NTA practical syllabus: acids, bases and the use of indicators",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "PCO30",
+   "name": "Chlorides in cation analysis: soluble, insoluble, soluble only in hot water",
+   "deciding_idea": "Most metal chlorides dissolve in water; AgCl and Hg2Cl2 do not, and PbCl2 is sparingly soluble in cold water but dissolves in hot water, which is how Pb2+ is picked out in group I.",
+   "trap": "Treating PbCl2 like AgCl (insoluble even when hot); calling BaCl2 or AlCl3 sparingly soluble.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Practical chemistry: preparations, titrations and analysis",
+   "subtopic": "Qualitative analysis of inorganic anions, cations and organic acid salts",
+   "variants": [
+    "three chlorides described by their solubility: pick the set (level 2)",
+    "which chloride precipitate dissolves on heating with water (level 1)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (Q093); a salt-analysis idea that Bhokal tagged to this chapter",
+   "question_ids": [
+    "pyq-jm-2026-01-24-s1-q54"
+   ],
+   "bhokal_topic": "Practical chemistry: preparations, titrations and analysis",
+   "bhokal_subtopic": "Qualitative analysis of inorganic anions, cations and organic acid salts",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s1-q54",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2026-01-24-s1-q54.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-24-s1-q54"
+   }
+  },
+  {
+   "id": "PCO31",
+   "name": "Borax bead test: metaborate formed and oxidation state of the metal in each flame",
+   "deciding_idea": "Heated borax gives NaBO2 and B2O3; B2O3 with a coloured salt gives the metal metaborate, e.g. Cu(BO2)2 with Cu +2 in the oxidising (non-luminous) flame, which carbon in the reducing (luminous) flame turns into CuBO2 with Cu +1.",
+   "trap": "Keeping copper at +2 in the reducing flame; taking NaBO2 and B2O3 the wrong way round in the sequence.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Practical chemistry: preparations, titrations and analysis",
+   "subtopic": "Qualitative analysis of inorganic anions, cations and organic acid salts",
+   "variants": [
+    "oxidation state of the metal in the oxidising-flame and reducing-flame products (level 2-3)",
+    "identify the species in the reaction sequence (level 2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (Q099); a salt-analysis idea that Bhokal tagged to this chapter",
+   "question_ids": [
+    "pyq-jm-2026-01-28-s2-q58"
+   ],
+   "bhokal_topic": "Practical chemistry: preparations, titrations and analysis",
+   "bhokal_subtopic": "Qualitative analysis of inorganic anions, cations and organic acid salts",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-28-s2-q58",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/purification-organic/anchor_imgs/pyq-jm-2026-01-28-s2-q58.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-28-s2-q58"
+   }
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 106,
+  "real_mix": {
+   "easy": 57,
+   "medium": 38,
+   "hard": 6
+  },
+  "real_pic_share": 8,
+  "anchor_mix": {
+   "easy": 57,
+   "medium": 38,
+   "hard": 5
+  },
+  "n_anchors": 37,
+  "types_in_scope": 39,
+  "types_test_count_2": 7,
+  "questions_if_all_asked": 46,
+  "types_picture_yes": 3,
+  "types_picture_depends": 2
+ }
+}

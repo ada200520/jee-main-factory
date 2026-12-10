@@ -1,0 +1,2136 @@
+{
+ "chapter": "Ionic Equilibrium",
+ "subject": "Chemistry",
+ "slug": "ionic-equilibrium",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Split IE22 (indicator choice vs indicator colour/forms). Merged IE13 into IE12 (same parent-strength idea), IE21 into IE19 (half-equivalence = partial neutralisation), IE26 into IE24 (conductance combo = hard variant). Added IE35 Ostwald dilution (Q117), IE36 sulphide precipitation by pH (Q109), IE37 weak-acid/strong-base salt and IE38 very dilute strong acid (both syllabus, no Bhokal question). IE04 rain-water pH out of syllabus (Environmental Chemistry); Q007 moved to IE06. Levels recalibrated to Bhokal (medium = L3, hard = L4). Unsure: IE22b indicator structures (practical-chemistry unit), IE31 is mostly mole concept, IE10/IE33/IE34 are Equilibrium-chapter ideas tagged here. Teacher: check IE36 vs IE11 overlap and whether amphiprotic-salt pH needs a type.",
+ "held_out_fit": "9/11 = 82%",
+ "n_types": 36,
+ "n_questions_placed": 117,
+ "warnings": [],
+ "types": [
+  {
+   "id": "IE01",
+   "name": "Bronsted-Lowry: conjugate pairs and the acid/base role of a species",
+   "deciding_idea": "A conjugate pair differs by exactly one H+: the species that gives H+ in a reaction is the acid, the one that takes it is the base, and amphiprotic species (H2O, H2PO4-) can do either.",
+   "trap": "Adding H+ when the conjugate base is asked, removing two H+ at once, or explaining water's amphoteric nature by the Lewis idea instead of Bronsted-Lowry",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Acid-base theories and strength",
+   "subtopic": "Arrhenius and Bronsted-Lowry acids and bases, conjugate pairs",
+   "variants": [
+    "conjugate base or acid of a given ion (L1)",
+    "in which reaction a species acts as acid or base (L2)",
+    "assertion-reason on the amphoteric nature of water (L2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 1,
+   "years": {
+    "2004": 1,
+    "2005": 1,
+    "2010": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.454,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-BjNHwlQ1smZPuAsw",
+    "jee-hostserver001-vckZKHCipEfA0nTp",
+    "jee-hostserver001-0uLOaBC4G2UrdrHb",
+    "jee-hostserver001-1l59quy18"
+   ],
+   "bhokal_topic": "Acid-base theories and strength",
+   "bhokal_subtopic": "Arrhenius and Bronsted-Lowry acids and bases, conjugate pairs",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l59quy18",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l59quy18"
+   }
+  },
+  {
+   "id": "IE02",
+   "name": "Relative strength of acids and bases (conjugate base stability, Ka x Kb = Kw)",
+   "deciding_idea": "The stronger the acid the weaker (more stable) its conjugate base, with Ka x Kb = Kw for a pair; rank species by how readily they give H+ (HSO3F > H3O+ > HSO4- > HCO3-).",
+   "trap": "Ranking by number of H atoms or by charge alone; forgetting that an anion such as HCO3- or HSO4- is a much weaker acid than its neutral parent",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Acid-base theories and strength",
+   "subtopic": "Strength of acids and bases: strong versus weak and what decides acidity",
+   "variants": [
+    "rank given species by acid strength (L1-2)",
+    "Kb of a conjugate base from Ka (Ka x Kb = Kw) (L1)",
+    "strongest conjugate base among given (L2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 0,
+   "years": {
+    "2008": 1
+   },
+   "last": 2008,
+   "importance": 0.018,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-JC7Yq9RbskMJSRmo"
+   ],
+   "bhokal_topic": "Acid-base theories and strength",
+   "bhokal_subtopic": "Strength of acids and bases: strong versus weak and what decides acidity",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-JC7Yq9RbskMJSRmo",
+   "anchor_level": "easy",
+   "anchor_year": "2008",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-JC7Yq9RbskMJSRmo"
+   }
+  },
+  {
+   "id": "IE03",
+   "name": "Lewis acid or base identification",
+   "deciding_idea": "Lewis acid = electron-pair acceptor (empty orbital); Lewis base = has a lone pair that is available",
+   "trap": "Calling any lone-pair species a base even when the pair is not available (hypervalent or electron-poor centre)",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Acid-base theories and strength",
+   "subtopic": "Lewis acids and bases",
+   "variants": [
+    "pick the Lewis acid",
+    "pick the species that cannot act as Lewis base"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2018": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.495,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-aYVW7FnWxEC4TOAkuok7v",
+    "jee-hostserver001-xTuVm5bTakukx8E7331kmj7glkn"
+   ],
+   "bhokal_topic": "Acid-base theories and strength",
+   "bhokal_subtopic": "Lewis acids and bases",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-xTuVm5bTakukx8E7331kmj7glkn",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-xTuVm5bTakukx8E7331kmj7glkn"
+   }
+  },
+  {
+   "id": "IE04",
+   "name": "pH of rain water and acid rain (dissolved CO2, thunderstorm)",
+   "deciding_idea": "Normal rain is about pH 5.6 because of dissolved CO2 (carbonic acid); lightning makes nitrogen oxides, so thunderstorm rain is slightly more acidic.",
+   "trap": "Saying rain water has pH 7, or that a thunderstorm raises the pH",
+   "level": "1",
+   "shape": "single",
+   "topic": "Water, pH and ionisation of acids and bases",
+   "subtopic": "Ionic product of water: Kw, pH, pOH and neutrality",
+   "variants": [
+    "pH of rain water",
+    "effect of a thunderstorm on rain pH"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2003": 1,
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.216,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Rain-water pH and acid rain belong to Environmental Chemistry, removed from the JEE Main syllabus in 2024; its pH-to-[H+] question Q007 moved to IE06.",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-36fILz6BGvxDNX8F",
+    "jee-hostserver001-66N4haRBTOcgD7A54JVS7"
+   ],
+   "bhokal_topic": "Water, pH and ionisation of acids and bases",
+   "bhokal_subtopic": "Ionic product of water: Kw, pH, pOH and neutrality",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "IE05",
+   "name": "Kw changes with temperature",
+   "deciding_idea": "Kw rises with T (ionisation is endothermic) so pH of pure water falls below 7 yet water stays neutral",
+   "trap": "Saying water becomes acidic or that pH stays 7",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Water, pH and ionisation of acids and bases",
+   "subtopic": "Ionic product of water: Kw, pH, pOH and neutrality",
+   "variants": [
+    "pH of water on heating",
+    "assertion-reason on Kw and temperature"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-MMirQN7QrUQSFVzilK7k9k2k5hlglgv",
+    "jee2025-jee_main_2025_2301_s2_q62"
+   ],
+   "bhokal_topic": "Water, pH and ionisation of acids and bases",
+   "bhokal_subtopic": "Ionic product of water: Kw, pH, pOH and neutrality",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2301_s2_q62",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/jee2025-jee_main_2025_2301_s2_q62.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2301_s2_q62"
+   }
+  },
+  {
+   "id": "IE06",
+   "name": "pH of strong acids and bases, pH-[H+] conversion and dilution",
+   "deciding_idea": "A strong acid or base ionises fully, so [H+] or [OH-] = n x C (n = 2 for Ca(OH)2, Mg(OH)2), pH = -log[H+], pH + pOH = 14 at 25 C, and dilution scales the concentration by C1V1 = C2V2.",
+   "trap": "Forgetting the factor 2 for a dihydroxide, adding 10 L instead of 9 L of water to raise pH by one unit, or reporting pOH as pH",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Water, pH and ionisation of acids and bases",
+   "subtopic": "pH of strong acids and bases, dilution and very dilute solutions",
+   "variants": [
+    "pH to [H+] (antilog) and back (L1)",
+    "pH of a strong base through pOH (L1)",
+    "volume of water to raise pH by one unit, or pH after equal-volume dilution (L2)",
+    "mass or mmol of Ca(OH)2 / Mg(OH)2 needed for a target pH (L2)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 5,
+   "years": {
+    "2005": 1,
+    "2013": 1,
+    "2022": 1,
+    "2023": 2,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.498,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-RKYX99CCwQPpDEDk",
+    "jee-hostserver001-1l56yv4v5",
+    "jee-hostserver001-1ldsslkqu",
+    "jee-hostserver001-1lgrlpojp",
+    "jee-hostserver001-m9e5j9at",
+    "jee-hostserver001-m9fnuv6s",
+    "jee-hostserver001-lhdzuk8TeyLzVzDI"
+   ],
+   "bhokal_topic": "Water, pH and ionisation of acids and bases",
+   "bhokal_subtopic": "pH of strong acids and bases, dilution and very dilute solutions",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 5,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-m9e5j9at",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9e5j9at"
+   }
+  },
+  {
+   "id": "IE07",
+   "name": "pH after mixing strong acid and strong base solutions",
+   "deciding_idea": "Find the net mmol of H+ (or OH-) after mixing, counting H2SO4 as 2 H+ and cancelling against any strong base, then divide by the total volume.",
+   "trap": "Forgetting that H2SO4 is dibasic, averaging concentrations instead of adding mmol, or forgetting the combined volume",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Water, pH and ionisation of acids and bases",
+   "subtopic": "Normality, equivalents and pH after mixing acid and base solutions",
+   "variants": [
+    "two strong acids, HCl + H2SO4 (L2)",
+    "HCl + NaOH with excess acid or base (L2)",
+    "pick the mixture with a stated pH from four (L3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2018": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.417,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-5kVpUgJHVoUaEKV1H9Noc",
+    "jee-hostserver001-1ktjyumd7",
+    "jee-hostserver001-1l6rjgnmc",
+    "jee-hostserver001-1ldr4yh4c"
+   ],
+   "bhokal_topic": "Water, pH and ionisation of acids and bases",
+   "bhokal_subtopic": "Normality, equivalents and pH after mixing acid and base solutions",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldr4yh4c",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldr4yh4c"
+   }
+  },
+  {
+   "id": "IE08",
+   "name": "Weak monoprotic acid or base: pH, Ka/Kb and degree of ionisation",
+   "deciding_idea": "[H+] = sqrt(Ka C) and alpha = sqrt(Ka/C) for a weak acid ([OH-] = sqrt(Kb C) for a weak base), so any one of pH, Ka/Kb, alpha follows from the other two.",
+   "trap": "Treating the weak acid as fully ionised ([H+] = C), or forgetting the pOH -> pH step for an amine",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Water, pH and ionisation of acids and bases",
+   "subtopic": "Weak acids and weak bases: Ka, Kb, pH and percent ionisation",
+   "variants": [
+    "pH from Ka and C (L1)",
+    "Ka from measured pH and C (L1)",
+    "Kb of an amine from pH (L2)",
+    "degree of ionisation (L1)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 2,
+   "years": {
+    "2011": 1,
+    "2012": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.489,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2011-05-01-chem-p177c1n014",
+    "jee-hostserver001-qGVWK1MZRBzzwjhZ",
+    "jee-hostserver001-1l6me6wut",
+    "jee2025-jee_main_2025_2301_s1_q75"
+   ],
+   "bhokal_topic": "Water, pH and ionisation of acids and bases",
+   "bhokal_subtopic": "Weak acids and weak bases: Ka, Kb, pH and percent ionisation",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2301_s1_q75",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/jee2025-jee_main_2025_2301_s1_q75.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2301_s1_q75"
+   }
+  },
+  {
+   "id": "IE09",
+   "name": "Polyprotic weak acid: pH from the first step, [A2-] = Ka2",
+   "deciding_idea": "For H2A only the first step sets [H+] (so [HA-] is about [H+]), hence [A2-] = Ka2 whatever the concentration; use the quadratic when Ka1 is large (H2SO3).",
+   "trap": "Adding H+ from the second step, taking [A2-] = [H+]/2, or using sqrt(Ka1 C) when Ka1/C is not small",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Water, pH and ionisation of acids and bases",
+   "subtopic": "Weak acids and weak bases: Ka, Kb, pH and percent ionisation",
+   "variants": [
+    "[A2-] = Ka2 in a solution of H2A alone (L3)",
+    "pH of H2SO3 with a large Ka1 (quadratic) (L3)",
+    "statement on [CO3 2-] and [HCO3-] in saturated carbonic acid (L3)",
+    "hard: CO2 dissolved by Henry's law, then pH from Ka1 (soft drink; Solutions combo) (L4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2010": 1,
+    "2020": 1,
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.868,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2010-04-25-chem-p167c1n021",
+    "jee-hostserver001-BVckxTi7NTPiuw7JwRjgy2xukfjg2hdl",
+    "jee-hostserver001-IbFgHykVVImarL2Lu61kmiv3az1",
+    "pyq-jm-2026-01-21-s2-q71"
+   ],
+   "bhokal_topic": "Water, pH and ionisation of acids and bases",
+   "bhokal_subtopic": "Weak acids and weak bases: Ka, Kb, pH and percent ionisation",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: [A2-] = Ka2 in a solution of H2A alone (L3); pH of H2SO3 with a large Ka1 (quadratic) (L3); statement on [CO3 2-] and [HCO3-] in saturated carbonic acid (L3); hard: CO2 dissolved by Henry's law, then pH from Ka1 (soft drink; Solutions combo) (L4)",
+   "anchor": "pyq-jm-2026-01-21-s2-q71",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/pyq-jm-2026-01-21-s2-q71.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s2-q71",
+    "hard": "jee-hostserver001-BVckxTi7NTPiuw7JwRjgy2xukfjg2hdl"
+   }
+  },
+  {
+   "id": "IE10",
+   "name": "Overall constant from stepwise constants",
+   "deciding_idea": "K for added reactions is the product, for reversed reaction the inverse, for multiplied reaction a power",
+   "trap": "Adding K values, or forgetting to invert",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Chemical equilibrium and the equilibrium constant",
+   "subtopic": "Writing Kc and Kp, and K for reversed, multiplied or added reactions",
+   "variants": [
+    "overall dissociation constant of H2A",
+    "overall formation constant of a complex from K1..K4"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2007": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.342,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-QKKG3pWkKH2YvftO",
+    "pyq-jm-2021-02-24-s1-q60"
+   ],
+   "bhokal_topic": "Chemical equilibrium and the equilibrium constant",
+   "bhokal_subtopic": "Writing Kc and Kp, and K for reversed, multiplied or added reactions",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-24-s1-q60",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/pyq-jm-2021-02-24-s1-q60.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-02-24-s1-q60"
+   }
+  },
+  {
+   "id": "IE11",
+   "name": "Common ion effect on a weak acid: a strong acid fixes [H+]",
+   "deciding_idea": "With a strong acid present, [H+] equals the strong acid's concentration and the weak acid's ionisation is suppressed: alpha = Ka/[H+], [HA-] = Ka1[H2A]/[H+], [S2-] = Ka1 Ka2 [H2S]/[H+]^2.",
+   "trap": "Taking [H+] from the weak acid itself, using Ka1 only for S2-, or adding the weak acid's H+ to the strong acid's",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Water, pH and ionisation of acids and bases",
+   "subtopic": "Common ion effect on ionisation of weak acids and bases",
+   "variants": [
+    "[S2-] in H2S + HCl (L3)",
+    "[HA-] of a diprotic acid dissolved in HCl (L3)",
+    "degree of ionisation of acetic acid in HCl (L2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2018": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.418,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Foi0Nvb4HaCq16QX",
+    "pyq-jm-2026-04-02-s2-q52"
+   ],
+   "bhokal_topic": "Water, pH and ionisation of acids and bases",
+   "bhokal_subtopic": "Common ion effect on ionisation of weak acids and bases",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-02-s2-q52",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/pyq-jm-2026-04-02-s2-q52.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-02-s2-q52"
+   }
+  },
+  {
+   "id": "IE12",
+   "name": "Nature of salt solutions: which salts hydrolyse, acidic/basic/neutral, most basic salt",
+   "deciding_idea": "A salt is basic if its anion comes from a weak acid and its cation from a strong base, acidic in the reverse case (small highly charged cations such as Al3+, Fe3+ hydrolyse), neutral if both parents are strong; rank pH by how weak the parent acid or base is.",
+   "trap": "Taking every salt as neutral, missing that AlCl3 hydrolyses (its solution evaporated to dryness gives Al2O3, not AlCl3), or picking a salt of two weak parents as the most basic",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Hydrolysis of salts",
+   "subtopic": "Nature of salt solutions: acidic, basic or neutral, and which salts hydrolyse",
+   "variants": [
+    "acidic, basic or neutral for a given salt (L1)",
+    "product of evaporating an AlCl3 solution to dryness (L2)",
+    "most basic (or most acidic) salt among four (L3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 0,
+   "years": {
+    "2005": 1,
+    "2018": 1
+   },
+   "last": 2018,
+   "importance": 0.177,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2005-05-08-chem-p248c0n036",
+    "jee-hostserver001-jAMoJTWC2nSpjGEc"
+   ],
+   "bhokal_topic": "Hydrolysis of salts",
+   "bhokal_subtopic": "Nature of salt solutions: acidic, basic or neutral, and which salts hydrolyse",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jAMoJTWC2nSpjGEc",
+   "anchor_level": "medium",
+   "anchor_year": "2018",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-aieee-2005-05-08-chem-p248c0n036",
+    "medium": "jee-hostserver001-jAMoJTWC2nSpjGEc"
+   }
+  },
+  {
+   "id": "IE14",
+   "name": "Salt of strong acid and weak base (NH4Cl): Kh, h and pH",
+   "deciding_idea": "The cation hydrolyses: Kh = Kw/Kb, h = sqrt(Kh/C), pH = 7 - 1/2 pKb - 1/2 log C; equal mmol of NH4OH and HCl give exactly this salt, at the diluted concentration.",
+   "trap": "Using the Henderson formula when the base is fully neutralised, or forgetting the new total volume",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Hydrolysis of salts",
+   "subtopic": "Salt of strong acid and weak base: Kh, degree of hydrolysis and pH",
+   "variants": [
+    "pH of an NH4Cl solution (L3)",
+    "pH at equivalence when NH4OH is mixed with equal mmol of HCl (L3)",
+    "degree of hydrolysis (L2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.619,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-cmYmpm6gdsmzUDxsCn3rsa0w2w9jx0xo7lv",
+    "jee-hostserver001-1l6e0t4v9"
+   ],
+   "bhokal_topic": "Hydrolysis of salts",
+   "bhokal_subtopic": "Salt of strong acid and weak base: Kh, degree of hydrolysis and pH",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6e0t4v9",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6e0t4v9"
+   }
+  },
+  {
+   "id": "IE15",
+   "name": "Salt of weak acid and weak base: pH independent of concentration",
+   "deciding_idea": "Both ions hydrolyse: pH = 7 + 1/2(pKa - pKb), independent of concentration; the solution is acidic, basic or neutral as Ka is greater than, less than or equal to Kb.",
+   "trap": "Putting concentration into the formula, calling ammonium acetate acidic, or ammonium carbonate neutral",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Hydrolysis of salts",
+   "subtopic": "Salt of weak acid and weak base: pH, Kh and degree of hydrolysis",
+   "variants": [
+    "pH from pKa and pKb (L1)",
+    "ammonium acetate with Ka = Kb (L1)",
+    "ammonium phosphate (L2)",
+    "statements on the nature of ammonium carbonate solution (L3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2008": 1,
+    "2017": 1,
+    "2021": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.76,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jqWGX93OB4i4nQKN",
+    "jee-hostserver001-puIn3AAAmkL0Nj6f",
+    "jee-hostserver001-J3y0ZkYmfhgMNyRWR81klut1ytl",
+    "jee-hostserver001-jaoe38c1lsc5ys78",
+    "jee-hostserver001-lsbn48lx"
+   ],
+   "bhokal_topic": "Hydrolysis of salts",
+   "bhokal_subtopic": "Salt of weak acid and weak base: pH, Kh and degree of hydrolysis",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsc5ys78",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsbn48lx",
+    "medium": "jee-hostserver001-jaoe38c1lsc5ys78"
+   }
+  },
+  {
+   "id": "IE16",
+   "name": "Identify a buffer",
+   "deciding_idea": "A buffer is a weak acid with its conjugate base (or weak base with its conjugate acid) in comparable amounts; a strong acid with its own salt is not one, and partial neutralisation of a weak acid or base makes one.",
+   "trap": "Taking HCl + NaCl as a buffer, taking complete neutralisation as a buffer, or saying any ratio works",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Buffers, titrations and indicators",
+   "subtopic": "Buffer solutions: what they are, types and how they work",
+   "variants": [
+    "which mixture gives an acidic (or basic) buffer (L2)",
+    "HCl + NaCl: buffer or not, pH above or below 7 (L1)",
+    "statements on buffers incl. blood H2CO3/HCO3- (L1)",
+    "buffer range pKa +/- 1 and maximum capacity at ratio 1 (syllabus) (L2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2002": 1,
+    "2020": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.907,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-RUQ483f9Av4JbQrM",
+    "pyq-jm-2020-09-03-s1-che-02",
+    "jee-hostserver001-lv3xmb5f"
+   ],
+   "bhokal_topic": "Buffers, titrations and indicators",
+   "bhokal_subtopic": "Buffer solutions: what they are, types and how they work",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv3xmb5f",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv3xmb5f"
+   }
+  },
+  {
+   "id": "IE17",
+   "name": "Henderson equation for an acidic buffer",
+   "deciding_idea": "pH = pKa + log [salt]/[acid]; find pH, ratio or volume; the degree-of-dissociation form is pH - pKa = log x/(1-x)",
+   "trap": "Inverting the ratio, forgetting dilution on mixing is irrelevant in ratio but needed in moles",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Buffers, titrations and indicators",
+   "subtopic": "Henderson equation for acidic buffers",
+   "variants": [
+    "pH or pOH of a buffer from pKa and ratio, incl. 50% ionised acid (pH = pKa) (L1-2)",
+    "salt-to-acid ratio for a target pH (L2)",
+    "Ka from the pH of a mixed buffer, or volume of acid solution in a buffer of given pH (L3)",
+    "pH - pKa in terms of degree of dissociation x: log x/(1-x) (L3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2007": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.576,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-RE5uolgWBFOkWdLk",
+    "jee-hostserver001-1l55mylff",
+    "jee-hostserver001-1ldyhq88p",
+    "jee-hostserver001-1lsg889tg",
+    "jee-hostserver001-m6w9o13d",
+    "jee2025-jee_main_2025_2801_s1_q62"
+   ],
+   "bhokal_topic": "Buffers, titrations and indicators",
+   "bhokal_subtopic": "Henderson equation for acidic buffers",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 2,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "jee-hostserver001-1ldyhq88p",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldyhq88p",
+    "medium": "jee-hostserver001-m6w9o13d"
+   }
+  },
+  {
+   "id": "IE18",
+   "name": "Basic buffer: pOH of weak base with its salt",
+   "deciding_idea": "pOH = pKb + log [salt]/[base]; pH = 14 - pOH, and amounts of NH3 and NH4Cl to prepare a given pH",
+   "trap": "Using pKa form without the 14 - pOH step",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Buffers, titrations and indicators",
+   "subtopic": "Basic buffers: pOH of a weak base with its salt",
+   "variants": [
+    "mass of NH4Cl to add to NH3 for a target pH (L3)",
+    "pH of a mixture of NH4OH and NH4Cl solutions of given volumes (L3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.66,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6i4j1yd",
+    "pyq-jm-2026-04-04-s1-q74"
+   ],
+   "bhokal_topic": "Buffers, titrations and indicators",
+   "bhokal_subtopic": "Basic buffers: pOH of a weak base with its salt",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-04-s1-q74",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/pyq-jm-2026-04-04-s1-q74.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-04-s1-q74"
+   }
+  },
+  {
+   "id": "IE19",
+   "name": "Weak acid or base partly neutralised by a strong reagent: stoichiometry first, then Henderson (half-equivalence pH = pKa)",
+   "deciding_idea": "React the strong acid or base completely with the weak partner in mmol (H2SO4 gives 2 H+); if both weak species remain use pH = pKa + log(salt/acid) or the pOH form; at half neutralisation pH = pKa.",
+   "trap": "Using the original concentrations, using Henderson when no weak species is left (that is salt hydrolysis), forgetting H2SO4 is dibasic, or forgetting 14 - pOH for an NH3 buffer",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Buffers, titrations and indicators",
+   "subtopic": "Buffer after adding strong acid or base; buffers made by partial neutralisation",
+   "variants": [
+    "half-neutralised weak acid or NH3 (pH = pKa or 14 - pKb), also framed as a titration point with the start pH asked (L2-3)",
+    "change in pH when HCl or NaOH is added to a given buffer (L3)",
+    "which NH4OH + HCl mixture gives a stated pH (L3)",
+    "hard: H2SO4 added to NH4OH, or volumes x and y of HCl and weak base for a target pH at fixed total volume (L4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 8,
+   "years": {
+    "2017": 1,
+    "2019": 1,
+    "2022": 1,
+    "2023": 1,
+    "2025": 1,
+    "2026": 4
+   },
+   "last": 2026,
+   "importance": 7.266,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-u3GyVK3XHCtIrlBEQI6r5",
+    "pyq-jm-2019-01-09-s1-che-15",
+    "jee-hostserver001-1l58eiij8",
+    "jee-hostserver001-1lgp3t9aa",
+    "jee-hostserver001-m9fchttj",
+    "pyq-jm-2026-01-22-s2-q58",
+    "pyq-jm-2026-01-28-s1-q57",
+    "pyq-jm-2026-04-02-s2-q56",
+    "pyq-jm-2026-04-04-s2-q55"
+   ],
+   "bhokal_topic": "Buffers, titrations and indicators",
+   "bhokal_subtopic": "Buffer after adding strong acid or base; buffers made by partial neutralisation",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 2,
+    "medium": 4,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-01-22-s2-q58",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/pyq-jm-2026-01-22-s2-q58.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-04-s2-q55",
+    "medium": "pyq-jm-2026-01-22-s2-q58",
+    "hard": "pyq-jm-2026-01-28-s1-q57"
+   }
+  },
+  {
+   "id": "IE20",
+   "name": "Titration curve shape",
+   "deciding_idea": "Identify which pH versus volume curve fits the acid-base pair: initial pH, jump position and equivalence pH (7 for strong-strong, below 7 for weak base with strong acid)",
+   "trap": "Drawing the strong-strong curve for a weak partner, or reading the direction wrongly",
+   "level": "2-3",
+   "shape": "graph",
+   "topic": "Buffers, titrations and indicators",
+   "subtopic": "Acid-base titration: pH at each stage and at the equivalence point",
+   "variants": [
+    "NaOH added to HCl: rising strong-strong curve (L2)",
+    "HCl added to NaOH: falling curve (L2)",
+    "weak base NH4OH with strong acid: equivalence below 7 (L3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "four pH versus volume titration curves drawn as the options (start pH, jump, equivalence pH, direction)"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.881,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-yp8ArAAr9kEsRc578kbmR",
+    "pyq-jm-2020-09-03-s2-che-11",
+    "pyq-jm-2022-07-27-s2-che-03"
+   ],
+   "bhokal_topic": "Buffers, titrations and indicators",
+   "bhokal_subtopic": "Acid-base titration: pH at each stage and at the equivalence point",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-yp8ArAAr9kEsRc578kbmR",
+   "anchor_level": "easy",
+   "anchor_year": "2019",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/jee-hostserver001-yp8ArAAr9kEsRc578kbmR-stem.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-yp8ArAAr9kEsRc578kbmR",
+    "medium": "pyq-jm-2022-07-27-s2-che-03"
+   }
+  },
+  {
+   "id": "IE22a",
+   "name": "Choice of indicator for a titration (colour-change range vs pH jump)",
+   "deciding_idea": "An indicator works only if its colour-change range (pKIn +/- 1) lies inside the steep pH jump at that titration's equivalence point: phenolphthalein (8.3-10) for weak acid vs strong base, methyl orange (3.1-4.4) for strong acid vs weak base, none for weak vs weak.",
+   "trap": "Accepting methyl orange for weak acid vs weak base, or phenolphthalein for weak base vs strong acid; forgetting both suit strong vs strong",
+   "level": "1-3",
+   "shape": "statements",
+   "topic": "Buffers, titrations and indicators",
+   "subtopic": "Acid-base indicators: colour change, pH range and choice of indicator",
+   "variants": [
+    "statement or assertion pairs on which indicator suits which titration (L1-2)",
+    "count correct statements using KIn to get the colour-change pH (pKIn +/- 1) against a drawn titration curve (L3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "pH versus volume titration curve with the indicator's colour-change band, only in the KIn-with-curve form"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.352,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktb4nsec",
+    "jee-hostserver001-ldo9pvcf",
+    "pyq-jm-2023-04-08-s1-q86"
+   ],
+   "bhokal_topic": "Buffers, titrations and indicators",
+   "bhokal_subtopic": "Acid-base indicators: colour change, pH range and choice of indicator",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ldo9pvcf",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-ldo9pvcf",
+    "medium": "pyq-jm-2023-04-08-s1-q86"
+   }
+  },
+  {
+   "id": "IE22b",
+   "name": "Indicator theory: colour and form of phenolphthalein and methyl orange in acid and base",
+   "deciding_idea": "Phenolphthalein is a weak acid HIn, colourless, that ionises in base to pink In-; methyl orange is yellow (benzenoid) in base and red (quinonoid) in acid, so the form and colour follow the medium at the end point.",
+   "trap": "Swapping quinonoid (red, acid) and benzenoid (yellow, base), or saying phenolphthalein does not ionise in base",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Buffers, titrations and indicators",
+   "subtopic": "Acid-base indicators: colour change, pH range and choice of indicator",
+   "variants": [
+    "form of methyl orange at the end point of a base vs acid titration (L1)",
+    "assertion-reason on why phenolphthalein is colourless in acid and pink in base (L1)",
+    "colour of an indicator species in a drawn reaction sequence (L2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "structures of the indicator forms in a reaction sequence (2026 form only); the others are in words"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.069,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-07-25-s2-che-20",
+    "pyq-jm-2022-07-26-s2-che-20",
+    "pyq-jm-2026-04-04-s1-q70"
+   ],
+   "bhokal_topic": "Buffers, titrations and indicators",
+   "bhokal_subtopic": "Acid-base indicators: colour change, pH range and choice of indicator",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-07-25-s2-che-20",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/pyq-jm-2022-07-25-s2-che-20.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2022-07-25-s2-che-20"
+   }
+  },
+  {
+   "id": "IE23",
+   "name": "Ksp expression and Ksp from solubility",
+   "deciding_idea": "Write Ksp for AxBy from stoichiometry: Ksp = x^x y^y s^(x+y); convert g/L to mol/L first",
+   "trap": "Wrong power or coefficient, forgetting to divide by molar mass",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Solubility product and precipitation",
+   "subtopic": "Ksp expression and Ksp from solubility",
+   "variants": [
+    "Ksp in terms of s for Mg(OH)2, AB2, A3B2, Zr3(PO4)4 (L1)",
+    "Ksp from solubility in g/L (L2)",
+    "Ksp from solubility given in g per 100 mL, symbolic (L3)",
+    "Ksp from equilibrium ion concentrations (L1)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 5,
+   "years": {
+    "2002": 1,
+    "2003": 1,
+    "2021": 1,
+    "2023": 1,
+    "2024": 2,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.13,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-P0hxinWVAB203vL9",
+    "jee-hostserver001-h4URh3UyijpeHvTH",
+    "jee-hostserver001-1ktihjurh",
+    "jee-hostserver001-ldo9xidy",
+    "jee-hostserver001-lsanzb5m",
+    "jee-hostserver001-luxzq6c0",
+    "pyq-jm-2025-01-22-s2-che-06"
+   ],
+   "bhokal_topic": "Solubility product and precipitation",
+   "bhokal_subtopic": "Ksp expression and Ksp from solubility",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 4,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2025-01-22-s2-che-06",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/pyq-jm-2025-01-22-s2-che-06.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-01-22-s2-che-06",
+    "medium": "jee-hostserver001-lsanzb5m"
+   }
+  },
+  {
+   "id": "IE24",
+   "name": "Molar solubility from Ksp and ranking salts of different formula",
+   "deciding_idea": "For AxBy, s = (Ksp/(x^x y^y))^(1/(x+y)) and the ion concentrations are xs and ys; salts of different formula types are compared by s, not by Ksp.",
+   "trap": "Comparing Ksp directly across AB and A2B salts, forgetting [OH-] = 3s for Cr(OH)3, or not converting s to grams or volume",
+   "level": "1-4",
+   "shape": "numerical",
+   "topic": "Solubility product and precipitation",
+   "subtopic": "Molar solubility from Ksp and ranking salts by solubility",
+   "variants": [
+    "s or an ion concentration from Ksp for AB2, MX4, Bi2S3, Cr(OH)3, Ca(OH)2 (L1-2)",
+    "ratio of solubilities of two salts of different formula with equal or symbolic Ksp (L2-3)",
+    "minimum volume of water to dissolve a given mass (L3)",
+    "hard: s from Ksp of A2X3 combined with kappa = Lambda_m x c to get limiting molar conductivity (Electrochemistry combo) (L4)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 12,
+   "n_2019_26": 7,
+   "years": {
+    "2004": 1,
+    "2005": 1,
+    "2007": 1,
+    "2011": 1,
+    "2018": 1,
+    "2020": 2,
+    "2021": 2,
+    "2022": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.483,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xxqL8L3VO9oz19IW",
+    "jee-hostserver001-rnHtJcU7gKFAqmjU",
+    "jee-hostserver001-MyppAjJ3G6Ufgaoa",
+    "pyq-aieee-2011-05-01-chem-p180c0n012",
+    "jee-hostserver001-9L2veFGDZcPzQu5zUJcko",
+    "jee-hostserver001-LZvQFJXke06eYwWeEajgy2xukg4nse7j",
+    "jee-hostserver001-iJn3IKg7Pnd9s0V1vS7k9k2k5lla8rp",
+    "jee-hostserver001-9X0SsbNDz5vxnUqq2T1kmhupq6w",
+    "pyq-jm-2021-02-25-s2-q32",
+    "jee-hostserver001-1l56bjhok",
+    "jee-hostserver001-1l59qmg9d",
+    "pyq-jm-2026-04-02-s1-q56"
+   ],
+   "bhokal_topic": "Solubility product and precipitation",
+   "bhokal_subtopic": "Molar solubility from Ksp and ranking salts by solubility",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 4,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2026-04-02-s1-q56",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/pyq-jm-2026-04-02-s1-q56.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l59qmg9d",
+    "medium": "pyq-jm-2026-04-02-s1-q56",
+    "hard": "jee-hostserver001-1l56bjhok"
+   }
+  },
+  {
+   "id": "IE25",
+   "name": "Order of Ksp values of common salts",
+   "deciding_idea": "Recall: sulphides of heavy metals (HgS, PbS) have extremely small Ksp, halides larger, hydroxides of group II moderate",
+   "trap": "Ordering by formula type",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Solubility product and precipitation",
+   "subtopic": "Molar solubility from Ksp and ranking salts by solubility",
+   "variants": [
+    "increasing order of Ksp"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2025-01-28-s2-che-09"
+   ],
+   "bhokal_topic": "Solubility product and precipitation",
+   "bhokal_subtopic": "Molar solubility from Ksp and ranking salts by solubility",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2025-01-28-s2-che-09",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/pyq-jm-2025-01-28-s2-che-09.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-01-28-s2-che-09"
+   }
+  },
+  {
+   "id": "IE27",
+   "name": "Precipitation: compare ionic product with Ksp",
+   "deciding_idea": "Precipitation starts when the ionic product (each ion raised to its coefficient, concentrations taken after mixing) exceeds Ksp; the threshold precipitant concentration is Ksp divided by the other ion's term.",
+   "trap": "Forgetting the dilution on mixing, wrong powers, or using Q < Ksp as precipitation",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Solubility product and precipitation",
+   "subtopic": "Precipitation: ionic product compared with Ksp",
+   "variants": [
+    "minimum concentration or mass of precipitant to start precipitation (L2)",
+    "unknown ion concentration from the point where precipitation just begins, with volume change (L3)",
+    "mix two solutions and compare Q with Ksp, or give Q/Ksp (L3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 3,
+   "years": {
+    "2009": 1,
+    "2010": 1,
+    "2018": 1,
+    "2020": 1,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.993,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-4dFsBO6B8XgokkaY",
+    "jee-hostserver001-ZYnlp6BhJXpGc1fB",
+    "jee-hostserver001-4REoJPtiRGdnZEXE",
+    "jee-hostserver001-CBU1jR4sZy8Hyhtey57k9k2k5icemzm",
+    "jee-hostserver001-1lgq5g5il",
+    "jee2025-jee_main_2025_02apr_s1_q63"
+   ],
+   "bhokal_topic": "Solubility product and precipitation",
+   "bhokal_subtopic": "Precipitation: ionic product compared with Ksp",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: minimum concentration or mass of precipitant to start precipitation (L2); unknown ion concentration from the point where precipitation just begins, with volume change (L3); mix two solutions and compare Q with Ksp, or give Q/Ksp (L3)",
+   "anchor": "jee2025-jee_main_2025_02apr_s1_q63",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/jee2025-jee_main_2025_02apr_s1_q63.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_02apr_s1_q63"
+   }
+  },
+  {
+   "id": "IE28",
+   "name": "pH at which a metal hydroxide starts to precipitate",
+   "deciding_idea": "[OH-] at the start of precipitation = (Ksp/[M n+])^(1/n); convert to pOH, then pH = 14 - pOH.",
+   "trap": "Reporting pOH as pH, or forgetting the nth root",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Solubility product and precipitation",
+   "subtopic": "Precipitation: ionic product compared with Ksp",
+   "variants": [
+    "pH at which Mg(OH)2 begins to precipitate"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2010": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.668,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-qCGfhtpBGQHYly6m",
+    "jee-hostserver001-1lsgz2sxr"
+   ],
+   "bhokal_topic": "Solubility product and precipitation",
+   "bhokal_subtopic": "Precipitation: ionic product compared with Ksp",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lsgz2sxr",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lsgz2sxr"
+   }
+  },
+  {
+   "id": "IE29",
+   "name": "Solubility of a salt of a weak acid in an acidic buffer",
+   "deciding_idea": "In acid the anion is partly protonated, so Ksp = s x [A-] with [A-] = s Ka/(Ka + [H+]), giving s = sqrt(Ksp (1 + [H+]/Ka)), much larger than in water.",
+   "trap": "Using s = sqrt(Ksp) as in water, or ignoring protonation of the anion",
+   "level": "3-4",
+   "shape": "numerical",
+   "topic": "Solubility product and precipitation",
+   "subtopic": "Precipitation controlled by pH: metal sulphides with H2S, hydroxides, qualitative analysis",
+   "variants": [
+    "hard: AgCN (or a fluoride/oxalate) in a buffer of given pH (L4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-25-s1-che-20"
+   ],
+   "bhokal_topic": "Solubility product and precipitation",
+   "bhokal_subtopic": "Precipitation controlled by pH: metal sulphides with H2S, hydroxides, qualitative analysis",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-02-25-s1-che-20",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/pyq-jm-2021-02-25-s1-che-20.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2021-02-25-s1-che-20"
+   }
+  },
+  {
+   "id": "IE30",
+   "name": "Common ion effect on solubility",
+   "deciding_idea": "If the solution already holds one of the ions, Ksp = (common-ion term) x (other ion term) with the common ion about equal to its added concentration, so s falls sharply; a fixed pH fixes [OH-] for a hydroxide.",
+   "trap": "Using the pure-water s, forgetting the coefficient (2s for I- in PbI2, [OH-]^3 for Al(OH)3), or treating a salt with no shared ion as common",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Solubility product and precipitation",
+   "subtopic": "Common ion effect on solubility of sparingly soluble salts",
+   "variants": [
+    "AgCl in different solutions",
+    "Zn(OH)2 or Al(OH)3 in NaOH",
+    "BaSO4 in K2SO4",
+    "PbI2 in KI, CdSO4 in H2SO4",
+    "Cd(OH)2 at fixed pH",
+    "statement on HCl added to saturated BaCl2"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 9,
+   "n_2019_26": 9,
+   "years": {
+    "2019": 3,
+    "2021": 3,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 3.174,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-KsBz03C1PotsX2wqbW3rsa0w2w9jx96xbuz",
+    "jee-hostserver001-pUfa4Ym8y6Xfaym8PQ3rsa0w2w9jx4yequb",
+    "pyq-jm-2019-01-12-s2-che-27",
+    "jee-hostserver001-1ktn2aoyo",
+    "jee-hostserver001-eoJGRg1yAf9eucbt8O1klrv7cqq",
+    "pyq-jm-2021-03-18-s2-q55",
+    "jee-hostserver001-1l548kqa9",
+    "jee-hostserver001-1lgyss80y",
+    "pyq-jm-2024-04-05-s2-che-06"
+   ],
+   "bhokal_topic": "Solubility product and precipitation",
+   "bhokal_subtopic": "Common ion effect on solubility of sparingly soluble salts",
+   "topic_source": "model",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 5,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 4)",
+   "anchor": "pyq-jm-2024-04-05-s2-che-06",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/pyq-jm-2024-04-05-s2-che-06.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-05-s2-che-06",
+    "medium": "jee-hostserver001-eoJGRg1yAf9eucbt8O1klrv7cqq"
+   }
+  },
+  {
+   "id": "IE31",
+   "name": "Precipitation goes to completion: limiting reagent, mass of precipitate, leftover ions",
+   "deciding_idea": "When two salts that form a sparingly soluble solid are mixed in large amounts the precipitation is practically complete: the limiting ion sets the mass of precipitate, and the leftover ions (with their counter-ions) set the remaining concentrations.",
+   "trap": "Using Ksp before the reaction, or missing that the counter-ion left behind (Na+) fixes the leftover OH-",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Solubility product and precipitation",
+   "subtopic": "Common ion effect on solubility of sparingly soluble salts",
+   "variants": [
+    "hard: Ca(OH)2 + Na2SO4, mass of CaSO4 and [OH-] left (L4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-utgcehQJcUzIbmHTinyGy"
+   ],
+   "bhokal_topic": "Solubility product and precipitation",
+   "bhokal_subtopic": "Common ion effect on solubility of sparingly soluble salts",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-utgcehQJcUzIbmHTinyGy",
+   "anchor_level": "hard",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-utgcehQJcUzIbmHTinyGy"
+   }
+  },
+  {
+   "id": "IE32",
+   "name": "Fractional precipitation: order and completeness",
+   "deciding_idea": "The salt needing the smaller concentration of precipitant (compare Q with Ksp for each, same stoichiometry) precipitates first; check completeness using the second's threshold",
+   "trap": "Deciding the order from Ksp values alone when stoichiometry differs",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Solubility product and precipitation",
+   "subtopic": "Fractional precipitation: order of precipitation and completeness",
+   "variants": [
+    "AgNO3 added to Cl- and CrO4 2-",
+    "NH4OH added to A2+ and B3+"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krrhnxhk",
+    "jee-hostserver001-m6srn67r"
+   ],
+   "bhokal_topic": "Solubility product and precipitation",
+   "bhokal_subtopic": "Fractional precipitation: order of precipitation and completeness",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6srn67r",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6srn67r"
+   }
+  },
+  {
+   "id": "IE33",
+   "name": "Effect of adding H+ or OH- on an ionic equilibrium (Le Chatelier)",
+   "deciding_idea": "Adding acid or base shifts any equilibrium that makes or uses H+: Cr2O7 2- + H2O <=> 2CrO4 2- + 2H+ goes right in base and left in acid.",
+   "trap": "Judging from the equation as printed without the hidden H+ and H2O",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Using K: extent, direction, shifts and Gibbs energy",
+   "subtopic": "Le Chatelier's principle: shift of equilibrium on changing conditions",
+   "variants": [
+    "effect of pH on dichromate-chromate"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lv3xmaun"
+   ],
+   "bhokal_topic": "Using K: extent, direction, shifts and Gibbs energy",
+   "bhokal_subtopic": "Le Chatelier's principle: shift of equilibrium on changing conditions",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv3xmaun",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv3xmaun"
+   }
+  },
+  {
+   "id": "IE34",
+   "name": "Extent of reaction from K and Ksp",
+   "deciding_idea": "A very small Ksp for the dissolution means a very large K for formation of the solid; a large K does not imply a fast reaction",
+   "trap": "Confusing extent with rate",
+   "level": "2-3",
+   "shape": "statements",
+   "topic": "Using K: extent, direction, shifts and Gibbs energy",
+   "subtopic": "Extent of reaction: what the size of K tells",
+   "variants": [
+    "assertion-reason on CuS precipitation"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-02-s1-q27"
+   ],
+   "bhokal_topic": "Using K: extent, direction, shifts and Gibbs energy",
+   "bhokal_subtopic": "Extent of reaction: what the size of K tells",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-02-s1-q27",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/pyq-jm-2020-09-02-s1-q27.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2020-09-02-s1-q27"
+   }
+  },
+  {
+   "id": "IE35",
+   "name": "Ostwald dilution law: degree of dissociation from K and c",
+   "deciding_idea": "For a weak electrolyte K = c alpha^2/(1 - alpha), about c alpha^2, so alpha = sqrt(K/c) rises on dilution; for a general AxBy, K = x^x y^y c^(x+y-1) alpha^(x+y), so alpha = (K/(x^x y^y c^(x+y-1)))^(1/(x+y)).",
+   "trap": "Thinking [H+] also rises on dilution (it falls while alpha rises), or inverting K and c in the general formula",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Water, pH and ionisation of acids and bases",
+   "subtopic": "Ostwald's dilution law: degree of ionisation and dilution",
+   "variants": [
+    "alpha formula for a general weak electrolyte AxBy (L3)",
+    "effect of dilution on alpha and on [H+] (L2)",
+    "ratio of alpha at two concentrations (L2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (Q117); NCERT Ostwald dilution law",
+   "question_ids": [
+    "pyq-jm-2026-04-06-s2-che-56"
+   ],
+   "bhokal_topic": "Water, pH and ionisation of acids and bases",
+   "bhokal_subtopic": "Ostwald's dilution law: degree of ionisation and dilution",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-06-s2-che-56",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/pyq-jm-2026-04-06-s2-che-56.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-06-s2-che-56"
+   }
+  },
+  {
+   "id": "IE36",
+   "name": "Selective precipitation of metal sulphides by pH in saturated H2S",
+   "deciding_idea": "In saturated H2S (0.1 M) [S2-] = Ka1 Ka2 [H2S]/[H+]^2, so lowering the pH cuts [S2-]: a sulphide precipitates only once [M2+][S2-] > Ksp, which separates low-Ksp sulphides (group II, in HCl) from higher-Ksp ones (group IV, in basic medium).",
+   "trap": "Using [S2-] = Ka2 as in pure H2S, forgetting to square [H+], or answering with the pH for the wrong sulphide",
+   "level": "2-4",
+   "shape": "numerical",
+   "topic": "Solubility product and precipitation",
+   "subtopic": "Precipitation controlled by pH: metal sulphides with H2S, hydroxides, qualitative analysis",
+   "variants": [
+    "why HCl is added in group II and NH4OH in group IV (conceptual) (L2)",
+    "which of two sulphides precipitates at a given pH (L3)",
+    "hard: pH (nearest integer) at which a given sulphide starts to precipitate from saturated H2S (L4)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (Q109)",
+   "question_ids": [
+    "pyq-jm-2026-01-24-s1-q73"
+   ],
+   "bhokal_topic": "Solubility product and precipitation",
+   "bhokal_subtopic": "Precipitation controlled by pH: metal sulphides with H2S, hydroxides, qualitative analysis",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s1-q73",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/ionic-equilibrium/anchor_imgs/pyq-jm-2026-01-24-s1-q73.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-24-s1-q73"
+   }
+  },
+  {
+   "id": "IE37",
+   "name": "Salt of weak acid and strong base (CH3COONa): Kh, h and pH",
+   "deciding_idea": "The anion hydrolyses: Kh = Kw/Ka, h = sqrt(Kh/C), pH = 7 + 1/2 pKa + 1/2 log C; this is also the pH at the equivalence point of a weak acid titrated with NaOH (use the diluted salt concentration).",
+   "trap": "Using the Henderson formula at the equivalence point, using pKb in place of pKa, or forgetting the total volume",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Hydrolysis of salts",
+   "subtopic": "Salt of weak acid and strong base: Kh, degree of hydrolysis and pH",
+   "variants": [
+    "pH of a sodium acetate or benzoate solution (L2)",
+    "pH at the equivalence point of CH3COOH vs NaOH (L3)",
+    "degree of hydrolysis and its rise on dilution (L2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus: 'hydrolysis of salts and pH of their solutions' (opposite case of IE14); NCERT example; equivalence point of a weak-acid titration",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "IE38",
+   "name": "Very dilute strong acid or base: add water's own H+",
+   "deciding_idea": "When a strong acid or base is near or below 1e-7 M, water's ionisation is not negligible: [H+] = C + [OH-] with [H+][OH-] = 1e-14, so 1e-8 M HCl has pH just under 7, never 8.",
+   "trap": "Writing pH = 8 for 1e-8 M HCl (an acid cannot give a basic pH)",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Water, pH and ionisation of acids and bases",
+   "subtopic": "pH of strong acids and bases, dilution and very dilute solutions",
+   "variants": [
+    "pH of 1e-8 M HCl or 1e-8 M NaOH (L3)",
+    "pH after diluting a pH 6 strong acid 100 or 1000 times (L2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus: ionisation of water and pH scale; the named exception to IE06 (classic 1e-8 M HCl item)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 85,
+  "real_mix": {
+   "easy": 54,
+   "medium": 38,
+   "hard": 8
+  },
+  "real_pic_share": 6,
+  "anchor_mix": {
+   "easy": 55,
+   "medium": 36,
+   "hard": 9
+  },
+  "n_anchors": 33,
+  "types_in_scope": 35,
+  "types_test_count_2": 8,
+  "questions_if_all_asked": 43,
+  "types_picture_yes": 1,
+  "types_picture_depends": 2
+ }
+}

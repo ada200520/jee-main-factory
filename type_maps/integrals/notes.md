@@ -1,0 +1,14 @@
+# Integrals (IN) - draft notes (Sonnet 5.5)
+- 43 types (hint 34). 325 of 327 train Q in types; 2 in out_of_scope (Q131 = ODE f f'' = f'^2; Q236 = limit of an infinite product, Limits chapter); 0 unplaced.
+- Held-out 2026: 28/29 placed (96.6%). Q347 unplaced: missing idea = int f + int f^-1 = rectangle (inverse-function area); consider adding it to IN43.
+- Types I trust least (maybe too coarse): IN03 SUB (13 q, catch-all substitution incl. definite limit changes); IN28 MOD (17 q: |poly|, |trig|, nested/composed, e^|x|, piecewise); IN36 (7 q: mixes Leibniz derivative with junction continuity/differentiability; Q243 has no integral-defined F).
+- King family boundaries are judgement calls: IN22 (1/(1+k^g) pairing), IN23/IN24 (reflection sum: ratio form vs constant/simpler), IN25/IN26 (x f(sin x) on [0,pi] vs general midpoint). One idea (x -> a+b-x); IN23+IN24 and IN25+IN26 could each merge (I split by extra idea/level).
+- GIF: IN30 (non-linear argument, breakpoints) vs IN31 (step [x] times smooth) vs IN32 (identities [n+t], [t]+[-t]=-1) could merge into one or two.
+- IN18 (13 q) merges e^x(f+f'), x^x forms, product-rule exact derivatives; IN04 (10 q) merges divide-by-x^k with palindromic t = x +- 1/x (Q142, Q171, Q247, Q255); IN13 has only 2 distinct questions (Q301 = Q316 repeat).
+- Combos filed under the main idea (also counts under the others): Q332 (IN30 + IN27 + IN04/IN24), Q340 (IN03 t=cos x + IN14; slick route = exact derivative IN18), Q342 (IN26 per unit interval + IN27), Q345 (IN39 then IN42), Q348 (IN02 + IN27), Q354 (IN14 after t=e^2x; A.P./AM-GM part is outside integrals), Q003/Q277 (IN25 + IN21).
+- Seed-tag fixes: Bhokal's GIF (35 q) split in three; King (26) + x f(sin x) (7) + f/(1+k^x) (10) re-cut into IN22-IN26; Q134/Q182/Q290/Q321 grouped as IN06 (t = sin x +- cos x); Q108 moved to IN07 (A*den + B*den'); Q209/Q212 to IN14 (u = x^2 then partial fractions); Q218 to IN14; Q274 to IN10; Q287 (cosec^5) to IN35.
+- Repeat questions (2025 Jan/Apr shifts) inflate counts: Q289=Q323, Q290=Q321, Q292=Q322, Q294=Q318, Q295=Q319, Q296=Q320, Q298=Q314, Q299=Q315, Q301=Q316.
+- Side steps outside integrals: Q087 (trig equation), Q097 (complex number), Q148 (partial-fraction coefficients, no integral), Q270/Q309 (lines, domain), Q284 (orthocentre), Q305 (conic-line intersection), Q114 (matrix determinant).
+- IN39 (and Q334, Q352, Q355) presumes first-order linear/separable ODE solving (Differential Equations); IN43 area items (Q135, Q159, Q347) overlap the Area-under-curves chapter.
+- All other content is inside the NTA 2027 rationalised syllabus (definite and indefinite integrals, properties, Leibniz not named but standard).
+- Levels are bands (1-4); shapes are the usual form (chain = multi-step, statements = true/false options).

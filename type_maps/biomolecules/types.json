@@ -1,0 +1,2543 @@
+{
+ "chapter": "Biomolecules",
+ "subject": "Chemistry",
+ "slug": "biomolecules",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Split B01 (essential / acid-base / one-letter codes / general facts; side-chain items to B02) and B03 (charge at pH vs zwitterion properties). Pulled out carbylamine/FeCl3 tests (B34), carbohydrate named tests (B35), reducing-from-drawn-structure (B36, three 2026 questions) and tetrose deduction (B37). Moved Q112, Q018, Q136, Q142, Q082. Merged cellulose into polysaccharides. Hormones are in the NTA syllabus ('general introduction'), so B39 is in scope. Out of scope: drug-enzyme inhibition, minerals, polymers. REAL GAP 1 = minerals (Q123, 2024 fluoroapatite): an off-syllabus question, kept out. Unsure: B35 tests are lab-manual level. Teacher should check B42/B43 (syllabus-only types).",
+ "held_out_fit": "18/19 = 95%",
+ "n_types": 42,
+ "n_questions_placed": 164,
+ "warnings": [],
+ "types": [
+  {
+   "id": "B01",
+   "name": "Essential vs non-essential amino acids",
+   "deciding_idea": "Essential amino acids cannot be made by the body (Val, Leu, Ile, Lys, Arg, Thr, Met, Phe, Trp, His); Gly, Ala, Ser, Asp, Glu, Tyr and others are non-essential.",
+   "trap": "Tyrosine is non-essential (made from Phe); Arg and His count as essential in NCERT.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Amino acids and peptides",
+   "subtopic": "Structure and classification of alpha-amino acids",
+   "variants": [
+    "pick the essential amino acid (L1)",
+    "pick the non-essential one (L1)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2017": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.396,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-qGVXiPGs5uKY8fUJN5smr",
+    "pyq-jm-2020-09-05-s1-che-03"
+   ],
+   "bhokal_topic": "Amino acids and peptides",
+   "bhokal_subtopic": "Structure and classification of alpha-amino acids",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2020-09-05-s1-che-03",
+   "anchor_level": "easy",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2020-09-05-s1-che-03.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2020-09-05-s1-che-03"
+   }
+  },
+  {
+   "id": "B30",
+   "name": "Acidic, basic and neutral amino acids",
+   "deciding_idea": "Count the extra acidic (side-chain COOH: Asp, Glu) or basic groups (Lys epsilon-NH2, Arg guanidino, His imidazole) beyond the alpha-NH2/COOH pair.",
+   "trap": "The amide N of Asn/Gln is not basic, so asparagine has only one basic group.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Amino acids and peptides",
+   "subtopic": "Structure and classification of alpha-amino acids",
+   "variants": [
+    "most basic amino acid in a list (L1)",
+    "amino acid with only one basic group (L2)",
+    "classify a list as acidic/basic/neutral (L1)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.722,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-12-s1-che-27",
+    "jee-hostserver001-1lgp2jfq1"
+   ],
+   "bhokal_topic": "Amino acids and peptides",
+   "bhokal_subtopic": "Structure and classification of alpha-amino acids",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgp2jfq1",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgp2jfq1"
+   }
+  },
+  {
+   "id": "B31",
+   "name": "One-letter codes of amino acids",
+   "deciding_idea": "Recall the standard one-letter codes, especially those not from the initial: R Arg, N Asn, D Asp, Q Gln, E Glu, K Lys, F Phe, W Trp, Y Tyr.",
+   "trap": "Q is glutamine and E glutamic acid; D is aspartic acid and N asparagine; T is threonine, Y tyrosine.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Amino acids and peptides",
+   "subtopic": "Structure and classification of alpha-amino acids",
+   "variants": [
+    "match amino acid to one-letter code (L1)",
+    "read a peptide or pair written in one-letter code (L2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.024,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgysfdkf",
+    "jee-hostserver001-1lh32d6j3"
+   ],
+   "bhokal_topic": "Amino acids and peptides",
+   "bhokal_subtopic": "Structure and classification of alpha-amino acids",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgysfdkf",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgysfdkf"
+   }
+  },
+  {
+   "id": "B32",
+   "name": "General features of alpha-amino acids",
+   "deciding_idea": "Proteins hydrolyse to alpha-amino acids (NH2 and COOH on the same carbon); all natural ones except glycine are chiral (L-form), some have two chiral carbons, and cysteine's SH links to cystine (S-S).",
+   "trap": "'All except glycine have exactly one chiral centre' is false (Thr, Ile have two); beta- or gamma-amino acids offered as protein units.",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Amino acids and peptides",
+   "subtopic": "Structure and classification of alpha-amino acids",
+   "variants": [
+    "groups present in an amino acid (L1)",
+    "type of amino acids from protein hydrolysis (L1)",
+    "optical activity / chirality statements (L1-2)",
+    "cysteine dimerisation statement (L2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 2,
+   "years": {
+    "2002": 1,
+    "2012": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.689,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3fVsM8OaomHwGegB",
+    "jee-hostserver001-vGuKG40v1hU3iNIA",
+    "jee-hostserver001-jaoe38c1lsfjihy9",
+    "jee-hostserver001-m9dunnwm"
+   ],
+   "bhokal_topic": "Amino acids and peptides",
+   "bhokal_subtopic": "Structure and classification of alpha-amino acids",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9dunnwm",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9dunnwm"
+   }
+  },
+  {
+   "id": "B02",
+   "name": "Structure of a named amino acid: side chain, atom count, chiral centres",
+   "deciding_idea": "Draw the side chain R of the named amino acid and read off what is asked: number of carbons, S atom, ring type/size, or chiral centres (also summed over a short peptide).",
+   "trap": "Thr and Ile have a second chiral carbon in the side chain and Gly has none; Pro is a 5-membered ring; Cys side chain is HS-CH2- (MeS-CH2CH2- is Met); His has an imidazole ring.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Amino acids and peptides",
+   "subtopic": "Structure and classification of alpha-amino acids",
+   "variants": [
+    "carbon count of tyrosine (L1)",
+    "chiral centres in threonine (L2)",
+    "S-containing amino acids from a list (L1)",
+    "pick the correct drawn structure of tyrosine (L1-2, fig)",
+    "statement mix on side chains: His ring, Pro ring size, Gly achiral, Cys side chain (L3, 2026)",
+    "total chiral carbons in a named tripeptide such as Ile-Arg-Pro (L3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 17,
+    "what": "drawn amino-acid structures as options when the student must pick the correct one (1 of 6 real)"
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2020": 2,
+    "2021": 1,
+    "2023": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.254,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-8GyteLImln8kPPouTpjgy2xukfcgjnbd",
+    "jee-hostserver001-SOQXP2liM2JGAoOtptjgy2xukfjfvesv",
+    "jee-hostserver001-lv40v8vs",
+    "pyq-jm-2021-03-17-s1-q50",
+    "pyq-jm-2026-01-21-s1-q68",
+    "jee-hostserver001-1lh03ehcq"
+   ],
+   "bhokal_topic": "Amino acids and peptides",
+   "bhokal_subtopic": "Structure and classification of alpha-amino acids",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 4,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 17,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-21-s1-q68",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2026-01-21-s1-q68.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv40v8vs",
+    "medium": "pyq-jm-2026-01-21-s1-q68"
+   }
+  },
+  {
+   "id": "B03",
+   "name": "Ionised form and net charge at a given pH",
+   "deciding_idea": "At low pH every basic group is protonated and COOH stays neutral; at high pH every acidic group (COOH, and phenol OH above pH about 10) is ionised and amines are neutral; count side chains and free ends.",
+   "trap": "Tyr phenol ionises at pH 12.5; His imidazole is protonated at pH 2; alpha-groups inside peptide bonds do not ionise.",
+   "level": "2-3",
+   "shape": "numerical",
+   "topic": "Amino acids and peptides",
+   "subtopic": "Zwitterion and isoelectric point of amino acids",
+   "variants": [
+    "structure of histidine at pH 2 (L3, fig)",
+    "negative charges in a tetrapeptide at pH 12.5 (L3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "ionised structures of the amino acid as options (1 of 2 real)"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.537,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-12-s2-che-19",
+    "jee-hostserver001-1ktb7f54j"
+   ],
+   "bhokal_topic": "Amino acids and peptides",
+   "bhokal_subtopic": "Zwitterion and isoelectric point of amino acids",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2019-01-12-s2-che-19",
+   "anchor_level": "medium",
+   "anchor_year": "2019",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2019-01-12-s2-che-19-option-a.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2019-01-12-s2-che-19"
+   }
+  },
+  {
+   "id": "B33",
+   "name": "Zwitterion: salt-like nature and its effects",
+   "deciding_idea": "Amino acids exist as dipolar ions, so they are amphoteric, have high melting points, dissolve in water but not in benzene, show more than one pKa, and their -NH3+ is not alkylated further.",
+   "trap": "Options saying an amino acid is soluble in benzene or has a low melting point; at the isoelectric point the net charge is zero.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Amino acids and peptides",
+   "subtopic": "Zwitterion and isoelectric point of amino acids",
+   "variants": [
+    "false property of a named amino acid (L1)",
+    "meaning of isoelectric point (L2, syllabus)",
+    "assertion-reason: good yield of amino acid from alpha-halo acid + NH3 (L3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.024,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lgnzgm5p",
+    "jee-hostserver001-1ldo25rd6"
+   ],
+   "bhokal_topic": "Amino acids and peptides",
+   "bhokal_subtopic": "Zwitterion and isoelectric point of amino acids",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldo25rd6",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lgnzgm5p",
+    "medium": "jee-hostserver001-1ldo25rd6"
+   }
+  },
+  {
+   "id": "B04",
+   "name": "Count peptide bonds and C=O groups in a peptide",
+   "deciding_idea": "A linear peptide of n residues has n-1 peptide bonds (n-1 water lost); get n from the name or the hydrolysis mole data, and add side-chain/terminal C=O when C=O groups are asked.",
+   "trap": "Counting residues as bonds; forgetting the C-terminal COOH and side-chain COOH/CONH2 when counting C=O.",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Amino acids and peptides",
+   "subtopic": "Peptide bond and peptides: formation, ends and number of peptides",
+   "variants": [
+    "peptide bonds in a named penta/tetrapeptide (L1)",
+    "residues minus peptide bonds (L1)",
+    "peptide bonds from hydrolysis mole data, e.g. 3 Gly + 2 Leu + 2 Val (L2)",
+    "C=O groups incl. side chains in Asp-Glu-Lys (L2)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.921,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-03-s2-che-25",
+    "jee-hostserver001-1ktn3e844",
+    "jee-hostserver001-1l5be68he",
+    "jee-hostserver001-1l6p93iym",
+    "jee-hostserver001-ldqxz2fs"
+   ],
+   "bhokal_topic": "Amino acids and peptides",
+   "bhokal_subtopic": "Peptide bond and peptides: formation, ends and number of peptides",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 5,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: peptide bonds in a named penta/tetrapeptide (L1); residues minus peptide bonds (L1); peptide bonds from hydrolysis mole data, e.g. 3 Gly + 2 Leu + 2 Val (L2); C=O groups incl. side chains in Asp-Glu-Lys (L2)",
+   "anchor": "jee-hostserver001-ldqxz2fs",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-ldqxz2fs"
+   }
+  },
+  {
+   "id": "B05",
+   "name": "Number of possible peptide sequences",
+   "deciding_idea": "Sequences from n different residues each used once = n!; with repeats allowed from k kinds = k^n; a residue fixed at one end leaves (n-1)!.",
+   "trap": "Ala-Gly and Gly-Ala are different peptides; using n! when repeats are allowed (Val + Pro tripeptides = 2^3) or ignoring the fixed C-terminal residue.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Amino acids and peptides",
+   "subtopic": "Peptide bond and peptides: formation, ends and number of peptides",
+   "variants": [
+    "tripeptides from three different acids, each once (L1)",
+    "tetrapeptides from equimolar hydrolysis products (L1)",
+    "tripeptides from two kinds with repeats (L2)",
+    "tetrapeptide with a given C-terminal residue (L3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2013": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.457,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldwvd0a2",
+    "jee-hostserver001-lsap25qp",
+    "pyq-jm-2026-01-24-s2-q56",
+    "pyq-jm-2013-04-07-chem-p711c1n005",
+    "jee-hostserver001-m9e5j4cy"
+   ],
+   "bhokal_topic": "Amino acids and peptides",
+   "bhokal_subtopic": "Peptide bond and peptides: formation, ends and number of peptides",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 4,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: tripeptides from three different acids, each once (L1); tetrapeptides from equimolar hydrolysis products (L1); tripeptides from two kinds with repeats (L2); tetrapeptide with a given C-terminal residue (L3)",
+   "anchor": "pyq-jm-2026-01-24-s2-q56",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2026-01-24-s2-q56.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-24-s2-q56"
+   }
+  },
+  {
+   "id": "B06",
+   "name": "Read or build a peptide's sequence (N- to C-terminus)",
+   "deciding_idea": "A sequence is written from the free -NH2 end to the free -COOH end; residues are recognised from their side chains or from hydrolysis clues, and X-Y forms from X's COOH (as COCl) with Y's NH2.",
+   "trap": "Reading from the COOH end; HNO2 turns an alpha-amino acid into the alpha-hydroxy acid (Ala -> lactic acid), not an amine.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Amino acids and peptides",
+   "subtopic": "Peptide bond and peptides: formation, ends and number of peptides",
+   "variants": [
+    "read the sequence of a drawn tripeptide (L1, fig)",
+    "pair of reactants giving Gly-Ala with loss of HCl (L1-2)",
+    "identify residues and the essential one in a drawn pentapeptide (L3, fig, 2026)",
+    "identify a dipeptide from hydrolysis products with HNO2/heating clues (L3, fig)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 75,
+    "what": "the drawn peptide (backbone with side chains) whose residues/sequence must be read (3 of 4 real); the reactant-pair form is in words"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.46,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-09-s2-che-08",
+    "pyq-jm-2025-04-04-s1-che-01",
+    "pyq-jm-2025-04-04-s2-che-06",
+    "pyq-jm-2026-01-28-s1-q70"
+   ],
+   "bhokal_topic": "Amino acids and peptides",
+   "bhokal_subtopic": "Peptide bond and peptides: formation, ends and number of peptides",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 75,
+   "test_count_model": 2,
+   "test_count_reason": "variety: read the sequence of a drawn tripeptide (L1, fig); pair of reactants giving Gly-Ala with loss of HCl (L1-2); identify residues and the essential one in a drawn pentapeptide (L3, fig, 2026); identify a dipeptide from hydrolysis products with HNO2/heating clues (L3, fig)",
+   "anchor": "pyq-jm-2026-01-28-s1-q70",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2026-01-28-s1-q70-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2019-01-09-s2-che-08",
+    "medium": "pyq-jm-2026-01-28-s1-q70"
+   }
+  },
+  {
+   "id": "B07",
+   "name": "Protein colour tests: biuret and ninhydrin",
+   "deciding_idea": "Biuret (alkaline CuSO4, violet) needs at least two -CO-NH- bonds (proteins, tripeptides, biuret itself); ninhydrin reacts with free alpha-NH2 of amino acids and proteins to give Ruhemann's purple.",
+   "trap": "Counting glycine or a dipeptide (one peptide bond) as biuret positive; carbohydrates give Molisch, not biuret.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Amino acids and peptides",
+   "subtopic": "Reactions and colour tests of amino acids and proteins",
+   "variants": [
+    "which does not give the biuret test (L1)",
+    "ninhydrin-positive substance (L1)",
+    "match test to class (Molisch, biuret, ...) (L1-2)",
+    "count biuret-positive compounds from a list (L3)",
+    "pick the structure of Ruhemann's purple (L3, fig)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "structure options of Ruhemann's purple (1 of 6 real); words otherwise"
+   },
+   "n_all": 6,
+   "n_2019_26": 4,
+   "years": {
+    "2010": 1,
+    "2016": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.025,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-UjS12aJLafFvBDdT",
+    "jee-hostserver001-Ync0jVKYZTR6amAnjUMGZ",
+    "pyq-jm-2021-07-20-s1-che-16",
+    "jee-hostserver001-1l59rqg69",
+    "jee-hostserver001-1ldojeb80",
+    "jee-hostserver001-lv7v3yxk"
+   ],
+   "bhokal_topic": "Amino acids and peptides",
+   "bhokal_subtopic": "Reactions and colour tests of amino acids and proteins",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "test_count_model": 2,
+   "test_count_reason": "variety: which does not give the biuret test (L1); ninhydrin-positive substance (L1); match test to class (Molisch, biuret, ...) (L1-2); count biuret-positive compounds from a list (L3)",
+   "anchor": "jee-hostserver001-1l59rqg69",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv7v3yxk",
+    "medium": "jee-hostserver001-1l59rqg69"
+   }
+  },
+  {
+   "id": "B08",
+   "name": "Levels of protein structure and the forces holding them",
+   "deciding_idea": "Primary = sequence (peptide bonds); secondary = alpha-helix/beta-pleated sheet held by backbone C=O...H-N hydrogen bonds; tertiary = overall fibrous/globular folding held by H-bonds, S-S, ionic and van der Waals forces; quaternary = arrangement of subunits.",
+   "trap": "Saying peptide bonds or van der Waals forces hold the alpha-helix; -O-O- linkage offered as a stabiliser.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Proteins and enzymes",
+   "subtopic": "Levels of protein structure and the forces that stabilise them",
+   "variants": [
+    "alpha-helix/beta-sheet are secondary (L1)",
+    "force that stabilises the alpha-helix (L1)",
+    "which force does not stabilise 2/3 deg structure (L1-2)",
+    "statements on tertiary structure (L2, 2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2007": 1,
+    "2021": 2,
+    "2022": 1,
+    "2023": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.841,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2007-04-29-chem-p713c1n038",
+    "jee-hostserver001-JOH5zQORaQTWcrss1O1klrecuw2",
+    "jee-hostserver001-dLhOspn1sdHgGaLu5z1kmitr5g6",
+    "jee-hostserver001-1l56b8jyd",
+    "jee-hostserver001-1lgyg5fos",
+    "jee-hostserver001-m6t9xwyg",
+    "pyq-jm-2026-04-05-s2-q68"
+   ],
+   "bhokal_topic": "Proteins and enzymes",
+   "bhokal_subtopic": "Levels of protein structure and the forces that stabilise them",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 6,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-04-05-s2-q68",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2026-04-05-s2-q68.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-05-s2-q68"
+   }
+  },
+  {
+   "id": "B09",
+   "name": "Denaturation of proteins",
+   "deciding_idea": "Heat, pH change or acids uncoil the protein: 2 deg, 3 deg (and 4 deg) structures are lost and biological activity goes, but the primary structure (peptide bonds) stays.",
+   "trap": "Saying secondary structure is unaffected",
+   "level": "1-3",
+   "shape": "statements",
+   "topic": "Proteins and enzymes",
+   "subtopic": "Denaturation of proteins: native protein and what is lost",
+   "variants": [
+    "structure unaffected by heating/boiling egg (L1)",
+    "why egg coagulates (L1)",
+    "statement pairs mixing denaturation with hydrolysis or enzyme facts (L3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2022": 2,
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.349,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l54yuu6n",
+    "jee-hostserver001-1l6e1qe0j",
+    "jee-hostserver001-jaoe38c1lscqhxvw",
+    "jee-hostserver001-lv9s2lk7",
+    "jee-hostserver001-m9elqyz2",
+    "pyq-jm-2026-01-21-s2-q54"
+   ],
+   "bhokal_topic": "Proteins and enzymes",
+   "bhokal_subtopic": "Denaturation of proteins: native protein and what is lost",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 4,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-21-s2-q54",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2026-01-21-s2-q54.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lscqhxvw",
+    "medium": "pyq-jm-2026-01-21-s2-q54"
+   }
+  },
+  {
+   "id": "B10",
+   "name": "Fibrous and globular proteins",
+   "deciding_idea": "Fibrous = insoluble structural (keratin, collagen); globular = water soluble (albumin, insulin)",
+   "trap": "Mixing albumin and keratin",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Proteins and enzymes",
+   "subtopic": "Fibrous and globular proteins: classification and functions",
+   "variants": [
+    "water-soluble protein",
+    "not a fibrous protein"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kruryaji",
+    "jee-hostserver001-1ktjvf3ck"
+   ],
+   "bhokal_topic": "Proteins and enzymes",
+   "bhokal_subtopic": "Fibrous and globular proteins: classification and functions",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1kruryaji",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1kruryaji"
+   }
+  },
+  {
+   "id": "B11",
+   "name": "Enzymes: specific protein catalysts, names and sources",
+   "deciding_idea": "Enzymes are highly specific protein catalysts working under mild conditions that lower activation energy; know which enzyme does which conversion (invertase, maltase, diastase, zymase, urease, pepsin) and where it comes from.",
+   "trap": "Saying enzymes are non-specific or work at very high temperature; mixing invertase (sucrose) with maltase (maltose) or diastase (starch).",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Proteins and enzymes",
+   "subtopic": "Enzymes: catalytic action, specificity, cofactors and common examples",
+   "variants": [
+    "true/false statements on enzymes (L1)",
+    "enzyme for a named conversion (L1-2)",
+    "match enzyme to source: yeast, malt, soybean, stomach (L2)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2004": 1,
+    "2021": 2,
+    "2022": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 1.994,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-66NHlZF5ZVy4XoJz",
+    "jee-hostserver001-1krri516o",
+    "jee-hostserver001-dFwKahA2nUbtH4lwFC1kmki21jj",
+    "jee-hostserver001-1l58iw1xa",
+    "pyq-jm-2022-06-25-s2-che-05",
+    "jee-hostserver001-1lh28w6g2"
+   ],
+   "bhokal_topic": "Proteins and enzymes",
+   "bhokal_subtopic": "Enzymes: catalytic action, specificity, cofactors and common examples",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 5,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: true/false statements on enzymes (L1); enzyme for a named conversion (L1-2); match enzyme to source: yeast, malt, soybean, stomach (L2)",
+   "anchor": "jee-hostserver001-1lh28w6g2",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lh28w6g2"
+   }
+  },
+  {
+   "id": "B12",
+   "name": "Classify carbohydrates: mono/oligo/poly, aldose/ketose, triose-hexose",
+   "deciding_idea": "Classify a carbohydrate by hydrolysis units (mono, oligo, poly) and by its carbonyl group and carbon count (aldose/ketose, triose-hexose); carbohydrates are polyhydroxy aldehydes or ketones.",
+   "trap": "Oligosaccharides need not give identical units (lactose gives galactose + glucose); fructose is a ketohexose, not an aldose.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Carbohydrates: classification and monosaccharide structure",
+   "subtopic": "Classification of carbohydrates: aldoses, ketoses, sugars and polysaccharides",
+   "variants": [
+    "functional groups of a carbohydrate (L1)",
+    "fructose is a ketohexose (L1)",
+    "incorrect statement on carbohydrate classes (L2, 2026)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2009": 1,
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.6,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-aieee-2009-04-26-chem-p709c0n031",
+    "jee-hostserver001-UACK82Cmm2rR7QsgIA1kmkj7wz5",
+    "pyq-jm-2026-04-08-s2-che-69"
+   ],
+   "bhokal_topic": "Carbohydrates: classification and monosaccharide structure",
+   "bhokal_subtopic": "Classification of carbohydrates: aldoses, ketoses, sugars and polysaccharides",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-08-s2-che-69",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2026-04-08-s2-che-69.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-08-s2-che-69"
+   }
+  },
+  {
+   "id": "B13",
+   "name": "Count chiral centres in sugars (open vs cyclic, disaccharides)",
+   "deciding_idea": "Ring closure turns the carbonyl carbon into a new stereocentre: glucose has 4 chiral C open-chain and 5 cyclic; count each ring of a disaccharide separately (sucrose = 5 + 4).",
+   "trap": "Forgetting the new anomeric stereocentre after cyclisation, or counting C-1/C-6 CH2OH carbons as chiral.",
+   "level": "1-3",
+   "shape": "numerical",
+   "topic": "Carbohydrates: classification and monosaccharide structure",
+   "subtopic": "Open-chain structure of glucose and fructose: functional groups and chiral centres",
+   "variants": [
+    "glucose open vs cyclic stereocentres (L1)",
+    "fructose open (3) vs furanose (4) (L2)",
+    "chiral carbons in sucrose or maltose (L3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.472,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-6vtDB7CTzoMoJOL3oO3rsa0w2w9jx0uhb35",
+    "jee-hostserver001-NYCi0MnMQgDtLE6Aesjgy2xukfqa1du2"
+   ],
+   "bhokal_topic": "Carbohydrates: classification and monosaccharide structure",
+   "bhokal_subtopic": "Open-chain structure of glucose and fructose: functional groups and chiral centres",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-NYCi0MnMQgDtLE6Aesjgy2xukfqa1du2",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-6vtDB7CTzoMoJOL3oO3rsa0w2w9jx0uhb35",
+    "medium": "jee-hostserver001-NYCi0MnMQgDtLE6Aesjgy2xukfqa1du2"
+   }
+  },
+  {
+   "id": "B14",
+   "name": "Anomers, epimers and other isomer pairs of sugars",
+   "deciding_idea": "Anomers differ only at C-1 of the cyclic form (alpha/beta); epimers differ at one other carbon (glucose/galactose C-4, glucose/mannose C-2); glucose/fructose are functional isomers.",
+   "trap": "Calling alpha- and beta-glucose enantiomers or epimers; giving C-2 instead of C-4 for glucose vs galactose.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Carbohydrates: classification and monosaccharide structure",
+   "subtopic": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers",
+   "variants": [
+    "meaning of anomers (L1)",
+    "position where glucose and galactose differ (L1)",
+    "match pairs to anomers/epimers/functional isomers/homologous (L3)",
+    "statement mix on anomers incl. melting points (L3, 2026)",
+    "two drawn cyclic structures: are they anomers? (L3, fig, 2026)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "two Haworth/cyclic structures when the question asks if they are anomers (1 of 7 real); words otherwise"
+   },
+   "n_all": 7,
+   "n_2019_26": 4,
+   "years": {
+    "2006": 1,
+    "2008": 1,
+    "2017": 1,
+    "2019": 1,
+    "2024": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.513,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ieUYfKfGPDdWCryW",
+    "jee-hostserver001-dFYewtGhC4QqZPCA",
+    "jee-hostserver001-joVTXbxTEZBU5iAeTql4A",
+    "jee-hostserver001-YraQEL0Ofcu85dbCjs3rsa0w2w9jx4y5gk5",
+    "jee-hostserver001-lv2eryxe",
+    "pyq-jm-2026-04-05-s1-q69",
+    "pyq-jm-2026-04-05-s2-q69"
+   ],
+   "bhokal_topic": "Carbohydrates: classification and monosaccharide structure",
+   "bhokal_subtopic": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "test_count_model": 2,
+   "test_count_reason": "variety: meaning of anomers (L1); position where glucose and galactose differ (L1); match pairs to anomers/epimers/functional isomers/homologous (L3); statement mix on anomers incl. melting points (L3, 2026)",
+   "anchor": "jee-hostserver001-YraQEL0Ofcu85dbCjs3rsa0w2w9jx4y5gk5",
+   "anchor_level": "easy",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-YraQEL0Ofcu85dbCjs3rsa0w2w9jx4y5gk5",
+    "medium": "pyq-jm-2026-04-05-s1-q69"
+   }
+  },
+  {
+   "id": "B15",
+   "name": "D/L configuration from Fischer projections",
+   "deciding_idea": "D/L is set by the OH on the lowest chiral carbon (as in D-glyceraldehyde); the L-enantiomer of a sugar has every chiral centre inverted.",
+   "trap": "Inverting only the last carbon (gives a diastereomer, not the L-sugar); misreading a rotated or wedge-dash drawing.",
+   "level": "2-4",
+   "shape": "single",
+   "topic": "Carbohydrates: classification and monosaccharide structure",
+   "subtopic": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers",
+   "variants": [
+    "pick the structure of L-glucose (L3, fig)",
+    "pick the structure of L-fructose (L3, fig)",
+    "count drawn structures (incl. rotated/wedge forms) that correlate with D-glyceraldehyde (L4, fig)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "Fischer projections of the sugar options or a set of structures"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-04-04-s1-che-14",
+    "jee2025-jee_main_2025_2201_s2_q66",
+    "pyq-jm-2025-04-03-s1-che-12"
+   ],
+   "bhokal_topic": "Carbohydrates: classification and monosaccharide structure",
+   "bhokal_subtopic": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "variety: pick the structure of L-glucose (L3, fig); pick the structure of L-fructose (L3, fig); count drawn structures (incl. rotated/wedge forms) that correlate with D-glyceraldehyde (L4, fig)",
+   "anchor": "pyq-jm-2025-04-03-s1-che-12",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2025-04-03-s1-che-12-option-a.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2025-04-03-s1-che-12",
+    "hard": "jee2025-jee_main_2025_2201_s2_q66"
+   }
+  },
+  {
+   "id": "B16",
+   "name": "Cyclic hemiacetal structure of glucose: anomalous reactions and mutarotation",
+   "deciding_idea": "Glucose exists mainly as a cyclic C-1/C-5 hemiacetal (pyranose) in equilibrium with a little open chain, so it gives no Schiff/NaHSO3 test, its pentaacetate does not react with NH2OH, and it shows mutarotation.",
+   "trap": "Saying glucose dissolves because of its aldehyde group or gives Schiff's test; closing the ring through the wrong OH.",
+   "level": "1-4",
+   "shape": "statements",
+   "topic": "Carbohydrates: classification and monosaccharide structure",
+   "subtopic": "Cyclic pyranose and furanose structures and mutarotation of glucose",
+   "variants": [
+    "false statement about glucose's reactions (L1)",
+    "multiple forms in water / solubility statement (L1-2)",
+    "mutarotation: % alpha from specific rotations (L3, syllabus)",
+    "redraw a given cyclic hemiacetal as its pyranose form (L4, fig)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "the given cyclic hemiacetal and pyranose options (1 of 3 real)"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.312,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xn9nIBoi2hl0RxspRb7k9k2k5h6f056",
+    "pyq-jm-2022-07-28-s1-che-18",
+    "jee-hostserver001-luxzq693"
+   ],
+   "bhokal_topic": "Carbohydrates: classification and monosaccharide structure",
+   "bhokal_subtopic": "Cyclic pyranose and furanose structures and mutarotation of glucose",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-luxzq693",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-luxzq693",
+    "hard": "pyq-jm-2022-07-28-s1-che-18"
+   }
+  },
+  {
+   "id": "B17",
+   "name": "Reactions of glucose and what each proves",
+   "deciding_idea": "HI/heat -> n-hexane (straight 6-C chain); NH2OH -> oxime, HCN -> cyanohydrin (C=O); Br2 water -> gluconic acid (CHO only); HNO3 -> saccharic acid (CHO and CH2OH); Ac2O -> pentaacetate (5 OH).",
+   "trap": "Br2 water gives a monocarboxylic acid, HNO3 the dicarboxylic one; counting acetylable OH after acetal or oxime formation.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Carbohydrates: reactions and tests of monosaccharides",
+   "subtopic": "Reactions of glucose with HI, HCN, NH2OH, Br2 water, HNO3 and acetic anhydride",
+   "variants": [
+    "product of glucose with HI (L1)",
+    "match reagent to product (L1-2)",
+    "equivalents of Ac2O after acetal/oxime formation (L3)",
+    "statements on a drawn glucose structure (L3, fig)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "the glucose structure the statements refer to (1 of 5 real)"
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2018": 1,
+    "2020": 1,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.96,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-fbTtGOhzwsOJq36I",
+    "pyq-jm-2020-09-02-s1-q45",
+    "pyq-jm-2024-01-31-s1-che-18",
+    "pyq-jm-2024-04-08-s1-che-11",
+    "pyq-jm-2026-01-22-s2-q62"
+   ],
+   "bhokal_topic": "Carbohydrates: reactions and tests of monosaccharides",
+   "bhokal_subtopic": "Reactions of glucose with HI, HCN, NH2OH, Br2 water, HNO3 and acetic anhydride",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "test_count_model": 2,
+   "test_count_reason": "variety: product of glucose with HI (L1); match reagent to product (L1-2); equivalents of Ac2O after acetal/oxime formation (L3); statements on a drawn glucose structure (L3, fig)",
+   "anchor": "pyq-jm-2026-01-22-s2-q62",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2026-01-22-s2-q62.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-22-s2-q62",
+    "medium": "pyq-jm-2020-09-02-s1-q45"
+   }
+  },
+  {
+   "id": "B18",
+   "name": "Reducing vs non-reducing sugars by name",
+   "deciding_idea": "Every monosaccharide (incl. fructose and 2-deoxyribose) and every disaccharide with a free anomeric carbon (maltose, lactose) reduces Tollens'/Fehling's/Benedict's; sucrose and polysaccharides do not.",
+   "trap": "Fructose reduces Tollens' in base although it is a ketone; counting amylose/starch as reducing.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Carbohydrates: reactions and tests of monosaccharides",
+   "subtopic": "Reducing and non-reducing sugars: Tollens', Fehling's and Benedict's tests",
+   "variants": [
+    "sugar that gives no Fehling's precipitate (L1)",
+    "fructose reduces Tollens' (statements) (L2)",
+    "count Benedict-negative compounds in a list (L3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2023": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.152,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgsz5bwm",
+    "jee-hostserver001-1lsgy8oql",
+    "jee-hostserver001-m6srmyge"
+   ],
+   "bhokal_topic": "Carbohydrates: reactions and tests of monosaccharides",
+   "bhokal_subtopic": "Reducing and non-reducing sugars: Tollens', Fehling's and Benedict's tests",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 2,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6srmyge",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6srmyge",
+    "medium": "jee-hostserver001-1lgsz5bwm"
+   }
+  },
+  {
+   "id": "B19",
+   "name": "Maltose, lactose, cellobiose: monomers and links",
+   "deciding_idea": "Maltose = alpha-1,4 glucose-glucose; lactose = beta-1,4 galactose-glucose; cellobiose = beta-1,4 glucose-glucose",
+   "trap": "Mixing alpha/beta in maltose vs cellobiose",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Carbohydrates: disaccharides and polysaccharides",
+   "subtopic": "Maltose, lactose and cellobiose: monomers and glycosidic links",
+   "variants": [
+    "monomers of the disaccharide",
+    "type of glycosidic link",
+    "identify the compound from hydrolysis",
+    "statements and match list"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2018": 1,
+    "2020": 1,
+    "2021": 4,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 2.15,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-4dNqKkyWU49a4qqoijv8L",
+    "jee-hostserver001-931LtLVZBBbpfVSHyc7k9k2k5hlpczl",
+    "jee-hostserver001-1ks1i2aoh",
+    "jee-hostserver001-1ktiab4nh",
+    "jee-hostserver001-GX3vCjablV4iSUWTmP1kls919p2",
+    "pyq-jm-2021-02-26-s2-che-A06",
+    "jee-hostserver001-1l56y9in6"
+   ],
+   "bhokal_topic": "Carbohydrates: disaccharides and polysaccharides",
+   "bhokal_subtopic": "Maltose, lactose and cellobiose: monomers and glycosidic links",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 6,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1l56y9in6",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l56y9in6"
+   }
+  },
+  {
+   "id": "B20",
+   "name": "Sucrose: link, hydrolysis and invert sugar",
+   "deciding_idea": "Sucrose = alpha-D-glucose C-1 linked to beta-D-fructose C-2 (both anomeric carbons used, so non-reducing); hydrolysis gives glucose + fructose, a laevorotatory invert sugar.",
+   "trap": "Thinking sucrose is reducing, or hydrolysis gives only glucose",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Carbohydrates: disaccharides and polysaccharides",
+   "subtopic": "Sucrose: glycosidic link, hydrolysis and invert sugar",
+   "variants": [
+    "hydrolysis products with signs of rotation (L1)",
+    "C1-alpha/C2-beta link (L1)",
+    "non-reducing sugar giving two reducing ones (L1)",
+    "invert sugar statements (L2)",
+    "identify X from its hydrolysis products via HNO3/saccharic acid (L3)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 12,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2020": 1,
+    "2021": 3,
+    "2022": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.314,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2020-09-02-s2-q41",
+    "jee-hostserver001-1ktco1160",
+    "jee-hostserver001-1ktfsnmdl",
+    "jee-hostserver001-8HAgYyyXLFIMJAalcd1kmlmg8x6",
+    "jee-hostserver001-1l55nq14v",
+    "jee-hostserver001-1l6f7f5u7",
+    "jee-hostserver001-m9e5ja7r",
+    "pyq-jm-2026-01-22-s1-q67"
+   ],
+   "bhokal_topic": "Carbohydrates: disaccharides and polysaccharides",
+   "bhokal_subtopic": "Sucrose: glycosidic link, hydrolysis and invert sugar",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 6,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 12,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-22-s1-q67",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2026-01-22-s1-q67.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-22-s1-q67",
+    "medium": "jee-hostserver001-m9e5ja7r"
+   }
+  },
+  {
+   "id": "B21",
+   "name": "Polysaccharides: starch (amylose, amylopectin), glycogen, cellulose",
+   "deciding_idea": "All are D-glucose polymers: amylose linear alpha(1-4); amylopectin and glycogen (animal starch, more branched) alpha(1-4) chains with alpha(1-6) branches; cellulose linear beta(1-4), hydrolysed fully to D-glucose.",
+   "trap": "Giving cellulose alpha links or glycogen a straight chain; NCERT calls amylose the water-soluble 15-20% of starch and amylopectin the insoluble part.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Carbohydrates: disaccharides and polysaccharides",
+   "subtopic": "Starch and glycogen: amylose, amylopectin, branching and alpha links",
+   "variants": [
+    "composition/links of amylopectin (L1)",
+    "animal starch / glycogen statements (L1)",
+    "incorrect statement across starch, glycogen, cellulose (L1)",
+    "amylose solubility assertion-reason (L2)",
+    "identify X: beta-linked polysaccharide -> glucose -> gluconic acid (L2)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2003": 1,
+    "2019": 2,
+    "2021": 1,
+    "2022": 3
+   },
+   "last": 2022,
+   "importance": 1.982,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-BuZAVzF2vqhRzkUr",
+    "jee-hostserver001-NdGJwR0pyAPFLpqg3e3rsa0w2w9jwuoj7tc",
+    "jee-hostserver001-iJqmxfLizA998lW0mZ3rsa0w2w9jx8566pb",
+    "pyq-jm-2021-07-20-s1-che-15",
+    "jee-hostserver001-1l5c6wjl4",
+    "jee-hostserver001-1l6i5nzqq",
+    "jee-hostserver001-1l6rl2ubr"
+   ],
+   "bhokal_topic": "Carbohydrates: disaccharides and polysaccharides",
+   "bhokal_subtopic": "Starch and glycogen: amylose, amylopectin, branching and alpha links",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 6,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1l5c6wjl4",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l5c6wjl4"
+   }
+  },
+  {
+   "id": "B23",
+   "name": "Vitamins: chemical names, sources and deficiency diseases",
+   "deciding_idea": "Match a vitamin to its chemical name, source and deficiency disease",
+   "trap": "Mixing B-vitamin names",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Vitamins, hormones and minerals in the body",
+   "subtopic": "Vitamin sources, chemical names and deficiency diseases",
+   "variants": [
+    "chemical name of a B vitamin (L1)",
+    "deficiency disease of a vitamin (L1)",
+    "which acid is a vitamin (ascorbic) (L1)",
+    "4-pair match name/disease (L2)",
+    "vitamin B12 contains cobalt (L1, syllabus)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2020": 1,
+    "2021": 2,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 4.418,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-5mmfxVtbZtr0qF7NUE7k9k2k5dz920k",
+    "jee-hostserver001-1krt57bdl",
+    "jee-hostserver001-rrI6YXMGjiI2fxj2Qc1kmm0d75c",
+    "jee-hostserver001-m6qvbrfa",
+    "pyq-jm-2026-04-02-s1-q69",
+    "pyq-jm-2026-04-06-s1-q69"
+   ],
+   "bhokal_topic": "Vitamins, hormones and minerals in the body",
+   "bhokal_subtopic": "Vitamin sources, chemical names and deficiency diseases",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 6,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-04-02-s1-q69",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2026-04-02-s1-q69.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-02-s1-q69"
+   }
+  },
+  {
+   "id": "B24",
+   "name": "Vitamins: fat vs water soluble, storage",
+   "deciding_idea": "A, D, E, K are fat soluble and stored; B and C are water soluble and excreted (B12 is stored)",
+   "trap": "Forgetting B12 is stored",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Vitamins, hormones and minerals in the body",
+   "subtopic": "Vitamins: fat-soluble and water-soluble, storage in the body",
+   "variants": [
+    "fat-soluble list",
+    "stored longer",
+    "count storable vitamins (hardest)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.377,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-eMkBQqrHHud2tzfoyx1kmhtnuq9",
+    "jee-hostserver001-1l58jz7v2",
+    "jee-hostserver001-jaoe38c1lsd9yf4l",
+    "jee-hostserver001-m9gxgbtk"
+   ],
+   "bhokal_topic": "Vitamins, hormones and minerals in the body",
+   "bhokal_subtopic": "Vitamins: fat-soluble and water-soluble, storage in the body",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9gxgbtk",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9gxgbtk",
+    "medium": "jee-hostserver001-jaoe38c1lsd9yf4l"
+   }
+  },
+  {
+   "id": "B25",
+   "name": "Bases of DNA and RNA: purines, pyrimidines and structures",
+   "deciding_idea": "DNA has A, G, C, T and RNA has A, G, C, U; A and G are purines, C, T, U pyrimidines; recognise each base's structure (keto form of uracil).",
+   "trap": "Thymine in RNA",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Nucleic acids",
+   "subtopic": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA",
+   "variants": [
+    "base only in RNA (L1)",
+    "pyrimidines of DNA (L1)",
+    "pick the drawn structure of cytosine / the uracil tautomer in RNA (L1-2, fig)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 100,
+    "what": "structures of bases when the student must pick the correct one (2 of 4 real)"
+   },
+   "n_all": 4,
+   "n_2019_26": 2,
+   "years": {
+    "2004": 1,
+    "2006": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.674,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-TBPo9VJBXPkzOCYZ",
+    "jee-hostserver001-k4ew6C8Q43Mw3sAj",
+    "pyq-jm-2021-07-25-s2-q49",
+    "pyq-jm-2021-08-27-s1-q49"
+   ],
+   "bhokal_topic": "Nucleic acids",
+   "bhokal_subtopic": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-07-25-s2-q49",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2021-07-25-s2-q49-option-a.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-07-25-s2-q49"
+   }
+  },
+  {
+   "id": "B26",
+   "name": "Sugar of DNA and RNA",
+   "deciding_idea": "DNA has beta-D-2-deoxyribose and RNA beta-D-ribose, both pentoses in furanose form; they differ only at C-2' (H vs OH), and the D-sugar makes nucleic acids chiral.",
+   "trap": "Ribose in nucleic acids is a furanose (not pyranose) and beta (not alpha); giving C-3' as the differing carbon.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Nucleic acids",
+   "subtopic": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA",
+   "variants": [
+    "sugars of DNA and RNA (L1)",
+    "carbon whose OH differs (L1)",
+    "source of chirality in DNA/RNA (L1, 2026)",
+    "statement set on ribose: pentose, furanose, D, beta, reducing (L3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 4,
+   "years": {
+    "2002": 1,
+    "2011": 1,
+    "2022": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.109,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jLY8ENtJBMUyc3cU",
+    "pyq-aieee-2011-05-01-chem-p715c0n005",
+    "jee-hostserver001-1l549r7g9",
+    "jee-hostserver001-1l5w6evbk",
+    "pyq-jm-2026-01-23-s2-q62",
+    "jee2025-jee_main_2025_2401_s1_q53"
+   ],
+   "bhokal_topic": "Nucleic acids",
+   "bhokal_subtopic": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-23-s2-q62",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2026-01-23-s2-q62.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-23-s2-q62",
+    "medium": "jee2025-jee_main_2025_2401_s1_q53"
+   }
+  },
+  {
+   "id": "B27",
+   "name": "Nucleoside, nucleotide and the phosphodiester link",
+   "deciding_idea": "Nucleoside = base on C-1' of the sugar; nucleotide = nucleoside + phosphate on C-5'; nucleotides join by 3'-5' phosphodiester links.",
+   "trap": "Calling the link between nucleotides glycosidic; base at C-5' or phosphate at C-1'.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Nucleic acids",
+   "subtopic": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA",
+   "variants": [
+    "positions of base and phosphate on the sugar (L1)",
+    "link between two nucleotides (L1)",
+    "nucleoside vs nucleotide (L1, syllabus)",
+    "count O (or N) atoms in the nucleotide of a named base (L3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2005": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.059,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Ufmrx2EyxtqgD60p",
+    "jee-hostserver001-jaoe38c1lsc4rx0p",
+    "jee-hostserver001-1l58er8vx"
+   ],
+   "bhokal_topic": "Nucleic acids",
+   "bhokal_subtopic": "Components of DNA and RNA: bases, sugars, nucleotides and how DNA differs from RNA",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lsc4rx0p",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lsc4rx0p",
+    "medium": "jee-hostserver001-1l58er8vx"
+   }
+  },
+  {
+   "id": "B28",
+   "name": "Base pairing and hydrogen bonds in DNA",
+   "deciding_idea": "A pairs T (2 H-bonds), G pairs C (3); strands antiparallel complementary",
+   "trap": "Using 2 H-bonds for G-C",
+   "level": "1-2",
+   "shape": "numerical",
+   "topic": "Nucleic acids",
+   "subtopic": "DNA double helix: base pairing and hydrogen bond count",
+   "variants": [
+    "complementary strand",
+    "H-bond count",
+    "why helix forms",
+    "identify paired base"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "base structure"
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2003": 1,
+    "2021": 1,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.974,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jL6YYBoCzBT9Mnuy",
+    "jee-hostserver001-1krz1bm1o",
+    "jee-hostserver001-lsbmnxvx",
+    "jee-hostserver001-m9ghxnwx"
+   ],
+   "bhokal_topic": "Nucleic acids",
+   "bhokal_subtopic": "DNA double helix: base pairing and hydrogen bond count",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9ghxnwx",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m9ghxnwx"
+   }
+  },
+  {
+   "id": "B29",
+   "name": "Biological functions of DNA and RNA",
+   "deciding_idea": "DNA stores genetic information and replicates itself; RNA (m-, t-, r-RNA) carries it out by protein synthesis.",
+   "trap": "Swapping DNA and RNA roles",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Nucleic acids",
+   "subtopic": "Functions of DNA and RNA: replication, transcription and translation",
+   "variants": [
+    "count correct statements on nucleic acid functions (L2)",
+    "role of m-RNA/t-RNA/r-RNA (L1, syllabus)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-01-30-s2-che-24"
+   ],
+   "bhokal_topic": "Nucleic acids",
+   "bhokal_subtopic": "Functions of DNA and RNA: replication, transcription and translation",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-01-30-s2-che-24",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2024-01-30-s2-che-24.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-30-s2-che-24"
+   }
+  },
+  {
+   "id": "B34",
+   "name": "General functional-group tests on amino acids and bases (carbylamine, neutral FeCl3)",
+   "deciding_idea": "Find the group the test needs in the side chain or base: carbylamine needs a primary -NH2 (Lys, adenine), neutral FeCl3 violet needs a phenol (Tyr).",
+   "trap": "Proline's ring NH is secondary; thymine/uracil have no free NH2; amide NH2 of Asn/Gln does not give the carbylamine test.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Amino acids and peptides",
+   "subtopic": "Reactions and colour tests of amino acids and proteins",
+   "variants": [
+    "amino acid giving violet colour with neutral FeCl3 (L1, 2026)",
+    "which pair reacts with CHCl3 + alc. KOH (L3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "split from B07: JEE Main 2020 (Q039), 2026 (Q164)",
+   "question_ids": [
+    "jee-hostserver001-gV2GC1RoAGl8RiZOWyjgy2xukf7swod4",
+    "pyq-jm-2026-04-08-s2-che-70"
+   ],
+   "bhokal_topic": "Amino acids and peptides",
+   "bhokal_subtopic": "Reactions and colour tests of amino acids and proteins",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-08-s2-che-70",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2026-04-08-s2-che-70.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-08-s2-che-70",
+    "medium": "jee-hostserver001-gV2GC1RoAGl8RiZOWyjgy2xukf7swod4"
+   }
+  },
+  {
+   "id": "B35",
+   "name": "Named colour tests for carbohydrates: Molisch, Seliwanoff, Barfoed",
+   "deciding_idea": "Molisch detects any carbohydrate; Seliwanoff (resorcinol/HCl) is fast for ketoses and slow for aldoses/pentoses (furfural); Barfoed separates monosaccharides from disaccharides.",
+   "trap": "Tollens'/Fehling's cannot tell mono from di (both reduce); a slow Seliwanoff colour means an aldose, not a ketose.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Carbohydrates: reactions and tests of monosaccharides",
+   "subtopic": "Named colour tests for carbohydrates",
+   "variants": [
+    "compound detected by Molisch's test (L1)",
+    "test that distinguishes mono- from disaccharide (L1)",
+    "identify sugar class from slow furfural/resorcinol colour (L3)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2012": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.781,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "moved from B12/B18: AIEEE 2012, JEE Main 2021, 2022",
+   "question_ids": [
+    "jee-hostserver001-kKFos6LA4lSK8VZN",
+    "jee-hostserver001-1l6jm1e8m",
+    "jee-hostserver001-1krz0znag"
+   ],
+   "bhokal_topic": "Carbohydrates: classification and monosaccharide structure",
+   "bhokal_subtopic": "Classification of carbohydrates: aldoses, ketoses, sugars and polysaccharides",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1krz0znag",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krz0znag",
+    "medium": "jee-hostserver001-1l6jm1e8m"
+   }
+  },
+  {
+   "id": "B36",
+   "name": "Reducing or not from a drawn structure: hemiacetal vs acetal",
+   "deciding_idea": "A cyclic sugar reduces Tollens'/Fehling's only if an anomeric carbon still carries a free OH (hemiacetal/hemiketal); a glycoside (acetal) carbon does not open, so a disaccharide linked through both anomeric carbons is non-reducing.",
+   "trap": "An O-CH3 or O-sugar on C-1 looks like an OH group; maltose and lactose keep one free hemiacetal and are reducing.",
+   "level": "1-3",
+   "shape": "single",
+   "topic": "Carbohydrates: reactions and tests of monosaccharides",
+   "subtopic": "Reducing and non-reducing sugars: Tollens', Fehling's and Benedict's tests",
+   "variants": [
+    "name the acetal/hemiacetal groups in maltose (L1, words)",
+    "statements on drawn maltose/lactose (L2, fig)",
+    "pick the non-reducing disaccharide among four drawn (L3, fig)",
+    "which drawn cyclic structures do not react with Tollens' (L3, fig)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 75,
+    "what": "Haworth structures of the cyclic sugars or disaccharides with their anomeric carbons visible"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 4.012,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2020 (Q040); three 2026 questions (Q150, Q154, Q157)",
+   "question_ids": [
+    "jee-hostserver001-kmM8LnBf6Z55XpJT4ljgy2xukf7t0ok8",
+    "pyq-jm-2026-01-23-s1-q62",
+    "pyq-jm-2026-01-28-s2-q68",
+    "pyq-jm-2026-04-04-s1-q68"
+   ],
+   "bhokal_topic": "Carbohydrates: reactions and tests of monosaccharides",
+   "bhokal_subtopic": "Reducing and non-reducing sugars: Tollens', Fehling's and Benedict's tests",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 75,
+   "test_count_model": 2,
+   "test_count_reason": "variety: name the acetal/hemiacetal groups in maltose (L1, words); statements on drawn maltose/lactose (L2, fig); pick the non-reducing disaccharide among four drawn (L3, fig); which drawn cyclic structures do not react with Tollens' (L3, fig)",
+   "anchor": "pyq-jm-2026-04-04-s1-q68",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2026-04-04-s1-q68-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-04-s1-q68",
+    "medium": "pyq-jm-2026-01-23-s1-q62"
+   }
+  },
+  {
+   "id": "B37",
+   "name": "Deduce a small aldose's Fischer structure from reactions and optical activity",
+   "deciding_idea": "Use the clues (Schiff +ve = aldehyde, acetylation count = OH count, HNO3 -> diacid, NaBH4 -> alditol) and whether the product is optically inactive (meso: OHs on the same side, erythro) or chiral (threo), then fix D/L from the lowest OH.",
+   "trap": "Oxidising or reducing both ends can create a mirror plane (meso); forgetting the D/L check after finding erythro/threo.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Carbohydrates: classification and monosaccharide structure",
+   "subtopic": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers",
+   "variants": [
+    "D-aldotetrose giving an optically inactive diacid with HNO3 (L3, fig, 2026)",
+    "L-tetrose from Schiff test, triacetate, HNO3 and chiral NaBH4 product (L4, fig)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "Fischer projections of the candidate aldoses as options"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.762,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2023 (Q114), 2026 (Q158)",
+   "question_ids": [
+    "pyq-jm-2023-04-11-s1-q79",
+    "pyq-jm-2026-04-04-s2-q68"
+   ],
+   "bhokal_topic": "Carbohydrates: classification and monosaccharide structure",
+   "bhokal_subtopic": "Stereochemistry of sugars: D and L forms, enantiomers, epimers and anomers",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2023-04-11-s1-q79",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2023-04-11-s1-q79-option-a.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-04-s2-q68",
+    "hard": "pyq-jm-2023-04-11-s1-q79"
+   }
+  },
+  {
+   "id": "B38",
+   "name": "Drug-enzyme interaction: competitive vs allosteric inhibitors",
+   "deciding_idea": "A competitive inhibitor binds the active site; an allosteric inhibitor binds elsewhere and changes the active site's shape.",
+   "trap": "Saying inhibition can happen only at the active site.",
+   "level": "1-3",
+   "shape": "statements",
+   "topic": "Proteins and enzymes",
+   "subtopic": "Enzymes: catalytic action, specificity, cofactors and common examples",
+   "variants": [
+    "wrong statement on drug-enzyme interaction (L1)",
+    "two statements on inhibitor binding (L3)"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.737,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Drug-enzyme interaction belongs to Chemistry in Everyday Life, dropped from the JEE Main syllabus in 2024",
+   "evidence": "JEE Main 2021, 2022 (from Chemistry in Everyday Life)",
+   "question_ids": [
+    "pyq-jm-2021-03-17-s1-q49",
+    "pyq-jm-2022-07-28-s2-che-17"
+   ],
+   "bhokal_topic": "Proteins and enzymes",
+   "bhokal_subtopic": "Enzymes: catalytic action, specificity, cofactors and common examples",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "B39",
+   "name": "Hormones: chemical class, source and function",
+   "deciding_idea": "Hormones are chemical messengers of three kinds: polypeptides (insulin, glucagon), amino-acid derivatives (thyroxine = iodinated tyrosine, adrenaline) and steroids (estrogens, testosterone, glucocorticoids); know each one's role.",
+   "trap": "Thyroxine comes from tyrosine (Y), not threonine (T); insulin is a polypeptide hormone, not an enzyme or coenzyme.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Vitamins, hormones and minerals in the body",
+   "subtopic": "Hormones: types, examples and functions",
+   "variants": [
+    "class of insulin (L1)",
+    "amino acid that thyroxine is made from, written in one-letter code (L2, 2026)",
+    "match hormone to function or class (L1-2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2004": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.257,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "AIEEE 2004 (Q006), JEE Main 2026 (Q156); NTA syllabus 'Hormones (general introduction)'",
+   "question_ids": [
+    "jee-hostserver001-MbSqitW9IUkfMgCz",
+    "pyq-jm-2026-04-02-s2-q69"
+   ],
+   "bhokal_topic": "Vitamins, hormones and minerals in the body",
+   "bhokal_subtopic": "Hormones: types, examples and functions",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-02-s2-q69",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/biomolecules/anchor_imgs/pyq-jm-2026-04-02-s2-q69.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-02-s2-q69"
+   }
+  },
+  {
+   "id": "B40",
+   "name": "Biological roles of metal ions and minerals",
+   "deciding_idea": "Roles of K+/Na+/Mg2+/Ca2+ in cells and fluoride hardening tooth enamel to fluoroapatite.",
+   "trap": "Mixing K+ (inside cells, activates enzymes) with Na+ (outside cells).",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Vitamins, hormones and minerals in the body",
+   "subtopic": "Biological roles of metal ions and minerals in the body",
+   "variants": [
+    "statements on K+ ions in cell fluid (L1)",
+    "formula of fluoroapatite (L1)"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.85,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Biological roles of ions (old s-block) and fluoride in enamel (old environmental chemistry) were dropped from the JEE Main syllabus in 2024",
+   "evidence": "JEE Main 2019, 2024",
+   "question_ids": [
+    "jee-hostserver001-HW1ukj6b1j368xnL1Hg2d",
+    "jee-hostserver001-luz2uu5m"
+   ],
+   "bhokal_topic": "Vitamins, hormones and minerals in the body",
+   "bhokal_subtopic": "Biological roles of metal ions and minerals in the body",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "B41",
+   "name": "Polymers: monomers, classes, rubber and biodegradable polymers",
+   "deciding_idea": "Name the monomers and class (addition/condensation, copolymer, biodegradable) of common polymers.",
+   "trap": "Buna-N/Buna-S are addition copolymers, not condensation polymers.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Polymers and drugs",
+   "subtopic": "Condensation polymers and their monomers (nylons, terylene, bakelite)",
+   "variants": [
+    "monomers of nylon-6,6 / Dacron / terylene (L1)",
+    "PHBV and nylon-2-nylon-6 biodegradable (L1)",
+    "match polymer to class (L2)"
+   ],
+   "test_count": 0,
+   "picture": {
+    "need": "no",
+    "share": 10,
+    "what": ""
+   },
+   "n_all": 10,
+   "n_2019_26": 10,
+   "years": {
+    "2019": 2,
+    "2021": 4,
+    "2022": 4
+   },
+   "last": 2022,
+   "importance": 3.369,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Polymers unit dropped from the JEE Main syllabus in 2024; last asked 2022",
+   "evidence": "JEE Main 2019-2022 (Bhokal files them under Biomolecules)",
+   "question_ids": [
+    "pyq-jm-2019-01-12-s1-che-23",
+    "pyq-jm-2019-01-12-s2-che-26",
+    "pyq-jm-2021-02-24-s2-q48",
+    "pyq-jm-2021-07-20-s1-che-11",
+    "pyq-jm-2021-07-25-s2-q48",
+    "pyq-jm-2021-09-01-s2-q49",
+    "pyq-jm-2022-06-24-s2-che-18",
+    "pyq-jm-2022-07-27-s1-che-16",
+    "pyq-jm-2022-07-28-s1-che-17",
+    "pyq-jm-2022-07-28-s2-che-16"
+   ],
+   "bhokal_topic": "Polymers and drugs",
+   "bhokal_subtopic": "Condensation polymers and their monomers (nylons, terylene, bakelite)",
+   "topic_source": "model",
+   "n_real_19_26": 10,
+   "real_levels": {
+    "easy": 9,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 10,
+   "test_count_model": 1,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "B42",
+   "name": "Peptide bond: amide link, polypeptide and protein",
+   "deciding_idea": "A peptide bond is the amide -CO-NH- formed when the alpha-COOH of one amino acid condenses with the alpha-NH2 of the next (water lost); more than ten residues = polypeptide, more than about a hundred (mass above 10,000 u) = protein.",
+   "trap": "Calling the link glycosidic or ester; hydrolysis adds water back to each peptide bond.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Amino acids and peptides",
+   "subtopic": "Peptide bond and peptides: formation, ends and number of peptides",
+   "variants": [
+    "which linkage joins amino acids in proteins (L1)",
+    "small molecule lost when a peptide bond forms (L1)",
+    "dipeptide/polypeptide/protein by size (L1-2)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus: NTA 2024+ 'peptide bond, polypeptides' (NCERT 12 Biomolecules, peptide bond); linkage-naming questions like Q116 (2024) use it as a distractor",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "B43",
+   "name": "Preparation of glucose from sucrose and starch",
+   "deciding_idea": "Glucose is made by boiling sucrose with dilute acid in alcoholic solution (gives glucose + fructose) and commercially by hydrolysing starch with dilute H2SO4 at 393 K under 2-3 atm.",
+   "trap": "Sucrose hydrolysis gives glucose AND fructose; starch/cellulose hydrolysis gives only glucose.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Carbohydrates: reactions and tests of monosaccharides",
+   "subtopic": "Preparation of glucose",
+   "variants": [
+    "products of sucrose hydrolysis in alcoholic acid (L1)",
+    "conditions for commercial glucose from starch (L1)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (NCERT 12 Biomolecules, preparation of glucose); the exact conditions appear as clues in Q079 and Q087 (2022)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 141,
+  "real_mix": {
+   "easy": 75,
+   "medium": 23,
+   "hard": 2
+  },
+  "real_pic_share": 16,
+  "anchor_mix": {
+   "easy": 76,
+   "medium": 22,
+   "hard": 3
+  },
+  "n_anchors": 37,
+  "types_in_scope": 39,
+  "types_test_count_2": 16,
+  "questions_if_all_asked": 55,
+  "types_picture_yes": 4,
+  "types_picture_depends": 7
+ }
+}

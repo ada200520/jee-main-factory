@@ -1,0 +1,33 @@
+Q01 [DE01,DE32] degrees A undefined (sin y'), B 1, C 4, D 1 (y''' highest, power 1); only C has degree 4 OK. Second route: NCERT defines degree only for a polynomial in the derivatives, read from the highest derivative.
+Q02 [DE03] key D residual 0 on 9 family points: True; A,B,C nonzero on the family: {'A': True, 'B': True, 'C': True}; A = centres-on-y-axis family, B = sign slip, C = lost-2h family reproduce: True OK
+Q03 [DE04] key D residual 0 on 12 points: True; A,B nonzero: True,True; C (y'''=y'') is satisfied by the family but is third order (counts a,b,c as 3 constants) OK. Slip A check: with c=y''-y', y = y''+x(y''-y') -> (1+x)y''-xy'-y = 0 (option A).
+Q04 [DE06,DE28] key C=0.279808 vs independent 0.279808 OK; A:-0.413339 slip=-0.413339 ok; B:-0.0667657 slip=-0.0667657 ok; D:1.6661 slip=1.6661 ok | f=e^(2x) satisfies f(x+y)=f(x)f(y): True, f'(0)=2
+Q05 [DE07] key B=1.5 vs independent 1.5 OK; A:0 slip=0 ok; C:1.73205 slip=1.73205 ok; D:2.5 slip=2.5 ok | A: (y-3)/(y-1)=3 -> y=0; C: (3-y)/(y-1)=sqrt3; D: (y-1)/(3-y)=3
+Q06 [DE08] key A=1.1752 vs independent 1.1752 OK; B:1.54308 slip=1.54308 ok; C:1.71828 slip=1.71828 ok; D:2.52766 slip=2.52766 ok
+Q07 [DE10a] key C=1 vs independent 1 OK; A:-0.333333 slip=-0.333333 ok; B:0 slip=0 ok; D:2 slip=2 ok
+Q08 [DE10b,DE24] key D=0.613706 vs independent 0.613706 OK; B:1.88629 slip=1.88629 ok | numerical minimum at x=4.00 (interior True: a minimum, so the 'maximum' options A, C are wrong); option texts A/C are 'maximum' (offsets used for distinctness)
+Q09 [DE11a,DE13] key D=2 vs independent 2 OK; A:0.707107 slip=0.707107 ok; B:0.897959 slip=0.897959 ok; C:1 slip=1 ok | key by RK4 crossing of y = 3x - 2
+Q10 [DE11b,DE27] key B=1.5 vs independent 1.5 OK; A:0.5 slip=0.5 ok; C:1.64872 slip=1.64872 ok; D:2 slip=2 ok | limit identity x f'-f checked on f=t^3: True; C: tan v = x + c, c = 0 from v(1)=pi/4
+Q11 [DE11c,DE30] RK4 from (4,3) to x=2 gives y=3.75000000, key A (x^2=64-16y) gives 3.75: True; B satisfies the sign-slipped intercept: True; C circle fails the condition: True; D satisfies the x-intercept version: True OK
+Q12 [DE12] key D=1.2779 vs independent 1.2779 OK; A:2.02127 slip=2.02127 ok; B:-2.04238 slip=-2.04238 ok; C:1.28519 slip=1.28519 ok | y^2 values of the four curves at x = 1.2; A: -e^{-v} = ln x - 1/e
+Q13 [DE16a,DE25b] key D=0.429204 vs independent 0.429204 OK; A:-1.5708 slip=-1.5708 ok; B:-1.14159 slip=-1.14159 ok; C:-0.429204 slip=-0.429204 ok | RK4 solution matches cos x (x^3 - cos x + 1) at x = 1.5, -1.5, 0.8: True; integral by Simpson
+Q14 [DE16b] key B=0.367879 vs independent 0.367879 OK; A:0 slip=0 ok; C:0.426123 slip=0.426123 ok; D:1.63212 slip=1.63212 ok
+Q15 [DE17] key C=18.6831 vs independent 18.6831 OK; A:8.66198 slip=8.66198 ok; B:14.7781 slip=14.7781 ok; D:29.5562 slip=29.5562 ok
+Q16 [DE26] RK4 at x = -0.6..0.02 (y2 blows up shortly after x = 0): y1 < 2 < y2 always: True; |y1+y2-4| up to 0.358 (option A false): True; y=2 is a solution, so the curves never meet or cross y=2 (B, D false) OK
+Q17 [DE18b] key C=18 vs independent 18 OK; A:9 slip=9 ok; B:16 slip=16 ok; D:27.5 slip=27.5 ok
+Q18 [DE18d] key B=0.75 vs independent 0.75 OK; A:0.5 slip=0.5 ok; C:1 slip=1 ok; D:1.19315 slip=1.19315 ok
+Q19 [DE18e] key C=2 vs independent 2 OK; A:1 slip=1 ok; B:1.56904 slip=1.56904 ok; D:9.62095 slip=9.62095 ok
+Q20 [DE18f] key B=0.000129495 vs independent 0.000129495 OK; A:6.77898e-05 slip=6.77898e-05 ok; C:0.000244454 slip=0.000244454 ok; D:0.000470306 slip=0.000470306 ok
+Q21 [DE20,DE23a] key A=0.166667 vs independent 0.166667 OK; B:0.25 slip=0.25 ok; C:0.5 slip=0.5 ok; D:6 slip=6 ok | y=1/(2x+2) residual 9.8e-12; x y at x=1e6 = 0.500000; with c>0 x y(30) = [2.81e-06, 0.0] -> 0; c<0 makes z<0 (y<0)
+Q22 [DE21] key B=2.5 vs independent 2.5 OK; A:2 slip=2 ok; C:3.13807 slip=3.13807 ok; D:6.33807 slip=6.33807 ok
+Q23 [DE05] answer 24 vs independent 24 OK; slip 22: recomputed 22 ok; slip 14: recomputed 14 ok | alpha=2.000000, beta=4.000000 solved from two points
+Q24 [DE09,DE31] answer 50 vs independent 50 OK; slip 30: recomputed 30.0 ok; slip 20: recomputed 20.0 ok; slip 60: recomputed 60.0 ok; slip 40: recomputed 40.0 ok | RK4: h_A(30)=1.12000000, h_B(19.999)=4.01e-08; one time doubled gives 60 or 40, not the key
+Q25 [DE14,DE25a] answer 26 vs independent 26 OK; slip 6: recomputed 6 ok; slip 74: recomputed 74 ok; slip 28: recomputed 28 ok | RK4 points from (0,6) stay on (x-3)^2+(y-2)^2=25: True
+Q26 [DE15,DE23b] answer 5 vs independent 5 OK; slip 0: recomputed 0.0 ok; slip -3: recomputed -3.0 ok; slip 1: recomputed 1.0 ok | e^24 y(12) = 4.69230769 = 5 - 4/13 as expected; limit = 5
+Q27 [DE18c,DE29] answer 13 vs independent 13 OK; slip 9: recomputed 9.0 ok; slip 8: recomputed 8.0 ok | integral equation residual at x=e^1.5: 2.1e-11
+Q28 [DE19] answer 25 vs independent 25 OK; slip 1: recomputed 1.0 ok; slip 31: recomputed 31.0 ok; slip 28: recomputed 28.0 ok
+Q29 [DE22] answer 16 vs independent 16 OK; slip 1: recomputed 1.0 ok | with k = 1/2 the curve from (1,4) reaches y(2) = 1.00000000 (must be 1)
+Q30 [DE34] answer 9 vs independent 9 OK; slip 24: recomputed 24.0 ok; slip 26: recomputed 26.0 ok; slip 0: recomputed 0.0 ok
+Robustness (fix2 incl. Q24=50, Q28=25, Q30=9): Q23-Q30 answers are exact rationals/integers from exact data (no rounded constants, no "nearest integer"); nothing sits near a rounding boundary.
+MCQ key letters: A=3, B=6, C=7, D=6
+FAILS: 0

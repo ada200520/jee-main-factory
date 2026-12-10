@@ -1,0 +1,682 @@
+{
+"Q001": {
+"id": "jee-hostserver001-diuKSXbhwS8den7U",
+"year": "2002",
+"skill": "Pseudo force: effective gravity and a block on an accelerating or free wedge"
+},
+"Q002": {
+"id": "jee-hostserver001-huSV7dTOkSwVod0A",
+"year": "2002",
+"skill": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces"
+},
+"Q003": {
+"id": "jee-hostserver001-Ins6qPffV9dWXmB1",
+"year": "2003",
+"skill": "Springs: Hooke's law, spring balances, series and parallel, sudden release"
+},
+"Q004": {
+"id": "jee-hostserver001-JLiClepAffsb2IFf",
+"year": "2003",
+"skill": "Vertical acceleration: apparent weight in a lift and tension in a lifting rope"
+},
+"Q005": {
+"id": "jee-hostserver001-XBQHMXZU6eEeK9y6",
+"year": "2003",
+"skill": "Friction on a horizontal surface: laws of friction, push or pull and stopping"
+},
+"Q006": {
+"id": "jee-hostserver001-t24lssV0vCNG1oNS",
+"year": "2004",
+"skill": "Uniform circular motion: centripetal acceleration and its direction"
+},
+"Q007": {
+"id": "jee-hostserver001-9ZfE7PONnMRU4a6X",
+"year": "2005",
+"skill": "Second law with a variable force: F = dp/dt and force depending on velocity or position"
+},
+"Q008": {
+"id": "jee-hostserver001-PtBYu1fTP3vvAe51",
+"year": "2005",
+"skill": "Friction on a horizontal surface: laws of friction, push or pull and stopping"
+},
+"Q009": {
+"id": "jee-hostserver001-CYX8eg1ZwaGiHPvR",
+"year": "2010",
+"skill": "Uniform circular motion: centripetal acceleration and its direction"
+},
+"Q010": {
+"id": "jee-hostserver001-BddVGW1uYyT66w17",
+"year": "2014",
+"skill": "Angle of repose and limiting equilibrium on a slope or curved surface"
+},
+"Q011": {
+"id": "jee-hostserver001-Xhr5sr90E677hxNpu5ZMT",
+"year": "2016",
+"skill": "Pseudo force: effective gravity and a block on an accelerating or free wedge"
+},
+"Q012": {
+"id": "jee-hostserver001-kQ3gPFzGjReG6774CXwiX",
+"year": "2016",
+"skill": "Second law with a variable force: F = dp/dt and force depending on velocity or position"
+},
+"Q013": {
+"id": "jee-hostserver001-BuZdpmKL3tYjIoA6oPREZ",
+"year": "2018",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q014": {
+"id": "jee-hostserver001-jq874BQpLYd6vzUxki8aa",
+"year": "2018",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q015": {
+"id": "jee-hostserver001-0IWF3lt2qg3jMHJA7D3rsa0w2w9jwzhb4yb",
+"year": "2019",
+"skill": "Second law with a constant force: acceleration, velocity and displacement"
+},
+"Q016": {
+"id": "jee-hostserver001-Ungl4S0RSE4jxQCXmZ3rsa0w2w9jwzjnaon",
+"year": "2019",
+"skill": "Stacked blocks and moving surfaces: friction on a belt, plank or truck and the no-slip condition"
+},
+"Q017": {
+"id": "jee-hostserver001-h0QcVTf5Eey52BkU7eJH9",
+"year": "2019",
+"skill": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces"
+},
+"Q018": {
+"id": "jee-hostserver001-lXexIz09ayYiSs8FQ73rsa0w2w9jx7ixwlm",
+"year": "2019",
+"skill": "Springs: Hooke's law, spring balances, series and parallel, sudden release"
+},
+"Q019": {
+"id": "jee-hostserver001-mmMYBOLq3HtxZ5llhX18hoxe66ijvzmxskq",
+"year": "2019",
+"skill": "Second law with a variable force: F = dp/dt and force depending on velocity or position"
+},
+"Q020": {
+"id": "pyq-jm-2019-01-09-s1-phy-05",
+"year": "2019",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q021": {
+"id": "pyq-jm-2019-01-12-s2-phy-17",
+"year": "2019",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q022": {
+"id": "jee-hostserver001-3XOkph5GPWn2fQaiPfjgy2xukfl1my99",
+"year": "2020",
+"skill": "Momentum conservation: recoil, explosions and rocket propulsion"
+},
+"Q023": {
+"id": "jee-hostserver001-Ds2EggdH6UVePJ9Hkq7k9k2k5fauisj",
+"year": "2020",
+"skill": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces"
+},
+"Q024": {
+"id": "jee-hostserver001-OSStcN4dq5uT9ZfUU3jgy2xukfrozb4z",
+"year": "2020",
+"skill": "Angle of repose and limiting equilibrium on a slope or curved surface"
+},
+"Q025": {
+"id": "jee-hostserver001-SKiYDsQD4Ct55N6cgGjgy2xukg0ikgo3",
+"year": "2020",
+"skill": "Second law with a variable force: F = dp/dt and force depending on velocity or position"
+},
+"Q026": {
+"id": "jee-hostserver001-ulxLHuLXJPG9A6mOXgjgy2xukfaiunlm",
+"year": "2020",
+"skill": "Second law with a variable force: F = dp/dt and force depending on velocity or position"
+},
+"Q027": {
+"id": "jee-hostserver001-01alN6iufAWi8etiNE1kmks3t98",
+"year": "2021",
+"skill": "Second law with a constant force: acceleration, velocity and displacement"
+},
+"Q028": {
+"id": "jee-hostserver001-0jRvuUta5DawVBBzDm1kltk07z8",
+"year": "2021",
+"skill": "Second law with a constant force: acceleration, velocity and displacement"
+},
+"Q029": {
+"id": "jee-hostserver001-1krqehz9m",
+"year": "2021",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q030": {
+"id": "jee-hostserver001-1krw6mhih",
+"year": "2021",
+"skill": "Second law with a constant force: acceleration, velocity and displacement"
+},
+"Q031": {
+"id": "jee-hostserver001-1ks19p4v2",
+"year": "2021",
+"skill": "Impulse and average force: J = F\u0394t = \u0394p"
+},
+"Q032": {
+"id": "jee-hostserver001-1ktaf4evo",
+"year": "2021",
+"skill": "Momentum conservation: recoil, explosions and rocket propulsion"
+},
+"Q033": {
+"id": "jee-hostserver001-1kth6l7u4",
+"year": "2021",
+"skill": "Pseudo force: effective gravity and a block on an accelerating or free wedge"
+},
+"Q034": {
+"id": "jee-hostserver001-1ktmuipux",
+"year": "2021",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q035": {
+"id": "jee-hostserver001-5IwTAy8MTrpQTH5Vom1kmhni6x7",
+"year": "2021",
+"skill": "Friction on a horizontal surface: laws of friction, push or pull and stopping"
+},
+"Q036": {
+"id": "jee-hostserver001-9fCSuMy5gG5HdR8mm21kmipz2gi",
+"year": "2021",
+"skill": "Second law with a constant force: acceleration, velocity and displacement"
+},
+"Q037": {
+"id": "jee-hostserver001-R4TDSdsbcq2EURGhuN1klrir6gs",
+"year": "2021",
+"skill": "Angle of repose and limiting equilibrium on a slope or curved surface"
+},
+"Q038": {
+"id": "jee-hostserver001-SnyVgljqbBEkhYYC5Y1klrnkrah",
+"year": "2021",
+"skill": "Second law with a variable force: F = dp/dt and force depending on velocity or position"
+},
+"Q039": {
+"id": "jee-hostserver001-UOz9RWhqE536lvPDXO1kltjjskc",
+"year": "2021",
+"skill": "Vertical acceleration: apparent weight in a lift and tension in a lifting rope"
+},
+"Q040": {
+"id": "jee-hostserver001-dz4yX3E7pMLYrED2lf1klryryhl",
+"year": "2021",
+"skill": "Vertical circle: tension, normal reaction and minimum speed"
+},
+"Q041": {
+"id": "jee-hostserver001-i3P2ASD0HG6OP48b8X1klriunvk",
+"year": "2021",
+"skill": "Friction on a vertical wall: blocks pressed against a wall"
+},
+"Q042": {
+"id": "jee-hostserver001-j7I5v9bYH91okIx0rT1kmkccxva",
+"year": "2021",
+"skill": "Friction on a horizontal surface: laws of friction, push or pull and stopping"
+},
+"Q043": {
+"id": "jee-hostserver001-qHVZi7pLJPuEIbbja31krpn7sqv",
+"year": "2021",
+"skill": "Vertical acceleration: apparent weight in a lift and tension in a lifting rope"
+},
+"Q044": {
+"id": "pyq-jm-2021-03-17-s1-q30",
+"year": "2021",
+"skill": "Stacked blocks and moving surfaces: friction on a belt, plank or truck and the no-slip condition"
+},
+"Q045": {
+"id": "pyq-jm-2021-07-27-s2-phy-10",
+"year": "2021",
+"skill": "Vertical circle: tension, normal reaction and minimum speed"
+},
+"Q046": {
+"id": "pyq-jm-2021-08-26-s2-q21",
+"year": "2021",
+"skill": "Stacked blocks and moving surfaces: friction on a belt, plank or truck and the no-slip condition"
+},
+"Q047": {
+"id": "pyq-jm-2021-08-27-s2-q05",
+"year": "2021",
+"skill": "Pulley systems: string constraints, movable pulleys and a man pulling himself up"
+},
+"Q048": {
+"id": "jee-hostserver001-1l54vduhg",
+"year": "2022",
+"skill": "Vertical acceleration: apparent weight in a lift and tension in a lifting rope"
+},
+"Q049": {
+"id": "jee-hostserver001-1l57r0ce7",
+"year": "2022",
+"skill": "Vertical circle: tension, normal reaction and minimum speed"
+},
+"Q050": {
+"id": "jee-hostserver001-1l58bbgj4",
+"year": "2022",
+"skill": "Vertical acceleration: apparent weight in a lift and tension in a lifting rope"
+},
+"Q051": {
+"id": "jee-hostserver001-1l59lxvo1",
+"year": "2022",
+"skill": "Friction as the centripetal force: flat curve and rotating disc"
+},
+"Q052": {
+"id": "jee-hostserver001-1l59m92bx",
+"year": "2022",
+"skill": "Uniform circular motion: centripetal acceleration and its direction"
+},
+"Q053": {
+"id": "jee-hostserver001-1l5alhxl9",
+"year": "2022",
+"skill": "Second law with a constant force: acceleration, velocity and displacement"
+},
+"Q054": {
+"id": "jee-hostserver001-1l5bbi2oh",
+"year": "2022",
+"skill": "Vertical circle: tension, normal reaction and minimum speed"
+},
+"Q055": {
+"id": "jee-hostserver001-1l5c2wdv0",
+"year": "2022",
+"skill": "Friction on a horizontal surface: laws of friction, push or pull and stopping"
+},
+"Q056": {
+"id": "jee-hostserver001-1l5c2yhy3",
+"year": "2022",
+"skill": "Horizontal circle: string tension, conical pendulum and banked track"
+},
+"Q057": {
+"id": "jee-hostserver001-1l6gn6xt5",
+"year": "2022",
+"skill": "Vertical acceleration: apparent weight in a lift and tension in a lifting rope"
+},
+"Q058": {
+"id": "jee-hostserver001-1l6jh0kik",
+"year": "2022",
+"skill": "Stacked blocks and moving surfaces: friction on a belt, plank or truck and the no-slip condition"
+},
+"Q059": {
+"id": "jee-hostserver001-1l6kmgbm9",
+"year": "2022",
+"skill": "Newton's first and third laws: free-body diagram, inertia and action\u2013reaction pairs"
+},
+"Q060": {
+"id": "jee-hostserver001-1l6kmjisk",
+"year": "2022",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q061": {
+"id": "pyq-jm-2022-06-25-s1-phy-21",
+"year": "2022",
+"skill": "Friction on a horizontal surface: laws of friction, push or pull and stopping"
+},
+"Q062": {
+"id": "pyq-jm-2022-06-25-s2-phy-23",
+"year": "2022",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q063": {
+"id": "pyq-jm-2022-06-26-s2-phy-02",
+"year": "2022",
+"skill": "Pulley systems: string constraints, movable pulleys and a man pulling himself up"
+},
+"Q064": {
+"id": "pyq-jm-2022-06-26-s2-phy-23",
+"year": "2022",
+"skill": "Bodies in contact or tied together on a surface: common acceleration, tension and contact force"
+},
+"Q065": {
+"id": "pyq-jm-2022-06-27-s1-phy-04",
+"year": "2022",
+"skill": "Stacked blocks and moving surfaces: friction on a belt, plank or truck and the no-slip condition"
+},
+"Q066": {
+"id": "pyq-jm-2022-06-27-s2-phy-05",
+"year": "2022",
+"skill": "Vertical circle: tension, normal reaction and minimum speed"
+},
+"Q067": {
+"id": "pyq-jm-2022-06-27-s2-phy-21",
+"year": "2022",
+"skill": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces"
+},
+"Q068": {
+"id": "pyq-jm-2022-06-29-s1-phy-11",
+"year": "2022",
+"skill": "Impulse and average force: J = F\u0394t = \u0394p"
+},
+"Q069": {
+"id": "pyq-jm-2022-06-29-s2-phy-15",
+"year": "2022",
+"skill": "Block on a table or incline tied over a pulley to a hanging mass"
+},
+"Q070": {
+"id": "pyq-jm-2022-07-25-s1-phy-22",
+"year": "2022",
+"skill": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces"
+},
+"Q071": {
+"id": "pyq-jm-2022-07-25-s2-phy-05",
+"year": "2022",
+"skill": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces"
+},
+"Q072": {
+"id": "pyq-jm-2022-07-26-s1-phy-01",
+"year": "2022",
+"skill": "Pulley systems: string constraints, movable pulleys and a man pulling himself up"
+},
+"Q073": {
+"id": "pyq-jm-2022-07-26-s2-phy-18",
+"year": "2022",
+"skill": "Atwood machine: two masses or a uniform chain over a pulley"
+},
+"Q074": {
+"id": "pyq-jm-2022-07-27-s2-phy-30",
+"year": "2022",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q075": {
+"id": "pyq-jm-2022-07-28-s2-phy-04",
+"year": "2022",
+"skill": "Atwood machine: two masses or a uniform chain over a pulley"
+},
+"Q076": {
+"id": "jee-hostserver001-1ldog12tq",
+"year": "2023",
+"skill": "Friction on a horizontal surface: laws of friction, push or pull and stopping"
+},
+"Q077": {
+"id": "jee-hostserver001-1lds9gcsm",
+"year": "2023",
+"skill": "Second law with a constant force: acceleration, velocity and displacement"
+},
+"Q078": {
+"id": "jee-hostserver001-1ldsab6xw",
+"year": "2023",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q079": {
+"id": "jee-hostserver001-1ldsal8zn",
+"year": "2023",
+"skill": "Uniform circular motion: centripetal acceleration and its direction"
+},
+"Q080": {
+"id": "jee-hostserver001-1ldsoychw",
+"year": "2023",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q081": {
+"id": "jee-hostserver001-1ldui3641",
+"year": "2023",
+"skill": "Horizontal circle: string tension, conical pendulum and banked track"
+},
+"Q082": {
+"id": "jee-hostserver001-1ldyei7ng",
+"year": "2023",
+"skill": "Vertical acceleration: apparent weight in a lift and tension in a lifting rope"
+},
+"Q083": {
+"id": "jee-hostserver001-1lgrholky",
+"year": "2023",
+"skill": "Second law with a constant force: acceleration, velocity and displacement"
+},
+"Q084": {
+"id": "jee-hostserver001-1lgswyy0y",
+"year": "2023",
+"skill": "Second law with a variable force: F = dp/dt and force depending on velocity or position"
+},
+"Q085": {
+"id": "jee-hostserver001-1lguxs3kl",
+"year": "2023",
+"skill": "Friction as the centripetal force: flat curve and rotating disc"
+},
+"Q086": {
+"id": "jee-hostserver001-1lh01adu4",
+"year": "2023",
+"skill": "Second law with a variable force: F = dp/dt and force depending on velocity or position"
+},
+"Q087": {
+"id": "jee-hostserver001-ldo6u481",
+"year": "2023",
+"skill": "Friction on a horizontal surface: laws of friction, push or pull and stopping"
+},
+"Q088": {
+"id": "jee-hostserver001-ldo7c3jq",
+"year": "2023",
+"skill": "Horizontal circle: string tension, conical pendulum and banked track"
+},
+"Q089": {
+"id": "jee-hostserver001-ldo7daud",
+"year": "2023",
+"skill": "Distance and displacement on a circular path: arc length and chord"
+},
+"Q090": {
+"id": "jee-hostserver001-ldqwd3b1",
+"year": "2023",
+"skill": "Uniform circular motion: centripetal acceleration and its direction"
+},
+"Q091": {
+"id": "jee-hostserver001-1lsg5qj2q",
+"year": "2024",
+"skill": "Angle of repose and limiting equilibrium on a slope or curved surface"
+},
+"Q092": {
+"id": "jee-hostserver001-jaoe38c1lsc35sf0",
+"year": "2024",
+"skill": "Horizontal circle: string tension, conical pendulum and banked track"
+},
+"Q093": {
+"id": "jee-hostserver001-jaoe38c1lscp0asi",
+"year": "2024",
+"skill": "Friction on a horizontal surface: laws of friction, push or pull and stopping"
+},
+"Q094": {
+"id": "jee-hostserver001-jaoe38c1lse6hrcw",
+"year": "2024",
+"skill": "Friction as the centripetal force: flat curve and rotating disc"
+},
+"Q095": {
+"id": "jee-hostserver001-jaoe38c1lsfln4re",
+"year": "2024",
+"skill": "Vertical circle: tension, normal reaction and minimum speed"
+},
+"Q096": {
+"id": "jee-hostserver001-lsamcmv7",
+"year": "2024",
+"skill": "Second law with a constant force: acceleration, velocity and displacement"
+},
+"Q097": {
+"id": "jee-hostserver001-lsams161",
+"year": "2024",
+"skill": "Impulse and average force: J = F\u0394t = \u0394p"
+},
+"Q098": {
+"id": "jee-hostserver001-lv2erypp",
+"year": "2024",
+"skill": "Angle of repose and limiting equilibrium on a slope or curved surface"
+},
+"Q099": {
+"id": "jee-hostserver001-lv3ve86t",
+"year": "2024",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q100": {
+"id": "jee-hostserver001-lv5gs19s",
+"year": "2024",
+"skill": "Impulse and average force: J = F\u0394t = \u0394p"
+},
+"Q101": {
+"id": "jee-hostserver001-lv5gsxza",
+"year": "2024",
+"skill": "Distance and displacement on a circular path: arc length and chord"
+},
+"Q102": {
+"id": "jee-hostserver001-lv9s20sm",
+"year": "2024",
+"skill": "Second law with a variable force: F = dp/dt and force depending on velocity or position"
+},
+"Q103": {
+"id": "jee-hostserver001-lv9s20wg",
+"year": "2024",
+"skill": "Friction on a horizontal surface: laws of friction, push or pull and stopping"
+},
+"Q104": {
+"id": "jee-hostserver001-lvb29599",
+"year": "2024",
+"skill": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces"
+},
+"Q105": {
+"id": "jee-hostserver001-lvc5836l",
+"year": "2024",
+"skill": "Atwood machine: two masses or a uniform chain over a pulley"
+},
+"Q106": {
+"id": "pyq-jm-2024-01-29-s2-q46",
+"year": "2024",
+"skill": "Vertical circle: tension, normal reaction and minimum speed"
+},
+"Q107": {
+"id": "pyq-jm-2024-01-30-s1-phy-02",
+"year": "2024",
+"skill": "Pulley systems: string constraints, movable pulleys and a man pulling himself up"
+},
+"Q108": {
+"id": "pyq-jm-2024-01-30-s2-phy-17",
+"year": "2024",
+"skill": "Bodies in contact or tied together on a surface: common acceleration, tension and contact force"
+},
+"Q109": {
+"id": "pyq-jm-2024-01-31-s1-phy-13",
+"year": "2024",
+"skill": "Block on a table or incline tied over a pulley to a hanging mass"
+},
+"Q110": {
+"id": "pyq-jm-2024-02-01-s1-phy-07",
+"year": "2024",
+"skill": "Horizontal circle: string tension, conical pendulum and banked track"
+},
+"Q111": {
+"id": "pyq-jm-2024-02-01-s1-phy-18",
+"year": "2024",
+"skill": "Block on a table or incline tied over a pulley to a hanging mass"
+},
+"Q112": {
+"id": "pyq-jm-2024-04-09-s1-phy-08",
+"year": "2024",
+"skill": "Atwood machine: two masses or a uniform chain over a pulley"
+},
+"Q113": {
+"id": "pyq-jm-2024-04-09-s2-phy-18",
+"year": "2024",
+"skill": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces"
+},
+"Q114": {
+"id": "jee-hostserver001-m6qmywuk",
+"year": "2025",
+"skill": "Vertical circle: tension, normal reaction and minimum speed"
+},
+"Q115": {
+"id": "jee-hostserver001-m6rju9w4",
+"year": "2025",
+"skill": "Vertical acceleration: apparent weight in a lift and tension in a lifting rope"
+},
+"Q116": {
+"id": "jee-hostserver001-m9do23fv",
+"year": "2025",
+"skill": "Second law with a constant force: acceleration, velocity and displacement"
+},
+"Q117": {
+"id": "jee-hostserver001-m9e5j8ub",
+"year": "2025",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q118": {
+"id": "jee-hostserver001-m9ejm6t2",
+"year": "2025",
+"skill": "Second law with a variable force: F = dp/dt and force depending on velocity or position"
+},
+"Q119": {
+"id": "jee-hostserver001-m9ghxmo3",
+"year": "2025",
+"skill": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces"
+},
+"Q120": {
+"id": "jee2025-jee_main_2025_2301_s2_q30",
+"year": "2025",
+"skill": "Springs: Hooke's law, spring balances, series and parallel, sudden release"
+},
+"Q121": {
+"id": "jee2025-jee_main_2025_2801_s2_q39",
+"year": "2025",
+"skill": "Vertical acceleration: apparent weight in a lift and tension in a lifting rope"
+},
+"Q122": {
+"id": "pyq-jm-2025-01-24-s2-q48",
+"year": "2025",
+"skill": "Horizontal circle: string tension, conical pendulum and banked track"
+},
+"Q123": {
+"id": "pyq-jm-2025-04-02-s2-phy-07",
+"year": "2025",
+"skill": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces"
+},
+"Q124": {
+"id": "pyq-jm-2026-01-21-s1-q38",
+"year": "2026",
+"skill": "Second law with a variable force: F = dp/dt and force depending on velocity or position"
+},
+"Q125": {
+"id": "pyq-jm-2026-01-21-s2-q38",
+"year": "2026",
+"skill": "Friction as the centripetal force: flat curve and rotating disc"
+},
+"Q126": {
+"id": "pyq-jm-2026-01-24-s2-q30",
+"year": "2026",
+"skill": "Vertical circle: tension, normal reaction and minimum speed"
+},
+"Q127": {
+"id": "pyq-jm-2026-01-24-s2-q36",
+"year": "2026",
+"skill": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces"
+},
+"Q128": {
+"id": "pyq-jm-2026-01-28-s1-q43",
+"year": "2026",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q129": {
+"id": "pyq-jm-2026-01-28-s2-q36",
+"year": "2026",
+"skill": "Pseudo force: effective gravity and a block on an accelerating or free wedge"
+},
+"Q130": {
+"id": "pyq-jm-2026-04-02-s2-q27",
+"year": "2026",
+"skill": "Friction as the centripetal force: flat curve and rotating disc"
+},
+"Q131": {
+"id": "pyq-jm-2026-04-04-s1-q28",
+"year": "2026",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q132": {
+"id": "pyq-jm-2026-04-04-s2-q28",
+"year": "2026",
+"skill": "Second law with a constant force: acceleration, velocity and displacement"
+},
+"Q133": {
+"id": "pyq-jm-2026-04-06-s1-q29",
+"year": "2026",
+"skill": "Pseudo force: effective gravity and a block on an accelerating or free wedge"
+},
+"Q134": {
+"id": "pyq-jm-2026-04-06-s2-phy-44",
+"year": "2026",
+"skill": "Atwood machine: two masses or a uniform chain over a pulley"
+},
+"Q135": {
+"id": "pyq-jm-2026-04-06-s2-phy-46",
+"year": "2026",
+"skill": "Block on an incline: acceleration, \u03bc from motion and the force that just moves or holds it"
+},
+"Q136": {
+"id": "pyq-jm-2026-04-08-s2-phy-28",
+"year": "2026",
+"skill": "Pseudo force: effective gravity and a block on an accelerating or free wedge"
+}
+}

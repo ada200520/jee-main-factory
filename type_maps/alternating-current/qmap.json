@@ -1,0 +1,742 @@
+{
+"Q001": {
+"id": "jee-hostserver001-nPwDAPpBUUrYKsRB",
+"year": "2002",
+"skill": "Power factor and wattless current"
+},
+"Q002": {
+"id": "jee-hostserver001-8CMiNsI8xNXYas3C",
+"year": "2003",
+"skill": "Energy in LC oscillations: exchange between electric and magnetic fields"
+},
+"Q003": {
+"id": "jee-hostserver001-lydY8ehUtKC26aZ0",
+"year": "2004",
+"skill": "Voltages across R, L and C: voltmeter readings and unknown components"
+},
+"Q004": {
+"id": "jee-hostserver001-oi26w9o1iXOCTXgv",
+"year": "2004",
+"skill": "Average and rms value of a sinusoidal current or voltage"
+},
+"Q005": {
+"id": "jee-hostserver001-YEww4HpdQL4O8otA",
+"year": "2005",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q006": {
+"id": "jee-hostserver001-uRbFUgJGpog2DiZu",
+"year": "2005",
+"skill": "Phase of current and voltage, and phasor diagrams"
+},
+"Q007": {
+"id": "jee-hostserver001-ASzIjiBCgAA6c2TN",
+"year": "2006",
+"skill": "Voltages at resonance and quality factor Q"
+},
+"Q008": {
+"id": "jee-hostserver001-miSvleiDv9GBrw0o",
+"year": "2006",
+"skill": "AC generator: emf of a rotating coil"
+},
+"Q009": {
+"id": "jee-hostserver001-9dRlbRiHU2IJPiTo",
+"year": "2009",
+"skill": "Growth of current in an LR circuit"
+},
+"Q010": {
+"id": "jee-hostserver001-99RX6CCpD5rzXB9z",
+"year": "2010",
+"skill": "Initial and final behaviour of circuits with inductors and capacitors on switching"
+},
+"Q011": {
+"id": "jee-hostserver001-2QQCcZVecU4BTX9W",
+"year": "2011",
+"skill": "Charging and discharging of a capacitor through a resistor (RC circuit)"
+},
+"Q012": {
+"id": "jee-hostserver001-qbVVQJ5xx7tlSAN0",
+"year": "2011",
+"skill": "Energy in LC oscillations: exchange between electric and magnetic fields"
+},
+"Q013": {
+"id": "jee-hostserver001-77IfQmGHKpIKU2PC",
+"year": "2013",
+"skill": "Charging and discharging of a capacitor through a resistor (RC circuit)"
+},
+"Q014": {
+"id": "jee-hostserver001-z6vlUAAY4ivffbsW",
+"year": "2014",
+"skill": "Decay of current in an LR circuit"
+},
+"Q015": {
+"id": "jee-hostserver001-h17MQANUOWM7bVSn9Bq9s",
+"year": "2016",
+"skill": "Series LR and RC circuits in AC: impedance, current and phase angle"
+},
+"Q016": {
+"id": "jee-hostserver001-LErmRAs7aPfk9kZnjbEJN",
+"year": "2018",
+"skill": "Energy in LC oscillations: exchange between electric and magnetic fields"
+},
+"Q017": {
+"id": "jee-hostserver001-wfr9c3vxd7eO8KhD",
+"year": "2018",
+"skill": "Power factor and wattless current"
+},
+"Q018": {
+"id": "jee-hostserver001-2kCrUXgD1yzCfozAGg18hoxe66ijvzt10aj",
+"year": "2019",
+"skill": "Ideal transformer: turns ratio, voltage and current"
+},
+"Q019": {
+"id": "jee-hostserver001-K5I4kHCDK9VBY64KG53rsa0w2w9jwzhfdkz",
+"year": "2019",
+"skill": "Growth of current in an LR circuit"
+},
+"Q020": {
+"id": "jee-hostserver001-kOvprkYFwIeXUlt3fP03J",
+"year": "2019",
+"skill": "Heat produced by an AC source in a resistor"
+},
+"Q021": {
+"id": "jee-hostserver001-qfDj6DNEGPaAx4oS19SbE",
+"year": "2019",
+"skill": "Series LR and RC circuits in AC: impedance, current and phase angle"
+},
+"Q022": {
+"id": "pyq-jm-2019-01-09-s2-phy-23",
+"year": "2019",
+"skill": "Efficiency and energy losses of a real transformer"
+},
+"Q023": {
+"id": "jee-hostserver001-44MzeCC1nuPxzqf3q5jgy2xukf15pezu",
+"year": "2020",
+"skill": "Heat produced by an AC source in a resistor"
+},
+"Q024": {
+"id": "jee-hostserver001-daWQCwZz5379riDFnM7k9k2k5dolaqg",
+"year": "2020",
+"skill": "Damped and forced oscillations: damping, amplitude decay and driven resonance"
+},
+"Q025": {
+"id": "jee-hostserver001-ftYWCKEbBX1ANDU6Gijgy2xukg0kk5t5",
+"year": "2020",
+"skill": "Power factor and wattless current"
+},
+"Q026": {
+"id": "jee-hostserver001-qefVorS2uEXC7q9z647k9k2k5l5yars",
+"year": "2020",
+"skill": "Series LCR circuit: impedance, current amplitude and phase angle"
+},
+"Q027": {
+"id": "jee-hostserver001-wMxJsw83Tk4t09PURnjgy2xukfajdg43",
+"year": "2020",
+"skill": "Growth of current in an LR circuit"
+},
+"Q028": {
+"id": "pyq-jm-2020-09-06-s1-q14",
+"year": "2020",
+"skill": "Voltages at resonance and quality factor Q"
+},
+"Q029": {
+"id": "jee-hostserver001-1krpqcms4",
+"year": "2021",
+"skill": "Series LCR circuit: impedance, current amplitude and phase angle"
+},
+"Q030": {
+"id": "jee-hostserver001-1krqbc8pz",
+"year": "2021",
+"skill": "Series LCR circuit: impedance, current amplitude and phase angle"
+},
+"Q031": {
+"id": "jee-hostserver001-1krqf6xhj",
+"year": "2021",
+"skill": "Average power in a series AC circuit: P=Vrms Irms cos\u03c6"
+},
+"Q032": {
+"id": "jee-hostserver001-1krumw6ux",
+"year": "2021",
+"skill": "Decay of current in an LR circuit"
+},
+"Q033": {
+"id": "jee-hostserver001-1krw8vbh1",
+"year": "2021",
+"skill": "Equation of an alternating current: peak, frequency, phase and time to reach a value"
+},
+"Q034": {
+"id": "jee-hostserver001-1kryx1618",
+"year": "2021",
+"skill": "Series LR and RC circuits in AC: impedance, current and phase angle"
+},
+"Q035": {
+"id": "jee-hostserver001-1ks17s7bk",
+"year": "2021",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q036": {
+"id": "jee-hostserver001-1ktabwe96",
+"year": "2021",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q037": {
+"id": "jee-hostserver001-1ktbriwma",
+"year": "2021",
+"skill": "Series LCR circuit: impedance, current amplitude and phase angle"
+},
+"Q038": {
+"id": "jee-hostserver001-1ktfodray",
+"year": "2021",
+"skill": "Power factor and wattless current"
+},
+"Q039": {
+"id": "jee-hostserver001-8CPmBDixfWDFHXnbW51klriszba",
+"year": "2021",
+"skill": "Ideal transformer: turns ratio, voltage and current"
+},
+"Q040": {
+"id": "jee-hostserver001-8OGOKavxUO7OfLwZaI1klt2p82o",
+"year": "2021",
+"skill": "AC devices: choke coil, rectifier and stabilizer"
+},
+"Q041": {
+"id": "jee-hostserver001-8vt2YCngI2nQxFRMNo1klukf8rq",
+"year": "2021",
+"skill": "Series LCR circuit: impedance, current amplitude and phase angle"
+},
+"Q042": {
+"id": "jee-hostserver001-MPaJt6x2pBRCtKDVY91kmj28zdc",
+"year": "2021",
+"skill": "RMS value of mixed and non-sinusoidal waveforms"
+},
+"Q043": {
+"id": "jee-hostserver001-SqC8mex5Z0YEMvwrZ81kltjmg8c",
+"year": "2021",
+"skill": "Voltages at resonance and quality factor Q"
+},
+"Q044": {
+"id": "jee-hostserver001-VF3xHLQMu4uzx3s5Dr1kmkrhkv9",
+"year": "2021",
+"skill": "Bandwidth, half-power frequencies and sharpness of resonance"
+},
+"Q045": {
+"id": "jee-hostserver001-azQBwvklhqtxqqn4pP1kltha5wu",
+"year": "2021",
+"skill": "RMS value of mixed and non-sinusoidal waveforms"
+},
+"Q046": {
+"id": "jee-hostserver001-bjXPIxd9tlzVZDL10y1kmipnmkp",
+"year": "2021",
+"skill": "Ideal transformer: turns ratio, voltage and current"
+},
+"Q047": {
+"id": "jee-hostserver001-drcpQeI6nE0zuYmBRD1kmlvm9lc",
+"year": "2021",
+"skill": "Power factor and wattless current"
+},
+"Q048": {
+"id": "jee-hostserver001-gQhRMzmtxQbTm9HQHU1kmkrijd1",
+"year": "2021",
+"skill": "Equation of an alternating current: peak, frequency, phase and time to reach a value"
+},
+"Q049": {
+"id": "jee-hostserver001-nH2aE2MWNH3oD5egKk1klrymbpp",
+"year": "2021",
+"skill": "Initial and final behaviour of circuits with inductors and capacitors on switching"
+},
+"Q050": {
+"id": "jee-hostserver001-rZe3uUOxwxTFT9b0EE1klrz9r98",
+"year": "2021",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q051": {
+"id": "jee-hostserver001-sllZCVBCjsoJIpQFaK1kmhpj37e",
+"year": "2021",
+"skill": "Average power in a series AC circuit: P=Vrms Irms cos\u03c6"
+},
+"Q052": {
+"id": "pyq-jm-2021-02-24-s1-q26",
+"year": "2021",
+"skill": "Voltages at resonance and quality factor Q"
+},
+"Q053": {
+"id": "pyq-jm-2021-02-24-s2-q28",
+"year": "2021",
+"skill": "Average power in a series AC circuit: P=Vrms Irms cos\u03c6"
+},
+"Q054": {
+"id": "pyq-jm-2021-02-25-s2-q12",
+"year": "2021",
+"skill": "Changing, adding or removing a component: new current, impedance and phase"
+},
+"Q055": {
+"id": "pyq-jm-2021-03-16-s1-q08",
+"year": "2021",
+"skill": "Charging and discharging of a capacitor through a resistor (RC circuit)"
+},
+"Q056": {
+"id": "pyq-jm-2021-03-17-s2-q07",
+"year": "2021",
+"skill": "Phase of current and voltage, and phasor diagrams"
+},
+"Q057": {
+"id": "pyq-jm-2021-03-17-s2-q08",
+"year": "2021",
+"skill": "Inductive and capacitive reactance in a purely inductive or capacitive circuit"
+},
+"Q058": {
+"id": "pyq-jm-2021-03-18-s1-q26",
+"year": "2021",
+"skill": "Charging and discharging of a capacitor through a resistor (RC circuit)"
+},
+"Q059": {
+"id": "pyq-jm-2021-07-22-s2-q04",
+"year": "2021",
+"skill": "Phase of current and voltage, and phasor diagrams"
+},
+"Q060": {
+"id": "pyq-jm-2021-07-22-s2-q16",
+"year": "2021",
+"skill": "Phase of current and voltage, and phasor diagrams"
+},
+"Q061": {
+"id": "pyq-jm-2021-07-25-s2-q25",
+"year": "2021",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q062": {
+"id": "pyq-jm-2021-07-27-s1-phy-02",
+"year": "2021",
+"skill": "Initial and final behaviour of circuits with inductors and capacitors on switching"
+},
+"Q063": {
+"id": "pyq-jm-2021-08-27-s1-q28",
+"year": "2021",
+"skill": "RMS value of mixed and non-sinusoidal waveforms"
+},
+"Q064": {
+"id": "pyq-jm-2021-08-31-s1-q08",
+"year": "2021",
+"skill": "Series LCR circuit: impedance, current amplitude and phase angle"
+},
+"Q065": {
+"id": "pyq-jm-2021-08-31-s2-q28",
+"year": "2021",
+"skill": "Effect of source frequency on impedance, current and nature of a series circuit"
+},
+"Q066": {
+"id": "jee-hostserver001-1l54x17ph",
+"year": "2022",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q067": {
+"id": "jee-hostserver001-1l56afv0x",
+"year": "2022",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q068": {
+"id": "jee-hostserver001-1l56v40l0",
+"year": "2022",
+"skill": "Growth of current in an LR circuit"
+},
+"Q069": {
+"id": "jee-hostserver001-1l57q0r56",
+"year": "2022",
+"skill": "Equation of an alternating current: peak, frequency, phase and time to reach a value"
+},
+"Q070": {
+"id": "jee-hostserver001-1l59p78c8",
+"year": "2022",
+"skill": "Series LCR circuit: impedance, current amplitude and phase angle"
+},
+"Q071": {
+"id": "jee-hostserver001-1l5aknwm4",
+"year": "2022",
+"skill": "Power factor and wattless current"
+},
+"Q072": {
+"id": "jee-hostserver001-1l5bbu66y",
+"year": "2022",
+"skill": "Power factor and wattless current"
+},
+"Q073": {
+"id": "jee-hostserver001-1l5c3toi9",
+"year": "2022",
+"skill": "Equation of an alternating current: peak, frequency, phase and time to reach a value"
+},
+"Q074": {
+"id": "jee-hostserver001-1l5w3onnm",
+"year": "2022",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q075": {
+"id": "jee-hostserver001-1l6f4u1ke",
+"year": "2022",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q076": {
+"id": "jee-hostserver001-1l6jj63xi",
+"year": "2022",
+"skill": "Series LCR circuit: impedance, current amplitude and phase angle"
+},
+"Q077": {
+"id": "jee-hostserver001-1l6knirm5",
+"year": "2022",
+"skill": "Effect of source frequency on impedance, current and nature of a series circuit"
+},
+"Q078": {
+"id": "jee-hostserver001-1l6mao9vk",
+"year": "2022",
+"skill": "Inductive and capacitive reactance in a purely inductive or capacitive circuit"
+},
+"Q079": {
+"id": "jee-hostserver001-1l6mbcsqo",
+"year": "2022",
+"skill": "Bandwidth, half-power frequencies and sharpness of resonance"
+},
+"Q080": {
+"id": "jee-hostserver001-1l6nsrt1d",
+"year": "2022",
+"skill": "Ideal transformer: turns ratio, voltage and current"
+},
+"Q081": {
+"id": "jee-hostserver001-1l6p51yr7",
+"year": "2022",
+"skill": "Inductive and capacitive reactance in a purely inductive or capacitive circuit"
+},
+"Q082": {
+"id": "jee-hostserver001-1l6p56ir0",
+"year": "2022",
+"skill": "Growth of current in an LR circuit"
+},
+"Q083": {
+"id": "jee-hostserver001-1l6rgzf86",
+"year": "2022",
+"skill": "Series LR and RC circuits in AC: impedance, current and phase angle"
+},
+"Q084": {
+"id": "jee-hostserver001-1l6rj1imr",
+"year": "2022",
+"skill": "LC oscillations: charge, current and frequency"
+},
+"Q085": {
+"id": "pyq-jm-2022-06-24-s1-phy-24",
+"year": "2022",
+"skill": "Inductive and capacitive reactance in a purely inductive or capacitive circuit"
+},
+"Q086": {
+"id": "pyq-jm-2022-06-25-s2-phy-29",
+"year": "2022",
+"skill": "Series LCR circuit: impedance, current amplitude and phase angle"
+},
+"Q087": {
+"id": "pyq-jm-2022-06-26-s1-phy-29",
+"year": "2022",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q088": {
+"id": "pyq-jm-2022-06-29-s1-phy-10",
+"year": "2022",
+"skill": "Effect of source frequency on impedance, current and nature of a series circuit"
+},
+"Q089": {
+"id": "pyq-jm-2022-07-25-s1-phy-12",
+"year": "2022",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q090": {
+"id": "pyq-jm-2022-07-26-s1-phy-07",
+"year": "2022",
+"skill": "Changing, adding or removing a component: new current, impedance and phase"
+},
+"Q091": {
+"id": "pyq-jm-2022-07-26-s1-phy-27",
+"year": "2022",
+"skill": "Effect of source frequency on impedance, current and nature of a series circuit"
+},
+"Q092": {
+"id": "jee-hostserver001-1ldnybebc",
+"year": "2023",
+"skill": "AC generator: emf of a rotating coil"
+},
+"Q093": {
+"id": "jee-hostserver001-1ldohdscu",
+"year": "2023",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q094": {
+"id": "jee-hostserver001-1ldpm229z",
+"year": "2023",
+"skill": "Inductive and capacitive reactance in a purely inductive or capacitive circuit"
+},
+"Q095": {
+"id": "jee-hostserver001-1ldpng9k5",
+"year": "2023",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q096": {
+"id": "jee-hostserver001-1ldsbiyqa",
+"year": "2023",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q097": {
+"id": "jee-hostserver001-1ldui18qn",
+"year": "2023",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q098": {
+"id": "jee-hostserver001-1ldujqk2f",
+"year": "2023",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q099": {
+"id": "jee-hostserver001-1lgp0cep6",
+"year": "2023",
+"skill": "Power factor and wattless current"
+},
+"Q100": {
+"id": "jee-hostserver001-1lgrjkmq5",
+"year": "2023",
+"skill": "Effect of source frequency on impedance, current and nature of a series circuit"
+},
+"Q101": {
+"id": "jee-hostserver001-1lgsxsb8o",
+"year": "2023",
+"skill": "Self-inductance and energy stored in an inductor"
+},
+"Q102": {
+"id": "jee-hostserver001-1lgyf3l3z",
+"year": "2023",
+"skill": "Average power in a series AC circuit: P=Vrms Irms cos\u03c6"
+},
+"Q103": {
+"id": "jee-hostserver001-1lh02oh0z",
+"year": "2023",
+"skill": "LC oscillations: charge, current and frequency"
+},
+"Q104": {
+"id": "jee-hostserver001-1lh26dblz",
+"year": "2023",
+"skill": "Ideal transformer: turns ratio, voltage and current"
+},
+"Q105": {
+"id": "jee-hostserver001-1lh2zyj8b",
+"year": "2023",
+"skill": "Inductive and capacitive reactance in a purely inductive or capacitive circuit"
+},
+"Q106": {
+"id": "jee-hostserver001-ldo77jpr",
+"year": "2023",
+"skill": "Inductive and capacitive reactance in a purely inductive or capacitive circuit"
+},
+"Q107": {
+"id": "jee-hostserver001-ldo7gfpq",
+"year": "2023",
+"skill": "Series LCR circuit: impedance, current amplitude and phase angle"
+},
+"Q108": {
+"id": "jee-hostserver001-ldqw2z2d",
+"year": "2023",
+"skill": "AC generator: emf of a rotating coil"
+},
+"Q109": {
+"id": "jee-hostserver001-1lsg5jie1",
+"year": "2024",
+"skill": "Equation of an alternating current: peak, frequency, phase and time to reach a value"
+},
+"Q110": {
+"id": "jee-hostserver001-1lsg6y28g",
+"year": "2024",
+"skill": "Efficiency and energy losses of a real transformer"
+},
+"Q111": {
+"id": "jee-hostserver001-1lsgd2r5a",
+"year": "2024",
+"skill": "Power factor and wattless current"
+},
+"Q112": {
+"id": "jee-hostserver001-jaoe38c1lscp19dg",
+"year": "2024",
+"skill": "Ideal transformer: turns ratio, voltage and current"
+},
+"Q113": {
+"id": "jee-hostserver001-jaoe38c1lsd7vbge",
+"year": "2024",
+"skill": "Average power in a series AC circuit: P=Vrms Irms cos\u03c6"
+},
+"Q114": {
+"id": "jee-hostserver001-jaoe38c1lsf15ms4",
+"year": "2024",
+"skill": "LC oscillations: charge, current and frequency"
+},
+"Q115": {
+"id": "jee-hostserver001-jaoe38c1lsflvkm7",
+"year": "2024",
+"skill": "Average power in a series AC circuit: P=Vrms Irms cos\u03c6"
+},
+"Q116": {
+"id": "jee-hostserver001-lsbl8966",
+"year": "2024",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q117": {
+"id": "jee-hostserver001-luxwco8e",
+"year": "2024",
+"skill": "Average power in a series AC circuit: P=Vrms Irms cos\u03c6"
+},
+"Q118": {
+"id": "jee-hostserver001-luz2u3rd",
+"year": "2024",
+"skill": "Inductive and capacitive reactance in a purely inductive or capacitive circuit"
+},
+"Q119": {
+"id": "jee-hostserver001-luz2umql",
+"year": "2024",
+"skill": "Series LR and RC circuits in AC: impedance, current and phase angle"
+},
+"Q120": {
+"id": "jee-hostserver001-lv0vxltl",
+"year": "2024",
+"skill": "Phase of current and voltage, and phasor diagrams"
+},
+"Q121": {
+"id": "jee-hostserver001-lv0vy1s1",
+"year": "2024",
+"skill": "RMS value of mixed and non-sinusoidal waveforms"
+},
+"Q122": {
+"id": "jee-hostserver001-lv3ve9g6",
+"year": "2024",
+"skill": "Voltages across R, L and C: voltmeter readings and unknown components"
+},
+"Q123": {
+"id": "jee-hostserver001-lv3veaqd",
+"year": "2024",
+"skill": "Inductive and capacitive reactance in a purely inductive or capacitive circuit"
+},
+"Q124": {
+"id": "jee-hostserver001-lv5gst30",
+"year": "2024",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q125": {
+"id": "jee-hostserver001-lvc57cv4",
+"year": "2024",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q126": {
+"id": "jee-hostserver001-lvc57i2g",
+"year": "2024",
+"skill": "Average power in a series AC circuit: P=Vrms Irms cos\u03c6"
+},
+"Q127": {
+"id": "pyq-jm-2024-01-27-s2-phy-60",
+"year": "2024",
+"skill": "Power factor and wattless current"
+},
+"Q128": {
+"id": "pyq-jm-2024-01-30-s1-phy-11",
+"year": "2024",
+"skill": "Ideal transformer: turns ratio, voltage and current"
+},
+"Q129": {
+"id": "pyq-jm-2024-04-05-s1-phy-28",
+"year": "2024",
+"skill": "Voltages across R, L and C: voltmeter readings and unknown components"
+},
+"Q130": {
+"id": "pyq-jm-2024-04-05-s2-phy-10",
+"year": "2024",
+"skill": "Inductive and capacitive reactance in a purely inductive or capacitive circuit"
+},
+"Q131": {
+"id": "pyq-jm-2024-04-06-s2-phy-22",
+"year": "2024",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q132": {
+"id": "jee-hostserver001-m6rp63n1",
+"year": "2025",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q133": {
+"id": "jee-hostserver001-m6ulvdsr",
+"year": "2025",
+"skill": "RMS value of mixed and non-sinusoidal waveforms"
+},
+"Q134": {
+"id": "jee-hostserver001-m9e5j7v1",
+"year": "2025",
+"skill": "RMS value of mixed and non-sinusoidal waveforms"
+},
+"Q135": {
+"id": "jee-hostserver001-m9ej4rlu",
+"year": "2025",
+"skill": "Average power in a series AC circuit: P=Vrms Irms cos\u03c6"
+},
+"Q136": {
+"id": "jee-hostserver001-m9ghxmda",
+"year": "2025",
+"skill": "Equation of an alternating current: peak, frequency, phase and time to reach a value"
+},
+"Q137": {
+"id": "jee-hostserver001-m9gxgeik",
+"year": "2025",
+"skill": "Average and rms value of a sinusoidal current or voltage"
+},
+"Q138": {
+"id": "jee2025-jee_main_2025_2301_s2_q47",
+"year": "2025",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q139": {
+"id": "pyq-jm-2025-01-29-s1-phy-07",
+"year": "2025",
+"skill": "AC devices: choke coil, rectifier and stabilizer"
+},
+"Q140": {
+"id": "pyq-jm-2025-04-04-s2-phy-23",
+"year": "2025",
+"skill": "Series LR and RC circuits in AC: impedance, current and phase angle"
+},
+"Q141": {
+"id": "pyq-jm-2025-04-07-s1-phy-21",
+"year": "2025",
+"skill": "Phase of current and voltage, and phasor diagrams"
+},
+"Q142": {
+"id": "pyq-jm-2026-01-21-s2-q39",
+"year": "2026",
+"skill": "Energy in LC oscillations: exchange between electric and magnetic fields"
+},
+"Q143": {
+"id": "pyq-jm-2026-01-23-s1-q47",
+"year": "2026",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q144": {
+"id": "pyq-jm-2026-01-24-s1-q28",
+"year": "2026",
+"skill": "Power factor and wattless current"
+},
+"Q145": {
+"id": "pyq-jm-2026-01-28-s1-q26",
+"year": "2026",
+"skill": "RMS value of mixed and non-sinusoidal waveforms"
+},
+"Q146": {
+"id": "pyq-jm-2026-04-05-s2-q48",
+"year": "2026",
+"skill": "Resonant frequency and tuning: \u03c90=1/\u221a(LC)"
+},
+"Q147": {
+"id": "pyq-jm-2026-04-06-s1-q43",
+"year": "2026",
+"skill": "Growth of current in an LR circuit"
+},
+"Q148": {
+"id": "pyq-jm-2026-04-06-s1-q45",
+"year": "2026",
+"skill": "Power factor and wattless current"
+}
+}

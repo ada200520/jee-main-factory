@@ -1,0 +1,2344 @@
+{
+ "chapter": "Laws of Motion",
+ "subject": "Physics",
+ "slug": "laws-of-motion",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Splits: LM04 (F(t) vs F(v)/F(x)), LM07 (balloon upthrust), LM15 (belt), LM19 (curved surface), LM20 (horizontal pseudo force: both hard 2026 items). Moves: Q029/Q034 time-ratio into LM17, Q083 into LM09, Q003 into LM01, Q076 into LM10 (LM11 now static friction self-adjusting). Added rotor (Q125, Q130), banked road with friction and string-cut spring. test_count 3-4 fixed to 2. Recoil/explosion and impulse rebound are in the rotational-motion map (RM08, RM06a); non-uniform circular motion and banking PYQs sit in the motion-in-a-plane pool, which needs its own map. Unsure: rocket/dust sweep (LM05) after rationalisation, kept. LM26/LM27 are circular kinematics Bhokal filed here. Teacher check: LM08 kept apart from LM09 (asked 4 times).",
+ "held_out_fit": "11/13 = 84.6%",
+ "n_types": 39,
+ "n_questions_placed": 136,
+ "warnings": [],
+ "types": [
+  {
+   "id": "LM01",
+   "name": "Zero net force: a support or a light link carries the whole load (first and third laws)",
+   "deciding_idea": "At rest or at constant velocity the net force is zero, so a support or a light link (spring balance, chain) passes on the whole weight below it, and the total contact force on a body equals its weight",
+   "trap": "Splitting the load between two balances in series, leaving out the chain's own weight, or giving only the normal reaction as the contact force on a rough slope",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Newton's laws, lifts and equilibrium",
+   "subtopic": "Newton's first and third laws: free-body diagram, inertia and action–reaction pairs",
+   "variants": [
+    "two light spring balances hung in series: both read the full weight",
+    "chain of mass m carrying a weight W: the branch pulls with W + mg",
+    "block sliding at constant velocity down a rough incline: total contact force = mg",
+    "action-reaction pairs act on different bodies and never cancel"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2003": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.056,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6kmgbm9",
+    "jee-hostserver001-lvb29599",
+    "jee-hostserver001-Ins6qPffV9dWXmB1"
+   ],
+   "bhokal_topic": "Newton's laws, lifts and equilibrium",
+   "bhokal_subtopic": "Newton's first and third laws: free-body diagram, inertia and action–reaction pairs",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lvb29599",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lvb29599"
+   }
+  },
+  {
+   "id": "LM02",
+   "name": "Constant net force: a = F/m, then kinematics (vector force by components)",
+   "deciding_idea": "a = F/m, then use kinematics; with a vector force handle i, j (k) separately and add vectors for the net force",
+   "trap": "Using the force magnitude where a component is needed; forgetting the force stops (new motion with the old speed)",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Newton's laws, lifts and equilibrium",
+   "subtopic": "Second law with a constant force: acceleration, velocity and displacement",
+   "variants": [
+    "level 1: net of two vector forces, acceleration",
+    "level 2: vector force from rest, position r = (1/2) a t^2 by components (ratio a/b of coordinates)",
+    "level 2: bullet stopped in a wall or block by a mean resistance",
+    "level 2: body moving in the xy-plane enters a constant force along z: components independent",
+    "level 3: force acts for a time, then ceases and the body coasts a given distance"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 10,
+   "n_2019_26": 10,
+   "years": {
+    "2019": 1,
+    "2021": 4,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.332,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0IWF3lt2qg3jMHJA7D3rsa0w2w9jwzhb4yb",
+    "jee-hostserver001-01alN6iufAWi8etiNE1kmks3t98",
+    "jee-hostserver001-0jRvuUta5DawVBBzDm1kltk07z8",
+    "jee-hostserver001-1krw6mhih",
+    "jee-hostserver001-9fCSuMy5gG5HdR8mm21kmipz2gi",
+    "jee-hostserver001-1l5alhxl9",
+    "jee-hostserver001-1lds9gcsm",
+    "jee-hostserver001-lsamcmv7",
+    "jee-hostserver001-m9do23fv",
+    "pyq-jm-2026-04-04-s2-q28"
+   ],
+   "bhokal_topic": "Newton's laws, lifts and equilibrium",
+   "bhokal_subtopic": "Second law with a constant force: acceleration, velocity and displacement",
+   "topic_source": "model",
+   "n_real_19_26": 10,
+   "real_levels": {
+    "easy": 9,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 10 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-1lds9gcsm",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-04-s2-q28",
+    "medium": "jee-hostserver001-1lds9gcsm"
+   }
+  },
+  {
+   "id": "LM03",
+   "name": "Force from a given motion (F = ma, F = dp/dt, F = -kx)",
+   "deciding_idea": "Differentiate the given v(t), x(t), p(t) or v(x) (a = v dv/dx) to get acceleration or force",
+   "trap": "Using v/x directly, or v dv/dx wrongly",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Newton's laws, lifts and equilibrium",
+   "subtopic": "Second law with a variable force: F = dp/dt and force depending on velocity or position",
+   "variants": [
+    "v(t) vector, force at an instant",
+    "v(x) = k sqrt(x): a = v dv/dx",
+    "momentum p(t) given as vector; force and angle to p",
+    "F = -kx initial acceleration"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2005": 1,
+    "2023": 2,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.673,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-9ZfE7PONnMRU4a6X",
+    "jee-hostserver001-1lgswyy0y",
+    "jee-hostserver001-1lh01adu4",
+    "jee-hostserver001-lv9s20sm",
+    "jee-hostserver001-m9ejm6t2"
+   ],
+   "bhokal_topic": "Newton's laws, lifts and equilibrium",
+   "bhokal_subtopic": "Second law with a variable force: F = dp/dt and force depending on velocity or position",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 1,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9ejm6t2",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lh01adu4",
+    "medium": "jee-hostserver001-m9ejm6t2"
+   }
+  },
+  {
+   "id": "LM04a",
+   "name": "Time-dependent force F(t): integrate for velocity and position",
+   "deciding_idea": "dv = F(t) dt / m: integrate once for velocity (the impulse) and again for position, component by component",
+   "trap": "Using v = at with an instantaneous a; forgetting the starting values; mixing up the i and j components",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Newton's laws, lifts and equilibrium",
+   "subtopic": "Second law with a variable force: F = dp/dt and force depending on velocity or position",
+   "variants": [
+    "F = F0[1 - ((t - T)/T)^2] from rest: speed when the force stops",
+    "vector force F = (4t^3 i - 3t j) from the origin: v and r after 2 s"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.578,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ks19p4v2",
+    "pyq-jm-2026-01-21-s1-q38"
+   ],
+   "bhokal_topic": "Impulse and momentum",
+   "bhokal_subtopic": "Impulse and average force: J = FΔt = Δp",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s1-q38",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/pyq-jm-2026-01-21-s1-q38.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s1-q38"
+   }
+  },
+  {
+   "id": "LM04b",
+   "name": "Force depending on velocity or position: separate variables and integrate",
+   "deciding_idea": "Write m dv/dt = F(v) or m v dv/dx = F(x), separate the variables and integrate with the right limits",
+   "trap": "Treating the force as constant; using dv/dt where v dv/dx is needed; wrong sign of drag on the way up",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Newton's laws, lifts and equilibrium",
+   "subtopic": "Second law with a variable force: F = dp/dt and force depending on velocity or position",
+   "variants": [
+    "level 3: damping force proportional to x^2: distance where the particle stops",
+    "level 4 (hard): ball thrown up with drag m k v^2: maximum height (log) or time to the top (arctan)",
+    "level 4 (hard): force k(v_y i + v_x j): which quantity stays constant",
+    "level 4 (hard): empirical law F = R v / t^2 from rest: which plot is a straight line"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2016": 1,
+    "2019": 1,
+    "2020": 2,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 1.169,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-kQ3gPFzGjReG6774CXwiX",
+    "jee-hostserver001-mmMYBOLq3HtxZ5llhX18hoxe66ijvzmxskq",
+    "jee-hostserver001-SKiYDsQD4Ct55N6cgGjgy2xukg0ikgo3",
+    "jee-hostserver001-ulxLHuLXJPG9A6mOXgjgy2xukfaiunlm",
+    "jee-hostserver001-SnyVgljqbBEkhYYC5Y1klrnkrah"
+   ],
+   "bhokal_topic": "Newton's laws, lifts and equilibrium",
+   "bhokal_subtopic": "Second law with a variable force: F = dp/dt and force depending on velocity or position",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: level 3: damping force proportional to x^2: distance where the particle stops; level 4 (hard): ball thrown up with drag m k v^2: maximum height (log) or time to the top (arctan); level 4 (hard): force k(v_y i + v_x j): which quantity stays constant; level 4 (hard): empirical law F = R v / t^2 from rest: which plot is a straight line",
+   "anchor": "jee-hostserver001-SnyVgljqbBEkhYYC5Y1klrnkrah",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-SnyVgljqbBEkhYYC5Y1klrnkrah"
+   }
+  },
+  {
+   "id": "LM05",
+   "name": "Variable mass and continuous jets: thrust, dust sweep, water jet",
+   "deciding_idea": "F = d(mv)/dt = v dm/dt (+ m dv/dt): force from mass gained or lost per second",
+   "trap": "Using F = ma with constant m",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Impulse and momentum",
+   "subtopic": "Momentum conservation: recoil, explosions and rocket propulsion",
+   "variants": [
+    "level 2: water jet striking a block: force = (dm/dt) v, then a = F/m",
+    "level 3: rocket rate of burning for a given acceleration: u dm/dt = m(g + a)",
+    "level 4 (hard): spaceship sweeping dust with dm/dt = b v^2: deceleration = b v^3 / M"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "water jet striking a block resting on a smooth plane"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.999,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3XOkph5GPWn2fQaiPfjgy2xukfl1my99",
+    "jee-hostserver001-1ktaf4evo",
+    "pyq-jm-2022-06-29-s1-phy-11"
+   ],
+   "bhokal_topic": "Impulse and momentum",
+   "bhokal_subtopic": "Momentum conservation: recoil, explosions and rocket propulsion",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktaf4evo",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ktaf4evo",
+    "hard": "jee-hostserver001-3XOkph5GPWn2fQaiPfjgy2xukfl1my99"
+   }
+  },
+  {
+   "id": "LM06",
+   "name": "Impulse and average force: J = F dt = change in momentum",
+   "deciding_idea": "Average force = change in momentum / time; sign of velocity reversal",
+   "trap": "Using the speed, not the change of velocity (a rebound doubles it); giving the force on the hand a different size from the force on the ball",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Impulse and momentum",
+   "subtopic": "Impulse and average force: J = FΔt = Δp",
+   "variants": [
+    "catching a cricket ball in 0.1 s: average force",
+    "ball rebounding from a wall: change of momentum 2mv (oblique hit: 2mv cos theta)",
+    "force-time graph: impulse = area under it"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.28,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lsams161",
+    "jee-hostserver001-lv5gs19s"
+   ],
+   "bhokal_topic": "Impulse and momentum",
+   "bhokal_subtopic": "Impulse and average force: J = FΔt = Δp",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsams161",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsams161"
+   }
+  },
+  {
+   "id": "LM07a",
+   "name": "Apparent weight in a lift: normal reaction, spring balance, rope tension",
+   "deciding_idea": "N (or T) = m(g + a) when the acceleration is upward and m(g - a) when it is downward; the sign comes from the acceleration, not the velocity",
+   "trap": "Taking the sign from the direction of motion; uniform velocity still means true weight",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Newton's laws, lifts and equilibrium",
+   "subtopic": "Vertical acceleration: apparent weight in a lift and tension in a lifting rope",
+   "variants": [
+    "person on a spring balance in a lift descending with a",
+    "block presses with a quarter of its weight: a = 3g/4 downward",
+    "monkey climbing down then up a rope with a breaking tension: which phase breaks it",
+    "statements: lift at uniform speed, weight loss situations",
+    "block with cylinders on a floor going down with a: normal reaction"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 17,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2003": 1,
+    "2021": 2,
+    "2022": 3,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 2.402,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-JLiClepAffsb2IFf",
+    "jee-hostserver001-UOz9RWhqE536lvPDXO1kltjjskc",
+    "jee-hostserver001-qHVZi7pLJPuEIbbja31krpn7sqv",
+    "jee-hostserver001-1l54vduhg",
+    "jee-hostserver001-1l58bbgj4",
+    "jee-hostserver001-1l6gn6xt5",
+    "jee-hostserver001-1ldyei7ng"
+   ],
+   "bhokal_topic": "Newton's laws, lifts and equilibrium",
+   "bhokal_subtopic": "Vertical acceleration: apparent weight in a lift and tension in a lifting rope",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 6,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 17,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-1ldyei7ng",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldyei7ng"
+   }
+  },
+  {
+   "id": "LM07b",
+   "name": "Balloon with a constant upthrust: mass to release for a new acceleration",
+   "deciding_idea": "The upthrust stays the same when mass is released: U - Mg = Ma and U - (M - m)g = (M - m)a'; solve for m",
+   "trap": "Changing the upthrust with the mass; using the same sign of a when the balloon turns from descending to ascending",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Newton's laws, lifts and equilibrium",
+   "subtopic": "Vertical acceleration: apparent weight in a lift and tension in a lifting rope",
+   "variants": [
+    "level 3: balloon rising with a, release mass so it rises with 3a: m = 2Ma/(3a + g)",
+    "level 4 (hard): balloon descending with a, release mass so it rises with a: m = 2Ma/(g + a)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m6rju9w4",
+    "jee2025-jee_main_2025_2801_s2_q39"
+   ],
+   "bhokal_topic": "Newton's laws, lifts and equilibrium",
+   "bhokal_subtopic": "Vertical acceleration: apparent weight in a lift and tension in a lifting rope",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m6rju9w4",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2801_s2_q39",
+    "hard": "jee-hostserver001-m6rju9w4"
+   }
+  },
+  {
+   "id": "LM08",
+   "name": "Equilibrium under a horizontal pull on a suspended mass",
+   "deciding_idea": "Vertical: T cos(theta) = mg, horizontal: F = mg tan(theta); angle from the rope geometry (midpoint, length)",
+   "trap": "Taking the tension as mg; wrong angle from rope length",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Newton's laws, lifts and equilibrium",
+   "subtopic": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces",
+   "variants": [
+    "horizontal force at the midpoint of a rope of given length",
+    "force given, find angle or tension"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "mass hanging from a rope pulled sideways at its midpoint, angle of the upper half marked"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2020": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.521,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-h0QcVTf5Eey52BkU7eJH9",
+    "jee-hostserver001-Ds2EggdH6UVePJ9Hkq7k9k2k5fauisj",
+    "pyq-jm-2022-06-27-s2-phy-21",
+    "pyq-jm-2024-04-09-s2-phy-18"
+   ],
+   "bhokal_topic": "Newton's laws, lifts and equilibrium",
+   "bhokal_subtopic": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 25,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-27-s2-phy-21",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/pyq-jm-2022-06-27-s2-phy-21.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-h0QcVTf5Eey52BkU7eJH9",
+    "medium": "pyq-jm-2022-06-27-s2-phy-21"
+   }
+  },
+  {
+   "id": "LM09",
+   "name": "Concurrent forces in equilibrium: components, Lami's theorem, removing one force",
+   "deciding_idea": "Net force is zero: resolve along two axes or use Lami's theorem; if one force is removed, the rest add up to a force equal and opposite to it",
+   "trap": "Pairing an angle with sin instead of cos; taking the resultant of the remaining forces as their arithmetic sum",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Newton's laws, lifts and equilibrium",
+   "subtopic": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces",
+   "variants": [
+    "body hung by two strings at given angles: T1 and T2",
+    "four forces at a point in equilibrium: ratio of two of them",
+    "extra force (size and angle) needed to make the net force zero",
+    "three forces in equilibrium (two perpendicular), one removed: acceleration = removed force / m",
+    "flexible chain hanging between two supports at the same level: equilibrium of each half gives the tension at the lowest point"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 50,
+    "what": "force diagram with angles marked, or a body hung by two strings at given angles"
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2002": 1,
+    "2022": 2,
+    "2023": 1,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.586,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-huSV7dTOkSwVod0A",
+    "pyq-jm-2022-07-25-s1-phy-22",
+    "pyq-jm-2022-07-25-s2-phy-05",
+    "jee-hostserver001-m9ghxmo3",
+    "pyq-jm-2025-04-02-s2-phy-07",
+    "pyq-jm-2026-01-24-s2-q36",
+    "jee-hostserver001-1lgrholky"
+   ],
+   "bhokal_topic": "Newton's laws, lifts and equilibrium",
+   "bhokal_subtopic": "Equilibrium of a particle: tension in strings, Lami's theorem and triangle of forces",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 2,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2022-07-25-s1-phy-22",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/pyq-jm-2022-07-25-s1-phy-22-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2025-04-02-s2-phy-07",
+    "medium": "pyq-jm-2022-07-25-s1-phy-22"
+   }
+  },
+  {
+   "id": "LM10",
+   "name": "Friction with kinematics on level ground: stopping, or pulled against kinetic friction",
+   "deciding_idea": "Net force = applied force minus mu_k N (friction alone when coasting, a = mu g); then the kinematics equations give the distance, time or mu",
+   "trap": "Including the mass in the stopping distance; using mu_s once the body slides; forgetting the applied force when finding mu_k",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Friction on level surfaces",
+   "subtopic": "Friction on a horizontal surface: laws of friction, push or pull and stopping",
+   "variants": [
+    "level 1: block given a speed on ice, stops in 10 s: mu",
+    "level 2: car braking with mu_k: stopping distance",
+    "level 3: 30 N pull on a 5 kg block, 50 m in 10 s from rest: mu_k"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 4,
+   "years": {
+    "2003": 1,
+    "2005": 1,
+    "2022": 1,
+    "2023": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.089,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-XBQHMXZU6eEeK9y6",
+    "jee-hostserver001-PtBYu1fTP3vvAe51",
+    "jee-hostserver001-1l5c2wdv0",
+    "jee-hostserver001-ldo6u481",
+    "jee-hostserver001-lv9s20wg",
+    "jee-hostserver001-1ldog12tq"
+   ],
+   "bhokal_topic": "Friction on level surfaces",
+   "bhokal_subtopic": "Friction on a horizontal surface: laws of friction, push or pull and stopping",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 3,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldog12tq",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv9s20wg",
+    "medium": "jee-hostserver001-1ldog12tq"
+   }
+  },
+  {
+   "id": "LM11",
+   "name": "Static friction adjusts itself; laws of friction",
+   "deciding_idea": "Below the limit, static friction equals the applied force, not mu_s N; limiting and kinetic friction depend on the surfaces and N, not on the area of contact",
+   "trap": "Writing f = mu_s N when the block has not started to slip; thinking friction grows with contact area",
+   "level": "1-2",
+   "shape": "statements",
+   "topic": "Friction on level surfaces",
+   "subtopic": "Friction on a horizontal surface: laws of friction, push or pull and stopping",
+   "variants": [
+    "block on a floor, push below mu_s m g: friction equals the push",
+    "statements on area and material dependence of static and kinetic friction; rolling < kinetic < static",
+    "graph of friction against applied force: rises along f = F, peaks at mu_s N, drops to mu_k N"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lscp0asi"
+   ],
+   "bhokal_topic": "Friction on level surfaces",
+   "bhokal_subtopic": "Friction on a horizontal surface: laws of friction, push or pull and stopping",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lscp0asi",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lscp0asi"
+   }
+  },
+  {
+   "id": "LM12",
+   "name": "Friction with a pushed or pulled force at an angle",
+   "deciding_idea": "Normal reaction changes with the angle (N = mg -/+ F sin theta); least force and the angle for motion (tan theta = mu)",
+   "trap": "Keeping N = mg",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Friction on level surfaces",
+   "subtopic": "Friction on a horizontal surface: laws of friction, push or pull and stopping",
+   "variants": [
+    "force F at angle theta, find acceleration with mu_k",
+    "minimum force to move with mu = 1/sqrt(3): tan(theta) = mu"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 50,
+    "what": "force at an angle on a block"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-5IwTAy8MTrpQTH5Vom1kmhni6x7",
+    "jee-hostserver001-j7I5v9bYH91okIx0rT1kmkccxva"
+   ],
+   "bhokal_topic": "Friction on level surfaces",
+   "bhokal_subtopic": "Friction on a horizontal surface: laws of friction, push or pull and stopping",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-j7I5v9bYH91okIx0rT1kmkccxva",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-5IwTAy8MTrpQTH5Vom1kmhni6x7",
+    "hard": "jee-hostserver001-j7I5v9bYH91okIx0rT1kmkccxva"
+   }
+  },
+  {
+   "id": "LM13",
+   "name": "Chain partly hanging over a table edge (friction)",
+   "deciding_idea": "Weight of hanging part balances limiting friction on the part on the table: mu (L - x) = x",
+   "trap": "Treating the whole chain's weight",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Friction on level surfaces",
+   "subtopic": "Friction on a horizontal surface: laws of friction, push or pull and stopping",
+   "variants": [
+    "maximum hanging length with static mu"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-25-s1-phy-21"
+   ],
+   "bhokal_topic": "Friction on level surfaces",
+   "bhokal_subtopic": "Friction on a horizontal surface: laws of friction, push or pull and stopping",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2022-06-25-s1-phy-21",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/pyq-jm-2022-06-25-s1-phy-21.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-25-s1-phy-21"
+   }
+  },
+  {
+   "id": "LM14",
+   "name": "Friction on a vertical wall",
+   "deciding_idea": "Friction balances weight; N = applied horizontal force: F = mg/mu",
+   "trap": "Writing friction = mu F when the press is above the minimum (static friction then just equals mg); forgetting that friction acts upward",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Friction on level surfaces",
+   "subtopic": "Friction on a vertical wall: blocks pressed against a wall",
+   "variants": [
+    "minimum horizontal force to hold a block on a wall"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-i3P2ASD0HG6OP48b8X1klriunvk"
+   ],
+   "bhokal_topic": "Friction on level surfaces",
+   "bhokal_subtopic": "Friction on a vertical wall: blocks pressed against a wall",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-i3P2ASD0HG6OP48b8X1klriunvk",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-i3P2ASD0HG6OP48b8X1klriunvk"
+   }
+  },
+  {
+   "id": "LM15a",
+   "name": "Stacked blocks: no-slip limit and maximum force",
+   "deciding_idea": "The block not pushed can get at most a = mu_s g from friction; the whole system moves with that a, so F_max = (m + M) mu_s g (plus floor friction if the table is rough)",
+   "trap": "Using the pushed block's mass for the limiting acceleration; forgetting the floor friction on the lower block",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Friction on level surfaces",
+   "subtopic": "Stacked blocks and moving surfaces: friction on a belt, plank or truck and the no-slip condition",
+   "variants": [
+    "level 2: force on the lower block, smooth table: maximum force to move together",
+    "level 3: force on the lower block, rough table too",
+    "level 3: force on the upper block: when do they move together, and the accelerations once it slips"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "two blocks stacked on a table, force F on one block, mu between blocks marked"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2021": 2,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.275,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Ungl4S0RSE4jxQCXmZ3rsa0w2w9jwzjnaon",
+    "pyq-jm-2021-03-17-s1-q30",
+    "pyq-jm-2021-08-26-s2-q21",
+    "pyq-jm-2022-06-27-s1-phy-04"
+   ],
+   "bhokal_topic": "Friction on level surfaces",
+   "bhokal_subtopic": "Stacked blocks and moving surfaces: friction on a belt, plank or truck and the no-slip condition",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "variety: level 2: force on the lower block, smooth table: maximum force to move together; level 3: force on the lower block, rough table too; level 3: force on the upper block: when do they move together, and the accelerations once it slips",
+   "anchor": "pyq-jm-2021-03-17-s1-q30",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/pyq-jm-2021-03-17-s1-q30-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2021-03-17-s1-q30",
+    "medium": "pyq-jm-2022-06-27-s1-phy-04"
+   }
+  },
+  {
+   "id": "LM15b",
+   "name": "Body on a moving belt or truck: friction acts until the speeds match",
+   "deciding_idea": "Kinetic friction gives the body a = mu g toward the belt's speed; it slips until the speeds are equal, slip distance relative to the belt = v^2/(2 mu g)",
+   "trap": "Taking the body's ground displacement as the slip on the belt; giving friction the direction of the belt's motion relative to the ground in the wrong frame",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Friction on level surfaces",
+   "subtopic": "Stacked blocks and moving surfaces: friction on a belt, plank or truck and the no-slip condition",
+   "variants": [
+    "bag dropped gently on a conveyor belt at 2 m/s: slip distance",
+    "box on the floor of an accelerating truck: largest acceleration without slipping, or how far it slides back"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6jh0kik"
+   ],
+   "bhokal_topic": "Friction on level surfaces",
+   "bhokal_subtopic": "Stacked blocks and moving surfaces: friction on a belt, plank or truck and the no-slip condition",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6jh0kik",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6jh0kik"
+   }
+  },
+  {
+   "id": "LM16",
+   "name": "Block on a rough incline: acceleration and mu from the slide",
+   "deciding_idea": "Down the slope a = g(sin theta - mu cos theta), up the slope the retardation is g(sin theta + mu cos theta); find mu, a or the force from the given motion",
+   "trap": "Wrong sign of friction when going up; using sin for cos",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Inclined planes, wedges and pseudo forces",
+   "subtopic": "Block on an incline: acceleration, μ from motion and the force that just moves or holds it",
+   "variants": [
+    "level 2: mu from a given acceleration down the slope (g/4 at 30 degrees, g/2 at 60 degrees)",
+    "level 3: external force to take the body up with the same acceleration",
+    "level 4 (hard): projected up one incline just to reach the top, then slides down a second incline: total time"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 33,
+    "what": "two inclined planes meeting at the top point"
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2018": 1,
+    "2022": 1,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.089,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-BuZdpmKL3tYjIoA6oPREZ",
+    "pyq-jm-2022-07-27-s2-phy-30",
+    "jee-hostserver001-1ldsoychw",
+    "jee-hostserver001-m9e5j8ub"
+   ],
+   "bhokal_topic": "Inclined planes, wedges and pseudo forces",
+   "bhokal_subtopic": "Block on an incline: acceleration, μ from motion and the force that just moves or holds it",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 33,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-m9e5j8ub",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9e5j8ub",
+    "hard": "pyq-jm-2022-07-27-s2-phy-30"
+   }
+  },
+  {
+   "id": "LM17",
+   "name": "Time ratio over the same length of incline: t is proportional to 1/sqrt(a), giving mu",
+   "deciding_idea": "Same distance from rest, so (t1/t2)^2 = a2/a1; put a = g(sin theta -/+ mu cos theta) and solve for mu",
+   "trap": "Using the time ratio instead of its square; using the same acceleration for going up and coming down",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Inclined planes, wedges and pseudo forces",
+   "subtopic": "Block on an incline: acceleration, μ from motion and the force that just moves or holds it",
+   "variants": [
+    "level 3: rough and smooth 45 degree inclines, rough takes n times as long (or 50% more, or t against t/2): mu = 1 - 1/n^2",
+    "level 3: smooth 30 degree incline takes T, rough takes alpha T",
+    "level 4 (hard): body launched up a rough incline, ascent takes half the time of descent: (sin + mu cos)/(sin - mu cos) = 4"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2018": 1,
+    "2021": 2,
+    "2023": 1,
+    "2024": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 4.475,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jq874BQpLYd6vzUxki8aa",
+    "jee-hostserver001-1ldsab6xw",
+    "jee-hostserver001-lv3ve86t",
+    "pyq-jm-2026-04-04-s1-q28",
+    "pyq-jm-2026-04-06-s2-phy-46",
+    "jee-hostserver001-1ktmuipux",
+    "jee-hostserver001-1krqehz9m"
+   ],
+   "bhokal_topic": "Inclined planes, wedges and pseudo forces",
+   "bhokal_subtopic": "Block on an incline: acceleration, μ from motion and the force that just moves or holds it",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-lv3ve86t",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-04-s1-q28",
+    "hard": "jee-hostserver001-lv3ve86t"
+   }
+  },
+  {
+   "id": "LM18",
+   "name": "Force that holds or just moves a block on an incline",
+   "deciding_idea": "Limiting friction acts down the slope when about to move up and up the slope when about to slip down; max and min force",
+   "trap": "Friction direction in the two extreme cases",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Inclined planes, wedges and pseudo forces",
+   "subtopic": "Block on an incline: acceleration, μ from motion and the force that just moves or holds it",
+   "variants": [
+    "level 2: minimum horizontal force to hold a block on a smooth incline: F = mg tan theta",
+    "level 3: small force on a block at rest on a rough incline: static friction just balances, not mu N",
+    "level 3: force to push a block down without acceleration when mu > tan theta",
+    "level 4 (hard): block stays at rest up to 2 N down and 10 N up the slope: the difference gives mg sin theta, the sum gives friction, hence mu"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 75,
+    "what": "block on incline with applied force"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 2,
+    "2022": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.079,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2019-01-09-s1-phy-05",
+    "pyq-jm-2019-01-12-s2-phy-17",
+    "pyq-jm-2022-06-25-s2-phy-23",
+    "pyq-jm-2026-01-28-s1-q43"
+   ],
+   "bhokal_topic": "Inclined planes, wedges and pseudo forces",
+   "bhokal_subtopic": "Block on an incline: acceleration, μ from motion and the force that just moves or holds it",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 75,
+   "test_count_model": 2,
+   "test_count_reason": "variety: level 2: minimum horizontal force to hold a block on a smooth incline: F = mg tan theta; level 3: small force on a block at rest on a rough incline: static friction just balances, not mu N; level 3: force to push a block down without acceleration when mu > tan theta; level 4 (hard): block stays at rest up to 2 N down and 10 N up the slope: the difference gives mg sin theta, the sum gives friction, hence mu",
+   "anchor": "pyq-jm-2022-06-25-s2-phy-23",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/pyq-jm-2022-06-25-s2-phy-23-stem.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2022-06-25-s2-phy-23",
+    "hard": "pyq-jm-2019-01-12-s2-phy-17"
+   }
+  },
+  {
+   "id": "LM19a",
+   "name": "Angle of repose on a straight incline: tan theta = mu_s",
+   "deciding_idea": "A block is just about to slide when mg sin theta = mu_s mg cos theta, so tan theta = mu_s",
+   "trap": "Using sin theta or cos theta for mu; making mu depend on the mass",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Inclined planes, wedges and pseudo forces",
+   "subtopic": "Angle of repose and limiting equilibrium on a slope or curved surface",
+   "variants": [
+    "brick begins to slide at 45 degrees: mu_s",
+    "largest angle at which a block stays at rest for a given mu"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lv2erypp"
+   ],
+   "bhokal_topic": "Inclined planes, wedges and pseudo forces",
+   "bhokal_subtopic": "Angle of repose and limiting equilibrium on a slope or curved surface",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv2erypp",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv2erypp"
+   }
+  },
+  {
+   "id": "LM19b",
+   "name": "Limiting equilibrium on a curved surface: slope dy/dx = mu",
+   "deciding_idea": "On a curve the local slope tan theta = dy/dx (or comes from the radius in a bowl); the block can rest up to where the slope equals mu, then find the height",
+   "trap": "Putting the height or x in place of the slope; forgetting the slope is a derivative",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Inclined planes, wedges and pseudo forces",
+   "subtopic": "Angle of repose and limiting equilibrium on a slope or curved surface",
+   "variants": [
+    "level 3: insect in a hemispherical ditch: height where it starts slipping",
+    "level 4 (hard): surface y = x^2/4 or y = x^3/6 with mu = 0.5: maximum height without slipping"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2014": 1,
+    "2020": 1,
+    "2021": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.299,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-BddVGW1uYyT66w17",
+    "jee-hostserver001-OSStcN4dq5uT9ZfUU3jgy2xukfrozb4z",
+    "jee-hostserver001-R4TDSdsbcq2EURGhuN1klrir6gs",
+    "jee-hostserver001-1lsg5qj2q"
+   ],
+   "bhokal_topic": "Inclined planes, wedges and pseudo forces",
+   "bhokal_subtopic": "Angle of repose and limiting equilibrium on a slope or curved surface",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lsg5qj2q",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-OSStcN4dq5uT9ZfUU3jgy2xukfrozb4z",
+    "hard": "jee-hostserver001-1lsg5qj2q"
+   }
+  },
+  {
+   "id": "LM20a",
+   "name": "Vertically accelerating frame: effective gravity g +/- a",
+   "deciding_idea": "In a lift or rocket accelerating vertically, replace g by g + a (up) or g - a (down); at uniform velocity nothing changes",
+   "trap": "Adding a pseudo force at uniform velocity; thinking the friction angle tan theta = mu changes with g_eff",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Inclined planes, wedges and pseudo forces",
+   "subtopic": "Pseudo force: effective gravity and a block on an accelerating or free wedge",
+   "variants": [
+    "ball dropped in a lift descending with a: acceleration seen from the lift and from the ground",
+    "rocket accelerating at 2g: minimum mu for an object on an incline inside (still tan theta)",
+    "incline inside a lift moving at uniform velocity: time to slide when the angle changes"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2002": 1,
+    "2016": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.522,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-diuKSXbhwS8den7U",
+    "jee-hostserver001-Xhr5sr90E677hxNpu5ZMT",
+    "jee-hostserver001-1l6kmjisk"
+   ],
+   "bhokal_topic": "Inclined planes, wedges and pseudo forces",
+   "bhokal_subtopic": "Pseudo force: effective gravity and a block on an accelerating or free wedge",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l6kmjisk",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6kmjisk"
+   }
+  },
+  {
+   "id": "LM20b",
+   "name": "Horizontally or sloping accelerating frame: pseudo force -m a0 resolved with gravity",
+   "deciding_idea": "In the accelerating frame add -m a0 opposite to the frame's acceleration, then resolve it with mg along and across the surface (or combine to a tilted g_eff)",
+   "trap": "Putting the pseudo force along the frame's acceleration; forgetting it changes the normal reaction and so the friction",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Inclined planes, wedges and pseudo forces",
+   "subtopic": "Pseudo force: effective gravity and a block on an accelerating or free wedge",
+   "variants": [
+    "level 3: wedge accelerated so a block on it does not slide: a0 = g tan theta",
+    "level 4 (hard): block sliding down a smooth incline that accelerates at a0: time to reach the bottom",
+    "level 4 (hard): bob in a car accelerating up an incline: angle of the string",
+    "level 4 (hard): two blocks over a pulley on an accelerating cube, one on a rough side face: mu or a0 for no relative motion"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 67,
+    "what": "wedge or cube with its acceleration a0 marked and the block(s) on it"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 2.828,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kth6l7u4",
+    "pyq-jm-2026-01-28-s2-q36",
+    "pyq-jm-2026-04-06-s1-q29"
+   ],
+   "bhokal_topic": "Inclined planes, wedges and pseudo forces",
+   "bhokal_subtopic": "Pseudo force: effective gravity and a block on an accelerating or free wedge",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 67,
+   "test_count_model": 2,
+   "test_count_reason": "variety: level 3: wedge accelerated so a block on it does not slide: a0 = g tan theta; level 4 (hard): block sliding down a smooth incline that accelerates at a0: time to reach the bottom; level 4 (hard): bob in a car accelerating up an incline: angle of the string; level 4 (hard): two blocks over a pulley on an accelerating cube, one on a rough side face: mu or a0 for no relative motion",
+   "anchor": "pyq-jm-2026-01-28-s2-q36",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/pyq-jm-2026-01-28-s2-q36-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-28-s2-q36"
+   }
+  },
+  {
+   "id": "LM21",
+   "name": "Hooke's law: F = kx, natural length from two loads, cut spring",
+   "deciding_idea": "Extension is proportional to tension; a spring cut into pieces has k inversely proportional to each piece's length",
+   "trap": "Assuming the cut pieces keep the old k; treating elongations at two tensions as if the natural length were known",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Connected bodies, pulleys and springs",
+   "subtopic": "Springs: Hooke's law, spring balances, series and parallel, sudden release",
+   "variants": [
+    "elongations x1 and x2 at tensions 5 N and 7 N: tension for a combined elongation",
+    "spring cut into pieces in ratio n : 1: k1/k2 = 1/n"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.21,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-lXexIz09ayYiSs8FQ73rsa0w2w9jx7ixwlm",
+    "jee2025-jee_main_2025_2301_s2_q30"
+   ],
+   "bhokal_topic": "Connected bodies, pulleys and springs",
+   "bhokal_subtopic": "Springs: Hooke's law, spring balances, series and parallel, sudden release",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2301_s2_q30",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/jee2025-jee_main_2025_2301_s2_q30.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2301_s2_q30"
+   }
+  },
+  {
+   "id": "LM22",
+   "name": "Atwood machine: two masses or a chain over a pulley",
+   "deciding_idea": "a = (m2 - m1)g/(m1 + m2), T = 2 m1 m2 g/(m1 + m2); chain: net pull is the hanging imbalance",
+   "trap": "Using the heavier weight for the tension",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Connected bodies, pulleys and springs",
+   "subtopic": "Atwood machine: two masses or a uniform chain over a pulley",
+   "variants": [
+    "m2 twice m1: acceleration",
+    "given a = g/8 or g/sqrt(2): mass ratio",
+    "uniform chain over a pulley released with length l on one side",
+    "mass released from a height over a pulley: speed on striking the ground from a and v^2 = 2ah"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 20,
+    "what": "two masses over a fixed pulley, the heavier one at a height above the ground"
+   },
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2022": 2,
+    "2024": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.349,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-07-26-s2-phy-18",
+    "pyq-jm-2022-07-28-s2-phy-04",
+    "jee-hostserver001-lvc5836l",
+    "pyq-jm-2024-04-09-s1-phy-08",
+    "pyq-jm-2026-04-06-s2-phy-44"
+   ],
+   "bhokal_topic": "Connected bodies, pulleys and springs",
+   "bhokal_subtopic": "Atwood machine: two masses or a uniform chain over a pulley",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 3,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 20,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 5 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2024-04-09-s1-phy-08",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/pyq-jm-2024-04-09-s1-phy-08.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-04-09-s1-phy-08",
+    "medium": "jee-hostserver001-lvc5836l"
+   }
+  },
+  {
+   "id": "LM23",
+   "name": "Block on a table or incline tied over a pulley to a hanging mass",
+   "deciding_idea": "Write F = ma for each body separately: common a and tension; friction included",
+   "trap": "Using the hanging weight alone as the net force of the system",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Connected bodies, pulleys and springs",
+   "subtopic": "Block on a table or incline tied over a pulley to a hanging mass",
+   "variants": [
+    "hanging 4 kg and sliding 40 kg block with mu",
+    "doubly inclined plane, both blocks on slopes with mu",
+    "block and trolley system"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "blocks on a table or wedge with pulley"
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 1.69,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-29-s2-phy-15",
+    "pyq-jm-2024-01-31-s1-phy-13",
+    "pyq-jm-2024-02-01-s1-phy-18"
+   ],
+   "bhokal_topic": "Connected bodies, pulleys and springs",
+   "bhokal_subtopic": "Block on a table or incline tied over a pulley to a hanging mass",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-02-01-s1-phy-18",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/pyq-jm-2024-02-01-s1-phy-18-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-02-01-s1-phy-18",
+    "medium": "pyq-jm-2024-01-31-s1-phy-13"
+   }
+  },
+  {
+   "id": "LM24",
+   "name": "Pulley systems: string constraints and movable pulleys",
+   "deciding_idea": "String constraint relation between accelerations (movable pulley: a1 + a2 = 2 a_pulley type); then F = ma per body",
+   "trap": "Taking all accelerations equal",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Connected bodies, pulleys and springs",
+   "subtopic": "Pulley systems: string constraints, movable pulleys and a man pulling himself up",
+   "variants": [
+    "movable pulley: block moves half (or twice) as fast as the pulley; time for a box to hit the ground",
+    "relation among a1, a2, a3, a4 in a given arrangement",
+    "three masses with a pulley on a big block: acceleration",
+    "man on a platform pulling the rope over a fixed pulley: the rope pulls the system twice"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "pulley arrangement with strings"
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.787,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-27-s2-q05",
+    "pyq-jm-2022-06-26-s2-phy-02",
+    "pyq-jm-2022-07-26-s1-phy-01",
+    "pyq-jm-2024-01-30-s1-phy-02"
+   ],
+   "bhokal_topic": "Connected bodies, pulleys and springs",
+   "bhokal_subtopic": "Pulley systems: string constraints, movable pulleys and a man pulling himself up",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 4
+   },
+   "pic_share": 100,
+   "test_count_model": 2,
+   "test_count_reason": "variety: movable pulley: block moves half (or twice) as fast as the pulley; time for a box to hit the ground; relation among a1, a2, a3, a4 in a given arrangement; three masses with a pulley on a big block: acceleration; man on a platform pulling the rope over a fixed pulley: the rope pulls the system twice",
+   "anchor": "pyq-jm-2024-01-30-s1-phy-02",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/pyq-jm-2024-01-30-s1-phy-02-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2024-01-30-s1-phy-02"
+   }
+  },
+  {
+   "id": "LM25",
+   "name": "Bodies in contact or tied together: common acceleration, tension, contact force",
+   "deciding_idea": "Common a = F/total mass; tension or contact force = F on all the bodies it pulls behind it",
+   "trap": "Using the total force on part of the system",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Connected bodies, pulleys and springs",
+   "subtopic": "Bodies in contact or tied together on a surface: common acceleration, tension and contact ...",
+   "variants": [
+    "level 2: three blocks pulled by 80 N: tensions T1, T2",
+    "level 2: blocks in contact pushed: contact force = F times the mass ahead over the total",
+    "level 4 (hard): string of balls slipping over a smooth table edge: tension at a link when some balls hang"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "blocks in a row with a pulling force"
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.05,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2022-06-26-s2-phy-23",
+    "pyq-jm-2024-01-30-s2-phy-17"
+   ],
+   "bhokal_topic": "Connected bodies, pulleys and springs",
+   "bhokal_subtopic": "Bodies in contact or tied together on a surface: common acceleration, tension and contact force",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2024-01-30-s2-phy-17",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/pyq-jm-2024-01-30-s2-phy-17-stem.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-30-s2-phy-17",
+    "hard": "pyq-jm-2022-06-26-s2-phy-23"
+   }
+  },
+  {
+   "id": "LM26",
+   "name": "Uniform circular motion: centripetal acceleration and direction",
+   "deciding_idea": "a = v^2/r = omega^2 r toward the centre; velocity tangent; vector form of a at a given angle",
+   "trap": "Calling a tangent component present; mixing rpm and rad/s",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Circular motion and banking",
+   "subtopic": "Uniform circular motion: centripetal acceleration and its direction",
+   "variants": [
+    "false statement for constant angular speed",
+    "acceleration vector at point (R, theta)",
+    "acceleration from revolutions per minute",
+    "direction of velocity at a given position"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2004": 1,
+    "2010": 1,
+    "2022": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.469,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-t24lssV0vCNG1oNS",
+    "jee-hostserver001-CYX8eg1ZwaGiHPvR",
+    "jee-hostserver001-1l59m92bx",
+    "jee-hostserver001-1ldsal8zn",
+    "jee-hostserver001-ldqwd3b1"
+   ],
+   "bhokal_topic": "Circular motion and banking",
+   "bhokal_subtopic": "Uniform circular motion: centripetal acceleration and its direction",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldsal8zn",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldsal8zn"
+   }
+  },
+  {
+   "id": "LM27",
+   "name": "Distance and displacement on a circular path: arc and chord",
+   "deciding_idea": "Arc = distance, chord = 2 r sin(theta/2); angle = 2 pi t/T",
+   "trap": "Equating distance and displacement",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Circular motion and banking",
+   "subtopic": "Distance and displacement on a circular path: arc length and chord",
+   "variants": [
+    "displacement after 3 s of a 4 s period",
+    "clock hands: distance travelled by the tips in 30 min"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.152,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ldo7daud",
+    "jee-hostserver001-lv5gsxza"
+   ],
+   "bhokal_topic": "Circular motion and banking",
+   "bhokal_subtopic": "Distance and displacement on a circular path: arc length and chord",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv5gsxza",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lv5gsxza"
+   }
+  },
+  {
+   "id": "LM28",
+   "name": "Friction as the centripetal force: flat curve and rotating disc",
+   "deciding_idea": "mu m g >= m omega^2 r: maximum speed or omega, and position where it slips",
+   "trap": "Thinking mass matters; wrong effect of halving omega",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Circular motion and banking",
+   "subtopic": "Friction as the centripetal force: flat curve and rotating disc",
+   "variants": [
+    "coin on a rotating disc: maximum omega",
+    "coin slips at 1 cm: new distance when omega is halved (r is proportional to 1/omega^2)",
+    "car on a level curve: maximum speed sqrt(mu r g)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.562,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l59lxvo1",
+    "jee-hostserver001-1lguxs3kl",
+    "jee-hostserver001-jaoe38c1lse6hrcw"
+   ],
+   "bhokal_topic": "Circular motion and banking",
+   "bhokal_subtopic": "Friction as the centripetal force: flat curve and rotating disc",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lse6hrcw",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lse6hrcw"
+   }
+  },
+  {
+   "id": "LM29",
+   "name": "Horizontal circle: string tension, conical pendulum, banking",
+   "deciding_idea": "T sin theta = m v^2/r, T cos theta = mg, so tan theta = v^2/(rg); breaking tension gives maximum speed or period; banked track height",
+   "trap": "Treating T as mg; wrong radius (L sin theta)",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Circular motion and banking",
+   "subtopic": "Horizontal circle: string tension, conical pendulum and banked track",
+   "variants": [
+    "stone whirled with a breaking tension: maximum speed",
+    "conical pendulum with given rotations per second: tension",
+    "bob in a car on a curve (54 km/h, 20 m): tan theta = v^2/(rg)",
+    "train on a curve: height of the outer rail h = d v^2/(r g)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 14,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2022": 1,
+    "2023": 2,
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.964,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5c2yhy3",
+    "jee-hostserver001-1ldui3641",
+    "jee-hostserver001-ldo7c3jq",
+    "jee-hostserver001-jaoe38c1lsc35sf0",
+    "pyq-jm-2024-02-01-s1-phy-07",
+    "pyq-jm-2025-01-24-s2-q48",
+    "pyq-jm-2026-04-08-s2-phy-28"
+   ],
+   "bhokal_topic": "Circular motion and banking",
+   "bhokal_subtopic": "Horizontal circle: string tension, conical pendulum and banked track",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 2,
+    "medium": 5,
+    "hard": 0
+   },
+   "pic_share": 14,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 5)",
+   "anchor": "pyq-jm-2024-02-01-s1-phy-07",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/pyq-jm-2024-02-01-s1-phy-07.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-02-01-s1-phy-07",
+    "medium": "pyq-jm-2026-04-08-s2-phy-28"
+   }
+  },
+  {
+   "id": "LM30",
+   "name": "Vertical circle: tension, minimum speed, energy at top and bottom",
+   "deciding_idea": "At the top: T + mg = m v^2/r and v_min = sqrt(gR); KE_bottom from energy conservation; tension changes with position",
+   "trap": "Using the same tension everywhere; confusing v_min at bottom (sqrt(5gR))",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Circular motion and banking",
+   "subtopic": "Vertical circle: tension, normal reaction and minimum speed",
+   "variants": [
+    "level 2: uniform-speed whirling: tension largest at the bottom, least at the top",
+    "level 2: KE ratio bottom to top with v_top = n sqrt(gR)",
+    "level 3: string goes slack at a given angle above the horizontal: speed at the bottom",
+    "level 4 (hard): maximum to minimum tension in ratio 5 : 1: speed at the top",
+    "level 4 (hard): change in velocity vector from the lowest point to the horizontal position",
+    "level 4 (hard): bullet passes through a bob, which then just completes the circle"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "depends",
+    "share": 25,
+    "what": "vertical circle with the angle of the string marked"
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2021": 1,
+    "2022": 3,
+    "2024": 2,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.086,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-dz4yX3E7pMLYrED2lf1klryryhl",
+    "jee-hostserver001-1l57r0ce7",
+    "jee-hostserver001-1l5bbi2oh",
+    "pyq-jm-2022-06-27-s2-phy-05",
+    "jee-hostserver001-jaoe38c1lsfln4re",
+    "pyq-jm-2024-01-29-s2-q46",
+    "jee-hostserver001-m6qmywuk",
+    "pyq-jm-2026-01-24-s2-q30"
+   ],
+   "bhokal_topic": "Circular motion and banking",
+   "bhokal_subtopic": "Vertical circle: tension, normal reaction and minimum speed",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 1,
+    "medium": 4,
+    "hard": 3
+   },
+   "pic_share": 25,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 5)",
+   "anchor": "jee-hostserver001-jaoe38c1lsfln4re",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-m6qmywuk",
+    "medium": "jee-hostserver001-jaoe38c1lsfln4re",
+    "hard": "jee-hostserver001-1l57r0ce7"
+   }
+  },
+  {
+   "id": "LM31",
+   "name": "Leaving contact on a sphere: block slides from the top of a hemisphere",
+   "deciding_idea": "Contact is lost when N = 0: mg cos(theta) = m v^2/R together with energy conservation, giving cos(theta) = 2/3 from the vertical",
+   "trap": "Using the minimum speed of the string case",
+   "level": "3-4",
+   "shape": "single",
+   "topic": "Circular motion and banking",
+   "subtopic": "Vertical circle: tension, normal reaction and minimum speed",
+   "variants": [
+    "height at which the block loses contact"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "hemisphere with block"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-27-s2-phy-10"
+   ],
+   "bhokal_topic": "Circular motion and banking",
+   "bhokal_subtopic": "Vertical circle: tension, normal reaction and minimum speed",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2021-07-27-s2-phy-10",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/pyq-jm-2021-07-27-s2-phy-10-stem.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2021-07-27-s2-phy-10"
+   }
+  },
+  {
+   "id": "LM32",
+   "name": "Rotor (drum): normal reaction gives the centripetal force, friction holds the weight",
+   "deciding_idea": "On the inner wall of a spinning drum N = m omega^2 R, and the body stays up if mu N >= mg, so omega_min = sqrt(g/(mu R))",
+   "trap": "Using friction as the centripetal force (the flat-disc idea); thinking the mass matters",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Circular motion and banking",
+   "subtopic": "Rotor: normal reaction as centripetal force, friction balancing the weight",
+   "variants": [
+    "minimum omega for a body to stay stuck to the wall",
+    "minimum omega given: find mu"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 50,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 2.5,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (two shifts)",
+   "question_ids": [
+    "pyq-jm-2026-01-21-s2-q38",
+    "pyq-jm-2026-04-02-s2-q27"
+   ],
+   "bhokal_topic": "Circular motion and banking",
+   "bhokal_subtopic": "Friction as the centripetal force: flat curve and rotating disc",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 50,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-02-s2-q27",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/laws-of-motion/anchor_imgs/pyq-jm-2026-04-02-s2-q27.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-02-s2-q27",
+    "medium": "pyq-jm-2026-01-21-s2-q38"
+   }
+  },
+  {
+   "id": "LM33",
+   "name": "Banked road with friction: maximum and minimum safe speed",
+   "deciding_idea": "On a banked curve friction acts down the slope at the maximum speed and up the slope at the minimum speed: v^2 = rg(tan theta +/- mu)/(1 -/+ mu tan theta)",
+   "trap": "Keeping the friction direction the same for both limits; using tan theta = v^2/(rg) when friction is present",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Circular motion and banking",
+   "subtopic": "Banked road with friction: maximum and minimum safe speed",
+   "variants": [
+    "level 3: maximum safe speed on a banked road with mu",
+    "level 4 (hard): range of speeds, or the normal reaction, on a banked road with friction"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus: NTA lists 'vehicle on a banked road' under Laws of Motion; the real banked-road questions (2021, 2024) sit in the motion-in-a-plane pool",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  },
+  {
+   "id": "LM34",
+   "name": "String cut in a spring-block system: spring force does not change at that instant",
+   "deciding_idea": "Just after a string is cut its tension vanishes, but a spring keeps its extension and force for that instant; write F = ma for each block with the new forces",
+   "trap": "Setting the spring force to zero too, or giving every block acceleration g",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Connected bodies, pulleys and springs",
+   "subtopic": "Springs: Hooke's law, spring balances, series and parallel, sudden release",
+   "variants": [
+    "two blocks hung by a spring from a string: string above cut, accelerations of both just after",
+    "block held by a spring and a string at an angle: string cut, acceleration just after"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "depends",
+    "share": 0,
+    "what": "blocks hanging from a spring and a string"
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (standard NCERT/JEE sudden-release idea; Bhokal subtopic names it, no question in this pool)",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 122,
+  "real_mix": {
+   "easy": 40,
+   "medium": 38,
+   "hard": 22
+  },
+  "real_pic_share": 26,
+  "anchor_mix": {
+   "easy": 41,
+   "medium": 38,
+   "hard": 22
+  },
+  "n_anchors": 37,
+  "types_in_scope": 39,
+  "types_test_count_2": 12,
+  "questions_if_all_asked": 51,
+  "types_picture_yes": 8,
+  "types_picture_depends": 7
+ }
+}

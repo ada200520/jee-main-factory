@@ -1,0 +1,587 @@
+{
+"Q001": {
+"id": "jee-hostserver001-P0hxinWVAB203vL9",
+"year": "2002",
+"skill": "Ksp expression and Ksp from solubility"
+},
+"Q002": {
+"id": "jee-hostserver001-RUQ483f9Av4JbQrM",
+"year": "2002",
+"skill": "Buffer solutions: what they are, types and how they work"
+},
+"Q003": {
+"id": "jee-hostserver001-36fILz6BGvxDNX8F",
+"year": "2003",
+"skill": "Ionic product of water: Kw, pH, pOH and neutrality"
+},
+"Q004": {
+"id": "jee-hostserver001-h4URh3UyijpeHvTH",
+"year": "2003",
+"skill": "Ksp expression and Ksp from solubility"
+},
+"Q005": {
+"id": "jee-hostserver001-BjNHwlQ1smZPuAsw",
+"year": "2004",
+"skill": "Arrhenius and Bronsted-Lowry acids and bases, conjugate pairs"
+},
+"Q006": {
+"id": "jee-hostserver001-xxqL8L3VO9oz19IW",
+"year": "2004",
+"skill": "Molar solubility from Ksp and ranking salts by solubility"
+},
+"Q007": {
+"id": "jee-hostserver001-lhdzuk8TeyLzVzDI",
+"year": "2005",
+"skill": "Ionic product of water: Kw, pH, pOH and neutrality"
+},
+"Q008": {
+"id": "jee-hostserver001-rnHtJcU7gKFAqmjU",
+"year": "2005",
+"skill": "Molar solubility from Ksp and ranking salts by solubility"
+},
+"Q009": {
+"id": "jee-hostserver001-vckZKHCipEfA0nTp",
+"year": "2005",
+"skill": "Arrhenius and Bronsted-Lowry acids and bases, conjugate pairs"
+},
+"Q010": {
+"id": "pyq-aieee-2005-05-08-chem-p248c0n036",
+"year": "2005",
+"skill": "Nature of salt solutions: acidic, basic or neutral, and which salts hydrolyse"
+},
+"Q011": {
+"id": "jee-hostserver001-MyppAjJ3G6Ufgaoa",
+"year": "2007",
+"skill": "Molar solubility from Ksp and ranking salts by solubility"
+},
+"Q012": {
+"id": "jee-hostserver001-QKKG3pWkKH2YvftO",
+"year": "2007",
+"skill": "Writing Kc and Kp, and K for reversed, multiplied or added reactions"
+},
+"Q013": {
+"id": "jee-hostserver001-RE5uolgWBFOkWdLk",
+"year": "2007",
+"skill": "Henderson equation for acidic buffers"
+},
+"Q014": {
+"id": "jee-hostserver001-JC7Yq9RbskMJSRmo",
+"year": "2008",
+"skill": "Strength of acids and bases: strong versus weak and what decides acidity"
+},
+"Q015": {
+"id": "jee-hostserver001-jqWGX93OB4i4nQKN",
+"year": "2008",
+"skill": "Salt of weak acid and weak base: pH, Kh and degree of hydrolysis"
+},
+"Q016": {
+"id": "jee-hostserver001-4dFsBO6B8XgokkaY",
+"year": "2009",
+"skill": "Precipitation: ionic product compared with Ksp"
+},
+"Q017": {
+"id": "jee-hostserver001-0uLOaBC4G2UrdrHb",
+"year": "2010",
+"skill": "Arrhenius and Bronsted-Lowry acids and bases, conjugate pairs"
+},
+"Q018": {
+"id": "jee-hostserver001-ZYnlp6BhJXpGc1fB",
+"year": "2010",
+"skill": "Precipitation: ionic product compared with Ksp"
+},
+"Q019": {
+"id": "jee-hostserver001-qCGfhtpBGQHYly6m",
+"year": "2010",
+"skill": "Precipitation: ionic product compared with Ksp"
+},
+"Q020": {
+"id": "pyq-aieee-2010-04-25-chem-p167c1n021",
+"year": "2010",
+"skill": "Weak acids and weak bases: Ka, Kb, pH and percent ionisation"
+},
+"Q021": {
+"id": "pyq-aieee-2011-05-01-chem-p177c1n014",
+"year": "2011",
+"skill": "Weak acids and weak bases: Ka, Kb, pH and percent ionisation"
+},
+"Q022": {
+"id": "pyq-aieee-2011-05-01-chem-p180c0n012",
+"year": "2011",
+"skill": "Molar solubility from Ksp and ranking salts by solubility"
+},
+"Q023": {
+"id": "jee-hostserver001-qGVWK1MZRBzzwjhZ",
+"year": "2012",
+"skill": "Weak acids and weak bases: Ka, Kb, pH and percent ionisation"
+},
+"Q024": {
+"id": "jee-hostserver001-RKYX99CCwQPpDEDk",
+"year": "2013",
+"skill": "pH of strong acids and bases, dilution and very dilute solutions"
+},
+"Q025": {
+"id": "jee-hostserver001-puIn3AAAmkL0Nj6f",
+"year": "2017",
+"skill": "Salt of weak acid and weak base: pH, Kh and degree of hydrolysis"
+},
+"Q026": {
+"id": "jee-hostserver001-u3GyVK3XHCtIrlBEQI6r5",
+"year": "2017",
+"skill": "Buffer after adding strong acid or base; buffers made by partial neutralisation"
+},
+"Q027": {
+"id": "jee-hostserver001-4REoJPtiRGdnZEXE",
+"year": "2018",
+"skill": "Precipitation: ionic product compared with Ksp"
+},
+"Q028": {
+"id": "jee-hostserver001-5kVpUgJHVoUaEKV1H9Noc",
+"year": "2018",
+"skill": "Normality, equivalents and pH after mixing acid and base solutions"
+},
+"Q029": {
+"id": "jee-hostserver001-9L2veFGDZcPzQu5zUJcko",
+"year": "2018",
+"skill": "Molar solubility from Ksp and ranking salts by solubility"
+},
+"Q030": {
+"id": "jee-hostserver001-Foi0Nvb4HaCq16QX",
+"year": "2018",
+"skill": "Common ion effect on ionisation of weak acids and bases"
+},
+"Q031": {
+"id": "jee-hostserver001-aYVW7FnWxEC4TOAkuok7v",
+"year": "2018",
+"skill": "Lewis acids and bases"
+},
+"Q032": {
+"id": "jee-hostserver001-jAMoJTWC2nSpjGEc",
+"year": "2018",
+"skill": "Comparing pH of different salt solutions"
+},
+"Q033": {
+"id": "jee-hostserver001-66N4haRBTOcgD7A54JVS7",
+"year": "2019",
+"skill": "Ionic product of water: Kw, pH, pOH and neutrality"
+},
+"Q034": {
+"id": "jee-hostserver001-KsBz03C1PotsX2wqbW3rsa0w2w9jx96xbuz",
+"year": "2019",
+"skill": "Common ion effect on solubility of sparingly soluble salts"
+},
+"Q035": {
+"id": "jee-hostserver001-cmYmpm6gdsmzUDxsCn3rsa0w2w9jx0xo7lv",
+"year": "2019",
+"skill": "Salt of strong acid and weak base: Kh, degree of hydrolysis and pH"
+},
+"Q036": {
+"id": "jee-hostserver001-pUfa4Ym8y6Xfaym8PQ3rsa0w2w9jx4yequb",
+"year": "2019",
+"skill": "Common ion effect on solubility of sparingly soluble salts"
+},
+"Q037": {
+"id": "jee-hostserver001-utgcehQJcUzIbmHTinyGy",
+"year": "2019",
+"skill": "Common ion effect on solubility of sparingly soluble salts"
+},
+"Q038": {
+"id": "jee-hostserver001-yp8ArAAr9kEsRc578kbmR",
+"year": "2019",
+"skill": "Acid-base titration: pH at each stage and at the equivalence point"
+},
+"Q039": {
+"id": "pyq-jm-2019-01-09-s1-che-15",
+"year": "2019",
+"skill": "Buffer after adding strong acid or base; buffers made by partial neutralisation"
+},
+"Q040": {
+"id": "pyq-jm-2019-01-12-s2-che-27",
+"year": "2019",
+"skill": "Common ion effect on solubility of sparingly soluble salts"
+},
+"Q041": {
+"id": "jee-hostserver001-BVckxTi7NTPiuw7JwRjgy2xukfjg2hdl",
+"year": "2020",
+"skill": "Weak acids and weak bases: Ka, Kb, pH and percent ionisation"
+},
+"Q042": {
+"id": "jee-hostserver001-CBU1jR4sZy8Hyhtey57k9k2k5icemzm",
+"year": "2020",
+"skill": "Precipitation: ionic product compared with Ksp"
+},
+"Q043": {
+"id": "jee-hostserver001-LZvQFJXke06eYwWeEajgy2xukg4nse7j",
+"year": "2020",
+"skill": "Molar solubility from Ksp and ranking salts by solubility"
+},
+"Q044": {
+"id": "jee-hostserver001-MMirQN7QrUQSFVzilK7k9k2k5hlglgv",
+"year": "2020",
+"skill": "Ionic product of water: Kw, pH, pOH and neutrality"
+},
+"Q045": {
+"id": "jee-hostserver001-iJn3IKg7Pnd9s0V1vS7k9k2k5lla8rp",
+"year": "2020",
+"skill": "Molar solubility from Ksp and ranking salts by solubility"
+},
+"Q046": {
+"id": "pyq-jm-2020-09-02-s1-q27",
+"year": "2020",
+"skill": "Extent of reaction: what the size of K tells"
+},
+"Q047": {
+"id": "pyq-jm-2020-09-03-s1-che-02",
+"year": "2020",
+"skill": "Buffer solutions: what they are, types and how they work"
+},
+"Q048": {
+"id": "pyq-jm-2020-09-03-s2-che-11",
+"year": "2020",
+"skill": "Acid-base titration: pH at each stage and at the equivalence point"
+},
+"Q049": {
+"id": "jee-hostserver001-1krrhnxhk",
+"year": "2021",
+"skill": "Fractional precipitation: order of precipitation and completeness"
+},
+"Q050": {
+"id": "jee-hostserver001-1ktb4nsec",
+"year": "2021",
+"skill": "Acid-base indicators: colour change, pH range and choice of indicator"
+},
+"Q051": {
+"id": "jee-hostserver001-1ktihjurh",
+"year": "2021",
+"skill": "Ksp expression and Ksp from solubility"
+},
+"Q052": {
+"id": "jee-hostserver001-1ktjyumd7",
+"year": "2021",
+"skill": "Normality, equivalents and pH after mixing acid and base solutions"
+},
+"Q053": {
+"id": "jee-hostserver001-1ktn2aoyo",
+"year": "2021",
+"skill": "Common ion effect on solubility of sparingly soluble salts"
+},
+"Q054": {
+"id": "jee-hostserver001-9X0SsbNDz5vxnUqq2T1kmhupq6w",
+"year": "2021",
+"skill": "Molar solubility from Ksp and ranking salts by solubility"
+},
+"Q055": {
+"id": "jee-hostserver001-IbFgHykVVImarL2Lu61kmiv3az1",
+"year": "2021",
+"skill": "Weak acids and weak bases: Ka, Kb, pH and percent ionisation"
+},
+"Q056": {
+"id": "jee-hostserver001-J3y0ZkYmfhgMNyRWR81klut1ytl",
+"year": "2021",
+"skill": "Salt of weak acid and weak base: pH, Kh and degree of hydrolysis"
+},
+"Q057": {
+"id": "jee-hostserver001-eoJGRg1yAf9eucbt8O1klrv7cqq",
+"year": "2021",
+"skill": "Common ion effect on solubility of sparingly soluble salts"
+},
+"Q058": {
+"id": "jee-hostserver001-xTuVm5bTakukx8E7331kmj7glkn",
+"year": "2021",
+"skill": "Lewis acids and bases"
+},
+"Q059": {
+"id": "pyq-jm-2021-02-24-s1-q60",
+"year": "2021",
+"skill": "Writing Kc and Kp, and K for reversed, multiplied or added reactions"
+},
+"Q060": {
+"id": "pyq-jm-2021-02-25-s1-che-20",
+"year": "2021",
+"skill": "Precipitation controlled by pH: metal sulphides with H2S, hydroxides, qualitative analysis"
+},
+"Q061": {
+"id": "pyq-jm-2021-02-25-s2-q32",
+"year": "2021",
+"skill": "Molar solubility from Ksp and ranking salts by solubility"
+},
+"Q062": {
+"id": "pyq-jm-2021-03-18-s2-q55",
+"year": "2021",
+"skill": "Common ion effect on solubility of sparingly soluble salts"
+},
+"Q063": {
+"id": "jee-hostserver001-1l548kqa9",
+"year": "2022",
+"skill": "Common ion effect on solubility of sparingly soluble salts"
+},
+"Q064": {
+"id": "jee-hostserver001-1l55mylff",
+"year": "2022",
+"skill": "Henderson equation for acidic buffers"
+},
+"Q065": {
+"id": "jee-hostserver001-1l56bjhok",
+"year": "2022",
+"skill": "Molar solubility from Ksp and ranking salts by solubility"
+},
+"Q066": {
+"id": "jee-hostserver001-1l56yv4v5",
+"year": "2022",
+"skill": "pH of strong acids and bases, dilution and very dilute solutions"
+},
+"Q067": {
+"id": "jee-hostserver001-1l58eiij8",
+"year": "2022",
+"skill": "Acid-base titration: pH at each stage and at the equivalence point"
+},
+"Q068": {
+"id": "jee-hostserver001-1l59qmg9d",
+"year": "2022",
+"skill": "Molar solubility from Ksp and ranking salts by solubility"
+},
+"Q069": {
+"id": "jee-hostserver001-1l59quy18",
+"year": "2022",
+"skill": "Arrhenius and Bronsted-Lowry acids and bases, conjugate pairs"
+},
+"Q070": {
+"id": "jee-hostserver001-1l6e0t4v9",
+"year": "2022",
+"skill": "Salt of strong acid and weak base: Kh, degree of hydrolysis and pH"
+},
+"Q071": {
+"id": "jee-hostserver001-1l6i4j1yd",
+"year": "2022",
+"skill": "Basic buffers: pOH of a weak base with its salt"
+},
+"Q072": {
+"id": "jee-hostserver001-1l6me6wut",
+"year": "2022",
+"skill": "Weak acids and weak bases: Ka, Kb, pH and percent ionisation"
+},
+"Q073": {
+"id": "jee-hostserver001-1l6rjgnmc",
+"year": "2022",
+"skill": "Normality, equivalents and pH after mixing acid and base solutions"
+},
+"Q074": {
+"id": "pyq-jm-2022-07-25-s2-che-20",
+"year": "2022",
+"skill": "Acid-base indicators: colour change, pH range and choice of indicator"
+},
+"Q075": {
+"id": "pyq-jm-2022-07-26-s2-che-20",
+"year": "2022",
+"skill": "Acid-base indicators: colour change, pH range and choice of indicator"
+},
+"Q076": {
+"id": "pyq-jm-2022-07-27-s2-che-03",
+"year": "2022",
+"skill": "Acid-base titration: pH at each stage and at the equivalence point"
+},
+"Q077": {
+"id": "jee-hostserver001-1ldr4yh4c",
+"year": "2023",
+"skill": "Normality, equivalents and pH after mixing acid and base solutions"
+},
+"Q078": {
+"id": "jee-hostserver001-1ldsslkqu",
+"year": "2023",
+"skill": "pH of strong acids and bases, dilution and very dilute solutions"
+},
+"Q079": {
+"id": "jee-hostserver001-1ldyhq88p",
+"year": "2023",
+"skill": "Henderson equation for acidic buffers"
+},
+"Q080": {
+"id": "jee-hostserver001-1lgp3t9aa",
+"year": "2023",
+"skill": "Buffer after adding strong acid or base; buffers made by partial neutralisation"
+},
+"Q081": {
+"id": "jee-hostserver001-1lgq5g5il",
+"year": "2023",
+"skill": "Precipitation: ionic product compared with Ksp"
+},
+"Q082": {
+"id": "jee-hostserver001-1lgrlpojp",
+"year": "2023",
+"skill": "pH of strong acids and bases, dilution and very dilute solutions"
+},
+"Q083": {
+"id": "jee-hostserver001-1lgyss80y",
+"year": "2023",
+"skill": "Common ion effect on solubility of sparingly soluble salts"
+},
+"Q084": {
+"id": "jee-hostserver001-ldo9pvcf",
+"year": "2023",
+"skill": "Acid-base indicators: colour change, pH range and choice of indicator"
+},
+"Q085": {
+"id": "jee-hostserver001-ldo9xidy",
+"year": "2023",
+"skill": "Ksp expression and Ksp from solubility"
+},
+"Q086": {
+"id": "pyq-jm-2023-04-08-s1-q86",
+"year": "2023",
+"skill": "Acid-base indicators: colour change, pH range and choice of indicator"
+},
+"Q087": {
+"id": "jee-hostserver001-1lsg889tg",
+"year": "2024",
+"skill": "Henderson equation for acidic buffers"
+},
+"Q088": {
+"id": "jee-hostserver001-1lsgz2sxr",
+"year": "2024",
+"skill": "Precipitation controlled by pH: metal sulphides with H2S, hydroxides, qualitative analysis"
+},
+"Q089": {
+"id": "jee-hostserver001-jaoe38c1lsc5ys78",
+"year": "2024",
+"skill": "Salt of weak acid and weak base: pH, Kh and degree of hydrolysis"
+},
+"Q090": {
+"id": "jee-hostserver001-lsanzb5m",
+"year": "2024",
+"skill": "Ksp expression and Ksp from solubility"
+},
+"Q091": {
+"id": "jee-hostserver001-lsbn48lx",
+"year": "2024",
+"skill": "Salt of weak acid and weak base: pH, Kh and degree of hydrolysis"
+},
+"Q092": {
+"id": "jee-hostserver001-luxzq6c0",
+"year": "2024",
+"skill": "Ksp expression and Ksp from solubility"
+},
+"Q093": {
+"id": "jee-hostserver001-lv3xmaun",
+"year": "2024",
+"skill": "Le Chatelier's principle: shift of equilibrium on changing conditions"
+},
+"Q094": {
+"id": "jee-hostserver001-lv3xmb5f",
+"year": "2024",
+"skill": "Buffer solutions: what they are, types and how they work"
+},
+"Q095": {
+"id": "pyq-jm-2024-04-05-s2-che-06",
+"year": "2024",
+"skill": "Common ion effect on solubility of sparingly soluble salts"
+},
+"Q096": {
+"id": "jee-hostserver001-m6srn67r",
+"year": "2025",
+"skill": "Fractional precipitation: order of precipitation and completeness"
+},
+"Q097": {
+"id": "jee-hostserver001-m6w9o13d",
+"year": "2025",
+"skill": "Weak acids and weak bases: Ka, Kb, pH and percent ionisation"
+},
+"Q098": {
+"id": "jee-hostserver001-m9e5j9at",
+"year": "2025",
+"skill": "pH of strong acids and bases, dilution and very dilute solutions"
+},
+"Q099": {
+"id": "jee-hostserver001-m9fchttj",
+"year": "2025",
+"skill": "Buffer after adding strong acid or base; buffers made by partial neutralisation"
+},
+"Q100": {
+"id": "jee-hostserver001-m9fnuv6s",
+"year": "2025",
+"skill": "pH of strong acids and bases, dilution and very dilute solutions"
+},
+"Q101": {
+"id": "jee2025-jee_main_2025_02apr_s1_q63",
+"year": "2025",
+"skill": "Precipitation: ionic product compared with Ksp"
+},
+"Q102": {
+"id": "jee2025-jee_main_2025_2301_s1_q75",
+"year": "2025",
+"skill": "Weak acids and weak bases: Ka, Kb, pH and percent ionisation"
+},
+"Q103": {
+"id": "jee2025-jee_main_2025_2301_s2_q62",
+"year": "2025",
+"skill": "Ionic product of water: Kw, pH, pOH and neutrality"
+},
+"Q104": {
+"id": "jee2025-jee_main_2025_2801_s1_q62",
+"year": "2025",
+"skill": "Henderson equation for acidic buffers"
+},
+"Q105": {
+"id": "pyq-jm-2025-01-22-s2-che-06",
+"year": "2025",
+"skill": "Ksp expression and Ksp from solubility"
+},
+"Q106": {
+"id": "pyq-jm-2025-01-28-s2-che-09",
+"year": "2025",
+"skill": "Molar solubility from Ksp and ranking salts by solubility"
+},
+"Q107": {
+"id": "pyq-jm-2026-01-21-s2-q71",
+"year": "2026",
+"skill": "Weak acids and weak bases: Ka, Kb, pH and percent ionisation"
+},
+"Q108": {
+"id": "pyq-jm-2026-01-22-s2-q58",
+"year": "2026",
+"skill": "Buffer after adding strong acid or base; buffers made by partial neutralisation"
+},
+"Q109": {
+"id": "pyq-jm-2026-01-24-s1-q73",
+"year": "2026",
+"skill": "Precipitation controlled by pH: metal sulphides with H2S, hydroxides, qualitative analysis"
+},
+"Q110": {
+"id": "pyq-jm-2026-01-28-s1-q57",
+"year": "2026",
+"skill": "Buffer after adding strong acid or base; buffers made by partial neutralisation"
+},
+"Q111": {
+"id": "pyq-jm-2026-04-02-s1-q56",
+"year": "2026",
+"skill": "Molar solubility from Ksp and ranking salts by solubility"
+},
+"Q112": {
+"id": "pyq-jm-2026-04-02-s2-q52",
+"year": "2026",
+"skill": "Common ion effect on ionisation of weak acids and bases"
+},
+"Q113": {
+"id": "pyq-jm-2026-04-02-s2-q56",
+"year": "2026",
+"skill": "Acid-base titration: pH at each stage and at the equivalence point"
+},
+"Q114": {
+"id": "pyq-jm-2026-04-04-s1-q70",
+"year": "2026",
+"skill": "Acid-base indicators: colour change, pH range and choice of indicator"
+},
+"Q115": {
+"id": "pyq-jm-2026-04-04-s1-q74",
+"year": "2026",
+"skill": "Basic buffers: pOH of a weak base with its salt"
+},
+"Q116": {
+"id": "pyq-jm-2026-04-04-s2-q55",
+"year": "2026",
+"skill": "Buffer after adding strong acid or base; buffers made by partial neutralisation"
+},
+"Q117": {
+"id": "pyq-jm-2026-04-06-s2-che-56",
+"year": "2026",
+"skill": "Ostwald's dilution law: degree of ionisation and dilution"
+}
+}

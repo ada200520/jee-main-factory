@@ -1,0 +1,931 @@
+{
+ "schema": "aftertest.questions.v1",
+ "title": "JEE Main Chapter Test: Differential Equations",
+ "class": "12",
+ "subject": "Mathematics",
+ "chapter": "Differential Equations",
+ "exam_target": "jee_main",
+ "marks": {
+  "correct": 4,
+  "wrong": -1,
+  "blank": 0
+ },
+ "duration_minutes": 120,
+ "author": {
+  "kind": "claude",
+  "model": "claude-opus-5-5",
+  "date": "2026-11-28"
+ },
+ "rights": "owned",
+ "questions": [
+  {
+   "id": "de-ct-01",
+   "type": "mcq",
+   "type_id": "DE01",
+   "level": 2,
+   "level_reason": "Tests: degree is read only after fractional powers are cleared, and only from the highest derivative; a derivative inside $\\sin$ makes the degree not defined.",
+   "question_text": "Which one of the following differential equations has degree $4$?",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\left(\\frac{d^{2}y}{dx^{2}}\\right)^{4}+\\sin\\left(\\frac{dy}{dx}\\right)=x$"
+    },
+    {
+     "label": "B",
+     "text": "$\\left(1+\\frac{dy}{dx}\\right)^{4}=\\left(\\frac{d^{2}y}{dx^{2}}\\right)^{1/2}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\left(1+\\left(\\frac{dy}{dx}\\right)^{2}\\right)^{3/2}=\\left(\\frac{d^{2}y}{dx^{2}}\\right)^{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\left(\\frac{d^{2}y}{dx^{2}}\\right)^{4}=\\left(1+\\left(\\frac{dy}{dx}\\right)^{2}\\right)^{3}\\frac{d^{3}y}{dx^{3}}$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Squaring the third equation gives $\\left(1+\\left(\\frac{dy}{dx}\\right)^{2}\\right)^{3}=\\left(\\frac{d^{2}y}{dx^{2}}\\right)^{4}$: a polynomial in the derivatives, highest derivative $\\frac{d^2y}{dx^2}$ with power $4$, so its degree is $4$.",
+    "The first has $\\sin\\left(\\frac{dy}{dx}\\right)$: not a polynomial in the derivatives, degree not defined.",
+    "The second, squared: $\\left(1+\\frac{dy}{dx}\\right)^{8}=\\frac{d^{2}y}{dx^{2}}$, degree $1$.",
+    "In the fourth the highest derivative is $\\frac{d^3y}{dx^3}$, with power $1$: degree $1$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-02",
+   "type": "mcq",
+   "type_id": "DE03",
+   "level": 2,
+   "level_reason": "Tests: one-parameter family $x^{2}+y^{2}-2hx+2h-2=0$: differentiate once, $h=x+yy'$, eliminate $h$.",
+   "question_text": "The differential equation of the family of all circles that pass through the point $(1,1)$ and have their centres on the $x$-axis is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\frac{dy}{dx}=\\frac{2x(y-1)}{x^{2}-y^{2}+2y-2}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{dx}{dy}=\\frac{2y(1-x)}{y^{2}-x^{2}+2x-2}$"
+    },
+    {
+     "label": "C",
+     "text": "$2xy\\frac{dy}{dx}=y^{2}-x^{2}-2$"
+    },
+    {
+     "label": "D",
+     "text": "$\\left(y^{2}-x^{2}+2x-2\\right)dx=2y(x-1)\\,dy$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Centre $(h,0)$, radius$^2=(1-h)^{2}+1$: $x^{2}+y^{2}-2hx+2h-2=0$, one parameter $h$.",
+    "Differentiate: $2x+2yy'-2h=0$, so $h=x+yy'$.",
+    "Substitute: $x^{2}+y^{2}-2x(x+yy')+2(x+yy')-2=0$, i.e. $y^{2}-x^{2}+2x-2=2y(x-1)\\frac{dy}{dx}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-03",
+   "type": "mcq",
+   "type_id": "DE04",
+   "level": 3,
+   "level_reason": "Tests: count the truly free constants: $ae^{x+b}=Ae^{x}$, so only two; differentiate twice and eliminate both.",
+   "question_text": "The differential equation of least order satisfied by every member of the family of curves $y=a\\,e^{x+b}+cx$, where $a$, $b$, $c$ are arbitrary constants, is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$(1+x)\\frac{d^{2}y}{dx^{2}}-x\\frac{dy}{dx}-y=0$"
+    },
+    {
+     "label": "B",
+     "text": "$(1-x)\\frac{d^{2}y}{dx^{2}}-x\\frac{dy}{dx}+y=0$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{d^{3}y}{dx^{3}}=\\frac{d^{2}y}{dx^{2}}$"
+    },
+    {
+     "label": "D",
+     "text": "$(1-x)\\frac{d^{2}y}{dx^{2}}+x\\frac{dy}{dx}-y=0$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "$ae^{x+b}=(ae^{b})e^{x}=Ae^{x}$, so $y=Ae^{x}+cx$ has only two free constants and its equation is of order $2$.",
+    "$y'=Ae^{x}+c$, $y''=Ae^{x}$, so $c=y'-y''$.",
+    "$y=y''+x(y'-y'')$, i.e. $(1-x)\\frac{d^{2}y}{dx^{2}}+x\\frac{dy}{dx}-y=0$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-04",
+   "type": "mcq",
+   "type_id": "DE06",
+   "level": 3,
+   "level_reason": "Tests: $f(x+y)=f(x)f(y)$ with $f(0)\\neq0$ gives $f'=f'(0)f$, so $f=e^{2x}$; the DE has no $y$ on the right: integrate $\\frac{1}{1+e^{2x}}=1-\\frac{e^{2x}}{1+e^{2x}}$.",
+   "question_text": "Let $f:\\mathbb{R}\\to\\mathbb{R}$ be a differentiable function with $f(0)\\neq0$, $f'(0)=2$ and $f(x+y)=f(x)f(y)$ for all real $x,y$. Let $y=y(x)$ satisfy $\\frac{dy}{dx}=\\frac{1}{1+f(x)}$ with $y(0)=0$. Then $y\\left(\\frac{1}{2}\\ln7\\right)$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\frac{1}{2}\\ln\\frac{7}{16}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{1}{2}\\ln\\frac{7}{8}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{1}{2}\\ln\\frac{7}{4}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{1}{2}\\ln28$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "$x=y=0$: $f(0)=f(0)^{2}$, so $f(0)=1$. $f'(x)=\\lim_{h\\to0}\\frac{f(x)(f(h)-1)}{h}=f'(0)f(x)=2f(x)$, so $f(x)=e^{2x}$.",
+    "$\\frac{dy}{dx}=\\frac{1}{1+e^{2x}}=1-\\frac{e^{2x}}{1+e^{2x}}$, so $y=x-\\frac12\\ln(1+e^{2x})+C$; $y(0)=0$ gives $C=\\frac12\\ln2$.",
+    "At $x=\\frac12\\ln7$: $e^{2x}=7$, $y=\\frac12\\ln7-\\frac12\\ln8+\\frac12\\ln2=\\frac12\\ln\\frac74$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-05",
+   "type": "mcq",
+   "type_id": "DE07",
+   "level": 2,
+   "level_reason": "Tests: separate with partial fractions: $\\frac12\\ln\\left|\\frac{y-3}{y-1}\\right|=\\frac{x^{2}}{2}+c$, constant from $(0,2)$.",
+   "question_text": "Let $y=y(x)$ be the solution of $\\frac{dy}{dx}=x(y-1)(y-3)$ with $y(0)=2$. Then $y\\left(\\sqrt{\\ln3}\\right)$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$0$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{3}{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\sqrt{3}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{5}{2}$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "$\\frac{dy}{(y-1)(y-3)}=x\\,dx$, and $\\frac{1}{(y-1)(y-3)}=\\frac12\\left(\\frac{1}{y-3}-\\frac{1}{y-1}\\right)$, so $\\frac{y-3}{y-1}=Ke^{x^{2}}$.",
+    "At $(0,2)$: $K=-1$, so $\\frac{3-y}{y-1}=e^{x^{2}}$.",
+    "At $x^{2}=\\ln3$: $3-y=3(y-1)$, $y=\\frac32$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-06",
+   "type": "mcq",
+   "type_id": "DE08",
+   "level": 3,
+   "level_reason": "Tests: use $\\cos(x+y)+\\cos(x-y)=2\\cos x\\cos y$ to separate.",
+   "question_text": "Let $y=y(x)$, with $|y|<\\frac{\\pi}{2}$, satisfy $\\frac{dy}{dx}=\\cos(x+y)+\\cos(x-y)$ and $y(0)=0$. Then $\\tan\\left(y\\left(\\frac{\\pi}{6}\\right)\\right)$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\frac{e^{2}-1}{2e}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{e^{2}+1}{2e}$"
+    },
+    {
+     "label": "C",
+     "text": "$e-1$"
+    },
+    {
+     "label": "D",
+     "text": "$\\sqrt{e^{2}-1}$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "$\\cos(x+y)+\\cos(x-y)=2\\cos x\\cos y$, so $\\sec y\\,dy=2\\cos x\\,dx$.",
+    "$\\ln|\\sec y+\\tan y|=2\\sin x+C$; $y(0)=0$ gives $C=0$.",
+    "At $x=\\frac{\\pi}{6}$: $\\sec y+\\tan y=e$, so $\\sec y-\\tan y=\\frac1e$ and $\\tan y=\\frac12\\left(e-\\frac1e\\right)=\\frac{e^{2}-1}{2e}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-07",
+   "type": "mcq",
+   "type_id": "DE10a",
+   "level": 2,
+   "level_reason": "Tests: put $v=2x+y$; then $\\frac{dv}{dx}=2+\\frac{dy}{dx}=v^{2}$.",
+   "question_text": "Let $y=y(x)$ be the solution of $\\frac{dy}{dx}=(2x+y)^{2}-2$ with $y(0)=1$. Then $y\\left(\\frac{1}{2}\\right)$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$-\\frac{1}{3}$"
+    },
+    {
+     "label": "B",
+     "text": "$0$"
+    },
+    {
+     "label": "C",
+     "text": "$1$"
+    },
+    {
+     "label": "D",
+     "text": "$2$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "$v=2x+y$: $\\frac{dv}{dx}=2+\\frac{dy}{dx}=v^{2}$.",
+    "$-\\frac1v=x+C$; $v(0)=1$ gives $C=-1$, so $v=\\frac{1}{1-x}$.",
+    "At $x=\\frac12$: $v=2$, $y=v-2x=2-1=1$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-08",
+   "type": "mcq",
+   "type_id": "DE10b",
+   "level": 3,
+   "level_reason": "Tests: $dy+\\frac{dx}{x}=d(y+\\ln x)$: with $v=y+\\ln x$ the equation is $2v\\,dv=dx$; extremum from $y'=0$ and the sign change of $y'$.",
+   "question_text": "Let $y=y(x)$, $x>0$, satisfy $\\frac{dy}{dx}+\\frac{1}{x}=\\frac{1}{2(y+\\ln x)}$, with $y+\\ln x>0$ and $y(1)=1$. Then $y(x)$ has",
+   "options": [
+    {
+     "label": "A",
+     "text": "a local maximum value $2-2\\ln2$"
+    },
+    {
+     "label": "B",
+     "text": "a local minimum value $\\frac{1}{2}+2\\ln2$"
+    },
+    {
+     "label": "C",
+     "text": "a local maximum value $\\frac{1}{2}+2\\ln2$"
+    },
+    {
+     "label": "D",
+     "text": "a local minimum value $2-2\\ln2$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "$v=y+\\ln x$: $\\frac{dv}{dx}=\\frac{dy}{dx}+\\frac1x=\\frac{1}{2v}$, so $v^{2}=x+C$; $v(1)=1$ gives $C=0$, $v=\\sqrt x$.",
+    "$y=\\sqrt x-\\ln x$, $y'=\\frac{1}{2\\sqrt x}-\\frac1x=\\frac{\\sqrt x-2}{2x}$: zero at $x=4$, negative before, positive after.",
+    "Local minimum $y(4)=2-\\ln4=2-2\\ln2$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-09",
+   "type": "mcq",
+   "type_id": "DE11a",
+   "level": 3,
+   "level_reason": "Tests: shift the origin to the meeting point $(1,-1)$ of $5y-3x+8=0$ and $x+y=0$; homogeneous: $Y=vX$, $X\\frac{dv}{dX}=-\\frac{(v-1)(v-3)}{1+v}$, partial fractions $\\frac{1+v}{(v-1)(v-3)}=-\\frac{1}{v-1}+\\frac{2}{v-3}$.",
+   "question_text": "The solution curve of $\\frac{dy}{dx}=\\frac{5y-3x+8}{x+y}$ that passes through the point $(1,0)$ meets the line $y=3x-2$ at the point $(a,b)$. Then $a$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\frac{1}{\\sqrt2}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{44}{49}$"
+    },
+    {
+     "label": "C",
+     "text": "$1$"
+    },
+    {
+     "label": "D",
+     "text": "$2$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "$5y-3x+8=0$ and $x+y=0$ meet at $(1,-1)$; put $X=x-1$, $Y=y+1$: $\\frac{dY}{dX}=\\frac{5Y-3X}{X+Y}$.",
+    "$Y=vX$: $X\\frac{dv}{dX}=\\frac{5v-3}{1+v}-v=-\\frac{(v-1)(v-3)}{1+v}$, and $\\frac{1+v}{(v-1)(v-3)}=-\\frac{1}{v-1}+\\frac{2}{v-3}$, so $2\\ln|v-3|-\\ln|v-1|=-\\ln|X|+c$, i.e. $(Y-3X)^{2}=C(Y-X)$.",
+    "At $(1,0)$: $X=0$, $Y=1$, so $C=1$.",
+    "On $y=3x-2$: $Y=3X+2$, so $4=2X+2$, $X=1$, $a=2$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-10",
+   "type": "mcq",
+   "type_id": "DE11b",
+   "level": 3,
+   "level_reason": "Tests: the limit is $xf'(x)-f(x)$; homogeneous with $v=f/x$ inside $\\cos^{2}$: $x\\,v'=\\cos^{2}v$, $\\tan v=\\ln x+c$.",
+   "question_text": "Let $f$ be differentiable on $[1,\\infty)$ with $f(1)=\\frac{\\pi}{4}$, $0<f(x)<\\frac{\\pi x}{2}$, and $\\lim_{t\\to x}\\frac{x\\,f(t)-t\\,f(x)}{t-x}=x\\cos^{2}\\left(\\frac{f(x)}{x}\\right)$ for all $x>1$. Then $\\tan\\left(\\frac{f(\\sqrt{e})}{\\sqrt{e}}\\right)$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{3}{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\sqrt{e}$"
+    },
+    {
+     "label": "D",
+     "text": "$2$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "$xf(t)-tf(x)=x\\left(f(t)-f(x)\\right)-(t-x)f(x)$, so the limit is $xf'(x)-f(x)$.",
+    "$xf'-f=x\\cos^{2}\\frac fx$; with $f=vx$: $xv'=\\cos^{2}v$, $\\sec^{2}v\\,dv=\\frac{dx}{x}$, $\\tan v=\\ln x+c$; $v(1)=\\frac{\\pi}{4}$ gives $c=1$.",
+    "At $x=\\sqrt e$: $\\tan v=1+\\frac12=\\frac32$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-11",
+   "type": "mcq",
+   "type_id": "DE11c",
+   "level": 4,
+   "level_reason": "Tests: the tangent at $(x,y)$ meets the $y$-axis at $y-xy'$; homogeneous with a radical: $\\frac{dv}{\\sqrt{1+v^{2}}}=-\\frac{dx}{x}$.",
+   "question_text": "A curve passes through $(4,3)$. For every point $P(x,y)$ of the curve with $x>0$, the tangent at $P$ meets the $y$-axis at a point $T$ on the positive $y$-axis such that $OT=OP$, where $O$ is the origin. The curve is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$x^{2}=64-16y$"
+    },
+    {
+     "label": "B",
+     "text": "$x^{2}=4+4y$"
+    },
+    {
+     "label": "C",
+     "text": "$x^{2}+y^{2}=25$"
+    },
+    {
+     "label": "D",
+     "text": "$y^{2}=81-18x$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "The tangent $Y-y=y'(X-x)$ meets $X=0$ at $Y=y-xy'$, so $y-xy'=\\sqrt{x^{2}+y^{2}}$.",
+    "$y=vx$: $v-(v+xv')=\\sqrt{1+v^{2}}$, so $\\frac{dv}{\\sqrt{1+v^{2}}}=-\\frac{dx}{x}$, $\\ln\\left(v+\\sqrt{1+v^{2}}\\right)=-\\ln x+c$, i.e. $y+\\sqrt{x^{2}+y^{2}}=C$.",
+    "At $(4,3)$: $C=3+5=8$. $\\sqrt{x^{2}+y^{2}}=8-y$ gives $x^{2}=64-16y$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-12",
+   "type": "mcq",
+   "type_id": "DE12",
+   "level": 3,
+   "level_reason": "Tests: $y^{2}$ is one variable: with $t=y^{2}$ the equation is homogeneous in $t$ and $x$ ($t=vx$).",
+   "question_text": "Let $y=y(x)$, $x\\geq1$, satisfy $2y\\frac{dy}{dx}=\\frac{y^{2}}{x}+e^{-y^{2}/x}$ with $y(1)=1$. Then $y^{2}$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$-x\\ln\\left(\\frac{1}{e}-\\ln x\\right)$"
+    },
+    {
+     "label": "B",
+     "text": "$x\\ln(\\ln x)$"
+    },
+    {
+     "label": "C",
+     "text": "$x\\ln(x+e-1)$"
+    },
+    {
+     "label": "D",
+     "text": "$x\\ln(e+\\ln x)$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "Put $t=y^{2}$: $\\frac{dt}{dx}=2y\\frac{dy}{dx}=\\frac tx+e^{-t/x}$, homogeneous in $t$ and $x$.",
+    "$t=vx$: $v+xv'=v+e^{-v}$, so $e^{v}dv=\\frac{dx}{x}$, $e^{v}=\\ln x+C$; $v(1)=1$ gives $C=e$.",
+    "$v=\\ln(e+\\ln x)$, so $y^{2}=x\\ln(e+\\ln x)$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-13",
+   "type": "mcq",
+   "type_id": "DE16a",
+   "level": 3,
+   "level_reason": "Tests: $P=\\tan x$: IF $=\\sec x$, $y\\sec x=x^{3}-\\cos x+c$; over $[-\\frac{\\pi}{2},\\frac{\\pi}{2}]$ the odd part $x^{3}\\cos x$ integrates to 0.",
+   "question_text": "Let $y=y(x)$, $-\\frac{\\pi}{2}<x<\\frac{\\pi}{2}$, satisfy $\\frac{dy}{dx}+y\\tan x=3x^{2}\\cos x+\\sin x\\cos x$ with $y(0)=0$. Then $\\int_{-\\pi/2}^{\\pi/2}y(x)\\,dx$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$-\\frac{\\pi}{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$2-\\pi$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{\\pi}{2}-2$"
+    },
+    {
+     "label": "D",
+     "text": "$2-\\frac{\\pi}{2}$"
+    }
+   ],
+   "answer": "D",
+   "worked_solution": [
+    "IF $=e^{\\int\\tan x\\,dx}=\\sec x$: $(y\\sec x)'=3x^{2}+\\sin x$, so $y\\sec x=x^{3}-\\cos x+c$; $y(0)=0$ gives $c=1$.",
+    "$y=x^{3}\\cos x-\\cos^{2}x+\\cos x$.",
+    "$x^{3}\\cos x$ is odd, so its integral is $0$; $\\int_{-\\pi/2}^{\\pi/2}\\cos^{2}x\\,dx=\\frac{\\pi}{2}$, $\\int_{-\\pi/2}^{\\pi/2}\\cos x\\,dx=2$. The integral is $2-\\frac{\\pi}{2}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-14",
+   "type": "mcq",
+   "type_id": "DE16b",
+   "level": 3,
+   "level_reason": "Tests: $P=2\\cos x$: IF $=e^{2\\sin x}$, right side by parts in $t=\\sin x$.",
+   "question_text": "Let $y=y(x)$ satisfy $\\frac{dy}{dx}+2y\\cos x=2\\sin2x$ with $y(0)=0$. Then $y\\left(\\frac{\\pi}{6}\\right)$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$0$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{1}{e}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{4}{\\sqrt{e}}-2$"
+    },
+    {
+     "label": "D",
+     "text": "$2-\\frac{1}{e}$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "IF $=e^{2\\sin x}$; $2\\sin2x=4\\sin x\\cos x$.",
+    "With $t=\\sin x$: $ye^{2t}=\\int4te^{2t}dt=(2t-1)e^{2t}+c$; $y(0)=0$ gives $c=1$, so $y=2\\sin x-1+e^{-2\\sin x}$.",
+    "$y\\left(\\frac{\\pi}{6}\\right)=1-1+e^{-1}=\\frac1e$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-15",
+   "type": "mcq",
+   "type_id": "DE17",
+   "level": 3,
+   "level_reason": "Tests: $x$ appears only linearly: $\\frac{dx}{dy}-\\frac{2}{y}x=y^{2}e^{y}$, IF $=\\frac{1}{y^{2}}$.",
+   "question_text": "The solution curve of $y\\,dx=\\left(2x+y^{3}e^{y}\\right)dy$, $y>0$, that passes through $(0,1)$ meets the line $y=2$ at the point whose $x$-coordinate is",
+   "options": [
+    {
+     "label": "A",
+     "text": "$2e^{2}-\\frac{9e}{4}$"
+    },
+    {
+     "label": "B",
+     "text": "$2e^{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$4e(e-1)$"
+    },
+    {
+     "label": "D",
+     "text": "$4e^{2}$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "$\\frac{dx}{dy}=\\frac{2x}{y}+y^{2}e^{y}$, linear in $x$: $\\frac{dx}{dy}-\\frac2yx=y^{2}e^{y}$, IF $=e^{-2\\ln y}=\\frac{1}{y^{2}}$.",
+    "$\\frac{x}{y^{2}}=\\int e^{y}dy=e^{y}+c$; at $(0,1)$: $c=-e$.",
+    "$x=y^{2}(e^{y}-e)$; at $y=2$: $x=4(e^{2}-e)=4e(e-1)$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-16",
+   "type": "mcq",
+   "type_id": "DE26",
+   "level": 2,
+   "level_reason": "Tests: $y=2$ is a solution; distinct solution curves of the same equation never meet.",
+   "question_text": "Let $y_1(x)$ and $y_2(x)$ be the solutions of $\\frac{dy}{dx}=(y-2)\\left(x^{2}+y^{2}+1\\right)$ with $y_1(0)=1$ and $y_2(0)=3$. Then, for every $x$ at which both $y_1(x)$ and $y_2(x)$ are defined,",
+   "options": [
+    {
+     "label": "A",
+     "text": "$y_1(x)+y_2(x)=4$"
+    },
+    {
+     "label": "B",
+     "text": "the curves $y=y_1(x)$ and $y=y_2(x)$ meet at exactly one point"
+    },
+    {
+     "label": "C",
+     "text": "$y_1(x)<2<y_2(x)$"
+    },
+    {
+     "label": "D",
+     "text": "both curves cross the line $y=2$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "$y=2$ makes the right side $0$, so $y\\equiv2$ is a solution.",
+    "Two different solution curves of this equation cannot share a point (the same starting value would make them the same solution).",
+    "$y_1$ starts below $2$ and $y_2$ above $2$, and neither can meet the solution $y=2$, so $y_1(x)<2<y_2(x)$; in particular $y_1$ and $y_2$ never meet."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-17",
+   "type": "mcq",
+   "type_id": "DE18b",
+   "level": 3,
+   "level_reason": "Tests: normalise with the right sign: $P=\\frac{2}{x^{2}-1}$, $\\int P=\\ln\\frac{x-1}{x+1}$ (partial fractions), IF $=\\frac{x-1}{x+1}$.",
+   "question_text": "Let $y=y(x)$, $x>1$, satisfy $(1-x^{2})\\frac{dy}{dx}=2y-3(x^{2}-1)^{2}$ with $y(2)=6$. Then $y(3)$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$9$"
+    },
+    {
+     "label": "B",
+     "text": "$16$"
+    },
+    {
+     "label": "C",
+     "text": "$18$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{55}{2}$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "Divide by $1-x^{2}$: $y'+\\frac{2}{x^{2}-1}y=3(x^{2}-1)$.",
+    "$\\frac{2}{x^{2}-1}=\\frac{1}{x-1}-\\frac{1}{x+1}$, so IF $=\\frac{x-1}{x+1}$ ($x>1$).",
+    "$\\left(\\frac{x-1}{x+1}y\\right)'=3(x-1)^{2}$, so $\\frac{x-1}{x+1}y=(x-1)^{3}+c$; $y(2)=6$: $2=1+c$, $c=1$.",
+    "$y(3)=\\frac42(8+1)=18$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-18",
+   "type": "mcq",
+   "type_id": "DE18d",
+   "level": 3,
+   "level_reason": "Tests: $P=\\frac{1}{\\sqrt x}$: IF $=e^{2\\sqrt x}$; the right side integrates with $t=\\sqrt x$.",
+   "question_text": "Let $y=y(x)$ be continuous on $[0,\\infty)$ with $y(0)=1$ and $\\sqrt{x}\\,\\frac{dy}{dx}+y=e^{-\\sqrt{x}}$ for $x>0$. Then $y\\left((\\ln2)^{2}\\right)$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{3}{4}$"
+    },
+    {
+     "label": "C",
+     "text": "$1$"
+    },
+    {
+     "label": "D",
+     "text": "$\\frac{1+2\\ln2}{2}$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "$y'+\\frac{1}{\\sqrt x}y=\\frac{e^{-\\sqrt x}}{\\sqrt x}$; IF $=e^{2\\sqrt x}$.",
+    "$(ye^{2\\sqrt x})'=\\frac{e^{\\sqrt x}}{\\sqrt x}$, and with $t=\\sqrt x$, $\\int\\frac{e^{\\sqrt x}}{\\sqrt x}dx=2e^{\\sqrt x}$. So $ye^{2\\sqrt x}=2e^{\\sqrt x}+c$; $y(0)=1$ gives $c=-1$.",
+    "$y=2e^{-\\sqrt x}-e^{-2\\sqrt x}$; at $\\sqrt x=\\ln2$: $1-\\frac14=\\frac34$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-19",
+   "type": "mcq",
+   "type_id": "DE18e",
+   "level": 3,
+   "level_reason": "Tests: the exponent on the right is $-h$ with $h=x\\tan^{-1}x$ and $h'=P$, so IF $=e^{x\\tan^{-1}x}$.",
+   "question_text": "Let $y=y(x)$ satisfy $\\frac{dy}{dx}+\\left(\\tan^{-1}x+\\frac{x}{1+x^{2}}\\right)y=2x\\,e^{-x\\tan^{-1}x}$ with $y(0)=1$. Then $e^{\\pi/4}\\,y(1)$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$1$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{8+\\sqrt2}{6}$"
+    },
+    {
+     "label": "C",
+     "text": "$2$"
+    },
+    {
+     "label": "D",
+     "text": "$2e^{\\pi/2}$"
+    }
+   ],
+   "answer": "C",
+   "worked_solution": [
+    "$\\frac{d}{dx}\\left(x\\tan^{-1}x\\right)=\\tan^{-1}x+\\frac{x}{1+x^{2}}=P$, so IF $=e^{x\\tan^{-1}x}$.",
+    "$\\left(ye^{x\\tan^{-1}x}\\right)'=2x$, so $ye^{x\\tan^{-1}x}=x^{2}+c$; $y(0)=1$ gives $c=1$.",
+    "$y(1)=2e^{-\\pi/4}$, so $e^{\\pi/4}y(1)=2$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-20",
+   "type": "mcq",
+   "type_id": "DE18f",
+   "level": 3,
+   "level_reason": "Tests: $P=\\frac{3x-2}{x-1}=3+\\frac{1}{x-1}$, so IF $=e^{3x}(x-1)$.",
+   "question_text": "Let $y=y(x)$, $x>1$, satisfy $(x-1)\\frac{dy}{dx}+(3x-2)y=\\frac{e^{-3x}}{x}$ with $y(2)=(1+\\ln2)\\,e^{-6}$. Then $y(3)$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\frac{\\ln3}{2}e^{-9}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{1+\\ln3}{2}e^{-9}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\left(1+\\ln\\frac{8}{3}\\right)e^{-9}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\left(3+2\\ln\\frac{3}{2}\\right)e^{-9}$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "$y'+\\left(3+\\frac{1}{x-1}\\right)y=\\frac{e^{-3x}}{x(x-1)}$; IF $=e^{3x}(x-1)$.",
+    "$\\left(ye^{3x}(x-1)\\right)'=\\frac1x$, so $ye^{3x}(x-1)=\\ln x+c$; at $x=2$: $1+\\ln2=\\ln2+c$, $c=1$.",
+    "$y(3)=\\frac{1+\\ln3}{2}e^{-9}$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-21",
+   "type": "mcq",
+   "type_id": "DE20",
+   "level": 4,
+   "level_reason": "Tests: Bernoulli: $z=\\frac1y$ gives $z'-z=-2x$, $z=2(x+1)+ce^{x}$; the limit condition forces $c=0$ (any $c\\neq0$ breaks $xy\\to\\frac12$ or $y>0$).",
+   "question_text": "Let $y=y(x)>0$ on $(0,\\infty)$ be a solution of $\\frac{dy}{dx}+y=2xy^{2}$ with $\\lim_{x\\to\\infty}x\\,y(x)=\\frac{1}{2}$. Then $y(2)$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$\\frac{1}{6}$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "label": "D",
+     "text": "$6$"
+    }
+   ],
+   "answer": "A",
+   "worked_solution": [
+    "Divide by $y^{2}$, $z=\\frac1y$, $z'=-\\frac{y'}{y^{2}}$: $z'-z=-2x$.",
+    "$(ze^{-x})'=-2xe^{-x}$, so $ze^{-x}=2(x+1)e^{-x}+c$, $z=2x+2+ce^{x}$.",
+    "If $c>0$, $xy\\to0$; if $c<0$, $z$ becomes negative. So $c=0$, $y=\\frac{1}{2x+2}$ (and $xy\\to\\frac12$).",
+    "$y(2)=\\frac16$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-22",
+   "type": "mcq",
+   "type_id": "DE21",
+   "level": 3,
+   "level_reason": "Tests: $z=e^{y}$: $xz'+2z=4x^{2}$ is linear in $z$.",
+   "question_text": "Let $y=y(x)$, $x>0$, satisfy $x\\,e^{y}\\frac{dy}{dx}+2e^{y}=4x^{2}$ with $y(1)=\\ln2$. Then $e^{y(\\sqrt2)}$ is equal to",
+   "options": [
+    {
+     "label": "A",
+     "text": "$2$"
+    },
+    {
+     "label": "B",
+     "text": "$\\frac{5}{2}$"
+    },
+    {
+     "label": "C",
+     "text": "$\\frac{8+\\sqrt2}{3}$"
+    },
+    {
+     "label": "D",
+     "text": "$\\sqrt2\\,e^{3/2}$"
+    }
+   ],
+   "answer": "B",
+   "worked_solution": [
+    "$z=e^{y}$, $z'=e^{y}y'$: $xz'+2z=4x^{2}$, i.e. $z'+\\frac2xz=4x$; IF $=x^{2}$.",
+    "$x^{2}z=x^{4}+c$; $z(1)=2$ gives $c=1$.",
+    "$z(\\sqrt2)=2+\\frac12=\\frac52$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-23",
+   "type": "integer",
+   "type_id": "DE05",
+   "level": 2,
+   "level_reason": "Tests: substitute the family: differentiate implicitly and match coefficients.",
+   "question_text": "For every constant $c>0$, the curve $x^{2}+xy+2y^{2}=c$ satisfies the differential equation $(x+\\beta y)\\frac{dy}{dx}+\\alpha x+y=0$. Then $10\\alpha+\\beta$ is equal to ______.",
+   "answer_int": 24,
+   "worked_solution": [
+    "Differentiate: $2x+y+xy'+4yy'=0$, i.e. $(x+4y)y'+2x+y=0$.",
+    "Match: $\\alpha=2$, $\\beta=4$.",
+    "$10\\alpha+\\beta=24$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-24",
+   "type": "integer",
+   "type_id": "DE09",
+   "level": 3,
+   "level_reason": "Tests: shifted exponential: $h-1=15e^{-kt}$; square-root law: $\\sqrt h$ falls linearly, the tank empties in finite time.",
+   "question_text": "Two tanks each hold water to a depth of $16$ m at $t=0$ ($t$ in minutes). Tank $A$ drains through a pipe fixed $1$ m above its bottom, and its depth $h$ falls at a rate proportional to $h-1$. Tank $B$ drains through its bottom, and its depth $h$ falls at a rate proportional to $\\sqrt{h}$. At $t=10$ both depths are $4$ m. If the depth in tank $A$ is $1.12$ m at $t=t_A$ and tank $B$ is empty at $t=t_B$, then $t_A+t_B$ is equal to ______.",
+   "answer_int": 50,
+   "worked_solution": [
+    "Tank A: $\\frac{dh}{dt}=-k(h-1)$, so $h-1=15e^{-kt}$; at $t=10$: $3=15e^{-10k}$, $e^{-10k}=\\frac15$. $h=1.12$: $0.12=15e^{-kt}$, $e^{-kt}=\\frac{1}{125}=\\left(\\frac15\\right)^{3}$, so $t_A=30$.",
+    "Tank B: $\\frac{dh}{dt}=-m\\sqrt h$, so $2\\sqrt h=8-mt$; at $t=10$: $4=8-10m$, $m=0.4$, so $\\sqrt h=4-0.2t$ and $t_B=20$.",
+    "$t_A+t_B=50$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-25",
+   "type": "integer",
+   "type_id": "DE14",
+   "level": 3,
+   "level_reason": "Tests: the solution is a circle only if the $xy$-type terms vanish: $\\alpha=2$, $\\beta=-1$; area of the circle by $\\pi r^{2}$.",
+   "question_text": "For real constants $\\alpha$ and $\\beta$, the solution curve of $\\frac{dy}{dx}=\\frac{6-2x+(2-\\alpha)y}{(\\beta+1)x+2y-4}$ that passes through $(0,6)$ is a circle. If the area of the region enclosed by this circle is $k\\pi$, then $k+\\alpha+\\beta$ is equal to ______.",
+   "answer_int": 26,
+   "worked_solution": [
+    "Write $\\left(2x-6-(2-\\alpha)y\\right)dx+\\left((\\beta+1)x+2y-4\\right)dy=0$. A circle $x^{2}+y^{2}+\\dots=C$ needs no $y\\,dx$ and no $x\\,dy$ terms, so $\\alpha=2$, $\\beta=-1$.",
+    "Then $(2x-6)dx+(2y-4)dy=0$: $(x-3)^{2}+(y-2)^{2}=r^{2}$; through $(0,6)$: $r^{2}=9+16=25$.",
+    "Area $=25\\pi$, $k=25$; $k+\\alpha+\\beta=25+2-1=26$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-26",
+   "type": "integer",
+   "type_id": "DE15",
+   "level": 2,
+   "level_reason": "Tests: constant $P$: IF $=e^{2x}$, $ye^{2x}=-\\frac{4}{1+x}+c$; the $0\\cdot\\infty$ limit of $e^{2x}y$ keeps only $c$, fixed by $y(0)=1$.",
+   "question_text": "Let $y=y(x)$, $x\\geq0$, satisfy $\\frac{dy}{dx}+2y=\\frac{4e^{-2x}}{(1+x)^{2}}$ with $y(0)=1$. Then $\\lim_{x\\to\\infty}e^{2x}y(x)$ is equal to ______.",
+   "answer_int": 5,
+   "worked_solution": [
+    "IF $=e^{2x}$: $(ye^{2x})'=\\frac{4}{(1+x)^{2}}$, so $ye^{2x}=-\\frac{4}{1+x}+c$; $y(0)=1$ gives $1=-4+c$, $c=5$.",
+    "$e^{2x}y=5-\\frac{4}{1+x}\\to5$ as $x\\to\\infty$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-27",
+   "type": "integer",
+   "type_id": "DE18c",
+   "level": 3,
+   "level_reason": "Tests: differentiate (Leibniz) and read the hidden value $f(e)=2$; $P=\\frac{1}{x\\ln x}$: IF $=\\ln x$.",
+   "question_text": "Let $f:(1,\\infty)\\to\\mathbb{R}$ be differentiable with $f(x)=2+\\int_{e}^{x}\\left(\\frac{3}{t}-\\frac{f(t)}{t\\ln t}\\right)dt$ for all $x>1$. Then $4f(e^{2})$ is equal to ______.",
+   "answer_int": 13,
+   "worked_solution": [
+    "$x=e$ gives $f(e)=2$; differentiating, $f'(x)+\\frac{f(x)}{x\\ln x}=\\frac3x$.",
+    "IF $=e^{\\ln(\\ln x)}=\\ln x$: $(f\\ln x)'=\\frac{3\\ln x}{x}$, so $f\\ln x=\\frac32\\ln^{2}x+c$; at $x=e$: $2=\\frac32+c$, $c=\\frac12$.",
+    "$f(e^{2})=\\frac32\\cdot2+\\frac{1}{2\\cdot2}=\\frac{13}{4}$, so $4f(e^{2})=13$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-28",
+   "type": "integer",
+   "type_id": "DE19",
+   "level": 3,
+   "level_reason": "Tests: solve on each piece and join by continuity of $y$ at $x=\\ln2$.",
+   "question_text": "Let $y=y(x)$ be continuous on $[0,\\infty)$ with $y(0)=1$ and $\\frac{dy}{dx}+2y=f(x)$, where $f(x)=0$ for $0\\leq x<\\ln2$ and $f(x)=4$ for $x\\geq\\ln2$. Then $16\\,y(\\ln4)$ is equal to ______.",
+   "answer_int": 25,
+   "worked_solution": [
+    "On $[0,\\ln2]$: $y=e^{-2x}$, so $y(\\ln2)=\\frac14$.",
+    "For $x\\geq\\ln2$: $y=2+Ae^{-2x}$, and continuity gives $2+\\frac A4=\\frac14$, $A=-7$.",
+    "$y(\\ln4)=2-\\frac{7}{16}=\\frac{25}{16}$, so $16y(\\ln4)=25$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-29",
+   "type": "integer",
+   "type_id": "DE22",
+   "level": 2,
+   "level_reason": "Tests: normal slope $=-\\frac{1}{y'}$, so $y'=-\\frac{y}{kx}$; two points fix $k$ and the constant.",
+   "question_text": "A curve passes through $(1,4)$ and $(2,1)$. At every point $P(x,y)$ of the curve ($x>0$, $y>0$), the slope of the normal is proportional to $\\frac{x}{y}$. Then $y\\left(\\frac{1}{2}\\right)$ is equal to ______.",
+   "answer_int": 16,
+   "worked_solution": [
+    "Normal slope $-\\frac{1}{y'}=k\\frac xy$, so $\\frac{dy}{dx}=-\\frac{y}{kx}$ and $y=Cx^{-1/k}$.",
+    "$(1,4)$: $C=4$; $(2,1)$: $2^{-1/k}=\\frac14$, so $\\frac1k=2$ and $y=\\frac{4}{x^{2}}$.",
+    "$y\\left(\\frac12\\right)=16$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  },
+  {
+   "id": "de-ct-30",
+   "type": "integer",
+   "type_id": "DE34",
+   "level": 3,
+   "level_reason": "Tests: shift: $g=f+1$ satisfies $g''=4g$; reduce the order ($u=g'+2g$, $u'=2u$) and use both conditions.",
+   "question_text": "Let $f:\\mathbb{R}\\to\\mathbb{R}$ be twice differentiable with $f''(x)=4f(x)+4$ for all $x$, $f(0)=0$ and $f'(0)=0$. Then $8f(\\ln2)$ is equal to ______.",
+   "answer_int": 9,
+   "worked_solution": [
+    "$g=f+1$: $g''=4g$, $g(0)=1$, $g'(0)=0$.",
+    "$u=g'+2g$: $u'=g''+2g'=2u$, so $u=2e^{2x}$; then $(ge^{2x})'=2e^{4x}$, $ge^{2x}=\\frac12e^{4x}+\\frac12$, $g=\\frac{e^{2x}+e^{-2x}}{2}$.",
+    "$f(\\ln2)=\\frac{4+\\frac14}{2}-1=\\frac98$, so $8f(\\ln2)=9$."
+   ],
+   "source_note": "Written by Claude for AfterTest JEE Main, 28 Nov 2026",
+   "originality_note": "New question written for the type; not a copy or number swap of any Bhokal PYQ.",
+   "figure": null
+  }
+ ]
+}

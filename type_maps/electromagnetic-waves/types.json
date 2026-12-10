@@ -1,0 +1,2098 @@
+{
+ "chapter": "Electromagnetic Waves",
+ "subject": "Physics",
+ "slug": "electromagnetic-waves",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "Moves: Q079 (amplitude only) to EW10; Q080 (omega/k = 8e7, so E0 = vB0) to EW11; Q019 joins Q016 in EW19 (intensity carried into the medium); Q032 to EW04 (oblique k); Q123/Q131 (oblique field, k on an axis) to EW05; Q057 to EW13; Q132 to EW01; Q111 to EW28. Splits: EW06 (reflected wave EW33), EW12 (v = omega/k from the equation, EW32: 2 new 2026 questions), EW15 (energy oscillates at 2f, EW34). EW20 merged into EW23. Added EW35 (B between capacitor plates; syllabus, no Bhokal question). Pictures: only EW30 yes. Teacher check: EW07 standing wave needs curl E (beyond NCERT, last asked 2019; unsure, kept); Q044 key ignores the pi phase change on reflection.",
+ "held_out_fit": "16/16 = 100%",
+ "n_types": 34,
+ "n_questions_placed": 151,
+ "warnings": [],
+ "types": [
+  {
+   "id": "EW01",
+   "name": "Property statements on EM waves (true/false sets)",
+   "deciding_idea": "Judge statements from the core facts: EM waves are transverse (polarisation proves it), uncharged so not deflected by E or B fields, travel at c in vacuum whatever the source motion or direction, carry energy shared equally by E and B and also carry momentum (exert pressure), and an object much smaller than the wavelength scatters rather than diffracts.",
+   "trap": "A true-sounding false statement: 'carry energy but not momentum', 'speed in a medium is independent of wavelength', 'interference proves transverse nature', 'an object of size lambda/100 diffracts the wave'.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Production and nature of electromagnetic waves",
+   "subtopic": "General properties of electromagnetic waves",
+   "variants": [
+    "which phenomenon proves transverse nature (polarisation)",
+    "two-statement or multi-statement set on speed, deflection, energy sharing, pressure",
+    "assertion-reason: EM waves carry momentum (zero photon mass is no reason they lack it)",
+    "medium: wave meets an edge of size lambda/100 -> scattering, not diffraction"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2002": 1,
+    "2022": 2,
+    "2023": 2,
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 3.488,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-xG2EBDunp2W3GzgQ",
+    "jee-hostserver001-1l58c4m2t",
+    "pyq-jm-2022-07-27-s2-phy-15",
+    "jee-hostserver001-1ldsa8zxf",
+    "jee-hostserver001-1ldspc6fa",
+    "jee-hostserver001-jaoe38c1lsd5dntd",
+    "jee2025-jee_main_2025_2901_s1_q36"
+   ],
+   "bhokal_topic": "Production and nature of electromagnetic waves",
+   "bhokal_subtopic": "General properties of electromagnetic waves",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 5,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1l58c4m2t",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2901_s1_q36",
+    "medium": "jee-hostserver001-1l58c4m2t"
+   }
+  },
+  {
+   "id": "EW02",
+   "name": "Sources of each band and how EM waves are produced",
+   "deciding_idea": "Only accelerated (oscillating) charges radiate, at their oscillation frequency; match each band to its source: radio = accelerated electrons in aerials, microwave = magnetron/klystron, infrared = vibrations of atoms and molecules, light/UV = outer-electron transitions, X-ray = inner-shell transitions or sudden deceleration of electrons, gamma = nuclear decay.",
+   "trap": "Swapping X-ray (inner-shell electrons) with gamma (nucleus), or saying a charge moving with constant velocity radiates.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Production and nature of electromagnetic waves",
+   "subtopic": "Sources of electromagnetic waves and Hertz experiment",
+   "variants": [
+    "match list: band -> source mechanism",
+    "which charge radiates: at rest / uniform velocity / accelerated",
+    "history: Hertz first produced and detected EM waves, J.C. Bose mm waves, Marconi long-distance transmission"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.09,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-02-24-s2-q13",
+    "jee-hostserver001-1ldog4ddy",
+    "pyq-jm-2026-01-24-s1-q43"
+   ],
+   "bhokal_topic": "Production and nature of electromagnetic waves",
+   "bhokal_subtopic": "Sources of electromagnetic waves and Hertz experiment",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 3,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-24-s1-q43",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electromagnetic-waves/anchor_imgs/pyq-jm-2026-01-24-s1-q43.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-24-s1-q43"
+   }
+  },
+  {
+   "id": "EW03",
+   "name": "Directions of E, B and propagation (E x B along k)",
+   "deciding_idea": "E, B and k are mutually perpendicular and the wave travels along E x B; given any two directions the cyclic order gives the third (equivalently B = (k x E)/omega; polarisation is the direction of E).",
+   "trap": "Taking B x E instead of E x B so the answer comes out reversed, or allowing E or B to have a component along k.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Production and nature of electromagnetic waves",
+   "subtopic": "Transverse nature and directions of E, B and propagation",
+   "variants": [
+    "given E and B directions, find the propagation direction",
+    "given propagation (or energy flow along -z) and E, find the B direction",
+    "which field-component pairs are possible for a wave along y or +x",
+    "vector form B = (k x E)/omega",
+    "statement set with +x / +y travelling field expressions"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 10,
+   "n_2019_26": 8,
+   "years": {
+    "2012": 1,
+    "2016": 1,
+    "2020": 1,
+    "2021": 2,
+    "2023": 3,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.855,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0wLwhn6cgC3UkhIR",
+    "jee-hostserver001-E6BKvbsKQ4NY5NWUO6QFe",
+    "jee-hostserver001-2fu620cxEZwIT2qKGqjgy2xukexrl14m",
+    "jee-hostserver001-1krqb8ril",
+    "jee-hostserver001-7wGYP8oBZmpaPHqp421kmlvdfre",
+    "jee-hostserver001-1lduhw3w4",
+    "jee-hostserver001-1ldyelb09",
+    "jee-hostserver001-1lgozyf20",
+    "jee2025-jee_main_2025_2901_s2_q36",
+    "pyq-jm-2026-04-06-s2-phy-31"
+   ],
+   "bhokal_topic": "Production and nature of electromagnetic waves",
+   "bhokal_subtopic": "Transverse nature and directions of E, B and propagation",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 7,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-1ldyelb09",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-06-s2-phy-31",
+    "medium": "jee-hostserver001-1ldyelb09"
+   }
+  },
+  {
+   "id": "EW04",
+   "name": "Oblique propagation read from the phase (k.r with two coordinates)",
+   "deciding_idea": "When the phase holds two coordinates (6x+8z, 3x+4y, 6y-8z) the wave travels along the normalised coefficient vector, with the sign set by (omega t - k.r) versus (omega t + k.r); then B is perpendicular to both k and E, with B0 = E0/c along k x E.",
+   "trap": "Reading k from the coefficients with the wrong sign for an (omega t + k.r) phase, or not normalising (6i+8k)/10, so the direction or amplitude of B is off.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Production and nature of electromagnetic waves",
+   "subtopic": "Transverse nature and directions of E, B and propagation",
+   "variants": [
+    "medium: only the direction of propagation from E0 n sin[omega t + (6y - 8z)]",
+    "medium: propagation given as (i+j)/sqrt2 with polarisation along z, pick the B expression",
+    "hard: full B vector for E along (4i - 3j) with phase (3x+4y), or E = 10 j cos(6x+8z): normalise k, cross product, amplitude E0/c and the matching phase"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 2,
+    "2020": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.682,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-C2BB46HIaHRpRBwZuExwp",
+    "jee-hostserver001-xqMtPR5EhmDNdUJo613rsa0w2w9jx3o70xv",
+    "jee-hostserver001-m6srn3vo",
+    "jee-hostserver001-HyCaeOcNWIDUKna9s97k9k2k5l1tg9x"
+   ],
+   "bhokal_topic": "Production and nature of electromagnetic waves",
+   "bhokal_subtopic": "Equation of a plane electromagnetic wave",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: medium: only the direction of propagation from E0 n sin[omega t + (6y - 8z)]; medium: propagation given as (i+j)/sqrt2 with polarisation along z, pick the B expression; hard: full B vector for E along (4i - 3j) with phase (3x+4y), or E = 10 j cos(6x+8z): normalise k, cross product, amplitude E0/c and the matching phase",
+   "anchor": "jee-hostserver001-HyCaeOcNWIDUKna9s97k9k2k5l1tg9x",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-HyCaeOcNWIDUKna9s97k9k2k5l1tg9x",
+    "hard": "jee-hostserver001-m6srn3vo"
+   }
+  },
+  {
+   "id": "EW05",
+   "name": "Write B from E (or E from B) as a full vector equation",
+   "deciding_idea": "Keep the same phase (the sign of kx +/- omega t shows the travel direction), scale the amplitude by c (B0 = E0/c), and point the new field so that E x B lies along the travel direction; for H use H = B/mu0, i.e. E/H = 377 ohm.",
+   "trap": "For a wave with (kx + omega t), travelling along -x, the direction of the other field flips; also using E0 = c B0 the wrong way round.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Production and nature of electromagnetic waves",
+   "subtopic": "Equation of a plane electromagnetic wave",
+   "variants": [
+    "field along an axis, wave along +x or +z",
+    "wave along -x or -y (phase kx + omega t or y + ct): direction of the other field flips",
+    "field along an oblique direction in the transverse plane, e.g. (x + y) or (sqrt3/2 i + 1/2 j), wave along z",
+    "H vector from E with E/H = 377 ohm",
+    "numeric equation (E_y = 69 sin(0.6e3 x - 1.8e11 t)): choose the B expression"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 15,
+   "n_2019_26": 14,
+   "years": {
+    "2017": 1,
+    "2020": 5,
+    "2022": 1,
+    "2024": 3,
+    "2025": 2,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 9.525,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-oMiaCnABqPIHciDAaCaFC",
+    "jee-hostserver001-B1LCvQE5DtsMKP0cLJjgy2xukf3v4mfs",
+    "jee-hostserver001-KtdVH1xq0D0pZMPsVKjgy2xukfxnxzld",
+    "jee-hostserver001-bP9cEHcrjWMrP7atGljgy2xukfaju4vh",
+    "jee-hostserver001-khhPnOKuzztVxQ3cpjjgy2xukf14w4zh",
+    "jee-hostserver001-lBP1uqrgpsW4RQjldT7k9k2k5dqw8pe",
+    "pyq-jm-2022-06-26-s1-phy-15",
+    "jee-hostserver001-1lsgdfsz5",
+    "jee-hostserver001-luxweb5k",
+    "jee-hostserver001-lv0vxsz4",
+    "pyq-jm-2026-01-21-s1-q33",
+    "pyq-jm-2026-01-28-s2-q41",
+    "pyq-jm-2026-04-04-s2-q40",
+    "jee-hostserver001-m6rjs1lu",
+    "jee2025-jee_main_2025_2801_s2_q40"
+   ],
+   "bhokal_topic": "Production and nature of electromagnetic waves",
+   "bhokal_subtopic": "Equation of a plane electromagnetic wave",
+   "topic_source": "model",
+   "n_real_19_26": 14,
+   "real_levels": {
+    "easy": 2,
+    "medium": 12,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 14 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-21-s1-q33",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electromagnetic-waves/anchor_imgs/pyq-jm-2026-01-21-s1-q33.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lsgdfsz5",
+    "medium": "pyq-jm-2026-01-21-s1-q33"
+   }
+  },
+  {
+   "id": "EW06",
+   "name": "Build the field equation from lambda (or nu) and E0",
+   "deciding_idea": "Turn the given wavelength or frequency into k = 2 pi/lambda and omega = 2 pi nu = ck, take B0 = E0/c, and write E and B with the same phase along the stated axes.",
+   "trap": "Using nu where omega is needed (missing 2 pi), or putting correct numbers on the wrong axes.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Production and nature of electromagnetic waves",
+   "subtopic": "Equation of a plane electromagnetic wave",
+   "variants": [
+    "pick the acceptable E expression for nu = 23.9 GHz, E0 = 60 V/m along +z",
+    "write E and B equations for lambda = 4 mm or 8 mm along x",
+    "read lambda = 2 pi/k and nu = omega/2 pi from a given equation"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2019": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.259,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-amgMUaNdXU3Gg6NY7J3rsa0w2w9jx6qdavc",
+    "jee-hostserver001-1l55kidqb",
+    "jee-hostserver001-luy9clsu"
+   ],
+   "bhokal_topic": "Production and nature of electromagnetic waves",
+   "bhokal_subtopic": "Equation of a plane electromagnetic wave",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-luy9clsu",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-luy9clsu"
+   }
+  },
+  {
+   "id": "EW33",
+   "name": "Wave reflected from a perfect reflector",
+   "deciding_idea": "On normal reflection the travel direction reverses (the kz and omega t terms get the same sign), while omega, k and the amplitude stay the same and a perfect reflector transmits nothing.",
+   "trap": "Keeping the incident sign (wave still going +z), offering a transmitted wave, or misreading lambda = 2 pi/k and nu = omega/2 pi from the phase.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Production and nature of electromagnetic waves",
+   "subtopic": "Equation of a plane electromagnetic wave",
+   "variants": [
+    "choose the correct statement on lambda, nu, transmitted and reflected wave for E = 3.1 cos(1.8 z - 5.4e6 t) i hitting a wall at z = a"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kruly8xw"
+   ],
+   "bhokal_topic": "Production and nature of electromagnetic waves",
+   "bhokal_subtopic": "Equation of a plane electromagnetic wave",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1kruly8xw",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1kruly8xw"
+   }
+  },
+  {
+   "id": "EW07",
+   "name": "Standing EM wave: B from E = E0 cos kz cos omega t",
+   "deciding_idea": "For E = 2E0 i cos kz cos wt the B field comes from Maxwell curl: B along j with sin kz sin wt (quadrature, not travelling)",
+   "trap": "Using B = E/c with the same space and time factors (cos kz cos omega t), as if the wave were travelling.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Production and nature of electromagnetic waves",
+   "subtopic": "Equation of a plane electromagnetic wave",
+   "variants": [
+    "hard: E = 2E0 i cos kz cos omega t, find B: Faraday's law (dB/dt = -curl E) gives B along j with sin kz sin omega t, a quarter period out of step in both space and time"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2017": 1,
+    "2019": 1
+   },
+   "last": 2019,
+   "importance": 0.344,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-5vHGPLXaXO7wEvKW1xmXB",
+    "jee-hostserver001-puOt4a2DT6bNbLLn7S18hoxe66ijvznkqu6"
+   ],
+   "bhokal_topic": "Production and nature of electromagnetic waves",
+   "bhokal_subtopic": "Equation of a plane electromagnetic wave",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-puOt4a2DT6bNbLLn7S18hoxe66ijvznkqu6",
+   "anchor_level": "hard",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-puOt4a2DT6bNbLLn7S18hoxe66ijvznkqu6"
+   }
+  },
+  {
+   "id": "EW08",
+   "name": "Lorentz force vector on a charge in the wave",
+   "deciding_idea": "F=q(E+v x B) with B=E/c in the right direction at the given point/time; evaluate both terms as vectors",
+   "trap": "Ignoring the magnetic force or getting its direction wrong",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Production and nature of electromagnetic waves",
+   "subtopic": "Transverse nature and directions of E, B and propagation",
+   "variants": [
+    "hard: E along (i+j)/sqrt2 with phase kz + omega t, charge at a given point at t = 0 moving along z: force vector",
+    "hard: two waves along x and along y superposed, charge with given velocity: vector sum of both forces",
+    "hard: B given as a vector wave, charge velocity given: find E, then F = q(E + v x B) at the given point and time"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 2,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.852,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-EbHIkuASeOhQAXqWBI7k9k2k5f970fh",
+    "jee-hostserver001-a1MqrQXt4uNz66BZM27k9k2k5i7uvtf",
+    "jee-hostserver001-1ktjp2itf"
+   ],
+   "bhokal_topic": "Production and nature of electromagnetic waves",
+   "bhokal_subtopic": "Transverse nature and directions of E, B and propagation",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktjp2itf",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ktjp2itf"
+   }
+  },
+  {
+   "id": "EW09",
+   "name": "Maximum magnetic force (and F_E/F_B ratio) on a moving charge",
+   "deciding_idea": "With B0 = E0/c and v perpendicular to B, the maximum magnetic force is q v B0; the ratio of maximum electric to maximum magnetic force is E0/(v B0) = c/v.",
+   "trap": "Using qE0 as the magnetic force, or putting the ratio upside down (v/c).",
+   "level": "2",
+   "shape": "single",
+   "topic": "Speed and field relations of electromagnetic waves",
+   "subtopic": "Ratio of electric and magnetic field amplitudes",
+   "variants": [
+    "maximum F_B on an electron moving at 0.1c or 3e7 m/s across the beam",
+    "ratio of maximum electric to maximum magnetic force = c/v"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.84,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-KZFlhDyck55AuP9tKijgy2xukfewe6if",
+    "jee-hostserver001-1ktbnruai",
+    "pyq-jm-2026-04-02-s1-q43"
+   ],
+   "bhokal_topic": "Speed and field relations of electromagnetic waves",
+   "bhokal_subtopic": "Ratio of electric and magnetic field amplitudes",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-04-02-s1-q43",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electromagnetic-waves/anchor_imgs/pyq-jm-2026-04-02-s1-q43.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-02-s1-q43"
+   }
+  },
+  {
+   "id": "EW10",
+   "name": "E0 = c B0 in vacuum: convert one field value to the other",
+   "deciding_idea": "In vacuum E and B are in phase with |E| = c|B| at every point; convert a peak, rms or instantaneous value and, when a vector is asked, point it so that E x B is along the travel direction.",
+   "trap": "Dividing instead of multiplying by c, or giving the B vector along E or along k.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Speed and field relations of electromagnetic waves",
+   "subtopic": "Ratio of electric and magnetic field amplitudes",
+   "variants": [
+    "peak E from peak B (20 nT) or B from E",
+    "instantaneous vector at a point: E = 6.3 j for a wave along +x, find the B vector",
+    "amplitude read off a field equation in air (E_y = 540 sin pi 1e4 (x - ct))"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 14,
+   "n_2019_26": 13,
+   "years": {
+    "2013": 1,
+    "2019": 2,
+    "2020": 1,
+    "2021": 3,
+    "2022": 2,
+    "2023": 2,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 6.453,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-4c5niHBpA9z8BUuz",
+    "jee-hostserver001-PsPvuNusKi6XOgeKA4XQ2",
+    "jee-hostserver001-WoEjBb6TS1MN0rAZJazT7",
+    "jee-hostserver001-lK7D0NhsPKaMPgSnrh7k9k2k5hgokbk",
+    "jee-hostserver001-1ktfojayy",
+    "jee-hostserver001-O3jI5IHglvDMs9OL6h1kmkqzygi",
+    "jee-hostserver001-oq6jfusfmyOTHVVEz31kmhol9dz",
+    "jee-hostserver001-1l6f4smf8",
+    "jee-hostserver001-1lgswh6t1",
+    "jee-hostserver001-1lgvrnazv",
+    "jee-hostserver001-jaoe38c1lsflup2v",
+    "jee2025-jee_main_2025_2301_s2_q27",
+    "pyq-jm-2026-04-02-s2-q37",
+    "jee-hostserver001-1l6gk7gfd"
+   ],
+   "bhokal_topic": "Speed and field relations of electromagnetic waves",
+   "bhokal_subtopic": "Ratio of electric and magnetic field amplitudes",
+   "topic_source": "model",
+   "n_real_19_26": 13,
+   "real_levels": {
+    "easy": 9,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 13 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-04-02-s2-q37",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electromagnetic-waves/anchor_imgs/pyq-jm-2026-04-02-s2-q37.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2301_s2_q27",
+    "medium": "pyq-jm-2026-04-02-s2-q37"
+   }
+  },
+  {
+   "id": "EW11",
+   "name": "E0/B0 = v (not c) for a wave in a medium",
+   "deciding_idea": "Inside a medium the field ratio is E0/B0 = v = c/n = 1/sqrt(mu eps) (E/H = sqrt(mu/eps)); v may be given through mur and er, or read as omega/k from the field equation.",
+   "trap": "Using c for a wave whose medium or equation gives a smaller speed (e.g. 1000 pi (5x - 4e8 t) means v = 8e7 m/s).",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Speed and field relations of electromagnetic waves",
+   "subtopic": "Ratio of electric and magnetic field amplitudes",
+   "variants": [
+    "H given with mur and er: E = v mu H",
+    "E0 and B0 given: v = E0/B0, then echo time over a distance",
+    "trap: B equation whose omega/k is not c, find the E amplitude = (omega/k) B0"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2022": 3
+   },
+   "last": 2022,
+   "importance": 1.229,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l569d42t",
+    "jee-hostserver001-1l5c3zqv4",
+    "jee-hostserver001-1l6i0kafr"
+   ],
+   "bhokal_topic": "Speed and field relations of electromagnetic waves",
+   "bhokal_subtopic": "Ratio of electric and magnetic field amplitudes",
+   "topic_source": "model",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1l569d42t",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l569d42t"
+   }
+  },
+  {
+   "id": "EW12",
+   "name": "Entering a medium: frequency fixed, lambda and v shrink by n",
+   "deciding_idea": "Frequency is set by the source and does not change at a boundary; the speed drops to c/sqrt(mur er), so lambda = v/f becomes lambda0/n.",
+   "trap": "Changing the frequency instead of the wavelength, or doubling lambda when er = 4.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Speed and field relations of electromagnetic waves",
+   "subtopic": "Electromagnetic wave entering a dielectric medium",
+   "variants": [
+    "er = 4: lambda halves, frequency unchanged",
+    "lambda in the medium for f = 3 GHz, er = 2.25"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2004": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.335,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jCRQrB6VurpfAStv",
+    "jee-hostserver001-BUn4ZIxEiwIbjPs3uF1klrord1l"
+   ],
+   "bhokal_topic": "Speed and field relations of electromagnetic waves",
+   "bhokal_subtopic": "Electromagnetic wave entering a dielectric medium",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-BUn4ZIxEiwIbjPs3uF1klrord1l",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-BUn4ZIxEiwIbjPs3uF1klrord1l"
+   }
+  },
+  {
+   "id": "EW32",
+   "name": "Speed, n or er of a medium read from the wave equation (v = omega/k)",
+   "deciding_idea": "The ratio of the time coefficient to the space coefficient in the field equation is the wave speed in that medium (v = omega/k); then n = c/v and er = n^2 for a non-magnetic medium.",
+   "trap": "Assuming the wave travels at c, taking k/omega, or forgetting to square n for er.",
+   "level": "1-2",
+   "shape": "chain",
+   "topic": "Speed and field relations of electromagnetic waves",
+   "subtopic": "Electromagnetic wave entering a dielectric medium",
+   "variants": [
+    "speed as a fraction of c from E = 50 sin(500x - 1e11 t)",
+    "dielectric constant of a non-magnetic medium from the equation",
+    "refractive index from E = 25 sin(2e15 t - 1e7 x)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 3.155,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktmpsv5d",
+    "pyq-jm-2026-01-22-s1-q49",
+    "pyq-jm-2026-01-28-s1-q33",
+    "jee-hostserver001-1kte6j88r"
+   ],
+   "bhokal_topic": "Speed and field relations of electromagnetic waves",
+   "bhokal_subtopic": "Electromagnetic wave entering a dielectric medium",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 4,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-22-s1-q49",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electromagnetic-waves/anchor_imgs/pyq-jm-2026-01-22-s1-q49.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-22-s1-q49"
+   }
+  },
+  {
+   "id": "EW13",
+   "name": "Speed in a medium from mur and er (v = c/sqrt(mur er))",
+   "deciding_idea": "v = 1/sqrt(mu eps) = c/sqrt(mur er) and n = sqrt(mur er); given any two of v, n, mur, er find the rest.",
+   "trap": "Using er alone when mur is not 1, or forgetting the square root.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Speed and field relations of electromagnetic waves",
+   "subtopic": "Speed of light from permittivity and permeability",
+   "variants": [
+    "v in water with er = 81",
+    "er from v and mur",
+    "ratio er : n when v = 0.2c",
+    "ratio of speeds vacuum : medium for k = 3, mu = 2 mu0",
+    "v when mur = er = 2"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 7,
+   "n_2019_26": 7,
+   "years": {
+    "2021": 2,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 4.467,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-27-s1-phy-A10",
+    "jee-hostserver001-1l59p8cqw",
+    "jee-hostserver001-1ldpncw54",
+    "jee-hostserver001-lvc57nqe",
+    "pyq-jm-2025-04-04-s2-phy-21",
+    "pyq-jm-2026-01-23-s2-q32",
+    "jee-hostserver001-K3jHRRzJrO3vnyrNVH1klrimo97"
+   ],
+   "bhokal_topic": "Speed and field relations of electromagnetic waves",
+   "bhokal_subtopic": "Speed of light from permittivity and permeability",
+   "topic_source": "model",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 7,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-01-23-s2-q32",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electromagnetic-waves/anchor_imgs/pyq-jm-2026-01-23-s2-q32.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-23-s2-q32"
+   }
+  },
+  {
+   "id": "EW14",
+   "name": "Maxwell's equations and the need for displacement current",
+   "deciding_idea": "Identify the four equations (Gauss for E, Gauss for B, Faraday, Ampere-Maxwell); the displacement-current term eps0 dPhi_E/dt is what makes Ampere's law hold for time-varying fields and lets changing E and B regenerate each other as a wave.",
+   "trap": "Picking the plain Ampere law (closed B.dl = mu0 I) as the time-varying one, or accepting v = 1/sqrt(mu0 eps0) inside a material medium.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Displacement current and Maxwell's equations",
+   "subtopic": "Maxwell's four equations and their meaning",
+   "variants": [
+    "match each integral form with its law",
+    "which equation holds for static but not time-varying fields (or the reverse)",
+    "statement: a changing E is a source of B and vice versa, so EM waves exist"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2022": 1,
+    "2023": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.684,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l56v7nwq",
+    "jee-hostserver001-1ldtxzrmx",
+    "pyq-jm-2023-04-13-s1-q42",
+    "pyq-jm-2026-01-23-s1-q44"
+   ],
+   "bhokal_topic": "Displacement current and Maxwell's equations",
+   "bhokal_subtopic": "Maxwell's four equations and their meaning",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 4,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-23-s1-q44",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electromagnetic-waves/anchor_imgs/pyq-jm-2026-01-23-s1-q44.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-01-23-s1-q44"
+   }
+  },
+  {
+   "id": "EW15",
+   "name": "Equal sharing of energy between E and B",
+   "deciding_idea": "In a plane EM wave the average electric and magnetic energy densities are equal, each half of the total (u_E = u_B = u/2).",
+   "trap": "Choosing u_E = 2 u_B, or u_E/u = 1.",
+   "level": "1",
+   "shape": "single",
+   "topic": "Energy, intensity and momentum of the wave",
+   "subtopic": "Energy density of an electromagnetic wave",
+   "variants": [
+    "u_E vs u_B in free space or a medium",
+    "ratio of average electric to total energy density = 1/2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2014": 1,
+    "2019": 1,
+    "2021": 1,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 1.63,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-282LzDMYWQcD2x5P",
+    "jee-hostserver001-0Wbpv63JwP2DxfnRkBNk1",
+    "jee-hostserver001-INnagC7ldNSMlgnAfP1kmhovr2p",
+    "jee-hostserver001-1ldnw4zqr",
+    "jee-hostserver001-1lh25dl4z"
+   ],
+   "bhokal_topic": "Energy, intensity and momentum of the wave",
+   "bhokal_subtopic": "Energy density of an electromagnetic wave",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 4,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldnw4zqr",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1ldnw4zqr"
+   }
+  },
+  {
+   "id": "EW34",
+   "name": "Energy in a small volume oscillates at twice the wave frequency",
+   "deciding_idea": "Energy density goes as E^2, i.e. as sin^2(omega t), which repeats at 2 omega, so the stored energy oscillates at double the wave frequency.",
+   "trap": "Answering 'the frequency of the wave', or 'zero frequency' (thinking of the average).",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Energy, intensity and momentum of the wave",
+   "subtopic": "Energy density of an electromagnetic wave",
+   "variants": [
+    "frequency at which the energy in a small volume oscillates"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1lgxwty7j"
+   ],
+   "bhokal_topic": "Energy, intensity and momentum of the wave",
+   "bhokal_subtopic": "Energy density of an electromagnetic wave",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1lgxwty7j",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lgxwty7j"
+   }
+  },
+  {
+   "id": "EW16",
+   "name": "Energy density from the field amplitude",
+   "deciding_idea": "u = eps0 E_rms^2 = (1/2) eps0 E0^2 (=B0^2/2mu0); energy in a volume = u V; the frequency is a distractor",
+   "trap": "Using E0 in place of E_rms, forgetting the 1/2",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Energy, intensity and momentum of the wave",
+   "subtopic": "Energy density of an electromagnetic wave",
+   "variants": [
+    "average total energy density from E_rms (sunlight 720 N/C)",
+    "from E0 with a frequency given as a distractor",
+    "B0 from a given energy density",
+    "energy in a cylinder of volume V, or ratio for two cylinders of different radius",
+    "formula: u = eps0 E^2/2 + B^2/(2 mu0)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 6,
+   "years": {
+    "2006": 1,
+    "2014": 1,
+    "2020": 1,
+    "2021": 1,
+    "2023": 1,
+    "2024": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 3.822,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-K9vgBPLdLg2CsG9j",
+    "jee-hostserver001-nQtB2JGrvzWCy68tx2sRj",
+    "jee-hostserver001-eOSqxQ3fk1N3k8MNARjgy2xukeuuwq8h",
+    "jee-hostserver001-1kth6e908",
+    "jee-hostserver001-1lh2zrxuq",
+    "pyq-jm-2024-01-31-s1-phy-10",
+    "jee-hostserver001-m6w9nsib",
+    "jee2025-jee_main_2025_2801_s1_q32"
+   ],
+   "bhokal_topic": "Energy, intensity and momentum of the wave",
+   "bhokal_subtopic": "Energy density of an electromagnetic wave",
+   "topic_source": "model",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 2,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 6 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-m6w9nsib",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2024-01-31-s1-phy-10",
+    "medium": "jee-hostserver001-m6w9nsib"
+   }
+  },
+  {
+   "id": "EW17",
+   "name": "Intensity from field amplitude: I = (1/2) eps0 c E0^2",
+   "deciding_idea": "I = u c = (1/2) eps0 c E0^2 = E0^2/(2 x 377 ohm) = c B0^2/(2 mu0); convert between I (or laser power/area) and E0, B0 or E_rms.",
+   "trap": "Mixing E_rms with E0 (a factor of 2 in I), or dropping c.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Energy, intensity and momentum of the wave",
+   "subtopic": "Intensity and power of electromagnetic radiation",
+   "variants": [
+    "I from E0 of a given equation",
+    "B0 or B_rms from sunlight or laser intensity",
+    "laser of power P and beam area A: E0",
+    "average power per area using sqrt(mu0/eps0) = 377 ohm",
+    "unit of sqrt(2I/(eps0 c)) is N/C (it is E0)"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 10,
+   "n_2019_26": 10,
+   "years": {
+    "2019": 2,
+    "2021": 1,
+    "2022": 2,
+    "2024": 2,
+    "2025": 1,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 6.346,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-TjqrGqGQBr1N4wheYCOUn",
+    "jee-hostserver001-gJvYizNTcQVvWKiIF9I8P",
+    "jee-hostserver001-1krsucbx4",
+    "jee-hostserver001-1l547xmzx",
+    "jee-hostserver001-1l5akrd1g",
+    "jee-hostserver001-jaoe38c1lsc3rg5e",
+    "jee-hostserver001-lvb29elu",
+    "jee-hostserver001-m9e4ngdo",
+    "pyq-jm-2026-01-22-s2-q43",
+    "pyq-jm-2026-01-23-s1-q49"
+   ],
+   "bhokal_topic": "Energy, intensity and momentum of the wave",
+   "bhokal_subtopic": "Intensity and power of electromagnetic radiation",
+   "topic_source": "model",
+   "n_real_19_26": 10,
+   "real_levels": {
+    "easy": 2,
+    "medium": 8,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 10 times in 2019-26 (cut 6)",
+   "anchor": "jee-hostserver001-lvb29elu",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lvb29elu",
+    "medium": "pyq-jm-2026-01-22-s2-q43"
+   }
+  },
+  {
+   "id": "EW18",
+   "name": "Point source: power, efficiency and inverse square",
+   "deciding_idea": "I = eta P /(4 pi r^2); then E0 from I; compare fields or intensities at two distances",
+   "trap": "Forgetting the efficiency or inverse square",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Energy, intensity and momentum of the wave",
+   "subtopic": "Intensity and power of electromagnetic radiation",
+   "variants": [
+    "peak E or B at distance r from a bulb of given efficiency",
+    "E for a 100 W vs a 60 W bulb at the same distance (E proportional to sqrt P)",
+    "change in average intensity from 1 m to 5 m"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 5,
+   "years": {
+    "2014": 1,
+    "2021": 2,
+    "2022": 2,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 2.055,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-MdoFpfEwQALFcvucqsvSB",
+    "jee-hostserver001-4pGMJe7sGmmXJrQfvD1kltk6r8u",
+    "jee-hostserver001-zYlLM2PrkgSuI0D0J61kmkc59oz",
+    "jee-hostserver001-1l5bc6h11",
+    "jee-hostserver001-1l6riap6v",
+    "jee-hostserver001-ldqvfxpf"
+   ],
+   "bhokal_topic": "Energy, intensity and momentum of the wave",
+   "bhokal_subtopic": "Intensity and power of electromagnetic radiation",
+   "topic_source": "model",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 2,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 2,
+   "test_count_reason": "variety: peak E or B at distance r from a bulb of given efficiency; E for a 100 W vs a 60 W bulb at the same distance (E proportional to sqrt P); change in average intensity from 1 m to 5 m",
+   "anchor": "jee-hostserver001-1l6riap6v",
+   "anchor_level": "easy",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1l6riap6v",
+    "medium": "jee-hostserver001-ldqvfxpf"
+   }
+  },
+  {
+   "id": "EW19",
+   "name": "Field amplitudes after entering a medium: I = (1/2) n eps0 c E0^2",
+   "deciding_idea": "The transmitted intensity (all of it, or what is left after reflection) is carried in the medium as I = (1/2) eps v E0^2 = (1/2) n eps0 c E0^2 (mur = 1), so E0 scales as sqrt(I/n) and B0 = n E0/c scales as sqrt(n I).",
+   "trap": "Keeping E0 unchanged or using the vacuum formula inside the glass; subtracting amplitudes linearly for 4% reflection.",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Speed and field relations of electromagnetic waves",
+   "subtopic": "Electromagnetic wave entering a dielectric medium",
+   "variants": [
+    "hard: ratios of E and of B before and after the wave enters index n without loss",
+    "hard: 4% reflected at glass n = 1.5, incident E0 = 30 V/m: amplitude inside the glass"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2019": 2
+   },
+   "last": 2019,
+   "importance": 0.419,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-B4h15SmLI1oiMVNjgrcgK",
+    "jee-hostserver001-P0WbmgrjOu7wPyt29yZyJ"
+   ],
+   "bhokal_topic": "Energy, intensity and momentum of the wave",
+   "bhokal_subtopic": "Intensity and power of electromagnetic radiation",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-B4h15SmLI1oiMVNjgrcgK",
+   "anchor_level": "hard",
+   "anchor_year": "2019",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-B4h15SmLI1oiMVNjgrcgK"
+   }
+  },
+  {
+   "id": "EW23",
+   "name": "Reflecting and partly reflecting surface: momentum 2U/c",
+   "deciding_idea": "A perfect reflector receives momentum 2U/c (pressure 2I/c); with a fraction R reflected the force is (1 + R) I A/c; I may first come from E0.",
+   "trap": "Using U/c (the absorber value) for a reflector, or (1 - R) instead of (1 + R).",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "Energy, intensity and momentum of the wave",
+   "subtopic": "Radiation pressure and force on absorbing and reflecting surfaces",
+   "variants": [
+    "easy: energy E falls on a perfect reflector: momentum 2E/c",
+    "25% reflected solar panel: (1 + R) I A/c",
+    "perfect reflector with I from an E-field equation",
+    "statement set: pressure I/c absorbed, 2I/c reflected, in between for partial"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2004": 1,
+    "2019": 1,
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.545,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-y8OHX2USJUdhvFvW",
+    "jee-hostserver001-H7wcIWefcCVwIWMeIqsoL",
+    "jee-hostserver001-1ktag20eg"
+   ],
+   "bhokal_topic": "Energy, intensity and momentum of the wave",
+   "bhokal_subtopic": "Radiation pressure and force on absorbing and reflecting surfaces",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ktag20eg",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ktag20eg"
+   }
+  },
+  {
+   "id": "EW21",
+   "name": "Force and pressure on an absorbing surface",
+   "deciding_idea": "F = I A/c (pressure I/c) for full absorption; get I from energy flux, force over time or force given",
+   "trap": "Using 2I/c for an absorber, or forgetting to multiply force by time for momentum.",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Energy, intensity and momentum of the wave",
+   "subtopic": "Radiation pressure and force on absorbing and reflecting surfaces",
+   "variants": [
+    "energy flux and area: momentum delivered in 40 min",
+    "force and area: energy flux",
+    "force, flux and time span: area of the surface"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.587,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-V3bZ7JTDqq0H2lEDHj3rsa0w2w9jwzjtoa5",
+    "jee-hostserver001-3c4eolf0hGdecIPLjE1kmj4bxcs",
+    "jee-hostserver001-1l6nsuzar",
+    "jee-hostserver001-lv5gsw9i"
+   ],
+   "bhokal_topic": "Energy, intensity and momentum of the wave",
+   "bhokal_subtopic": "Radiation pressure and force on absorbing and reflecting surfaces",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-3c4eolf0hGdecIPLjE1kmj4bxcs",
+   "anchor_level": "easy",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-3c4eolf0hGdecIPLjE1kmj4bxcs",
+    "medium": "jee-hostserver001-lv5gsw9i"
+   }
+  },
+  {
+   "id": "EW22",
+   "name": "Radiation pressure in a medium",
+   "deciding_idea": "In a medium of index n, absorbed pressure = I/v = nI/c",
+   "trap": "Using the vacuum value I/c; in a medium the absorbed pressure is I/v = n I/c.",
+   "level": "2-3",
+   "shape": "single",
+   "topic": "Energy, intensity and momentum of the wave",
+   "subtopic": "Radiation pressure and force on absorbing and reflecting surfaces",
+   "variants": [
+    "absorbed in medium n=3"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jaoe38c1lscpkphx"
+   ],
+   "bhokal_topic": "Energy, intensity and momentum of the wave",
+   "bhokal_subtopic": "Radiation pressure and force on absorbing and reflecting surfaces",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-jaoe38c1lscpkphx",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-jaoe38c1lscpkphx"
+   }
+  },
+  {
+   "id": "EW24",
+   "name": "Force on a curved reflecting surface from a point source",
+   "deciding_idea": "Each ray from a source at the centre hits the hemisphere normally and is reflected straight back (2 x momentum); the sideways components cancel and only the axial components add, giving F = P/(2c).",
+   "trap": "Using 2P/c without resolving the direction",
+   "level": "3-4",
+   "shape": "chain",
+   "topic": "Energy, intensity and momentum of the wave",
+   "subtopic": "Radiation pressure and force on absorbing and reflecting surfaces",
+   "variants": [
+    "hard: point source of power P at the centre of a perfectly reflecting hemisphere: net force P/(2c)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldr379ya"
+   ],
+   "bhokal_topic": "Energy, intensity and momentum of the wave",
+   "bhokal_subtopic": "Radiation pressure and force on absorbing and reflecting surfaces",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-1ldr379ya",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ldr379ya"
+   }
+  },
+  {
+   "id": "EW25",
+   "name": "Order of the EM spectrum by wavelength, frequency or photon energy",
+   "deciding_idea": "Order by wavelength/frequency/photon energy: radio > microwave > IR > visible > UV > X-ray > gamma in wavelength; energy reverse",
+   "trap": "Reversing wavelength with energy",
+   "level": "1",
+   "shape": "single",
+   "topic": "The electromagnetic spectrum",
+   "subtopic": "Order and ranges of the electromagnetic spectrum",
+   "variants": [
+    "ascending wavelength",
+    "increasing photon energy",
+    "assertion-reason on IR vs microwave"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 6,
+   "n_2019_26": 4,
+   "years": {
+    "2014": 1,
+    "2016": 1,
+    "2020": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 2.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-k7ytCLWB74M9WShStuaww",
+    "jee-hostserver001-6w6lQuuDWsYO91LpgAp50",
+    "jee-hostserver001-1FaB6PXo2jufHbi6fPjgy2xukf6dxkff",
+    "pyq-jm-2022-06-26-s2-phy-15",
+    "jee-hostserver001-1lgrhh4x2",
+    "jee-hostserver001-lv2erjny"
+   ],
+   "bhokal_topic": "The electromagnetic spectrum",
+   "bhokal_subtopic": "Order and ranges of the electromagnetic spectrum",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 4,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv2erjny",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv2erjny"
+   }
+  },
+  {
+   "id": "EW26",
+   "name": "Wavelength ranges of the bands",
+   "deciding_idea": "Know typical wavelength (e.g. AM 100 m, microwave mm, X-ray 0.1 nm, gamma 1e-15 m) and ranges in nm",
+   "trap": "Mixing X-ray and UV range edges",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "The electromagnetic spectrum",
+   "subtopic": "Order and ranges of the electromagnetic spectrum",
+   "variants": [
+    "match bands with typical wavelengths",
+    "match bands with wavelength ranges in nm",
+    "photon energy or lambda given: name the band (often with EW28)"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2020": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.902,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-j4bezf75HbErwCQpP8jgy2xukfl2kjj2",
+    "jee-hostserver001-lv9s20u5"
+   ],
+   "bhokal_topic": "The electromagnetic spectrum",
+   "bhokal_subtopic": "Order and ranges of the electromagnetic spectrum",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lv9s20u5",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv9s20u5"
+   }
+  },
+  {
+   "id": "EW27",
+   "name": "Uses and applications of bands",
+   "deciding_idea": "Match band with use: UV sterilisation, IR greenhouse, microwave radar, X-ray crystal structure, physiotherapy",
+   "trap": "Mixing IR with UV uses",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "The electromagnetic spectrum",
+   "subtopic": "Visible and ultraviolet light: sources and uses",
+   "variants": [
+    "match bands with uses: UV sterilisation / Lasik, IR greenhouse / physiotherapy, microwave radar / aircraft navigation, X-ray crystal structure, gamma cancer treatment"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.922,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l57q65ka",
+    "jee-hostserver001-ldo6iorp"
+   ],
+   "bhokal_topic": "The electromagnetic spectrum",
+   "bhokal_subtopic": "Order and ranges of the electromagnetic spectrum",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 2,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-ldo6iorp",
+   "anchor_level": "easy",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-ldo6iorp"
+   }
+  },
+  {
+   "id": "EW28",
+   "name": "lambda = c/f and photon energy E = hc/lambda calculations",
+   "deciding_idea": "Use lambda = c/f (bands, bandwidths) and photon energy E = hf = hc/lambda (photons per second = P/E, mass equivalent E/c^2) to get a number or name the band.",
+   "trap": "Taking the wavelength bandwidth as c/(f2 - f1) instead of c/f1 - c/f2.",
+   "level": "1-3",
+   "shape": "chain",
+   "topic": "The electromagnetic spectrum",
+   "subtopic": "Wavelength, frequency and photon energy of radiation",
+   "variants": [
+    "wavelength bandwidth of a 6-10 MHz radio band",
+    "lambda for a 60 MHz wave",
+    "X-ray photon energy expressed as a mass",
+    "source power and photon rate: energy per photon -> lambda -> band"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.627,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-z6QXxTMVv3AwSf32Cj1klt3ogw7",
+    "pyq-jm-2022-07-26-s1-phy-02",
+    "pyq-jm-2026-04-08-s2-phy-38",
+    "jee-hostserver001-lsan1vgp"
+   ],
+   "bhokal_topic": "The electromagnetic spectrum",
+   "bhokal_subtopic": "Wavelength, frequency and photon energy of radiation",
+   "topic_source": "model",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 2,
+    "medium": 2,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee-hostserver001-lsan1vgp",
+   "anchor_level": "easy",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lsan1vgp",
+    "medium": "pyq-jm-2026-04-08-s2-phy-38"
+   }
+  },
+  {
+   "id": "EW29",
+   "name": "Displacement current in a capacitor (Id = C dV/dt)",
+   "deciding_idea": "Id = eps0 dPhi_E/dt = C dV/dt equals conduction current in the leads; use amplitude w C V0, rms or rate of change of V",
+   "trap": "Using rms vs amplitude wrongly",
+   "level": "1-2",
+   "shape": "chain",
+   "topic": "Displacement current and Maxwell's equations",
+   "subtopic": "Displacement current in a capacitor",
+   "variants": [
+    "AC amplitude: Id0 = omega C V0 (or eps0 A omega V0/d)",
+    "rms conduction current equals rms displacement current",
+    "Id and dV/dt given: plate area or separation",
+    "dV/dt from a given Id and C",
+    "constant charging current: rate of change of V gives d"
+   ],
+   "test_count": 2,
+   "picture": {
+    "need": "no",
+    "share": 12,
+    "what": ""
+   },
+   "n_all": 8,
+   "n_2019_26": 8,
+   "years": {
+    "2021": 1,
+    "2022": 2,
+    "2024": 2,
+    "2025": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 5.677,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-07-20-s1-phy-17",
+    "jee-hostserver001-1l54vu5to",
+    "jee-hostserver001-1l6dywbms",
+    "pyq-jm-2024-02-01-s1-phy-08",
+    "pyq-jm-2024-04-05-s1-phy-20",
+    "jee2025-jee_main_2025_2301_s2_q45",
+    "jee2025-jee_main_2025_2901_s2_q49",
+    "pyq-jm-2026-04-05-s1-q37"
+   ],
+   "bhokal_topic": "Displacement current and Maxwell's equations",
+   "bhokal_subtopic": "Displacement current in a capacitor",
+   "topic_source": "model",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 7,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 12,
+   "test_count_model": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 6)",
+   "anchor": "pyq-jm-2026-04-05-s1-q37",
+   "anchor_level": "easy",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electromagnetic-waves/anchor_imgs/pyq-jm-2026-04-05-s1-q37.png",
+   "anchors_by_level": {
+    "easy": "pyq-jm-2026-04-05-s1-q37",
+    "medium": "jee2025-jee_main_2025_2901_s2_q49"
+   }
+  },
+  {
+   "id": "EW30",
+   "name": "Displacement current through part of the plates' area",
+   "deciding_idea": "Displacement current density is uniform: through a smaller area A0 it is I x A0/A",
+   "trap": "Taking full current",
+   "level": "1-2",
+   "shape": "single",
+   "topic": "Displacement current and Maxwell's equations",
+   "subtopic": "Displacement current in a capacitor",
+   "variants": [
+    "hypothetical plane of area 3.2 cm2"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "yes",
+    "share": 100,
+    "what": "hypothetical surface inside capacitor"
+   },
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2201_s2_q48"
+   ],
+   "bhokal_topic": "Displacement current and Maxwell's equations",
+   "bhokal_subtopic": "Displacement current in a capacitor",
+   "topic_source": "model",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 1,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 100,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "jee2025-jee_main_2025_2201_s2_q48",
+   "anchor_level": "easy",
+   "anchor_year": "2025",
+   "anchor_fig": true,
+   "anchor_img": "type_maps/electromagnetic-waves/anchor_imgs/jee2025-jee_main_2025_2201_s2_q48.png",
+   "anchors_by_level": {
+    "easy": "jee2025-jee_main_2025_2201_s2_q48"
+   }
+  },
+  {
+   "id": "EW31",
+   "name": "Conduction vs displacement current density in a lossy medium",
+   "deciding_idea": "J_c = sigma E = E/rho while J_d = eps dE/dt, so the ratio of their maxima is sigma/(omega eps); at a given instant the sin and cos phases also enter.",
+   "trap": "Using eps0 instead of er eps0, f instead of omega, or ignoring the phase at the given time.",
+   "level": "2-4",
+   "shape": "chain",
+   "topic": "Displacement current and Maxwell's equations",
+   "subtopic": "Displacement current in a capacitor",
+   "variants": [
+    "medium: ratio of maximum J_c to J_d for sigma = 10 S/m at 100 MHz",
+    "hard: seawater (eps = 80 eps0, rho = 0.25 ohm m) at a given time t: sin and cos phases both matter"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.578,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-w6k4Dp7xKRzdYTeAkh1kmkcicua",
+    "pyq-jm-2026-01-21-s2-q46"
+   ],
+   "bhokal_topic": "Displacement current and Maxwell's equations",
+   "bhokal_subtopic": "Displacement current in a capacitor",
+   "topic_source": "model",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": "",
+   "anchor": "pyq-jm-2026-01-21-s2-q46",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/electromagnetic-waves/anchor_imgs/pyq-jm-2026-01-21-s2-q46.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s2-q46",
+    "hard": "jee-hostserver001-w6k4Dp7xKRzdYTeAkh1kmkcicua"
+   }
+  },
+  {
+   "id": "EW35",
+   "name": "Magnetic field between the plates of a charging capacitor",
+   "deciding_idea": "Apply Ampere-Maxwell to a circle of radius r between circular plates: inside (r < R) B = mu0 Id r/(2 pi R^2), zero on the axis; outside (r >= R) B = mu0 Id/(2 pi r), with Id equal to the conduction current in the leads.",
+   "trap": "Using mu0 I/(2 pi r) for a point inside the plates, or saying B = 0 between the plates because no charge flows there.",
+   "level": "2-3",
+   "shape": "chain",
+   "topic": "Displacement current and Maxwell's equations",
+   "subtopic": "Displacement current in a capacitor",
+   "variants": [
+    "B at r < R from the charging current",
+    "B on the axis is zero",
+    "B at r > R equals that of the lead wire"
+   ],
+   "test_count": 1,
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus: 'displacement current and its need' (NCERT Class 12 Ex 8.1-8.2, R = 12 cm plates charged by 0.15 A; Bhokal Q134 2025 uses the same set-up to ask d); exact JEE Main year not confirmed",
+   "question_ids": [],
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "model",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "test_count_model": 1,
+   "test_count_reason": ""
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 137,
+  "real_mix": {
+   "easy": 53,
+   "medium": 39,
+   "hard": 7
+  },
+  "real_pic_share": 1,
+  "anchor_mix": {
+   "easy": 48,
+   "medium": 39,
+   "hard": 12
+  },
+  "n_anchors": 33,
+  "types_in_scope": 34,
+  "types_test_count_2": 10,
+  "questions_if_all_asked": 44,
+  "types_picture_yes": 1,
+  "types_picture_depends": 0
+ }
+}

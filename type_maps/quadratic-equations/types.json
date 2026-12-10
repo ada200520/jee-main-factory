@@ -1,0 +1,2869 @@
+{
+ "chapter": "Quadratic Equations and Inequalities",
+ "subject": "Mathematics",
+ "slug": "quadratic-equations",
+ "source": "Bhokal JEE Main + AIEEE 2002-2026; Sonnet draft + 2026 held-out check + Fable review",
+ "verdict": "major fixes",
+ "review_notes": "8 splits (32 to 41 types) plus 6 added = 47 in scope. Q173, Q176, Q183 are Complex Numbers questions: left unplaced on purpose, no types added. Re-placed 2026 questions of split types too. Least important, drop first: QE06c, QE22, QE31, QE37, QE38, QE21, QE01, QE05 (a Vieta + tan(A+B) combo, kept only because it recurs), QE09, QE02b, QE04b. Unsure: QE12/QE13 overlap the Complex Numbers map (keep one there, not both); QE29 and QE18/QE19 kept as in scope. Teacher to check: evidence years for QE34 and QE38, and whether QE08 repeated-root questions (Q030, Q052, Q089) deserve their own type.",
+ "held_out_fit": "20/25 = 80%",
+ "n_types": 48,
+ "n_questions_placed": 176,
+ "warnings": [],
+ "types": [
+  {
+   "id": "QE01",
+   "name": "Solve a quadratic or use a given root",
+   "deciding_idea": "A root satisfies the equation, so substitute it to fix the unknown, then factorise or use the formula; match the roots with the values the question names.",
+   "trap": "Stopping after the parameter, or matching the roots with the wrong value (sign of tan A in a triangle).",
+   "level": "1-2",
+   "shape": "single",
+   "n_all": 3,
+   "n_2019_26": 1,
+   "years": {
+    "2004": 1,
+    "2018": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.425,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-eS6pxDZE0UywetZu",
+    "jee-hostserver001-DCEEzNPGePYIxhKKzY7yv",
+    "pyq-jm-2026-01-28-s2-q05"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Solving a quadratic equation: factorisation, formula and completing the square",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Solving a quadratic equation: factorisation, formula and completing the square",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "substitute a given root to find the parameter",
+    "factorise and match roots with a named value",
+    "hard: parameter fixed through an A.P. condition first, then judge the roots"
+   ],
+   "anchor": "pyq-jm-2026-01-28-s2-q05",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-01-28-s2-q05.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-28-s2-q05"
+   }
+  },
+  {
+   "id": "QE02a",
+   "name": "Discriminant condition for the nature of roots",
+   "deciding_idea": "D=b²-4ac decides: D=0 equal roots (line touches curve), D<0 no real root, D>=0 real; turn the stated nature into a condition on the parameter.",
+   "trap": "Forgetting the case where the leading coefficient vanishes, roots of a rational equation that hit an excluded value, or missing that D<=0 for a sum of squares forces each square to be zero (Q124).",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 7,
+   "n_2019_26": 6,
+   "years": {
+    "2004": 1,
+    "2021": 1,
+    "2022": 1,
+    "2024": 1,
+    "2025": 3
+   },
+   "last": 2025,
+   "importance": 4.385,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-i4NFcZin92dKvntr",
+    "jee-hostserver001-1ktbh3q6c",
+    "pyq-jm-2022-06-25-s2-mat-18",
+    "jee-hostserver001-jaoe38c1lsd52291",
+    "jee-hostserver001-m6qhg3al",
+    "jee-hostserver001-m9gxgbsg",
+    "jee2025-jee_main_2025_2901_s2_q20"
+   ],
+   "topic": "Nature of roots",
+   "subtopic": "Discriminant and nature of roots",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Nature of roots",
+   "bhokal_subtopic": "Discriminant and nature of roots",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "no real or equal roots for a parameter",
+    "nature of roots of a sides-of-a-triangle quadratic",
+    "one root given, then equal roots of a second equation",
+    "hard: sum-of-squares or triangle condition forces extra constraints"
+   ],
+   "anchor": "jee-hostserver001-m6qhg3al",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6qhg3al",
+    "hard": "jee-hostserver001-jaoe38c1lsd52291"
+   }
+  },
+  {
+   "id": "QE02b",
+   "name": "Root by inspection: coefficients add to zero",
+   "deciding_idea": "If a+b+c=0 then x=1 is a root (a-b+c=0 gives x=-1) and the other root is c/a; an equal-roots condition then means c/a=1.",
+   "trap": "Expanding the discriminant of a cyclic expression such as a(b-c)x²+b(c-a)x+c(a-b) instead of spotting the root 1.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_2301_s1_q24"
+   ],
+   "topic": "Nature of roots",
+   "subtopic": "Discriminant and nature of roots",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Nature of roots",
+   "bhokal_subtopic": "Discriminant and nature of roots",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "a+b+c=0 gives root 1",
+    "equal roots of a cyclic-coefficient equation (hard)"
+   ],
+   "anchor": "jee2025-jee_main_2025_2301_s1_q24",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/jee2025-jee_main_2025_2301_s1_q24.png",
+   "anchors_by_level": {
+    "hard": "jee2025-jee_main_2025_2301_s1_q24"
+   }
+  },
+  {
+   "id": "QE03",
+   "name": "Integer or rational roots of a quadratic",
+   "deciding_idea": "Integer roots need D to be a perfect square, or use S and P with integer factor pairs and the stated divisibility conditions.",
+   "trap": "Checking only D>=0 and not that D is a perfect square; missing factor pairs or the minimum-lambda condition.",
+   "level": "2-3",
+   "shape": "numerical",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2024": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.64,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2024-01-30-s1-q28",
+    "jee-hostserver001-m9ghxlgu"
+   ],
+   "topic": "Nature of roots",
+   "subtopic": "Rational, irrational and integer roots",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Nature of roots",
+   "bhokal_subtopic": "Rational, irrational and integer roots",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "number of n making roots integers (D perfect square)",
+    "natural-number roots with S and P divisibility (hard)"
+   ],
+   "anchor": "pyq-jm-2024-01-30-s1-q28",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2024-01-30-s1-q28.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m9ghxlgu",
+    "hard": "pyq-jm-2024-01-30-s1-q28"
+   }
+  },
+  {
+   "id": "QE04a",
+   "name": "Symmetric expression of the roots through S and P",
+   "deciding_idea": "Rewrite the asked expression in S=α+β and P=αβ (α²+β²=S²-2P, α³+β³=S³-3PS, 1/α+1/β=S/P, (α-β)²=S²-4P) after the data fix S and P.",
+   "trap": "Solving for the roots, a sign slip in S=-b/a, or not using the AP/GP data on the coefficients first.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 10,
+   "n_2019_26": 7,
+   "years": {
+    "2003": 1,
+    "2014": 1,
+    "2018": 1,
+    "2020": 2,
+    "2021": 1,
+    "2022": 2,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 3.804,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-nDip6hROBe7bOvoK",
+    "jee-hostserver001-GyCCDYFP4RhqNHz9",
+    "jee-hostserver001-Vi5B6NQIKaeP2PUAHr7rQ",
+    "jee-hostserver001-ADtDSoqLJjuj5nPt5Zjgy2xukfqcls6x",
+    "jee-hostserver001-fpfAhxHaFIjNWVXwdijgy2xukfw0t2zw",
+    "pyq-jm-2021-02-24-s2-q62",
+    "jee-hostserver001-1l58gxgm4",
+    "jee-hostserver001-1l5c0zzpy",
+    "jee-hostserver001-lsamarl9",
+    "pyq-jm-2026-04-05-s1-q01"
+   ],
+   "topic": "Relations between roots and coefficients",
+   "subtopic": "Sum and product of roots and symmetric expressions of the roots",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Relations between roots and coefficients",
+   "bhokal_subtopic": "Sum and product of roots and symmetric expressions of the roots",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 7)",
+   "variants": [
+    "value of a symmetric expression from S and P",
+    "given power or reciprocal condition fixes S and P",
+    "complex coefficients with a given difference of roots (hard)",
+    "coefficients in A.P. or G.P. that fix the roots"
+   ],
+   "anchor": "pyq-jm-2026-04-05-s1-q01",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-04-05-s1-q01.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lsamarl9",
+    "hard": "pyq-jm-2026-04-05-s1-q01"
+   }
+  },
+  {
+   "id": "QE04b",
+   "name": "Non-symmetric expression: use the root's own equation",
+   "deciding_idea": "When the expression treats α and β differently (β in terms of α, or a high power of α alone), use aα²+bα+c=0 to lower the power and β=S-α or β=P/α to swap roots.",
+   "trap": "Trying S and P alone on an expression that is not symmetric, or a sign slip when replacing α².",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.262,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-2VBumVZIDcyB2i8HAGjgy2xukg0cjhh6"
+   ],
+   "topic": "Relations between roots and coefficients",
+   "subtopic": "Sum and product of roots and symmetric expressions of the roots",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Relations between roots and coefficients",
+   "bhokal_subtopic": "Sum and product of roots and symmetric expressions of the roots",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "expression in one root only: reduce with its own equation"
+   ],
+   "anchor": "jee-hostserver001-2VBumVZIDcyB2i8HAGjgy2xukg0cjhh6",
+   "anchor_level": "medium",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-2VBumVZIDcyB2i8HAGjgy2xukg0cjhh6"
+   }
+  },
+  {
+   "id": "QE04c",
+   "name": "Two equations tied through their roots, or roots equal to the coefficients",
+   "deciding_idea": "Write Vieta for every equation; the shared or transformed roots (1/α, α/2, 2β, or the roots p and q being the coefficients) give simultaneous equations for the unknowns.",
+   "trap": "Dropping a solution branch (p=0 or q=0), or applying Vieta to only one of the equations.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 2,
+   "years": {
+    "2002": 1,
+    "2020": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.517,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-WCMl8h2haO23S7FT",
+    "jee-hostserver001-8XBpeSuAbU3N3i9RH5jgy2xukf0x1fao",
+    "pyq-jm-2026-04-02-s2-q01"
+   ],
+   "topic": "Relations between roots and coefficients",
+   "subtopic": "Sum and product of roots and symmetric expressions of the roots",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Relations between roots and coefficients",
+   "bhokal_subtopic": "Sum and product of roots and symmetric expressions of the roots",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "roots equal to the coefficients",
+    "two equations whose roots are transformed forms of each other (hard)",
+    "condition on 1/alpha and 1/beta linking two quadratics (hard)"
+   ],
+   "anchor": "pyq-jm-2026-04-02-s2-q01",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-04-02-s2-q01.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-02-s2-q01"
+   }
+  },
+  {
+   "id": "QE05",
+   "name": "Roots are tan A and tan B: feed S and P into tan(A+B)",
+   "deciding_idea": "With roots tan A and tan B, tan(A+B)=S/(1-P); the angle condition on A+B then becomes a relation among the coefficients.",
+   "trap": "Using S/(1+P), or missing that A+B is fixed by the triangle (R=90 degrees gives P/2+Q/2=45 degrees).",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 1,
+   "years": {
+    "2005": 1,
+    "2006": 1,
+    "2018": 1,
+    "2020": 1
+   },
+   "last": 2020,
+   "importance": 0.451,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-vg7MAc99xWYqkfya",
+    "jee-hostserver001-JPyMtvr5Uy9w4a1n",
+    "jee-hostserver001-XAqhFZbkmjsfKVvXYMvuA",
+    "jee-hostserver001-B9WR7JawEEY279wmzL7k9k2k5e2h7g2"
+   ],
+   "topic": "Relations between roots and coefficients",
+   "subtopic": "Sum and product of roots and symmetric expressions of the roots",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Relations between roots and coefficients",
+   "bhokal_subtopic": "Sum and product of roots and symmetric expressions of the roots",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "tan A and tan B roots with a triangle angle",
+    "roots tan 30 and tan 15 style numbers",
+    "hard: angle sum fixed (R=90) or tan^2 x equation with two roots"
+   ],
+   "anchor": "jee-hostserver001-B9WR7JawEEY279wmzL7k9k2k5e2h7g2",
+   "anchor_level": "hard",
+   "anchor_year": "2020",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-B9WR7JawEEY279wmzL7k9k2k5e2h7g2"
+   }
+  },
+  {
+   "id": "QE06a",
+   "name": "One root is a multiple or power of the other (ratio of roots)",
+   "deciding_idea": "Take the roots as α and kα (or α and α³, or ratio λ with λ+1/λ=S²/P-2), write S and P, and eliminate α to get the condition on the coefficients.",
+   "trap": "Using only one assignment of the roots, losing a value of the parameter, or not checking that the roots are real.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2003": 1,
+    "2019": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.675,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-QaXT2TPJqyZ9tKIE",
+    "jee-hostserver001-YIRrhh126EC0R8efYDcTv",
+    "jee-hostserver001-cSCA6jlUnOtHa6FTlPLZK",
+    "pyq-jm-2026-04-06-s1-q02"
+   ],
+   "topic": "Relations between roots and coefficients",
+   "subtopic": "Conditions linking the roots: ratio, multiple, power and difference",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Relations between roots and coefficients",
+   "bhokal_subtopic": "Conditions linking the roots: ratio, multiple, power and difference",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "one root twice the other",
+    "one root the cube of the other",
+    "ratio lambda of roots with a parameter (hard)"
+   ],
+   "anchor": "pyq-jm-2026-04-06-s1-q02",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-04-06-s1-q02.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-cSCA6jlUnOtHa6FTlPLZK",
+    "hard": "pyq-jm-2026-04-06-s1-q02"
+   }
+  },
+  {
+   "id": "QE06b",
+   "name": "Difference of the roots",
+   "deciding_idea": "|α-β|=√D/|a|, that is (α-β)²=S²-4P; a given difference, a bound on it, consecutive roots or 1/α-1/β=(β-α)/P all become a condition on D.",
+   "trap": "Forgetting |a| in the denominator, the sign when α<β is stated, or not first collecting a long sum into ax²+bx+c.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 6,
+   "n_2019_26": 4,
+   "years": {
+    "2002": 1,
+    "2007": 1,
+    "2026": 4
+   },
+   "last": 2026,
+   "importance": 5.019,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-3YsoBigo1uuZD4hJ",
+    "jee-hostserver001-TpLwVDBYA4fxcyBw",
+    "pyq-jm-2026-01-21-s2-q15",
+    "pyq-jm-2026-01-22-s2-q10",
+    "pyq-jm-2026-01-28-s1-q15",
+    "pyq-jm-2026-04-02-s1-q01"
+   ],
+   "topic": "Relations between roots and coefficients",
+   "subtopic": "Conditions linking the roots: ratio, multiple, power and difference",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Relations between roots and coefficients",
+   "bhokal_subtopic": "Conditions linking the roots: ratio, multiple, power and difference",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "difference of roots fixed by D",
+    "integer roots from a sum of products equation (hard)",
+    "alpha<beta ordered roots with a lambda parameter (hard)"
+   ],
+   "anchor": "pyq-jm-2026-01-21-s2-q15",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-01-21-s2-q15.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s2-q10",
+    "hard": "pyq-jm-2026-01-21-s2-q15"
+   }
+  },
+  {
+   "id": "QE06c",
+   "name": "Root set closed under a map (α a root means g(α) is a root)",
+   "deciding_idea": "The map sends the two-element root set into itself, so list the cases: each root fixed, the roots swapped, or both mapped to one root (repeated root allowed), and count the (a,b) pairs.",
+   "trap": "Counting only the fixed-point case, or missing the repeated-root cases.",
+   "level": "4",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2021": 1
+   },
+   "last": 2021,
+   "importance": 0.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1kto6yf27"
+   ],
+   "topic": "Relations between roots and coefficients",
+   "subtopic": "Conditions linking the roots: ratio, multiple, power and difference",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Relations between roots and coefficients",
+   "bhokal_subtopic": "Conditions linking the roots: ratio, multiple, power and difference",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "count pairs (a,b) when roots map into the root set (hard)"
+   ],
+   "anchor": "jee-hostserver001-1kto6yf27",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1kto6yf27"
+   }
+  },
+  {
+   "id": "QE07",
+   "name": "Form an equation from given or transformed roots",
+   "deciding_idea": "The new equation is x²-(new sum)x+(new product)=0, with the new sum and product computed from the old S and P (or from the found roots); a surd root needs its conjugate.",
+   "trap": "Reusing the old S and P, the sign of the middle term, or forgetting to normalise the leading coefficient.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 7,
+   "n_2019_26": 5,
+   "years": {
+    "2002": 1,
+    "2004": 1,
+    "2021": 2,
+    "2022": 1,
+    "2024": 2
+   },
+   "last": 2024,
+   "importance": 2.357,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-6tmOFTAoGjVrDmnk",
+    "jee-hostserver001-yQOuJuXRcD24ppfE",
+    "jee-hostserver001-1krxkxou6",
+    "jee-hostserver001-1ktiq58td",
+    "jee-hostserver001-1l6nl5cn4",
+    "jee-hostserver001-luy6z57u",
+    "jee-hostserver001-lv0vxd39"
+   ],
+   "topic": "Relations between roots and coefficients",
+   "subtopic": "Forming an equation from given roots or transformed roots",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Relations between roots and coefficients",
+   "bhokal_subtopic": "Forming an equation from given roots or transformed roots",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "new equation from roots like alpha+1/beta",
+    "roots given as the squares or reciprocals plus one (hard)",
+    "numbers from arithmetic and geometric mean",
+    "new equation from roots 2 and 6 of a parametric equation"
+   ],
+   "anchor": "jee-hostserver001-luy6z57u",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-luy6z57u",
+    "hard": "jee-hostserver001-1l6nl5cn4"
+   }
+  },
+  {
+   "id": "QE08",
+   "name": "One common root of two quadratics",
+   "deciding_idea": "The common root satisfies both equations, so combine them to kill the square term or the unknown constant, get the common root, then put it back (Vieta gives the other roots).",
+   "trap": "Assuming both roots are common, keeping a common root the question excludes, or forgetting that a repeated root of one equation is -b/2a.",
+   "level": "2-4",
+   "shape": "chain",
+   "n_all": 10,
+   "n_2019_26": 8,
+   "years": {
+    "2008": 1,
+    "2016": 1,
+    "2019": 1,
+    "2020": 2,
+    "2021": 1,
+    "2022": 2,
+    "2023": 2
+   },
+   "last": 2023,
+   "importance": 3.03,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Y1ywUGSBBkETN6q8",
+    "jee-hostserver001-pHnNgwGeazDuA1PHdH1JN",
+    "jee-hostserver001-2ZbFQGhj0vnf1RUxo53rsa0w2w9jxaoprqa",
+    "jee-hostserver001-PAZAL0qE1kEzLNFYmvjgy2xukfak9s9b",
+    "jee-hostserver001-zmYqIAqG6Q4t0K97bk7k9k2k5k7hec6",
+    "pyq-jm-2021-08-26-s2-q81",
+    "jee-hostserver001-1l56rw4ul",
+    "jee-hostserver001-1l59jpipu",
+    "jee-hostserver001-1ldsu3cx2",
+    "jee-hostserver001-ldr04kaw"
+   ],
+   "topic": "Relations between roots and coefficients",
+   "subtopic": "Common roots of two quadratic equations",
+   "n_real_19_26": 8,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 7
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Relations between roots and coefficients",
+   "bhokal_subtopic": "Common roots of two quadratic equations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "important: asked 8 times in 2019-26 (cut 7)",
+   "variants": [
+    "common root of two parametric quadratics",
+    "roots sharing alpha across three equations (hard)",
+    "repeated root equation linked with another quadratic (hard)",
+    "numerical value of lambda from alpha,beta,gamma chain (hard)"
+   ],
+   "anchor": "jee-hostserver001-1ldsu3cx2",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-ldr04kaw",
+    "hard": "jee-hostserver001-1ldsu3cx2"
+   }
+  },
+  {
+   "id": "QE09",
+   "name": "Both roots common: proportional coefficients",
+   "deciding_idea": "If a real-coefficient quadratic has a non-real root in common with another, the conjugate is common too, so the coefficients are proportional.",
+   "trap": "Treating it as a single common root and eliminating, or not checking that D<0 to justify the proportionality.",
+   "level": "3-4",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2013": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 0.695,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-hpSOJ5blAQVflwER",
+    "pyq-jm-2024-01-31-s1-q01"
+   ],
+   "topic": "Relations between roots and coefficients",
+   "subtopic": "Common roots of two quadratic equations",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Relations between roots and coefficients",
+   "bhokal_subtopic": "Common roots of two quadratic equations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "proportional coefficients for a common non-real root",
+    "hard: coefficient sums of expansions feeding a common-root condition"
+   ],
+   "anchor": "pyq-jm-2024-01-31-s1-q01",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2024-01-31-s1-q01.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2024-01-31-s1-q01"
+   }
+  },
+  {
+   "id": "QE10a",
+   "name": "Collapse a combination of power sums with the recurrence",
+   "deciding_idea": "Each root satisfies ax²+bx+c=0, so a·p(n+2)+b·p(n+1)+c·p(n)=0 for αⁿ+βⁿ, αⁿ-βⁿ or any c1·αⁿ+c2·βⁿ; match the asked combination to this and it collapses to a ratio of coefficients.",
+   "trap": "Expanding the powers, a sign slip when moving terms, or thinking the recurrence fails for αⁿ-βⁿ or unequal weights.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 11,
+   "n_2019_26": 10,
+   "years": {
+    "2015": 1,
+    "2020": 1,
+    "2021": 2,
+    "2022": 1,
+    "2023": 1,
+    "2024": 4,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 5.485,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-RL48R3LIbXTYoq2f",
+    "jee-hostserver001-vQfn0SPLSnaGH8uZOkjgy2xukewro3a6",
+    "pyq-jm-2021-02-25-s2-q66",
+    "pyq-jm-2021-07-25-s1-q90",
+    "jee-hostserver001-1l6rfi0r3",
+    "jee-hostserver001-1lguwygfx",
+    "jee-hostserver001-jaoe38c1lscn5p78",
+    "jee-hostserver001-luxwdj41",
+    "jee-hostserver001-lvb2952b",
+    "jee-hostserver001-lvc57aw6",
+    "jee-hostserver001-m9fnuqr0"
+   ],
+   "topic": "Relations between roots and coefficients",
+   "subtopic": "Power sums αⁿ+βⁿ and recurrence relations",
+   "n_real_19_26": 10,
+   "real_levels": {
+    "easy": 1,
+    "medium": 4,
+    "hard": 5
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Relations between roots and coefficients",
+   "bhokal_subtopic": "Power sums αⁿ+βⁿ and recurrence relations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "important: asked 10 times in 2019-26 (cut 7)",
+   "variants": [
+    "alpha^n+beta^n combination collapses by recurrence",
+    "Sn=c1 alpha^n+c2 beta^n ratio",
+    "two quadratics with a recurrence link (hard)",
+    "alpha^n-beta^n with surd roots (hard)"
+   ],
+   "anchor": "jee-hostserver001-lvb2952b",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-jaoe38c1lscn5p78",
+    "medium": "jee-hostserver001-lvb2952b",
+    "hard": "jee-hostserver001-m9fnuqr0"
+   }
+  },
+  {
+   "id": "QE10b",
+   "name": "Compute a power sum by stepping up",
+   "deciding_idea": "Start from p0=2, p1=S and step with p(n+1)=S·p(n)-P·p(n-1), or square repeatedly (α⁴+β⁴=(α²+β²)²-2P²), to reach the value asked.",
+   "trap": "Starting with p0=1, a sign slip in P, or not using a neighbouring pair of terms that is given.",
+   "level": "2-3",
+   "shape": "numerical",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.918,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-jDnLrPSQv7zEMajD7o7k9k2k5flw7xw",
+    "jee-hostserver001-1ks09h31j",
+    "jee-hostserver001-APggZAnowmhcpBCqH71kluy92o5"
+   ],
+   "topic": "Relations between roots and coefficients",
+   "subtopic": "Power sums αⁿ+βⁿ and recurrence relations",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Relations between roots and coefficients",
+   "bhokal_subtopic": "Power sums αⁿ+βⁿ and recurrence relations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "alpha^8+beta^8 by squaring",
+    "p_k with alpha+beta=1 stepping up",
+    "Fibonacci-type p_k linear combination"
+   ],
+   "anchor": "jee-hostserver001-1ks09h31j",
+   "anchor_level": "medium",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ks09h31j"
+   }
+  },
+  {
+   "id": "QE11",
+   "name": "Recover the equation from given power sums",
+   "deciding_idea": "Put the given consecutive power sums into p(n+1)=S·p(n)-P·p(n-1) to solve for S and P (or a, b), then answer about the equation or its reciprocal roots.",
+   "trap": "Mixing αⁿ+βⁿ with αⁿ-βⁿ, or using the reciprocal roots' S and P un-inverted (S/P and 1/P).",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.0,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee2025-jee_main_2025_02apr_s1_q02",
+    "jee2025-jee_main_2025_2301_s2_q24"
+   ],
+   "topic": "Relations between roots and coefficients",
+   "subtopic": "Power sums αⁿ+βⁿ and recurrence relations",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Relations between roots and coefficients",
+   "bhokal_subtopic": "Power sums αⁿ+βⁿ and recurrence relations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "P10, P9, P8 given: find S and P",
+    "hard: complex roots with imaginary part order"
+   ],
+   "anchor": "jee2025-jee_main_2025_02apr_s1_q02",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/jee2025-jee_main_2025_02apr_s1_q02.png",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_02apr_s1_q02",
+    "hard": "jee2025-jee_main_2025_2301_s2_q24"
+   }
+  },
+  {
+   "id": "QE12",
+   "name": "High power of non-real roots: polar form or cycle",
+   "deciding_idea": "For non-real roots write r·e^(±iθ) (r²=P, cosθ=S/(2√P)) so αⁿ+βⁿ=2rⁿcos(nθ), or find the cycle (α³ real, α⁶=1) and reduce the index.",
+   "trap": "Running the recurrence 20+ steps, dropping the factor rⁿ, or a slip in the multiple of 2π.",
+   "level": "3-4",
+   "shape": "numerical",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2023": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.992,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krpth9pg",
+    "jee-hostserver001-1lgowfari",
+    "jee-hostserver001-1lgrg43qz",
+    "pyq-jm-2024-01-29-s2-q26"
+   ],
+   "topic": "Complex numbers",
+   "subtopic": "Power sums αⁿ+βⁿ and recurrence relations",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Complex numbers",
+   "bhokal_subtopic": "Power sums αⁿ+βⁿ and recurrence relations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "alpha^14+beta^14 by polar form",
+    "alpha^23-style ratio with 6-cycle (hard)",
+    "index reduced by the cycle alpha^6=1 (hard)"
+   ],
+   "anchor": "pyq-jm-2024-01-29-s2-q26",
+   "anchor_level": "hard",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2024-01-29-s2-q26.png",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1lgowfari",
+    "hard": "pyq-jm-2024-01-29-s2-q26"
+   }
+  },
+  {
+   "id": "QE13",
+   "name": "Roots of unity and cyclic sums",
+   "deciding_idea": "Roots of x²+x+1, x⁴+x²+1, x⁴+x³+x²+x+1 are roots of unity: powers cycle with the period (3, 5 or 6) and 1+ω+ω²=0, so reduce the exponent and sum the cycle.",
+   "trap": "Treating ω as real, a wrong residue of the exponent, or forgetting whether α³ is 1 or -1 (cube root versus primitive sixth root).",
+   "level": "3",
+   "shape": "numerical",
+   "n_all": 5,
+   "n_2019_26": 5,
+   "years": {
+    "2020": 1,
+    "2021": 2,
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 1.737,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-oXLFdyeUzYjCQopsqF7k9k2k5hk5f09",
+    "pyq-jm-2021-02-26-s1-mat-09",
+    "pyq-jm-2021-03-18-s2-q81",
+    "jee-hostserver001-1l54aj2cv",
+    "jee-hostserver001-1l6duvpmp"
+   ],
+   "topic": "Complex numbers",
+   "subtopic": "Cube roots and nth roots of unity",
+   "n_real_19_26": 5,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Complex numbers",
+   "bhokal_subtopic": "Cube roots and nth roots of unity",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "root of x^4+x^2+1 with a long power sum",
+    "roots of x^4+x^3+x^2+x+1 raised to powers",
+    "polynomial divisibility by x^2+x+1 (hard)",
+    "sum of 162nd powers of roots of a cubic (hard)"
+   ],
+   "anchor": "jee-hostserver001-1l54aj2cv",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l54aj2cv",
+    "hard": "pyq-jm-2021-02-26-s1-mat-09"
+   }
+  },
+  {
+   "id": "QE14",
+   "name": "Optimise a root-based quantity over a parameter",
+   "deciding_idea": "Write S and P in the parameter, express the asked symmetric quantity as a function (usually a quadratic) of the parameter, then use the vertex within the parameter's allowed range.",
+   "trap": "Ignoring the allowed range of the parameter (D>0, |cosθ|<=1) or taking the maximum for the minimum.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2018": 1,
+    "2019": 1,
+    "2022": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.787,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-nmugPDXgqKsFPiI0tLcu4",
+    "jee-hostserver001-r4cRgmuaQNaqnCyfRN18hoxe66ijvwvt235",
+    "jee-hostserver001-1l6hxh4o8",
+    "jee2025-jee_main_2025_2201_s2_q18"
+   ],
+   "topic": "Relations between roots and coefficients",
+   "subtopic": "Sum and product of roots and symmetric expressions of the roots",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Relations between roots and coefficients",
+   "bhokal_subtopic": "Sum and product of roots and symmetric expressions of the roots",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "minimum of sum of squares of roots over a parameter",
+    "sum of cubes minimised in lambda (hard)",
+    "roots of a trigonometric-parameter quadratic (hard)"
+   ],
+   "anchor": "jee-hostserver001-1l6hxh4o8",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l6hxh4o8",
+    "hard": "jee2025-jee_main_2025_2201_s2_q18"
+   }
+  },
+  {
+   "id": "QE15",
+   "name": "Both roots on one side of a number, inside an interval, or of a given sign",
+   "deciding_idea": "Three conditions together: D>=0, a·f(k)>0 at each bound, and the axis -b/2a on the correct side (for both positive or both negative roots: D>=0 with the signs of S and P).",
+   "trap": "Leaving out D>=0 or the axis condition, strict versus non-strict ends when roots must be distinct, or a parameter in the leading coefficient.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 8,
+   "n_2019_26": 6,
+   "years": {
+    "2005": 1,
+    "2006": 1,
+    "2019": 1,
+    "2025": 2,
+    "2026": 3
+   },
+   "last": 2026,
+   "importance": 5.98,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Jkj398nu3J6NteP2",
+    "jee-hostserver001-pQ8kOFxyh1NO0kIK",
+    "jee-hostserver001-pX6k4PzHt3u5DKh2xhfDB",
+    "jee-hostserver001-m9e5j6oa",
+    "pyq-jm-2025-04-02-s2-mat-24",
+    "pyq-jm-2026-01-24-s2-q14",
+    "pyq-jm-2026-04-04-s2-q05",
+    "pyq-jm-2026-04-06-s1-q03"
+   ],
+   "topic": "Location of roots",
+   "subtopic": "Both roots greater than or less than a given number",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Location of roots",
+   "bhokal_subtopic": "Both roots greater than or less than a given number",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "both roots positive with a parameter",
+    "both roots greater than a number",
+    "real roots of x^4-ax^2+9 (hard)",
+    "set of a with root-bound conditions (hard)"
+   ],
+   "anchor": "pyq-jm-2026-04-04-s2-q05",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-04-04-s2-q05.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-24-s2-q14",
+    "hard": "pyq-jm-2026-04-04-s2-q05"
+   }
+  },
+  {
+   "id": "QE16",
+   "name": "Roots on opposite sides or exactly one root in an interval",
+   "deciding_idea": "Exactly one root in (p,q) iff f(p)·f(q)<0; a root on each side of k iff a·f(k)<0; for one root in each of two intervals use the signs of f at the three points.",
+   "trap": "Reading f(p)f(q)<0 as both roots inside, or missing the case of both roots inside and the boundary f(p)=0.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2020": 1,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.024,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-NjnfwqqKfFebUKmJODjgy2xukf44aor4",
+    "jee-hostserver001-1ldo68yjn",
+    "pyq-jm-2026-01-21-s2-q03"
+   ],
+   "topic": "Location of roots",
+   "subtopic": "Roots on opposite sides of a number and exactly one root in an interval",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Location of roots",
+   "bhokal_subtopic": "Roots on opposite sides of a number and exactly one root in an interval",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "one root in an interval for integer k",
+    "alpha<1<beta condition",
+    "two equations with roots in different intervals (hard)"
+   ],
+   "anchor": "pyq-jm-2026-01-21-s2-q03",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-01-21-s2-q03.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-21-s2-q03",
+    "hard": "jee-hostserver001-NjnfwqqKfFebUKmJODjgy2xukf44aor4"
+   }
+  },
+  {
+   "id": "QE17",
+   "name": "Quadratic expression positive or negative for every real x",
+   "deciding_idea": "ax²+bx+c>0 for all x iff a>0 and D<0 (<0 for all x iff a<0 and D<0); for a ratio check the numerator against the sign of the denominator; completing the square gives bounds.",
+   "trap": "Dropping the leading-coefficient condition (and a=0), strict versus non-strict, counting the integers in the interval wrongly.",
+   "level": "2-3",
+   "shape": "single",
+   "n_all": 5,
+   "n_2019_26": 4,
+   "years": {
+    "2009": 1,
+    "2019": 1,
+    "2021": 1,
+    "2024": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.45,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-46LMmx62v4YiGyce",
+    "jee-hostserver001-o19HmX9Z6V1iojIJW4fqh",
+    "jee-hostserver001-ABe8PX8aWeMsgSLkwa1kls48put",
+    "jee-hostserver001-jaoe38c1lse4uha6",
+    "pyq-jm-2026-04-02-s1-q23"
+   ],
+   "topic": "Quadratic expressions, graphs and extreme values",
+   "subtopic": "Quadratic expression always positive or always negative",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 4,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Quadratic expressions, graphs and extreme values",
+   "bhokal_subtopic": "Quadratic expression always positive or always negative",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "positive for all x with a parameter",
+    "rational expression positive for all x",
+    "probability that quadratic is positive for chosen coefficients",
+    "imaginary-root implication for all x"
+   ],
+   "anchor": "pyq-jm-2026-04-02-s1-q23",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-04-02-s1-q23.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-02-s1-q23"
+   }
+  },
+  {
+   "id": "QE18",
+   "name": "Modulus inequalities and set operations",
+   "deciding_idea": "|x-a|<b means a-b<x<a+b and |x-a|>=b means x<=a-b or x>=a+b; for several modulus terms split at the critical points, then combine the solution sets as intervals.",
+   "trap": "Writing |x-a|>=b as one interval, wrong open or closed ends, complement errors.",
+   "level": "2-3",
+   "shape": "statements",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 0.819,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l59jocof",
+    "jee-hostserver001-1l6nl1la8"
+   ],
+   "topic": "Inequalities",
+   "subtopic": "Modulus inequalities",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Inequalities",
+   "bhokal_subtopic": "Modulus inequalities",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "modulus sets A and B and their union or intersection",
+    "fractional modulus inequality with excluded points (hard)"
+   ],
+   "anchor": "jee-hostserver001-1l59jocof",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l59jocof",
+    "hard": "jee-hostserver001-1l6nl1la8"
+   }
+  },
+  {
+   "id": "QE19",
+   "name": "Rational and quadratic inequalities by sign analysis",
+   "deciding_idea": "Reduce to the sign of a quotient of factors, use a sign chart, exclude zeros of the denominator, and note factors that never vanish (D<0); for 3^x-type inequalities substitute t.",
+   "trap": "Cross-multiplying by an unknown sign, including points where the denominator is zero, or mis-signing the always-positive quadratic.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 0.41,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l5vz0zg9"
+   ],
+   "topic": "Inequalities",
+   "subtopic": "Rational (fractional) inequalities",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Inequalities",
+   "bhokal_subtopic": "Rational (fractional) inequalities",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "sign chart of a rational inequality with a never-zero quadratic factor (hard)"
+   ],
+   "anchor": "jee-hostserver001-1l5vz0zg9",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l5vz0zg9"
+   }
+  },
+  {
+   "id": "QE20a",
+   "name": "Find a quadratic polynomial from conditions",
+   "deciding_idea": "Write f(x)=ax²+bx+c, or a(x-r)(x-s) when a root is known, and turn each condition (value, remainder f(k)=r, integral) into a linear equation; a missing condition leaves a ratio, which is enough for the roots.",
+   "trap": "Mixing remainder with root, or trying to find a, b, c fully when only the other root is needed.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 5,
+   "n_2019_26": 3,
+   "years": {
+    "2017": 1,
+    "2018": 1,
+    "2020": 1,
+    "2021": 1,
+    "2022": 1
+   },
+   "last": 2022,
+   "importance": 1.301,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0pxENP4lfSOmWKuYrR5Mm",
+    "jee-hostserver001-PVuqvBx83lZ1nES9eOeNX",
+    "jee-hostserver001-V6ZrAEdn5TU3mCjJcDjgy2xukez5rybs",
+    "pyq-jm-2021-03-16-s2-q72",
+    "jee-hostserver001-1l55h39ss"
+   ],
+   "topic": "Quadratic expressions, graphs and extreme values",
+   "subtopic": "Finding a quadratic from given conditions",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Quadratic expressions, graphs and extreme values",
+   "bhokal_subtopic": "Finding a quadratic from given conditions",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "f(a)+f(b)=0 with a known root: ratio of roots",
+    "integral condition fixing coefficients",
+    "value of f at a point from remainder conditions"
+   ],
+   "anchor": "jee-hostserver001-1l55h39ss",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l55h39ss"
+   }
+  },
+  {
+   "id": "QE20b",
+   "name": "Polynomial from f(x)f(1/x)=f(x)+f(1/x)",
+   "deciding_idea": "This identity forces f(x)=1±xⁿ; the degree and the range pick the sign.",
+   "trap": "Taking 1+x² when the range (-∞,1) needs 1-x².",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 1.0,
+   "asked_2019_26": true,
+   "in_syllabus": "no",
+   "out_of_scope_reason": "Functional equation f(x)f(1/x)=f(x)+f(1/x) belongs to the Functions chapter; in the NTA syllabus, but not this chapter's test.",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-m6ri9eax"
+   ],
+   "topic": "Quadratic expressions, graphs and extreme values",
+   "subtopic": "Finding a quadratic from given conditions",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Quadratic expressions, graphs and extreme values",
+   "bhokal_subtopic": "Finding a quadratic from given conditions",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 0,
+   "test_count_reason": "out of syllabus"
+  },
+  {
+   "id": "QE21",
+   "name": "Infinite repeating expression (continued fraction or nested radical)",
+   "deciding_idea": "The repeating tail equals the whole value x, so x satisfies a quadratic (period two: x=4+1/(5+1/x)); keep the root with the right sign.",
+   "trap": "Picking the negative root, or using a one-step tail for a period-two pattern.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2021": 2
+   },
+   "last": 2021,
+   "importance": 0.655,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-5gwO0y8VqkWaKc4sGK1kmjavirx",
+    "jee-hostserver001-Y7qXRAQT5BMwMqf4Iw1kmlj8n1j"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Solving a quadratic equation: factorisation, formula and completing the square",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Solving a quadratic equation: factorisation, formula and completing the square",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "period-two continued fraction value (hard)"
+   ],
+   "anchor": "jee-hostserver001-5gwO0y8VqkWaKc4sGK1kmjavirx",
+   "anchor_level": "hard",
+   "anchor_year": "2021",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-5gwO0y8VqkWaKc4sGK1kmjavirx"
+   }
+  },
+  {
+   "id": "QE22",
+   "name": "Rational equation with a hidden structure",
+   "deciding_idea": "Spot the structure before expanding: telescoping partial fractions (1/(AB)=(1/(B-A))(1/A-1/B)) or equal ratios (if a/b=c/d then it also equals (a-c)/(b-d)), which collapses the equation to a quadratic.",
+   "trap": "Cross-multiplying to a quartic, or missing the factor that cannot vanish for real x (x²+x+1), or taking the wrong root for the maximum.",
+   "level": "3-4",
+   "shape": "numerical",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2022": 2
+   },
+   "last": 2022,
+   "importance": 0.819,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1l6p0or7p",
+    "pyq-jm-2022-07-28-s1-mat-30"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Solving a quadratic equation: factorisation, formula and completing the square",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Solving a quadratic equation: factorisation, formula and completing the square",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "telescoping sum equal to a number (hard)",
+    "equal-ratio equation of two quadratics (hard)"
+   ],
+   "anchor": "jee-hostserver001-1l6p0or7p",
+   "anchor_level": "hard",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1l6p0or7p"
+   }
+  },
+  {
+   "id": "QE23",
+   "name": "Substitute a repeated expression to reach a quadratic",
+   "deciding_idea": "Spot an expression that repeats (y=x²+4x+3, y=1/√x, or a homogeneous quadratic in two factors), solve the quadratic in y, then return to x within the domain.",
+   "trap": "Expanding fully, forgetting to return to x, or ignoring the domain of y (y>0).",
+   "level": "3",
+   "shape": "numerical",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 1,
+    "2025": 2
+   },
+   "last": 2025,
+   "importance": 2.328,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "pyq-jm-2021-08-27-s2-q62",
+    "jee-hostserver001-m6ulvpd0",
+    "jee2025-jee_main_2025_2901_s1_q15"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Equations reducible to a quadratic by substitution",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Equations reducible to a quadratic by substitution",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "repeated expression y substitution",
+    "y=1/sqrt(x) substitution counting solutions",
+    "homogeneous quadratic in two factors with k (hard)"
+   ],
+   "anchor": "jee-hostserver001-m6ulvpd0",
+   "anchor_level": "hard",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee2025-jee_main_2025_2901_s1_q15",
+    "hard": "jee-hostserver001-m6ulvpd0"
+   }
+  },
+  {
+   "id": "QE24a",
+   "name": "Reciprocal (palindromic) equation: u = t + 1/t",
+   "deciding_idea": "Coefficients read the same both ways (or t and 1/t are paired): divide by the middle power, set u=t+1/t (or t-1/t), solve the quadratic in u, and accept u only if a real t exists (u>=2 for t=e^x>0, |u|>=2 for real t).",
+   "trap": "Accepting |u|<2 or negative u when t>0, double counting t=1, or missing the t-1/t version where every u works.",
+   "level": "3",
+   "shape": "numerical",
+   "n_all": 6,
+   "n_2019_26": 6,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2022": 1,
+    "2023": 3
+   },
+   "last": 2023,
+   "importance": 2.535,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-sz85xbGPliuKueJlPT7k9k2k5irbfkf",
+    "jee-hostserver001-1krygctud",
+    "jee-hostserver001-1l567jtfa",
+    "jee-hostserver001-1ldww04sg",
+    "jee-hostserver001-1lgswd6s1",
+    "jee-hostserver001-ldo7nrak"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Equations reducible to a quadratic by substitution",
+   "n_real_19_26": 6,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Equations reducible to a quadratic by substitution",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "variety: x^2+1/x^2 and x+1/x equation; e^x palindromic quartic in e^x (hard); number of points where a curve cuts the x-axis; e^4x+4e^3x-58e^2x+4e^x+1 count of roots (hard)",
+   "variants": [
+    "x^2+1/x^2 and x+1/x equation",
+    "e^x palindromic quartic in e^x (hard)",
+    "number of points where a curve cuts the x-axis",
+    "e^4x+4e^3x-58e^2x+4e^x+1 count of roots (hard)"
+   ],
+   "anchor": "jee-hostserver001-ldo7nrak",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldww04sg",
+    "hard": "jee-hostserver001-ldo7nrak"
+   }
+  },
+  {
+   "id": "QE24b",
+   "name": "Conjugate-surd bases are reciprocals",
+   "deciding_idea": "(√a+√b)(√a-√b)=1 when a-b=1, so the two terms are t and 1/t: solve t+1/t=k as a quadratic in t and return to x from both roots.",
+   "trap": "Missing the reciprocal link, keeping only one value of t, or losing the ± when the exponent is x²-4.",
+   "level": "3",
+   "shape": "numerical",
+   "n_all": 2,
+   "n_2019_26": 2,
+   "years": {
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.152,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldomtn4p",
+    "jee-hostserver001-lsaolop2"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Exponential and logarithmic equations",
+   "n_real_19_26": 2,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Exponential and logarithmic equations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "(sqrt3+sqrt2)^x+(sqrt3-sqrt2)^x=10",
+    "exponent x^2-4 version (hard)"
+   ],
+   "anchor": "jee-hostserver001-lsaolop2",
+   "anchor_level": "medium",
+   "anchor_year": "2024",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-lsaolop2",
+    "hard": "jee-hostserver001-1ldomtn4p"
+   }
+  },
+  {
+   "id": "QE25a",
+   "name": "Exponential equation as a quadratic in t = aˣ",
+   "deciding_idea": "Substitute t=aˣ>0, solve the quadratic (or factor), reject t<=0; the sum of the x-roots is the log of the product of the valid t-roots, and a^f=1 means f=0.",
+   "trap": "Keeping t<=0, or using the product of all t-roots when one is rejected.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 4,
+   "n_2019_26": 3,
+   "years": {
+    "2017": 1,
+    "2022": 2,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.593,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-Fl2e9gnl2jKIkobMZcMni",
+    "jee-hostserver001-1l57oztwx",
+    "jee-hostserver001-1l5b7s8ay",
+    "jee-hostserver001-lv5gst25"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Exponential and logarithmic equations",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 1,
+    "medium": 1,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Exponential and logarithmic equations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "8^(2x) quadratic in 8^x",
+    "e^x with e^-x terms: sum log p (hard)",
+    "factored product with exp terms",
+    "a^f=1 with a cubic exponent"
+   ],
+   "anchor": "jee-hostserver001-1l5b7s8ay",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-lv5gst25",
+    "medium": "jee-hostserver001-1l5b7s8ay",
+    "hard": "jee-hostserver001-1l57oztwx"
+   }
+  },
+  {
+   "id": "QE25b",
+   "name": "Logarithmic equation reduced to a quadratic",
+   "deciding_idea": "Factor the arguments, use log laws and log_A B=1/log_B A to get one unknown y, solve the quadratic in y, then check every value against base>0, base≠1 and argument>0.",
+   "trap": "Skipping the domain check, or treating a sum of logs as the log of a sum.",
+   "level": "3-4",
+   "shape": "chain",
+   "n_all": 3,
+   "n_2019_26": 3,
+   "years": {
+    "2021": 2,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.905,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ktk93082",
+    "pyq-jm-2021-07-20-s2-mat-28",
+    "pyq-jm-2026-01-23-s2-q05"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Exponential and logarithmic equations",
+   "n_real_19_26": 3,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 3
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Exponential and logarithmic equations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "log base x+3 with changed bases (hard)",
+    "log with 2^x and 4^x arguments (hard)",
+    "count of solutions with base-argument logs (hard)"
+   ],
+   "anchor": "pyq-jm-2026-01-23-s2-q05",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-01-23-s2-q05.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-23-s2-q05"
+   }
+  },
+  {
+   "id": "QE26",
+   "name": "Radical equations and extraneous roots",
+   "deciding_idea": "Isolate or use the conjugate, square, solve, then test every root in the original equation and inside the domain of each radical.",
+   "trap": "Keeping extraneous roots from squaring or ignoring the domain of the radicals.",
+   "level": "3",
+   "shape": "numerical",
+   "n_all": 2,
+   "n_2019_26": 1,
+   "years": {
+    "2016": 1,
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.619,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-0unmlbvFhbWLTnKlsl7ae",
+    "jee-hostserver001-1ldpre7c6"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Radical (irrational) equations and extraneous roots",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Radical (irrational) equations and extraneous roots",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "sqrt(2x+1)-sqrt(2x-1)=1",
+    "three radicals: count the real roots (hard)"
+   ],
+   "anchor": "jee-hostserver001-1ldpre7c6",
+   "anchor_level": "hard",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "hard": "jee-hostserver001-1ldpre7c6"
+   }
+  },
+  {
+   "id": "QE27",
+   "name": "Modulus equation that is a quadratic in |x|",
+   "deciding_idea": "Replace |x| by t>=0 (using x²=|x|²) and solve the quadratic in t, reject t<0, each t>0 gives two values of x; for a shifted form centre the variable first so that |y-1||y+1|=|y²-1|.",
+   "trap": "Forgetting the plus or minus, keeping t<0, or counting x=0 twice.",
+   "level": "2-3",
+   "shape": "numerical",
+   "n_all": 8,
+   "n_2019_26": 7,
+   "years": {
+    "2018": 1,
+    "2020": 1,
+    "2021": 1,
+    "2023": 1,
+    "2024": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 5.05,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-8zfNJ8kRVBDzRMei",
+    "jee-hostserver001-RcJaa2kkStUK6mm6FBjgy2xukfg6wcxg",
+    "jee-hostserver001-1krzn03g8",
+    "jee-hostserver001-1ldybvfxu",
+    "jee-hostserver001-lv3ve4b4",
+    "jee-hostserver001-lv7v4o4e",
+    "pyq-jm-2026-01-21-s1-q13",
+    "pyq-jm-2026-01-23-s1-q06"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Modulus (absolute value) equations",
+   "n_real_19_26": 7,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 4
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Modulus (absolute value) equations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "important: asked 7 times in 2019-26 (cut 7)",
+   "variants": [
+    "x^2-|x|-12=0",
+    "(x-1)^2-5|x-1|+6=0 shifted centre",
+    "|x+1||x+3|-4|x+2|+5=0 (hard)",
+    "root-of-modulus form with sqrt x (hard)"
+   ],
+   "anchor": "pyq-jm-2026-01-23-s1-q06",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-01-23-s1-q06.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1krzn03g8",
+    "medium": "pyq-jm-2026-01-21-s1-q13",
+    "hard": "pyq-jm-2026-01-23-s1-q06"
+   }
+  },
+  {
+   "id": "QE28a",
+   "name": "One modulus: two cases",
+   "deciding_idea": "Split at the single zero of the modulus (or use t=2ˣ first), solve the two ordinary equations and keep only roots lying in their own case.",
+   "trap": "Keeping a root outside its case, or forgetting that |g|=h needs h>=0.",
+   "level": "2-3",
+   "shape": "numerical",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2019": 1,
+    "2021": 1,
+    "2023": 1,
+    "2025": 1
+   },
+   "last": 2025,
+   "importance": 2.049,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-ZaQAnwZJq0uaay0nM43rsa0w2w9jx1ywhvd",
+    "jee-hostserver001-YmhKJLqLfmHUC0KJZD1klrmwr0o",
+    "jee-hostserver001-1lh23bm1u",
+    "jee-hostserver001-m6w9oa13"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Modulus (absolute value) equations",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Modulus (absolute value) equations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "x^2+|2x-3|-4=0",
+    "|x^2-8x+15| with a linear term",
+    "2^x with a modulus (hard)"
+   ],
+   "anchor": "jee-hostserver001-m6w9oa13",
+   "anchor_level": "medium",
+   "anchor_year": "2025",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-m6w9oa13",
+    "hard": "jee-hostserver001-ZaQAnwZJq0uaay0nM43rsa0w2w9jx1ywhvd"
+   }
+  },
+  {
+   "id": "QE28b",
+   "name": "Several moduli or x|x-a|: interval-by-interval",
+   "deciding_idea": "Mark all critical points, write the equation on each interval (x|x-a| changes the sign of the square term), solve each piece and keep roots inside their interval; with a parameter, compare the piecewise graph with the level -a.",
+   "trap": "Losing an interval, keeping a root outside its interval, counting a boundary root twice, or choosing the wrong branch of min{ }.",
+   "level": "3-4",
+   "shape": "graph",
+   "n_all": 9,
+   "n_2019_26": 9,
+   "years": {
+    "2020": 1,
+    "2023": 2,
+    "2024": 2,
+    "2025": 2,
+    "2026": 2
+   },
+   "last": 2026,
+   "importance": 7.066,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-tLULgaIgrnpDTGKEEF7k9k2k5hk1kck",
+    "jee-hostserver001-1lgpxzk6k",
+    "jee-hostserver001-lgnxyz9u",
+    "jee-hostserver001-1lsg52jkv",
+    "jee-hostserver001-lv9s20ns",
+    "jee-hostserver001-m9dqeg50",
+    "jee2025-jee_main_2025_2401_s2_q15",
+    "pyq-jm-2026-01-22-s1-q19",
+    "pyq-jm-2026-01-24-s1-q04"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Modulus (absolute value) equations",
+   "n_real_19_26": 9,
+   "real_levels": {
+    "easy": 1,
+    "medium": 2,
+    "hard": 6
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Modulus (absolute value) equations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 2,
+   "test_count": 2,
+   "test_count_reason": "important: asked 9 times in 2019-26 (cut 7)",
+   "variants": [
+    "x|x+a| plus a second modulus",
+    "three or four moduli in one equation (hard)",
+    "x(x^2+...|x-1|...)=0 count of solutions"
+   ],
+   "anchor": "pyq-jm-2026-01-22-s1-q19",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-01-22-s1-q19.png",
+   "anchors_by_level": {
+    "easy": "jee-hostserver001-1lsg52jkv",
+    "medium": "pyq-jm-2026-01-24-s1-q04",
+    "hard": "pyq-jm-2026-01-22-s1-q19"
+   }
+  },
+  {
+   "id": "QE29",
+   "name": "Equation in [x] or {x} solved as a quadratic",
+   "deciding_idea": "Put [x]=n (integer) or {x}=f in [0,1), solve the quadratic, keep only allowed values, then x fills the whole interval [n,n+1).",
+   "trap": "Treating [x] as x, giving isolated points instead of intervals, or forgetting [x+k]=[x]+k for integer k.",
+   "level": "3",
+   "shape": "numerical",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2020": 1,
+    "2021": 1,
+    "2023": 1,
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 2.352,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-t5TJfuWEpRBw5JFGnLjgy2xukf7fkxwm",
+    "jee-hostserver001-1kru42urc",
+    "jee-hostserver001-1lgyonh22",
+    "pyq-jm-2026-01-22-s2-q13"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Greatest integer and fractional part equations",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 3,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Greatest integer and fractional part equations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "[x]^2 equation with shifted integer part",
+    "two quadratics with [x] and count of roots (hard)",
+    "values of x filling an interval"
+   ],
+   "anchor": "pyq-jm-2026-01-22-s2-q13",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-01-22-s2-q13.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-01-22-s2-q13",
+    "hard": "jee-hostserver001-1lgyonh22"
+   }
+  },
+  {
+   "id": "QE30",
+   "name": "Cubic or quartic: Vieta and Newton for all the roots",
+   "deciding_idea": "For degree 3 or 4 use e1, e2, e3 with the signs (-b/a, +c/a, -d/a) and Newton's identities for power sums, and Π(c-αᵢ)=P(c)/a for products of shifted roots.",
+   "trap": "Wrong signs of e1, e2, e3 for the cubic or quartic, or missing the 3·e3 term in Newton's identity.",
+   "level": "3-4",
+   "shape": "numerical",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 1,
+    "2023": 1,
+    "2024": 1
+   },
+   "last": 2024,
+   "importance": 1.889,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krzrgqrk",
+    "jee-hostserver001-1l58advm7",
+    "jee-hostserver001-1lgzzo8pe",
+    "jee-hostserver001-lvc57nwy"
+   ],
+   "topic": "Polynomial equations of higher degree",
+   "subtopic": "Roots and coefficients of cubic and higher degree equations",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Polynomial equations of higher degree",
+   "bhokal_subtopic": "Roots and coefficients of cubic and higher degree equations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "power sums of a quartic's roots (Newton)",
+    "product of (4+xi^2) shifted roots (hard)",
+    "cubic with given beta*gamma=1 conditions (hard)",
+    "symmetric sums with a+b+c, ab+bc+ca, abc given"
+   ],
+   "anchor": "jee-hostserver001-1l58advm7",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l58advm7",
+    "hard": "jee-hostserver001-lvc57nwy"
+   }
+  },
+  {
+   "id": "QE31",
+   "name": "Solve a higher-degree equation by factoring",
+   "deciding_idea": "Use the factor theorem, rational-root test or x²=t to split the equation into linear and quadratic factors, and list all roots, including non-real ones, with their moduli.",
+   "trap": "Dropping x=0 or the non-real pairs, or ordering the roots by size instead of modulus.",
+   "level": "3",
+   "shape": "numerical",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2023": 1
+   },
+   "last": 2023,
+   "importance": 0.512,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1ldsgawzn"
+   ],
+   "topic": "Polynomial equations of higher degree",
+   "subtopic": "Factor theorem, rational roots and solving cubic and quartic equations",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Polynomial equations of higher degree",
+   "bhokal_subtopic": "Factor theorem, rational roots and solving cubic and quartic equations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "roots of x^7+3x^5-13x^3-15x=0 and moduli sum"
+   ],
+   "anchor": "jee-hostserver001-1ldsgawzn",
+   "anchor_level": "medium",
+   "anchor_year": "2023",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1ldsgawzn"
+   }
+  },
+  {
+   "id": "QE32",
+   "name": "Count the real roots of a polynomial equation",
+   "deciding_idea": "The zeros of f' cut the line into monotonic pieces; a real root lies in a piece only if f changes sign there, so check the signs of f at the extrema (for t=e^x count only t>0, Descartes' rule or the IVT).",
+   "trap": "Counting the zeros of f' as roots, not checking the sign of f at the extrema, or counting t<=0 for t=e^x.",
+   "level": "3-4",
+   "shape": "graph",
+   "n_all": 4,
+   "n_2019_26": 4,
+   "years": {
+    "2021": 1,
+    "2022": 3
+   },
+   "last": 2022,
+   "importance": 1.556,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "",
+   "question_ids": [
+    "jee-hostserver001-1krw18wj6",
+    "jee-hostserver001-1l57o4z2c",
+    "jee-hostserver001-1l5b8b8oc",
+    "jee-hostserver001-1l6gje0t4"
+   ],
+   "topic": "Polynomial equations of higher degree",
+   "subtopic": "Number of real roots of a polynomial equation",
+   "n_real_19_26": 4,
+   "real_levels": {
+    "easy": 0,
+    "medium": 2,
+    "hard": 2
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Polynomial equations of higher degree",
+   "bhokal_subtopic": "Number of real roots of a polynomial equation",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "x^4-4x+1 and x^7-7x-2 count via derivative",
+    "degree-6 exponential count (hard)",
+    "degree-8 polynomial with factor structure (hard)"
+   ],
+   "anchor": "jee-hostserver001-1l57o4z2c",
+   "anchor_level": "medium",
+   "anchor_year": "2022",
+   "anchor_fig": false,
+   "anchor_img": "",
+   "anchors_by_level": {
+    "medium": "jee-hostserver001-1l57o4z2c",
+    "hard": "jee-hostserver001-1l6gje0t4"
+   }
+  },
+  {
+   "id": "QE33",
+   "name": "Word problem modelled as a quadratic",
+   "deciding_idea": "Name the unknown, turn the story (work rate 1/x+1/(x+d)=1/T, speed-time, ages, areas) into an equation that clears to a quadratic, and keep the root that makes sense.",
+   "trap": "Adding times instead of rates, or keeping the negative root.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (held-out Q166, masons work-rate)",
+   "question_ids": [
+    "pyq-jm-2026-01-23-s1-q12"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Solving a quadratic equation: factorisation, formula and completing the square",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Solving a quadratic equation: factorisation, formula and completing the square",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "two workers work-rate equation (hard)"
+   ],
+   "anchor": "pyq-jm-2026-01-23-s1-q12",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-01-23-s1-q12.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-01-23-s1-q12"
+   }
+  },
+  {
+   "id": "QE34",
+   "name": "Non-real or surd roots come in conjugate pairs",
+   "deciding_idea": "With real coefficients a root p+iq brings p-iq (with rational coefficients p+√q brings p-√q), so the missing root is known and Vieta or the product of factors gives the coefficients.",
+   "trap": "Using it when the coefficients are not real (or not rational), or forgetting the third root of a cubic.",
+   "level": "2-3",
+   "shape": "chain",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (held-out Q178); older AIEEE/JEE Main items of the form 'if 1-i is a root of x²+ax+b=0, a,b real' (teacher to confirm year)",
+   "question_ids": [
+    "pyq-jm-2026-04-04-s2-q04"
+   ],
+   "topic": "Nature of roots",
+   "subtopic": "Conjugate roots of equations with real or rational coefficients",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 1,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Nature of roots",
+   "bhokal_subtopic": "Conjugate roots of equations with real or rational coefficients",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "real-coefficient cubic with a complex root"
+   ],
+   "anchor": "pyq-jm-2026-04-04-s2-q04",
+   "anchor_level": "medium",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-04-04-s2-q04.png",
+   "anchors_by_level": {
+    "medium": "pyq-jm-2026-04-04-s2-q04"
+   }
+  },
+  {
+   "id": "QE35",
+   "name": "Equality case |A+B| = |A|+|B|",
+   "deciding_idea": "Spot that one side is the modulus of the sum of the terms on the other side; equality holds exactly when A·B>=0 (for |A-B|=|A|+|B| when A·B<=0), so solve one sign inequality instead of a case split.",
+   "trap": "Doing the full case split and losing an interval, or writing A·B>0 and losing the end points.",
+   "level": "3",
+   "shape": "single",
+   "n_all": 1,
+   "n_2019_26": 1,
+   "years": {
+    "2026": 1
+   },
+   "last": 2026,
+   "importance": 1.25,
+   "asked_2019_26": true,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "JEE Main 2026 (held-out Q177)",
+   "question_ids": [
+    "pyq-jm-2026-04-04-s1-q02"
+   ],
+   "topic": "Solving quadratic equations and equations reducible to them",
+   "subtopic": "Modulus (absolute value) equations",
+   "n_real_19_26": 1,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 1
+   },
+   "pic_share": 0,
+   "bhokal_topic": "Solving quadratic equations and equations reducible to them",
+   "bhokal_subtopic": "Modulus (absolute value) equations",
+   "topic_source": "model",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "|A+B|=|A|+|B| solution set as intervals (hard)"
+   ],
+   "anchor": "pyq-jm-2026-04-04-s1-q02",
+   "anchor_level": "hard",
+   "anchor_year": "2026",
+   "anchor_fig": false,
+   "anchor_img": "type_maps/quadratic-equations/anchor_imgs/pyq-jm-2026-04-04-s1-q02.png",
+   "anchors_by_level": {
+    "hard": "pyq-jm-2026-04-04-s1-q02"
+   }
+  },
+  {
+   "id": "QE36",
+   "name": "Range of a rational quadratic expression for real x",
+   "deciding_idea": "Put y=(ax²+bx+c)/(px²+qx+r), cross-multiply to a quadratic in x and demand D>=0: that inequality in y is the range (for a plain quadratic use the vertex value).",
+   "trap": "Forgetting to treat the value of y that makes the x² coefficient zero, or reading max for min.",
+   "level": "3",
+   "shape": "chain",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "AIEEE 2006: maximum of (3x²+9x+17)/(3x²+9x+7) for real x; syllabus standard",
+   "question_ids": [],
+   "topic": "",
+   "subtopic": "",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "bhokal",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "range of (ax^2+bx+c)/(px^2+qx+r)",
+    "range of a plain quadratic by vertex"
+   ]
+  },
+  {
+   "id": "QE37",
+   "name": "More than two roots: the quadratic is an identity",
+   "deciding_idea": "A quadratic with more than two roots (true for all x) has every coefficient zero, so solve the coefficient equations together for the parameter.",
+   "trap": "Setting only D=0, or taking a value that makes only some of the coefficients zero.",
+   "level": "2",
+   "shape": "single",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus",
+   "question_ids": [],
+   "topic": "",
+   "subtopic": "",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "bhokal",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "quadratic with three roots is an identity"
+   ]
+  },
+  {
+   "id": "QE38",
+   "name": "Sign of f at a point when f has no real roots (reading the parabola)",
+   "deciding_idea": "With no real roots f(x) keeps one sign for all x, so a known sign at one point (a+b+c=f(1), c=f(0), a-b+c=f(-1), 4a+2b+c=f(2)) fixes the sign everywhere; with real roots read a, c, -b/2a and D from the graph.",
+   "trap": "Not recognising a+b+c as f(1), or assuming a>0.",
+   "level": "2-3",
+   "shape": "statements",
+   "n_all": 0,
+   "n_2019_26": 0,
+   "years": {},
+   "last": null,
+   "importance": 0,
+   "asked_2019_26": false,
+   "in_syllabus": "yes",
+   "out_of_scope_reason": "",
+   "evidence": "syllabus (standard graph idea; teacher to confirm a JEE Main year)",
+   "question_ids": [],
+   "topic": "",
+   "subtopic": "",
+   "n_real_19_26": 0,
+   "real_levels": {
+    "easy": 0,
+    "medium": 0,
+    "hard": 0
+   },
+   "pic_share": 0,
+   "bhokal_topic": "",
+   "bhokal_subtopic": "",
+   "topic_source": "bhokal",
+   "picture": {
+    "need": "no",
+    "share": 0,
+    "what": ""
+   },
+   "test_count_model": 1,
+   "test_count": 1,
+   "test_count_reason": "",
+   "variants": [
+    "sign of a+b+c style value when f has no real roots"
+   ]
+  }
+ ],
+ "level_fig": {
+  "source": "Bhokal questions.json, JEE Main, 2019-26 (enrich.py v2)",
+  "n_real_19_26": 154,
+  "real_mix": {
+   "easy": 3,
+   "medium": 43,
+   "hard": 55
+  },
+  "real_pic_share": 0,
+  "anchor_mix": {
+   "easy": 0,
+   "medium": 45,
+   "hard": 55
+  },
+  "n_anchors": 44,
+  "types_in_scope": 47,
+  "types_test_count_2": 6,
+  "questions_if_all_asked": 53,
+  "types_picture_yes": 0,
+  "types_picture_depends": 0
+ },
+ "upgrade": {
+  "date": "2026-12-09",
+  "gap_notes": {
+   "Complex numbers > Powers of i and algebra of complex numbers": "Bhokal mis-tag: belongs to Complex Numbers (pyq-jm-2026-04-02-s1-q02, linear equation in x,y with complex fractions)",
+   "Complex numbers > Locus and geometry in the complex plane": "Bhokal mis-tag: belongs to Complex Numbers (pyq-jm-2026-04-02-s2-q02, two circles |z|=r and |z-3-4i|=5)",
+   "Complex numbers > Equations in a complex variable": "Bhokal mis-tag: belongs to Complex Numbers (pyq-jm-2026-04-06-s1-q04, z(zbar+2+i)+k(2+3i)=0)"
+  },
+  "notes": "All 47 in-syllabus types given variants and toughness; six types test_count 2. No picture needs: the chapter is all words and symbols. QE20b out of syllabus, left untouched. Three 2026 complex-number gap questions are Bhokal mis-tags for the Complex Numbers map.",
+  "warnings": []
+ }
+}

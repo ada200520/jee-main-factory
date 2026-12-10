@@ -1,0 +1,222 @@
+[
+ {
+  "id": "cb-ct-01",
+  "question": "In the Lewis structure of $\\mathrm{N_2O}$ written as $\\mathrm{N{\\equiv}N{-}O}$ (the terminal N triply bonded to the central N, the central N singly bonded to O, every atom with an octet), the formal charges on the terminal N, the central N and the O atom are, respectively",
+  "kind": "mcq",
+  "options": {
+   "A": "$-3,\\ -3,\\ -2$",
+   "B": "$0,\\ -1,\\ +1$",
+   "C": "$0,\\ +1,\\ -1$",
+   "D": "$+1,\\ +1,\\ +2$"
+  }
+ },
+ {
+  "id": "cb-ct-02",
+  "question": "Which one of the following sets contains only odd-electron molecules?",
+  "kind": "mcq",
+  "options": {
+   "A": "$\\mathrm{NO,\\ N_2O,\\ ClO_2}$",
+   "B": "$\\mathrm{NO_2,\\ N_2O_4,\\ ClO_2}$",
+   "C": "$\\mathrm{Cl_2O,\\ NO,\\ NO_2}$",
+   "D": "$\\mathrm{NO,\\ NO_2,\\ ClO_2}$"
+  }
+ },
+ {
+  "id": "cb-ct-03",
+  "question": "In which one of the following molecules does the central atom have fewer than eight electrons in its valence shell?",
+  "kind": "mcq",
+  "options": {
+   "A": "$\\mathrm{NCl_3}$",
+   "B": "$\\mathrm{BCl_3}$",
+   "C": "$\\mathrm{PCl_5}$",
+   "D": "$\\mathrm{SCl_2}$"
+  }
+ },
+ {
+  "id": "cb-ct-04",
+  "question": "Which one of the following molecules does NOT exist?",
+  "kind": "mcq",
+  "options": {
+   "A": "$\\mathrm{NF_5}$",
+   "B": "$\\mathrm{PF_5}$",
+   "C": "$\\mathrm{SF_4}$",
+   "D": "$\\mathrm{XeF_4}$"
+  }
+ },
+ {
+  "id": "cb-ct-05",
+  "question": "Given below are two statements. Statement I: All three C$-$O bonds in $\\mathrm{CO_3^{2-}}$ have the same length, which lies between the C$-$O single bond length and the C=O double bond length. Statement II: The C$\\equiv$N bond in $\\mathrm{HCN}$ is shorter than the C$-$N bond in $\\mathrm{CH_3NH_2}$, because a higher bond order gives a shorter bond. In the light of the above statements, choose the correct answer.",
+  "kind": "mcq",
+  "options": {
+   "A": "Both Statement I and Statement II are correct",
+   "B": "Both Statement I and Statement II are incorrect",
+   "C": "Statement I is correct but Statement II is incorrect",
+   "D": "Statement I is incorrect but Statement II is correct"
+  }
+ },
+ {
+  "id": "cb-ct-06",
+  "question": "Given below are two statements. Statement I: $\\mathrm{LiF}$ has more covalent character than $\\mathrm{LiI}$. Statement II: Formation of an ionic bond is favoured when the metal atom has a high ionisation enthalpy. In the light of the above statements, choose the correct answer.",
+  "kind": "mcq",
+  "options": {
+   "A": "Both Statement I and Statement II are correct",
+   "B": "Both Statement I and Statement II are incorrect",
+   "C": "Statement I is correct but Statement II is incorrect",
+   "D": "Statement I is incorrect but Statement II is correct"
+  }
+ },
+ {
+  "id": "cb-ct-07",
+  "question": "Two hydrogen atoms approach each other from a large distance. Which statement about the potential energy curve of the system is correct?",
+  "kind": "mcq",
+  "options": {
+   "A": "The energy is zero at the bond length, because attraction and repulsion cancel there.",
+   "B": "The energy keeps falling as the nuclei come closer, so the bond length is the smallest distance the nuclei can reach.",
+   "C": "The curve has a minimum at $74\\ \\mathrm{pm}$, but energy must be supplied to the atoms to bring them to this minimum.",
+   "D": "At $74\\ \\mathrm{pm}$ the energy is minimum; $435.8\\ \\mathrm{kJ\\,mol^{-1}}$ is released when $1$ mol of $\\mathrm{H_2}$ forms, which is its bond enthalpy."
+  }
+ },
+ {
+  "id": "cb-ct-08",
+  "question": "Given below are two statements. Statement I: The bond dissociation enthalpy of $\\mathrm{Cl_2}$ is greater than that of $\\mathrm{F_2}$. Statement II: The bond enthalpy of carbon-halogen bonds increases from C$-$F to C$-$I, because a larger halogen atom forms a longer bond. In the light of the above statements, choose the correct answer.",
+  "kind": "mcq",
+  "options": {
+   "A": "Both Statement I and Statement II are correct",
+   "B": "Both Statement I and Statement II are incorrect",
+   "C": "Statement I is correct but Statement II is incorrect",
+   "D": "Statement I is incorrect but Statement II is correct"
+  }
+ },
+ {
+  "id": "cb-ct-09",
+  "question": "Three central atoms carry, respectively: three bond pairs and one lone pair; two bond pairs and two lone pairs; two bond pairs and one lone pair (all bonds single, no other electron pairs on the central atom). The shapes of the three molecules are, respectively",
+  "kind": "mcq",
+  "options": {
+   "A": "T-shaped, bent, bent",
+   "B": "trigonal pyramidal, bent, bent",
+   "C": "tetrahedral, tetrahedral, trigonal planar",
+   "D": "trigonal pyramidal, bent, linear"
+  }
+ },
+ {
+  "id": "cb-ct-10",
+  "question": "In $\\mathrm{XeF_4}$ the two lone pairs on Xe occupy positions that are",
+  "kind": "mcq",
+  "options": {
+   "A": "opposite each other ($180^\\circ$ apart), leaving the four F atoms in a square plane",
+   "B": "adjacent ($90^\\circ$ apart), giving a see-saw shape",
+   "C": "in the equatorial plane of a trigonal bipyramid ($120^\\circ$ apart)",
+   "D": "$109.5^\\circ$ apart, in a tetrahedral arrangement"
+  }
+ },
+ {
+  "id": "cb-ct-11",
+  "question": "The shapes of $\\mathrm{ClF_2^+}$, $\\mathrm{ClF_2^-}$ and $\\mathrm{IF_4^+}$ are, respectively",
+  "kind": "mcq",
+  "options": {
+   "A": "linear, bent, square planar",
+   "B": "bent, linear, tetrahedral",
+   "C": "bent, linear, see-saw",
+   "D": "linear, linear, see-saw"
+  }
+ },
+ {
+  "id": "cb-ct-12",
+  "question": "The shapes of $\\mathrm{IF_7}$ and $\\mathrm{XeF_6}$ are, respectively",
+  "kind": "mcq",
+  "options": {
+   "A": "pentagonal bipyramidal, distorted octahedral",
+   "B": "pentagonal bipyramidal, regular octahedral",
+   "C": "distorted octahedral, pentagonal bipyramidal",
+   "D": "pentagonal planar, distorted octahedral"
+  }
+ },
+ {
+  "id": "cb-ct-13",
+  "question": "Which one of the following pairs consists of two species with the same shape?",
+  "kind": "mcq",
+  "options": {
+   "A": "$\\mathrm{SO_3^{2-}}$ and $\\mathrm{CO_3^{2-}}$",
+   "B": "$\\mathrm{CO_3^{2-}}$ and $\\mathrm{NO_3^{-}}$",
+   "C": "$\\mathrm{XeO_3}$ and $\\mathrm{SO_3}$",
+   "D": "$\\mathrm{CO_2}$ and $\\mathrm{SO_2}$"
+  }
+ },
+ {
+  "id": "cb-ct-14",
+  "question": "Which statement about the S$-$F bonds in $\\mathrm{SF_4}$ is correct?",
+  "kind": "mcq",
+  "options": {
+   "A": "All four S$-$F bonds are equal in length.",
+   "B": "The two equatorial S$-$F bonds are longer than the two axial ones.",
+   "C": "Three S$-$F bonds are equal and the fourth is longer.",
+   "D": "The two axial S$-$F bonds are longer than the two equatorial ones."
+  }
+ },
+ {
+  "id": "cb-ct-15",
+  "question": "Which one of the following is the correct decreasing order of bond angle (H$-$X$-$H or F$-$X$-$F) in $\\mathrm{CH_4}$, $\\mathrm{H_2O}$, $\\mathrm{OF_2}$ and $\\mathrm{SF_2}$?",
+  "kind": "mcq",
+  "options": {
+   "A": "$\\mathrm{H_2O > CH_4 > OF_2 > SF_2}$",
+   "B": "$\\mathrm{CH_4 > OF_2 > H_2O > SF_2}$",
+   "C": "$\\mathrm{CH_4 > H_2O > OF_2 > SF_2}$",
+   "D": "$\\mathrm{CH_4 > H_2O > SF_2 > OF_2}$"
+  }
+ },
+ {
+  "id": "cb-ct-16",
+  "question": "Which one of the following is the correct decreasing order of bond angle: O$-$C$-$O in $\\mathrm{CO_2}$, O$-$S$-$O in $\\mathrm{SO_2}$, H$-$C$-$H in $\\mathrm{CH_4}$, and the smallest F$-$S$-$F angle in $\\mathrm{SF_6}$?",
+  "kind": "mcq",
+  "options": {
+   "A": "$\\mathrm{CO_2 > CH_4 > SO_2 > SF_6}$",
+   "B": "$\\mathrm{CO_2 > SO_2 > CH_4 > SF_6}$",
+   "C": "$\\mathrm{SO_2 > CO_2 > CH_4 > SF_6}$",
+   "D": "$\\mathrm{CO_2 > SO_2 > SF_6 > CH_4}$"
+  }
+ },
+ {
+  "id": "cb-ct-17",
+  "question": "In which one of the following sets is the central atom $sp^2$ hybridised in every species?",
+  "kind": "mcq",
+  "options": {
+   "A": "$\\mathrm{SO_3,\\ SO_3^{2-},\\ NO_2^-}$",
+   "B": "$\\mathrm{SO_3,\\ NO_2^-,\\ O_3}$",
+   "C": "$\\mathrm{BF_3,\\ NO_2^+,\\ NO_2^-}$",
+   "D": "$\\mathrm{NO_3^-,\\ XeO_3,\\ SO_2}$"
+  }
+ },
+ {
+  "id": "cb-ct-18",
+  "question": "The hybridisation and the $d$ orbital(s) used by the central atoms of $\\mathrm{ClF_3}$ and $\\mathrm{XeF_4}$ are, respectively",
+  "kind": "mcq",
+  "options": {
+   "A": "$sp^2$; $sp^3d^2$ ($d_{z^2}$, $d_{x^2-y^2}$)",
+   "B": "$sp^3d$ ($d_{z^2}$); $sp^3$",
+   "C": "$sp^3d$ ($d_{z^2}$); $sp^3d^2$ ($d_{z^2}$, $d_{x^2-y^2}$)",
+   "D": "$sp^3d$ ($d_{x^2-y^2}$); $sp^3d^2$ ($d_{xy}$, $d_{z^2}$)"
+  }
+ },
+ {
+  "id": "cb-ct-19",
+  "question": "In which one of the following changes does the hybridisation of the atom named in brackets remain the same?",
+  "kind": "mcq",
+  "options": {
+   "A": "$\\mathrm{BF_3 + NH_3 \\to F_3B{-}NH_3}$ (B)",
+   "B": "$\\mathrm{BeCl_2 + 2Cl^- \\to BeCl_4^{2-}}$ (Be)",
+   "C": "$\\mathrm{SiF_4 + 2F^- \\to SiF_6^{2-}}$ (Si)",
+   "D": "$\\mathrm{H_2O + H^+ \\to H_3O^+}$ (O)"
+  }
+ },
+ {
+  "id": "cb-ct-20",
+  "question": "Which statement about the overlap of atomic orbitals is correct ($z$ = internuclear axis)?",
+  "kind": "mcq",
+  "options": {
+   "A": "End-on overlap of a $1s$ orbital with a $2p_z$ orbital along the $z$ axis is a positive (in-phase) overlap and gives a $\\sigma$ bond.",
+   "B": "Zero overlap means that the two orbitals overlap with opposite phases.",
+   "C": "Sideways overlap of two $2p_x$ orbitals gives a $\\sigma$ bond.",
+   "D": "A $\\pi$ bond is stronger than a $\\sigma$ bond because it has two regions of overlap."
+  }
+ }
+]

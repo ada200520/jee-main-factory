@@ -1,0 +1,552 @@
+{
+"Q001": {
+"id": "jee-hostserver001-iftt7Ukg32iOqpz9",
+"year": "2002",
+"skill": "Vertical projection up or down: height, time of flight and speed on landing"
+},
+"Q002": {
+"id": "jee-hostserver001-vR5XKzMNCb4t4dNl",
+"year": "2002",
+"skill": "Braking and stopping distance"
+},
+"Q003": {
+"id": "jee-hostserver001-Vgq2zysrfFM5zUnT",
+"year": "2003",
+"skill": "Braking and stopping distance"
+},
+"Q004": {
+"id": "jee-hostserver001-dLNi3PAPf18R3gA5",
+"year": "2003",
+"skill": "Velocity and acceleration by differentiating position as a function of time"
+},
+"Q005": {
+"id": "jee-hostserver001-5G6RV43sxKpCukvA",
+"year": "2004",
+"skill": "Free fall from rest: time, speed and distance fallen"
+},
+"Q006": {
+"id": "jee-hostserver001-kEn7LbtD3nafqy6u",
+"year": "2004",
+"skill": "Braking and stopping distance"
+},
+"Q007": {
+"id": "jee-hostserver001-FJLr8Z4hwAqCn4QY",
+"year": "2005",
+"skill": "Journeys made of acceleration, steady speed and retardation stages"
+},
+"Q008": {
+"id": "jee-hostserver001-G62rUQ4WvQn4wwUv",
+"year": "2005",
+"skill": "Implicit x-t relations and acceleration as function of position: a = v dv/dx"
+},
+"Q009": {
+"id": "jee-hostserver001-s5yFHVnS9AwaD1zV",
+"year": "2005",
+"skill": "Journeys made of acceleration, steady speed and retardation stages"
+},
+"Q010": {
+"id": "jee-hostserver001-uY6K2wAVhD70ftdr",
+"year": "2006",
+"skill": "Implicit x-t relations and acceleration as function of position: a = v dv/dx"
+},
+"Q011": {
+"id": "jee-hostserver001-fuuwDAtRMqLM5A4w",
+"year": "2011",
+"skill": "Displacement and velocity by integrating velocity or acceleration"
+},
+"Q012": {
+"id": "jee-hostserver001-Zf24hR1sRpoTHEVm",
+"year": "2014",
+"skill": "Vertical projection up or down: height, time of flight and speed on landing"
+},
+"Q013": {
+"id": "jee-hostserver001-zrxJySXVzbi7z7PxEaecR",
+"year": "2017",
+"skill": "Chase and overtaking with uniform acceleration"
+},
+"Q014": {
+"id": "jee-hostserver001-E5RyZp8ButbOCV2F4tLAR",
+"year": "2018",
+"skill": "Braking and stopping distance"
+},
+"Q015": {
+"id": "jee-hostserver001-DM0Ps3OxhqEIO1tJC8e0I",
+"year": "2019",
+"skill": "Velocity and acceleration by differentiating position as a function of time"
+},
+"Q016": {
+"id": "jee-hostserver001-U3xcTPNDrF9q7GuLFq5g4",
+"year": "2019",
+"skill": "Equations of motion: finding the unknown among u, v, a, s and t"
+},
+"Q017": {
+"id": "jee-hostserver001-VmhYRHaJiN9y2G0KU3fD6",
+"year": "2019",
+"skill": "Velocity and acceleration by differentiating position as a function of time"
+},
+"Q018": {
+"id": "jee-hostserver001-n2joOC3LkuMcqiNnqHV8E",
+"year": "2019",
+"skill": "Velocity-time graphs: slope, area, distance and displacement"
+},
+"Q019": {
+"id": "jee-hostserver001-s5pd1xyXZdDWWlbt8dedb",
+"year": "2019",
+"skill": "Equations of motion: finding the unknown among u, v, a, s and t"
+},
+"Q020": {
+"id": "jee-hostserver001-xilgUXOlQLZMwr8DE13rsa0w2w9jx6le17d",
+"year": "2019",
+"skill": "Implicit x-t relations and acceleration as function of position: a = v dv/dx"
+},
+"Q021": {
+"id": "pyq-jm-2019-01-12-s1-phy-09",
+"year": "2019",
+"skill": "Relative velocity on a straight line and trains crossing"
+},
+"Q022": {
+"id": "jee-hostserver001-9Q4t9C2UiF8BVKwVtBjgy2xukff4b06s",
+"year": "2020",
+"skill": "Object released from a moving carrier (balloon, helicopter, moving walkway)"
+},
+"Q023": {
+"id": "jee-hostserver001-FCDZHjWtZcXdqQfoSijgy2xukev1krmx",
+"year": "2020",
+"skill": "Relative velocity on a straight line and trains crossing"
+},
+"Q024": {
+"id": "jee-hostserver001-LM7XqJdILqzykfSgXNjgy2xukfl4nvq9",
+"year": "2020",
+"skill": "Velocity-time graphs: slope, area, distance and displacement"
+},
+"Q025": {
+"id": "jee-hostserver001-mmq3v8rGIK3qZlQNSb7k9k2k5inzg9b",
+"year": "2020",
+"skill": "Implicit x-t relations and acceleration as function of position: a = v dv/dx"
+},
+"Q026": {
+"id": "pyq-jm-2020-09-04-s1-q02",
+"year": "2020",
+"skill": "Acceleration-time graphs and recognising graphs of possible motion"
+},
+"Q027": {
+"id": "pyq-jm-2020-09-04-s2-q21",
+"year": "2020",
+"skill": "Velocity-time graphs: slope, area, distance and displacement"
+},
+"Q028": {
+"id": "jee-hostserver001-1krumd918",
+"year": "2021",
+"skill": "Free fall from rest: time, speed and distance fallen"
+},
+"Q029": {
+"id": "jee-hostserver001-1krw6css0",
+"year": "2021",
+"skill": "Implicit x-t relations and acceleration as function of position: a = v dv/dx"
+},
+"Q030": {
+"id": "jee-hostserver001-1krw8z197",
+"year": "2021",
+"skill": "Object released from a moving carrier (balloon, helicopter, moving walkway)"
+},
+"Q031": {
+"id": "jee-hostserver001-1krwa2r8z",
+"year": "2021",
+"skill": "Displacement and velocity by integrating velocity or acceleration"
+},
+"Q032": {
+"id": "jee-hostserver001-1krywvo88",
+"year": "2021",
+"skill": "Vertical projection up or down: height, time of flight and speed on landing"
+},
+"Q033": {
+"id": "jee-hostserver001-1ktagc9j6",
+"year": "2021",
+"skill": "Two bodies moving vertically: meeting time and height"
+},
+"Q034": {
+"id": "jee-hostserver001-1kte7cggd",
+"year": "2021",
+"skill": "Implicit x-t relations and acceleration as function of position: a = v dv/dx"
+},
+"Q035": {
+"id": "jee-hostserver001-1ktfjn3tk",
+"year": "2021",
+"skill": "Free fall from rest: time, speed and distance fallen"
+},
+"Q036": {
+"id": "jee-hostserver001-1lBrfl6CGumvivDoYF1klukhpye",
+"year": "2021",
+"skill": "Journeys made of acceleration, steady speed and retardation stages"
+},
+"Q037": {
+"id": "jee-hostserver001-P4WZ7GFDfyZUjOf5HX1klt3asx3",
+"year": "2021",
+"skill": "Two bodies moving vertically: meeting time and height"
+},
+"Q038": {
+"id": "jee-hostserver001-gqd82wyBUQe34jbXuu1kmkb1992",
+"year": "2021",
+"skill": "Average speed and average velocity over a journey in several stages"
+},
+"Q039": {
+"id": "jee-hostserver001-lyhEKI3Puvr1IK36cr1kmj1t82f",
+"year": "2021",
+"skill": "Journeys made of acceleration, steady speed and retardation stages"
+},
+"Q040": {
+"id": "jee-hostserver001-ypLfTlJ7kSZWdRZxbp1klrxixol",
+"year": "2021",
+"skill": "Equations of motion: finding the unknown among u, v, a, s and t"
+},
+"Q041": {
+"id": "pyq-jm-2021-02-24-s1-q08",
+"year": "2021",
+"skill": "Acceleration-time graphs and recognising graphs of possible motion"
+},
+"Q042": {
+"id": "pyq-jm-2021-03-17-s2-q11",
+"year": "2021",
+"skill": "Displacement and velocity by integrating velocity or acceleration"
+},
+"Q043": {
+"id": "pyq-jm-2021-03-18-s1-q05",
+"year": "2021",
+"skill": "Acceleration-time graphs and recognising graphs of possible motion"
+},
+"Q044": {
+"id": "pyq-jm-2021-03-18-s2-q08",
+"year": "2021",
+"skill": "Implicit x-t relations and acceleration as function of position: a = v dv/dx"
+},
+"Q045": {
+"id": "pyq-jm-2021-07-20-s2-phy-09",
+"year": "2021",
+"skill": "Relative velocity on a straight line and trains crossing"
+},
+"Q046": {
+"id": "pyq-jm-2021-08-31-s2-q27",
+"year": "2021",
+"skill": "Equations of motion: finding the unknown among u, v, a, s and t"
+},
+"Q047": {
+"id": "jee-hostserver001-1l546s71c",
+"year": "2022",
+"skill": "Two bodies moving vertically: meeting time and height"
+},
+"Q048": {
+"id": "jee-hostserver001-1l54uibr0",
+"year": "2022",
+"skill": "Distance in the nth second and in successive equal time intervals"
+},
+"Q049": {
+"id": "jee-hostserver001-1l58cfair",
+"year": "2022",
+"skill": "Free fall from rest: time, speed and distance fallen"
+},
+"Q050": {
+"id": "jee-hostserver001-1l58id0re",
+"year": "2022",
+"skill": "Two bodies moving vertically: meeting time and height"
+},
+"Q051": {
+"id": "jee-hostserver001-1l59lv0ce",
+"year": "2022",
+"skill": "Velocity and acceleration by differentiating position as a function of time"
+},
+"Q052": {
+"id": "jee-hostserver001-1l5c4n19y",
+"year": "2022",
+"skill": "Vertical projection up or down: height, time of flight and speed on landing"
+},
+"Q053": {
+"id": "jee-hostserver001-1l6dzqwfz",
+"year": "2022",
+"skill": "Braking and stopping distance"
+},
+"Q054": {
+"id": "jee-hostserver001-1l6f5g0ka",
+"year": "2022",
+"skill": "Implicit x-t relations and acceleration as function of position: a = v dv/dx"
+},
+"Q055": {
+"id": "jee-hostserver001-1l6kmlo5h",
+"year": "2022",
+"skill": "Equations of motion: finding the unknown among u, v, a, s and t"
+},
+"Q056": {
+"id": "jee-hostserver001-1l6m9o0g8",
+"year": "2022",
+"skill": "Free fall from rest: time, speed and distance fallen"
+},
+"Q057": {
+"id": "jee-hostserver001-1l6nt5naz",
+"year": "2022",
+"skill": "Vertical projection up or down: height, time of flight and speed on landing"
+},
+"Q058": {
+"id": "jee-hostserver001-1l6p3zz09",
+"year": "2022",
+"skill": "Vertical projection up or down: height, time of flight and speed on landing"
+},
+"Q059": {
+"id": "jee-hostserver001-1l6p41lxu",
+"year": "2022",
+"skill": "Implicit x-t relations and acceleration as function of position: a = v dv/dx"
+},
+"Q060": {
+"id": "jee-hostserver001-1l6rgv1ad",
+"year": "2022",
+"skill": "Vertical projection up or down: height, time of flight and speed on landing"
+},
+"Q061": {
+"id": "jee-hostserver001-1l6rhc7vi",
+"year": "2022",
+"skill": "Free fall from rest: time, speed and distance fallen"
+},
+"Q062": {
+"id": "pyq-jm-2022-06-24-s2-phy-12",
+"year": "2022",
+"skill": "Vertical projection up or down: height, time of flight and speed on landing"
+},
+"Q063": {
+"id": "pyq-jm-2022-06-26-s1-phy-03",
+"year": "2022",
+"skill": "Vertical projection up or down: height, time of flight and speed on landing"
+},
+"Q064": {
+"id": "pyq-jm-2022-06-27-s2-phy-03",
+"year": "2022",
+"skill": "Free fall from rest: time, speed and distance fallen"
+},
+"Q065": {
+"id": "pyq-jm-2022-06-28-s2-phy-30",
+"year": "2022",
+"skill": "Average speed and average velocity over a journey in several stages"
+},
+"Q066": {
+"id": "jee-hostserver001-1ldnzu2i0",
+"year": "2023",
+"skill": "Braking and stopping distance"
+},
+"Q067": {
+"id": "jee-hostserver001-1ldr33bvy",
+"year": "2023",
+"skill": "Average speed and average velocity over a journey in several stages"
+},
+"Q068": {
+"id": "jee-hostserver001-1ldsqh453",
+"year": "2023",
+"skill": "Average and instantaneous acceleration: change in velocity and its sign"
+},
+"Q069": {
+"id": "jee-hostserver001-1ldtxhh99",
+"year": "2023",
+"skill": "Velocity and acceleration by differentiating position as a function of time"
+},
+"Q070": {
+"id": "jee-hostserver001-1lduhkejs",
+"year": "2023",
+"skill": "Average speed and average velocity over a journey in several stages"
+},
+"Q071": {
+"id": "jee-hostserver001-1lgoye1mh",
+"year": "2023",
+"skill": "Velocity and acceleration by differentiating position as a function of time"
+},
+"Q072": {
+"id": "jee-hostserver001-1lgp0lhqz",
+"year": "2023",
+"skill": "Relative velocity on a straight line and trains crossing"
+},
+"Q073": {
+"id": "jee-hostserver001-1lgq2how7",
+"year": "2023",
+"skill": "Relative velocity on a straight line and trains crossing"
+},
+"Q074": {
+"id": "jee-hostserver001-1lgrikj40",
+"year": "2023",
+"skill": "Vertical projection up or down: height, time of flight and speed on landing"
+},
+"Q075": {
+"id": "jee-hostserver001-1lgvr2x57",
+"year": "2023",
+"skill": "Average speed and average velocity over a journey in several stages"
+},
+"Q076": {
+"id": "jee-hostserver001-1lgyqeux5",
+"year": "2023",
+"skill": "Velocity-time graphs: slope, area, distance and displacement"
+},
+"Q077": {
+"id": "jee-hostserver001-1lh2zn7yx",
+"year": "2023",
+"skill": "Equations of motion: finding the unknown among u, v, a, s and t"
+},
+"Q078": {
+"id": "jee-hostserver001-ldquqh93",
+"year": "2023",
+"skill": "Average speed and average velocity over a journey in several stages"
+},
+"Q079": {
+"id": "jee-hostserver001-lgnxvqd2",
+"year": "2023",
+"skill": "Velocity and acceleration by differentiating position as a function of time"
+},
+"Q080": {
+"id": "jee-hostserver001-1lsgxiwe5",
+"year": "2024",
+"skill": "Distance in the nth second and in successive equal time intervals"
+},
+"Q081": {
+"id": "jee-hostserver001-jaoe38c1lscpxsk2",
+"year": "2024",
+"skill": "Free fall from rest: time, speed and distance fallen"
+},
+"Q082": {
+"id": "jee-hostserver001-jaoe38c1lse66y4y",
+"year": "2024",
+"skill": "Implicit x-t relations and acceleration as function of position: a = v dv/dx"
+},
+"Q083": {
+"id": "jee-hostserver001-jaoe38c1lsf1tqy7",
+"year": "2024",
+"skill": "Distance in the nth second and in successive equal time intervals"
+},
+"Q084": {
+"id": "jee-hostserver001-jaoe38c1lsflwghv",
+"year": "2024",
+"skill": "Velocity and acceleration by differentiating position as a function of time"
+},
+"Q085": {
+"id": "jee-hostserver001-lsamvrk0",
+"year": "2024",
+"skill": "Relative velocity on a straight line and trains crossing"
+},
+"Q086": {
+"id": "jee-hostserver001-lsanbcwk",
+"year": "2024",
+"skill": "Implicit x-t relations and acceleration as function of position: a = v dv/dx"
+},
+"Q087": {
+"id": "jee-hostserver001-lsblif93",
+"year": "2024",
+"skill": "Velocity and acceleration by differentiating position as a function of time"
+},
+"Q088": {
+"id": "jee-hostserver001-luxwdjas",
+"year": "2024",
+"skill": "Braking and stopping distance"
+},
+"Q089": {
+"id": "jee-hostserver001-luyita7s",
+"year": "2024",
+"skill": "Average speed and average velocity over a journey in several stages"
+},
+"Q090": {
+"id": "jee-hostserver001-lv0vxlz6",
+"year": "2024",
+"skill": "Distance in the nth second and in successive equal time intervals"
+},
+"Q091": {
+"id": "jee-hostserver001-lv2er9lr",
+"year": "2024",
+"skill": "Braking and stopping distance"
+},
+"Q092": {
+"id": "jee-hostserver001-lv7v3txf",
+"year": "2024",
+"skill": "Distance in the nth second and in successive equal time intervals"
+},
+"Q093": {
+"id": "jee-hostserver001-lvb2956u",
+"year": "2024",
+"skill": "Vertical projection up or down: height, time of flight and speed on landing"
+},
+"Q094": {
+"id": "jee-hostserver001-lvb29gxb",
+"year": "2024",
+"skill": "Implicit x-t relations and acceleration as function of position: a = v dv/dx"
+},
+"Q095": {
+"id": "jee-hostserver001-lvc5838s",
+"year": "2024",
+"skill": "Average speed and average velocity over a journey in several stages"
+},
+"Q096": {
+"id": "pyq-jm-2024-04-04-s2-phy-02",
+"year": "2024",
+"skill": "Average speed and average velocity over a journey in several stages"
+},
+"Q097": {
+"id": "jee-hostserver001-m9gxgcjz",
+"year": "2025",
+"skill": "Velocity and acceleration by differentiating position as a function of time"
+},
+"Q098": {
+"id": "jee2025-jee_main_2025_02apr_s1_q46",
+"year": "2025",
+"skill": "Average speed and average velocity over a journey in several stages"
+},
+"Q099": {
+"id": "jee2025-jee_main_2025_2801_s2_q38",
+"year": "2025",
+"skill": "Velocity-time graphs: slope, area, distance and displacement"
+},
+"Q100": {
+"id": "jee2025-jee_main_2025_2901_s2_q47",
+"year": "2025",
+"skill": "Chase and overtaking with uniform acceleration"
+},
+"Q101": {
+"id": "pyq-jm-2026-01-23-s2-q40",
+"year": "2026",
+"skill": "Journeys made of acceleration, steady speed and retardation stages"
+},
+"Q102": {
+"id": "pyq-jm-2026-01-24-s2-q27",
+"year": "2026",
+"skill": "Implicit x-t relations and acceleration as function of position: a = v dv/dx"
+},
+"Q103": {
+"id": "pyq-jm-2026-01-28-s1-q32",
+"year": "2026",
+"skill": "Free fall from rest: time, speed and distance fallen"
+},
+"Q104": {
+"id": "pyq-jm-2026-01-28-s2-q39",
+"year": "2026",
+"skill": "Velocity and acceleration by differentiating position as a function of time"
+},
+"Q105": {
+"id": "pyq-jm-2026-04-02-s1-q28",
+"year": "2026",
+"skill": "Implicit x-t relations and acceleration as function of position: a = v dv/dx"
+},
+"Q106": {
+"id": "pyq-jm-2026-04-04-s2-q27",
+"year": "2026",
+"skill": "Relative velocity on a straight line and trains crossing"
+},
+"Q107": {
+"id": "pyq-jm-2026-04-05-s1-q47",
+"year": "2026",
+"skill": "Free fall from rest: time, speed and distance fallen"
+},
+"Q108": {
+"id": "pyq-jm-2026-04-05-s2-q29",
+"year": "2026",
+"skill": "Velocity-time graphs: slope, area, distance and displacement"
+},
+"Q109": {
+"id": "pyq-jm-2026-04-08-s2-phy-29",
+"year": "2026",
+"skill": "Object released from a moving carrier (balloon, helicopter, moving walkway)"
+},
+"Q110": {
+"id": "pyq-jm-2026-04-08-s2-phy-50",
+"year": "2026",
+"skill": "Distance in the nth second and in successive equal time intervals"
+}
+}
