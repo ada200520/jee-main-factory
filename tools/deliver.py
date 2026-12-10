@@ -27,8 +27,16 @@ def run(*cmd):
     return r.returncode, (r.stdout + r.stderr).strip()
 
 
+NOASK = {**__import__("os").environ, "GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never"}   # never hang on a sign-in prompt
+
+
 def git(*a):
-    return subprocess.run(["git", *a], cwd=PACK, capture_output=True, text=True)
+    return subprocess.run(["git", *a], cwd=PACK, capture_output=True, text=True, env=NOASK, timeout=120)
+
+
+def no_rights(r):
+    s = (r.stdout + r.stderr).lower()
+    return any(w in s for w in ("403", "permission", "denied", "authentication", "could not read username", "terminal prompts disabled", "not found"))
 
 
 def ident():

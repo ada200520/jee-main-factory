@@ -11,8 +11,16 @@ PACK = Path(__file__).resolve().parents[1]
 QUEUE = json.loads((PACK / "QUEUE.json").read_text())
 
 
+NOASK = {**__import__("os").environ, "GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never"}   # never hang on a sign-in prompt
+
+
 def git(*a):
-    return subprocess.run(["git", *a], cwd=PACK, capture_output=True, text=True)
+    return subprocess.run(["git", *a], cwd=PACK, capture_output=True, text=True, env=NOASK, timeout=120)
+
+
+def no_rights(r):
+    s = (r.stdout + r.stderr).lower()
+    return any(w in s for w in ("403", "permission", "denied", "authentication", "could not read username", "terminal prompts disabled", "not found"))
 
 
 def ident(who):
@@ -61,8 +69,13 @@ def main():
             for f in files:
                 (PACK / f).unlink(missing_ok=True)
             sys.exit("git commit failed, nothing claimed: " + (c.stdout + c.stderr).strip()[-300:])
-        if not remote or git("push").returncode == 0:
+        pr = git("push") if remote else None
+        if not remote or pr.returncode == 0:
             print("CLAIMED by", who + ":", ", ".join(r["slug"] for r in pick), "" if remote else "(local only: no git remote)")
+            return
+        if no_rights(pr):   # no write access yet (invitation not accepted): never block the work
+            print("CLAIMED by", who + " (OFFLINE: no permission to push yet, claim kept on this computer; keep working,",
+                  "finished tests become RESULTS/<slug>.zip files):", ", ".join(r["slug"] for r in pick))
             return
         git("reset", "--soft", "HEAD~1")          # lost the race: undo only this claim commit, keep all work files
         git("restore", "--staged", *files)
