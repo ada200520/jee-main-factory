@@ -46,8 +46,8 @@ Each one is here because breaking it once cost a full redo. They are spelled out
    repositories. Never write or print a key, token or password anywhere.
 9. NEVER REDO FINISHED WORK. The state of every chapter is in its files; `PY tools/status.py` reads it. After any stop
    (usage limit, closed laptop, "continue"), run it and carry on from the stage it shows.
-10. AT MOST 4 AGENTS AT A TIME, always 4 busy while work is left. More than 4 wastes the account's limit on start-up
-    reading; fewer wastes time. Never stop a running agent midway: let it finish.
+10. MAXIMUM AGENTS (the owner's order): run 16 agents at once (the workflow's default), always all busy while work is
+    left. Never stop a running agent midway: let it finish.
 11. MODELS: builder, auditor, fixer, finisher and strict solver = Opus 5.5 (model "opus"), never smaller. Blind solvers
     and re-solvers = Sonnet 5.5 (model "sonnet"). If this account cannot run Opus, STOP and say so: do not quietly use
     a smaller model for those roles.
@@ -66,11 +66,11 @@ without a passing self-test. From now on PY means `.venv/bin/python` (Windows: `
 Your NAME is the one given in the request that sent you here (for example FRIEND). Then:
 
     PY tools/status.py                       # where every chapter stands, who has it
-    PY tools/claim.py take 8 --who NAME      # take the next 8 free chapters (pushed at once, so nobody else takes them)
+    PY tools/claim.py take 16 --who NAME     # take the next 16 free chapters (pushed at once, so nobody else takes them)
 
-Eight in hand keeps all 4 agents busy to the end of a run (4 chapters alone leave agents idle while the last ones finish).
-If `status.py` already shows 4 or more chapters claimed by NAME that are not delivered, do not claim more yet. When fewer
-than 4 are left undelivered, claim 8 more and start the next run, until the queue is empty.
+Sixteen in hand keeps all 16 agents busy. If `status.py` already shows 8 or more chapters claimed by NAME that are not
+delivered, do not claim more yet. When fewer than 8 are left undelivered, claim 16 more and start the next run (a second
+workflow may run beside the first), until the queue is empty.
 
 ## 5. Run the pipeline
 The stages for one chapter are in `analysis/STAGES.md` (read its top part now):
@@ -86,7 +86,7 @@ read the briefs themselves; do not paste the briefs into prompts and do not read
 Two ways to run it; both give the same result:
 - WITH the Workflow tool (use it if your Claude Code has it; the request that sent you here asks for a workflow):
   `PY tools/status.py --args --who NAME` prints the args; start the Workflow with scriptPath
-  `<PACK>/analysis/workflow_tests_pack.js` and those args. It keeps 4 agents busy and runs later stages first.
+  `<PACK>/analysis/workflow_tests_pack.js` and those args. It keeps 16 agents busy and runs later stages first.
   When it ends: `PY tools/status.py`, claim more, start it again.
 - WITHOUT it: be the workflow yourself with the Agent tool. For every claimed chapter take its stage from
   `PY tools/status.py`, start the agents of that stage (the prompts are the strings in

@@ -14,7 +14,7 @@ export const meta = {
 // = the output of:  PY tools/status.py --args --who <NAME>
 const J = args.pack
 const ITEMS = args.items
-const MAX = 4
+const MAX = Number(args.max) || 16   // the owner, 11 Dec 2026: maximum agents on the friend's account
 const STAGES = ['build', 'check', 'fixa', 'resolve_fixa', 'finalize', 'strict', 'lastfix', 'deliver']
 let active = 0, halted = false, fails = 0
 const waiters = []
