@@ -4,3 +4,4 @@ __pycache__/
 .DS_Store
 RESULTS/
 *.zip
+.venv-boot/
